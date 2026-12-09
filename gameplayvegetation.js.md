@@ -1,23 +1,23 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "mobilier.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/withState
 ---
 
 # gameplay/vegetation.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[AMETHYST_STAGES]] - `contains` [EXTRACTED]
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BUD_CHANCE]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_1]] - `contains` [EXTRACTED]
+- [[one()_3]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/withState

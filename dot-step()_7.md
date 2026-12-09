@@ -12,8 +12,8 @@ tags:
 # .step()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

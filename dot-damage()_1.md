@@ -1,21 +1,21 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: ".simulate"
-location: "L820"
+community: ".applyPhysics"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulate
+  - community/applyPhysics
 ---
 
 # .damage()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [EXTRACTED]
-- [[dot-lifeCycle()]] - `calls` [EXTRACTED]
-- [[dot-simulate()]] - `calls` [EXTRACTED]
-- [[dot-simulateSwim()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulate
+#graphify/code #graphify/EXTRACTED #community/applyPhysics

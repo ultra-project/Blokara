@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L119"
+community: "ai-merveilles.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/ai-merveillesjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-near()_6]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

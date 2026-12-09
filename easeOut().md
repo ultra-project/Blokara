@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "enchantTable.js"
-location: "L35"
+community: "AchievementsView.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/AchievementsViewjs
 ---
 
 # easeOut()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[AchievementsView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

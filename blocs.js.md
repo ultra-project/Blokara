@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.test.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/BLOCK_DEFS
 ---
 
 # blocs.js
@@ -16,7 +16,7 @@ tags:
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[COPPER_AGE_CHANCE]] - `contains` [EXTRACTED]
-- [[N6_3]] - `contains` [EXTRACTED]
+- [[N6]] - `contains` [EXTRACTED]
 - [[PHARE_BASE]] - `contains` [EXTRACTED]
 - [[PHARE_PERIOD]] - `contains` [EXTRACTED]
 - [[PHARE_RANGE]] - `contains` [EXTRACTED]
@@ -29,16 +29,16 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[chainBox()]] - `indirect_call` [INFERRED]
-- [[currentPlayer()]] - `imports` [EXTRACTED]
+- [[currentPlayer()_1]] - `imports` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
-- [[def()_7]] - `contains` [EXTRACTED]
+- [[def()_4]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
-- [[isWater()_3]] - `contains` [EXTRACTED]
+- [[isWater()]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[phareActive()]] - `contains` [EXTRACTED]
 - [[phareTick()]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[waxResult()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

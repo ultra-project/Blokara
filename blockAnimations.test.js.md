@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "blocks.js"
+community: "blockAnimations.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockAnimationstestjs
 ---
 
 # blockAnimations.test.js
@@ -35,7 +35,7 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_1]] - `contains` [EXTRACTED]
+- [[makeWorld()_8]] - `contains` [EXTRACTED]
 - [[meshAll()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-canContinue()_9]] - `method` [EXTRACTED]
-- [[dot-canStart()_12]] - `method` [EXTRACTED]
-- [[dot-constructor()_41]] - `method` [EXTRACTED]
+- [[dot-canStart()_14]] - `method` [EXTRACTED]
+- [[dot-constructor()_31]] - `method` [EXTRACTED]
 - [[dot-start()_11]] - `method` [EXTRACTED]
 - [[dot-stop()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_19]] - `method` [EXTRACTED]
+- [[dot-tick()_22]] - `method` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `inherits` [EXTRACTED]
 - [[BarterGoal]] - `inherits` [EXTRACTED]
 - [[BossGoal]] - `inherits` [EXTRACTED]

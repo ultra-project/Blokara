@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "itemName"
-location: "L43"
+community: "iconURL"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemName
+  - community/iconURL
 ---
 
 # itemName()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-bookCell()]] - `indirect_call` [INFERRED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_59]] - `calls` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
 - [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderBookList()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemName
+#graphify/code #graphify/EXTRACTED #community/iconURL

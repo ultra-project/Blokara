@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
+community: "survie.test.js"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/survietestjs
 ---
 
 # sensorPower()
@@ -15,4 +15,4 @@ tags:
 - [[dayTicks()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/survietestjs

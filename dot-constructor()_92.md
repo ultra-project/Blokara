@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "three"
-location: "L13"
+community: "workbenchAnimations.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/workbenchAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -1,21 +1,20 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "WorldMap"
-location: "L215"
+community: "WaterfallFX"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/WaterfallFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

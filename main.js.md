@@ -12,6 +12,10 @@ tags:
 # main.js
 
 ## Connections
+- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
+- [[AchievementToast]] - `imports` [EXTRACTED]
+- [[Achievements]] - `imports` [EXTRACTED]
+- [[AchievementsView.js]] - `imports_from` [EXTRACTED]
 - [[AvatarPreview]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports_from` [EXTRACTED]
 - [[BIOME_NAMES]] - `contains` [EXTRACTED]
@@ -108,6 +112,9 @@ tags:
 - [[WorldMap.js]] - `imports_from` [EXTRACTED]
 - [[WorldStorage]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
+- [[achToast]] - `contains` [EXTRACTED]
+- [[achievements_2]] - `contains` [EXTRACTED]
+- [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[applyQuality()]] - `contains` [EXTRACTED]
 - [[applyRenderDistance()]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
@@ -213,6 +220,7 @@ tags:
 - [[qualityLevel()]] - `contains` [EXTRACTED]
 - [[quitToTitle()]] - `contains` [EXTRACTED]
 - [[ready()_1]] - `contains` [EXTRACTED]
+- [[removeAchievements()]] - `imports` [EXTRACTED]
 - [[removeHostiles()]] - `contains` [EXTRACTED]
 - [[removeStats()]] - `imports` [EXTRACTED]
 - [[renderDistance]] - `contains` [EXTRACTED]

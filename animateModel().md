@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
 - [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Blokara"
-location: "L987"
+community: "LucineGoal"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/LucineGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

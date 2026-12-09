@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # BLOCK
@@ -96,6 +96,7 @@ tags:
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `imports` [EXTRACTED]
+- [[succes.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
@@ -113,4 +114,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

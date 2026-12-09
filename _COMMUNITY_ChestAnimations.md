@@ -1,22 +1,23 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # ChestAnimations
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[dot-burstOpen()]] - code - src/render/chestAnimations.js
 - [[dot-clear()_10]] - code - src/render/chestAnimations.js
 - [[dot-close()_9]] - code - src/render/chestAnimations.js
-- [[dot-constructor()_110]] - code - src/render/chestAnimations.js
-- [[dot-count()_5]] - code - src/render/chestAnimations.js
-- [[dot-dispose()_7]] - code - src/render/chestAnimations.js
+- [[dot-constructor()_124]] - code - src/render/chestAnimations.js
+- [[dot-count()_6]] - code - src/render/chestAnimations.js
+- [[dot-dispose()_8]] - code - src/render/chestAnimations.js
 - [[dot-find()_2]] - code - src/render/chestAnimations.js
 - [[dot-finish()_5]] - code - src/render/chestAnimations.js
-- [[dot-near()_5]] - code - src/render/chestAnimations.js
+- [[dot-layout()]] - code - src/render/chestAnimations.js
+- [[dot-near()_6]] - code - src/render/chestAnimations.js
 - [[dot-open()_9]] - code - src/render/chestAnimations.js
 - [[dot-pose()_2]] - code - src/render/chestAnimations.js
 - [[dot-refreshItems()]] - code - src/render/chestAnimations.js
@@ -24,12 +25,10 @@ members: 22
 - [[dot-slam()]] - code - src/render/chestAnimations.js
 - [[dot-sparkle()]] - code - src/render/chestAnimations.js
 - [[dot-stepLid()]] - code - src/render/chestAnimations.js
-- [[dot-update()_30]] - code - src/render/chestAnimations.js
+- [[dot-update()_33]] - code - src/render/chestAnimations.js
 - [[dot-updateChest()]] - code - src/render/chestAnimations.js
 - [[ChestAnimations]] - code - src/render/chestAnimations.js
 - [[animatedContainer()]] - code - src/render/chestAnimations.js
-- [[chestStyle()]] - code - src/world/mesher.js
-- [[disposeHeldItem()]] - code - src/player/heldItem.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,20 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_chestAnimations.js]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 6 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_ItemEntity.js]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
 
 ## Top bridge nodes
-- [[disposeHeldItem()]] - degree 17, connects to 8 communities
-- [[ChestAnimations]] - degree 24, connects to 2 communities
-- [[chestStyle()]] - degree 5, connects to 2 communities
-- [[dot-open()_9]] - degree 9, connects to 1 community
+- [[ChestAnimations]] - degree 24, connects to 3 communities
+- [[dot-open()_9]] - degree 9, connects to 2 communities
+- [[animatedContainer()]] - degree 3, connects to 2 communities
 - [[dot-refreshItems()]] - degree 5, connects to 1 community
+- [[dot-dispose()_8]] - degree 3, connects to 1 community

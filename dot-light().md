@@ -12,7 +12,7 @@ tags:
 # .light()
 
 ## Connections
-- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-pose()_1]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 

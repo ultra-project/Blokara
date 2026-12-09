@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "withState"
+community: "survie.test.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/survietestjs
 ---
 
 # .monsterNear()
 
 ## Connections
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/survietestjs

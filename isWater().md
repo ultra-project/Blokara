@@ -1,22 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "withState"
-location: "L94"
+community: "BLOCK_DEFS"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK_DEFS
 ---
 
 # isWater()
 
 ## Connections
-- [[isMoist()]] - `calls` [EXTRACTED]
-- [[levelAt()]] - `calls` [EXTRACTED]
-- [[simulation-hooks.js]] - `imports` [EXTRACTED]
-- [[simulation.js]] - `contains` [EXTRACTED]
-- [[simulation.test.js]] - `indirect_call` [INFERRED]
-- [[waterBeside()]] - `calls` [EXTRACTED]
+- [[blocs.js]] - `contains` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
+- [[touchesWater()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

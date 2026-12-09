@@ -12,11 +12,11 @@ tags:
 # VoicePool
 
 ## Connections
-- [[dot-acquire()_1]] - `method` [EXTRACTED]
-- [[dot-active()_4]] - `method` [EXTRACTED]
-- [[dot-clear()_11]] - `method` [EXTRACTED]
-- [[dot-constructor()_112]] - `calls` [EXTRACTED]
-- [[dot-constructor()_115]] - `method` [EXTRACTED]
+- [[dot-acquire()]] - `method` [EXTRACTED]
+- [[dot-active()_5]] - `method` [EXTRACTED]
+- [[dot-clear()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_107]] - `calls` [EXTRACTED]
+- [[dot-constructor()_110]] - `method` [EXTRACTED]
 - [[dot-free()]] - `method` [EXTRACTED]
 - [[dot-sweep()_1]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]

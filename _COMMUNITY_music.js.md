@@ -40,7 +40,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_audio.test.js]]
 - 6 edges to [[_COMMUNITY_offline.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_synth.js]]
 
 ## Top bridge nodes

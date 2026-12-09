@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "blockIndex"
-location: "L60"
+community: "BLOCK"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/BLOCK
 ---
 
 # count()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[key()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/BLOCK

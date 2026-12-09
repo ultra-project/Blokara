@@ -12,12 +12,12 @@ tags:
 # buildModel()
 
 ## Connections
-- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-attach()_1]] - `calls` [EXTRACTED]
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[dot-constructor()_56]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-attach()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_103]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]

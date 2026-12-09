@@ -1,22 +1,22 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "blockIndex"
+community: ".step"
 location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/step
 ---
 
 # .updateEnvironment()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 - [[pointInBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/step

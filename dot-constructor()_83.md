@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "t"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/t

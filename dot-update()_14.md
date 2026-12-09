@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Keybinds"
-location: "L130"
+community: "blockAnimations.test.js"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

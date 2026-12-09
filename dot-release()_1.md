@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "Mob.js"
-location: "L48"
+community: "PoleSlideFX"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/PoleSlideFX
 ---
 
 # .release()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-constructor()_112]] - `calls` [EXTRACTED]
+- [[dot-groundBelow()]] - `calls` [EXTRACTED]
+- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

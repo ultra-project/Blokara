@@ -1,21 +1,22 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L79"
+community: "PlayerView"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/PlayerView
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
-- [[dot-release()_2]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/PlayerView

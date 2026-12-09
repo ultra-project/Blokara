@@ -12,7 +12,7 @@ tags:
 # encodeChunk()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 - [[rleEncode()]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]

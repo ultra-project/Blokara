@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "Goal"
-location: "L375"
+community: "PostFX"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/PostFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[SitGoal]] - `method` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/PostFX

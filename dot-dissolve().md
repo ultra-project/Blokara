@@ -1,0 +1,21 @@
+---
+source_file: "src/ui/AchievementsView.js"
+type: "code"
+community: "AchievementsView.js"
+location: "L210"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/AchievementsViewjs
+---
+
+# .dissolve()
+
+## Connections
+- [[dot-next()]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

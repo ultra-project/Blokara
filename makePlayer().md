@@ -1,18 +1,17 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "Player.js"
-location: "L38"
+community: "withState"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/withState
 ---
 
 # makePlayer()
 
 ## Connections
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/withState

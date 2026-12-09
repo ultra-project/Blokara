@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "audio.test.js"
-location: "L66"
+community: "isSolid"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/isSolid
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/isSolid

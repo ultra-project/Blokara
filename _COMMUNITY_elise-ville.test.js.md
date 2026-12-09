@@ -14,9 +14,9 @@ members: 11
 - [[ELISE_BIOME_NAMES_FR]] - code - src/world/EliseGenerator.js
 - [[GROUND]] - code - src/world/EliseGenerator.js
 - [[ROAD]] - code - src/world/EliseCity.js
-- [[cache_4]] - code - tests/elise-ville.test.js
+- [[cache_1]] - code - tests/elise-ville.test.js
 - [[elise-ville.test.js]] - code - tests/elise-ville.test.js
-- [[gen]] - code - tests/elise-ville.test.js
+- [[gen_1]] - code - tests/elise-ville.test.js
 - [[get()]] - code - tests/elise-ville.test.js
 - [[topY()]] - code - tests/elise-ville.test.js
 
@@ -29,19 +29,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
 - 5 edges to [[_COMMUNITY_EliseCity.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 3 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_dot-cityColumn]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[elise-ville.test.js]] - degree 24, connects to 9 communities
+- [[elise-ville.test.js]] - degree 24, connects to 8 communities
 - [[get()]] - degree 4, connects to 2 communities
 - [[CELL]] - degree 3, connects to 2 communities
 - [[DISTRICT_BIOME]] - degree 3, connects to 2 communities

@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "EnchantTables"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

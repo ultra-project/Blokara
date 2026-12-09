@@ -10,7 +10,7 @@ members: 33
 ## Members
 - [[BLUE_SKULL_SPEED]] - code - src/gameplay/merveilles.js
 - [[COPPER_BASE]] - code - src/gameplay/merveilles.js
-- [[DIRS6_1]] - code - src/gameplay/merveilles.js
+- [[DIRS6]] - code - src/gameplay/merveilles.js
 - [[OX_CHANCE]] - code - src/gameplay/merveilles.js
 - [[SKULL_DAMAGE]] - code - src/gameplay/merveilles.js
 - [[SKULL_SPEED]] - code - src/gameplay/merveilles.js
@@ -20,14 +20,14 @@ members: 33
 - [[SOUL_1]] - code - src/gameplay/merveilles.js
 - [[STATUE_CHANCE]] - code - src/gameplay/merveilles.js
 - [[SULFUR_CAP]] - code - src/gameplay/merveilles.js
-- [[consume()_1]] - code - src/gameplay/merveilles.js
-- [[creative()]] - code - src/gameplay/merveilles.js
+- [[consume()_3]] - code - src/gameplay/merveilles.js
+- [[creative()_1]] - code - src/gameplay/merveilles.js
 - [[dropAt()]] - code - src/gameplay/merveilles.js
 - [[findWitherFrame()]] - code - src/gameplay/merveilles.js
 - [[freezeGolem()]] - code - src/gameplay/merveilles.js
 - [[growCloud()]] - code - src/gameplay/merveilles.js
 - [[guardSpot()]] - code - src/entity/ai-merveilles.js
-- [[isWater()_1]] - code - src/gameplay/merveilles.js
+- [[isWater()_2]] - code - src/gameplay/merveilles.js
 - [[keyOf()]] - code - src/gameplay/merveilles.js
 - [[merveilles.js]] - code - src/gameplay/merveilles.js
 - [[pendingSkulls()]] - code - src/gameplay/merveilles.js
@@ -50,21 +50,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_findGround]]
+- 12 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 6 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 5 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_events.js]]
+- 5 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_faune.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_models.js]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[merveilles.js]] - degree 66, connects to 12 communities
+- [[merveilles.js]] - degree 66, connects to 13 communities
 - [[tickMerveilles()]] - degree 6, connects to 2 communities
 - [[guardSpot()]] - degree 4, connects to 2 communities
 - [[keyOf()]] - degree 5, connects to 1 community

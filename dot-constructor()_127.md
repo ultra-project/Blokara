@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "spritePixels"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/spritePixels

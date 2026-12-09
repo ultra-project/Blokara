@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_91]] - `method` [EXTRACTED]
+- [[dot-constructor()_71]] - `method` [EXTRACTED]
 - [[dot-fillChunk()]] - `method` [EXTRACTED]
 - [[dot-getBiome()]] - `method` [EXTRACTED]
 - [[dot-getBiome3D()]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
-- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[chunk()_1]] - `calls` [EXTRACTED]
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[generator()]] - `calls` [EXTRACTED]

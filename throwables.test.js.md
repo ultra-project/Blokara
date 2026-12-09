@@ -1,12 +1,12 @@
 ---
 source_file: "tests/throwables.test.js"
 type: "code"
-community: "events.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK_DEFS
 ---
 
 # throwables.test.js
@@ -36,11 +36,11 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()]] - `contains` [EXTRACTED]
 - [[seen()_1]] - `contains` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[throwables.js]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
-- [[world_2]] - `contains` [EXTRACTED]
+- [[world_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

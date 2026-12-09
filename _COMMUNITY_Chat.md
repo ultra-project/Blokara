@@ -9,9 +9,9 @@ members: 9
 
 ## Members
 - [[dot-close()_1]] - code - src/ui/Chat.js
-- [[dot-constructor()_19]] - code - src/ui/Chat.js
+- [[dot-constructor()_44]] - code - src/ui/Chat.js
 - [[dot-isOpen()_1]] - code - src/ui/Chat.js
-- [[dot-onClose()]] - code - src/ui/Chat.js
+- [[dot-onClose()_1]] - code - src/ui/Chat.js
 - [[dot-open()_2]] - code - src/ui/Chat.js
 - [[dot-print()]] - code - src/ui/Chat.js
 - [[dot-submit()]] - code - src/ui/Chat.js
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes

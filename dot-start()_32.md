@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "Blokara"
-location: "L977"
+community: "introWater.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/introWaterjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-constructor()_88]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[WaterSim]] - `calls` [EXTRACTED]
+- [[buildCells()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

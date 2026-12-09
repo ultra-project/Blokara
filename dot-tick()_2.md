@@ -1,23 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: ".applyPhysics"
-location: "L104"
+community: "Mob.js"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/applyPhysics
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [EXTRACTED]
-- [[dot-effectLevel()]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/applyPhysics
+#graphify/code #graphify/EXTRACTED #community/Mobjs

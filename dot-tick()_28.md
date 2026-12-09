@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "LucineGoal"
-location: "L933"
+community: "ItemEntity"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/ItemEntity
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
-- [[PaperGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

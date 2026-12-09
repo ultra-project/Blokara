@@ -47,9 +47,9 @@ tags:
 - [[portalFlameSound()]] - `imports` [EXTRACTED]
 - [[portalOpenSound()]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[smooth()_1]] - `contains` [EXTRACTED]
+- [[smooth()_2]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

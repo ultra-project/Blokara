@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "mobilier.js"
+community: "withState"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/withState
 ---
 
 # def()
@@ -15,4 +15,4 @@ tags:
 - [[boxes()_1]] - `calls` [EXTRACTED]
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ParticleSystem"
-location: "L2114"
+community: "Vehicle.js"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ParticleSystem
+  - graphify/INFERRED
+  - community/Vehiclejs
 ---
 
 # .update()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/INFERRED #community/Vehiclejs

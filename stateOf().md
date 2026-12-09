@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "survie.test.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/survietestjs
 ---
 
 # stateOf()
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-start()_25]] - `calls` [EXTRACTED]
 - [[addCompost()]] - `calls` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/survietestjs

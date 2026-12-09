@@ -8,13 +8,13 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_5]] - code - src/entity/ai.js
-- [[dot-canStart()_5]] - code - src/entity/ai.js
-- [[dot-constructor()_24]] - code - src/entity/ai.js
-- [[dot-near()]] - code - src/entity/ai.js
-- [[dot-start()_6]] - code - src/entity/ai.js
-- [[dot-stop()_5]] - code - src/entity/ai.js
-- [[dot-tick()_9]] - code - src/entity/ai.js
+- [[dot-canContinue()_21]] - code - src/entity/ai.js
+- [[dot-canStart()_27]] - code - src/entity/ai.js
+- [[dot-constructor()_50]] - code - src/entity/ai.js
+- [[dot-near()_2]] - code - src/entity/ai.js
+- [[dot-start()_23]] - code - src/entity/ai.js
+- [[dot-stop()_24]] - code - src/entity/ai.js
+- [[dot-tick()_37]] - code - src/entity/ai.js
 - [[LookAtPlayerGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)

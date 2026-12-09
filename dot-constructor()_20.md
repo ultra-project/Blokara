@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/BlockReader

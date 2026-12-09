@@ -12,7 +12,7 @@ tags:
 # maxDurability()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]

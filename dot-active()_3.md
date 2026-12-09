@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "three"
-location: "L46"
+community: "obtention.test.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/obtentiontestjs
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

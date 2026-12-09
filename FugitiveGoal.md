@@ -1,29 +1,29 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Blokara"
+community: "Goal"
 location: "L968"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/Goal
 ---
 
 # FugitiveGoal
 
 ## Connections
-- [[dot-canContinue()_27]] - `method` [EXTRACTED]
-- [[dot-canStart()_32]] - `method` [EXTRACTED]
-- [[dot-constructor()_97]] - `method` [EXTRACTED]
-- [[dot-near()_4]] - `method` [EXTRACTED]
-- [[dot-pick()_4]] - `method` [EXTRACTED]
-- [[dot-start()_32]] - `method` [EXTRACTED]
-- [[dot-stop()_29]] - `method` [EXTRACTED]
-- [[dot-tick()_49]] - `method` [EXTRACTED]
+- [[dot-canContinue()_8]] - `method` [EXTRACTED]
+- [[dot-canStart()_13]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `method` [EXTRACTED]
+- [[dot-near()_1]] - `method` [EXTRACTED]
+- [[dot-pick()_2]] - `method` [EXTRACTED]
+- [[dot-start()_10]] - `method` [EXTRACTED]
+- [[dot-stop()_10]] - `method` [EXTRACTED]
+- [[dot-tick()_21]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 - [[Élise  des raisons d'y aller]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/Goal

@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "beaconBeams.js"
+community: "EnchantTables"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/EnchantTables
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[vivid()]] - `calls` [EXTRACTED]
+- [[dot-enchant()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -12,6 +12,7 @@ tags:
 # ui/icons.js
 
 ## Connections
+- [[AchievementsView.js]] - `imports_from` [EXTRACTED]
 - [[Hud.js]] - `imports_from` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]

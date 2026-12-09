@@ -8,14 +8,14 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-canContinue()]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_14]] - code - src/entity/ai-merveilles.js
+- [[dot-canContinue()_14]] - code - src/entity/ai-merveilles.js
+- [[dot-canStart()_20]] - code - src/entity/ai-merveilles.js
+- [[dot-constructor()_37]] - code - src/entity/ai-merveilles.js
 - [[dot-shoot()]] - code - src/entity/ai-merveilles.js
 - [[dot-sideTarget()]] - code - src/entity/ai-merveilles.js
-- [[dot-start()_1]] - code - src/entity/ai-merveilles.js
-- [[dot-stop()]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_3]] - code - src/entity/ai-merveilles.js
+- [[dot-start()_16]] - code - src/entity/ai-merveilles.js
+- [[dot-stop()_17]] - code - src/entity/ai-merveilles.js
+- [[dot-tick()_27]] - code - src/entity/ai-merveilles.js
 - [[FletriGoal]] - code - src/entity/ai-merveilles.js
 - [[headPos()]] - code - src/entity/ai-merveilles.js
 

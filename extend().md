@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite.js"
+community: "def"
 location: "L682"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/def
 ---
 
 # extend()
 
 ## Connections
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_8]] - `calls` [EXTRACTED]
 - [[moveBlocks()]] - `calls` [EXTRACTED]
 - [[pistonTick()]] - `calls` [EXTRACTED]
 - [[pushEntities()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[wakeAround()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/def

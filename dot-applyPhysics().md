@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-addExhaustion()]] - `calls` [INFERRED]
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/applyPhysics

@@ -9,7 +9,7 @@ members: 32
 
 ## Members
 - [[dot-areaReady()]] - code - src/world/simulation.js
-- [[dot-constructor()_96]] - code - src/world/simulation.js
+- [[dot-constructor()_98]] - code - src/world/simulation.js
 - [[dot-destroyBlock()]] - code - src/world/simulation.js
 - [[dot-flowCosts()]] - code - src/world/simulation.js
 - [[dot-get()_4]] - code - src/world/simulation.js
@@ -26,7 +26,7 @@ members: 32
 - [[dot-refreshActive()]] - code - src/world/simulation.js
 - [[dot-refreshBehaviors()]] - code - src/world/simulation.js
 - [[dot-replace()]] - code - src/world/simulation.js
-- [[dot-restore()_4]] - code - src/world/simulation.js
+- [[dot-restore()_5]] - code - src/world/simulation.js
 - [[dot-rng()]] - code - src/world/simulation.js
 - [[dot-run()_1]] - code - src/world/simulation.js
 - [[dot-runRandom()]] - code - src/world/simulation.js
@@ -35,11 +35,11 @@ members: 32
 - [[dot-scheduleTick()_1]] - code - src/world/World.js
 - [[dot-serialize()_8]] - code - src/world/simulation.js
 - [[dot-slope()]] - code - src/world/simulation.js
-- [[dot-tick()_48]] - code - src/world/simulation.js
-- [[dot-update()_22]] - code - src/world/simulation.js
+- [[dot-tick()_52]] - code - src/world/simulation.js
+- [[dot-update()_21]] - code - src/world/simulation.js
 - [[Simulation]] - code - src/world/simulation.js
 - [[blocked()]] - code - src/world/simulation.js
-- [[posKey()_2]] - code - src/world/simulation.js
+- [[posKey()_1]] - code - src/world/simulation.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,9 +49,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_World]]
+- 5 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[Simulation]] - degree 31, connects to 2 communities

@@ -1,22 +1,17 @@
 ---
-source_file: "src/world/structures/nether/bastion.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "mulberry32"
-location: "L58"
+community: "withState"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/withState
 ---
 
 # column()
 
 ## Connections
-- [[bastion.js]] - `contains` [EXTRACTED]
-- [[cellHash()]] - `calls` [EXTRACTED]
-- [[clear()]] - `calls` [EXTRACTED]
-- [[pillarDown()]] - `calls` [EXTRACTED]
-- [[put()]] - `calls` [EXTRACTED]
-- [[wallBlock()]] - `calls` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/withState

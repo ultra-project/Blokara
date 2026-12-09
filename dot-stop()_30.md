@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "audio.test.js"
-location: "L366"
+community: "LucineGoal"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/LucineGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

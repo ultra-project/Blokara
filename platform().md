@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "three"
+community: "player.test.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/playertestjs
 ---
 
 # platform()
@@ -15,4 +15,4 @@ tags:
 - [[makePlayer()_1]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/playertestjs

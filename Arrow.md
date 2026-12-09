@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Arrow"
+community: "Fireball"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrow
+  - community/Fireball
 ---
 
 # Arrow
 
 ## Connections
-- [[dot-attach()]] - `method` [EXTRACTED]
-- [[dot-constructor()_15]] - `method` [EXTRACTED]
-- [[dot-detach()]] - `method` [EXTRACTED]
+- [[dot-attach()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_121]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `method` [EXTRACTED]
 - [[dot-dispenseArrow()]] - `calls` [EXTRACTED]
-- [[dot-render()_1]] - `method` [EXTRACTED]
+- [[dot-render()_9]] - `method` [EXTRACTED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[dot-shootPlayerArrow()]] - `calls` [EXTRACTED]
-- [[dot-tick()_4]] - `method` [EXTRACTED]
+- [[dot-tick()_53]] - `method` [EXTRACTED]
 - [[Arrow.js]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrow
+#graphify/code #graphify/EXTRACTED #community/Fireball

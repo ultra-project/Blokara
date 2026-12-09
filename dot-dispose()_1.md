@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Throwables"
-location: "L58"
+community: "ParticleSystem"
+location: "L2129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/ParticleSystem
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

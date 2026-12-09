@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # fire.js
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[AGES]] - code - src/gameplay/fire.js
@@ -15,12 +15,11 @@ members: 27
 - [[EXTRA]] - code - src/world/flammability.js
 - [[FIRE_MAX_AGE]] - code - src/gameplay/fire.js
 - [[FIRE_TICK]] - code - src/gameplay/fire.js
-- [[N6_2]] - code - src/gameplay/fire.js
+- [[N6_3]] - code - src/gameplay/fire.js
 - [[agesOf()]] - code - src/gameplay/fire.js
-- [[canSurvive()]] - code - src/gameplay/blocks-behaviors.js
 - [[catchAt()]] - code - src/gameplay/fire.js
-- [[consume()_2]] - code - src/gameplay/fire.js
-- [[def()_6]] - code - src/gameplay/fire.js
+- [[consume()_4]] - code - src/gameplay/fire.js
+- [[def()_7]] - code - src/gameplay/fire.js
 - [[fire.js]] - code - src/gameplay/fire.js
 - [[fireAge()]] - code - src/gameplay/fire.js
 - [[fireTick()]] - code - src/gameplay/fire.js
@@ -28,10 +27,10 @@ members: 27
 - [[flammabilityOf()]] - code - src/world/flammability.js
 - [[ignite()]] - code - src/gameplay/voltite.js
 - [[isFlammable()]] - code - src/world/flammability.js
-- [[isWater()_2]] - code - src/gameplay/fire.js
+- [[isWater()_3]] - code - src/gameplay/fire.js
 - [[lavaTick()]] - code - src/gameplay/fire.js
 - [[neighbourCatch()]] - code - src/world/flammability.js
-- [[posKey()_3]] - code - src/gameplay/fire.js
+- [[posKey()_2]] - code - src/gameplay/fire.js
 - [[putOut()]] - code - src/gameplay/fire.js
 - [[registerTickOnSet()]] - code - src/world/behaviors.js
 - [[setAge()]] - code - src/gameplay/fire.js
@@ -44,22 +43,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_withState]]
-- 9 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 5 edges to [[_COMMUNITY_voltite.js]]
-- 5 edges to [[_COMMUNITY_mobilier.js]]
+- 12 edges to [[_COMMUNITY_withState]]
+- 9 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 2 edges to [[_COMMUNITY_blocs.test.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_def]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 - 1 edge to [[_COMMUNITY_Vehicle.js]]
 
 ## Top bridge nodes
-- [[canSurvive()]] - degree 23, connects to 9 communities
-- [[fire.js]] - degree 41, connects to 8 communities
-- [[ignite()]] - degree 8, connects to 4 communities
-- [[flammability.js]] - degree 13, connects to 3 communities
+- [[fire.js]] - degree 41, connects to 9 communities
+- [[flammability.js]] - degree 13, connects to 6 communities
+- [[ignite()]] - degree 8, connects to 5 communities
+- [[fireTick()]] - degree 11, connects to 2 communities
 - [[neighbourCatch()]] - degree 7, connects to 2 communities

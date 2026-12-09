@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Player.js"
+community: "obtention.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/obtentiontestjs
 ---
 
 # biteDelay()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

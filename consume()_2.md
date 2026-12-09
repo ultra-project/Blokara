@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "fire.js"
-location: "L61"
+community: "getItem"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/getItem
 ---
 
 # consume()
 
 ## Connections
-- [[def()_6]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[setAge()]] - `calls` [EXTRACTED]
+- [[attelage.js]] - `contains` [EXTRACTED]
+- [[creative()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/getItem

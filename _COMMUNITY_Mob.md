@@ -1,20 +1,22 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Mob
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[dot-alive()_1]] - code - src/entity/Mob.js
 - [[dot-applyEffect()]] - code - src/entity/Mob.js
+- [[dot-applyShape()]] - code - src/entity/Mob.js
+- [[dot-canHop()]] - code - src/entity/Mob.js
+- [[dot-computePath()]] - code - src/entity/Mob.js
 - [[dot-dash()]] - code - src/entity/Mob.js
-- [[dot-driveByRider()]] - code - src/entity/Mob.js
 - [[dot-faceToward()]] - code - src/entity/Mob.js
 - [[dot-facing()]] - code - src/entity/Mob.js
-- [[dot-followPath()]] - code - src/entity/Mob.js
+- [[dot-growUp()]] - code - src/entity/Mob.js
 - [[dot-leap()]] - code - src/entity/Mob.js
 - [[dot-lookAtEntity()]] - code - src/entity/Mob.js
 - [[dot-lookAtPlayer()]] - code - src/entity/Mob.js
@@ -23,13 +25,8 @@ members: 23
 - [[dot-position()_3]] - code - src/entity/Mob.js
 - [[dot-safeStep()]] - code - src/entity/Mob.js
 - [[dot-scale()]] - code - src/entity/Mob.js
-- [[dot-sense()]] - code - src/entity/Mob.js
 - [[dot-serialize()_9]] - code - src/entity/Mob.js
-- [[dot-steer()]] - code - src/entity/Mob.js
-- [[dot-stopNav()]] - code - src/entity/Mob.js
-- [[dot-teleport()]] - code - src/entity/Mob.js
-- [[dot-think()]] - code - src/entity/Mob.js
-- [[dot-tick()_50]] - code - src/entity/ai.js
+- [[dot-simulateWalk()]] - code - src/entity/Mob.js
 - [[Mob]] - code - src/entity/Mob.js
 
 ## Live Query (requires Dataview plugin)
@@ -40,19 +37,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_dot-simulate]]
+- 8 edges to [[_COMMUNITY_dot-simulate]]
+- 6 edges to [[_COMMUNITY_dot-hurt]]
+- 5 edges to [[_COMMUNITY_dot-think]]
 - 4 edges to [[_COMMUNITY_dot-render]]
-- 4 edges to [[_COMMUNITY_three]]
-- 4 edges to [[_COMMUNITY_dot-hurt]]
-- 3 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
 - [[Mob]] - degree 46, connects to 9 communities
-- [[dot-sense()]] - degree 4, connects to 2 communities
-- [[dot-driveByRider()]] - degree 4, connects to 1 community
-- [[dot-tick()_50]] - degree 2, connects to 1 community
-- [[dot-faceToward()]] - degree 2, connects to 1 community
+- [[dot-applyShape()]] - degree 3, connects to 1 community
+- [[dot-canHop()]] - degree 3, connects to 1 community
+- [[dot-growUp()]] - degree 3, connects to 1 community
+- [[dot-simulateWalk()]] - degree 3, connects to 1 community

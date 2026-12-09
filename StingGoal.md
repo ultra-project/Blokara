@@ -12,7 +12,7 @@ tags:
 # StingGoal
 
 ## Connections
-- [[dot-tick()_36]] - `method` [EXTRACTED]
+- [[dot-tick()_8]] - `method` [EXTRACTED]
 - [[Faune marine]] - `references` [INFERRED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]

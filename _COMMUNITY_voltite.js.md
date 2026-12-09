@@ -1,17 +1,18 @@
 ---
 type: community
-members: 59
+members: 31
 ---
 
 # voltite.js
 
-**Members:** 59 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[AROUND]] - code - src/gameplay/voltite.js
-- [[B()_1]] - code - src/gameplay/voltite.js
+- [[B()_4]] - code - src/gameplay/voltite.js
 - [[BUTTONS]] - code - src/gameplay/voltite.js
 - [[BUTTON_TICKS]] - code - src/gameplay/voltite.js
+- [[DIRS6_1]] - code - src/world/mesher.js
 - [[FRAGILE_MODELS]] - code - src/gameplay/voltite.js
 - [[FUSE_TICKS]] - code - src/gameplay/voltite.js
 - [[IMMOVABLE]] - code - src/gameplay/voltite.js
@@ -21,52 +22,23 @@ members: 59
 - [[PUSH_LIMIT]] - code - src/gameplay/voltite.js
 - [[SIDES]] - code - src/gameplay/voltite.js
 - [[SOURCE_KEYS]] - code - src/gameplay/voltite.js
-- [[attachSide()]] - code - src/gameplay/voltite.js
-- [[boxesOf()]] - code - src/gameplay/voltite.js
-- [[breakWithDrops()]] - code - src/gameplay/voltite.js
-- [[bulbTick()]] - code - src/gameplay/voltite-machines.js
+- [[boxesOf()_1]] - code - src/gameplay/voltite.js
 - [[buttonTicks()]] - code - src/gameplay/voltite.js
 - [[clip()]] - code - src/gameplay/voltite.js
-- [[comparatorRear()]] - code - src/gameplay/voltite-machines.js
-- [[conductorPower()]] - code - src/gameplay/voltite.js
-- [[def()]] - code - src/gameplay/voltite.js
 - [[detonate()]] - code - src/gameplay/voltite.js
-- [[doorTick()]] - code - src/gameplay/voltite.js
-- [[emitPower()]] - code - src/gameplay/voltite.js
-- [[extend()]] - code - src/gameplay/voltite.js
-- [[forceSchedule()]] - code - src/gameplay/voltite.js
 - [[frameHandlers]] - code - src/gameplay/voltite.js
 - [[fuseDue]] - code - src/gameplay/voltite.js
-- [[inputPower()]] - code - src/gameplay/voltite.js
-- [[instrumentOf()]] - code - src/gameplay/voltite.js
-- [[isConductor()]] - code - src/gameplay/voltite.js
-- [[isWire()]] - code - src/world/mesher.js
 - [[lampOff]] - code - src/gameplay/voltite.js
-- [[movability()]] - code - src/gameplay/voltite.js
-- [[moveBlocks()]] - code - src/gameplay/voltite.js
-- [[neighbor()]] - code - src/gameplay/voltite.js
+- [[lookFacing()]] - code - src/gameplay/blocks-behaviors.js
+- [[lookFacing6()]] - code - src/gameplay/voltite.js
 - [[networkDone]] - code - src/gameplay/voltite.js
-- [[occludes()]] - code - src/world/mesher.js
-- [[pistonTick()]] - code - src/gameplay/voltite.js
+- [[one()_4]] - code - src/gameplay/voltite.js
 - [[plateSeen]] - code - src/gameplay/voltite.js
-- [[plateTick()]] - code - src/gameplay/voltite.js
-- [[playNote()]] - code - src/gameplay/voltite.js
-- [[posKey()]] - code - src/gameplay/voltite.js
-- [[powerFrom()]] - code - src/gameplay/voltite.js
-- [[pressPlate()]] - code - src/gameplay/voltite.js
-- [[pushEntities()]] - code - src/gameplay/voltite.js
-- [[reactDelay()]] - code - src/gameplay/voltite.js
-- [[resolvePush()]] - code - src/gameplay/voltite.js
-- [[retract()]] - code - src/gameplay/voltite.js
-- [[setPowerState()]] - code - src/gameplay/voltite.js
-- [[strongPower()]] - code - src/gameplay/voltite.js
-- [[updateNetwork()]] - code - src/gameplay/voltite.js
+- [[sideOf()_1]] - code - src/gameplay/voltite.js
+- [[toward()]] - code - src/gameplay/mobilier.js
+- [[toward()_1]] - code - src/gameplay/vegetation.js
 - [[voltite.js]] - code - src/gameplay/voltite.js
-- [[voltiteFrame()]] - code - src/gameplay/voltite.js
-- [[wakeAround()]] - code - src/gameplay/voltite.js
 - [[weightedPower()]] - code - src/gameplay/voltite.js
-- [[wireInput()]] - code - src/gameplay/voltite.js
-- [[wireLinks()]] - code - src/gameplay/voltite.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,26 +48,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_voltite-machines.js]]
-- 15 edges to [[_COMMUNITY_withState]]
-- 10 edges to [[_COMMUNITY_blockIndex]]
-- 8 edges to [[_COMMUNITY_mesher.js]]
-- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 5 edges to [[_COMMUNITY_fire.js]]
-- 5 edges to [[_COMMUNITY_mobilier.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_blocs.test.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
+- 21 edges to [[_COMMUNITY_def]]
+- 20 edges to [[_COMMUNITY_withState]]
+- 14 edges to [[_COMMUNITY_voltite-machines.js]]
+- 8 edges to [[_COMMUNITY_emitPower]]
+- 7 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
+- 4 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_inputPower]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_computeBoxes]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
 - [[voltite.js]] - degree 102, connects to 16 communities
-- [[emitPower()]] - degree 10, connects to 2 communities
-- [[pressPlate()]] - degree 9, connects to 2 communities
-- [[isWire()]] - degree 9, connects to 2 communities
-- [[voltiteFrame()]] - degree 8, connects to 2 communities
+- [[lookFacing()]] - degree 11, connects to 4 communities
+- [[boxesOf()_1]] - degree 4, connects to 2 communities
+- [[one()_4]] - degree 3, connects to 2 communities
+- [[weightedPower()]] - degree 3, connects to 2 communities

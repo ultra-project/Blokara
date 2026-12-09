@@ -1,20 +1,20 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "Vehicle.js"
-location: "L42"
+community: "enchantFX.test.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/enchantFXtestjs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_11]] - `calls` [EXTRACTED]
-- [[seeded()_2]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-areaReady()]] - `method` [EXTRACTED]
-- [[dot-constructor()_58]] - `calls` [EXTRACTED]
-- [[dot-constructor()_96]] - `method` [EXTRACTED]
+- [[dot-constructor()_90]] - `calls` [EXTRACTED]
+- [[dot-constructor()_98]] - `method` [EXTRACTED]
 - [[dot-destroyBlock()]] - `method` [EXTRACTED]
 - [[dot-flowCosts()]] - `method` [EXTRACTED]
 - [[dot-get()_4]] - `method` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[dot-refreshActive()]] - `method` [EXTRACTED]
 - [[dot-refreshBehaviors()]] - `method` [EXTRACTED]
 - [[dot-replace()]] - `method` [EXTRACTED]
-- [[dot-restore()_4]] - `method` [EXTRACTED]
+- [[dot-restore()_5]] - `method` [EXTRACTED]
 - [[dot-rng()]] - `method` [EXTRACTED]
 - [[dot-run()_1]] - `method` [EXTRACTED]
 - [[dot-runRandom()]] - `method` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[dot-scheduleTick()]] - `method` [EXTRACTED]
 - [[dot-serialize()_8]] - `method` [EXTRACTED]
 - [[dot-slope()]] - `method` [EXTRACTED]
-- [[dot-tick()_48]] - `method` [EXTRACTED]
-- [[dot-update()_22]] - `method` [EXTRACTED]
+- [[dot-tick()_52]] - `method` [EXTRACTED]
+- [[dot-update()_21]] - `method` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `contains` [EXTRACTED]
 

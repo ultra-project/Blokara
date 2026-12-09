@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Throwables"
-location: "L42"
+community: "Mob.js"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/Mobjs

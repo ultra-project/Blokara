@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Effects]] - `method` [EXTRACTED]
-- [[texture()]] - `calls` [EXTRACTED]
+- [[texture()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

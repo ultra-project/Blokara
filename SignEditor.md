@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-close()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_64]] - `method` [EXTRACTED]
-- [[dot-isOpen()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_84]] - `method` [EXTRACTED]
+- [[dot-isOpen()_5]] - `method` [EXTRACTED]
 - [[dot-onClose()_3]] - `method` [EXTRACTED]
 - [[dot-open()_5]] - `method` [EXTRACTED]
 - [[SignEditor.js]] - `contains` [EXTRACTED]

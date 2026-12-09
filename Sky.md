@@ -12,7 +12,7 @@ tags:
 # Sky
 
 ## Connections
-- [[dot-constructor()_123]] - `method` [EXTRACTED]
+- [[dot-constructor()_129]] - `method` [EXTRACTED]
 - [[dot-update()_36]] - `method` [EXTRACTED]
 - [[Sky.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

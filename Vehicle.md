@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-alive()]] - `method` [EXTRACTED]
-- [[dot-attach()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_34]] - `method` [EXTRACTED]
+- [[dot-attach()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_63]] - `method` [EXTRACTED]
 - [[dot-detach()_2]] - `method` [EXTRACTED]
 - [[dot-exitSpot()]] - `method` [EXTRACTED]
 - [[dot-hit()]] - `method` [EXTRACTED]
@@ -23,10 +23,10 @@ tags:
 - [[dot-position()_2]] - `method` [EXTRACTED]
 - [[dot-railAt()]] - `method` [EXTRACTED]
 - [[dot-render()_5]] - `method` [EXTRACTED]
-- [[dot-seat()]] - `method` [EXTRACTED]
+- [[dot-seat()_1]] - `method` [EXTRACTED]
 - [[dot-serialize()_7]] - `method` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[dot-tick()_13]] - `method` [EXTRACTED]
+- [[dot-tick()_41]] - `method` [EXTRACTED]
 - [[dot-tickBoat()]] - `method` [EXTRACTED]
 - [[dot-tickCart()]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]

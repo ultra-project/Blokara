@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "TreeFalls"
-location: "L729"
+community: "explosionFX.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/explosionFXjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

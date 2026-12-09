@@ -78,7 +78,7 @@ members: 108
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
-- [[rand()]] - code - src/audio/synth.js
+- [[rand()_1]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[roarSound()]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
@@ -135,4 +135,4 @@ SORT file.name ASC
 - [[noise()]] - degree 93, connects to 3 communities
 - [[envAD()]] - degree 86, connects to 3 communities
 - [[sweepOsc()]] - degree 81, connects to 3 communities
-- [[rand()]] - degree 73, connects to 3 communities
+- [[rand()_1]] - degree 73, connects to 3 communities

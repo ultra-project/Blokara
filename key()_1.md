@@ -1,18 +1,18 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L22"
+community: "blocks.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/blocksjs
 ---
 
 # key()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

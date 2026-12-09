@@ -1,17 +1,22 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "getItem"
-location: "L44"
+community: "citadelle.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/citadellejs
 ---
 
 # column()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[bastion.js]] - `contains` [EXTRACTED]
+- [[cellHash()]] - `calls` [EXTRACTED]
+- [[clear()]] - `calls` [EXTRACTED]
+- [[pillarDown()]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
+- [[wallBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/citadellejs

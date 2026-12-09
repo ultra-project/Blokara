@@ -8,12 +8,12 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-constructor()_121]] - code - src/items/icons.js
+- [[dot-constructor()_127]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
-- [[dot-has()]] - code - src/items/icons.js
+- [[dot-has()_1]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
 - [[dot-rect()]] - code - src/items/icons.js
-- [[dot-set()_6]] - code - src/items/icons.js
+- [[dot-set()_7]] - code - src/items/icons.js
 - [[Px]] - code - src/items/icons.js
 - [[blades()]] - code - src/items/icons.js
 - [[cropSprite()]] - code - src/items/icons.js
@@ -39,13 +39,12 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
 - 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[spritePixels()]] - degree 29, connects to 8 communities
+- [[spritePixels()]] - degree 29, connects to 7 communities
 - [[drawVegetation()]] - degree 14, connects to 2 communities
 - [[cropSprite()]] - degree 11, connects to 1 community
 - [[Px]] - degree 8, connects to 1 community

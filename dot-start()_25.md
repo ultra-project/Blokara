@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "Mob.js"
-location: "L152"
+community: "survie.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/survietestjs
 ---
 
 # .start()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

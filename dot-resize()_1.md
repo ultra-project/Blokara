@@ -1,17 +1,19 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "PlayerView"
-location: "L306"
+community: "minimap.test.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/minimaptestjs
 ---
 
 # .resize()
 
 ## Connections
-- [[PlayerView]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

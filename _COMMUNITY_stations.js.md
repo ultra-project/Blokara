@@ -1,15 +1,14 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # stations.js
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[ANVIL_WEAR]] - code - src/gameplay/stations.js
-- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
 - [[MATERIALS]] - code - src/gameplay/stations.js
 - [[STATIONS]] - code - src/gameplay/stations.js
 - [[anvilResult()]] - code - src/gameplay/stations.js
@@ -18,9 +17,11 @@ members: 18
 - [[durability()]] - code - src/gameplay/stations.js
 - [[grindstoneResult()]] - code - src/gameplay/stations.js
 - [[isStone()]] - code - src/gameplay/stations.js
+- [[matches()]] - code - src/gameplay/crafting.js
 - [[maxDurability()]] - code - src/items/items.js
 - [[mergeBooks()]] - code - src/gameplay/stations.js
 - [[repairMaterial()]] - code - src/gameplay/stations.js
+- [[shapedMatch()]] - code - src/gameplay/crafting.js
 - [[smithingResult()]] - code - src/gameplay/stations.js
 - [[stations.js]] - code - src/gameplay/stations.js
 - [[stonecutterOutputs()]] - code - src/gameplay/stations.js
@@ -35,19 +36,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blockIndex]]
-- 6 edges to [[_COMMUNITY_crafting.js]]
-- 6 edges to [[_COMMUNITY_enchanting.js]]
-- 5 edges to [[_COMMUNITY_Player.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
+- 10 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_crafting.js]]
 - 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 5 edges to [[_COMMUNITY_enchanting.js]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_dot-damage]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_itemName]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
-- [[stations.js]] - degree 33, connects to 7 communities
-- [[maxDurability()]] - degree 15, connects to 5 communities
-- [[anvilResult()]] - degree 9, connects to 3 communities
-- [[ENCHANTMENTS]] - degree 3, connects to 2 communities
-- [[ANVIL_WEAR]] - degree 3, connects to 2 communities
+- [[stations.js]] - degree 33, connects to 9 communities
+- [[maxDurability()]] - degree 15, connects to 6 communities
+- [[anvilResult()]] - degree 9, connects to 2 communities
+- [[matches()]] - degree 7, connects to 2 communities
+- [[shapedMatch()]] - degree 3, connects to 2 communities

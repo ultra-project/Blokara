@@ -1,39 +1,28 @@
 ---
 type: community
-members: 44
+members: 33
 ---
 
 # AvatarPreview.js
 
-**Members:** 44 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[dot-clear()_3]] - code - src/ui/ItemPreview.js
-- [[dot-constructor()_56]] - code - src/ui/AvatarPreview.js
-- [[dot-constructor()_57]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_94]] - code - src/ui/AvatarPreview.js
 - [[dot-ensureRenderer()]] - code - src/ui/AvatarPreview.js
-- [[dot-hide()]] - code - src/ui/ItemPreview.js
-- [[dot-init()]] - code - src/ui/ItemPreview.js
-- [[dot-loop()]] - code - src/ui/ItemPreview.js
-- [[dot-place()_2]] - code - src/ui/ItemPreview.js
 - [[dot-prepare()]] - code - src/ui/AvatarPreview.js
 - [[dot-prepare()_1]] - code - src/ui/ItemPreview.js
-- [[dot-setObject()]] - code - src/ui/ItemPreview.js
-- [[dot-show()]] - code - src/ui/ItemPreview.js
-- [[dot-update()_15]] - code - src/ui/AvatarPreview.js
-- [[ARMOR_SLOTS]] - code - src/player/armor.js
+- [[dot-rebuildHeld()]] - code - src/player/PlayerView.js
+- [[dot-update()_18]] - code - src/ui/AvatarPreview.js
 - [[AvatarPreview]] - code - src/ui/AvatarPreview.js
 - [[AvatarPreview.js]] - code - src/ui/AvatarPreview.js
-- [[ItemPreview]] - code - src/ui/ItemPreview.js
 - [[ItemPreview.js]] - code - src/ui/ItemPreview.js
-- [[PIECES]] - code - src/player/armorModel.js
 - [[addGlint()]] - code - src/render/enchantGlint.js
-- [[applyArmor()]] - code - src/player/armorModel.js
-- [[armorModel.js]] - code - src/player/armorModel.js
+- [[buildHeldItem()]] - code - src/player/heldItem.js
+- [[disposeHeldItem()]] - code - src/player/heldItem.js
 - [[enchantGlint.js]] - code - src/render/enchantGlint.js
 - [[glintMaterial()]] - code - src/render/enchantGlint.js
 - [[glintWarmObject()]] - code - src/render/enchantGlint.js
-- [[grainTexture()]] - code - src/player/armorModel.js
 - [[guardShaders()]] - code - src/render/shaderGuard.js
 - [[isEnchanted()]] - code - src/render/enchantGlint.js
 - [[keep]] - code - src/render/shaderGuard.js
@@ -45,9 +34,9 @@ members: 44
 - [[placeInHand()]] - code - src/player/PlayerView.js
 - [[previewWarmObjects()]] - code - src/ui/AvatarPreview.js
 - [[ready()]] - code - src/render/shaderGuard.js
+- [[removeGlint()]] - code - src/render/enchantGlint.js
 - [[sceneWarmObjects()]] - code - src/render/warmObjects.js
 - [[shaderGuard.js]] - code - src/render/shaderGuard.js
-- [[tintArmor()]] - code - src/player/armorModel.js
 - [[uniforms]] - code - src/render/enchantGlint.js
 - [[warmModelTypes()]] - code - src/entity/models.js
 - [[warmObjects.js]] - code - src/render/warmObjects.js
@@ -61,24 +50,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_three]]
-- 12 edges to [[_COMMUNITY_main.js]]
-- 8 edges to [[_COMMUNITY_PlayerView.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_ItemEntity.js]]
-- 5 edges to [[_COMMUNITY_PlayerView]]
+- 15 edges to [[_COMMUNITY_three]]
+- 11 edges to [[_COMMUNITY_main.js]]
+- 7 edges to [[_COMMUNITY_PlayerView.js]]
+- 6 edges to [[_COMMUNITY_ItemPreview]]
+- 6 edges to [[_COMMUNITY_heldItem.js]]
 - 5 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 4 edges to [[_COMMUNITY_enchantTable.js]]
+- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_PlayerView]]
+- 4 edges to [[_COMMUNITY_player.test.js]]
+- 4 edges to [[_COMMUNITY_ItemEntity]]
+- 4 edges to [[_COMMUNITY_portalOpening.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_models.js]]
-- 4 edges to [[_COMMUNITY_ChestAnimations]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 4 edges to [[_COMMUNITY_enchantFX.test.js]]
+- 3 edges to [[_COMMUNITY_ChestAnimations]]
+- 2 edges to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_weaponAnim.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
-- [[ItemPreview.js]] - degree 19, connects to 8 communities
-- [[AvatarPreview.js]] - degree 23, connects to 7 communities
+- [[buildHeldItem()]] - degree 20, connects to 11 communities
+- [[disposeHeldItem()]] - degree 17, connects to 9 communities
+- [[ItemPreview.js]] - degree 19, connects to 7 communities
+- [[AvatarPreview.js]] - degree 23, connects to 6 communities
 - [[enchantGlint.js]] - degree 13, connects to 5 communities
-- [[armorModel.js]] - degree 12, connects to 4 communities
-- [[applyArmor()]] - degree 9, connects to 4 communities

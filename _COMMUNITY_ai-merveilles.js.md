@@ -1,16 +1,30 @@
 ---
 type: community
-members: 17
+members: 36
 ---
 
 # ai-merveilles.js
 
-**Members:** 17 nodes
+**Members:** 36 nodes
 
 ## Members
+- [[dot-bes()]] - code - src/entity/ai-merveilles.js
+- [[dot-canContinue()_29]] - code - src/entity/ai-merveilles.js
+- [[dot-canStart()_35]] - code - src/entity/ai-merveilles.js
+- [[dot-constructor()_91]] - code - src/entity/ai-merveilles.js
+- [[dot-give()]] - code - src/entity/ai-merveilles.js
+- [[dot-go()_1]] - code - src/entity/ai-merveilles.js
+- [[dot-hands()]] - code - src/entity/ai-merveilles.js
+- [[dot-plan()]] - code - src/entity/ai-merveilles.js
+- [[dot-skipped()]] - code - src/entity/ai-merveilles.js
+- [[dot-speed()]] - code - src/entity/ai-merveilles.js
+- [[dot-stop()_32]] - code - src/entity/ai-merveilles.js
+- [[dot-take()]] - code - src/entity/ai-merveilles.js
+- [[dot-tick()_51]] - code - src/entity/ai-merveilles.js
 - [[BLUE_SKULL_CHANCE]] - code - src/entity/ai-merveilles.js
 - [[CLOUD_GROW_TICKS]] - code - src/entity/ai-merveilles.js
 - [[CLOUD_TEMPT_RANGE]] - code - src/entity/ai-merveilles.js
+- [[CopperGolemGoal]] - code - src/entity/ai-merveilles.js
 - [[FLETRI_BIRTH_POWER]] - code - src/entity/ai-merveilles.js
 - [[FLETRI_DASH_EVERY]] - code - src/entity/ai-merveilles.js
 - [[FLETRI_DASH_TICKS]] - code - src/entity/ai-merveilles.js
@@ -23,6 +37,11 @@ members: 17
 - [[SULFUR_KINDS]] - code - src/entity/ai-merveilles.js
 - [[ai-merveilles.js]] - code - src/entity/ai-merveilles.js
 - [[canAbsorb()]] - code - src/entity/ai-merveilles.js
+- [[chestsAround()]] - code - src/entity/ai-merveilles.js
+- [[insertInto()]] - code - src/entity/ai-merveilles.js
+- [[isCopperChest()]] - code - src/entity/ai-merveilles.js
+- [[isTargetChest()]] - code - src/entity/ai-merveilles.js
+- [[roomFor()]] - code - src/entity/ai-merveilles.js
 - [[setAbsorbed()]] - code - src/entity/ai-merveilles.js
 - [[sulfurKind()]] - code - src/entity/ai-merveilles.js
 
@@ -34,25 +53,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_CopperGolemGoal]]
+- 9 edges to [[_COMMUNITY_Mob.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_merveilles.js]]
-- 4 edges to [[_COMMUNITY_LucineGoal]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_Goal]]
 - 2 edges to [[_COMMUNITY_FletriGoal]]
+- 2 edges to [[_COMMUNITY_CloudGoal]]
 - 2 edges to [[_COMMUNITY_dot-simulate]]
+- 2 edges to [[_COMMUNITY_LucineGoal]]
+- 2 edges to [[_COMMUNITY_EntityManager]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_findGround]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
 - [[ai-merveilles.js]] - degree 48, connects to 14 communities
 - [[setAbsorbed()]] - degree 5, connects to 3 communities
+- [[CopperGolemGoal]] - degree 17, connects to 2 communities
+- [[insertInto()]] - degree 4, connects to 2 communities
 - [[canAbsorb()]] - degree 3, connects to 2 communities
-- [[CLOUD_GROW_TICKS]] - degree 3, connects to 2 communities
-- [[FLETRI_SPAWN]] - degree 3, connects to 2 communities

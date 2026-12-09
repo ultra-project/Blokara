@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "hash2D"
+community: "features/vegetation.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/features/vegetationjs
 ---
 
 # features/vegetation.js
@@ -54,4 +54,4 @@ tags:
 - [[veg()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/features/vegetationjs

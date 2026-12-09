@@ -36,6 +36,7 @@ tags:
 - [[SPECIES]] - `contains` [EXTRACTED]
 - [[SURFACE_TYPES]] - `contains` [EXTRACTED]
 - [[VARIANTS]] - `contains` [EXTRACTED]
+- [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[canMate()]] - `contains` [EXTRACTED]
 - [[climateOf()]] - `contains` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # planeDistance()
 
 ## Connections
-- [[dot-start()_7]] - `calls` [EXTRACTED]
+- [[dot-start()_26]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 

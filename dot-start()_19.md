@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "LucineGoal"
+community: "CloudGoal"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/CloudGoal
 ---
 
 # .start()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/CloudGoal

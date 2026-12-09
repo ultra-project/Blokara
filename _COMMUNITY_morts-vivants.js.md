@@ -35,12 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[morts-vivants.js]] - degree 27, connects to 4 communities
+- [[morts-vivants.js]] - degree 27, connects to 5 communities
 - [[tickMortsVivants()]] - degree 5, connects to 1 community
 - [[isInfested()]] - degree 3, connects to 1 community

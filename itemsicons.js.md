@@ -12,6 +12,7 @@ tags:
 # items/icons.js
 
 ## Connections
+- [[AchievementsView.js]] - `imports_from` [EXTRACTED]
 - [[BARK]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BLOCK_STYLE]] - `imports` [EXTRACTED]
@@ -103,7 +104,7 @@ tags:
 - [[prepareIcons()]] - `contains` [EXTRACTED]
 - [[railImage()]] - `contains` [EXTRACTED]
 - [[rgbArr()]] - `contains` [EXTRACTED]
-- [[rng()_1]] - `contains` [EXTRACTED]
+- [[rng()_3]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[sawRole()]] - `imports` [EXTRACTED]
 - [[sh()_1]] - `contains` [EXTRACTED]

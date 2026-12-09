@@ -8,20 +8,20 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-add()_2]] - code - src/render/explosionFX.js
-- [[dot-clear()_7]] - code - src/entity/effects.js
-- [[dot-clear()_8]] - code - src/render/explosionFX.js
-- [[dot-constructor()_98]] - code - src/entity/effects.js
-- [[dot-constructor()_99]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_100]] - code - src/render/explosionFX.js
+- [[dot-add()_4]] - code - src/render/explosionFX.js
+- [[dot-clear()_6]] - code - src/entity/effects.js
+- [[dot-clear()_7]] - code - src/render/explosionFX.js
+- [[dot-constructor()_99]] - code - src/entity/effects.js
+- [[dot-constructor()_100]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_101]] - code - src/render/explosionFX.js
 - [[dot-explode()]] - code - src/render/explosionFX.js
 - [[dot-explosion()_1]] - code - src/entity/effects.js
 - [[dot-fuseSparks()]] - code - src/entity/effects.js
 - [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
 - [[dot-move()]] - code - src/render/explosionFX.js
 - [[dot-spawn()_2]] - code - src/entity/effects.js
-- [[dot-update()_23]] - code - src/entity/effects.js
-- [[dot-update()_24]] - code - src/render/explosionFX.js
+- [[dot-update()_22]] - code - src/entity/effects.js
+- [[dot-update()_23]] - code - src/render/explosionFX.js
 - [[dot-wave()]] - code - src/render/explosionFX.js
 - [[Effects]] - code - src/entity/effects.js
 - [[ExplosionFX]] - code - src/render/explosionFX.js
@@ -34,9 +34,9 @@ members: 31
 - [[explosionFX.js]] - code - src/render/explosionFX.js
 - [[fireColor()]] - code - src/render/explosionFX.js
 - [[lerp()_1]] - code - src/render/explosionFX.js
-- [[rnd()_6]] - code - src/render/explosionFX.js
+- [[rnd()_4]] - code - src/render/explosionFX.js
 - [[shadedCube()]] - code - src/render/explosionFX.js
-- [[texture()]] - code - src/entity/effects.js
+- [[texture()_1]] - code - src/entity/effects.js
 - [[textures]] - code - src/entity/effects.js
 - [[voxelScale()]] - code - src/render/explosionFX.js
 
@@ -57,6 +57,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[explosionFX.js]] - degree 13, connects to 2 communities
 - [[effects.js]] - degree 8, connects to 2 communities
-- [[dot-constructor()_99]] - degree 3, connects to 2 communities
+- [[dot-constructor()_100]] - degree 3, connects to 2 communities
 - [[ExplosionFX]] - degree 12, connects to 1 community
 - [[Effects]] - degree 9, connects to 1 community
