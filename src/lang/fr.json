@@ -1735,5 +1735,6 @@
  "mob.golem_cuivre": "Automate de cuivre",
  "mob.gelisoufre": "Gélisoufre",
  "mob.fletrisseur": "Flétrisseur",
- "block.spectre_desseche": "Spectre desséché"
+ "block.spectre_desseche": "Spectre desséché",
+ "block.balise": "Balise"
 }

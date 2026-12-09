@@ -1735,5 +1735,6 @@
  "mob.golem_cuivre": "Copper automaton",
  "mob.gelisoufre": "Sulfur jelly",
  "mob.fletrisseur": "Blightlord",
- "block.spectre_desseche": "Dried specter"
+ "block.spectre_desseche": "Dried specter",
+ "block.balise": "Beacon"
 }

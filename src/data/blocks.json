@@ -23287,6 +23287,24 @@
    "model": "conduit"
   },
   {
+   "id": "blokara:balise",
+   "key": "balise",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#cdeff2",
+    "side": "#cdeff2",
+    "bottom": "#b4d6da"
+   },
+   "model": "beacon"
+  },
+  {
    "id": "blokara:magnetite",
    "key": "magnetite",
    "pattern": "stone_bricks",

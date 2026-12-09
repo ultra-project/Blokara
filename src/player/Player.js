@@ -16,7 +16,7 @@ import { bedRespawnSpot } from '../gameplay/sleep.js';
 import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
 import { updateDrawing } from '../gameplay/tir.js';
 import { fellTree } from '../gameplay/abattage.js';
-import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
+import { drinkPotion, DRINK_TIME, speedFactor, hasteFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 import { SPECIES } from '../entity/species.js';
 import { keybinds } from '../input/keybinds.js';
@@ -835,7 +835,8 @@ export class Player {
     const held = this.heldItem;
     const rightTool = !!held?.tool && held.tool.type === BLOCK_DEFS[this.target.id]?.tool;
     const time = breakTime(this.target.id, held) / miningMultiplier(this.selectedStack, rightTool)
-      * (this.vitals.hasEffect('fatigue') ? 3.3 : 1); // malédiction du grand veilleur
+      * (this.vitals.hasEffect('fatigue') ? 3.3 : 1) // malédiction du grand veilleur
+      / hasteFactor(this.vitals); // célérité de la balise
     if (!Number.isFinite(time)) return;
     const key = this.target.pos.toArray().join(',');
     if (this.mining.key !== key) this.mining = { key, progress: 0 };

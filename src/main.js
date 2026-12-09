@@ -48,6 +48,8 @@ import { showCurseFlash } from './ui/CurseFlash.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
+import { BeaconBeams, bindBeaconBeams } from './render/beaconBeams.js';
+import { tickBeacons } from './gameplay/balise.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
 import { guardShaders, warmUp } from './render/shaderGuard.js';
@@ -313,6 +315,9 @@ const enchantTables = new EnchantTables({
   activeTable: () => (screen?.kind === 'enchantement' ? screen.be : null),
 });
 bindEnchantTables(events, enchantTables);
+// Balises : faisceau carré jusqu'au ciel, allumage en cinématique, ondes des pouvoirs (render/beaconBeams.js).
+const beaconBeams = new BeaconBeams({ scene, particles: fx.particles, eye: () => player.eye ?? camera.position });
+bindBeaconBeams(events, beaconBeams);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
@@ -407,7 +412,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -817,6 +822,7 @@ function frame() {
   view.update(dt, elapsed);
   portalOpening.update(dt);
   blockEntities.tick(dt, world);
+  if (readyTime !== null) tickBeacons(player.blockEntities ?? blockEntities, player.world ?? world, player, dt);
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
   world.setEager(readyTime === null || !!arrival);
@@ -850,6 +856,7 @@ function frame() {
   blockAnims.update(dt);
   treeFalls.update(dt);
   enchantTables.update(dt);
+  beaconBeams.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
@@ -998,4 +1005,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, beaconBeams, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
