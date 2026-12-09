@@ -13685,7 +13685,8 @@
    },
    "model": "cross",
    "collision": false,
-   "waterlogged": true
+   "waterlogged": true,
+   "diesTo": "corail_tubulaire_mort"
   },
   {
    "id": "blokara:bloc_corail_cerveau",
@@ -13740,7 +13741,8 @@
    },
    "model": "cross",
    "collision": false,
-   "waterlogged": true
+   "waterlogged": true,
+   "diesTo": "corail_cerveau_mort"
   },
   {
    "id": "blokara:bloc_corail_bulles",
@@ -13795,7 +13797,8 @@
    },
    "model": "cross",
    "collision": false,
-   "waterlogged": true
+   "waterlogged": true,
+   "diesTo": "corail_bulles_mort"
   },
   {
    "id": "blokara:bloc_corail_feu",
@@ -13850,7 +13853,8 @@
    },
    "model": "cross",
    "collision": false,
-   "waterlogged": true
+   "waterlogged": true,
+   "diesTo": "corail_feu_mort"
   },
   {
    "id": "blokara:bloc_corail_corne",
@@ -13905,7 +13909,8 @@
    },
    "model": "cross",
    "collision": false,
-   "waterlogged": true
+   "waterlogged": true,
+   "diesTo": "corail_corne_mort"
   },
   {
    "id": "blokara:bloc_fer_brut",
@@ -25375,6 +25380,1323 @@
     "bottom": "#c8ae5a"
    },
    "model": "straw_bed"
+  },
+  {
+   "id": "blokara:gorgone_tubulaire",
+   "key": "gorgone_tubulaire",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3554cc",
+    "side": "#3554cc",
+    "bottom": "#3554cc"
+   },
+   "waterlogged": true,
+   "diesTo": "gorgone_tubulaire_morte",
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_tubulaire_morte",
+   "key": "gorgone_tubulaire_morte",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8c8882",
+    "side": "#8c8882",
+    "bottom": "#8c8882"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:corail_tubulaire_mort",
+   "key": "corail_tubulaire_mort",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8680",
+    "side": "#8a8680",
+    "bottom": "#8a8680"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_cerveau",
+   "key": "gorgone_cerveau",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d0559c",
+    "side": "#d0559c",
+    "bottom": "#d0559c"
+   },
+   "waterlogged": true,
+   "diesTo": "gorgone_cerveau_morte",
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_cerveau_morte",
+   "key": "gorgone_cerveau_morte",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8c8882",
+    "side": "#8c8882",
+    "bottom": "#8c8882"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:corail_cerveau_mort",
+   "key": "corail_cerveau_mort",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8680",
+    "side": "#8a8680",
+    "bottom": "#8a8680"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_bulles",
+   "key": "gorgone_bulles",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a62ca4",
+    "side": "#a62ca4",
+    "bottom": "#a62ca4"
+   },
+   "waterlogged": true,
+   "diesTo": "gorgone_bulles_morte",
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_bulles_morte",
+   "key": "gorgone_bulles_morte",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8c8882",
+    "side": "#8c8882",
+    "bottom": "#8c8882"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:corail_bulles_mort",
+   "key": "corail_bulles_mort",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8680",
+    "side": "#8a8680",
+    "bottom": "#8a8680"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_feu",
+   "key": "gorgone_feu",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c83a34",
+    "side": "#c83a34",
+    "bottom": "#c83a34"
+   },
+   "waterlogged": true,
+   "diesTo": "gorgone_feu_morte",
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_feu_morte",
+   "key": "gorgone_feu_morte",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8c8882",
+    "side": "#8c8882",
+    "bottom": "#8c8882"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:corail_feu_mort",
+   "key": "corail_feu_mort",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8680",
+    "side": "#8a8680",
+    "bottom": "#8a8680"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_corne",
+   "key": "gorgone_corne",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c63e",
+    "side": "#d8c63e",
+    "bottom": "#d8c63e"
+   },
+   "waterlogged": true,
+   "diesTo": "gorgone_corne_morte",
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:gorgone_corne_morte",
+   "key": "gorgone_corne_morte",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8c8882",
+    "side": "#8c8882",
+    "bottom": "#8c8882"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:corail_corne_mort",
+   "key": "corail_corne_mort",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8680",
+    "side": "#8a8680",
+    "bottom": "#8a8680"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:herbe_aquatique",
+   "key": "herbe_aquatique",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2f8a3e",
+    "side": "#2f8a3e",
+    "bottom": "#2f8a3e"
+   },
+   "waterlogged": true,
+   "replaceable": true,
+   "shearable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:cornichon_mer",
+   "key": "cornichon_mer",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a9a3a",
+    "side": "#6a8a2a",
+    "bottom": "#6a8a2a"
+   },
+   "model": "pickle",
+   "collision": false,
+   "lightPerCount": 3,
+   "states": {
+    "count": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "id": "blokara:petales_roses",
+   "key": "petales_roses",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f0a0c0",
+    "side": "#f0a0c0",
+    "bottom": "#f0a0c0"
+   },
+   "replaceable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:fleurs_sauvages",
+   "key": "fleurs_sauvages",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f0d040",
+    "side": "#f0d040",
+    "bottom": "#f0d040"
+   },
+   "replaceable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:fleur_cactus",
+   "key": "fleur_cactus",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f070a0",
+    "side": "#f070a0",
+    "bottom": "#f070a0"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:buisson",
+   "key": "buisson",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a8a2a",
+    "side": "#4a8a2a",
+    "bottom": "#4a8a2a"
+   },
+   "replaceable": true,
+   "shearable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:buisson_lucioles",
+   "key": "buisson_lucioles",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 2,
+   "gravity": false,
+   "colors": {
+    "top": "#3a6a2a",
+    "side": "#3a6a2a",
+    "bottom": "#3a6a2a"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:tas_feuilles",
+   "key": "tas_feuilles",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b07a30",
+    "side": "#b07a30",
+    "bottom": "#b07a30"
+   },
+   "replaceable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:herbe_courte_seche",
+   "key": "herbe_courte_seche",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8b070",
+    "side": "#c8b070",
+    "bottom": "#c8b070"
+   },
+   "replaceable": true,
+   "shearable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:hautes_herbes_seches",
+   "key": "hautes_herbes_seches",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c0a860",
+    "side": "#c0a860",
+    "bottom": "#c0a860"
+   },
+   "replaceable": true,
+   "shearable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:grande_fougere",
+   "key": "grande_fougere",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a8a3a",
+    "side": "#4a8a3a",
+    "bottom": "#4a8a3a"
+   },
+   "states": {
+    "half": [
+     "lower",
+     "upper"
+    ]
+   },
+   "replaceable": true,
+   "shearable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:rose_noire",
+   "key": "rose_noire",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a2a36",
+    "side": "#3a2a36",
+    "bottom": "#3a2a36"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:flammeche",
+   "key": "flammeche",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f08a2a",
+    "side": "#f08a2a",
+    "bottom": "#f08a2a"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:nepenthes",
+   "key": "nepenthes",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4aa0a0",
+    "side": "#4aa0a0",
+    "bottom": "#4aa0a0"
+   },
+   "states": {
+    "half": [
+     "lower",
+     "upper"
+    ]
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:oeil_de_nuit_ferme",
+   "key": "oeil_de_nuit_ferme",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8a90",
+    "side": "#8a8a90",
+    "bottom": "#8a8a90"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:oeil_de_nuit_ouvert",
+   "key": "oeil_de_nuit_ouvert",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 3,
+   "gravity": false,
+   "colors": {
+    "top": "#f0a040",
+    "side": "#f0a040",
+    "bottom": "#f0a040"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:lianes_pleureuses",
+   "key": "lianes_pleureuses",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8202a",
+    "side": "#a8202a",
+    "bottom": "#a8202a"
+   },
+   "climbable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:lianes_tortueuses",
+   "key": "lianes_tortueuses",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a9a8a",
+    "side": "#1a9a8a",
+    "bottom": "#1a9a8a"
+   },
+   "climbable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:pousses_biscornues",
+   "key": "pousses_biscornues",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#20a090",
+    "side": "#20a090",
+    "bottom": "#20a090"
+   },
+   "replaceable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:feuille_pluie_petite",
+   "key": "feuille_pluie_petite",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5aa03a",
+    "side": "#5aa03a",
+    "bottom": "#5aa03a"
+   },
+   "states": {
+    "half": [
+     "lower",
+     "upper"
+    ]
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:feuille_pluie_grande",
+   "key": "feuille_pluie_grande",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6ab03a",
+    "side": "#4a8a2a",
+    "bottom": "#4a8a2a"
+   },
+   "model": "big_leaf"
+  },
+  {
+   "id": "blokara:fleur_sporifere",
+   "key": "fleur_sporifere",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e070b0",
+    "side": "#e070b0",
+    "bottom": "#e070b0"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:racines_suspendues",
+   "key": "racines_suspendues",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a5a",
+    "side": "#a07a5a",
+    "bottom": "#a07a5a"
+   },
+   "replaceable": true,
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:lichen_lumineux",
+   "key": "lichen_lumineux",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 7,
+   "gravity": false,
+   "colors": {
+    "top": "#8ab080",
+    "side": "#8ab080",
+    "bottom": "#8ab080"
+   },
+   "model": "vine",
+   "collision": false,
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
+  },
+  {
+   "id": "blokara:veine_echolithe",
+   "key": "veine_echolithe",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#0e4050",
+    "side": "#0e4050",
+    "bottom": "#0e4050"
+   },
+   "model": "vine",
+   "collision": false,
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
+  },
+  {
+   "id": "blokara:azalee",
+   "key": "azalee",
+   "pattern": "leaves",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5f8a2c",
+    "side": "#6a5a3a",
+    "bottom": "#5a4a32"
+   },
+   "model": "azalea"
+  },
+  {
+   "id": "blokara:azalee_fleurie",
+   "key": "azalee_fleurie",
+   "pattern": "leaves",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a7a3a",
+    "side": "#6a5a3a",
+    "bottom": "#5a4a32"
+   },
+   "model": "azalea"
+  },
+  {
+   "id": "blokara:mousse_pale",
+   "key": "mousse_pale",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8b0a0",
+    "side": "#a0a898",
+    "bottom": "#909888"
+   }
+  },
+  {
+   "id": "blokara:tapis_mousse_pale",
+   "key": "tapis_mousse_pale",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8b0a0",
+    "side": "#a0a898",
+    "bottom": "#909888"
+   },
+   "model": "carpet"
+  },
+  {
+   "id": "blokara:mousse_pale_suspendue",
+   "key": "mousse_pale_suspendue",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a0a898",
+    "side": "#a0a898",
+    "bottom": "#a0a898"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:pointe_concretion",
+   "key": "pointe_concretion",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a08070",
+    "side": "#a08070",
+    "bottom": "#a08070"
+   },
+   "states": {
+    "sens": [
+     "haut",
+     "bas"
+    ]
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:druse_amethyste",
+   "key": "druse_amethyste",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a6ad0",
+    "side": "#8a5ac0",
+    "bottom": "#7a4aa8"
+   }
+  },
+  {
+   "id": "blokara:petit_cristal_amethyste",
+   "key": "petit_cristal_amethyste",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 1,
+   "gravity": false,
+   "colors": {
+    "top": "#b88ae8",
+    "side": "#b88ae8",
+    "bottom": "#b88ae8"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:cristal_moyen_amethyste",
+   "key": "cristal_moyen_amethyste",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 2,
+   "gravity": false,
+   "colors": {
+    "top": "#b88ae8",
+    "side": "#b88ae8",
+    "bottom": "#b88ae8"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:grand_cristal_amethyste",
+   "key": "grand_cristal_amethyste",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 4,
+   "gravity": false,
+   "colors": {
+    "top": "#b88ae8",
+    "side": "#b88ae8",
+    "bottom": "#b88ae8"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:bloc_echolithe",
+   "key": "bloc_echolithe",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#0c2c3a",
+    "side": "#0a2632",
+    "bottom": "#08202a"
+   }
+  },
+  {
+   "id": "blokara:catalyseur_echolithe",
+   "key": "catalyseur_echolithe",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 6,
+   "gravity": false,
+   "colors": {
+    "top": "#2a7a8a",
+    "side": "#14323e",
+    "bottom": "#0e2630"
+   }
+  },
+  {
+   "id": "blokara:hurleur_echolithe",
+   "key": "hurleur_echolithe",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8d0b8",
+    "side": "#14323e",
+    "bottom": "#14323e"
+   },
+   "model": "howler"
+  },
+  {
+   "id": "blokara:capteur_echolithe",
+   "key": "capteur_echolithe",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a6a7a",
+    "side": "#0c2c3a",
+    "bottom": "#0c2c3a"
+   },
+   "model": "sensor",
+   "states": {
+    "power": [
+     0
+    ]
+   }
+  },
+  {
+   "id": "blokara:perle_lumineuse_nacree",
+   "key": "perle_lumineuse_nacree",
+   "pattern": "glowstone",
+   "layer": "opaque",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#f0dcec",
+    "side": "#f0dcec",
+    "bottom": "#f0dcec"
+   }
+  },
+  {
+   "id": "blokara:perle_lumineuse_verdoyante",
+   "key": "perle_lumineuse_verdoyante",
+   "pattern": "glowstone",
+   "layer": "opaque",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#cdeca8",
+    "side": "#cdeca8",
+    "bottom": "#cdeca8"
+   }
+  },
+  {
+   "id": "blokara:perle_lumineuse_ocree",
+   "key": "perle_lumineuse_ocree",
+   "pattern": "glowstone",
+   "layer": "opaque",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#f0d890",
+    "side": "#f0d890",
+    "bottom": "#f0d890"
+   }
+  },
+  {
+   "id": "blokara:ruche",
+   "key": "ruche",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8a050",
+    "side": "#b08a40",
+    "bottom": "#a07a38"
+   },
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
+  },
+  {
+   "id": "blokara:nid_abeilles",
+   "key": "nid_abeilles",
+   "pattern": "hay",
+   "layer": "opaque",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0b040",
+    "side": "#d0a030",
+    "bottom": "#c09028"
+   },
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
+  },
+  {
+   "id": "blokara:citrouille_sculptee",
+   "key": "citrouille_sculptee",
+   "pattern": "pumpkin",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8841c",
+    "side": "#d8841c",
+    "bottom": "#c07418"
+   },
+   "model": "carved",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
+  },
+  {
+   "id": "blokara:citrouille_lanterne",
+   "key": "citrouille_lanterne",
+   "pattern": "pumpkin",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#d8841c",
+    "side": "#d8841c",
+    "bottom": "#c07418"
+   },
+   "model": "carved",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
+  },
+  {
+   "id": "blokara:bloc_algues_sechees",
+   "key": "bloc_algues_sechees",
+   "pattern": "hay",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a4a2a",
+    "side": "#34442a",
+    "bottom": "#2e3c24"
+   }
+  },
+  {
+   "id": "blokara:neige_poudreuse",
+   "key": "neige_poudreuse",
+   "pattern": "snow",
+   "layer": "opaque",
+   "hardness": 0.25,
+   "resistance": 0.25,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4f8fc",
+    "side": "#eef2f8",
+    "bottom": "#eef2f8"
+   },
+   "collision": false,
+   "climbable": true
+  },
+  {
+   "id": "blokara:sable_suspect",
+   "key": "sable_suspect",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.25,
+   "resistance": 0.25,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#d8c890",
+    "side": "#d0c088",
+    "bottom": "#d0c088"
+   }
+  },
+  {
+   "id": "blokara:gravier_suspect",
+   "key": "gravier_suspect",
+   "pattern": "gravel",
+   "layer": "opaque",
+   "hardness": 0.25,
+   "resistance": 0.25,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#8a8480",
+    "side": "#827c78",
+    "bottom": "#827c78"
+   }
   }
  ]
 }

@@ -70,7 +70,7 @@ function topSupport(num) {
   return d.model === 'layer' && d.state.layers === 8;
 }
 
-const SOIL = new Set(['bloc_herbe', 'terre', 'podzol', 'terre_labouree', 'mycelium', 'herbe_seche', 'boue', 'terre_sterile']);
+const SOIL = new Set(['bloc_herbe', 'terre', 'podzol', 'terre_labouree', 'mycelium', 'herbe_seche', 'boue', 'terre_sterile', 'bloc_mousse', 'mousse_pale']);
 const SAND = new Set(['sable', 'sable_rouge']);
 // Fournaise : champylium et terre des âmes portent les champignons et les racines.
 const NETHER_SOIL = new Set(['champylium_carmin', 'champylium_biscornu', 'terre_ames']);
@@ -210,6 +210,7 @@ export function railShape(world, x, y, z, fallback = 'ns') {
 // --- Supports -----------------------------------------------------------------------------------
 
 /** Le bloc `num` peut-il rester en (x, y, z) ? (plantes, torches, échelles, portes, neige…) */
+const HANGING = new Set(['lianes_pleureuses', 'racines_suspendues', 'fleur_sporifere', 'mousse_pale_suspendue']);
 export function canSurvive(world, num, x, y, z) {
   const d = def(num);
   if (!d) return true;
@@ -220,7 +221,17 @@ export function canSurvive(world, num, x, y, z) {
     case 'cross': {
       if (st.half === 'upper') return below === withState(num, { half: 'lower' });
       if (d.key === 'toile') return true;
-      if (d.key === 'cristal_amethyste') return sturdy(below);
+      if (d.key === 'cristal_amethyste' || d.key.includes('cristal_') || d.key.startsWith('corail_') || d.key.startsWith('gorgone_')) return sturdy(below);
+      // Végétation du lot 4a : plantes pendantes (sous un bloc plein ou une plante pareille), concrétions.
+      if (HANGING.has(d.key)) { const a = world.getBlock(x, y + 1, z); return sturdy(a) || def(a)?.key === d.key; }
+      if (d.key === 'pointe_concretion') {
+        const n = world.getBlock(x, y + (st.sens === 'bas' ? 1 : -1), z);
+        return sturdy(n) || def(n)?.key === d.key;
+      }
+      if (d.key === 'lianes_tortueuses') return bd?.key === d.key || NETHER_SOIL.has(bd?.key) || sturdy(below);
+      if (d.key === 'pousses_biscornues') return NETHER_SOIL.has(bd?.key) || SOIL.has(bd?.key);
+      if (d.key === 'fleur_cactus') return bd?.key === 'cactus';
+      if (d.key === 'herbe_courte_seche' || d.key === 'hautes_herbes_seches') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'terre_cuite';
       if (d.key === 'canne_a_sucre') return bd?.key === 'canne_a_sucre' || SOIL.has(bd?.key) || SAND.has(bd?.key);
       if (d.waterlogged) return sturdy(below) || bd?.key === d.key; // algues, varech (empilable)
       // Feu : sur un bloc plein ; feu des âmes : sur le sable ou la terre des âmes.

@@ -110,7 +110,7 @@ export function planQuarry(gen, rx, rz) {
         if (w.get(x, f, z) === 0) w.set(x, f, z, K.PIERRE_TAILLEE);
         // Déblais : tas de pierre taillée et de gravier au fond.
         const r = hash2D(x * 5 + f, z, seed + 9);
-        if (k === bottom && r < 0.025) w.set(x, f + 1, z, r < 0.012 ? K.GRAVIER : K.PIERRE_TAILLEE);
+        if (k === bottom && r < 0.025) w.set(x, f + 1, z, r < 0.002 ? K.GRAVIER_SUSPECT : r < 0.012 ? K.GRAVIER : K.PIERRE_TAILLEE);
       });
       // Échelles côté nord (−Z), au milieu : du sol jusqu'au palier du dessous.
       for (let k = 0; k < levels; k++) {

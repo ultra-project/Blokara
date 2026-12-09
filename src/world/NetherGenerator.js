@@ -283,6 +283,7 @@ export class NetherGenerator {
             if (h < 0.11) data[above] = K.RACINES_CARMIN;
             else if (h < 0.15) data[above] = K.CHAMPIGNON_CARMIN;
             else if (h < 0.155) data[above] = K.CHAMPIGNON_BISCORNU;
+            else if (h < 0.17) data[above] = K.LIANES_PLEUREUSES;
           }
           if (pn > 0.55 && h > 0.6) data[base + y] = K.BLOC_VERRUE_ARDENTE;
           break;
@@ -292,6 +293,8 @@ export class NetherGenerator {
             if (h < 0.1) data[above] = K.RACINES_BISCORNUES;
             else if (h < 0.13) data[above] = K.CHAMPIGNON_BISCORNU;
             else if (h < 0.134) data[above] = K.CHAMPIGNON_CARMIN;
+            else if (h < 0.2) data[above] = K.POUSSES_BISCORNUES;
+            else if (h < 0.215) for (let k = 0; k < 1 + Math.floor(h * 400) % 4 && data[above + k] === 0; k++) data[above + k] = K.LIANES_TORTUEUSES;
           }
           break;
         case DELTAS: {

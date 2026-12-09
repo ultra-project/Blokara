@@ -15,3 +15,4 @@ import './voltite.js';                     // voltite : fil, torche, levier, ré
 import './voltite-machines.js';            // comparateur, entonnoir, distributeur, lanceur, rails, cible, ampoules, crochet
 import './fonctionnels.js';                // pupitre, chaudron, tourne-disque, cloche, feu de camp, bougies, bibliothèque sculptée
 import './mobilier.js';                   // pancartes, étagères, cadres, pot de fleurs, tableaux, échafaudage, lit de paille
+import './vegetation.js';                 // concrétions, cornichons de mer, citrouilles sculptées, druses d'améthyste
