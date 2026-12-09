@@ -389,7 +389,7 @@ const prep = new Preparation();
 screen.prep = prep;
 prep.add('shaders', ALL_TYPES.length + 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
   // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
   // des shaders sont préparées.
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
@@ -835,12 +835,13 @@ function frame() {
   blockDecor.update(dt, player.position);
 
   if (readyTime === null) {
+    treeFalls.prime(camera); // arbre abattu et éclats dessinés une fois : pas de gel au premier abattage
     // Génération du monde et préparation (shaders, icônes, aperçus) avancent ensemble.
     const worldProgress = world.spawnProgress(player.position);
     const progress = worldProgress * 0.8 + prep.progress * 0.2;
     title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
-    if (worldProgress >= 1 && prep.finished && !player.frozen) {
+    if (worldProgress >= 1 && prep.finished && treeFalls.primed && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
