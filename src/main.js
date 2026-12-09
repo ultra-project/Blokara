@@ -33,6 +33,8 @@ import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
+import { BlockDecor } from './render/blockDecor.js';
+import { SignEditor } from './ui/SignEditor.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { t, blockName } from './i18n.js';
 
@@ -277,6 +279,15 @@ const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world }
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
+// Texte des pancartes, objets des cadres et des étagères, tableaux (render/blockDecor.js).
+const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
+const signEditor = new SignEditor();
+signEditor.onClose = () => { if (!player.dead) player.lock(); };
+events.on('sign:edit', ({ x, y, z }) => {
+  const w = player.world ?? world;
+  const be = player.blockEntities?.ensure(x, y, z, w.getBlock(x, y, z), { placed: true });
+  if (be) signEditor.open(be);
+});
 if (dimMeta.entities) entities.restore(dimMeta.entities);
 player.entities = entities;
 const minimap = new Minimap({
@@ -403,7 +414,7 @@ const title = new TitleScreen({
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  const busy = worldMap.isOpen || screen.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
+  const busy = worldMap.isOpen || screen.isOpen || signEditor.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
   if (locked) {
     if (title.isOpen && titleYaw !== null) { player.yaw = titleYaw; titleYaw = null; }
     title.hide(); pauseEl.classList.add('hidden'); sheet.close();
@@ -524,6 +535,7 @@ document.addEventListener('keydown', (e) => {
     if (!e.repeat) screen.close();
     return;
   }
+  if (signEditor.isOpen) { if (e.code === 'Escape') signEditor.close(); return; }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
   if (worldMap.isOpen) {
     if (e.code === 'Escape' || keybinds.matches('minimap', e.code)) { e.preventDefault(); worldMap.close(); }
@@ -713,6 +725,7 @@ function frame() {
   updateFog();
   fx.update(dt);
   blockAnims.update(dt);
+  blockDecor.update(dt, player.position);
 
   if (readyTime === null) {
     const progress = world.spawnProgress(player.position);
@@ -847,4 +860,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

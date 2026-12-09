@@ -1178,6 +1178,10 @@ function iconBoxes(def) {
     case 'repeater': case 'comparator': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'dispenser': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]);
     case 'rod': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'up' })]);
+    // Mobilier : la face avant (texte, image, objets) vers le spectateur.
+    case 'sign': case 'hanging_sign': case 'shelf': case 'painting': case 'frame': case 'vase':
+      return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]);
+    case 'banner': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]).map((b) => [b[0], b[1] * 0.53, b[2], b[3], b[4] * 0.53, b[5], b[6]]);
     case 'bell': case 'grindstone': case 'stonecutter': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'bed': {
       // Pied et tête à l'échelle d'un seul bloc.
