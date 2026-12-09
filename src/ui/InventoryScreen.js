@@ -1066,7 +1066,7 @@ export class InventoryScreen {
       const w = p.world, { x, y, z } = this.be;
       const cur = w.getBlock(x, y, z);
       if (next) w.setBlock(x, y, z, BLOCK_BY_KEY[next] + (cur - BLOCK_BY_KEY[this.kind]));
-      else { w.setBlock(x, y, z, 0); this.close(); events.emit('anvil:break', { x, y, z }); return; }
+      else { w.setBlock(x, y, z, 0); this.close(); events.emit('anvil:break', { x, y, z, num: cur }); return; }
       this.kind = next;
     }
   }

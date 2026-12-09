@@ -82,10 +82,73 @@ export const STATION_MODELS = {
       [5, 10.5, 5, 9, 11.5, 6, 'lshuttle'],
     ],
   },
+  // Enclume : socle de fonte à quatre pattes, taille forgée, corps massif ; table d'acier trempé (trou
+  // carré de la tranche, trou rond du poinçon), bigorne effilée côté −x, talon côté +x. L'axe long est
+  // en travers du regard. Usure : `offset` décale les rôles (ébréchée +5, endommagée +10 : fissures).
+  anvil: {
+    kind: 4,
+    roles: { kbase: 0, kfoot: 0, kwaist: 1, khole: 1, kbody: 2, kheel: 2, kface: 3, khorn: 4 },
+    top: { kheel: 3 },
+    skip: { kbody: 1, kface: 2, kwaist: 3 },
+    offset: { enclume: 0, enclume_ebrechee: 5, enclume_endommagee: 10 },
+    boxes: [
+      [2, 0, 3, 14, 2, 13, 'kfoot'],
+      [3.5, 2, 4.5, 12.5, 3.5, 11.5, 'kbase'],
+      [5, 3.5, 5.5, 11, 9, 10.5, 'kwaist'],
+      [3, 9, 4, 13, 14, 12, 'kbody'],
+      [3, 14, 4, 13, 15, 12, 'kface'],
+      [13, 11, 5, 15, 15, 7.5, 'kheel'], [13, 11, 8.5, 15, 15, 11, 'kheel'],
+      [13, 11, 7.5, 13.5, 15, 8.5, 'kheel'], [14.5, 11, 7.5, 15, 15, 8.5, 'kheel'], [13.5, 11, 7.5, 14.5, 13.5, 8.5, 'khole'],
+      [1, 11.5, 5.5, 3, 14.5, 10.5, 'khorn'], [0, 12.5, 6.5, 1, 14, 9.5, 'khorn'],
+    ],
+  },
+  // Meule : bâti de chêne sombre (patins, montants, traverse), auge d'eau sous la roue ; roue de grès
+  // bombée (disque en escalier de pixels) sur un axe de fer, manivelle côté +x.
+  grindstone: {
+    kind: 5,
+    roles: { gfoot: 0, gleg: 0, gbar: 1, gtray: 2, gwheel: 4, gaxle: 6, gcrank: 7, gknob: 8 },
+    top: { gtray: 3 }, ends: { gwheel: 5 }, disc: { gwheel: 'x' },
+    skip: { gleg: 3, gbar: 0, gaxle: 0 },
+    boxes: [
+      [1.5, 0, 4, 4.5, 1.5, 12, 'gfoot'], [11.5, 0, 4, 14.5, 1.5, 12, 'gfoot'],
+      [2, 1.5, 6.5, 4, 11, 9.5, 'gleg'], [12, 1.5, 6.5, 14, 11, 9.5, 'gleg'],
+      [4, 1.5, 7, 12, 2.5, 9, 'gbar'],
+      [4.5, 2.5, 2.5, 11.5, 4, 13.5, 'gtray'],
+      [5, 4, 6, 11, 16, 10, 'gwheel'], [5.25, 5, 4, 10.75, 15, 12, 'gwheel'], [5.5, 6, 3, 10.5, 14, 13, 'gwheel'], [5.75, 8, 2, 10.25, 12, 14, 'gwheel'],
+      [1.5, 9.25, 7.25, 14.5, 10.75, 8.75, 'gaxle'],
+      [14.5, 5.5, 7.4, 15.5, 10.5, 8.6, 'gcrank'], [14, 4, 7, 16, 5.5, 9, 'gknob'],
+    ],
+  },
+  // Tailleur de pierre : socle de pierre taillée cerclé de fer, table d'acier avec sa fente ; lame
+  // circulaire dentée (disque en escalier de pixels) à moitié sortie de la table, face au joueur.
+  stonecutter: {
+    kind: 6,
+    roles: { sbody: 0, stop: 1, sblade: 3 },
+    top: { stop: 2 }, front: { sbody: 6 }, ends: { sblade: 4 }, disc: { sblade: 'z' },
+    skip: { sbody: 1 },
+    boxes: [
+      [0.5, 0, 0.5, 15.5, 7, 15.5, 'sbody'],
+      [0, 7, 0, 16, 9, 16, 'stop'],
+      [6, 3, 7.75, 10, 15, 8.25, 'sblade'], [4, 4, 7.7, 12, 14, 8.3, 'sblade'], [3, 5, 7.65, 13, 13, 8.35, 'sblade'], [2, 7, 7.6, 14, 11, 8.4, 'sblade'],
+    ],
+  },
 };
 
 /** Sorte de poste (STATION_MODELS) d'un bloc, d'après son modèle. */
 export const stationModel = (def) => STATION_MODELS[def?.model] ?? null;
+
+/** Décalage de rôle d'un bloc (usure de l'enclume). */
+export const stationOffset = (model, def) => model.offset?.[def?.key] ?? 0;
+
+/**
+ * Les bouts (`ends`) d'une boîte sont-ils ses faces ±x (dans le monde) ? Pour un disque (`disc` : axe
+ * dans le repère du modèle), l'axe tourné avec le bloc ; sinon, l'axe le plus long de la boîte.
+ */
+export function stationEndsX(model, name, b, facing) {
+  const d = model.disc?.[name];
+  if (d) return (facing === 'n' || facing === 's') === (d === 'x');
+  return b[3] - b[0] > b[5] - b[2];
+}
 
 /** Rôle d'une boîte pour la face f (FACES de mesher.js : 0 dessus, 1 dessous, 2..5 côtés). */
 export function stationRole(model, name, f, front, endAxisX) {

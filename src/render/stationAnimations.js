@@ -8,11 +8,18 @@
 //    au-dessus du plateau en tournoyant, puis part droit devant dans un sillage de duvet.
 //  - Métier à tisser (clic droit) : la navette file d'un montant à l'autre (trois passes), le battant
 //    tasse chaque duite, des brins de laine volent, le tissu monte puis s'enroule sur l'ensouple.
+//  - Enclume (fermeture de l'écran) : la pièce se pose sur la table, un marteau de forgeron la frappe
+//    trois fois (étincelles, onde de choc carrée, l'enclume plie), puis elle s'élève dans un tourbillon
+//    de runes et file vers le joueur. Une enclume usée jusqu'à casser éclate en morceaux (shatter).
+//  - Meule : la manivelle lance la roue, l'objet est plaqué contre le grès dans une gerbe d'étincelles,
+//    ses enchantements s'arrachent en runes violettes et retombent en perles d'expérience.
+//  - Tailleur de pierre : la lame dentée prend de la vitesse, la pierre glisse sur la table et passe
+//    sous la lame (éclats, poussière, étincelles), puis la pièce taillée saute vers le joueur.
 //
 // Comme pour les coffres et l'établi, la case est masquée au maillage le temps de l'animation et un
 // maillage à part la remplace, découpé en pièces mobiles (par boîte du modèle).
 import * as THREE from 'three';
-import { BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK_DEFS, BLOCK_BY_KEY, withState } from '../world/blocks.js';
 import { buildChunkMesh, PAD, paddedIndex, modelBoxes } from '../world/mesher.js';
 import { CHUNK_HEIGHT } from '../world/constants.js';
 import { STATION_MODELS } from '../world/stationModels.js';
@@ -29,6 +36,9 @@ const PARTS = {
   cartography: { compass: ['ccompass'], map: ['cmap'] },
   fletching: {},
   loom: { shuttle: ['lshuttle'], beater: ['lbeater'], cloth: ['lcloth'], roll: ['lroll'] },
+  anvil: {},
+  grindstone: { wheel: ['gwheel', 'gcrank', 'gknob'] },
+  stonecutter: { blade: ['sblade'] },
 };
 
 /** Poste animé (modèle des stationModels) d'un bloc, ou null. */
@@ -64,10 +74,18 @@ function meshOne(num) {
 export function splitStation(solid, def, parts) {
   const boxes = modelBoxes(def);
   const names = Object.keys(parts);
-  const owner = (x, y, z) => {
-    const e = 1e-3;
+  const e = 1e-3;
+  const inside = (b, x, y, z) => x >= b[0] - e && x <= b[3] + e && y >= b[1] - e && y <= b[4] + e && z >= b[2] - e && z <= b[5] + e;
+  const owner = (x, y, z, q) => {
     for (const b of boxes) {
-      if (x < b[0] - e || x > b[3] + e || y < b[1] - e || y > b[4] + e || z < b[2] - e || z > b[5] + e) continue;
+      if (!inside(b, x, y, z)) continue;
+      // Les quatre sommets doivent être dans la boîte (la face d'une pièce, pas un grand plan qui la traverse).
+      let all = true;
+      for (let v = q; v < q + 4 && all; v++) all = inside(b, solid.pos[v * 3], solid.pos[v * 3 + 1], solid.pos[v * 3 + 2]);
+      if (!all) continue;
+      // Le quadrilatère doit être sur une face de la boîte (pas seulement dedans : plateau traversé par une lame).
+      const on = Math.abs(x - b[0]) < e || Math.abs(x - b[3]) < e || Math.abs(y - b[1]) < e || Math.abs(y - b[4]) < e || Math.abs(z - b[2]) < e || Math.abs(z - b[5]) < e;
+      if (!on) continue;
       const k = names.find((n) => parts[n].includes(b[6]));
       if (k) return k;
     }
@@ -80,7 +98,7 @@ export function splitStation(solid, def, parts) {
   for (let q = 0; q < n; q += 4) {
     let cx = 0, cy = 0, cz = 0;
     for (let v = q; v < q + 4; v++) { cx += solid.pos[v * 3]; cy += solid.pos[v * 3 + 1]; cz += solid.pos[v * 3 + 2]; }
-    const k = owner(cx / 4, cy / 4, cz / 4);
+    const k = owner(cx / 4, cy / 4, cz / 4, q);
     for (let v = q; v < q + 4; v++) {
       const p = out[k];
       part[v] = k;
@@ -144,6 +162,45 @@ export function stationFrame(def) {
     // Le battant tasse vers la nappe (de la façade vers l'arrière).
     f.beat = [-f.front[0], 0, -f.front[2]];
     f.shuttle = shc;
+  } else if (model === 'anvil') {
+    const face = boxesOf(def, 'kface')[0];
+    f.face = [(face[0] + face[3]) / 2, face[4], (face[2] + face[5]) / 2];
+    f.along = face[3] - face[0] > face[5] - face[2] ? [1, 0, 0] : [0, 0, 1];
+    // Marteau : celui de la table de forge de même orientation, tête posée au centre de la table.
+    f.hammerNum = withState(BLOCK_BY_KEY.table_forge, { facing: def.state.facing ?? 'n' });
+    const ff = stationFrame(BLOCK_DEFS[f.hammerNum]);
+    const pv = ff.pivots.hammer;
+    f.hammerFrom = pv;
+    f.hammerScale = 1.6;
+    const S = f.hammerScale;
+    f.pivots.hammer = [f.face[0] - (ff.head[0] - pv[0]) * S, f.face[1] + 0.035 - (ff.head[1] - pv[1]) * S, f.face[2] - (ff.head[2] - pv[2]) * S];
+    f.axes.hammer = ff.axes.hammer;
+  } else if (model === 'grindstone' || model === 'stonecutter') {
+    const name = model === 'grindstone' ? 'gwheel' : 'sblade';
+    const part = model === 'grindstone' ? 'wheel' : 'blade';
+    const c = center(boxesOf(def, name)[0]);
+    const ns = def.state.facing === 'n' || def.state.facing === 's' || !def.state.facing;
+    const xAxis = ns ? [1, 0, 0] : [0, 0, 1];      // axe x du modèle, une fois tourné
+    f.pivots[part] = c;
+    f.center = c;
+    f.along = xAxis;
+    // Meule : axe de la roue = x du modèle ; lame : axe = façade. Sens : le bord avant descend (meule),
+    // le haut de la lame vient vers la pierre qui arrive (tailleur).
+    const a = model === 'grindstone' ? xAxis : [Math.abs(f.front[0]), 0, Math.abs(f.front[2])];
+    const cross = (u, v) => [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+    let sign = 1;
+    if (model === 'grindstone') sign = cross(a, f.front)[1] > 0 ? -1 : 1;
+    else { const top = cross(a, [0, 1, 0]); sign = top[0] * xAxis[0] + top[2] * xAxis[2] > 0 ? -1 : 1; }
+    f.axes[part] = a.map((v) => v * sign);
+    if (model === 'grindstone') {
+      f.radius = 6 / 16;
+      f.contact = [c[0] + f.front[0] * f.radius, c[1], c[2] + f.front[2] * f.radius];
+      const tray = boxesOf(def, 'gtray')[0];
+      f.tray = [(tray[0] + tray[3]) / 2, tray[4], (tray[2] + tray[5]) / 2];
+    } else {
+      const top = boxesOf(def, 'stop')[0];
+      f.table = top[4];
+    }
   }
   return f;
 }
@@ -191,7 +248,19 @@ FORGE.dunk = FORGE.lastHit + 0.3;
 FORGE.steam = FORGE.dunk + FORGE.quench;
 FORGE.end = FORGE.steam + 1.5;
 
-const DURATION = { smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3 };
+/** Enclume : coups de marteau (début de chaque frappe), envol de la pièce. */
+export const ANVIL = { hits: [0.35, 0.78, 1.2], forces: [0.75, 0.95, 1.3], strike: 0.28 };
+ANVIL.rise = ANVIL.hits[2] + ANVIL.strike + 0.35;
+ANVIL.fly = ANVIL.rise + 0.75;
+ANVIL.end = ANVIL.fly + 0.45;
+/** Meule : régime de la roue (montée, palier, arrêt), runes, envol. */
+export const GRIND = { spinUp: 0.4, runes: [0.55, 1.6], xp: 1.7, release: 1.95, end: 2.6 };
+/** Tailleur : course de la pierre sous la lame, envol. */
+export const SAW = { feed: [0.35, 1.55], pop: 1.6, fly: 1.95, end: 2.4 };
+
+const DURATION = { smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3, anvil: ANVIL.end, grindstone: GRIND.end, stonecutter: SAW.end, shatter: 1.7 };
+/** Postes qui jouent leur animation à la fermeture de l'écran (sortie prise pendant qu'il était ouvert). */
+const ON_CLOSE = /^(table_forge|enclume|enclume_ebrechee|enclume_endommagee|meule|tailleur_pierre)$/;
 
 // --- Animation -----------------------------------------------------------------------------------
 
@@ -218,9 +287,9 @@ export class StationAnimations {
 
   get count() { return this.runs.length; }
 
-  /** Pièce forgée à la table (x, y, z) : l'animation se jouera à la fermeture de l'écran. */
+  /** Pièce faite au poste (x, y, z) : l'animation se jouera à la fermeture de l'écran. */
   forge({ kind, id, x, y, z }) {
-    if (kind !== 'table_forge' || x === undefined) return;
+    if (!ON_CLOSE.test(kind ?? '') || x === undefined) return;
     const k = `${x},${y},${z}`;
     const list = this.forged.get(k) ?? [];
     if (id && !list.includes(id)) list.push(id);
@@ -251,13 +320,13 @@ export class StationAnimations {
     if (!this.enabled || !model || !this.near(x, y, z)) return null;
     const old = this.runs.find((r) => r.x === x && r.y === y && r.z === z && r.state !== 'done');
     if (old) {
-      if (old.state === 'run' && old.t < DURATION[model] * 0.6 && model !== 'smithing') return old; // déjà en cours
+      if (old.state === 'run' && old.t < DURATION[model] * 0.6 && !made.length) return old; // déjà en cours
       this.finish(old, true);
     }
     const def = BLOCK_DEFS[num];
     const r = {
       x, y, z, num, model, state: 'run', t: 0, made: made.slice(0, 3), frame: stationFrame(def),
-      pose: {}, squash: 0, squashVel: 0, fired: new Set(), seed: Math.random() * 1000,
+      pose: {}, squash: 0, squashVel: 0, fired: new Set(), seed: Math.random() * 1000, spin: 0,
     };
     this.build(r);
     this.world.setHidden?.(x, y, z, true);
@@ -297,12 +366,32 @@ export class StationAnimations {
       holder.add(pivot);
       parts[name] = { pivot, base: pv };
     }
-    const haloMat = haloMaterial(r.model === 'smithing' ? [1, 0.55, 0.2] : r.model === 'cartography' ? [1, 0.82, 0.4] : [1, 0.95, 0.8]);
+    const HALO = { smithing: [1, 0.55, 0.2], cartography: [1, 0.82, 0.4], anvil: [1, 0.7, 0.3], grindstone: [0.75, 0.45, 1], stonecutter: [1, 0.95, 0.85] };
+    const haloMat = haloMaterial(HALO[r.model] ?? [1, 0.95, 0.8]);
     const glow = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.8), haloMat);
     glow.rotation.x = -Math.PI / 2;
     glow.renderOrder = 11;
     glow.visible = false;
     holder.add(glow);
+    // Enclume : marteau de forgeron (celui de la table de forge) qui flotte au-dessus de la table.
+    let hammer = null;
+    if (r.model === 'anvil') {
+      const fdef = BLOCK_DEFS[r.frame.hammerNum];
+      const buf = splitStation(meshOne(r.frame.hammerNum), fdef, PARTS.smithing).hammer;
+      if (buf?.idx.length) {
+        const geo = geometryFrom(buf);
+        geos.push(geo);
+        const mesh = new THREE.Mesh(geo, material);
+        mesh.castShadow = true;
+        const pv = r.frame.hammerFrom;
+        mesh.position.set(-pv[0], -pv[1], -pv[2]);
+        const pivot = new THREE.Group();
+        pivot.add(mesh);
+        pivot.visible = false;
+        holder.add(pivot);
+        hammer = pivot;
+      }
+    }
     // Lingot chauffé (forge).
     let hot = null;
     if (r.model === 'smithing') {
@@ -323,7 +412,7 @@ export class StationAnimations {
     });
     root.position.set(r.x, r.y, r.z);
     this.scene.add(root);
-    r.mesh = { root, inner, holder, parts, geos, glow, haloMat, hot, items };
+    r.mesh = { root, inner, holder, parts, geos, glow, haloMat, hot, items, hammer };
   }
 
   once(r, key, t) {
@@ -485,17 +574,222 @@ export class StationAnimations {
     r.pose.roll = { angle: roll * Math.PI / 2 };
   }
 
+  /** Onde de choc carrée : des pixels partent du bord d'un carré et s'écartent en restant carrés. */
+  squareRing(x, y, z, n, speed, color, size = 0.04, life = 0.35) {
+    const P = this.particles;
+    if (!P) return;
+    for (let i = 0; i < n; i++) {
+      const u = (i / n) * 4, side = Math.floor(u), f = (u - side) * 2 - 1;
+      const d = side === 0 ? [f, 1] : side === 1 ? [1, -f] : side === 2 ? [-f, -1] : [-1, f];
+      P.pool.spawn(x + d[0] * 0.06, y, z + d[1] * 0.06, d[0] * speed, 0.15, d[1] * speed, life, size, color[0], color[1], color[2], 1, SHAPE.SQUARE, 0, 3, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Spirale de runes autour d'un point (enclume, meule). */
+  runes(x, y, z, n, color, up = 1.2) {
+    const P = this.particles;
+    if (!P) return;
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * Math.PI * 2, rr = 0.12 + Math.random() * 0.15;
+      P.pool.spawn(x + Math.cos(a) * rr, y + Math.random() * 0.1, z + Math.sin(a) * rr, -Math.sin(a) * 1.4, up * (0.6 + Math.random() * 0.6), Math.cos(a) * 1.4,
+        0.7 + Math.random() * 0.4, 0.06 + Math.random() * 0.03, color[0], color[1], color[2], 1, SHAPE.RUNE, -0.3, 2.2, FLAG.FADE);
+    }
+  }
+
+  stepAnvil(r) {
+    const F = r.frame, t = r.t;
+    const face = [r.x + F.face[0], r.y + F.face[1] + 0.02, r.z + F.face[2]];
+    // Marteau : trois frappes de plus en plus fortes (même geste que l'établi et la forge).
+    let angle = 0.5;
+    ANVIL.hits.forEach((h, n) => { if (t >= h - 0.05 && t < h + ANVIL.strike + 0.12) angle = hammerAngle(t - h, ANVIL.forces[n]); });
+    if (t < ANVIL.hits[0] - 0.05) angle = 0.5;
+    if (t >= ANVIL.hits[2] + ANVIL.strike + 0.12) angle = 0.08;   // posé sur la pièce, puis remonte tout droit
+    r.pose.hammer = { angle };
+    ANVIL.hits.forEach((h, n) => {
+      if (!this.once(r, `hit${n}`, h + ANVIL.strike)) return;
+      const force = ANVIL.forces[n];
+      r.squashVel -= 2.4 * force;
+      r.flash = 1;
+      this.events?.emit('anvil:clang', { x: face[0], y: face[1], z: face[2], force });
+      this.spark(face[0], face[1] + 0.03, face[2], Math.round(16 + 26 * force * force), 2.8 * force, [1, 0.6, 0.15]);
+      this.spark(face[0], face[1] + 0.02, face[2], 8, 1.3, [1, 0.9, 0.5], 0.075, -2, 0.3);
+      this.squareRing(face[0], face[1] + 0.01, face[2], 28, 1.6 + force, [1, 0.85, 0.55], 0.035, 0.3);
+      if (n === ANVIL.hits.length - 1) this.squareRing(face[0], r.y + 0.02, face[2], 36, 2.2, [0.75, 0.72, 0.68], 0.06, 0.45); // poussière au sol
+    });
+    r.flash = Math.max(0, (r.flash ?? 0) - 0.08);
+    // La pièce s'élève dans un tourbillon de runes dorées, puis file vers le joueur.
+    if (t > ANVIL.rise && t < ANVIL.fly && Math.random() < 0.7) this.runes(face[0], face[1] + 0.1 + (t - ANVIL.rise) * 0.5, face[2], 1, Math.random() < 0.5 ? [1, 0.8, 0.3] : [0.75, 0.5, 1], 0.8);
+    if (this.once(r, 'rise', ANVIL.rise)) this.spark(face[0], face[1] + 0.2, face[2], 20, 1, [1, 0.85, 0.45], 0.045, -1, 0.7);
+    if (this.once(r, 'pop', ANVIL.fly)) this.events?.emit('workbench:craft', { x: face[0], y: face[1] + 0.5, z: face[2] });
+  }
+
+  stepGrindstone(r) {
+    const F = r.frame, t = r.t, P = this.particles, dt = r.dt ?? 0;
+    // Régime : la manivelle lance la roue, palier, puis elle ralentit et s'arrête.
+    const top = 17;
+    const w = t < GRIND.spinUp ? top * ease(t / GRIND.spinUp) : t < GRIND.release ? top : top * Math.max(0, 1 - (t - GRIND.release) / 0.45);
+    r.spin += w * dt;
+    r.pose.wheel = { angle: r.spin };
+    if (this.once(r, 'spin', 0.01)) this.events?.emit('grind:spin', { x: r.x + 0.5, y: r.y + 0.6, z: r.z + 0.5, dur: GRIND.release + 0.3 });
+    const c = [r.x + F.contact[0] + F.front[0] * 0.02, r.y + F.contact[1], r.z + F.contact[2] + F.front[2] * 0.02];
+    // Étincelles arrachées au point de contact : elles partent vers le bas et vers l'avant.
+    const pressed = t > 0.2 && t < GRIND.release;
+    if (P && pressed && w > 6) {
+      for (let n = 0; n < 6; n++) {
+        const sp = 1.6 + Math.random() * 2.2;
+        const white = Math.random() < 0.25;
+        P.pool.spawn(c[0], c[1] - 0.03, c[2], F.front[0] * sp * 0.9 + (Math.random() - 0.5) * 0.8, -sp * 0.6 + Math.random() * 0.8, F.front[2] * sp * 0.9 + (Math.random() - 0.5) * 0.8,
+          0.3 + Math.random() * 0.4, 0.04 + Math.random() * 0.035, 1, white ? 0.95 : 0.55 + Math.random() * 0.25, white ? 0.8 : 0.12, 1, SHAPE.GLOW, -9, 0.4, FLAG.FADE | FLAG.SHRINK | FLAG.COLLIDE);
+      }
+      // Gouttes d'eau de l'auge projetées par la roue.
+      if (Math.random() < 0.25) {
+        P.pool.spawn(r.x + F.tray[0], r.y + F.tray[1] + 0.02, r.z + F.tray[2], F.front[0] * 1.2 + (Math.random() - 0.5) * 0.6, 1 + Math.random(), F.front[2] * 1.2 + (Math.random() - 0.5) * 0.6,
+          0.5, 0.03, 0.45, 0.62, 0.78, 1, SHAPE.SQUARE, 9, 0.2, FLAG.FADE | FLAG.COLLIDE);
+      }
+    }
+    // Les enchantements s'arrachent de l'objet en runes violettes...
+    if (t > GRIND.runes[0] && t < GRIND.runes[1] && Math.random() < 0.55) this.runes(c[0] + F.front[0] * 0.12, c[1] + 0.05, c[2] + F.front[2] * 0.12, 1, Math.random() < 0.7 ? [0.72, 0.42, 1] : [0.95, 0.75, 1], 1.4);
+    if (this.once(r, 'runes', GRIND.runes[0])) this.events?.emit('grind:runes', { x: c[0], y: c[1], z: c[2] });
+    // ...et retombent en perles d'expérience vertes.
+    if (this.once(r, 'xp', GRIND.xp) && P) {
+      for (let n = 0; n < 18; n++) {
+        const a = Math.random() * Math.PI * 2, sp = 0.6 + Math.random() * 1.2;
+        P.pool.spawn(c[0], c[1] + 0.35, c[2], Math.cos(a) * sp, 1.6 + Math.random() * 1.4, Math.sin(a) * sp, 0.8 + Math.random() * 0.4, 0.055 + Math.random() * 0.03,
+          0.55 + Math.random() * 0.3, 1, 0.25, 1, SHAPE.GLOW, -7, 0.6, FLAG.FADE | FLAG.COLLIDE);
+      }
+      this.squareRing(c[0], c[1] + 0.3, c[2], 24, 1.4, [0.6, 1, 0.35], 0.04, 0.4);
+    }
+    if (this.once(r, 'pop', GRIND.release + 0.1)) this.events?.emit('workbench:craft', { x: c[0], y: c[1] + 0.4, z: c[2] });
+  }
+
+  stepStonecutter(r) {
+    const F = r.frame, t = r.t, P = this.particles, dt = r.dt ?? 0;
+    const top = 38;
+    const w = t < 0.3 ? top * ease(t / 0.3) : t < SAW.pop + 0.1 ? top : top * Math.max(0, 1 - (t - SAW.pop - 0.1) / 0.5);
+    r.spin += w * dt;
+    r.pose.blade = { angle: r.spin };
+    if (this.once(r, 'spin', 0.01)) this.events?.emit('saw:spin', { x: r.x + 0.5, y: r.y + 0.6, z: r.z + 0.5 });
+    // Course de la pierre le long de la lame.
+    const k = Math.max(0, Math.min(1, (t - SAW.feed[0]) / (SAW.feed[1] - SAW.feed[0])));
+    const s = -0.44 + 0.88 * ease(k);
+    r.feed = s;
+    const cutting = t > SAW.feed[0] && t < SAW.feed[1] && Math.abs(s) < 0.38;
+    if (this.once(r, 'cut', SAW.feed[0] + 0.12)) this.events?.emit('saw:cut', { x: r.x + 0.5, y: r.y + 0.6, z: r.z + 0.5, dur: SAW.feed[1] - SAW.feed[0] - 0.2 });
+    if (P && cutting) {
+      // Point de coupe : le bord d'attaque de la pierre, au ras de la lame.
+      const lead = s + 0.1;
+      const p = [r.x + F.center[0] + F.along[0] * lead, r.y + F.table + 0.12, r.z + F.center[2] + F.along[2] * lead];
+      for (let n = 0; n < 3; n++) {
+        // Éclats de pierre : projetés vers l'arrière (contre l'avance) et vers le haut, ils rebondissent.
+        const g = 0.45 + Math.random() * 0.25;
+        P.pool.spawn(p[0], p[1], p[2], -F.along[0] * (1 + Math.random() * 1.6) + (Math.random() - 0.5) * 0.9, 1.2 + Math.random() * 1.8, -F.along[2] * (1 + Math.random() * 1.6) + (Math.random() - 0.5) * 0.9,
+          0.6 + Math.random() * 0.4, 0.03 + Math.random() * 0.035, g, g * 0.98, g * 0.94, 1, SHAPE.SQUARE, 12, 0.3, FLAG.FADE | FLAG.COLLIDE);
+      }
+      if (Math.random() < 0.6) {
+        // Poussière fine qui monte en volutes.
+        const g = 0.78 + Math.random() * 0.1;
+        P.pool.spawn(p[0], p[1] + 0.05, p[2], (Math.random() - 0.5) * 0.3, 0.3 + Math.random() * 0.3, (Math.random() - 0.5) * 0.3,
+          0.9 + Math.random() * 0.5, 0.06 + Math.random() * 0.05, g, g, g * 0.97, 0.7, SHAPE.SOFT, -0.2, 1.5, FLAG.FADE);
+      }
+      if (Math.random() < 0.35) this.spark(p[0], p[1] + 0.08, p[2], 2, 1.5, [1, 0.95, 0.85], 0.03, -7, 0.25);
+    }
+    if (this.once(r, 'pop', SAW.pop)) {
+      const p = [r.x + F.center[0] + F.along[0] * s, r.y + F.table + 0.1, r.z + F.center[2] + F.along[2] * s];
+      this.squareRing(p[0], p[1], p[2], 24, 1.3, [1, 1, 0.95], 0.04, 0.35);
+      this.events?.emit('workbench:craft', { x: p[0], y: p[1] + 0.3, z: p[2] });
+    }
+  }
+
+  /** Enclume brisée : chaque pièce part de son côté en tournoyant, rebondit, puis s'efface. */
+  shatter({ x, y, z, num }) {
+    const def = BLOCK_DEFS[num];
+    if (!this.enabled || def?.model !== 'anvil' || !this.near(x, y, z)) return null;
+    const names = [...new Set(modelBoxes(def).map((b) => b[6]))];
+    const r = { x, y, z, num, model: 'shatter', state: 'run', t: 0, frame: { pivots: {}, axes: {} }, pose: {}, squash: 0, squashVel: 0, fired: new Set(), shards: [] };
+    const material = getTerrainMaterial();
+    if (this.scene && material) {
+      const split = splitStation(meshOne(num), def, Object.fromEntries(names.map((n) => [n, [n]])));
+      const root = new THREE.Group();
+      root.name = 'enclume-brisee';
+      const geos = [];
+      for (const [name, buf] of Object.entries(split)) {
+        if (!buf.idx.length) continue;
+        const geo = geometryFrom(buf);
+        geos.push(geo);
+        const mesh = new THREE.Mesh(geo, material);
+        mesh.castShadow = true;
+        const bs = boxesOf(def, name);
+        const c = bs.length ? center(bs[0]) : [0.5, 0.5, 0.5];
+        mesh.position.set(-c[0], -c[1], -c[2]);
+        const g = new THREE.Group();
+        g.position.set(c[0], c[1], c[2]);
+        g.add(mesh);
+        root.add(g);
+        const out = [c[0] - 0.5, 0, c[2] - 0.5];
+        const len = Math.hypot(out[0], out[2]) || 1;
+        const sp = 1.4 + Math.random() * 1.6;
+        r.shards.push({
+          g, half: bs.length ? (bs[0][4] - bs[0][1]) / 2 : 0.05,
+          v: [out[0] / len * sp + (Math.random() - 0.5), 2.5 + Math.random() * 2.5 + c[1] * 2, out[2] / len * sp + (Math.random() - 0.5)],
+          axis: new THREE.Vector3(Math.random() - 0.5, Math.random() - 0.5, Math.random() - 0.5).normalize(), w: 6 + Math.random() * 10, a: 0,
+        });
+      }
+      root.position.set(x, y, z);
+      this.scene.add(root);
+      r.mesh = { root, inner: root, holder: root, parts: {}, geos, glow: null, haloMat: null, hot: null, items: [], hammer: null };
+      this.light(r);
+    }
+    // Fracas : poussière, éclats de fonte, étincelles.
+    const P = this.particles;
+    if (P) {
+      for (let n = 0; n < 26; n++) {
+        const a = Math.random() * Math.PI * 2, sp = 0.4 + Math.random() * 1.2, g = 0.5 + Math.random() * 0.15;
+        P.pool.spawn(x + 0.5, y + 0.3 + Math.random() * 0.4, z + 0.5, Math.cos(a) * sp, 0.3 + Math.random() * 0.8, Math.sin(a) * sp, 1 + Math.random() * 0.8, 0.1 + Math.random() * 0.08, g, g, g * 0.97, 0.75, SHAPE.SOFT, -0.3, 1.8, FLAG.FADE);
+      }
+      for (let n = 0; n < 30; n++) {
+        const a = Math.random() * Math.PI * 2, sp = 1 + Math.random() * 3, g = 0.12 + Math.random() * 0.15;
+        P.pool.spawn(x + 0.5, y + 0.6, z + 0.5, Math.cos(a) * sp, 2 + Math.random() * 3, Math.sin(a) * sp, 0.9 + Math.random() * 0.6, 0.035 + Math.random() * 0.04, g, g, g * 1.1, 1, SHAPE.SQUARE, 14, 0.2, FLAG.FADE | FLAG.COLLIDE);
+      }
+      this.spark(x + 0.5, y + 0.8, z + 0.5, 30, 3, [1, 0.6, 0.15]);
+      this.squareRing(x + 0.5, y + 0.03, z + 0.5, 40, 2.6, [0.7, 0.68, 0.64], 0.07, 0.5);
+    }
+    this.events?.emit('anvil:shatter', { x: x + 0.5, y: y + 0.5, z: z + 0.5 });
+    this.runs.push(r);
+    return r;
+  }
+
+  stepShatter(r, dt) {
+    const fade = r.t > 1.2 ? Math.max(0, 1 - (r.t - 1.2) / 0.45) : 1;
+    for (const sh of r.shards) {
+      sh.v[1] -= 16 * dt;
+      const p = sh.g.position;
+      p.x += sh.v[0] * dt; p.y += sh.v[1] * dt; p.z += sh.v[2] * dt;
+      if (p.y < sh.half && sh.v[1] < 0) {
+        p.y = sh.half;
+        sh.v[1] *= -0.35; sh.v[0] *= 0.55; sh.v[2] *= 0.55; sh.w *= 0.5;
+      }
+      sh.a += sh.w * dt;
+      sh.g.quaternion.setFromAxisAngle(sh.axis, sh.a);
+      sh.g.scale.setScalar(Math.max(0.001, fade));
+    }
+  }
+
   step(r, dt) {
     if (r.state === 'settle') {
       r.wait += dt;
       if (!r.chunk || (r.chunk.meshedVersion ?? 0) >= r.version || r.chunk.disposed || r.wait > MESH_WAIT) this.finish(r, true);
       return;
     }
-    if (this.world.getBlock && this.world.getBlock(r.x, r.y, r.z) !== r.num) { this.finish(r, true); return; }
+    if (r.model !== 'shatter' && this.world.getBlock && this.world.getBlock(r.x, r.y, r.z) !== r.num) { this.finish(r, true); return; }
     r.t += dt;
+    r.dt = dt;
     if (r.model === 'smithing') this.stepSmithing(r);
     else if (r.model === 'cartography') this.stepCartography(r);
     else if (r.model === 'fletching') this.stepFletching(r);
+    else if (r.model === 'anvil') this.stepAnvil(r);
+    else if (r.model === 'grindstone') this.stepGrindstone(r);
+    else if (r.model === 'stonecutter') this.stepStonecutter(r);
+    else if (r.model === 'shatter') { this.stepShatter(r, dt); if (r.t >= DURATION.shatter) this.finish(r, true); return; }
     else this.stepLoom(r);
     r.squashVel += (-300 * r.squash - 16 * r.squashVel) * dt;
     r.squash += r.squashVel * dt;
@@ -520,6 +814,15 @@ export class StationAnimations {
     }
     const sq = Math.max(-0.08, Math.min(0.08, r.squash));
     M.inner.scale.set(1 - sq * 0.5, 1 + sq, 1 - sq * 0.5);
+    // Enclume : le marteau descend du ciel, frappe, puis remonte et s'efface.
+    if (M.hammer) {
+      const h = M.hammer, pv = F.pivots.hammer, ax = F.axes.hammer;
+      const inK = ease(t / 0.3), out = t > ANVIL.rise - 0.15 ? ease((t - ANVIL.rise + 0.15) / 0.4) : 0;
+      h.visible = inK > 0.01 && out < 0.99;
+      h.position.set(pv[0], pv[1] + (1 - inK) * 0.5 + out * 0.45, pv[2]);
+      h.quaternion.setFromAxisAngle(_axis.set(ax[0], ax[1], ax[2]), r.pose.hammer?.angle ?? 0.5);
+      h.scale.setScalar(Math.max(0.001, F.hammerScale * (0.4 + 0.6 * inK) * (1 - out)));
+    }
     // Forge : lingot sous le marteau, puis dans le seau.
     if (M.hot) {
       const on = t < FORGE.steam - FORGE.quench + 0.08;
@@ -543,6 +846,20 @@ export class StationAnimations {
     let glowOn = 0, gp = null;
     if (r.model === 'smithing' && t > FORGE.steam - 0.1) { glowOn = Math.min(1, (t - FORGE.steam + 0.1) / 0.2) * (1 - Math.max(0, t - FORGE.steam - 0.9) / 0.5); gp = [F.bucket[0], F.bucket[1] + 0.01, F.bucket[2]]; }
     if (r.model === 'fletching' && t > 0.55 && t < 1.3) { glowOn = Math.min(1, (t - 0.55) / 0.15) * (t > 1.2 ? (1.3 - t) / 0.1 : 1); gp = [0.5, 14 / 16 + 0.01, 0.5]; }
+    if (r.model === 'anvil') {
+      const rise = t > ANVIL.rise ? Math.min(1, (t - ANVIL.rise) / 0.2) * Math.max(0, 1 - (t - ANVIL.fly) / 0.3) : 0;
+      glowOn = Math.max((r.flash ?? 0) * 0.8, rise * 0.7);
+      gp = [F.face[0], F.face[1] + 0.006, F.face[2]];
+      M.glow.scale.setScalar(0.4 + 0.25 * (r.flash ?? 0));
+    }
+    if (r.model === 'grindstone' && t > GRIND.runes[0] && t < GRIND.end - 0.3) {
+      glowOn = Math.min(1, (t - GRIND.runes[0]) / 0.2) * Math.max(0, 1 - (t - GRIND.release) / 0.35);
+      gp = [F.tray[0], F.tray[1] + 0.01, F.tray[2]];
+    }
+    if (r.model === 'stonecutter' && t > SAW.pop - 0.05 && t < SAW.fly + 0.2) {
+      glowOn = Math.min(1, (t - SAW.pop + 0.05) / 0.1) * Math.max(0, 1 - (t - SAW.pop) / 0.5);
+      gp = [F.center[0] + F.along[0] * (r.feed ?? 0), F.table + 0.006, F.center[2] + F.along[2] * (r.feed ?? 0)];
+    }
     if (r.model === 'cartography' && r.markAt) { glowOn = Math.max(0, 1 - (t - 1.55) / 0.8); gp = [r.markAt[0], F.map[4] + 0.006, r.markAt[1]]; M.glow.scale.setScalar(0.35); }
     M.glow.visible = glowOn > 0.01;
     if (gp) M.glow.position.set(gp[0], gp[1], gp[2]);
@@ -591,8 +908,70 @@ export class StationAnimations {
         }
         g.position.set(p[0], p[1], p[2]);
         g.scale.setScalar(it.base * 1.3 * ease(k));
+      } else if (r.model === 'anvil' || r.model === 'grindstone' || r.model === 'stonecutter') {
+        this.poseWorkItem(r, it, g, eye);
       } else g.visible = false;
     }
+  }
+
+  /** Objet travaillé à l'enclume, à la meule ou au tailleur : posé, travaillé, puis envolé vers le joueur. */
+  poseWorkItem(r, it, g, eye) {
+    const F = r.frame, t = r.t, n = r.mesh.items.length;
+    const spread = n > 1 ? (it.i - (n - 1) / 2) * 0.22 : 0;
+    let p, s = it.base, rot = [0, 0, 0], fly = 0, flyAt = 0;
+    if (r.model === 'anvil') {
+      // À plat sur la table, il tressaille à chaque coup, puis s'élève en tournant.
+      const k = ease(t / 0.3);
+      p = [F.face[0] + F.along[0] * spread, F.face[1] + 0.03 + (1 - k) * 0.3, F.face[2] + F.along[2] * spread];
+      rot = [-Math.PI / 2, 0, 0];
+      s *= 1.1 * k * (1 + 0.25 * (r.flash ?? 0));
+      if (t > ANVIL.rise) {
+        const u = ease((t - ANVIL.rise) / 0.4);
+        p[1] += u * (0.42 + 0.04 * Math.sin(this.clock * 4));
+        rot = [-Math.PI / 2 * (1 - u), this.clock * 4.5 * u, 0];
+      }
+      flyAt = ANVIL.fly;
+    } else if (r.model === 'grindstone') {
+      // Tenu contre la roue (il vibre), puis relâché : il saute au-dessus de la meule.
+      const k = ease(t / 0.2);
+      const c = F.contact;
+      const d = 0.1 + (1 - k) * 0.25;
+      p = [c[0] + F.front[0] * d + F.along[0] * spread, c[1] + 0.02, c[2] + F.front[2] * d + F.along[2] * spread];
+      const yaw = Math.atan2(F.front[0], F.front[2]);
+      rot = [0, yaw, -0.6];
+      if (t > 0.2 && t < GRIND.release) { p[0] += (Math.random() - 0.5) * 0.008; p[1] += (Math.random() - 0.5) * 0.008; }
+      s *= k;
+      if (t > GRIND.release) {
+        const u = ease((t - GRIND.release) / 0.3);
+        p = [p[0] + (0.5 - p[0]) * u, p[1] + u * 0.55, p[2] + (0.5 - p[2]) * u];
+        rot = [0, rot[1] + this.clock * 5 * u, -0.6 * (1 - u)];
+      }
+      flyAt = GRIND.release + 0.3;
+    } else {
+      // Pierre poussée le long de la lame, puis pièce taillée qui saute.
+      const k = ease(t / 0.25);
+      const fs = r.feed ?? -0.44;
+      p = [F.center[0] + F.along[0] * fs, F.table + 0.12 * it.base / 0.24, F.center[2] + F.along[2] * fs];
+      p[1] += (Math.random() - 0.5) * (Math.abs(fs) < 0.38 && t < SAW.feed[1] ? 0.01 : 0);
+      s *= 0.95 * k;
+      rot = [0, Math.atan2(F.along[0], F.along[2]), 0];
+      if (t > SAW.pop) {
+        const u = Math.min(1, (t - SAW.pop) / 0.35);
+        p[1] += Math.sin(u * Math.PI * 0.5) * 0.45;
+        rot = [u * Math.PI * 2, rot[1] + this.clock * 3 * u, 0];
+      }
+      flyAt = SAW.fly;
+    }
+    fly = Math.max(0, t - flyAt) / 0.4;
+    if (fly > 0 && eye) {
+      const e = Math.min(1, fly) ** 2;
+      p = [p[0] + (eye.x - r.x - p[0]) * e, p[1] + (eye.y - 0.35 - r.y - p[1]) * e, p[2] + (eye.z - r.z - p[2]) * e];
+      s *= 1 - 0.8 * e;
+    }
+    g.visible = s > 0.002;
+    g.position.set(p[0], p[1], p[2]);
+    g.rotation.set(rot[0], rot[1], rot[2]);
+    g.scale.setScalar(Math.max(0.001, s));
   }
 
   light(r) {
@@ -620,7 +999,12 @@ export class StationAnimations {
       r.chunk = chunk; r.version = chunk?.version;
       if (!now && chunk) {
         r.state = 'settle'; r.wait = 0;
-        if (r.mesh) { for (const it of r.mesh.items) it.held.group.visible = false; r.mesh.glow.visible = false; if (r.mesh.hot) r.mesh.hot.visible = false; }
+        if (r.mesh) {
+          for (const it of r.mesh.items) it.held.group.visible = false;
+          if (r.mesh.glow) r.mesh.glow.visible = false;
+          if (r.mesh.hot) r.mesh.hot.visible = false;
+          if (r.mesh.hammer) r.mesh.hammer.visible = false;
+        }
         return;
       }
     }
@@ -635,7 +1019,7 @@ export class StationAnimations {
     if (!M) return;
     M.root.removeFromParent();
     for (const g of M.geos) g.dispose();
-    M.glow.geometry.dispose(); M.haloMat.dispose();
+    if (M.glow) { M.glow.geometry.dispose(); M.haloMat.dispose(); }
     if (M.hot) { M.hot.geometry.dispose(); M.hot.material.dispose(); }
     for (const it of M.items) disposeHeldItem(it.held);
     r.mesh = null;
@@ -669,6 +1053,7 @@ export function bindStationAnimations(events, anims) {
     events.on('station:use', (e) => anims.forge(e)),
     events.on('container:close', (e) => anims.closed(e?.be)),
     events.on('station:play', (e) => anims.play(e)),
+    events.on('anvil:break', (e) => { if (e?.num !== undefined) anims.shatter(e); }),
   ];
   return () => { off.forEach((fn) => fn()); anims.clear(); };
 }

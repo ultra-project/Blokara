@@ -2,7 +2,7 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, anvilClangSound, anvilShatterSound, grindSound, disenchantSound, sawSpinSound, sawCutSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
   shellOpenSound, shellCloseSound, mannequinSound, elytraSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -202,6 +202,12 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('fletch:shoot', (e) => engine.play('fletch:shoot', arrowWhooshSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('loom:shuttle', (e) => engine.play('loom:shuttle', shuttleSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('loom:beat', (e) => engine.play('loom:beat', loomBeatSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('anvil:clang', (e) => engine.play('anvil:clang', anvilClangSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('anvil:shatter', (e) => engine.play('anvil:shatter', anvilShatterSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('grind:spin', (e) => engine.play('grind:spin', grindSound, { dur: e.dur }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('grind:runes', (e) => engine.play('grind:runes', disenchantSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('saw:spin', (e) => engine.play('saw:spin', sawSpinSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('saw:cut', (e) => engine.play('saw:cut', sawCutSound, { dur: e.dur }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('workbench:hit', (e) => engine.play('workbench:hit', workbenchHitSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('workbench:craft', (e) => engine.play('workbench:craft', workbenchCraftSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('craft:make', () => engine.play('craft:make', craftTakeSound, null, { category: 'joueur', priority: P.normal })),

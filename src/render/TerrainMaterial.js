@@ -801,6 +801,164 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return base;
           }
 
+          if (kind == 4.0) {
+            // Enclume (ébréchée : rôle + 5, endommagée : + 10). Fer forgé sombre, table d'acier trempé.
+            float tier = floor(role / 5.0 + 0.01);
+            float r = role - 5.0 * tier;
+            vec3 iron = vec3(0.13, 0.13, 0.145);
+            vec3 c;
+            bool sideF = !top && !bottom;
+            if (r == 0.0) {
+              // Socle de fonte : grain grossier, arête chanfreinée claire, ombre au pied.
+              c = iron * (0.72 + 0.36 * valueNoise(p * 0.6 + cell * 3.1)) * mix(0.9, 1.1, g);
+              if (top) c *= 1.12;
+              if (sideF && y == 0.0) c *= 0.6;
+              if (sideF && (y == 1.0 || y == 3.0)) c = c * 1.35 + 0.02;
+            } else if (r == 1.0) {
+              // Taille : facettes de martelage (plaques de 2 × 2 plus ou moins claires), reflet vertical.
+              c = iron * (0.78 + 0.32 * hash21(floor(p / 2.0) + cell * 1.7)) * mix(0.94, 1.06, g);
+              if (sideF && mod(x, 16.0) == 7.0) c *= 1.25;
+            } else if (r == 2.0) {
+              // Corps : fer martelé, liseré poli sous la table, ombre portée sous le corps.
+              c = iron * (0.82 + 0.28 * hash21(floor(p / vec2(3.0, 2.0)) + cell * 2.3)) * mix(0.93, 1.07, g);
+              if (sideF && y == 13.0) c = vec3(0.3, 0.31, 0.34) * mix(0.9, 1.1, g);
+              if (sideF && y == 9.0) c *= 0.62;
+              if (bottom) c *= 0.7;
+            } else if (r == 3.0) {
+              // Table d'acier trempé : poli brossé, rayures en biais, reflet bleuté ; chants vifs.
+              if (!top) c = vec3(0.42, 0.44, 0.48) * mix(0.9, 1.1, g);
+              else {
+                c = vec3(0.34, 0.36, 0.4) * (0.9 + 0.14 * valueNoise(vec2(x * 0.15, y * 1.3) + cell));
+                if (hash21(vec2(floor(x + y), 3.0) + cell * 0.7) > 0.86 && hash21(p + cell) > 0.4) c *= 1.28;    // rayures
+                if (hash21(vec2(floor(x - y), 9.0) + cell * 0.3) > 0.9 && hash21(p + 2.0) > 0.5) c *= 0.8;
+                c = mix(c, vec3(0.4, 0.46, 0.6), 0.25 * valueNoise(p * 0.18 + cell * 5.0));                    // reflet
+              }
+            } else {
+              // Bigorne : acier effilé, dos poli, dessous sombre.
+              c = top ? vec3(0.36, 0.38, 0.42) : bottom ? iron * 0.6 : iron * (y >= 13.0 ? 1.7 : 1.0);
+              c *= mix(0.92, 1.08, g);
+            }
+            // Usure : fissures en zigzag (ébréchée), puis éclats de métal nu et rouille (endommagée).
+            if (tier >= 1.0) {
+              // Une fissure fine en zigzag par face, bordée d'un liseré de métal à vif.
+              float k = floor(hash21(cell + role) * 4.0);
+              float cr = abs(y - floor(7.0 + k + 2.0 * sin(x * 0.8 + k)));
+              bool seg = mod(x + k * 3.0, 11.0) < 6.0 && r != 0.0;
+              if (seg && cr < 0.5) c = vec3(0.02, 0.02, 0.025);
+              else if (seg && cr < 1.5 && y > floor(7.0 + k + 2.0 * sin(x * 0.8 + k))) c = c * 1.3 + 0.03;
+            }
+            if (tier >= 2.0) {
+              if (hash21(floor(p / 2.0) + cell * 4.1 + role) > 0.95) c = vec3(0.46, 0.46, 0.46) * mix(0.85, 1.1, g);  // éclats
+              float rust = smoothstep(0.64, 0.78, valueNoise(p * 0.3 + cell * 2.9 + role * 1.7));
+              c = mix(c, vec3(0.36, 0.17, 0.07) * mix(0.8, 1.2, g), rust * 0.65);
+              float cr3 = abs(x + y - floor(16.0 + 2.0 * sin(y * 0.7)));
+              if (cr3 < 0.5 && r != 0.0 && y > 3.0 && y < 12.0) c = vec3(0.02, 0.02, 0.025);
+            }
+            return c;
+          }
+
+          if (kind == 5.0) {
+            // Meule : bâti de chêne sombre, roue de grès sur axe de fer.
+            vec3 dark = vec3(0.26, 0.17, 0.1), sand = vec3(0.6, 0.55, 0.45), ironG = vec3(0.24, 0.24, 0.26);
+            if (role == 0.0) {
+              if (top || bottom) return benchEnd(dark, mod(p, 3.0) + 0.5, vec2(1.5), cell, 81.0);
+              vec3 c = benchWood(dark, y, x, cell, 82.0);
+              if (y == 10.0) c *= 1.25;
+              return c;
+            }
+            if (role == 1.0) return benchWood(dark * 0.9, x + y, y, cell, 83.0);
+            if (role == 2.0) {
+              // Auge : douelles de chêne cerclées de fer.
+              vec3 c = benchWood(dark * 1.25 * (mod(x, 3.0) == 0.0 ? 0.8 : 1.0), y, x, cell, 84.0);
+              if (y == 3.0) c = ironG * (1.2 + 0.2 * g);
+              return c;
+            }
+            if (role == 3.0) {
+              // Eau boueuse de l'auge : grès en suspension, reflets qui bougent.
+              float sh = 0.5 + 0.5 * sin(uTime * 1.7 + x * 1.1 - y * 0.6);
+              vec3 c = mix(vec3(0.2, 0.24, 0.24), vec3(0.42, 0.46, 0.44), sh * 0.5);
+              if (hash21(p + cell * 2.0) > 0.8) c = mix(c, sand * 0.8, 0.5);
+              return c;
+            }
+            if (role == 4.0) {
+              // Bande de roulement : grès strié par l'usure, une zone mouillée plus sombre en bas.
+              vec3 c = sand * (0.84 + 0.2 * hash21(vec2(floor(x / 3.0), y) + cell)) * mix(0.93, 1.06, g);
+              if (mod(x + floor(y * 0.5), 5.0) == 0.0) c *= 0.82;
+              if (y < 7.0) c *= 0.72;
+              if (hash21(p + cell * 6.0) > 0.94) c = vec3(0.92, 0.9, 0.82);   // grain de quartz
+              return c;
+            }
+            if (role == 5.0) {
+              // Flanc de la roue : cernes concentriques taillés, moyeu de fer, coups de ciseau.
+              float r = length(p + 0.5 - vec2(8.0, 10.0));
+              vec3 c = sand * (0.88 + 0.16 * hash21(vec2(floor(r * 1.4), 5.0) + cell)) * mix(0.93, 1.06, g);
+              if (mod(floor(r * 1.4), 3.0) == 0.0) c *= 0.88;
+              if (r > 5.4) c *= 0.8;
+              if (r < 2.2) c = ironG * (r < 1.2 ? 0.6 : 1.3) * mix(0.9, 1.1, g);
+              if (r >= 2.2 && r < 2.9 && mod(floor(atan(p.y + 0.5 - 10.0, p.x + 0.5 - 8.0) * 2.0), 2.0) == 0.0) c = ironG * 1.6; // boulons
+              return c;
+            }
+            if (role == 6.0) return ironG * (top ? 1.5 : 1.0) * mix(0.9, 1.1, g);
+            if (role == 7.0) return ironG * (mod(y, 3.0) == 0.0 ? 1.4 : 1.1) * mix(0.9, 1.1, g);
+            if (role == 8.0) return benchWood(vec3(0.42, 0.28, 0.16), y, x, cell, 86.0) * (top ? 1.2 : 1.0);
+            return base;
+          }
+
+          if (kind == 6.0) {
+            // Tailleur de pierre : socle de pierre de taille cerclé de fer, table d'acier, lame dentée.
+            vec3 stoneC = vec3(0.56, 0.55, 0.53), ironS = vec3(0.25, 0.25, 0.27);
+            if (role == 0.0 || role == 6.0) {
+              if (bottom) return stoneC * 0.6;
+              // Assises de pierre taillée (joints décalés), plinthe sombre, cornières de fer rivetées.
+              float row = floor(y / 3.5);
+              float bx = mod(x + mod(row, 2.0) * 4.0, 8.0);
+              vec3 c = stoneC * (0.86 + 0.18 * hash21(vec2(floor((x + mod(row, 2.0) * 4.0) / 8.0), row) + cell)) * mix(0.92, 1.08, g);
+              if (bx == 0.0 || mod(y, 3.5) < 1.0 && y > 0.5) c *= 0.7;
+              if (y < 1.0) c = stoneC * 0.5;
+              float ex = mod(x, 16.0);
+              if (ex < 1.5 || ex > 13.5) { c = ironS * (mod(y, 3.0) == 1.0 ? 1.8 : 1.0) * mix(0.9, 1.1, g); }
+              if (role == 6.0) {
+                // Façade : engrenage de fonte en applique.
+                float r = length(p + 0.5 - vec2(8.0, 3.5));
+                float a = atan(p.y + 0.5 - 3.5, p.x + 0.5 - 8.0);
+                bool tooth = r < 3.4 && r >= 2.4 && mod(floor(a * 8.0 / 3.14159 + 0.5), 2.0) == 0.0;
+                if ((r < 2.6 && r >= 1.4) || tooth) c = ironS * (y > 3.0 ? 1.5 : 1.0);
+                if (r < 0.8) c = brass;
+              }
+              return c;
+            }
+            if (role == 1.0) {
+              // Chant de la table : bande d'acier à rivets.
+              vec3 c = ironS * (y == 8.0 ? 1.45 : 1.05) * mix(0.9, 1.1, g);
+              if (y == 8.0 && mod(x, 3.0) == 1.0) c = vec3(0.6, 0.6, 0.62);
+              return c;
+            }
+            if (role == 2.0) {
+              // Table : acier brossé, poussière de pierre, réglet gradué sur le pourtour.
+              vec3 c = vec3(0.4, 0.41, 0.44) * (0.9 + 0.14 * valueNoise(vec2(x * 1.3, y * 0.12) + cell));
+              float e = min(min(x, 15.0 - x), min(y, 15.0 - y));
+              if (e < 1.0) c = mix(c, mod(x + y, 2.0) == 0.0 ? brass : vec3(0.12), 0.4);
+              if (hash21(p + cell * 3.0) > 0.84 && e >= 1.0) c = mix(c, vec3(0.78, 0.77, 0.74), 0.7);  // poussière
+              return c * mix(0.94, 1.06, g);
+            }
+            if (role == 3.0) {
+              // Tranche de la lame : dents affûtées, une claire, une sombre.
+              vec3 c = mod(x + y, 2.0) == 0.0 ? vec3(0.86, 0.88, 0.92) : vec3(0.32, 0.33, 0.36);
+              return c * mix(0.92, 1.08, g);
+            }
+            if (role == 4.0) {
+              // Disque : acier poli à reflet radial, couronne de dents, fentes de dilatation, moyeu.
+              vec2 d = p + 0.5 - vec2(8.0, 9.0);
+              float r = length(d), a = atan(d.y, d.x);
+              vec3 c = vec3(0.62, 0.64, 0.68) * (0.82 + 0.22 * abs(sin(a * 2.0 + 0.6)));
+              if (r > 5.0) c = mod(floor(a * 12.0 / 3.14159), 2.0) == 0.0 ? vec3(0.9, 0.92, 0.95) : vec3(0.36, 0.37, 0.4);
+              if (r > 3.0 && r <= 4.8 && mod(floor(a * 4.0 / 3.14159 + 0.25), 2.0) == 0.0 && abs(fract(a * 2.0 / 3.14159 + 0.125) - 0.5) < 0.08) c *= 0.35;
+              if (r < 1.6) c = r < 0.8 ? vec3(0.2) : brass * 0.9;
+              return c * mix(0.95, 1.05, g);
+            }
+            return base;
+          }
+
           // Métier à tisser.
           vec3 oakL = vec3(0.56, 0.39, 0.22);
           vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);
