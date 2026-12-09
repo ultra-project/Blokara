@@ -2057,6 +2057,15 @@ export function fireHissSound(ctx, out, t) {
   noise(ctx, t, 0.9).connect(hp).connect(envASR(ctx, t, 0.02, 0.25, 0.55, 0.22)).connect(out);
   return 1;
 }
+/** Tourne-disque : la tête se pose (petit choc sourd), puis crépitement du sillon d'entrée. */
+export function needleDropSound(ctx, out, t) {
+  noise(ctx, t, 0.08, 'pink').connect(filter(ctx, 'lowpass', 400, 0.8)).connect(envAD(ctx, t, 0.002, 0.07, 0.35)).connect(out);
+  for (let i = 0; i < 9; i++) {
+    const at = t + 0.06 + i * rand(0.05, 0.11);
+    noise(ctx, at, 0.012, 'white').connect(filter(ctx, 'bandpass', rand(2500, 5000), 3)).connect(envAD(ctx, at, 0.001, 0.01, rand(0.06, 0.14))).connect(out);
+  }
+  return 0.4;
+}
 /**
  * Armures d'animaux : `kind` = cuir (cuir qui se tend et boucles), fer / or / diamant (plaques qui
  * claquent, résonance du métal ; le diamant tinte), remove (sangles défaites), hit (écailles qui
