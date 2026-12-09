@@ -37,6 +37,7 @@ import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.j
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
+import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { t, blockName } from './i18n.js';
 import { guardShaders, warmUp } from './render/shaderGuard.js';
@@ -295,6 +296,8 @@ const signEditor = new SignEditor();
 signEditor.onClose = () => { if (!player.dead) player.lock(); };
 // Talisman de survie (gameplay/objets.js) : éclair à l'écran ; cartes : on déplie la carte du monde.
 events.on('talisman:use', () => showTalismanFlash());
+// Potions lancées et fusées de feu d'artifice (gameplay/throwables.js).
+const throwables = new Throwables({ world, player, entities, scene, THREE });
 events.on('map:open', () => { if (!worldMap.isOpen) worldMap.open(); });
 events.on('sign:edit', ({ x, y, z }) => {
   const w = player.world ?? world;
@@ -773,6 +776,7 @@ function frame() {
   updateFog();
   fx.update(dt);
   blockAnims.update(dt);
+  throwables.update(dt);
   blockDecor.update(dt, player.position);
 
   if (readyTime === null) {
@@ -911,4 +915,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { throwables, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

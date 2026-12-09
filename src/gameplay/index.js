@@ -16,4 +16,7 @@ import './voltite-machines.js';            // comparateur, entonnoir, distribute
 import './fonctionnels.js';                // pupitre, chaudron, tourne-disque, cloche, feu de camp, bougies, bibliothèque sculptée
 import './mobilier.js';                   // pancartes, étagères, cadres, pot de fleurs, tableaux, échafaudage, lit de paille
 import './vegetation.js';                 // concrétions, cornichons de mer, citrouilles sculptées, druses d'améthyste
-import './objets.js';                     // pinceau et archéologie, talisman de survie, corne d'appel, cartes
+import './objets.js';
+import { registerThrowableItems } from './throwables.js'; // potions jetables et persistantes, fusées
+import { ITEMS as ALL_ITEMS } from '../items/items.js';
+registerThrowableItems(Object.values(ALL_ITEMS));                     // pinceau et archéologie, talisman de survie, corne d'appel, cartes

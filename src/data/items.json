@@ -3662,6 +3662,331 @@
     "color": "#e8dcc0",
     "spots": "#5a9a4a"
    }
+  },
+  {
+   "key": "potion_soin_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "soin",
+     "amount": 8
+    },
+    "thrown": "jetable",
+    "from": "potion_soin"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#f0455a"
+   }
+  },
+  {
+   "key": "potion_soin_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "soin",
+     "amount": 8
+    },
+    "thrown": "persistante",
+    "from": "potion_soin_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#f0455a"
+   }
+  },
+  {
+   "key": "potion_regeneration_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 45
+    },
+    "thrown": "jetable",
+    "from": "potion_regeneration"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#e07ab4"
+   }
+  },
+  {
+   "key": "potion_regeneration_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 45
+    },
+    "thrown": "persistante",
+    "from": "potion_regeneration_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#e07ab4"
+   }
+  },
+  {
+   "key": "potion_rapidite_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_rapidite"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#7cc8f0"
+   }
+  },
+  {
+   "key": "potion_rapidite_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_rapidite_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#7cc8f0"
+   }
+  },
+  {
+   "key": "potion_force_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_force"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#a8323a"
+   }
+  },
+  {
+   "key": "potion_force_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_force_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#a8323a"
+   }
+  },
+  {
+   "key": "potion_resistance_feu_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_resistance_feu"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#f0a03a"
+   }
+  },
+  {
+   "key": "potion_resistance_feu_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_resistance_feu_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#f0a03a"
+   }
+  },
+  {
+   "key": "potion_respiration_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_respiration"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#3a8ad8"
+   }
+  },
+  {
+   "key": "potion_respiration_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_respiration_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#3a8ad8"
+   }
+  },
+  {
+   "key": "potion_vision_nocturne_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_vision_nocturne"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#2a3ab0"
+   }
+  },
+  {
+   "key": "potion_vision_nocturne_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_vision_nocturne_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#2a3ab0"
+   }
+  },
+  {
+   "key": "potion_saut_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_saut"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5ae07a"
+   }
+  },
+  {
+   "key": "potion_saut_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_saut_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5ae07a"
+   }
+  },
+  {
+   "key": "potion_poison_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 45
+    },
+    "thrown": "jetable",
+    "from": "potion_poison"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a8a2a"
+   }
+  },
+  {
+   "key": "potion_poison_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 45
+    },
+    "thrown": "persistante",
+    "from": "potion_poison_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a8a2a"
+   }
+  },
+  {
+   "key": "etoile_artifice",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "firework_star",
+    "color": "#5a5a5a",
+    "spots": "#f0c030"
+   }
+  },
+  {
+   "key": "fusee_artifice",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "rocket",
+    "color": "#c83a2a"
+   }
   }
  ]
 }
