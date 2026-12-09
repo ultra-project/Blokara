@@ -532,11 +532,24 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             if (p.x == 3.0 || p.x == 4.0) detail *= 1.2;
             if (p.x == 0.0 || p.x == 15.0) detail *= 0.78;
             if (bFace == 0.0 && (p.y == 0.0 || p.y == 15.0)) detail *= 0.78;
+          } else if (bPat == P_POLISHED && bVar == 4.0) {
+            // Terre cuite émaillée : losanges concentriques vernis, coins plus clairs.
+            float dd = abs(p.x - 7.5) + abs(p.y - 7.5);
+            detail = mod(floor(dd / 2.5), 2.0) == 0.0 ? 1.2 : 0.72;
+            if (abs(p.x - 7.5) > 5.0 && abs(p.y - 7.5) > 5.0) detail = 1.35;
+            detail *= mix(0.96, 1.04, grain);
           } else if (bPat == P_POLISHED) {
             // Pierre polie : surface lisse, liseré clair en haut à gauche et sombre en bas à droite.
             detail = mix(0.97, 1.03, grain) * (0.98 + 0.04 * valueNoise(plane * 2.0));
             if (p.x == 0.0 || p.y == 15.0) detail *= 1.1;
             if (p.x == 15.0 || p.y == 0.0) detail *= 0.8;
+          } else if (bPat == P_STONE_BRICKS && bVar == 1.0) {
+            // Pierre sculptée : cadre en relief, carré creusé et motif central.
+            bool frame = p.x <= 1.0 || p.x >= 14.0 || p.y <= 1.0 || p.y >= 14.0;
+            bool inner = p.x >= 4.0 && p.x <= 11.0 && p.y >= 4.0 && p.y <= 11.0;
+            bool core = p.x >= 6.0 && p.x <= 9.0 && p.y >= 6.0 && p.y <= 9.0;
+            detail = frame ? ((p.x == 0.0 || p.y == 15.0) ? 1.2 : 0.95) : core ? 1.15 : inner ? 0.72 : 1.02;
+            detail *= mix(0.95, 1.05, grain);
           } else if (bPat == P_STONE_BRICKS || bPat == P_STONE_BRICKS_MOSSY || bPat == P_STONE_BRICKS_CRACKED) {
             float mortar; vec2 brick;
             detail = stoneBricks(p, cell, grain, mortar, brick);

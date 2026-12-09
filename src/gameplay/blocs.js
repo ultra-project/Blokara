@@ -8,7 +8,10 @@
 //   scrapesTo   cuivre patiné → stade précédent (clic droit à la hache)
 //   diesTo      bloc de corail vivant → mort, s'il ne touche pas d'eau
 //   absorbs     éponge : retire l'eau autour d'elle à la pose et devient mouillée
-import { registerRandomTick, registerScheduledTick } from '../world/behaviors.js';
+//
+// Cuivre ciré : une alvéole de miel sur un bloc de cuivre le remplace par sa version « _cire », qui
+// ne se patine plus ; la hache retire la cire (`scrapesTo` du bloc ciré).
+import { registerRandomTick, registerScheduledTick, registerPlacement, registerShape, resetShapeCache } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS, BASES, withState, isLiquid } from '../world/blocks.js';
 import { registerItemUse } from './itemUse.js';
 import { events } from '../events.js';
@@ -49,6 +52,43 @@ registerItemUse({ kind: 'tool' }, ({ player, item, target }) => {
   if (!player.creative) player.useDurability?.(player.selected, 1);
   return true;
 });
+
+/** Version cirée d'un bloc de cuivre (même état), ou null. */
+export function waxResult(num) {
+  const k = def(num)?.key;
+  return k && BASES[`${k}_cire`] ? swapBase(num, `${k}_cire`) : null;
+}
+
+registerItemUse({ key: 'alveole_miel' }, ({ player, target }) => {
+  if (!target || player.sneaking) return false;
+  const next = waxResult(target.id);
+  if (next === null) return false;
+  const { x, y, z } = target.pos;
+  // Porte : les deux moitiés.
+  const d = def(target.id);
+  if (d.model === 'door') {
+    const oy = d.state.half === 'lower' ? y + 1 : y - 1;
+    const o = player.world.getBlock(x, oy, z);
+    if (def(o)?.key === d.key) player.world.setBlock(x, oy, z, waxResult(o));
+  }
+  player.world.setBlock(x, y, z, next);
+  events.emit('block:place', { x, y, z, num: next, by: 'wax' });
+  if (!player.creative) player.inventory.removeFrom(player.selected, 1);
+  return true;
+});
+
+// Chaînes : dans l'axe de la face visée, traversables seulement autour des maillons.
+registerPlacement('chain', (ctx) => {
+  const axis = ctx.face?.x ? 'x' : ctx.face?.z ? 'z' : 'y';
+  return [{ x: ctx.x, y: ctx.y, z: ctx.z, num: withState(ctx.num, { axis }) }];
+});
+const chainBox = (num) => {
+  const a = def(num).state.axis;
+  const r = [6 / 16, 10 / 16];
+  return [a === 'x' ? [0, r[0], r[0], 1, r[1], r[1]] : a === 'z' ? [r[0], r[0], 0, r[1], r[1], 1] : [r[0], 0, r[0], r[1], 1, r[1]]];
+};
+registerShape('chain', { collision: chainBox, selection: chainBox });
+resetShapeCache();
 
 // Patine du cuivre et mort des coraux : ticks aléatoires sur les blocs concernés.
 for (const b of Object.values(BASES)) {

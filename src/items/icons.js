@@ -971,6 +971,16 @@ function stylePixel(def, fi, x, y, col, k, flat) {
     if ([0, 15, 5, 10].includes(px) || [0, 15, 5, 10].includes(py)) return [[0.4, 0.26, 0.15], px === 0 || py === 15 ? 1.15 : g];
     return [col, g];
   }
+  if (P === 'polished' && st === 4) { // terre cuite émaillée
+    let k = Math.floor((Math.abs(px - 7.5) + Math.abs(py - 7.5)) / 2.5) % 2 === 0 ? 1.2 : 0.72;
+    if (Math.abs(px - 7.5) > 5 && Math.abs(py - 7.5) > 5) k = 1.35;
+    return [col, k * g];
+  }
+  if (P === 'stone_bricks' && st === 1) { // pierre sculptée
+    const frame = px <= 1 || px >= 14 || py <= 1 || py >= 14;
+    const core = inPx(6, 6, 9, 9), inner = inPx(4, 4, 11, 11);
+    return [col, g * (frame ? (px === 0 || py === 15 ? 1.2 : 0.95) : core ? 1.15 : inner ? 0.72 : 1.02)];
+  }
   if (P === 'polished' && st === 3) return [col, g * (px === 3 || px === 4 ? 1.2 : px === 0 || px === 15 ? 0.78 : 1)]; // bois laqué
   if (P === 'brick' && st === 1) { // tuiles de toit
     const tx = px % 4, ty = py % 8;

@@ -5865,7 +5865,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "tige_carmin_denudee"
   },
   {
    "id": "blokara:tige_biscornue",
@@ -5889,7 +5890,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "tige_biscornue_denudee"
   },
   {
    "id": "blokara:planches_carmin",
@@ -13352,7 +13354,8 @@
      false,
      true
     ]
-   }
+   },
+   "agesTo": "barreaux_cuivre_terni"
   },
   {
    "id": "blokara:glace_bleue",
@@ -16435,6 +16438,5323 @@
      true
     ]
    }
+  },
+  {
+   "id": "blokara:escaliers_carmin",
+   "key": "escaliers_carmin",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_carmin",
+   "key": "dalle_carmin",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:barriere_carmin",
+   "key": "barriere_carmin",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:portillon_carmin",
+   "key": "portillon_carmin",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "model": "fence_gate",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_carmin",
+   "key": "porte_carmin",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:trappe_carmin",
+   "key": "trappe_carmin",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tige_carmin_denudee",
+   "key": "tige_carmin_denudee",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:hyphes_carmin",
+   "key": "hyphes_carmin",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5c1a28",
+    "side": "#5c1a28",
+    "bottom": "#5c1a28"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "strippedTo": "hyphes_carmin_denudees"
+  },
+  {
+   "id": "blokara:hyphes_carmin_denudees",
+   "key": "hyphes_carmin_denudees",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_biscornu",
+   "key": "escaliers_biscornu",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_biscornu",
+   "key": "dalle_biscornu",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:barriere_biscornu",
+   "key": "barriere_biscornu",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:portillon_biscornu",
+   "key": "portillon_biscornu",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "model": "fence_gate",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_biscornu",
+   "key": "porte_biscornu",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:trappe_biscornu",
+   "key": "trappe_biscornu",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tige_biscornue_denudee",
+   "key": "tige_biscornue_denudee",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:hyphes_biscornu",
+   "key": "hyphes_biscornu",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a3a52",
+    "side": "#3a3a52",
+    "bottom": "#3a3a52"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "strippedTo": "hyphes_biscornu_denudees"
+  },
+  {
+   "id": "blokara:hyphes_biscornu_denudees",
+   "key": "hyphes_biscornu_denudees",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:barriere_bambou",
+   "key": "barriere_bambou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:portillon_bambou",
+   "key": "portillon_bambou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "fence_gate",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_bambou",
+   "key": "porte_bambou",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:trappe_bambou",
+   "key": "trappe_bambou",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bloc_bambou",
+   "key": "bloc_bambou",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8fae4a",
+    "side": "#7f9e36",
+    "bottom": "#8fae4a"
+   },
+   "strippedTo": "bloc_bambou_ecorce"
+  },
+  {
+   "id": "blokara:bloc_bambou_ecorce",
+   "key": "bloc_bambou_ecorce",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c060",
+    "side": "#c8ae4a",
+    "bottom": "#d8c060"
+   }
+  },
+  {
+   "id": "blokara:mosaique_bambou",
+   "key": "mosaique_bambou",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8bc58",
+    "side": "#d8bc58",
+    "bottom": "#bfa24a"
+   }
+  },
+  {
+   "id": "blokara:escaliers_mosaique_bambou",
+   "key": "escaliers_mosaique_bambou",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8bc58",
+    "side": "#d8bc58",
+    "bottom": "#bfa24a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_mosaique_bambou",
+   "key": "dalle_mosaique_bambou",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8bc58",
+    "side": "#d8bc58",
+    "bottom": "#bfa24a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_laine_blanche",
+   "key": "dalle_laine_blanche",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eeeeea",
+    "side": "#e6e6e2",
+    "bottom": "#dcdcd8"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_blanche",
+   "key": "escaliers_laine_blanche",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eeeeea",
+    "side": "#e6e6e2",
+    "bottom": "#dcdcd8"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_blanc",
+   "key": "dalle_beton_blanc",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eef2ec",
+    "side": "#eef2ec",
+    "bottom": "#d1d5d0"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_blanc",
+   "key": "escaliers_beton_blanc",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eef2ec",
+    "side": "#eef2ec",
+    "bottom": "#d1d5d0"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_blanche",
+   "key": "terre_cuite_emaillee_blanche",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eeb99d",
+    "side": "#eeb99d",
+    "bottom": "#ca9d85"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_orange",
+   "key": "dalle_laine_orange",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f0802a",
+    "side": "#f0802a",
+    "bottom": "#d37125"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_orange",
+   "key": "escaliers_laine_orange",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f0802a",
+    "side": "#f0802a",
+    "bottom": "#d37125"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_orange",
+   "key": "dalle_beton_orange",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e78031",
+    "side": "#e78031",
+    "bottom": "#cb712b"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_orange",
+   "key": "escaliers_beton_orange",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e78031",
+    "side": "#e78031",
+    "bottom": "#cb712b"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_orange",
+   "key": "terre_cuite_emaillee_orange",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f06000",
+    "side": "#f06000",
+    "bottom": "#cb5200"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_magenta",
+   "key": "dalle_laine_magenta",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c24cc0",
+    "side": "#c24cc0",
+    "bottom": "#ab43a9"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_magenta",
+   "key": "escaliers_laine_magenta",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c24cc0",
+    "side": "#c24cc0",
+    "bottom": "#ab43a9"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_magenta",
+   "key": "dalle_beton_magenta",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bd50bb",
+    "side": "#bd50bb",
+    "bottom": "#a646a5"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_magenta",
+   "key": "escaliers_beton_magenta",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bd50bb",
+    "side": "#bd50bb",
+    "bottom": "#a646a5"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_magenta",
+   "key": "terre_cuite_emaillee_magenta",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d21882",
+    "side": "#d21882",
+    "bottom": "#b2146e"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_bleu_clair",
+   "key": "dalle_laine_bleu_clair",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4ab0de",
+    "side": "#4ab0de",
+    "bottom": "#419bc3"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_bleu_clair",
+   "key": "escaliers_laine_bleu_clair",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4ab0de",
+    "side": "#4ab0de",
+    "bottom": "#419bc3"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_bleu_clair",
+   "key": "dalle_beton_bleu_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4eacd6",
+    "side": "#4eacd6",
+    "bottom": "#4597bc"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_bleu_clair",
+   "key": "escaliers_beton_bleu_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4eacd6",
+    "side": "#4eacd6",
+    "bottom": "#4597bc"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_bleu_clair",
+   "key": "terre_cuite_emaillee_bleu_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5d9bb7",
+    "side": "#5d9bb7",
+    "bottom": "#4f839c"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_jaune",
+   "key": "dalle_laine_jaune",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f8d23a",
+    "side": "#f8d23a",
+    "bottom": "#dab933"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_jaune",
+   "key": "escaliers_laine_jaune",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f8d23a",
+    "side": "#f8d23a",
+    "bottom": "#dab933"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_jaune",
+   "key": "dalle_beton_jaune",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eecb40",
+    "side": "#eecb40",
+    "bottom": "#d1b338"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_jaune",
+   "key": "escaliers_beton_jaune",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eecb40",
+    "side": "#eecb40",
+    "bottom": "#d1b338"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_jaune",
+   "key": "terre_cuite_emaillee_jaune",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f6a500",
+    "side": "#f6a500",
+    "bottom": "#d18c00"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_vert_clair",
+   "key": "dalle_laine_vert_clair",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#78c42a",
+    "side": "#78c42a",
+    "bottom": "#6aac25"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_vert_clair",
+   "key": "escaliers_laine_vert_clair",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#78c42a",
+    "side": "#78c42a",
+    "bottom": "#6aac25"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_vert_clair",
+   "key": "dalle_beton_vert_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b6e8b0",
+    "side": "#b6e8b0",
+    "bottom": "#a0cc9b"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_vert_clair",
+   "key": "escaliers_beton_vert_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b6e8b0",
+    "side": "#b6e8b0",
+    "bottom": "#a0cc9b"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_vert_clair",
+   "key": "terre_cuite_emaillee_vert_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#96b400",
+    "side": "#96b400",
+    "bottom": "#7f9900"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_rose",
+   "key": "dalle_laine_rose",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f09ab8",
+    "side": "#f09ab8",
+    "bottom": "#d388a2"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_rose",
+   "key": "escaliers_laine_rose",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f09ab8",
+    "side": "#f09ab8",
+    "bottom": "#d388a2"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_rose",
+   "key": "dalle_beton_rose",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e798b4",
+    "side": "#e798b4",
+    "bottom": "#cb869e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_rose",
+   "key": "escaliers_beton_rose",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e798b4",
+    "side": "#e798b4",
+    "bottom": "#cb869e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_rose",
+   "key": "terre_cuite_emaillee_rose",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f05b65",
+    "side": "#f05b65",
+    "bottom": "#cb4d56"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_grise",
+   "key": "dalle_laine_grise",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4e52",
+    "side": "#4a4e52",
+    "bottom": "#414548"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_grise",
+   "key": "escaliers_laine_grise",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4e52",
+    "side": "#4a4e52",
+    "bottom": "#414548"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_gris",
+   "key": "dalle_beton_gris",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4e5256",
+    "side": "#4e5256",
+    "bottom": "#45484c"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_gris",
+   "key": "escaliers_beton_gris",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4e5256",
+    "side": "#4e5256",
+    "bottom": "#45484c"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_grise",
+   "key": "terre_cuite_emaillee_grise",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#82513f",
+    "side": "#82513f",
+    "bottom": "#6f4535"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_gris_clair",
+   "key": "dalle_laine_gris_clair",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9c9c96",
+    "side": "#9c9c96",
+    "bottom": "#898984"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_gris_clair",
+   "key": "escaliers_laine_gris_clair",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9c9c96",
+    "side": "#9c9c96",
+    "bottom": "#898984"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_gris_clair",
+   "key": "dalle_beton_gris_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a9a94",
+    "side": "#9a9a94",
+    "bottom": "#888882"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_gris_clair",
+   "key": "escaliers_beton_gris_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a9a94",
+    "side": "#9a9a94",
+    "bottom": "#888882"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_gris_clair",
+   "key": "terre_cuite_emaillee_gris_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b88365",
+    "side": "#b88365",
+    "bottom": "#9d6f55"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_cyan",
+   "key": "dalle_laine_cyan",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a8a92",
+    "side": "#1a8a92",
+    "bottom": "#177980"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_cyan",
+   "key": "escaliers_laine_cyan",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a8a92",
+    "side": "#1a8a92",
+    "bottom": "#177980"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_cyan",
+   "key": "dalle_beton_cyan",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#228991",
+    "side": "#228991",
+    "bottom": "#1e7980"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_cyan",
+   "key": "escaliers_beton_cyan",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#228991",
+    "side": "#228991",
+    "bottom": "#1e7980"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_cyan",
+   "key": "terre_cuite_emaillee_cyan",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#468d7f",
+    "side": "#468d7f",
+    "bottom": "#3b786c"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_violette",
+   "key": "dalle_laine_violette",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a32aa",
+    "side": "#7a32aa",
+    "bottom": "#6b2c96"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_violette",
+   "key": "escaliers_laine_violette",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a32aa",
+    "side": "#7a32aa",
+    "bottom": "#6b2c96"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_violet",
+   "key": "dalle_beton_violet",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a38a7",
+    "side": "#7a38a7",
+    "bottom": "#6b3193"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_violet",
+   "key": "escaliers_beton_violet",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a38a7",
+    "side": "#7a38a7",
+    "bottom": "#6b3193"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_violette",
+   "key": "terre_cuite_emaillee_violette",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a31c8a",
+    "side": "#a31c8a",
+    "bottom": "#8a1875"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_bleue",
+   "key": "dalle_laine_bleue",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a42a0",
+    "side": "#3a42a0",
+    "bottom": "#333a8d"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_bleue",
+   "key": "escaliers_laine_bleue",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a42a0",
+    "side": "#3a42a0",
+    "bottom": "#333a8d"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_bleu",
+   "key": "dalle_beton_bleu",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#40479d",
+    "side": "#40479d",
+    "bottom": "#383e8a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_bleu",
+   "key": "escaliers_beton_bleu",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#40479d",
+    "side": "#40479d",
+    "bottom": "#383e8a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_bleue",
+   "key": "terre_cuite_emaillee_bleue",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#683d8e",
+    "side": "#683d8e",
+    "bottom": "#583479"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_marron",
+   "key": "dalle_laine_marron",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#784e2e",
+    "side": "#784e2e",
+    "bottom": "#6a4528"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_marron",
+   "key": "escaliers_laine_marron",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#784e2e",
+    "side": "#784e2e",
+    "bottom": "#6a4528"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_marron",
+   "key": "dalle_beton_marron",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#795235",
+    "side": "#795235",
+    "bottom": "#6a482f"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_marron",
+   "key": "escaliers_beton_marron",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#795235",
+    "side": "#795235",
+    "bottom": "#6a482f"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_marron",
+   "key": "terre_cuite_emaillee_marron",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a03c01",
+    "side": "#a03c01",
+    "bottom": "#883301"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_verte",
+   "key": "dalle_laine_verte",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#566e22",
+    "side": "#566e22",
+    "bottom": "#4c611e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_verte",
+   "key": "escaliers_laine_verte",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#566e22",
+    "side": "#566e22",
+    "bottom": "#4c611e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_vert",
+   "key": "dalle_beton_vert",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#596f2a",
+    "side": "#596f2a",
+    "bottom": "#4e6225"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_vert",
+   "key": "escaliers_beton_vert",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#596f2a",
+    "side": "#596f2a",
+    "bottom": "#4e6225"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_verte",
+   "key": "terre_cuite_emaillee_verte",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8b7002",
+    "side": "#8b7002",
+    "bottom": "#765f02"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_rouge",
+   "key": "dalle_laine_rouge",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a42a24",
+    "side": "#a42a24",
+    "bottom": "#902520"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_rouge",
+   "key": "escaliers_laine_rouge",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a42a24",
+    "side": "#a42a24",
+    "bottom": "#902520"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_rouge",
+   "key": "dalle_beton_rouge",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a1312b",
+    "side": "#a1312b",
+    "bottom": "#8e2b26"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_rouge",
+   "key": "escaliers_beton_rouge",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a1312b",
+    "side": "#a1312b",
+    "bottom": "#8e2b26"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_rouge",
+   "key": "terre_cuite_emaillee_rouge",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be1a00",
+    "side": "#be1a00",
+    "bottom": "#a21600"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:dalle_laine_noire",
+   "key": "dalle_laine_noire",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c1c22",
+    "side": "#1c1c22",
+    "bottom": "#19191e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_laine_noire",
+   "key": "escaliers_laine_noire",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c1c22",
+    "side": "#1c1c22",
+    "bottom": "#19191e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_beton_noir",
+   "key": "dalle_beton_noir",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#24242a",
+    "side": "#24242a",
+    "bottom": "#202025"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_beton_noir",
+   "key": "escaliers_beton_noir",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#24242a",
+    "side": "#24242a",
+    "bottom": "#202025"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_emaillee_noire",
+   "key": "terre_cuite_emaillee_noire",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#642f1d",
+    "side": "#642f1d",
+    "bottom": "#552818"
+   },
+   "style": 4
+  },
+  {
+   "id": "blokara:cuivre_sculpte",
+   "key": "cuivre_sculpte",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "agesTo": "cuivre_sculpte_terni",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre",
+   "key": "grille_cuivre",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "agesTo": "grille_cuivre_terni"
+  },
+  {
+   "id": "blokara:porte_cuivre",
+   "key": "porte_cuivre",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "porte_cuivre_terni"
+  },
+  {
+   "id": "blokara:trappe_cuivre",
+   "key": "trappe_cuivre",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "trappe_cuivre_terni"
+  },
+  {
+   "id": "blokara:chaine_cuivre",
+   "key": "chaine_cuivre",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "agesTo": "chaine_cuivre_terni"
+  },
+  {
+   "id": "blokara:lanterne_cuivre",
+   "key": "lanterne_cuivre",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "lanterne_cuivre_terni"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_terni",
+   "key": "cuivre_sculpte_terni",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "agesTo": "cuivre_sculpte_vert_de_gris",
+   "scrapesTo": "cuivre_sculpte",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_terni",
+   "key": "grille_cuivre_terni",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "agesTo": "grille_cuivre_vert_de_gris",
+   "scrapesTo": "grille_cuivre"
+  },
+  {
+   "id": "blokara:porte_cuivre_terni",
+   "key": "porte_cuivre_terni",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "porte_cuivre_vert_de_gris",
+   "scrapesTo": "porte_cuivre"
+  },
+  {
+   "id": "blokara:trappe_cuivre_terni",
+   "key": "trappe_cuivre_terni",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "trappe_cuivre_vert_de_gris",
+   "scrapesTo": "trappe_cuivre"
+  },
+  {
+   "id": "blokara:chaine_cuivre_terni",
+   "key": "chaine_cuivre_terni",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "agesTo": "chaine_cuivre_vert_de_gris",
+   "scrapesTo": "chaine_cuivre"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_terni",
+   "key": "lanterne_cuivre_terni",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "lanterne_cuivre_vert_de_gris",
+   "scrapesTo": "lanterne_cuivre"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_terni",
+   "key": "barreaux_cuivre_terni",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "barreaux_cuivre_vert_de_gris",
+   "scrapesTo": "barreaux_cuivre"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_vert_de_gris",
+   "key": "cuivre_sculpte_vert_de_gris",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "agesTo": "cuivre_sculpte_patine",
+   "scrapesTo": "cuivre_sculpte_terni",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_vert_de_gris",
+   "key": "grille_cuivre_vert_de_gris",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "agesTo": "grille_cuivre_patine",
+   "scrapesTo": "grille_cuivre_terni"
+  },
+  {
+   "id": "blokara:porte_cuivre_vert_de_gris",
+   "key": "porte_cuivre_vert_de_gris",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "porte_cuivre_patine",
+   "scrapesTo": "porte_cuivre_terni"
+  },
+  {
+   "id": "blokara:trappe_cuivre_vert_de_gris",
+   "key": "trappe_cuivre_vert_de_gris",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "trappe_cuivre_patine",
+   "scrapesTo": "trappe_cuivre_terni"
+  },
+  {
+   "id": "blokara:chaine_cuivre_vert_de_gris",
+   "key": "chaine_cuivre_vert_de_gris",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "agesTo": "chaine_cuivre_patine",
+   "scrapesTo": "chaine_cuivre_terni"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_vert_de_gris",
+   "key": "lanterne_cuivre_vert_de_gris",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "lanterne_cuivre_patine",
+   "scrapesTo": "lanterne_cuivre_terni"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_vert_de_gris",
+   "key": "barreaux_cuivre_vert_de_gris",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "barreaux_cuivre_patine",
+   "scrapesTo": "barreaux_cuivre_terni"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_patine",
+   "key": "cuivre_sculpte_patine",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "scrapesTo": "cuivre_sculpte_vert_de_gris",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_patine",
+   "key": "grille_cuivre_patine",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "scrapesTo": "grille_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:porte_cuivre_patine",
+   "key": "porte_cuivre_patine",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "porte_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:trappe_cuivre_patine",
+   "key": "trappe_cuivre_patine",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "trappe_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:chaine_cuivre_patine",
+   "key": "chaine_cuivre_patine",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "scrapesTo": "chaine_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_patine",
+   "key": "lanterne_cuivre_patine",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "lanterne_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_patine",
+   "key": "barreaux_cuivre_patine",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "barreaux_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:chaine",
+   "key": "chaine",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5a5f6a",
+    "side": "#4e535e",
+    "bottom": "#454a54"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:bloc_cuivre_cire",
+   "key": "bloc_cuivre_cire",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "scrapesTo": "bloc_cuivre"
+  },
+  {
+   "id": "blokara:cuivre_taille_cire",
+   "key": "cuivre_taille_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "scrapesTo": "cuivre_taille"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_cire",
+   "key": "escaliers_cuivre_taille_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_cire",
+   "key": "dalle_cuivre_taille_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille"
+  },
+  {
+   "id": "blokara:cuivre_terni_cire",
+   "key": "cuivre_terni_cire",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "scrapesTo": "cuivre_terni"
+  },
+  {
+   "id": "blokara:cuivre_taille_terni_cire",
+   "key": "cuivre_taille_terni_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "scrapesTo": "cuivre_taille_terni"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_terni_cire",
+   "key": "escaliers_cuivre_taille_terni_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille_terni"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_terni_cire",
+   "key": "dalle_cuivre_taille_terni_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille_terni"
+  },
+  {
+   "id": "blokara:cuivre_vert_de_gris_cire",
+   "key": "cuivre_vert_de_gris_cire",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "scrapesTo": "cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:cuivre_taille_vert_de_gris_cire",
+   "key": "cuivre_taille_vert_de_gris_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "scrapesTo": "cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_vert_de_gris_cire",
+   "key": "escaliers_cuivre_taille_vert_de_gris_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_vert_de_gris_cire",
+   "key": "dalle_cuivre_taille_vert_de_gris_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:cuivre_patine_cire",
+   "key": "cuivre_patine_cire",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "scrapesTo": "cuivre_patine"
+  },
+  {
+   "id": "blokara:cuivre_taille_patine_cire",
+   "key": "cuivre_taille_patine_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "scrapesTo": "cuivre_taille_patine"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_patine_cire",
+   "key": "escaliers_cuivre_taille_patine_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille_patine"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_patine_cire",
+   "key": "dalle_cuivre_taille_patine_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille_patine"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_cire",
+   "key": "barreaux_cuivre_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "barreaux_cuivre"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_cire",
+   "key": "ampoule_cuivre_cire",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 15,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "ampoule_cuivre"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_ternie_cire",
+   "key": "ampoule_cuivre_ternie_cire",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 12,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "ampoule_cuivre_ternie"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_vert_de_gris_cire",
+   "key": "ampoule_cuivre_vert_de_gris_cire",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 8,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "ampoule_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_patinee_cire",
+   "key": "ampoule_cuivre_patinee_cire",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 4,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "ampoule_cuivre_patinee"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_cire",
+   "key": "cuivre_sculpte_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "scrapesTo": "cuivre_sculpte",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_cire",
+   "key": "grille_cuivre_cire",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "scrapesTo": "grille_cuivre"
+  },
+  {
+   "id": "blokara:porte_cuivre_cire",
+   "key": "porte_cuivre_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "porte_cuivre"
+  },
+  {
+   "id": "blokara:trappe_cuivre_cire",
+   "key": "trappe_cuivre_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "trappe_cuivre"
+  },
+  {
+   "id": "blokara:chaine_cuivre_cire",
+   "key": "chaine_cuivre_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "scrapesTo": "chaine_cuivre"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_cire",
+   "key": "lanterne_cuivre_cire",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "lanterne_cuivre"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_terni_cire",
+   "key": "cuivre_sculpte_terni_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "scrapesTo": "cuivre_sculpte_terni",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_terni_cire",
+   "key": "grille_cuivre_terni_cire",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "scrapesTo": "grille_cuivre_terni"
+  },
+  {
+   "id": "blokara:porte_cuivre_terni_cire",
+   "key": "porte_cuivre_terni_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "porte_cuivre_terni"
+  },
+  {
+   "id": "blokara:trappe_cuivre_terni_cire",
+   "key": "trappe_cuivre_terni_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "trappe_cuivre_terni"
+  },
+  {
+   "id": "blokara:chaine_cuivre_terni_cire",
+   "key": "chaine_cuivre_terni_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "scrapesTo": "chaine_cuivre_terni"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_terni_cire",
+   "key": "lanterne_cuivre_terni_cire",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "lanterne_cuivre_terni"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_terni_cire",
+   "key": "barreaux_cuivre_terni_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "barreaux_cuivre_terni"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_vert_de_gris_cire",
+   "key": "cuivre_sculpte_vert_de_gris_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "scrapesTo": "cuivre_sculpte_vert_de_gris",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_vert_de_gris_cire",
+   "key": "grille_cuivre_vert_de_gris_cire",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "scrapesTo": "grille_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:porte_cuivre_vert_de_gris_cire",
+   "key": "porte_cuivre_vert_de_gris_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "porte_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:trappe_cuivre_vert_de_gris_cire",
+   "key": "trappe_cuivre_vert_de_gris_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "trappe_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:chaine_cuivre_vert_de_gris_cire",
+   "key": "chaine_cuivre_vert_de_gris_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "scrapesTo": "chaine_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_vert_de_gris_cire",
+   "key": "lanterne_cuivre_vert_de_gris_cire",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "lanterne_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_vert_de_gris_cire",
+   "key": "barreaux_cuivre_vert_de_gris_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "barreaux_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:cuivre_sculpte_patine_cire",
+   "key": "cuivre_sculpte_patine_cire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "scrapesTo": "cuivre_sculpte_patine",
+   "style": 1
+  },
+  {
+   "id": "blokara:grille_cuivre_patine_cire",
+   "key": "grille_cuivre_patine_cire",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "scrapesTo": "grille_cuivre_patine"
+  },
+  {
+   "id": "blokara:porte_cuivre_patine_cire",
+   "key": "porte_cuivre_patine_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "porte_cuivre_patine"
+  },
+  {
+   "id": "blokara:trappe_cuivre_patine_cire",
+   "key": "trappe_cuivre_patine_cire",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "trappe_cuivre_patine"
+  },
+  {
+   "id": "blokara:chaine_cuivre_patine_cire",
+   "key": "chaine_cuivre_patine_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "chain",
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "scrapesTo": "chaine_cuivre_patine"
+  },
+  {
+   "id": "blokara:lanterne_cuivre_patine_cire",
+   "key": "lanterne_cuivre_patine_cire",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2f7a2a",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "lanterne_cuivre_patine"
+  },
+  {
+   "id": "blokara:barreaux_cuivre_patine_cire",
+   "key": "barreaux_cuivre_patine_cire",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "barreaux_cuivre_patine"
+  },
+  {
+   "id": "blokara:pierre_sculptee",
+   "key": "pierre_sculptee",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#808080",
+    "side": "#808080",
+    "bottom": "#717171"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:pierre_noire_sculptee",
+   "key": "pierre_noire_sculptee",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#363034",
+    "side": "#363034",
+    "bottom": "#302a2e"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:ardoisombre_sculptee",
+   "key": "ardoisombre_sculptee",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#48484f",
+    "side": "#48484f",
+    "bottom": "#48484f"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:tuf_sculpte",
+   "key": "tuf_sculpte",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#71726b",
+    "side": "#71726b",
+    "bottom": "#63645e"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:briques_tuf_sculptees",
+   "key": "briques_tuf_sculptees",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e6f68",
+    "side": "#6e6f68",
+    "bottom": "#61625c"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:gres_sculpte",
+   "key": "gres_sculpte",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0d29a",
+    "side": "#d6c48a",
+    "bottom": "#e0d29a"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:gres_rouge_sculpte",
+   "key": "gres_rouge_sculpte",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#b45f2c",
+    "bottom": "#9e5427"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:quartz_sculpte",
+   "key": "quartz_sculpte",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece6dc",
+    "side": "#ece6dc",
+    "bottom": "#d0cac2"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:briques_ardentes_sculptees",
+   "key": "briques_ardentes_sculptees",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   },
+   "style": 1
+  },
+  {
+   "id": "blokara:pilier_quartz",
+   "key": "pilier_quartz",
+   "pattern": "hay",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece6dc",
+    "side": "#ece6dc",
+    "bottom": "#d0cac2"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   },
+   "style": 2
+  },
+  {
+   "id": "blokara:briques_ardentes_fissurees",
+   "key": "briques_ardentes_fissurees",
+   "pattern": "stone_bricks_cracked",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   }
+  },
+  {
+   "id": "blokara:briques_ardentes_rouges",
+   "key": "briques_ardentes_rouges",
+   "pattern": "nether_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5e1518",
+    "side": "#5e1518",
+    "bottom": "#541215"
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_ardentes_rouges",
+   "key": "escaliers_briques_ardentes_rouges",
+   "pattern": "nether_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5e1518",
+    "side": "#5e1518",
+    "bottom": "#541215"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_ardentes_rouges",
+   "key": "dalle_briques_ardentes_rouges",
+   "pattern": "nether_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5e1518",
+    "side": "#5e1518",
+    "bottom": "#541215"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_ardentes_rouges",
+   "key": "muret_briques_ardentes_rouges",
+   "pattern": "nether_bricks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5e1518",
+    "side": "#5e1518",
+    "bottom": "#541215"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:ardoisombre_renforcee",
+   "key": "ardoisombre_renforcee",
+   "pattern": "obsidian",
+   "layer": "opaque",
+   "hardness": 55,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "diamant",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4d55",
+    "side": "#3a3c42",
+    "bottom": "#4a4d55"
+   }
+  },
+  {
+   "id": "blokara:basalte_lisse",
+   "key": "basalte_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4a50",
+    "side": "#4a4a50",
+    "bottom": "#424248"
+   }
+  },
+  {
+   "id": "blokara:verre_teinte",
+   "key": "verre_teinte",
+   "pattern": "glass",
+   "layer": "translucent",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2e2836",
+    "side": "#2e2836",
+    "bottom": "#292430"
+   },
+   "blocksLight": true
   }
  ]
 }
