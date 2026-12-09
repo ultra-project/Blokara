@@ -791,3 +791,54 @@ body.cinematic::before, body.cinematic::after { height: 11vh; }
 @media (prefers-reduced-motion: reduce) { .loader-grid .lc, .loader-hop i { animation: none; } }
 .creative-list .chunks { display: flex; flex-direction: column; gap: 6px; }
 .creative-list .inv-grid.chunk { content-visibility: auto; contain-intrinsic-size: auto 290px; }
+
+/* --- Étiquette (src/ui/NameTagEditor.js) ------------------------------------------------- */
+.nametag-board { background: linear-gradient(#efe4c8, #d8c8a0); box-shadow: inset 0 0 0 3px rgba(90, 80, 60, 0.35); }
+.nametag-input { font-family: monospace; letter-spacing: 1px; }
+.sign-actions .btn + .btn { margin-left: 10px; }
+
+/* --- Sacs (src/gameplay/sacs.js) ------------------------------------------------------------ */
+.slot.bump img { animation: bundle-bump 0.32s steps(6) both; }
+@keyframes bundle-bump {
+  0% { transform: scale(1, 1); }
+  30% { transform: scale(1.18, 0.78) translateY(10%); }
+  60% { transform: scale(0.9, 1.14) translateY(-8%); }
+  100% { transform: scale(1, 1); }
+}
+.bundle-list { display: inline-flex; gap: 3px; margin-left: 8px; vertical-align: middle; flex-wrap: wrap; }
+.bundle-item { position: relative; width: 22px; height: 22px; background: rgba(0, 0, 0, 0.18); border-radius: 3px; }
+.bundle-item img { width: 100%; height: 100%; image-rendering: pixelated; }
+.bundle-item b { position: absolute; right: 0; bottom: -2px; font: 700 10px var(--body); color: #fff; text-shadow: 1px 1px 0 #000; }
+
+/* --- Livres (src/ui/BookScreen.js) : cuir et papier en gros pixels ---------------------------- */
+#book-screen .book { position: relative; width: 430px; padding: 22px 22px 16px; border-radius: 6px;
+  background: var(--leather) 0 0 / 64px 64px; image-rendering: pixelated;
+  outline: 3px dashed #d6aa50; outline-offset: -9px;
+  box-shadow: 0 0 0 4px #3a1e0e, 0 18px 40px rgba(0, 0, 0, 0.55); animation: book-open 0.36s steps(6) both; }
+@keyframes book-open { from { transform: perspective(900px) rotateY(-70deg) scale(0.8); opacity: 0; } to { transform: none; opacity: 1; } }
+#book-screen .book-page { position: relative; height: 420px; padding: 16px 20px; box-sizing: border-box;
+  background: var(--paper) 0 0 / 100% 100%; image-rendering: pixelated; box-shadow: inset -6px 0 0 rgba(120, 90, 50, 0.18), 0 0 0 3px #d8c49a; perspective: 1200px; }
+#book-screen .book-head { display: flex; justify-content: space-between; font: 700 13px monospace; color: #6a4a2a; margin-bottom: 10px; }
+#book-screen .book-text, #book-screen .book-read { width: 100%; height: 340px; box-sizing: border-box; border: 0; outline: none; resize: none;
+  background: transparent; font: 16px/1.45 monospace; color: #2a1c10; white-space: pre-wrap; overflow-wrap: anywhere; }
+#book-screen.reading .book-text, #book-screen:not(.reading) .book-read, #book-screen.signing .book-text { display: none; }
+#book-screen .book-sign { display: flex; flex-direction: column; gap: 12px; padding-top: 30px; font: 700 14px monospace; color: #4a2e18; }
+#book-screen .book-sign input { display: block; width: 100%; margin-top: 4px; padding: 6px 8px; box-sizing: border-box; border: 0; border-bottom: 3px solid #8a5a2a;
+  background: rgba(255, 250, 235, 0.6); font: 16px monospace; color: #2a1c10; outline: none; }
+#book-screen .book-sign p { font-weight: 400; font-size: 12px; color: #7a5a3a; }
+#book-screen .shake { animation: book-shake 0.35s steps(4); }
+@keyframes book-shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+#book-screen .book-nav { display: flex; justify-content: space-between; margin: 10px 4px 0; }
+#book-screen .book-btn { width: 44px; height: 30px; border: 0; border-radius: 3px; background: #e8d4a4; color: #5a3416; font-size: 16px;
+  box-shadow: 0 3px 0 #6a3e1c; cursor: pointer; }
+#book-screen .book-btn:disabled { opacity: 0.35; cursor: default; }
+#book-screen .book-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+#book-screen .page-flip { position: absolute; inset: 0; padding: 42px 20px 16px; box-sizing: border-box; pointer-events: none; opacity: 0;
+  background: var(--paper) 0 0 / 100% 100%; image-rendering: pixelated; font: 16px/1.45 monospace; color: #2a1c10; white-space: pre-wrap;
+  overflow: hidden; backface-visibility: hidden; }
+#book-screen .page-flip.fwd { transform-origin: left center; }
+#book-screen .page-flip.back { transform-origin: right center; }
+#book-screen .page-flip.fwd.go { animation: page-fwd 0.42s steps(7) both; }
+#book-screen .page-flip.back.go { animation: page-back 0.42s steps(7) both; }
+@keyframes page-fwd { 0% { opacity: 1; transform: rotateY(0); filter: brightness(1); } 100% { opacity: 1; transform: rotateY(-180deg); filter: brightness(0.6); } }
+@keyframes page-back { 0% { opacity: 1; transform: rotateY(0); filter: brightness(1); } 100% { opacity: 1; transform: rotateY(180deg); filter: brightness(0.6); } }

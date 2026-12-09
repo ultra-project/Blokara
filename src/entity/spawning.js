@@ -144,7 +144,7 @@ export const BIOME_SPAWNS = {
   desert: { passive: [['dromadaire', 2], ['lapin', 1]], hostile: DESERT_HOSTILES },
   badlands: { passive: [['tatou', 2], ['lapin', 1]], hostile: DESERT_HOSTILES },
   marais: { passive: [['grenouille', 3], ['cochon', 1], ['poulet', 1], ['vache', 1], ['canard', 3], ['moussard', 1], ['lucine', 1.5]], water: [['poisson', 1]], hostile: SWAMP_HOSTILES, slimes: true },
-  champs_champignons: { passive: [['vache', 1]], hostile: [] },
+  champs_champignons: { passive: [['vache_champignon', 1]], hostile: [] },
   prairie_alpine: { passive: [['lama', 1], ['cheval', 1], ['lapin', 3], ['mouton', 3], ['chevre', 2], ['vache', 1], ['papillon', 2], ['cerf', 1], ['fouisseur', 0.5]], hostile: OPEN_HOSTILES },
   montagnes: { passive: [['lama', 2], ['chevre', 4], ['mouton', 2], ['vache', 1]] },
   pics_enneiges: { passive: [['chevre', 4], ['lapin', 1], ['ours_polaire', 1], ['bonhomme_givre', 0.4]], hostile: COLD_HOSTILES },

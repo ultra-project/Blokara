@@ -50,6 +50,10 @@ import {
 import { findGround } from './ai.js';
 import { carryItems } from './ai-inventees.js';
 import { Vehicle } from './Vehicle.js';
+import { MOB_INTERACTIONS, ENTITY_TICKERS } from './hooks.js';
+
+/** Données propres d'une pile ramassée (contenu d'une boîte ou d'un sac, texte d'un livre). */
+const extraOf = (s) => (s.contents || s.book ? { ...(s.contents ? { contents: s.contents } : {}), ...(s.book ? { book: s.book } : {}) } : null);
 import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
 import { PrimedDynamite, CHAIN_FUSE, DYNAMITE_FUSE } from './PrimedDynamite.js';
@@ -224,6 +228,7 @@ export class EntityManager {
     this.updateItems();
     carryItems(this.items);
     for (const m of this.mobs) if (!m.frozen && m.alive && (m.base.digs || m.base.teleports)) specialTick(this, m);
+    for (const fn of ENTITY_TICKERS) fn(this);
 
     // 3. Apparitions et disparitions.
     if (this.spawning) this.updateSpawning();
@@ -299,6 +304,7 @@ export class EntityManager {
 
   sweep() {
     for (const v of this.vehicles) if (v.removed && v.rider) v.rider.dismount?.();
+    for (const m of this.mobs) if ((m.removed || m.dead) && m.rider) m.rider.dismount?.();
     for (const list of [this.mobs, this.arrows, this.fireballs, this.dynamites, this.vehicles]) {
       for (let i = list.length - 1; i >= 0; i--) {
         if (!list[i].removed) continue;
@@ -388,7 +394,7 @@ export class EntityManager {
   pickEntity(origin, dir, maxDist) {
     let best = null, bestT = maxDist;
     for (const m of this.mobs) {
-      if (m.dead || m.removed || m.frozen) continue;
+      if (m.dead || m.removed || m.frozen || m.rider) continue; // pas la monture sous le cavalier
       const p = m.position, hw = m.spec.width / 2 + 0.05;
       const t = rayBox(origin, dir, p.x - hw, p.y, p.z - hw, p.x + hw, p.y + m.spec.height + 0.05, p.z + hw);
       if (t !== null && t <= bestT) { bestT = t; best = m; }
@@ -623,11 +629,11 @@ export class EntityManager {
    * Flèche tirée par le joueur dans la direction de son regard. `speed` : fraction de la vitesse d'une
    * flèche (1 = 26 blocs/s), `damage` : dégâts à l'impact.
    */
-  shootPlayerArrow(player, speed, damage) {
+  shootPlayerArrow(player, speed, damage, payload = null) {
     const dir = player.lookDir.clone().normalize();
     const eye = player.eye ?? new THREE.Vector3(player.position.x, player.position.y + (player.eyeHeight ?? 1.62), player.position.z);
     const from = new THREE.Vector3(eye.x, eye.y - 0.1, eye.z).addScaledVector(dir, 0.5);
-    const arrow = new Arrow(from, dir.multiplyScalar(ARROW_SPEED * speed), { shooter: player, damage });
+    const arrow = new Arrow(from, dir.multiplyScalar(ARROW_SPEED * speed), { shooter: player, damage, payload });
     if (this.scene) arrow.attach(this.group);
     this.arrows.push(arrow);
     return arrow;
@@ -650,6 +656,21 @@ export class EntityManager {
   arrowHitMob(arrow, mob) {
     const v = arrow.velocity;
     return mob.hurt(arrow.damage, { x: v.x, z: v.z }, { attacker: arrow.shooter, knockback: 0.5 });
+  }
+
+  /**
+   * Flèche à effet qui touche `target` (joueur ou créature) en `at` : l'effet de la potion, au huitième de sa
+   * durée (soin : moitié de la potion), et une gerbe de carrés colorés.
+   */
+  arrowEffect(arrow, target, at) {
+    const e = arrow.effect;
+    if (!e || !target) return;
+    if (target === this.player) {
+      const v = target.vitals;
+      if (e.type === 'soin') v?.addEffect?.('soin', 0, { amount: Math.max(1, Math.round((e.amount ?? 4) / 2)) });
+      else v?.addEffect?.(e.type, Math.max(3, Math.round((e.seconds ?? 0) / 8)), { amount: e.amount });
+    } else target.applyEffect?.(e, arrow.color);
+    events.emit('arrow:effect', { x: at.x, y: at.y, z: at.z, color: arrow.color, target });
   }
 
   /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre, 'boulette' : papier). */
@@ -753,6 +774,8 @@ export class EntityManager {
     if (entity instanceof Vehicle) return this.mount(entity, player);
     if (!(entity instanceof Mob) || !entity.alive || !player) return false;
     const held = player.heldItem?.key ?? player.selectedStack?.id ?? null;
+    // Étiquette, laisse, selle, monture (src/gameplay/attelage.js) : avant les gestes propres aux espèces.
+    for (const fn of MOB_INTERACTIONS) if (fn({ manager: this, mob: entity, player, held })) return true;
     const s = entity.base, p = entity.position;
     const top = p.y + entity.spec.height + 0.25;
 
@@ -810,7 +833,7 @@ export class EntityManager {
       return true;
     }
 
-    if (held === 'seau' && entity.type === 'vache' && !entity.baby) {
+    if (held === 'seau' && (entity.type === 'vache' || entity.type === 'vache_champignon') && !entity.baby) {
       // Traite : le seau vide devient un seau de lait.
       if (!player.creative && player.mode !== 'creatif' && player.inventory) {
         const slot = player.selected ?? 0;
@@ -819,6 +842,29 @@ export class EntityManager {
       }
       events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, milk: true });
       return true;
+    }
+
+    if (entity.type === 'vache_champignon' && !entity.baby) {
+      // Bol : un ragoût de champignons. Cisailles : la vache perd ses champignons et redevient une vache.
+      if (held === 'bol') {
+        this.consumeHeld(player);
+        if (player.inventory?.add?.('ragout_champignons', 1) > 0) this.spawnItem(p.x, p.y + 1, p.z, { id: 'ragout_champignons', count: 1 });
+        events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, milk: true });
+        return true;
+      }
+      if (held === 'cisailles') {
+        const shroom = entity.variant === 'brune' ? 'champignon_brun' : 'champignon_rouge';
+        for (let i = 0; i < 5; i++) {
+          const a = (i / 5) * Math.PI * 2;
+          this.spawnItem(p.x, p.y + 1.3, p.z, { id: shroom, count: 1 }, { velocity: { x: Math.cos(a) * 2, y: 4, z: Math.sin(a) * 2 } });
+        }
+        player.useDurability?.(player.selected, 1);
+        const cow = this.spawnMob('vache', p.x, p.y, p.z, { yaw: entity.yaw, variant: 'tempere' });
+        if (entity.name) cow.name = entity.name;
+        entity.removed = true;
+        events.emit('mob:unshroom', { x: p.x, y: p.y, z: p.z, h: entity.spec.height, w: entity.spec.width, brown: entity.variant === 'brune' });
+        return true;
+      }
     }
 
     if (held === 'cisailles' && entity.type === 'mouton') {
@@ -1308,7 +1354,7 @@ export class EntityManager {
       if (Math.abs(p.x - q.x) > hw || Math.abs(p.z - q.z) > hw) continue;
       if (p.y < q.y - 0.5 || p.y > q.y + (pl.height ?? 1.8) + 0.5) continue;
       const had = it.stack.count;
-      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench, it.stack.contents ? { contents: it.stack.contents } : null);
+      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench, extraOf(it.stack));
       if (left < had) events.emit('item:pickup', { id: it.stack.id, count: had - Math.max(0, left) });
       if (left <= 0) it.removed = true;
       else if (left < had) it.stack.count = left;
@@ -1678,7 +1724,7 @@ export class EntityManager {
     const p = this.player.position;
     const chunks = this.world.chunks;
     for (const m of this.mobs) {
-      if (m.dead || m.tamed) continue;
+      if (m.dead || m.tamed || m.name || m.saddled || m.leash) continue;
       const dist = m.position.distanceTo(p);
       if (m.base.persists) { if (dist > 256) m.removed = true; continue; } // prévenu, boss : seulement très loin
       if (m.category === 'hostile') {
@@ -1700,8 +1746,8 @@ export class EntityManager {
   serialize() {
     const p = this.player?.position;
     const near = (e) => !p || e.position.distanceToSquared(p) < SAVE_RADIUS * SAVE_RADIUS;
-    const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed ? 1e9 : 0);
-    const kept = (m) => m.category === 'passive' || m.category === 'villager';
+    const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed || e.name || e.saddled ? 1e9 : 0);
+    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name;
     const mobs = this.mobs.filter((m) => m.alive && kept(m) && near(m))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_MOBS).map((m) => m.serialize());
     const items = this.items.filter((it) => !it.removed && near(it))
@@ -1727,10 +1773,14 @@ export class EntityManager {
       mob.sitting = m.si === 1 && mob.tamed;
       if (m.cd > 0) mob.breedCooldown = Math.min(BREED_COOLDOWN, Math.floor(m.cd));
       if (Array.isArray(m.a) && m.a.every(Number.isFinite)) mob.anchor = { x: m.a[0], z: m.a[1], radius: m.a[2] || VILLAGE_RADIUS };
+      if (typeof m.nm === 'string' && m.nm.trim()) mob.name = m.nm.slice(0, 32);
+      if (m.se === 1) mob.saddled = true;
+      if (Array.isArray(m.lf) && m.lf.length === 3 && m.lf.every(Number.isInteger)) mob.leash = { x: m.lf[0], y: m.lf[1], z: m.lf[2] };
+      else if (m.lp === 1) mob.leash = { player: true };
     }
     for (const it of Array.isArray(data.items) ? data.items.slice(0, SAVE_MAX_ITEMS) : []) {
       if (![it.x, it.y, it.z].every(Number.isFinite)) continue;
-      this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage, ench: it.ench },
+      this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage, ench: it.ench, contents: Array.isArray(it.contents) ? it.contents : undefined, book: it.book && typeof it.book === 'object' ? it.book : undefined },
         { velocity: { x: 0, y: 0, z: 0 }, age: it.age > 0 ? it.age : 0 });
     }
     for (const v of Array.isArray(data.vehicles) ? data.vehicles.slice(0, SAVE_MAX_ITEMS) : []) {

@@ -6,6 +6,7 @@ import { SPECIES } from '../entity/species.js';
 /** Couleurs [coquille, taches] de chaque œuf, inspirées du pelage ou de la tenue de la créature. */
 export const EGG_COLORS = {
   vache: ['#4a3626', '#e8e2d6'],
+  vache_champignon: ['#a8241c', '#e8e0d4'],
   cochon: ['#f0a8a0', '#c8706a'],
   mouton: ['#ece8e0', '#f6c8b8'],
   poulet: ['#eeeeee', '#d83a2a'],

@@ -18,6 +18,9 @@ import './fonctionnels.js';                // pupitre, chaudron, tourne-disque, 
 import './mobilier.js';                   // pancartes, étagères, cadres, pot de fleurs, tableaux, échafaudage, lit de paille
 import './vegetation.js';                 // concrétions, cornichons de mer, citrouilles sculptées, druses d'améthyste
 import './objets.js';
+import './attelage.js';
+import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
+import './livres.js';                 // livre et plume, livre écrit               // étiquette, laisse, selle et montures
 import { registerThrowableItems } from './throwables.js'; // potions jetables et persistantes, fusées
 import { ITEMS as ALL_ITEMS } from '../items/items.js';
 registerThrowableItems(Object.values(ALL_ITEMS));                     // pinceau et archéologie, talisman de survie, corne d'appel, cartes

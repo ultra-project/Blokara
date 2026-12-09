@@ -488,6 +488,210 @@ export class ParticleSystem {
     if (sort === 1 && Math.random() < dt * 1.5) this.ember(x + rnd(-0.2, 0.2), y + 1.02, z + rnd(-0.2, 0.2), false, 1.3);
   }
 
+  // --- Lot 6a : créatures --------------------------------------------------------------------------------
+
+  /**
+   * Vache à champignons tondue : les chapeaux éclatent en fragments colorés, puis un nuage de spores pâles
+   * monte en tourbillon et retombe doucement.
+   */
+  sporeBurst(x, y, z, h = 1.4, w = 0.9, brown = false) {
+    const cap = brown ? [0.6, 0.41, 0.27] : [0.82, 0.16, 0.13];
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(1.5, 4);
+      const white = !brown && i % 4 === 0;
+      this.pool.spawn(x + rnd(-w / 2, w / 2), y + h, z + rnd(-w / 2, w / 2), Math.cos(a) * s, rnd(2, 5), Math.sin(a) * s,
+        rnd(0.6, 1), rnd(0.07, 0.13), white ? 0.98 : cap[0], white ? 0.96 : cap[1], white ? 0.92 : cap[2], 1,
+        SHAPE.SQUARE, GRAVITY * 0.7, 0.6, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 70; i++) {
+      const a = (i / 70) * Math.PI * 6, r = 0.3 + (i / 70) * w;
+      this.pool.spawn(x + Math.cos(a) * r, y + h * 0.7 + (i / 70) * 0.8, z + Math.sin(a) * r, -Math.sin(a) * 1.2, rnd(0.6, 1.4), Math.cos(a) * 1.2,
+        rnd(1.2, 2), rnd(0.05, 0.09), 0.92, 0.9, 0.84, 0.85, i % 5 ? SHAPE.SQUARE : SHAPE.SOFT, -0.1, 1.2, FLAG.FADE);
+    }
+  }
+
+  // --- Lot 5e : sacs et livres -----------------------------------------------------------------------------
+
+  /** Sac vidé : bouffée de poussière de cuir, puis une gerbe de petits carrés qui suit les objets lancés. */
+  bundleEmpty(x, y, z, dx, dz, color = 0xa0703c) {
+    const [r, g, b] = hexRgb(color);
+    for (let i = 0; i < 26; i++) {
+      const a = rnd(-0.9, 0.9), s = rnd(1.5, 3.5);
+      const vx = (dx * Math.cos(a) - dz * Math.sin(a)) * s, vz = (dz * Math.cos(a) + dx * Math.sin(a)) * s;
+      const k = rnd(0.75, 1.15);
+      this.pool.spawn(x, y, z, vx, rnd(1, 3.5), vz, rnd(0.5, 0.9), rnd(0.06, 0.11),
+        Math.min(1, r * k), Math.min(1, g * k), Math.min(1, b * k), 1, SHAPE.SQUARE, GRAVITY * 0.6, 0.8, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 10; i++) {
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(-0.1, 0.2), z + rnd(-0.2, 0.2), rnd(-0.6, 0.6), rnd(0.3, 1), rnd(-0.6, 0.6),
+        rnd(0.6, 1), rnd(0.1, 0.18), 0.85, 0.78, 0.66, 0.7, SHAPE.SQUARE, -0.3, 1.5, FLAG.FADE);
+    }
+  }
+
+  /** Livre signé : petite pluie dorée en spirale devant le joueur. */
+  bookSigned(x, y, z) {
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 4, rr = 0.25 + i * 0.008;
+      this.pool.spawn(x + Math.cos(a) * rr, y - 0.3 + i * 0.015, z + Math.sin(a) * rr, -Math.sin(a) * 0.8, 0.6, Math.cos(a) * 0.8,
+        rnd(0.7, 1.1), rnd(0.03, 0.05), 1, 0.85, 0.35, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, 0.2, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  // --- Lot 5d : flèches à effets, étiquette, selle, monture, laisse ------------------------------------------
+
+  /** Traînée d'une flèche à effet : carrés de la couleur de la potion qui se détachent et retombent en tournoyant. */
+  arrowTrail(x, y, z, vx, vy, vz, color) {
+    const [r, g, b] = hexRgb(color);
+    for (let i = 0; i < 3; i++) {
+      const t = Math.random() * 0.05;
+      this.pool.spawn(x - vx * t + rnd(-0.04, 0.04), y - vy * t + rnd(-0.04, 0.04), z - vz * t + rnd(-0.04, 0.04),
+        rnd(-0.5, 0.5), rnd(-0.2, 0.7), rnd(-0.5, 0.5), rnd(0.35, 0.65), rnd(0.05, 0.09),
+        r, g, b, 0.95, i === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 2, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Impact d'une flèche à effet : éclair, étoile de carrés colorés, anneau qui s'élargit, pluie de carrés. */
+  arrowEffect(x, y, z, color) {
+    const [r, g, b] = hexRgb(color);
+    this.pool.spawn(x, y, z, 0, 0, 0, 0.25, 0.7, Math.min(1, r * 1.3), Math.min(1, g * 1.3), Math.min(1, b * 1.3), 0.9, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    for (let i = 0; i < 48; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), q = Math.sqrt(1 - u * u), s = rnd(2.5, 5.5), k = rnd(0.8, 1.25);
+      this.pool.spawn(x, y, z, Math.cos(a) * q * s, u * s + 1, Math.sin(a) * q * s, rnd(0.5, 0.95), rnd(0.08, 0.15),
+        Math.min(1, r * k), Math.min(1, g * k), Math.min(1, b * k), 0.95, i % 6 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 6, 2.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 28; i++) {
+      const a = (i / 28) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 4.5, 0, Math.sin(a) * 4.5, 0.45, 0.08, r, g, b, 0.85, SHAPE.SQUARE, 0, 3, FLAG.FADE);
+    }
+    setTimeout(() => {
+      for (let i = 0; i < 18; i++) {
+        this.pool.spawn(x + rnd(-0.7, 0.7), y + rnd(0.3, 0.9), z + rnd(-0.7, 0.7), 0, rnd(-0.5, 0), 0, rnd(0.6, 1), rnd(0.05, 0.09),
+          r, g, b, 0.9, SHAPE.SQUARE, 3, 1, FLAG.FADE | FLAG.SHRINK | FLAG.COLLIDE);
+      }
+    }, 120);
+  }
+
+  /** Créature sous l'effet d'une flèche : carrés colorés qui montent en spirale autour d'elle. */
+  mobEffect(x, y, z, h, w, color, age) {
+    const [r, g, b] = hexRgb(color);
+    const rad = (w ?? 0.6) * 0.6 + 0.12;
+    for (let k = 0; k < 2; k++) {
+      const a = age * 0.45 + k * Math.PI;
+      this.pool.spawn(x + Math.cos(a) * rad, y + rnd(0, (h ?? 1) * 0.5), z + Math.sin(a) * rad,
+        -Math.sin(a) * 0.9, rnd(0.9, 1.5), Math.cos(a) * 0.9, rnd(0.6, 0.9), rnd(0.05, 0.085),
+        r, g, b, 0.9, k ? SHAPE.SQUARE : SHAPE.GLOW, -0.4, 0.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Créature nommée : une spirale de confettis dorés carrés s'enroule autour d'elle de bas en haut, puis
+   * éclate en étoile au-dessus de sa tête, là où le nom apparaît.
+   */
+  named(x, y, z, h = 1, w = 0.6) {
+    const gold = [[1, 0.84, 0.3], [1, 0.95, 0.62], [0.95, 0.68, 0.18], [1, 1, 1]];
+    const rad = Math.max(0.55, w * 0.85), N = 84;
+    for (let j = 0; j < 7; j++) {
+      setTimeout(() => {
+        for (let k = 0; k < 12; k++) {
+          const n = j * 12 + k, a = (n / N) * Math.PI * 6, c = gold[n % gold.length];
+          this.pool.spawn(x + Math.cos(a) * rad, y + (n / N) * (h + 0.4), z + Math.sin(a) * rad,
+            -Math.sin(a) * 1.6, 0.5, Math.cos(a) * 1.6, rnd(0.8, 1.2), rnd(0.08, 0.13),
+            c[0], c[1], c[2], 1, n % 7 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 0.4, 1, FLAG.FADE | FLAG.SHRINK);
+        }
+      }, j * 55);
+    }
+    setTimeout(() => {
+      const top = y + h + 0.55;
+      for (let i = 0; i < 4; i++) this.pool.spawn(x, top, z, 0, 0, 0, 0.35, 0.9 - i * 0.15, 1, 0.9, 0.5, 0.8, SHAPE.GLOW, 0, 0, FLAG.FADE);
+      for (let i = 0; i < 40; i++) {
+        const a = (i / 40) * Math.PI * 2, s = i % 2 ? 3.6 : 2.2, c = gold[i % gold.length];
+        this.pool.spawn(x, top, z, Math.cos(a) * s, rnd(0.5, 2.5), Math.sin(a) * s, rnd(0.6, 1), rnd(0.07, 0.12),
+          c[0], c[1], c[2], 1, SHAPE.SQUARE, 4, 1.6, FLAG.FADE | FLAG.SHRINK);
+      }
+    }, 420);
+  }
+
+  /** Selle posée : éclats de cuir qui tombent avec elle, puis au rebond une bouffée de poussière en anneau. */
+  saddle(x, y, z, h = 1.4, w = 1) {
+    for (let i = 0; i < 20; i++) {
+      const k = rnd(0.7, 1.1);
+      this.pool.spawn(x + rnd(-w / 2, w / 2), y + h + rnd(0.5, 1.1), z + rnd(-0.4, 0.4), rnd(-0.3, 0.3), rnd(-3, -1.5), rnd(-0.3, 0.3),
+        rnd(0.4, 0.7), rnd(0.06, 0.11), 0.55 * k, 0.35 * k, 0.17 * k, 1, SHAPE.SQUARE, 4, 0.8, FLAG.FADE | FLAG.SHRINK);
+    }
+    setTimeout(() => {
+      for (let i = 0; i < 30; i++) {
+        const a = (i / 30) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * w * 0.4, y + h * 0.95, z + Math.sin(a) * w * 0.4, Math.cos(a) * 2.6, rnd(0.4, 1.2), Math.sin(a) * 2.6,
+          rnd(0.5, 0.8), rnd(0.07, 0.12), 0.82, 0.72, 0.55, 0.85, SHAPE.SQUARE, 1, 2.4, FLAG.FADE);
+      }
+      for (let i = 0; i < 6; i++) {
+        this.pool.spawn(x + rnd(-0.3, 0.3), y + h + 0.2, z + rnd(-0.3, 0.3), rnd(-0.5, 0.5), rnd(1.5, 2.5), rnd(-0.5, 0.5),
+          rnd(0.5, 0.8), rnd(0.05, 0.08), 0.92, 0.92, 0.96, 1, SHAPE.GLOW, 2, 1, FLAG.FADE | FLAG.SHRINK);
+      }
+    }, 260);
+  }
+
+  /** Montée en selle : anneau de poussière sous les sabots, quelques reflets dorés. */
+  mount(x, y, z, w = 1) {
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * w * 0.5, y + 0.08, z + Math.sin(a) * w * 0.5, Math.cos(a) * rnd(2, 3.2), rnd(0.3, 1), Math.sin(a) * rnd(2, 3.2),
+        rnd(0.5, 0.8), rnd(0.08, 0.14), 0.78, 0.7, 0.55, 0.8, SHAPE.SQUARE, 1, 2.6, FLAG.FADE);
+    }
+  }
+
+  /** Saut d'une monture : petite gerbe de poussière sous elle. */
+  mountJump(x, y, z) {
+    for (let i = 0; i < 16; i++) {
+      const a = rnd(0, Math.PI * 2);
+      this.pool.spawn(x, y + 0.05, z, Math.cos(a) * 2, rnd(0.2, 0.8), Math.sin(a) * 2, rnd(0.35, 0.55), rnd(0.06, 0.1),
+        0.76, 0.68, 0.52, 0.8, SHAPE.SQUARE, 1, 2.5, FLAG.FADE);
+    }
+  }
+
+  /** Laisse attachée : brins de corde qui s'enroulent et se resserrent autour du cou. */
+  leashAttach(x, y, z) {
+    for (let i = 0; i < 22; i++) {
+      const a = (i / 22) * Math.PI * 4, r0 = 0.7;
+      const c = i % 2 ? [0.78, 0.66, 0.47] : [0.56, 0.42, 0.27];
+      this.pool.spawn(x + Math.cos(a) * r0, y + (i / 22 - 0.5) * 0.4, z + Math.sin(a) * r0, -Math.cos(a) * 2.2, 0, -Math.sin(a) * 2.2,
+        0.32, 0.08, c[0], c[1], c[2], 1, SHAPE.SQUARE, 0, 0, FLAG.SHRINK);
+    }
+  }
+
+  /** Laisse qui casse : claquement en étoile au point de rupture, fibres projetées vers les deux bouts. */
+  leashSnap(x, y, z, hx, hy, hz) {
+    const mx = (x + hx) / 2, my = (y + hy) / 2, mz = (z + hz) / 2;
+    this.pool.spawn(mx, my, mz, 0, 0, 0, 0.2, 0.6, 1, 0.95, 0.85, 0.9, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    for (const [ex, ey, ez] of [[x, y, z], [hx, hy, hz]]) {
+      const dx = ex - mx, dy = ey - my, dz = ez - mz, n = Math.hypot(dx, dy, dz) || 1;
+      for (let i = 0; i < 22; i++) {
+        const t = Math.random();
+        const c = i % 2 ? [0.78, 0.66, 0.47] : [0.56, 0.42, 0.27];
+        this.pool.spawn(mx + dx * t, my + dy * t, mz + dz * t, dx / n * rnd(2, 5) + rnd(-1, 1), rnd(0, 2.5), dz / n * rnd(2, 5) + rnd(-1, 1),
+          rnd(0.5, 0.9), rnd(0.05, 0.09), c[0], c[1], c[2], 1, SHAPE.SQUARE, GRAVITY, 0.6, FLAG.COLLIDE | FLAG.SHRINK);
+      }
+    }
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2;
+      this.pool.spawn(mx, my, mz, Math.cos(a) * 3.5, Math.sin(a) * 3.5 * 0.6, Math.sin(a) * 3.5 * 0.4, 0.3, 0.07, 1, 0.92, 0.75, 0.9, SHAPE.SQUARE, 0, 3, FLAG.FADE);
+    }
+  }
+
+  /** Nœud sur un piquet de barrière : anneau de corde qui se resserre, un peu de poussière de bois. */
+  leashKnot(x, y, z) {
+    const cx = x + 0.5, cy = y + 0.7, cz = z + 0.5;
+    for (let i = 0; i < 18; i++) {
+      const a = (i / 18) * Math.PI * 2;
+      this.pool.spawn(cx + Math.cos(a) * 0.6, cy, cz + Math.sin(a) * 0.6, -Math.cos(a) * 1.4, 0, -Math.sin(a) * 1.4,
+        0.3, 0.08, 0.78, 0.66, 0.47, 1, SHAPE.SQUARE, 0, 0, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 8; i++) {
+      this.pool.spawn(cx + rnd(-0.2, 0.2), cy, cz + rnd(-0.2, 0.2), rnd(-1, 1), rnd(0.5, 1.5), rnd(-1, 1), rnd(0.4, 0.6), rnd(0.04, 0.07),
+        0.62, 0.48, 0.3, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
   /**
    * Potion qui éclate : éclats de verre blanc, puis un dôme de carrés de la couleur de la potion qui
    * s'ouvre en corolle et retombe ; une persistante laisse en plus une nappe au sol.
@@ -735,8 +939,33 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('fire:burn', (e) => particles.burnUp(e.x, e.y, e.z, e.num)),
     events.on('fire:spread', (e) => particles.fireSpread(e.x, e.y, e.z)),
     events.on('fire:out', (e) => particles.fireOut(e.x, e.y, e.z, e.steam)),
+    events.on('arrow:trail', (e) => particles.arrowTrail(e.x, e.y, e.z, e.vx, e.vy, e.vz, e.color)),
+    events.on('arrow:effect', (e) => particles.arrowEffect(e.x, e.y, e.z, e.color)),
+    events.on('mob:effect', (e) => particles.mobEffect(e.x, e.y, e.z, e.h, e.w, e.color, e.age)),
+    events.on('mob:named', (e) => particles.named(e.x, e.y, e.z, e.h, e.w)),
+    events.on('mob:saddle', (e) => particles.saddle(e.x, e.y, e.z, e.h, e.w)),
+    events.on('mount:ride', (e) => particles.mount(e.x, e.y, e.z, e.w)),
+    events.on('mount:jump', (e) => particles.mountJump(e.x, e.y, e.z)),
+    events.on('leash:attach', (e) => particles.leashAttach(e.x, e.y, e.z)),
+    events.on('leash:detach', (e) => particles.leashAttach(e.x, e.y, e.z)),
+    events.on('leash:snap', (e) => particles.leashSnap(e.x, e.y, e.z, e.hx, e.hy, e.hz)),
+    events.on('leash:knot', (e) => particles.leashKnot(e.x, e.y, e.z)),
+    events.on('leash:untie', (e) => particles.leashKnot(e.x, e.y, e.z)),
+    events.on('mob:unshroom', (e) => particles.sporeBurst(e.x, e.y, e.z, e.h, e.w, e.brown)),
+    events.on('bundle:empty', (e) => particles.bundleEmpty(e.x, e.y, e.z, e.dx, e.dz, e.color ? parseInt(String(e.color).slice(1), 16) : undefined)),
+    events.on('book:signed', () => {
+      const p = eyes();
+      if (!p) return;
+      if (player) dir.copy(player.lookDir); else camera?.getWorldDirection(dir);
+      particles.bookSigned(p.x + dir.x * 0.8, p.y + dir.y * 0.8, p.z + dir.z * 0.8);
+    }),
   ];
   return () => off.forEach((fn) => fn());
+}
+
+/** Couleur 0xRRGGBB → [r, g, b] (0..1). */
+function hexRgb(c = 0xffffff) {
+  return [((c >> 16) & 255) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255];
 }
 
 /** Mi-hauteur de la créature d'un événement (les positions publiées sont aux pieds). */

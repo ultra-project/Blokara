@@ -3987,6 +3987,394 @@
     "shape": "rocket",
     "color": "#c83a2a"
    }
+  },
+  {
+   "key": "fleche_soin",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "soin",
+     "amount": 8
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#f0455a"
+   }
+  },
+  {
+   "key": "fleche_regeneration",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 45
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#e07ab4"
+   }
+  },
+  {
+   "key": "fleche_rapidite",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#7cc8f0"
+   }
+  },
+  {
+   "key": "fleche_force",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "force",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#a8323a"
+   }
+  },
+  {
+   "key": "fleche_resistance_feu",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#f0a03a"
+   }
+  },
+  {
+   "key": "fleche_respiration",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#3a8ad8"
+   }
+  },
+  {
+   "key": "fleche_vision_nocturne",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#2a3ab0"
+   }
+  },
+  {
+   "key": "fleche_saut",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "saut",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5ae07a"
+   }
+  },
+  {
+   "key": "fleche_poison",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "poison",
+     "seconds": 45
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a8a2a"
+   }
+  },
+  {
+   "key": "etiquette",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "name_tag",
+    "color": "#e8dcc0",
+    "spots": "#8a8a8a"
+   }
+  },
+  {
+   "key": "laisse",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "lead",
+    "color": "#c8a878",
+    "spots": "#6ac85a"
+   }
+  },
+  {
+   "key": "selle",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "saddle",
+    "color": "#8b5a2b",
+    "spots": "#c8c8c8"
+   }
+  },
+  {
+   "key": "sac",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "icon": {
+    "shape": "bundle",
+    "color": "#a0703c",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_blanc",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "blanc",
+   "icon": {
+    "shape": "bundle",
+    "color": "#eeeeea",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_gris_clair",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "gris_clair",
+   "icon": {
+    "shape": "bundle",
+    "color": "#9c9c96",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_gris",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "gris",
+   "icon": {
+    "shape": "bundle",
+    "color": "#4a4e52",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_noir",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "noir",
+   "icon": {
+    "shape": "bundle",
+    "color": "#1c1c22",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_marron",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "marron",
+   "icon": {
+    "shape": "bundle",
+    "color": "#784e2e",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_rouge",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "rouge",
+   "icon": {
+    "shape": "bundle",
+    "color": "#a42a24",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_orange",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "orange",
+   "icon": {
+    "shape": "bundle",
+    "color": "#f0802a",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_jaune",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "jaune",
+   "icon": {
+    "shape": "bundle",
+    "color": "#f8d23a",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_vert_clair",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "vert_clair",
+   "icon": {
+    "shape": "bundle",
+    "color": "#78c42a",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_vert",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "vert",
+   "icon": {
+    "shape": "bundle",
+    "color": "#566e22",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_cyan",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "cyan",
+   "icon": {
+    "shape": "bundle",
+    "color": "#1a8a92",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_bleu_clair",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "bleu_clair",
+   "icon": {
+    "shape": "bundle",
+    "color": "#4ab0de",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_bleu",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "bleu",
+   "icon": {
+    "shape": "bundle",
+    "color": "#3a42a0",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_violet",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "violet",
+   "icon": {
+    "shape": "bundle",
+    "color": "#7a32aa",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_magenta",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "magenta",
+   "icon": {
+    "shape": "bundle",
+    "color": "#c24cc0",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "sac_rose",
+   "kind": "bundle",
+   "stack": 1,
+   "bundle": true,
+   "dye": "rose",
+   "icon": {
+    "shape": "bundle",
+    "color": "#f09ab8",
+    "spots": "#e8dcc0"
+   }
+  },
+  {
+   "key": "livre_plume",
+   "kind": "book_quill",
+   "stack": 1,
+   "icon": {
+    "shape": "book_quill",
+    "color": "#8a4a2a",
+    "spots": "#24263a"
+   }
+  },
+  {
+   "key": "livre_ecrit",
+   "kind": "written_book",
+   "stack": 1,
+   "icon": {
+    "shape": "written_book",
+    "color": "#8a4a2a",
+    "spots": "#e0b040"
+   }
   }
  ]
 }

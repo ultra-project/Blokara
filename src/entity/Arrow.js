@@ -10,6 +10,7 @@ export const ARROW_SPEED = 26;   // blocs/s
 export const ARROW_GRAVITY = 20; // blocs/s²
 const STUCK_TIME = 6;            // s plantée avant de disparaître
 const FORWARD = new THREE.Vector3(0, 0, 1);
+const TIP_GEO = new THREE.BoxGeometry(0.065, 0.065, 0.16);
 
 /**
  * Vitesse initiale pour toucher `to` depuis `from` (compensation simple de la chute), avec une
@@ -27,7 +28,8 @@ export function aimArrow(from, to, rng = Math.random, spread = 0.035) {
 }
 
 export class Arrow {
-  constructor(position, velocity, { shooter = null, damage = 3 } = {}) {
+  /** `payload` : { effect, color } pour une flèche à effet (trempée dans une potion persistante). */
+  constructor(position, velocity, { shooter = null, damage = 3, payload = null } = {}) {
     this.position = position.clone();
     this.previous = position.clone();
     this.velocity = velocity.clone();
@@ -39,6 +41,8 @@ export class Arrow {
     this.removed = false;
     this.model = null;
     this.dir = velocity.clone().normalize();
+    this.effect = payload?.effect ?? null;
+    this.color = payload?.color ?? null;
   }
 
   /** `ctx` : EntityManager (reader, player, hurtPlayer). */
@@ -57,6 +61,8 @@ export class Arrow {
     const steps = Math.max(1, Math.ceil(len / 0.2));
     const sx = (v.x * TICK) / steps, sy = (v.y * TICK) / steps, sz = (v.z * TICK) / steps;
     this.dir.copy(v).normalize();
+    // Flèche à effet : une traînée de carrés de la couleur de la potion.
+    if (this.effect) events.emit('arrow:trail', { x: p.x, y: p.y, z: p.z, vx: v.x, vy: v.y, vz: v.z, color: this.color });
     const pl = ctx.player;
     const hittable = pl && !pl.dead && pl.mode === 'survie' && this.shooter !== pl;
     // Les flèches du joueur touchent les créatures.
@@ -68,6 +74,7 @@ export class Arrow {
         const q = pl.position;
         if (Math.abs(p.x - q.x) < hw && Math.abs(p.z - q.z) < hw && p.y > q.y - 0.1 && p.y < q.y + (pl.height ?? 1.8) + 0.1) {
           ctx.hurtPlayer(this.shooter, this.damage, 'projectile', v.x, v.z);
+          if (this.effect) ctx.arrowEffect?.(this, pl, p);
           this.removed = true;
           return;
         }
@@ -78,6 +85,7 @@ export class Arrow {
           const q = m.position, hw = m.spec.width / 2 + 0.1;
           if (Math.abs(p.x - q.x) < hw && Math.abs(p.z - q.z) < hw && p.y > q.y - 0.1 && p.y < q.y + m.spec.height + 0.1) {
             ctx.arrowHitMob?.(this, m);
+            if (this.effect) ctx.arrowEffect?.(this, m, p);
             this.removed = true;
             return;
           }
@@ -87,6 +95,7 @@ export class Arrow {
       if (SOLID[ctx.reader.get(bx, by, bz)]) {
         // Point d'impact (dans le bloc touché) : la cible de voltite s'en sert pour sa précision.
         events.emit('arrow:stuck', { arrow: this, x: bx, y: by, z: bz, hit: { x: p.x, y: p.y, z: p.z }, dir: { x: sx, y: sy, z: sz } });
+        if (this.effect) events.emit('arrow:effect', { x: p.x, y: p.y, z: p.z, color: this.color, target: null });
         p.x -= sx * 0.5; p.y -= sy * 0.5; p.z -= sz * 0.5; // la pointe reste plantée dans le bloc
         this.stuck = true;
         this.previous.copy(p);
@@ -98,10 +107,17 @@ export class Arrow {
 
   attach(parent) {
     this.model = buildModel('fleche');
+    if (this.color != null) {
+      // Pointe teintée de la couleur de la potion.
+      this.tint = new THREE.Mesh(TIP_GEO, new THREE.MeshBasicMaterial({ color: this.color }));
+      this.tint.position.set(0, 0, 0.21);
+      this.model.group.add(this.tint);
+    }
     parent.add(this.model.group);
   }
 
   detach() {
+    if (this.tint) { this.tint.material.dispose(); this.tint = null; }
     if (this.model) disposeModel(this.model);
     this.model = null;
   }

@@ -40,6 +40,25 @@
    "colorant_vert",
    "colorant_rouge",
    "colorant_noir"
+  ],
+  "#sacs": [
+   "sac",
+   "sac_blanc",
+   "sac_gris_clair",
+   "sac_gris",
+   "sac_noir",
+   "sac_marron",
+   "sac_rouge",
+   "sac_orange",
+   "sac_jaune",
+   "sac_vert_clair",
+   "sac_vert",
+   "sac_cyan",
+   "sac_bleu_clair",
+   "sac_bleu",
+   "sac_violet",
+   "sac_magenta",
+   "sac_rose"
   ]
  },
  "shaped": [
@@ -101,6 +120,186 @@
     "id": "carte_vierge",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_soin_persistante"
+   },
+   "result": {
+    "id": "fleche_soin",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_regeneration_persistante"
+   },
+   "result": {
+    "id": "fleche_regeneration",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_rapidite_persistante"
+   },
+   "result": {
+    "id": "fleche_rapidite",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_force_persistante"
+   },
+   "result": {
+    "id": "fleche_force",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_resistance_feu_persistante"
+   },
+   "result": {
+    "id": "fleche_resistance_feu",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_respiration_persistante"
+   },
+   "result": {
+    "id": "fleche_respiration",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_vision_nocturne_persistante"
+   },
+   "result": {
+    "id": "fleche_vision_nocturne",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_saut_persistante"
+   },
+   "result": {
+    "id": "fleche_saut",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_poison_persistante"
+   },
+   "result": {
+    "id": "fleche_poison",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FF ",
+    "FB ",
+    "  F"
+   ],
+   "key": {
+    "F": "ficelle",
+    "B": "boule_slime"
+   },
+   "result": {
+    "id": "laisse",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "CCC",
+    "CFC",
+    "I I"
+   ],
+   "key": {
+    "C": "cuir",
+    "F": "ficelle",
+    "I": "pepite_fer"
+   },
+   "result": {
+    "id": "selle",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "F",
+    "C"
+   ],
+   "key": {
+    "F": "ficelle",
+    "C": "cuir"
+   },
+   "result": {
+    "id": "sac",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -145,6 +344,188 @@
    "result": {
     "id": "fusee_artifice",
     "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "ficelle",
+    "pepite_fer"
+   ],
+   "result": {
+    "id": "etiquette",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "sac_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_gris_clair"
+   ],
+   "result": {
+    "id": "sac_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_gris"
+   ],
+   "result": {
+    "id": "sac_gris",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_noir"
+   ],
+   "result": {
+    "id": "sac_noir",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_marron"
+   ],
+   "result": {
+    "id": "sac_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "sac_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_orange"
+   ],
+   "result": {
+    "id": "sac_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "sac_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "sac_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "sac_vert",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_cyan"
+   ],
+   "result": {
+    "id": "sac_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_bleu_clair"
+   ],
+   "result": {
+    "id": "sac_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_bleu"
+   ],
+   "result": {
+    "id": "sac_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_violet"
+   ],
+   "result": {
+    "id": "sac_violet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_magenta"
+   ],
+   "result": {
+    "id": "sac_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "sac_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "livre",
+    "poche_encre",
+    "plume"
+   ],
+   "result": {
+    "id": "livre_plume",
+    "count": 1
    }
   }
  ],

@@ -6,6 +6,7 @@ import { SOLID, IS_WATER, IS_LAVA, blockTop } from './blockReader.js';
 import { effectiveSkyLight } from './spawning.js';
 import { findPath } from './pathfinding.js';
 import { buildModel, animateModel, disposeModel } from './models.js';
+import { RIDEABLE, saddleTop, syncGear, disposeGear } from './harness.js';
 import {
   GoalSelector, PanicGoal, WanderGoal, LookAtPlayerGoal, IdleLookGoal, SeekShadeGoal, MeleeGoal, RangedGoal,
   AvoidPlayerGoal, EatGrassGoal, TemptGoal, BreedGoal, FollowParentGoal, GoHomeGoal, SitGoal, FollowOwnerGoal,
@@ -31,6 +32,7 @@ const COLD_TINT = new THREE.Color(0.78, 0.72, 1.0); // arpenteur transi, hors de
 const NETHER_MIN_LIGHT = 0.72; // la Fournaise baigne dans une lueur rouge : pas de créature noire
 const NETHER_GLOW = 2.3;       // ni soleil ni lune : la lueur propre des créatures y est renforcée
 const FIRE_TINT = new THREE.Color(1, 0.62, 0.35);
+const SEAT = new THREE.Vector3();
 
 function buildGoals(m) {
   const s = m.base;
@@ -128,6 +130,11 @@ export class Mob {
     this.cold = false;            // arpenteur hors de la lave
     this.counselTicks = 0;        // avocat : temps restant à rédiger
     this.leader = null;           // agent : équipier de tête du binôme (null pour celui de tête)
+    this.name = null;             // nom donné avec une étiquette (affiché au-dessus, jamais de disparition)
+    this.saddled = false;         // sellé : le joueur peut monter dessus
+    this.rider = null;            // joueur en selle
+    this.leash = null;            // { player: true } ou { x, y, z } (piquet de clôture)
+    this.status = null;           // effet d'une flèche : { type, ticks, color }
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -226,10 +233,58 @@ export class Mob {
     const ctx = this.ctx;
     this.move.speed = 0;
     this.wantJump = false;
+    if (this.rider) { this.driveByRider(); return; }
     if (this.age % 10 === 0) this.sense();
     else if (this.target && this.age % 5 === 0) this.canSeeTarget = ctx.lineOfSight(this, this.target);
     this.goals.tick(this.age);
     this.followPath();
+  }
+
+  /**
+   * Monture : elle va où regarde son cavalier (avancer, reculer au pas), saute quand il saute ; un cheval
+   * saute bien plus haut qu'à l'ordinaire.
+   */
+  driveByRider() {
+    const r = this.rider, s = this.base, m = this.move;
+    this.goals.stopAll?.();
+    this.stopNav();
+    this.target = null;
+    if (typeof r.isAction !== 'function') return;
+    const fwd = (r.isAction('forward') ? 1 : 0) - (r.isAction('back') ? 0.4 : 0);
+    const side = (r.isAction('left') ? 1 : 0) - (r.isAction('right') ? 1 : 0);
+    const yaw = r.yaw ?? 0;
+    const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
+    let mx = fx * fwd - fz * side * 0.5, mz = fz * fwd + fx * side * 0.5;
+    const n = Math.hypot(mx, mz);
+    if (n > 0.01) {
+      m.x = mx / n; m.z = mz / n;
+      m.speed = (RIDEABLE[this.type]?.speed ?? s.runSpeed ?? s.speed * 2) * Math.min(1, n) * (fwd < 0 ? 0.45 : 1);
+      m.turn = false;
+    }
+    this.faceYaw = Math.atan2(fx, fz); // la monture se tourne avec le regard du cavalier
+    this.lookAt = null;
+    if (r.isAction('jump') && this.body.onGround) {
+      this.body.velocity.y = RIDEABLE[this.type]?.jump ?? JUMP_SPEED;
+      this.body.onGround = false;
+      events.emit('mount:jump', { mob: this, x: this.position.x, y: this.position.y, z: this.position.z });
+    }
+  }
+
+  /** Pieds du cavalier : sur la selle, à la position affichée (lissée) de la monture. */
+  seat() {
+    const g = this.model?.group;
+    const p = g ? g.position : this.position;
+    // Selle affichée : on s'assied dessus (le dos n'est pas toujours au centre de la créature).
+    const sd = this.model?.saddle;
+    if (sd) { sd.getWorldPosition(SEAT); return { x: SEAT.x, y: SEAT.y - 0.55, z: SEAT.z }; }
+    return { x: p.x, y: p.y + saddleTop(this) * this.scale - 0.62, z: p.z };
+  }
+
+  /** Effet d'une flèche (ou d'une fiole) sur la créature : soin immédiat, poison, régénération, rapidité, saut… */
+  applyEffect(e, color = 0xffffff) {
+    if (!e || this.dead) return;
+    if (e.type === 'soin') this.hp = Math.min(this.maxHp, this.hp + Math.max(1, Math.round((e.amount ?? 4) / 2)));
+    this.status = { type: e.type, ticks: Math.max(60, Math.round((e.seconds ?? 3) * 20 / 8)), color };
   }
 
   /** Perception (toutes les 10 ticks) : lumière, soleil, cible. */
@@ -504,6 +559,14 @@ export class Mob {
   lifeCycle() {
     const ctx = this.ctx, s = this.base, p = this.position;
     if (this.baby && --this.growTicks <= 0) this.growUp();
+    const st = this.status;
+    if (st) {
+      st.ticks--;
+      if (st.type === 'poison' && st.ticks % 25 === 0 && this.hp > 1) this.damage(1);
+      if (st.type === 'regeneration' && st.ticks % 40 === 0) this.hp = Math.min(this.maxHp, this.hp + 1);
+      if (st.ticks % 3 === 0) events.emit('mob:effect', { x: p.x, y: p.y, z: p.z, h: this.spec.height, w: this.spec.width, color: st.color, age: this.age });
+      if (st.ticks <= 0) this.status = null;
+    }
     if (this.breedCooldown > 0) this.breedCooldown--;
     if (this.loveTicks > 0) {
       this.loveTicks--;
@@ -535,6 +598,7 @@ export class Mob {
     b.gravityScale = 1;
     const stunned = this.hurtTime > INVULNERABLE - 0.25; // le recul prime juste après un coup
     let speed = m.speed;
+    if (this.status?.type === 'rapidite') speed *= 1.5;
     if (b.inLava && s.fireImmune && !s.lavaWalker) speed *= 0.5;
     else if (b.inWater) speed = s.amphibious ? Math.max(speed, speed > 0 ? s.swimSpeed : 0) : speed * 0.6;
 
@@ -577,7 +641,7 @@ export class Mob {
       }
     }
     if (this.wantJump) {
-      if (b.onGround) v.y = JUMP_SPEED;
+      if (b.onGround) v.y = JUMP_SPEED * (this.status?.type === 'saut' ? 1.35 : 1);
       else if (b.inWater) v.y = Math.max(v.y, 4.5);
     }
   }
@@ -736,6 +800,7 @@ export class Mob {
   }
 
   detach() {
+    disposeGear(this);
     if (this.model) disposeModel(this.model);
     this.model = null;
     this.flames = null;
@@ -840,6 +905,7 @@ export class Mob {
     if (this.cold && !this.dead && this.flash <= 0) c.multiply(COLD_TINT);
     if (model.shell) model.shell.color.copy(c);
     this.renderFlames(time);
+    syncGear(this, dt);
   }
 
   renderFlames(time) {
@@ -882,6 +948,10 @@ export class Mob {
     if (this.base.slime) out.s = this.size;
     if (this.breedCooldown > 0) out.cd = this.breedCooldown;
     if (this.anchor) out.a = [Math.round(this.anchor.x), Math.round(this.anchor.z), this.anchor.radius];
+    if (this.name) out.nm = this.name;
+    if (this.saddled) out.se = 1;
+    if (this.leash?.player) out.lp = 1;
+    else if (this.leash) out.lf = [this.leash.x, this.leash.y, this.leash.z];
     return out;
   }
 }

@@ -59,8 +59,8 @@ export function itemCategory(key) {
   if (it.kind === 'bucket' || it.kind === 'disc') return 'fonctionnels';
   if (it.kind === 'armor' || /^(casque|plastron|jambieres|bottes)_/.test(key)) return 'combat';
   if (it.kind === 'shield') return 'combat';
-  if (it.kind === 'gadget' || it.kind === 'vehicle') return 'outils';
-  if (it.kind === 'weapon' || it.tool?.type === 'epee' || key === 'fleche') return 'combat';
+  if (it.kind === 'gadget' || it.kind === 'vehicle' || it.kind === 'bundle' || it.kind === 'book_quill' || it.kind === 'written_book') return 'outils';
+  if (it.kind === 'weapon' || it.tool?.type === 'epee' || key === 'fleche' || it.arrow) return 'combat';
   if (it.kind === 'potion') return 'nourriture';
   if (it.kind === 'tool' || it.kind === 'rod' || it.kind === 'watering_can') return 'outils';
   if (MINERAL.has(key)) return 'minerais';
