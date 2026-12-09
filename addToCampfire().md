@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "withState"
+community: "voltite-machines.js"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltite-machinesjs
 ---
 
 # addToCampfire()
@@ -16,4 +16,4 @@ tags:
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

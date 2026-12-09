@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "ai.js"
-location: "L200"
+community: "shellBoxes.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/shellBoxesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "BlockReader"
-location: "L67"
+community: "ParticleSystem"
+location: "L2023"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/ParticleSystem
 ---
 
 # .explosion()
 
 ## Connections
-- [[dot-explode()]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

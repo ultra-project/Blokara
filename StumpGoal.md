@@ -12,8 +12,8 @@ tags:
 # StumpGoal
 
 ## Connections
-- [[dot-stop()_18]] - `method` [EXTRACTED]
-- [[dot-tick()_28]] - `method` [EXTRACTED]
+- [[dot-stop()_21]] - `method` [EXTRACTED]
+- [[dot-tick()_27]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]

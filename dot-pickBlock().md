@@ -15,7 +15,7 @@ tags:
 - [[dot-bindEvents()]] - `calls` [EXTRACTED]
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-selectSlot()]] - `calls` [EXTRACTED]
-- [[dot-set()_1]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[itemKeyForBlock()]] - `calls` [EXTRACTED]
 

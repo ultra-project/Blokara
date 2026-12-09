@@ -11,7 +11,7 @@ members: 11
 - [[COLORS]] - code - src/player/bowModel.js
 - [[DRAW_LENGTH]] - code - src/player/bowModel.js
 - [[bowModel.js]] - code - src/player/bowModel.js
-- [[box()]] - code - src/player/bowModel.js
+- [[box()_1]] - code - src/player/bowModel.js
 - [[buildBow()]] - code - src/player/bowModel.js
 - [[limbBend()]] - code - src/player/weaponAnim.js
 - [[limbPoints()]] - code - src/player/bowModel.js
@@ -30,7 +30,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_weaponAnim.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes

@@ -1,21 +1,22 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "WorldMap"
-location: "L215"
+community: "Throwables"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/Throwables

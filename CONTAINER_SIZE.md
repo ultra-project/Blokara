@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "survie.test.js"
-location: "L37"
+community: "getItem"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/getItem
 ---
 
 # CONTAINER_SIZE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

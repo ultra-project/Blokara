@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
 community: "AvatarPreview.js"
-location: "L83"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,11 @@ tags:
 # .prepare()
 
 ## Connections
-- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
-- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[dot-init()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
+- [[warmModelTypes()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

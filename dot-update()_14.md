@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "BlockReader"
-location: "L76"
+community: "Keybinds"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Keybinds
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Keybinds

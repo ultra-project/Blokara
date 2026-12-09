@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "FletriGoal"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/FletriGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/FletriGoal

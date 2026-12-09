@@ -1,18 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L852"
+community: "BreedGoal"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/BreedGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_1]] - `calls` [EXTRACTED]
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/BreedGoal

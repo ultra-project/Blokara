@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L111"
+community: "introWater.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-start()_34]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -56,6 +56,7 @@ tags:
 - [[laserFireSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[levelUpSound()]] - `calls` [EXTRACTED]
+- [[mannequinSound()]] - `calls` [EXTRACTED]
 - [[metamorphSound()]] - `calls` [EXTRACTED]
 - [[mountSound()]] - `calls` [EXTRACTED]
 - [[noteSound()]] - `calls` [EXTRACTED]

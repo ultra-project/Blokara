@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: ".hurt"
+community: "Mob"
 location: "L906"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hurt
+  - community/Mob
 ---
 
 # .die()
@@ -17,4 +17,4 @@ tags:
 - [[dot-stopAll()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hurt
+#graphify/code #graphify/EXTRACTED #community/Mob

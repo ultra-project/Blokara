@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # blockDrops()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,19 +1,25 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L616"
+community: "AvatarPreview.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/AvatarPreviewjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[addGlint()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

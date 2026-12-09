@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "three"
-location: "L9"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/attelagejs

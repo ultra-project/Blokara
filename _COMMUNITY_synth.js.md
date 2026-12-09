@@ -1,14 +1,14 @@
 ---
 type: community
-members: 110
+members: 111
 ---
 
 # synth.js
 
-**Members:** 110 nodes
+**Members:** 111 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/audio/synth.js
+- [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -63,6 +63,7 @@ members: 110
 - [[laserFireSound()]] - code - src/audio/synth.js
 - [[lepismeSound()]] - code - src/audio/synth.js
 - [[levelUpSound()]] - code - src/audio/synth.js
+- [[mannequinSound()]] - code - src/audio/synth.js
 - [[metamorphSound()]] - code - src/audio/synth.js
 - [[mountSound()]] - code - src/audio/synth.js
 - [[nameSound()]] - code - src/audio/synth.js
@@ -133,8 +134,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 126, connects to 4 communities
-- [[noise()]] - degree 95, connects to 3 communities
-- [[envAD()]] - degree 88, connects to 3 communities
-- [[sweepOsc()]] - degree 83, connects to 3 communities
-- [[rand()_1]] - degree 73, connects to 3 communities
+- [[synth.js]] - degree 127, connects to 4 communities
+- [[noise()]] - degree 96, connects to 3 communities
+- [[envAD()]] - degree 89, connects to 3 communities
+- [[sweepOsc()]] - degree 84, connects to 3 communities
+- [[rand()_1]] - degree 74, connects to 3 communities

@@ -1,17 +1,19 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "weaponAnim.js"
-location: "L181"
+community: "offline.js"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

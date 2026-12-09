@@ -17,7 +17,7 @@ tags:
 - [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
 - [[dot-stitchPending()]] - `calls` [EXTRACTED]
 - [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [INFERRED]
+- [[dot-update()_22]] - `calls` [INFERRED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

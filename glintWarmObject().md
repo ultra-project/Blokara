@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "enchantFX.test.js"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/enchantFXtestjs
 ---
 
 # glintWarmObject()
@@ -17,4 +17,4 @@ tags:
 - [[glintMaterial()]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

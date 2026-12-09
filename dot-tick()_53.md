@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[run()_12]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

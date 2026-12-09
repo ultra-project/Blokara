@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "withState"
+community: "voltite-machines.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltite-machinesjs
 ---
 
 # def()
@@ -22,4 +22,4 @@ tags:
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 - [[wakeHooks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ai.js"
-location: "L710"
+community: "getItem"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/getItem
 ---
 
 # .tick()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/getItem

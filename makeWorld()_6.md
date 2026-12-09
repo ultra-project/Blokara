@@ -1,18 +1,17 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "BLOCK"
-location: "L26"
+community: "three"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/three
 ---
 
 # makeWorld()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/three

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "hash2D"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/hash2D
 ---
 
 # NetherGenerator.js
@@ -27,8 +27,8 @@ tags:
 - [[NetherGenerator]] - `contains` [EXTRACTED]
 - [[NetherStructures]] - `imports` [EXTRACTED]
 - [[OPEN]] - `contains` [EXTRACTED]
-- [[SCRATCH]] - `contains` [EXTRACTED]
-- [[SOLID]] - `contains` [EXTRACTED]
+- [[SCRATCH_2]] - `contains` [EXTRACTED]
+- [[SOLID_1]] - `contains` [EXTRACTED]
 - [[SimplexNoise]] - `imports` [EXTRACTED]
 - [[bilerp()]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

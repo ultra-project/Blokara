@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "blockIndex"
-location: "L82"
+community: "workbenchAnimations.js"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/workbenchAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

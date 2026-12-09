@@ -15,7 +15,7 @@ tags:
 - [[dot-impactElise()]] - `calls` [EXTRACTED]
 - [[dot-placeRing()]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 

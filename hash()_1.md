@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "tests/biomes.test.js"
 type: "code"
-community: "models.js"
-location: "L12"
+community: "trees.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/treesjs
 ---
 
 # hash()
 
 ## Connections
-- [[models.js]] - `contains` [EXTRACTED]
+- [[biomes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

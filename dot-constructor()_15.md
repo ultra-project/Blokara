@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "ai.js"
-location: "L536"
+community: "Throwables"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Throwables

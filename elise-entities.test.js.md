@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/three
 ---
 
 # elise-entities.test.js
@@ -15,10 +15,10 @@ tags:
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
-- [[BRIGHT]] - `contains` [EXTRACTED]
+- [[BRIGHT_1]] - `contains` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[COUNSEL]] - `imports` [EXTRACTED]
-- [[DARK]] - `contains` [EXTRACTED]
+- [[DARK_1]] - `contains` [EXTRACTED]
 - [[ELISE_BIOME_IDS]] - `imports` [EXTRACTED]
 - [[ELISE_CIVIL_CAP]] - `imports` [EXTRACTED]
 - [[ELISE_HOSTILE_CAP]] - `imports` [EXTRACTED]
@@ -48,10 +48,10 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()]] - `contains` [EXTRACTED]
+- [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_1]] - `contains` [EXTRACTED]
-- [[makeWorld()_1]] - `contains` [EXTRACTED]
+- [[makeManager()_3]] - `contains` [EXTRACTED]
+- [[makeWorld()_5]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickEliseType()]] - `imports` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
@@ -61,12 +61,12 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollCounsel()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_9]] - `contains` [EXTRACTED]
-- [[seeded()_1]] - `contains` [EXTRACTED]
+- [[run()_8]] - `contains` [EXTRACTED]
+- [[seeded()_5]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/three

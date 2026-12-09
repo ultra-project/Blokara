@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "pyramid.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidjs
+  - community/withState
 ---
 
 # pyramid.js
@@ -20,7 +20,7 @@ tags:
 - [[PYRAMID_REGION]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[STAIR_B]] - `contains` [EXTRACTED]
-- [[WET_1]] - `contains` [EXTRACTED]
+- [[WET]] - `contains` [EXTRACTED]
 - [[biomes.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidjs
+#graphify/code #graphify/EXTRACTED #community/withState

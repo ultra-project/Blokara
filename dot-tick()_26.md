@@ -2,7 +2,7 @@
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
 community: "Mob.js"
-location: "L153"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .tick()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

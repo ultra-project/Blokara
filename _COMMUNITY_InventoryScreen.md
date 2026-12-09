@@ -19,17 +19,18 @@ members: 43
 - [[dot-clickBook()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickCreative()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickOutput()]] - code - src/ui/InventoryScreen.js
+- [[dot-clickSlot()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickStation()]] - code - src/ui/InventoryScreen.js
-- [[dot-close()_6]] - code - src/ui/InventoryScreen.js
-- [[dot-constructor()_73]] - code - src/ui/InventoryScreen.js
+- [[dot-close()_3]] - code - src/ui/InventoryScreen.js
+- [[dot-constructor()_68]] - code - src/ui/InventoryScreen.js
 - [[dot-craftBurst()]] - code - src/ui/InventoryScreen.js
 - [[dot-fit()]] - code - src/ui/InventoryScreen.js
 - [[dot-invRef()]] - code - src/ui/InventoryScreen.js
-- [[dot-isOpen()_4]] - code - src/ui/InventoryScreen.js
-- [[dot-onClose()_2]] - code - src/ui/InventoryScreen.js
+- [[dot-isOpen()_3]] - code - src/ui/InventoryScreen.js
+- [[dot-onClose()_1]] - code - src/ui/InventoryScreen.js
 - [[dot-onCreativeKey()]] - code - src/ui/InventoryScreen.js
 - [[dot-onMouseDown()]] - code - src/ui/InventoryScreen.js
-- [[dot-open()_5]] - code - src/ui/InventoryScreen.js
+- [[dot-open()_2]] - code - src/ui/InventoryScreen.js
 - [[dot-paintOver()]] - code - src/ui/InventoryScreen.js
 - [[dot-placeBook()]] - code - src/ui/InventoryScreen.js
 - [[dot-quickMove()]] - code - src/ui/InventoryScreen.js
@@ -42,13 +43,12 @@ members: 43
 - [[dot-showLoader()]] - code - src/ui/InventoryScreen.js
 - [[dot-stationOptions()]] - code - src/ui/InventoryScreen.js
 - [[dot-throwStack()]] - code - src/ui/InventoryScreen.js
-- [[dot-update()_17]] - code - src/ui/InventoryScreen.js
+- [[dot-update()_15]] - code - src/ui/InventoryScreen.js
 - [[dot-updateLoader()]] - code - src/ui/InventoryScreen.js
 - [[InventoryScreen]] - code - src/ui/InventoryScreen.js
-- [[fitsSlot()]] - code - src/player/armor.js
 - [[keepContents()]] - code - src/ui/InventoryScreen.js
 - [[loadList()]] - code - src/ui/InventoryScreen.js
-- [[same()_1]] - code - src/ui/InventoryScreen.js
+- [[same()]] - code - src/ui/InventoryScreen.js
 - [[saveList()]] - code - src/ui/InventoryScreen.js
 - [[stackSig()]] - code - src/ui/InventoryScreen.js
 
@@ -60,27 +60,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 15 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 14 edges to [[_COMMUNITY_iconURL]]
-- 9 edges to [[_COMMUNITY_BLOCK]]
-- 4 edges to [[_COMMUNITY_balise.js]]
-- 3 edges to [[_COMMUNITY_Menus.js]]
+- 23 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 18 edges to [[_COMMUNITY_icon]]
+- 12 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_enchanting.js]]
+- 3 edges to [[_COMMUNITY_balise.test.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_ItemPreview]]
-- 1 edge to [[_COMMUNITY_commands.js]]
+- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
 - 1 edge to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_commands.js]]
 - 1 edge to [[_COMMUNITY_Quality.js]]
-- 1 edge to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
-- [[dot-build()_1]] - degree 26, connects to 7 communities
 - [[InventoryScreen]] - degree 47, connects to 5 communities
-- [[dot-buildCreative()]] - degree 16, connects to 5 communities
-- [[dot-renderFooter()]] - degree 9, connects to 5 communities
+- [[dot-build()_1]] - degree 26, connects to 5 communities
 - [[dot-render()_4]] - degree 18, connects to 4 communities
+- [[dot-buildCreative()]] - degree 16, connects to 4 communities
+- [[dot-renderFooter()]] - degree 9, connects to 4 communities

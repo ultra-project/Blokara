@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # profondeurs.js
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[ANGER_ATTACK]] - code - src/gameplay/profondeurs.js
@@ -18,7 +18,9 @@ members: 22
 - [[VIBRATION_RANGE]] - code - src/gameplay/profondeurs.js
 - [[WIND_RADIUS]] - code - src/gameplay/profondeurs.js
 - [[WIND_SPEED]] - code - src/gameplay/profondeurs.js
+- [[clearShots()]] - code - src/gameplay/profondeurs.js
 - [[crumble()]] - code - src/gameplay/profondeurs.js
+- [[makeManager()_12]] - code - tests/creatures-lot6d.test.js
 - [[pendingShots()]] - code - src/gameplay/profondeurs.js
 - [[profondeurs.js]] - code - src/gameplay/profondeurs.js
 - [[shoot()]] - code - src/gameplay/profondeurs.js
@@ -39,18 +41,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 5 edges to [[_COMMUNITY_findGround]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 9 edges to [[_COMMUNITY_three]]
+- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_transport.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_findGround]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_ai.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[profondeurs.js]] - degree 42, connects to 8 communities
+- [[profondeurs.js]] - degree 42, connects to 9 communities
+- [[makeManager()_12]] - degree 5, connects to 4 communities
 - [[tickProfondeurs()]] - degree 5, connects to 1 community
 - [[vibrate()]] - degree 4, connects to 1 community
-- [[pendingShots()]] - degree 2, connects to 1 community
-- [[shoot()]] - degree 2, connects to 1 community
+- [[clearShots()]] - degree 3, connects to 1 community

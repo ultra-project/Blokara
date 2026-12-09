@@ -8,7 +8,7 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-arrowEffect()]] - code - src/render/particles.js
+- [[dot-arrowEffect()_1]] - code - src/render/particles.js
 - [[dot-arrowTrail()]] - code - src/render/particles.js
 - [[dot-bundleEmpty()]] - code - src/render/particles.js
 - [[dot-metamorph()]] - code - src/render/particles.js
@@ -28,7 +28,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[hexRgb()]] - degree 6, connects to 1 community
-- [[dot-arrowEffect()]] - degree 4, connects to 1 community
+- [[dot-arrowEffect()_1]] - degree 4, connects to 1 community
 - [[dot-arrowTrail()]] - degree 4, connects to 1 community
 - [[dot-bundleEmpty()]] - degree 4, connects to 1 community
 - [[dot-metamorph()]] - degree 4, connects to 1 community

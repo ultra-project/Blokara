@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L30"
+community: "world.test.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/worldtestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

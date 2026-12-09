@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "heldItem.js"
-location: "L1541"
+location: "L1552"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,6 +16,7 @@ tags:
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

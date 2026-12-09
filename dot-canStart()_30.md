@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "findGround"
-location: "L307"
+community: "Goal"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/Goal
 ---
 
 # .canStart()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/Goal

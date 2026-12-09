@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "WorldMap"
+community: "minimap.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/minimaptestjs
 ---
 
 # chunkKey()
@@ -15,4 +15,4 @@ tags:
 - [[dot-fillPreviews()]] - `calls` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "EntityManager.js"
-location: "L25"
+community: "three"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/three
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/three

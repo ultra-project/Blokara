@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "Fireball"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/Fireball
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

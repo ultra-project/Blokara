@@ -15,7 +15,7 @@ tags:
 - [[dot-foundation()]] - `calls` [EXTRACTED]
 - [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[dot-height()]] - `calls` [EXTRACTED]
-- [[dot-place()_2]] - `calls` [INFERRED]
+- [[dot-place()_3]] - `calls` [INFERRED]
 - [[dot-set()_4]] - `calls` [EXTRACTED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 

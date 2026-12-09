@@ -1,17 +1,19 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "WorldStorage"
-location: "L29"
+community: "Body"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/Body

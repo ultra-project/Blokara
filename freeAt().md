@@ -13,8 +13,9 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[isAir()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
+- [[mannequin.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

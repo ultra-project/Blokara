@@ -12,11 +12,11 @@ tags:
 # ShellGoal
 
 ## Connections
-- [[dot-canContinue()_14]] - `method` [EXTRACTED]
-- [[dot-canStart()_18]] - `method` [EXTRACTED]
-- [[dot-constructor()_35]] - `method` [EXTRACTED]
-- [[dot-start()_17]] - `method` [EXTRACTED]
-- [[dot-tick()_26]] - `method` [EXTRACTED]
+- [[dot-canContinue()_16]] - `method` [EXTRACTED]
+- [[dot-canStart()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_52]] - `method` [EXTRACTED]
+- [[dot-start()_20]] - `method` [EXTRACTED]
+- [[dot-tick()_25]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]

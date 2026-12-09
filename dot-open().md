@@ -1,18 +1,21 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L93"
+community: "shellBoxes.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/shellBoxesjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-render()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

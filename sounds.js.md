@@ -64,6 +64,7 @@ tags:
 - [[laserFireSound()]] - `imports` [EXTRACTED]
 - [[lepismeSound()]] - `imports` [EXTRACTED]
 - [[levelUpSound()]] - `imports` [EXTRACTED]
+- [[mannequinSound()]] - `imports` [EXTRACTED]
 - [[metamorphSound()]] - `imports` [EXTRACTED]
 - [[mobVoice()]] - `imports` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]

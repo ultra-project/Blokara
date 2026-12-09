@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocks.test.js"
 type: "code"
-community: "behaviors.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BLOCK_DEFS
 ---
 
 # blocks.test.js
@@ -19,8 +19,8 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[PAD_1]] - `imports` [EXTRACTED]
-- [[YAW]] - `contains` [EXTRACTED]
+- [[PAD]] - `imports` [EXTRACTED]
+- [[YAW_1]] - `contains` [EXTRACTED]
 - [[assertFinite()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockBroken()]] - `imports` [EXTRACTED]
@@ -35,15 +35,15 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g()_1]] - `contains` [EXTRACTED]
+- [[g()_2]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
-- [[makeWorld()_5]] - `contains` [EXTRACTED]
+- [[makeWorld()_17]] - `contains` [EXTRACTED]
 - [[maxY()]] - `contains` [EXTRACTED]
 - [[meshOf()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_2]] - `contains` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

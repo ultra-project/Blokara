@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
+community: "explosionFX.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/explosionFXjs
 ---
 
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_71]] - `calls` [EXTRACTED]
+- [[dot-constructor()_100]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

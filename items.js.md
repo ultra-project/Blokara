@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "BLOCK"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/getItem
 ---
 
 # items.js
@@ -62,6 +62,8 @@ tags:
 - [[itemKeyForBlock()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
+- [[mannequin.js]] - `imports_from` [EXTRACTED]
+- [[mannequins.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `contains` [EXTRACTED]
 - [[maxStack()]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports_from` [EXTRACTED]
@@ -95,4 +97,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/getItem

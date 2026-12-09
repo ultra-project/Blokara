@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/underground.js"
 type: "code"
-community: "structures/index.js"
+community: "withState"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/withState
 ---
 
 # planDungeon()
@@ -19,4 +19,4 @@ tags:
 - [[structuresindex.js]] - `indirect_call` [INFERRED]
 - [[underground.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/withState

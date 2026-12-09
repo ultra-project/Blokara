@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "abattage.js"
+community: "treeFall.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/treeFalljs
 ---
 
 # abattage.js
@@ -20,7 +20,7 @@ tags:
 - [[MAX_REACH]] - `contains` [EXTRACTED]
 - [[MIN_LEAVES]] - `contains` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[N6_3]] - `contains` [EXTRACTED]
+- [[N6]] - `contains` [EXTRACTED]
 - [[NLOG]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[abattage.test.js]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[isTreeLog()]] - `contains` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

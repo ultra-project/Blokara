@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
+community: "voltite.js"
 location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltitejs
 ---
 
 # frameHandlers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltitejs

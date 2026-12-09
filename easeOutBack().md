@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L36"
+community: "shellBoxes.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/shellBoxesjs
 ---
 
 # easeOutBack()
 
 ## Connections
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[blockAnimations.js]] - `contains` [EXTRACTED]
-- [[blockAnimations.test.js]] - `imports` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

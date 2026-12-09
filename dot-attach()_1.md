@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "blockReader.js"
-location: "L76"
+community: "Vehicle"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Vehicle
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-primeDynamite()]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-render()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[canBrew()]] - `calls` [EXTRACTED]
 

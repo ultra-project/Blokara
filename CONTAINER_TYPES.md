@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "survie.test.js"
-location: "L52"
+community: "BLOCK_DEFS"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/BLOCK_DEFS
 ---
 
 # CONTAINER_TYPES
@@ -18,8 +18,9 @@ tags:
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
+- [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

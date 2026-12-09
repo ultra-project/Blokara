@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "findGround"
-location: "L158"
+community: "Goal"
+location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/Goal
 ---
 
 # .stop()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/Goal

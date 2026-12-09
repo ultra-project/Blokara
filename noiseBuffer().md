@@ -12,7 +12,7 @@ tags:
 # noiseBuffer()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[shared()]] - `calls` [EXTRACTED]

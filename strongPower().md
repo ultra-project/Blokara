@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
+community: "voltite.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltitejs
 ---
 
 # strongPower()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[attachSide()]] - `calls` [EXTRACTED]
 - [[conductorPower()]] - `calls` [EXTRACTED]
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltitejs

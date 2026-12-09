@@ -12,8 +12,8 @@ tags:
 # previewWarmObjects()
 
 ## Connections
-- [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-prepare()]] - `calls` [EXTRACTED]
+- [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `contains` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]

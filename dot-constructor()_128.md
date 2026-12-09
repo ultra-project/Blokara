@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "TerrainMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

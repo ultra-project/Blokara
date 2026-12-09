@@ -12,8 +12,8 @@ tags:
 # .lidMaterials()
 
 ## Connections
-- [[dot-open()_10]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_5]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 - [[shellPixel()]] - `calls` [EXTRACTED]
 - [[tex()]] - `calls` [EXTRACTED]

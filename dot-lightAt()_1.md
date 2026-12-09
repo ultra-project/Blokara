@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "EnchantTables"
-location: "L572"
+community: "blockDecor.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/blockDecorjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

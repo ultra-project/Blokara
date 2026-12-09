@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
+community: "voltite.js"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltitejs
 ---
 
 # wakeAround()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[extend()]] - `calls` [EXTRACTED]
 - [[isWire()]] - `calls` [EXTRACTED]
-- [[posKey()_1]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 - [[reactDelay()]] - `calls` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]
 - [[updateNetwork()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltitejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "BLOCK"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/getItem
 ---
 
 # Inventory.js
@@ -23,6 +23,7 @@ tags:
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
+- [[mannequin.test.js]] - `imports_from` [EXTRACTED]
 - [[maxStack()]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
@@ -30,4 +31,4 @@ tags:
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/getItem

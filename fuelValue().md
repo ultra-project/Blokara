@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "withState"
+community: "getItem"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/getItem
 ---
 
 # fuelValue()
@@ -22,4 +22,4 @@ tags:
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "enchanting.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/enchantingjs
 ---
 
 # isStone()
@@ -15,4 +15,4 @@ tags:
 - [[stations.js]] - `contains` [EXTRACTED]
 - [[stonecutterOutputs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

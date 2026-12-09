@@ -1,21 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "blockReader.js"
-location: "L170"
+community: "ParticlePool"
+location: "L98"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/blockReaderjs
+  - graphify/EXTRACTED
+  - community/ParticlePool
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_54]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

@@ -1,23 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "enchantTable.js"
-location: "L39"
+community: "mannequins.js"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/mannequinsjs
 ---
 
 # canvasTexture()
 
 ## Connections
-- [[coverTexture()]] - `calls` [EXTRACTED]
-- [[edgeTexture()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[haloTexture()]] - `calls` [EXTRACTED]
-- [[pageTexture()]] - `calls` [EXTRACTED]
-- [[sigilTexture()]] - `calls` [EXTRACTED]
-- [[waveTexture()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "introWater.js"
-location: "L19"
+community: "buildGoals"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-start()_27]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

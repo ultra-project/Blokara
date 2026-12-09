@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai.js"
-location: "L21"
+community: "CloudGoal"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/CloudGoal
 ---
 
 # .start()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/CloudGoal

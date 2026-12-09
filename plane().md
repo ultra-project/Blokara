@@ -12,7 +12,7 @@ tags:
 # plane()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

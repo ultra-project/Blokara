@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "BLOCK"
+community: "three"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/three
 ---
 
 # NEW_BLOCKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nature.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/three

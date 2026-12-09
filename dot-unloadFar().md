@@ -12,7 +12,7 @@ tags:
 # .unloadFar()
 
 ## Connections
-- [[dot-dispose()_4]] - `calls` [INFERRED]
+- [[dot-dispose()_3]] - `calls` [INFERRED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
 - [[dot-update()_13]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]

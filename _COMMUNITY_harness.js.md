@@ -8,18 +8,18 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-seat()_1]] - code - src/entity/Mob.js
+- [[dot-seat()]] - code - src/entity/Mob.js
 - [[BOX]] - code - src/entity/harness.js
 - [[IRON]] - code - src/entity/harness.js
 - [[LEATHER]] - code - src/entity/harness.js
 - [[LEATHER_DARK]] - code - src/entity/harness.js
 - [[RIDEABLE]] - code - src/entity/harness.js
-- [[box()_4]] - code - src/entity/harness.js
+- [[box()]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildSaddle()]] - code - src/entity/harness.js
 - [[harness.js]] - code - src/entity/harness.js
 - [[ironTexture()]] - code - src/entity/harness.js
-- [[leatherTexture()_1]] - code - src/entity/harness.js
+- [[leatherTexture()]] - code - src/entity/harness.js
 - [[nameTexture()]] - code - src/entity/harness.js
 - [[popScale()]] - code - src/entity/harness.js
 - [[saddleDropOffset()]] - code - src/entity/harness.js
@@ -34,12 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_dot-render]]
-- 1 edge to [[_COMMUNITY_Mob]]
+- 3 edges to [[_COMMUNITY_Mob]]
+- 3 edges to [[_COMMUNITY_transport.test.js]]
 - 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[harness.js]] - degree 24, connects to 5 communities

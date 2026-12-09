@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L195"
+community: "shellBoxes.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/shellBoxesjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-start()_12]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

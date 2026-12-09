@@ -12,8 +12,8 @@ tags:
 # isBox()
 
 ## Connections
-- [[dot-open()_10]] - `calls` [EXTRACTED]
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[shellBoxes.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/shellBoxesjs

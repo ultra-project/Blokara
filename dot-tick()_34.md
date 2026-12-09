@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: ".think"
-location: "L18"
+community: "ai.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/think
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-think()]] - `calls` [INFERRED]
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/think
+#graphify/code #graphify/EXTRACTED #community/aijs

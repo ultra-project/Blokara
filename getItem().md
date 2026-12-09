@@ -1,31 +1,32 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "BLOCK"
+community: "getItem"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/getItem
 ---
 
 # getItem()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
 - [[dot-avatarHtml()]] - `calls` [EXTRACTED]
 - [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[dot-heldItem()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-itemColor()]] - `calls` [EXTRACTED]
+- [[dot-onDress()]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderBookList()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [EXTRACTED]
-- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[dot-show()_3]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-throwPotion()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
@@ -86,12 +87,14 @@ tags:
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[makeManager()_4]] - `calls` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[makeManager()_10]] - `calls` [EXTRACTED]
+- [[makeManager()_11]] - `calls` [EXTRACTED]
+- [[makeManager()_12]] - `calls` [EXTRACTED]
 - [[makeManager()_7]] - `calls` [EXTRACTED]
 - [[makeManager()_8]] - `calls` [EXTRACTED]
-- [[makeManager()_10]] - `calls` [EXTRACTED]
+- [[mannequin.js]] - `imports` [EXTRACTED]
+- [[mannequins.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
@@ -104,6 +107,7 @@ tags:
 - [[rollEnchants()]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `imports` [EXTRACTED]
+- [[slotFor()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
@@ -113,4 +117,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-get()_1]] - `calls` [INFERRED]
-- [[dot-set()_1]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/damage

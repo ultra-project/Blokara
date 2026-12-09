@@ -12,9 +12,9 @@ tags:
 # LeashRenderer
 
 ## Connections
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_127]] - `method` [EXTRACTED]
 - [[dot-put()]] - `method` [EXTRACTED]
-- [[dot-update()_33]] - `method` [EXTRACTED]
+- [[dot-update()_37]] - `method` [EXTRACTED]
 - [[leashes.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

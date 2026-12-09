@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "enchanting.js"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/enchantingjs
 ---
 
 # compatible()
@@ -16,4 +16,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[rollEnchants()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

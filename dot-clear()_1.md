@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "ItemPreview"
-location: "L129"
+community: "XpOrbs"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/XpOrbs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

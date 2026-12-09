@@ -15,7 +15,7 @@ tags:
 - [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-isCaveAt()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 - [[water.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

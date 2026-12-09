@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "withState"
+community: "voltite-machines.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltite-machinesjs
 ---
 
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[B()_4]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -65,6 +65,7 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[lookFacing6()]] - `imports` [EXTRACTED]
+- [[mannequin.js]] - `imports_from` [EXTRACTED]
 - [[maxStack()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
@@ -73,10 +74,10 @@ tags:
 - [[neighbor()]] - `imports` [EXTRACTED]
 - [[now()]] - `contains` [EXTRACTED]
 - [[onVoltiteFrame()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `imports` [EXTRACTED]
+- [[one()_1]] - `imports` [EXTRACTED]
 - [[openTrapped]] - `contains` [EXTRACTED]
 - [[placeLiquid()]] - `contains` [EXTRACTED]
-- [[posKey()]] - `contains` [EXTRACTED]
+- [[posKey()_1]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[powerFrom()]] - `imports` [EXTRACTED]
 - [[pressPlate()]] - `imports` [EXTRACTED]
@@ -87,7 +88,7 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[same()]] - `contains` [EXTRACTED]
+- [[same()_1]] - `contains` [EXTRACTED]
 - [[schedule()]] - `imports` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `contains` [EXTRACTED]
 - [[setPowerState()]] - `imports` [EXTRACTED]
@@ -103,4 +104,4 @@ tags:
 - [[wakeHooks()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

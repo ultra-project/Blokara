@@ -1,18 +1,19 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # XpOrbs
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-clear()_2]] - code - src/gameplay/xpOrbs.js
-- [[dot-constructor()_53]] - code - src/gameplay/xpOrbs.js
+- [[dot-clear()_1]] - code - src/gameplay/xpOrbs.js
+- [[dot-constructor()_37]] - code - src/gameplay/xpOrbs.js
 - [[dot-pending()]] - code - src/gameplay/xpOrbs.js
-- [[dot-remove()]] - code - src/gameplay/xpOrbs.js
-- [[dot-update()_9]] - code - src/gameplay/xpOrbs.js
+- [[dot-remove()_1]] - code - src/gameplay/xpOrbs.js
+- [[dot-spawn()]] - code - src/gameplay/xpOrbs.js
+- [[dot-update()_10]] - code - src/gameplay/xpOrbs.js
 - [[XpOrbs]] - code - src/gameplay/xpOrbs.js
 - [[orbTexture()]] - code - src/gameplay/xpOrbs.js
 
@@ -24,10 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_survival.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_isSolid]]
 
 ## Top bridge nodes
-- [[XpOrbs]] - degree 9, connects to 1 community
-- [[dot-update()_9]] - degree 3, connects to 1 community
+- [[XpOrbs]] - degree 9, connects to 2 communities
+- [[dot-spawn()]] - degree 3, connects to 2 communities
+- [[dot-update()_10]] - degree 3, connects to 1 community
 - [[orbTexture()]] - degree 2, connects to 1 community

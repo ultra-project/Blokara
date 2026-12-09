@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "blockReader.js"
+community: "EntityManager.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/EntityManagerjs
 ---
 
 # IS_LAVA
@@ -19,4 +19,4 @@ tags:
 - [[pathfinding.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

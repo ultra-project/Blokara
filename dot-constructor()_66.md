@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L95"
+community: "hash2D"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

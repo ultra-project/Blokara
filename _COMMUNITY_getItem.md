@@ -1,0 +1,221 @@
+---
+type: community
+members: 131
+---
+
+# getItem
+
+**Members:** 131 nodes
+
+## Members
+- [[dot-constructor()]] - code - src/ui/SurvivalHud.js
+- [[dot-tick()]] - code - src/gameplay/BlockEntities.js
+- [[dot-update()]] - code - src/ui/SurvivalHud.js
+- [[ARMORED_SOURCES]] - code - src/player/armor.js
+- [[BREWING]] - code - src/gameplay/potions.js
+- [[BREW_SECONDS]] - code - src/gameplay/potions.js
+- [[BRIGHT]] - code - tests/elise-defis.test.js
+- [[BlockEntities.js]] - code - src/gameplay/BlockEntities.js
+- [[CAN_CAPACITY]] - code - src/gameplay/farming.js
+- [[COMPOST_FULL]] - code - src/gameplay/farming.js
+- [[COMPOST_READY]] - code - src/gameplay/farming.js
+- [[CONTAINER_KEYS]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_SIZE]] - code - src/gameplay/BlockEntities.js
+- [[DEFAULT_HOTBAR]] - code - src/world/blocks.js
+- [[DRINK_TIME]] - code - src/gameplay/potions.js
+- [[EFFECT_INFO]] - code - src/gameplay/potions.js
+- [[ELISE_LOOT_TABLES]] - code - src/world/EliseGenerator.js
+- [[FUEL_BREWS]] - code - src/gameplay/potions.js
+- [[FULL_BOX]] - code - src/player/Player.js
+- [[FURNACE_KINDS]] - code - src/gameplay/BlockEntities.js
+- [[HAND]] - code - src/player/Player.js
+- [[INGREDIENTS]] - code - src/gameplay/potions.js
+- [[Inventory.js]] - code - src/items/Inventory.js
+- [[NEW]] - code - tests/objets.test.js
+- [[Player.js]] - code - src/player/Player.js
+- [[REACH]] - code - src/player/Player.js
+- [[SHARED]] - code - src/gameplay/BlockEntities.js
+- [[SMELT_SECONDS]] - code - src/gameplay/crafting.js
+- [[SPEED]] - code - src/player/Player.js
+- [[SurvivalHud]] - code - src/ui/SurvivalHud.js
+- [[SurvivalHud.js]] - code - src/ui/SurvivalHud.js
+- [[THROW_INGREDIENTS]] - code - src/gameplay/potions.js
+- [[TIER_LEVEL]] - code - src/gameplay/crafting.js
+- [[Vitals.js]] - code - src/player/Vitals.js
+- [[WATER_GROW_CHANCE]] - code - src/gameplay/farming.js
+- [[addCompost()]] - code - src/gameplay/farming.js
+- [[armor.js]] - code - src/player/armor.js
+- [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
+- [[armorStats()]] - code - src/player/armor.js
+- [[blockDrops()]] - code - src/gameplay/crafting.js
+- [[bonusDamage()]] - code - src/gameplay/enchanting.js
+- [[breakTime()]] - code - src/gameplay/crafting.js
+- [[brewResult()]] - code - src/gameplay/potions.js
+- [[campfireResult()]] - code - src/gameplay/fonctionnels.js
+- [[canBrew()]] - code - src/gameplay/potions.js
+- [[canHarvest()]] - code - src/gameplay/crafting.js
+- [[canWater()]] - code - src/gameplay/farming.js
+- [[compostChance()]] - code - src/gameplay/farming.js
+- [[crafting.js]] - code - src/gameplay/crafting.js
+- [[directionText()]] - code - src/entity/EntityManager.js
+- [[doubleChest()]] - code - src/player/Player.js
+- [[drinkPotion()]] - code - src/gameplay/potions.js
+- [[elise-defis.test.js]] - code - tests/elise-defis.test.js
+- [[enchantLevel()]] - code - src/gameplay/enchanting.js
+- [[farming.js]] - code - src/gameplay/farming.js
+- [[fitsSlot()]] - code - src/player/armor.js
+- [[fuelValue()]] - code - src/gameplay/crafting.js
+- [[g()]] - code - tests/inventes.test.js
+- [[g()_1]] - code - tests/objets.test.js
+- [[g3()]] - code - tests/gameplay.test.js
+- [[gameplay.test.js]] - code - tests/gameplay.test.js
+- [[getItem()]] - code - src/items/items.js
+- [[growCrop()]] - code - src/gameplay/simulation-hooks.js
+- [[harvestDrops()]] - code - src/gameplay/crafting.js
+- [[hasRandomTick()]] - code - src/world/behaviors.js
+- [[hasteFactor()]] - code - src/gameplay/potions.js
+- [[insertSlots()]] - code - src/gameplay/voltite-machines.js
+- [[inventes.test.js]] - code - tests/inventes.test.js
+- [[isBottle()]] - code - src/gameplay/potions.js
+- [[isShearable()]] - code - src/gameplay/crafting.js
+- [[itemKeyForBlock()]] - code - src/items/items.js
+- [[items.js]] - code - src/items/items.js
+- [[jumpFactor()]] - code - src/gameplay/potions.js
+- [[listen()_1]] - code - tests/elise-defis.test.js
+- [[loot]] - code - src/gameplay/crafting.js
+- [[lvl()]] - code - src/gameplay/potions.js
+- [[makeWorld()_1]] - code - tests/elise-defis.test.js
+- [[memoryWorld()]] - code - tests/inventes.test.js
+- [[miningMultiplier()]] - code - src/gameplay/enchanting.js
+- [[newBrewingStand()]] - code - src/gameplay/potions.js
+- [[objets.test.js]] - code - tests/objets.test.js
+- [[obtainable()]] - code - tests/obtention.test.js
+- [[outlineCache]] - code - src/player/Player.js
+- [[potions.js]] - code - src/gameplay/potions.js
+- [[randomTick()]] - code - src/world/behaviors.js
+- [[reduceDamage()]] - code - src/player/armor.js
+- [[seq()]] - code - tests/survie.test.js
+- [[set()]] - code - tests/gameplay.test.js
+- [[setMode()]] - code - tests/gameplay.test.js
+- [[shieldBlocks()]] - code - src/player/Player.js
+- [[smeltResult()]] - code - src/gameplay/crafting.js
+- [[speedFactor()]] - code - src/gameplay/potions.js
+- [[src_data_items]] - concept
+- [[src_data_loot]] - concept
+- [[src_data_loot_blocs]] - concept
+- [[src_data_loot_construction]] - concept
+- [[src_data_loot_elise]] - concept
+- [[src_data_loot_equipement]] - concept
+- [[src_data_loot_nature]] - concept
+- [[src_data_loot_survie]] - concept
+- [[src_data_loot_voltite]] - concept
+- [[src_data_recipes]] - concept
+- [[src_data_recipes_agriculture]] - concept
+- [[src_data_recipes_asie]] - concept
+- [[src_data_recipes_blocs]] - concept
+- [[src_data_recipes_bois]] - concept
+- [[src_data_recipes_construction]] - concept
+- [[src_data_recipes_deco]] - concept
+- [[src_data_recipes_elise]] - concept
+- [[src_data_recipes_equipement]] - concept
+- [[src_data_recipes_fonctionnels]] - concept
+- [[src_data_recipes_inventes]] - concept
+- [[src_data_recipes_mobilier]] - concept
+- [[src_data_recipes_nature]] - concept
+- [[src_data_recipes_objets]] - concept
+- [[src_data_recipes_objets_lot5]] - concept
+- [[src_data_recipes_survie]] - concept
+- [[src_data_recipes_transport]] - concept
+- [[src_data_recipes_vegetation]] - concept
+- [[src_data_recipes_voltite]] - concept
+- [[stateOf()]] - code - src/world/blocks.js
+- [[stationOf()]] - code - src/gameplay/stations.js
+- [[stepCampfire()]] - code - src/gameplay/fonctionnels.js
+- [[survie.test.js]] - code - tests/survie.test.js
+- [[syncFurnaceLit()]] - code - src/gameplay/BlockEntities.js
+- [[takeFurnaceXp()]] - code - src/gameplay/BlockEntities.js
+- [[tickBrewingStand()]] - code - src/gameplay/potions.js
+- [[tickFurnace()]] - code - src/gameplay/BlockEntities.js
+- [[ticks()]] - code - tests/gameplay.test.js
+- [[trim()]] - code - src/gameplay/crafting.js
+- [[waterArea()]] - code - src/gameplay/farming.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/getItem
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 121 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 81 edges to [[_COMMUNITY_three]]
+- 50 edges to [[_COMMUNITY_blocks.js]]
+- 28 edges to [[_COMMUNITY_transport.test.js]]
+- 28 edges to [[_COMMUNITY_enchanting.js]]
+- 26 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 21 edges to [[_COMMUNITY_behaviors.js]]
+- 13 edges to [[_COMMUNITY_EntityManager.js]]
+- 12 edges to [[_COMMUNITY_InventoryScreen]]
+- 11 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 11 edges to [[_COMMUNITY_isLiquid]]
+- 11 edges to [[_COMMUNITY_voltite-machines.js]]
+- 10 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 9 edges to [[_COMMUNITY_treeFall.js]]
+- 9 edges to [[_COMMUNITY_survival.js]]
+- 9 edges to [[_COMMUNITY_icon]]
+- 8 edges to [[_COMMUNITY_Experience]]
+- 7 edges to [[_COMMUNITY_EntityManager]]
+- 7 edges to [[_COMMUNITY_Vitals]]
+- 7 edges to [[_COMMUNITY_fonctionnels.js]]
+- 7 edges to [[_COMMUNITY_balise.test.js]]
+- 7 edges to [[_COMMUNITY_sleep.js]]
+- 6 edges to [[_COMMUNITY_blockIndex]]
+- 6 edges to [[_COMMUNITY_main.js]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_asie.test.js]]
+- 6 edges to [[_COMMUNITY_dot-damage]]
+- 6 edges to [[_COMMUNITY_dot-constructor]]
+- 5 edges to [[_COMMUNITY_Player]]
+- 5 edges to [[_COMMUNITY_mobilier.js]]
+- 4 edges to [[_COMMUNITY_BlockEntities]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 4 edges to [[_COMMUNITY_mannequin.js]]
+- 4 edges to [[_COMMUNITY_itemsicons.js]]
+- 4 edges to [[_COMMUNITY_dot-updateTarget]]
+- 4 edges to [[_COMMUNITY_commands.js]]
+- 4 edges to [[_COMMUNITY_Hud.js]]
+- 3 edges to [[_COMMUNITY_Keybinds]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
+- 3 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 3 edges to [[_COMMUNITY_trees.js]]
+- 3 edges to [[_COMMUNITY_portal.js]]
+- 3 edges to [[_COMMUNITY_blocs.js]]
+- 3 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_PlayerView.js]]
+- 2 edges to [[_COMMUNITY_mannequins.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_Simulation]]
+- 2 edges to [[_COMMUNITY_isSolid]]
+- 2 edges to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_Body]]
+- 1 edge to [[_COMMUNITY_Throwables]]
+- 1 edge to [[_COMMUNITY_Mannequins]]
+- 1 edge to [[_COMMUNITY_dot-itemArc]]
+- 1 edge to [[_COMMUNITY_profondeurs.js]]
+- 1 edge to [[_COMMUNITY_SleepController]]
+- 1 edge to [[_COMMUNITY_world.test.js]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_audio.test.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_elise-ville.test.js]]
+
+## Top bridge nodes
+- [[getItem()]] - degree 104, connects to 29 communities
+- [[items.js]] - degree 84, connects to 24 communities
+- [[Player.js]] - degree 97, connects to 20 communities
+- [[survie.test.js]] - degree 81, connects to 18 communities
+- [[crafting.js]] - degree 93, connects to 17 communities

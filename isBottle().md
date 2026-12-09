@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "survie.test.js"
+community: "getItem"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/getItem
 ---
 
 # isBottle()
@@ -15,4 +15,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

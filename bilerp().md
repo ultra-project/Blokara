@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator"
+community: "hash2D"
 location: "L533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/hash2D
 ---
 
 # bilerp()
@@ -16,4 +16,4 @@ tags:
 - [[dot-naturalSolid()]] - `calls` [EXTRACTED]
 - [[NetherGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

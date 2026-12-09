@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vehicle.js"
+community: "Vehicle"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Vehicle
 ---
 
 # railHeight()
@@ -16,4 +16,4 @@ tags:
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 - [[railUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "three"
-location: "L53"
+community: "ParticleSystem"
+location: "L2114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BeaconBeams"
-location: "L312"
+community: ".tick"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/BeaconBeams
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [INFERRED]
+- [[dot-render()_6]] - `calls` [INFERRED]
+- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/INFERRED #community/tick

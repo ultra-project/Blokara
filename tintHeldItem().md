@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "ItemEntity.js"
+community: "workbenchAnimations.js"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/workbenchAnimationsjs
 ---
 
 # tintHeldItem()
@@ -23,4 +23,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

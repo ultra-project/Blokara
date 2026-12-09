@@ -8,24 +8,17 @@ members: 99
 **Members:** 99 nodes
 
 ## Members
-- [[dot-add()_4]] - code - src/render/preparation.js
-- [[dot-constructor()_105]] - code - src/render/preparation.js
-- [[dot-constructor()_106]] - code - src/ui/SurvivalHud.js
-- [[dot-finished()]] - code - src/render/preparation.js
-- [[dot-progress()_1]] - code - src/render/preparation.js
-- [[dot-pump()_1]] - code - src/render/preparation.js
 - [[dot-renderHand()]] - code - src/player/PlayerView.js
 - [[dot-setReady()]] - code - src/ui/Menus.js
-- [[dot-update()_25]] - code - src/ui/SurvivalHud.js
 - [[BIOME_NAMES]] - code - src/main.js
 - [[CurseFlash.js]] - code - src/ui/CurseFlash.js
 - [[DEATH_MESSAGES]] - code - src/main.js
 - [[DEFAULT_RENDER_DISTANCE]] - code - src/world/constants.js
+- [[DIMENSIONS]] - code - src/world/dimensions.js
 - [[FIXED_SUN]] - code - src/main.js
-- [[LOOT_TABLES_1]] - code - src/main.js
+- [[LOOT_TABLES_2]] - code - src/main.js
 - [[OLD_BIOME_NAMES]] - code - src/main.js
-- [[Preparation]] - code - src/render/preparation.js
-- [[SurvivalHud]] - code - src/ui/SurvivalHud.js
+- [[TalismanFlash.js]] - code - src/ui/TalismanFlash.js
 - [[achToast]] - code - src/main.js
 - [[achievements_2]] - code - src/main.js
 - [[beaconBeams_1]] - code - src/main.js
@@ -38,6 +31,7 @@ members: 99
 - [[chestAnims]] - code - src/main.js
 - [[clock]] - code - src/main.js
 - [[clouds_1]] - code - src/main.js
+- [[completeArrival()]] - code - src/main.js
 - [[cycle]] - code - src/main.js
 - [[deathEl]] - code - src/main.js
 - [[deleteWorld()]] - code - src/main.js
@@ -45,21 +39,25 @@ members: 99
 - [[drawCurseFace()]] - code - src/ui/CurseFlash.js
 - [[enchantTables_1]] - code - src/main.js
 - [[entities]] - code - src/main.js
+- [[findNearbyPortal()]] - code - src/gameplay/portal.js
+- [[findPortalSite()]] - code - src/gameplay/portal.js
 - [[findSpawn()]] - code - src/main.js
 - [[fixedDayCycle]] - code - src/main.js
-- [[frame()_1]] - code - src/main.js
+- [[frame()_2]] - code - src/main.js
 - [[fx]] - code - src/main.js
+- [[getDimension()]] - code - src/world/dimensions.js
 - [[governor]] - code - src/main.js
 - [[gpuName]] - code - src/main.js
 - [[gpuSoftware]] - code - src/main.js
 - [[hud_1]] - code - src/main.js
 - [[hwLevel]] - code - src/main.js
 - [[iconKeys]] - code - src/main.js
-- [[icons_1]] - code - src/main.js
+- [[icons]] - code - src/main.js
 - [[intro_1]] - code - src/main.js
 - [[later]] - code - src/main.js
 - [[leashes]] - code - src/main.js
 - [[main.js]] - code - src/main.js
+- [[mannequins_1]] - code - src/main.js
 - [[minimap_1]] - code - src/main.js
 - [[nameTagEditor_1]] - code - src/main.js
 - [[openWorld()]] - code - src/main.js
@@ -71,9 +69,9 @@ members: 99
 - [[player_1]] - code - src/main.js
 - [[poleFX]] - code - src/main.js
 - [[portalOpening_1]] - code - src/main.js
+- [[portalTypeOf()]] - code - src/gameplay/portal.js
 - [[postfx_1]] - code - src/main.js
 - [[prep]] - code - src/main.js
-- [[preparation.js]] - code - src/render/preparation.js
 - [[quitToTitle()]] - code - src/main.js
 - [[ready()_1]] - code - src/main.js
 - [[removeAchievements()]] - code - src/gameplay/achievements.js
@@ -89,6 +87,7 @@ members: 99
 - [[sheet_2]] - code - src/main.js
 - [[shellBoxes_1]] - code - src/main.js
 - [[showCurseFlash()]] - code - src/ui/CurseFlash.js
+- [[showTalismanFlash()]] - code - src/ui/TalismanFlash.js
 - [[signEditor_1]] - code - src/main.js
 - [[sky_1]] - code - src/main.js
 - [[startTime]] - code - src/main.js
@@ -102,10 +101,11 @@ members: 99
 - [[treeFalls_1]] - code - src/main.js
 - [[tutorial_1]] - code - src/main.js
 - [[updateFog()]] - code - src/main.js
+- [[updateGlint()]] - code - src/render/enchantGlint.js
 - [[updateNightVision()]] - code - src/main.js
 - [[view]] - code - src/main.js
 - [[workbenchAnims]] - code - src/main.js
-- [[world_3]] - code - src/main.js
+- [[world_2]] - code - src/main.js
 - [[worldMap_1]] - code - src/main.js
 
 ## Live Query (requires Dataview plugin)
@@ -116,79 +116,78 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Quality.js]]
-- 14 edges to [[_COMMUNITY_Menus.js]]
-- 11 edges to [[_COMMUNITY_t]]
-- 9 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_portal.js]]
-- 7 edges to [[_COMMUNITY_survie.test.js]]
-- 7 edges to [[_COMMUNITY_three]]
+- 16 edges to [[_COMMUNITY_Quality.js]]
+- 15 edges to [[_COMMUNITY_Menus.js]]
+- 11 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 10 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 10 edges to [[_COMMUNITY_t]]
+- 6 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_AchievementsView.js]]
-- 5 edges to [[_COMMUNITY_World.js]]
-- 4 edges to [[_COMMUNITY_chestAnimations.js]]
-- 4 edges to [[_COMMUNITY_keybinds.js]]
+- 6 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 6 edges to [[_COMMUNITY_portal.js]]
+- 5 edges to [[_COMMUNITY_Keybinds]]
+- 4 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 4 edges to [[_COMMUNITY_minimap.test.js]]
 - 4 edges to [[_COMMUNITY_DayCycle.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 4 edges to [[_COMMUNITY_world.test.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_PoleSlideFX]]
+- 3 edges to [[_COMMUNITY_treeFall.js]]
 - 3 edges to [[_COMMUNITY_shellBoxes.js]]
-- 3 edges to [[_COMMUNITY_WorldStorage]]
+- 3 edges to [[_COMMUNITY_portalOpening.js]]
+- 3 edges to [[_COMMUNITY_Preparation]]
 - 3 edges to [[_COMMUNITY_PlayerView]]
+- 3 edges to [[_COMMUNITY_Hud.js]]
 - 3 edges to [[_COMMUNITY_attelage.js]]
-- 3 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_balise.js]]
-- 3 edges to [[_COMMUNITY_ItemEntity.js]]
-- 3 edges to [[_COMMUNITY_iconURL]]
-- 3 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_icon]]
+- 3 edges to [[_COMMUNITY_survival.js]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 3 edges to [[_COMMUNITY_balise.test.js]]
 - 3 edges to [[_COMMUNITY_citadelle.js]]
 - 2 edges to [[_COMMUNITY_PostFX]]
-- 2 edges to [[_COMMUNITY_BlockAnimations]]
 - 2 edges to [[_COMMUNITY_blockDecor.js]]
 - 2 edges to [[_COMMUNITY_InventoryScreen]]
 - 2 edges to [[_COMMUNITY_introWater.js]]
-- 2 edges to [[_COMMUNITY_WorkbenchAnimations]]
-- 2 edges to [[_COMMUNITY_TradeScreen.js]]
-- 2 edges to [[_COMMUNITY_Chat]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_Hud.js]]
+- 2 edges to [[_COMMUNITY_BookScreen]]
+- 2 edges to [[_COMMUNITY_commands.js]]
+- 2 edges to [[_COMMUNITY_ChestAnimations]]
 - 2 edges to [[_COMMUNITY_Options.js]]
-- 2 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 2 edges to [[_COMMUNITY_mannequins.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_beaconBeams.js]]
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_enchantFX.test.js]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_chestAnimations.js]]
 - 2 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
 - 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_TreeFalls]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_Keybinds]]
 - 1 edge to [[_COMMUNITY_EnchantTables]]
+- 1 edge to [[_COMMUNITY_Mannequins]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_BeaconBeams]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_WorldMap]]
-- 1 edge to [[_COMMUNITY_Minimap]]
 - 1 edge to [[_COMMUNITY_Throwables]]
-- 1 edge to [[_COMMUNITY_ItemPreview]]
-- 1 edge to [[_COMMUNITY_Sheet]]
-- 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_blockReader.js]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_abattage.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_Vehicle]]
+- 1 edge to [[_COMMUNITY_LightEngine]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_elise-ville.test.js]]
+- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
 
 ## Top bridge nodes
-- [[main.js]] - degree 266, connects to 67 communities
-- [[frame()_1]] - degree 25, connects to 15 communities
+- [[main.js]] - degree 270, connects to 64 communities
+- [[frame()_2]] - degree 25, connects to 14 communities
 - [[save()]] - degree 7, connects to 2 communities
 - [[quitToTitle()]] - degree 5, connects to 2 communities
-- [[SurvivalHud]] - degree 4, connects to 1 community
+- [[getDimension()]] - degree 5, connects to 2 communities

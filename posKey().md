@@ -1,17 +1,25 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
-location: "L39"
+community: "voltite.js"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltitejs
 ---
 
 # posKey()
 
 ## Connections
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[forceSchedule()]] - `calls` [EXTRACTED]
+- [[moveBlocks()]] - `calls` [EXTRACTED]
+- [[plateTick()]] - `calls` [EXTRACTED]
+- [[pressPlate()]] - `calls` [EXTRACTED]
+- [[resolvePush()]] - `calls` [EXTRACTED]
+- [[updateNetwork()]] - `calls` [EXTRACTED]
+- [[voltite.js]] - `contains` [EXTRACTED]
+- [[voltiteFrame()]] - `calls` [EXTRACTED]
+- [[wakeAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltitejs

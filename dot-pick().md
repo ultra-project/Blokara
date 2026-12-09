@@ -1,19 +1,20 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L788"
+community: "AvoidPlayerGoal"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/AvoidPlayerGoal
 ---
 
 # .pick()
 
 ## Connections
-- [[dot-tick()_5]] - `calls` [EXTRACTED]
-- [[GhastGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[fleeFrom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

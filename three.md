@@ -58,6 +58,7 @@ tags:
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[leashes.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
+- [[mannequins.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]

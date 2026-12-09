@@ -1,17 +1,17 @@
 ---
-source_file: "tests/blocks.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L15"
+community: "three"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/three
 ---
 
 # makeWorld()
 
 ## Connections
-- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/three

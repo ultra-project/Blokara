@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "WorkbenchAnimations"
+community: "workbenchAnimations.js"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/workbenchAnimationsjs
 ---
 
 # .craft()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: ".render"
+community: "Mob"
 location: "L942"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/render
+  - community/Mob
 ---
 
 # .detach()
@@ -18,4 +18,4 @@ tags:
 - [[disposeGear()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/render
+#graphify/code #graphify/EXTRACTED #community/Mob

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "particles.js"
-location: "L23"
+community: "Body"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/Body

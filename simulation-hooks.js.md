@@ -12,7 +12,7 @@ tags:
 # simulation-hooks.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[BAMBOO_SOILS]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[caneCanStay()]] - `indirect_call` [INFERRED]
 - [[context]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()_1]] - `contains` [EXTRACTED]
+- [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
 - [[destroy()]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
@@ -57,8 +57,8 @@ tags:
 - [[isMature()]] - `contains` [EXTRACTED]
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
-- [[isWater()]] - `imports` [EXTRACTED]
-- [[keyAt()]] - `contains` [EXTRACTED]
+- [[isWater()_2]] - `imports` [EXTRACTED]
+- [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[matureBonus()]] - `contains` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]

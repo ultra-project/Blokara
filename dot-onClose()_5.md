@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "t"
+community: "commands.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/commandsjs
 ---
 
 # .onClose()
 
 ## Connections
 - [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/commandsjs

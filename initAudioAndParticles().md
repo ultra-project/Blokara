@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-getVolume()]] - `calls` [INFERRED]
-- [[dot-play()_2]] - `calls` [INFERRED]
 - [[dot-play()_1]] - `calls` [INFERRED]
+- [[dot-play()_2]] - `calls` [INFERRED]
 - [[dot-resume()]] - `calls` [INFERRED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
 - [[dot-start()_35]] - `calls` [INFERRED]

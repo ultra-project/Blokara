@@ -12,7 +12,7 @@ tags:
 # tunnelWorld()
 
 ## Connections
-- [[dot-add()_6]] - `calls` [INFERRED]
+- [[dot-add()_5]] - `calls` [INFERRED]
 - [[MiniWorld]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[light.test.js]] - `contains` [EXTRACTED]

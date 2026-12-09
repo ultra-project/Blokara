@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "enchantFX.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/enchantFXjs
 ---
 
 # enchantBurstUI()
@@ -17,4 +17,4 @@ tags:
 - [[build()]] - `calls` [EXTRACTED]
 - [[enchantFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXjs

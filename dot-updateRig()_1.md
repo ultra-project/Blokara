@@ -18,11 +18,11 @@ tags:
 - [[dot-shard()]] - `calls` [EXTRACTED]
 - [[dot-suck()]] - `calls` [EXTRACTED]
 - [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
-- [[easeIn()]] - `calls` [EXTRACTED]
-- [[easeOut()]] - `calls` [EXTRACTED]
-- [[rnd()_7]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
+- [[easeIn()_1]] - `calls` [EXTRACTED]
+- [[easeOut()_2]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BeaconBeams

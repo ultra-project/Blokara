@@ -16,6 +16,7 @@ tags:
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]
+- [[mannequins.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]

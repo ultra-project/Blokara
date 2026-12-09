@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "blockReader.js"
+community: ".tick"
 location: "L727"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/tick
 ---
 
 # .primeDynamite()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [INFERRED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-attach()_2]] - `calls` [INFERRED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[PrimedDynamite]] - `calls` [EXTRACTED]
 - [[buildBlockMesh()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/tick

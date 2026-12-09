@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "behaviors.js"
+community: "trees.js"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/treesjs
 ---
 
 # sameBase()
@@ -16,4 +16,4 @@ tags:
 - [[findSquare()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

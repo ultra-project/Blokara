@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "survie.test.js"
+community: "Experience"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Experience
 ---
 
 # totalForLevel()
 
 ## Connections
-- [[dot-total()]] - `calls` [EXTRACTED]
+- [[dot-total()_1]] - `calls` [EXTRACTED]
 - [[pointsToNext()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Experience

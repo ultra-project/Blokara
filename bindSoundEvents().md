@@ -59,6 +59,7 @@ tags:
 - [[laserFireSound()]] - `indirect_call` [INFERRED]
 - [[lepismeSound()]] - `indirect_call` [INFERRED]
 - [[levelUpSound()]] - `indirect_call` [INFERRED]
+- [[mannequinSound()]] - `indirect_call` [INFERRED]
 - [[metamorphSound()]] - `indirect_call` [INFERRED]
 - [[mobVoice()]] - `indirect_call` [INFERRED]
 - [[mountSound()]] - `indirect_call` [INFERRED]

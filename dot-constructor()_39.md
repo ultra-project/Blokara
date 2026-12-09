@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Throwables"
-location: "L42"
+community: "IdleLookGoal"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/IdleLookGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/IdleLookGoal

@@ -1,21 +1,22 @@
 ---
-source_file: "tests/creatures-lot6d.test.js"
+source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "BLOCK"
-location: "L24"
+community: "three"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/three
 ---
 
 # makeManager()
 
 ## Connections
+- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
-- [[clearShots()]] - `calls` [EXTRACTED]
-- [[creatures-lot6d.test.js]] - `contains` [EXTRACTED]
+- [[clearSkulls()]] - `calls` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/three

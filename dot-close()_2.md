@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "WorldMap"
-location: "L116"
+community: "Menus.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/Menusjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-constructor()_58]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/Menusjs

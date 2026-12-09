@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "PlayerView.js"
+community: "AvatarPreview.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/AvatarPreviewjs
 ---
 
 # armorModel.js
@@ -21,8 +21,9 @@ tags:
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[grainTexture()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
+- [[mannequins.js]] - `imports_from` [EXTRACTED]
 - [[player.test.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintArmor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

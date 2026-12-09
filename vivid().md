@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "particles.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/particlesjs
 ---
 
 # vivid()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-setColors()]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

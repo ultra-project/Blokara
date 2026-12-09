@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "buildChunkMesh"
-location: "L1092"
+location: "L1096"
 tags:
   - graphify/code
   - graphify/EXTRACTED

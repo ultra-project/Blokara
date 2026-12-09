@@ -12,11 +12,11 @@ tags:
 # .changed()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
 - [[dot-damage()_1]] - `calls` [INFERRED]
 - [[dot-removeFrom()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [EXTRACTED]
-- [[dot-set()_1]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[dot-set()]] - `calls` [EXTRACTED]
 - [[dot-takeAll()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]

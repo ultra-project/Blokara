@@ -12,9 +12,9 @@ tags:
 # QualityGovernor
 
 ## Connections
-- [[dot-constructor()_118]] - `method` [EXTRACTED]
+- [[dot-constructor()_120]] - `method` [EXTRACTED]
 - [[dot-level()_1]] - `method` [EXTRACTED]
-- [[dot-reset()_5]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `method` [EXTRACTED]
 - [[dot-step()_6]] - `method` [EXTRACTED]
 - [[dot-tick()_53]] - `method` [EXTRACTED]
 - [[Quality.js]] - `contains` [EXTRACTED]

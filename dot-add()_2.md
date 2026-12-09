@@ -12,7 +12,7 @@ tags:
 # .add()
 
 ## Connections
-- [[dot-constructor()_66]] - `calls` [EXTRACTED]
+- [[dot-constructor()_61]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

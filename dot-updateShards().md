@@ -12,8 +12,8 @@ tags:
 # .updateShards()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[easeIn()]] - `calls` [EXTRACTED]
+- [[easeIn()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BeaconBeams

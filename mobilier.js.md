@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "mobilier.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/mobilierjs
 ---
 
 # mobilier.js
@@ -21,20 +21,20 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[box()_2]] - `contains` [EXTRACTED]
 - [[boxes()]] - `indirect_call` [INFERRED]
-- [[consume()_1]] - `contains` [EXTRACTED]
+- [[consume()]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
-- [[def()_1]] - `contains` [EXTRACTED]
-- [[drop()_1]] - `contains` [EXTRACTED]
+- [[def()_3]] - `contains` [EXTRACTED]
+- [[drop()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[face6()_1]] - `contains` [EXTRACTED]
+- [[face6()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[held()_1]] - `contains` [EXTRACTED]
+- [[held()]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_1]] - `contains` [EXTRACTED]
+- [[one()_2]] - `contains` [EXTRACTED]
 - [[paintingMotif()]] - `contains` [EXTRACTED]
 - [[registerBreak()]] - `imports` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

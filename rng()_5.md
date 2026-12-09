@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blockDecor.js"
-location: "L44"
+community: "spritePixels"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/spritePixels
 ---
 
 # rng()
 
 ## Connections
-- [[blockDecor.js]] - `contains` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

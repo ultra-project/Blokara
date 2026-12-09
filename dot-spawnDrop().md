@@ -12,7 +12,7 @@ tags:
 # .spawnDrop()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [INFERRED]
+- [[dot-add()]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]

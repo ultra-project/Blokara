@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "World.js"
+community: "blockIndex"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/blockIndex
 ---
 
 # floodLocal()
@@ -15,4 +15,4 @@ tags:
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L429"
+community: "Vehicle"
+location: "L1871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/Vehicle
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dispose()_6]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-detach()_2]] - `calls` [INFERRED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/Vehicle

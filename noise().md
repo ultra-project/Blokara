@@ -61,6 +61,7 @@ tags:
 - [[laserFireSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[lepismeSound()]] - `calls` [EXTRACTED]
+- [[mannequinSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]
 - [[mountSound()]] - `calls` [EXTRACTED]
 - [[noiseBuffer()]] - `calls` [EXTRACTED]

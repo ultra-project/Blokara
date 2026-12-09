@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Chat"
-location: "L12"
+community: "InventoryScreen"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/InventoryScreen
 ---
 
 # .onClose()
 
 ## Connections
 - [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

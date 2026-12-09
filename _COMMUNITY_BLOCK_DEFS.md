@@ -1,58 +1,137 @@
 ---
 type: community
-members: 45
+members: 124
 ---
 
 # BLOCK_DEFS
 
-**Members:** 45 nodes
+**Members:** 124 nodes
 
 ## Members
-- [[ARCHEO]] - code - src/gameplay/objets.js
-- [[ARCHEO_ITEMS]] - code - src/gameplay/objets.js
+- [[dot-getBlock()]] - code - src/world/World.js
+- [[BASES]] - code - src/world/blocks.js
+- [[BLOCK]] - code - src/world/blocks.js
+- [[BLOCK_BY_KEY]] - code - src/world/blocks.js
 - [[BLOCK_DEFS]] - code - src/world/blocks.js
-- [[BRUSH_STROKES]] - code - src/gameplay/objets.js
-- [[BURST_SHAPES]] - code - src/gameplay/throwables.js
-- [[CLOUD_RADIUS]] - code - src/gameplay/throwables.js
-- [[CLOUD_SECONDS]] - code - src/gameplay/throwables.js
-- [[DEATH_SAVERS]] - code - src/gameplay/itemUse.js
-- [[FIREWORK_PALETTES]] - code - src/gameplay/throwables.js
-- [[HORN_COOLDOWN]] - code - src/gameplay/objets.js
-- [[INGREDIENTS]] - code - src/gameplay/potions.js
-- [[POTION_GRAVITY]] - code - src/gameplay/throwables.js
-- [[POTION_SPEED]] - code - src/gameplay/throwables.js
-- [[REVEALED]] - code - src/gameplay/objets.js
-- [[ROCKET_FLIGHT]] - code - src/gameplay/throwables.js
-- [[SPLASH_RADIUS]] - code - src/gameplay/throwables.js
-- [[archeoPick()]] - code - src/gameplay/objets.js
-- [[brush()]] - code - src/gameplay/objets.js
-- [[byKey]] - code - src/gameplay/itemUse.js
-- [[byKind]] - code - src/gameplay/itemUse.js
-- [[def()_3]] - code - src/gameplay/objets.js
-- [[elise.js]] - code - src/gameplay/elise.js
-- [[events]] - code - src/events.js
-- [[events.js]] - code - src/events.js
-- [[fakePlayer()_2]] - code - tests/objets-lot5.test.js
-- [[headingOf()]] - code - src/gameplay/vehicules.js
-- [[itemUse.js]] - code - src/gameplay/itemUse.js
-- [[launchHeld()]] - code - src/gameplay/throwables.js
-- [[listeners]] - code - src/events.js
-- [[lookedAtLiquid()]] - code - src/gameplay/itemUse.js
-- [[objets-lot5.test.js]] - code - tests/objets-lot5.test.js
-- [[objets.js]] - code - src/gameplay/objets.js
-- [[openMap()]] - code - src/gameplay/objets.js
-- [[registerItemUse()]] - code - src/gameplay/itemUse.js
-- [[registerThrowableItems()]] - code - src/gameplay/throwables.js
-- [[saveByTalisman()]] - code - src/gameplay/objets.js
-- [[say()_1]] - code - src/gameplay/elise.js
-- [[seen()]] - code - tests/objets-lot5.test.js
-- [[seen()_1]] - code - tests/throwables.test.js
-- [[throwHeld()]] - code - src/gameplay/throwables.js
-- [[throwables.js]] - code - src/gameplay/throwables.js
-- [[throwables.test.js]] - code - tests/throwables.test.js
-- [[tinyWorld()_2]] - code - tests/objets-lot5.test.js
-- [[vehicules.js]] - code - src/gameplay/vehicules.js
-- [[world_1]] - code - tests/throwables.test.js
+- [[BOXES]] - code - tests/boite-clapet.test.js
+- [[CHESTS]] - code - tests/coffres.test.js
+- [[CHUNK_HEIGHT]] - code - src/world/constants.js
+- [[CHUNK_SIZE]] - code - src/world/constants.js
+- [[COLORS_1]] - code - tests/blocs.test.js
+- [[CONTAINER_TYPES]] - code - src/gameplay/BlockEntities.js
+- [[Chunk.js]] - code - src/world/Chunk.js
+- [[DISCS]] - code - tests/disques.test.js
+- [[DX_2]] - code - src/world/light.js
+- [[DY]] - code - src/world/light.js
+- [[DZ_2]] - code - src/world/light.js
+- [[EDGE_XM]] - code - src/world/light.js
+- [[EDGE_XP]] - code - src/world/light.js
+- [[EDGE_ZM]] - code - src/world/light.js
+- [[EDGE_ZP]] - code - src/world/light.js
+- [[EMISSION]] - code - src/world/light.js
+- [[FEM]] - code - tests/blocs.test.js
+- [[FUNCTIONAL]] - code - src/items/categories.js
+- [[ITEMS]] - code - src/items/items.js
+- [[LOWER]] - code - tests/mannequin.test.js
+- [[MAX_Y]] - code - src/world/constants.js
+- [[MECHANISMS]] - code - src/items/categories.js
+- [[MECHANISM_MODELS]] - code - src/items/categories.js
+- [[MINERAL]] - code - src/items/categories.js
+- [[MIN_Y]] - code - src/world/constants.js
+- [[NEW_1]] - code - tests/deco.test.js
+- [[NEW_2]] - code - tests/vegetation.test.js
+- [[NEW_KEYS]] - code - tests/fonctionnels.test.js
+- [[OPACITY]] - code - src/world/light.js
+- [[OTHERS]] - code - tests/mobilier.test.js
+- [[PAD]] - code - src/world/mesher.js
+- [[PARTS]] - code - tests/bois.test.js
+- [[SKY_FULL]] - code - src/world/light.js
+- [[UPPER]] - code - tests/mannequin.test.js
+- [[WOODS]] - code - src/items/categories.js
+- [[WOODS_1]] - code - tests/bois.test.js
+- [[WOODS_2]] - code - tests/mobilier.test.js
+- [[World.js]] - code - src/world/World.js
+- [[YAW_1]] - code - tests/blocks.test.js
+- [[addEventListener()_3]] - code - tests/hitbox.test.js
+- [[assertFinite()]] - code - tests/blocks.test.js
+- [[benchWorld()]] - code - tests/etabli.test.js
+- [[blockDef()]] - code - src/items/categories.js
+- [[blockWorld()]] - code - tests/coffres.test.js
+- [[blocks.test.js]] - code - tests/blocks.test.js
+- [[blocs.test.js]] - code - tests/blocs.test.js
+- [[bois.test.js]] - code - tests/bois.test.js
+- [[boite-clapet.test.js]] - code - tests/boite-clapet.test.js
+- [[bus()]] - code - tests/succes.test.js
+- [[categories.js]] - code - src/items/categories.js
+- [[chunkWorker.js]] - code - src/world/chunkWorker.js
+- [[coffres.test.js]] - code - tests/coffres.test.js
+- [[collisionBoxes()]] - code - src/world/behaviors.js
+- [[constants.js]] - code - src/world/constants.js
+- [[count()]] - code - tests/fire.test.js
+- [[count()_1]] - code - tests/voltite-machines.test.js
+- [[createGenerator()]] - code - src/world/dimensions.js
+- [[deco.test.js]] - code - tests/deco.test.js
+- [[dimensions.js]] - code - src/world/dimensions.js
+- [[disques.test.js]] - code - tests/disques.test.js
+- [[etabli.test.js]] - code - tests/etabli.test.js
+- [[fakeEntities()]] - code - tests/voltite-machines.test.js
+- [[fakePlayer()_1]] - code - tests/fonctionnels.test.js
+- [[fakePlayer()_2]] - code - tests/mobilier.test.js
+- [[fakeWorld()_3]] - code - tests/coffres.test.js
+- [[fakeWorld()_4]] - code - tests/nether.test.js
+- [[fem()]] - code - tests/blocs.test.js
+- [[findRecipe()]] - code - src/gameplay/crafting.js
+- [[fire.test.js]] - code - tests/fire.test.js
+- [[fonctionnels.test.js]] - code - tests/fonctionnels.test.js
+- [[g()_2]] - code - tests/blocks.test.js
+- [[g()_3]] - code - tests/blocs.test.js
+- [[g3()_1]] - code - tests/nether.test.js
+- [[gameplayindex.js]] - code - src/gameplay/index.js
+- [[gen_1]] - code - tests/nether.test.js
+- [[hitbox.test.js]] - code - tests/hitbox.test.js
+- [[icones.test.js]] - code - tests/icones.test.js
+- [[itemCategory()]] - code - src/items/categories.js
+- [[key()]] - code - tests/fire.test.js
+- [[key()_1]] - code - tests/voltite-machines.test.js
+- [[key()_2]] - code - tests/voltite.test.js
+- [[keyAt()]] - code - tests/simulation.test.js
+- [[levelAt()]] - code - tests/simulation.test.js
+- [[light.js]] - code - src/world/light.js
+- [[light.test.js]] - code - tests/light.test.js
+- [[makeWorld()_17]] - code - tests/blocks.test.js
+- [[makeWorld()_18]] - code - tests/mannequin.test.js
+- [[mannequin.test.js]] - code - tests/mannequin.test.js
+- [[maxY()]] - code - tests/blocks.test.js
+- [[memoryWorld()_2]] - code - tests/blocs.test.js
+- [[mobilier.test.js]] - code - tests/mobilier.test.js
+- [[modelBoxes()]] - code - src/world/mesher.js
+- [[nether.test.js]] - code - tests/nether.test.js
+- [[objets]] - code - tests/icones.test.js
+- [[place()_2]] - code - tests/blocks.test.js
+- [[placementFor()]] - code - src/world/behaviors.js
+- [[ref_node_assert]] - concept
+- [[ref_node_test]] - concept
+- [[run()_2]] - code - tests/voltite-machines.test.js
+- [[run()_3]] - code - tests/voltite.test.js
+- [[seeded()_7]] - code - tests/fire.test.js
+- [[selectionBoxes()]] - code - src/world/behaviors.js
+- [[settle()_1]] - code - tests/blocs.test.js
+- [[st()]] - code - tests/fonctionnels.test.js
+- [[st()_1]] - code - tests/mobilier.test.js
+- [[st()_2]] - code - tests/voltite-machines.test.js
+- [[st()_3]] - code - tests/voltite.test.js
+- [[store]] - code - tests/succes.test.js
+- [[succes.test.js]] - code - tests/succes.test.js
+- [[tinyWorld()]] - code - tests/bois.test.js
+- [[tinyWorld()_1]] - code - tests/vegetation.test.js
+- [[use()]] - code - tests/fonctionnels.test.js
+- [[use()_1]] - code - tests/mobilier.test.js
+- [[use()_2]] - code - tests/voltite-machines.test.js
+- [[use()_3]] - code - tests/voltite.test.js
+- [[useBlock()]] - code - src/world/behaviors.js
+- [[vegetation.test.js]] - code - tests/vegetation.test.js
+- [[voltite-machines.test.js]] - code - tests/voltite-machines.test.js
+- [[voltite.test.js]] - code - tests/voltite.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,71 +141,100 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 68 edges to [[_COMMUNITY_BLOCK]]
-- 23 edges to [[_COMMUNITY_behaviors.js]]
-- 22 edges to [[_COMMUNITY_survie.test.js]]
-- 20 edges to [[_COMMUNITY_blocks.js]]
-- 17 edges to [[_COMMUNITY_withState]]
-- 13 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 12 edges to [[_COMMUNITY_Player.js]]
-- 11 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 10 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 9 edges to [[_COMMUNITY_EntityManager.js]]
-- 7 edges to [[_COMMUNITY_blocs.test.js]]
-- 6 edges to [[_COMMUNITY_blockReader.js]]
-- 5 edges to [[_COMMUNITY_merveilles.js]]
-- 5 edges to [[_COMMUNITY_profondeurs.js]]
-- 5 edges to [[_COMMUNITY_abattage.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_Vitals]]
-- 4 edges to [[_COMMUNITY_Throwables]]
-- 4 edges to [[_COMMUNITY_ai.js]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 4 edges to [[_COMMUNITY_fire.js]]
-- 3 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 3 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_attelage.js]]
-- 3 edges to [[_COMMUNITY_balise.js]]
-- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 3 edges to [[_COMMUNITY_illageois.js]]
+- 121 edges to [[_COMMUNITY_getItem]]
+- 90 edges to [[_COMMUNITY_three]]
+- 78 edges to [[_COMMUNITY_blocks.js]]
+- 57 edges to [[_COMMUNITY_behaviors.js]]
+- 52 edges to [[_COMMUNITY_blockIndex]]
+- 35 edges to [[_COMMUNITY_withState]]
+- 32 edges to [[_COMMUNITY_mesher.js]]
+- 31 edges to [[_COMMUNITY_asie.test.js]]
+- 30 edges to [[_COMMUNITY_EntityManager.js]]
+- 23 edges to [[_COMMUNITY_trees.js]]
+- 20 edges to [[_COMMUNITY_transport.test.js]]
+- 18 edges to [[_COMMUNITY_minimap.test.js]]
+- 17 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 17 edges to [[_COMMUNITY_mobilier.js]]
+- 17 edges to [[_COMMUNITY_voltite-machines.js]]
+- 17 edges to [[_COMMUNITY_world.test.js]]
+- 16 edges to [[_COMMUNITY_itemsicons.js]]
+- 16 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 15 edges to [[_COMMUNITY_buildChunkMesh]]
+- 15 edges to [[_COMMUNITY_voltite.js]]
+- 14 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 13 edges to [[_COMMUNITY_hash2D]]
+- 13 edges to [[_COMMUNITY_enchanting.js]]
+- 13 edges to [[_COMMUNITY_treeFall.js]]
+- 12 edges to [[_COMMUNITY_balise.test.js]]
+- 12 edges to [[_COMMUNITY_fire.js]]
+- 11 edges to [[_COMMUNITY_blocs.js]]
+- 11 edges to [[_COMMUNITY_main.js]]
+- 11 edges to [[_COMMUNITY_chestAnimations.js]]
+- 10 edges to [[_COMMUNITY_mannequin.js]]
+- 10 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 8 edges to [[_COMMUNITY_dynamite.test.js]]
+- 8 edges to [[_COMMUNITY_water.test.js]]
+- 8 edges to [[_COMMUNITY_citadelle.js]]
+- 7 edges to [[_COMMUNITY_LightEngine]]
+- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 7 edges to [[_COMMUNITY_fonctionnels.js]]
+- 6 edges to [[_COMMUNITY_BlockEntities]]
+- 6 edges to [[_COMMUNITY_icon]]
+- 6 edges to [[_COMMUNITY_isLiquid]]
+- 6 edges to [[_COMMUNITY_heldItem.js]]
+- 6 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 6 edges to [[_COMMUNITY_portal.js]]
+- 6 edges to [[_COMMUNITY_audio.test.js]]
+- 5 edges to [[_COMMUNITY_AchievementsView.js]]
+- 5 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 5 edges to [[_COMMUNITY_portalOpening.js]]
+- 5 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 5 edges to [[_COMMUNITY_featuresvegetation.js]]
+- 4 edges to [[_COMMUNITY_isSolid]]
+- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 4 edges to [[_COMMUNITY_merveilles.js]]
+- 4 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_surroundings.js]]
+- 3 edges to [[_COMMUNITY_ChestAnimations]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_music.js]]
+- 3 edges to [[_COMMUNITY_commands.js]]
 - 3 edges to [[_COMMUNITY_morts-vivants.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 3 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_findGround]]
-- 2 edges to [[_COMMUNITY_commerce.js]]
-- 2 edges to [[_COMMUNITY_keybinds.js]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
-- 2 edges to [[_COMMUNITY_World.js]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_AchievementsView.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_blockDecor.js]]
-- 1 edge to [[_COMMUNITY_PoleSlideFX]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_illageois.js]]
+- 3 edges to [[_COMMUNITY_profondeurs.js]]
+- 3 edges to [[_COMMUNITY_enchantFX.test.js]]
+- 2 edges to [[_COMMUNITY_WorkerPool]]
+- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_PlayerView]]
+- 2 edges to [[_COMMUNITY_spritePixels]]
+- 2 edges to [[_COMMUNITY_mannequins.js]]
+- 2 edges to [[_COMMUNITY_Keybinds]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
+- 2 edges to [[_COMMUNITY_PlayerView.js]]
+- 2 edges to [[_COMMUNITY_introWater.js]]
+- 2 edges to [[_COMMUNITY_Quality.js]]
+- 2 edges to [[_COMMUNITY_weaponAnim.js]]
+- 1 edge to [[_COMMUNITY_Simulation]]
+- 1 edge to [[_COMMUNITY_Body]]
+- 1 edge to [[_COMMUNITY_EliseCity.js]]
 - 1 edge to [[_COMMUNITY_shellBoxes.js]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
-- 1 edge to [[_COMMUNITY_pyramid.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_sleep.js]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
+- 1 edge to [[_COMMUNITY_faune.js]]
+- 1 edge to [[_COMMUNITY_survival.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_commerce.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_enchantTable.js]]
+- 1 edge to [[_COMMUNITY_ai-merveilles.js]]
+- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_PoleSlideFX]]
 
 ## Top bridge nodes
-- [[BLOCK_DEFS]] - degree 104, connects to 49 communities
-- [[events.js]] - degree 73, connects to 34 communities
-- [[events]] - degree 71, connects to 34 communities
-- [[itemUse.js]] - degree 33, connects to 10 communities
-- [[registerItemUse()]] - degree 14, connects to 7 communities
+- [[BLOCK_DEFS]] - degree 107, connects to 54 communities
+- [[BLOCK]] - degree 101, connects to 42 communities
+- [[constants.js]] - degree 72, connects to 28 communities
+- [[gameplayindex.js]] - degree 65, connects to 27 communities
+- [[ref_node_assert]] - degree 68, connects to 24 communities

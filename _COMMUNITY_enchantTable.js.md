@@ -16,14 +16,14 @@ members: 20
 - [[buildEnchantBook()]] - code - src/render/enchantTable.js
 - [[buildFlipPage()]] - code - src/render/enchantTable.js
 - [[buildLeaf()]] - code - src/render/enchantTable.js
-- [[canvasTexture()]] - code - src/render/enchantTable.js
+- [[canvasTexture()_1]] - code - src/render/enchantTable.js
 - [[coverTexture()]] - code - src/render/enchantTable.js
 - [[edgeTexture()]] - code - src/render/enchantTable.js
 - [[enchantTable.js]] - code - src/render/enchantTable.js
 - [[haloTexture()]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
 - [[px()]] - code - src/render/enchantTable.js
-- [[seeded()_8]] - code - src/render/enchantTable.js
+- [[seeded()_9]] - code - src/render/enchantTable.js
 - [[shade()_1]] - code - src/render/enchantTable.js
 - [[sharedResources()]] - code - src/render/enchantTable.js
 - [[sigilTexture()]] - code - src/render/enchantTable.js
@@ -41,8 +41,8 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_enchantFX.test.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "blocks.js"
-location: "L97"
+community: "enchantFX.test.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/enchantFXtestjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[coffres.test.js]] - `contains` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

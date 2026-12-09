@@ -57,6 +57,7 @@ tags:
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[lepismeSound()]] - `calls` [EXTRACTED]
 - [[levelUpSound()]] - `calls` [EXTRACTED]
+- [[mannequinSound()]] - `calls` [EXTRACTED]
 - [[metamorphSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]
 - [[mountSound()]] - `calls` [EXTRACTED]

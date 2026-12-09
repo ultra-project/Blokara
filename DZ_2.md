@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "World.js"
+community: "BLOCK_DEFS"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/BLOCK_DEFS
 ---
 
 # DZ
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

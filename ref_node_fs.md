@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "survie.test.js"
+community: "three"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/three
 ---
 
 # ref_node_fs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/survietestjs
+#graphify/concept #graphify/EXTRACTED #community/three

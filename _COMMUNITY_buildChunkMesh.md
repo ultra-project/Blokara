@@ -1,16 +1,15 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # buildChunkMesh
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[at()]] - code - src/world/mesher.js
 - [[buildChunkMesh()]] - code - src/world/mesher.js
-- [[buildTreeMesh()]] - code - src/render/treeFall.js
 - [[cornerLight()]] - code - src/world/mesher.js
 - [[lightAt()]] - code - src/world/mesher.js
 - [[liquidCorner()]] - code - src/world/mesher.js
@@ -34,22 +33,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_mesher.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
+- 15 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 6 edges to [[_COMMUNITY_treeFall.js]]
 - 5 edges to [[_COMMUNITY_chestAnimations.js]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
 - 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
-- 3 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_World.js]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_water.test.js]]
-- 1 edge to [[_COMMUNITY_getTerrainMaterial]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_hash2D]]
+- 1 edge to [[_COMMUNITY_world.test.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
-- [[paddedIndex()]] - degree 23, connects to 11 communities
-- [[buildChunkMesh()]] - degree 28, connects to 10 communities
+- [[buildChunkMesh()]] - degree 28, connects to 9 communities
+- [[paddedIndex()]] - degree 23, connects to 9 communities
 - [[setChestOpenMeshing()]] - degree 5, connects to 3 communities
-- [[buildTreeMesh()]] - degree 4, connects to 2 communities
 - [[at()]] - degree 9, connects to 1 community
+- [[pushBox()]] - degree 7, connects to 1 community

@@ -1,17 +1,41 @@
 ---
-source_file: "tests/portal.test.js"
+source_file: "src/main.js"
 type: "code"
-community: "portal.js"
-location: "L26"
+community: "main.js"
+location: "L818"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/portaljs
+  - graphify/INFERRED
+  - community/mainjs
 ---
 
 # frame()
 
 ## Connections
-- [[portal.test.js]] - `contains` [EXTRACTED]
+- [[dot-pump()_1]] - `calls` [INFERRED]
+- [[dot-renderHand()]] - `calls` [INFERRED]
+- [[dot-setProgress()]] - `calls` [INFERRED]
+- [[dot-setReady()]] - `calls` [INFERRED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
+- [[dot-update()_25]] - `calls` [INFERRED]
+- [[dot-update()_2]] - `calls` [INFERRED]
+- [[dot-update()_31]] - `calls` [INFERRED]
+- [[dot-update()_19]] - `calls` [INFERRED]
+- [[dot-update()_36]] - `calls` [INFERRED]
+- [[dot-update()_29]] - `calls` [INFERRED]
+- [[dot-update()_20]] - `calls` [INFERRED]
+- [[dot-update()_37]] - `calls` [INFERRED]
+- [[dot-update()_15]] - `calls` [INFERRED]
+- [[applyQuality()]] - `calls` [EXTRACTED]
+- [[completeArrival()]] - `calls` [EXTRACTED]
+- [[debugLines()]] - `calls` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
+- [[removeHostiles()]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
+- [[tickBeacons()]] - `calls` [EXTRACTED]
+- [[updateFog()]] - `calls` [EXTRACTED]
+- [[updateGlint()]] - `calls` [EXTRACTED]
+- [[updateNightVision()]] - `calls` [EXTRACTED]
+- [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/INFERRED #community/mainjs

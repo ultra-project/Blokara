@@ -12,6 +12,6 @@ tags:
 # runs-on
 
 ## Connections
-- [[vault_1]] - `contains` [EXTRACTED]
+- [[vault]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

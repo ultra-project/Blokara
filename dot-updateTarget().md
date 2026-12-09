@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "EntityManager.js"
-location: "L411"
+community: ".updateTarget"
+location: "L701"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/updateTarget
 ---
 
 # .updateTarget()
 
 ## Connections
-- [[dot-sense()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[wearsGold()]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[outlineGeometry()]] - `calls` [EXTRACTED]
+- [[raycastVoxels()]] - `calls` [EXTRACTED]
+- [[unionBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/updateTarget
