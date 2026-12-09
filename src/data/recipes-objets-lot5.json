@@ -1,6 +1,29 @@
 {
- "_comment": "Recettes du lot 5a : disque assemblé à partir de fragments.",
- "tags": {},
+ "_comment": "Recettes du lot 5 : objets.",
+ "tags": {
+  "#tessons": [
+   "tesson_soleil",
+   "tesson_lune",
+   "tesson_vague",
+   "tesson_epi",
+   "tesson_poisson",
+   "tesson_oiseau",
+   "tesson_cerf",
+   "tesson_flamme",
+   "tesson_etoile",
+   "tesson_spirale",
+   "tesson_montagne",
+   "tesson_arbre",
+   "tesson_oeil",
+   "tesson_couronne",
+   "tesson_clef",
+   "tesson_cloche",
+   "tesson_serpent",
+   "tesson_fleur",
+   "tesson_main",
+   "tesson_pluie"
+  ]
+ },
  "shaped": [
   {
    "pattern": [
@@ -15,9 +38,77 @@
     "id": "disque_eclats",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "P",
+    "C",
+    "B"
+   ],
+   "key": {
+    "P": "plume",
+    "C": "lingot_cuivre",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pinceau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " T ",
+    "T T",
+    " T "
+   ],
+   "key": {
+    "T": "#tessons"
+   },
+   "result": {
+    "id": "vase_decore",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+   ],
+   "key": {
+    "P": "papier",
+    "B": "boussole"
+   },
+   "result": {
+    "id": "carte_vierge",
+    "count": 1
+   }
   }
  ],
- "shapeless": [],
+ "shapeless": [
+  {
+   "ingredients": [
+    "poudre_flambeur",
+    "charbon",
+    "poudre_a_canon"
+   ],
+   "result": {
+    "id": "charge_ardente",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_flambeur",
+    "charbon_de_bois",
+    "poudre_a_canon"
+   ],
+   "result": {
+    "id": "charge_ardente",
+    "count": 3
+   }
+  }
+ ],
  "smelting": [],
  "fuels": {}
 }

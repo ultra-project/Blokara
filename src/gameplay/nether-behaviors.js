@@ -49,13 +49,20 @@ export function igniteAt(world, x, y, z) {
   return true;
 }
 
+/** Briquet : il s'use ; charge ardente : elle se consomme. */
+function wearIgniter(player) {
+  if (player.heldItem?.tool) player.useDurability?.(player.selected, 1);
+  else if (!player.creative) player.inventory.removeFrom(player.selected, 1);
+  events.emit('fire:charge', { x: player.target?.pos?.x, y: player.target?.pos?.y, z: player.target?.pos?.z });
+}
+
 /** Clic droit au briquet sur un bloc : du feu dans la case devant la face visée. */
 function useIgniter({ world, player }) {
   const item = player?.heldItem;
   if (item?.kind !== 'igniter' || !player.target?.normal) return false;
   const p = player.target.pos.clone().add(player.target.normal);
   if (!igniteAt(world, p.x, p.y, p.z)) return false;
-  player.useDurability?.(player.selected, 1);
+  wearIgniter(player);
   return true;
 }
 
@@ -72,7 +79,7 @@ registerUse('obsidienne', (ctx) => {
   if (item?.kind !== 'igniter' || !player.target) return false;
   const p = player.target.pos.clone().add(player.target.normal);
   if (lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.fournaise, player)) {
-    player.useDurability?.(player.selected, 1);
+    wearIgniter(player);
     return true;
   }
   return useIgniter(ctx);

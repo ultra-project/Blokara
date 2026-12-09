@@ -3400,6 +3400,268 @@
     "shape": "disc_fragment",
     "color": "#3a3a40"
    }
+  },
+  {
+   "key": "pinceau",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "brush",
+    "color": "#c87a3a"
+   },
+   "tool": {
+    "type": "pinceau",
+    "level": 0,
+    "durability": 64,
+    "speed": 1
+   }
+  },
+  {
+   "key": "tesson_soleil",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#e0a040"
+   }
+  },
+  {
+   "key": "tesson_lune",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#a0a8c0"
+   }
+  },
+  {
+   "key": "tesson_vague",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#4a8ac0"
+   }
+  },
+  {
+   "key": "tesson_epi",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#d0b050"
+   }
+  },
+  {
+   "key": "tesson_poisson",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#5a9ab0"
+   }
+  },
+  {
+   "key": "tesson_oiseau",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#8a6a4a"
+   }
+  },
+  {
+   "key": "tesson_cerf",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#a0703a"
+   }
+  },
+  {
+   "key": "tesson_flamme",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#d8602a"
+   }
+  },
+  {
+   "key": "tesson_etoile",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#e8d060"
+   }
+  },
+  {
+   "key": "tesson_spirale",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#9a5a8a"
+   }
+  },
+  {
+   "key": "tesson_montagne",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#7a8a8a"
+   }
+  },
+  {
+   "key": "tesson_arbre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#5a8a3a"
+   }
+  },
+  {
+   "key": "tesson_oeil",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#3a7a8a"
+   }
+  },
+  {
+   "key": "tesson_couronne",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#d0a030"
+   }
+  },
+  {
+   "key": "tesson_clef",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#b08a40"
+   }
+  },
+  {
+   "key": "tesson_cloche",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#c09a40"
+   }
+  },
+  {
+   "key": "tesson_serpent",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#4a8a4a"
+   }
+  },
+  {
+   "key": "tesson_fleur",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#d07090"
+   }
+  },
+  {
+   "key": "tesson_main",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#c08a6a"
+   }
+  },
+  {
+   "key": "tesson_pluie",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "sherd",
+    "color": "#b0583a",
+    "spots": "#6a8ab0"
+   }
+  },
+  {
+   "key": "talisman_survie",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "talisman",
+    "color": "#e0b838"
+   }
+  },
+  {
+   "key": "corne_appel",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "horn",
+    "color": "#d8c8a0"
+   }
+  },
+  {
+   "key": "charge_ardente",
+   "kind": "igniter",
+   "stack": 64,
+   "icon": {
+    "shape": "charge",
+    "color": "#3a2a24",
+    "spots": "#e8702a"
+   }
+  },
+  {
+   "key": "carte_vierge",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "map",
+    "color": "#e8dcc0"
+   }
+  },
+  {
+   "key": "carte",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "map",
+    "color": "#e8dcc0",
+    "spots": "#5a9a4a"
+   }
   }
  ]
 }

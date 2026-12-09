@@ -7,7 +7,7 @@ export const LOOT = {
   mouton: [{ id: 'laine_blanche', min: 1, max: 1 }, { id: 'mouton_cru', min: 1, max: 2 }],
   poulet: [{ id: 'plume', min: 0, max: 2 }, { id: 'poulet_cru', min: 1, max: 1 }],
   lapin: [{ id: 'peau_lapin', min: 0, max: 1 }, { id: 'lapin_cru', min: 0, max: 1 }, { id: 'patte_lapin', min: 1, max: 1, chance: 0.1 }],
-  chevre: [{ id: 'cuir', min: 0, max: 1 }],
+  chevre: [{ id: 'cuir', min: 0, max: 1 }, { id: 'corne_appel', min: 1, max: 1, chance: 0.15 }],
   renard: [],
   perroquet: [{ id: 'plume', min: 1, max: 2 }],
   tortue: [{ id: 'ecaille_tortue', min: 0, max: 1 }],

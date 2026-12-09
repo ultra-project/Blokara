@@ -595,3 +595,55 @@ export function pistonSound(ctx, out, t, p = {}) {
   sweepOsc(ctx, t, 'square', 160 * k, 90 * k, 0.1).connect(filter(ctx, 'lowpass', 600, 0.7)).connect(envAD(ctx, t, 0.002, 0.1, 0.25)).connect(out);
   return 0.2;
 }
+
+// --- Objets du lot 5b -------------------------------------------------------------------------------
+
+/** Pinceau : frottement sec et court (bruit filtré qui glisse). */
+export function brushSound(ctx, out, t) {
+  const src = noise(ctx, t, 0.22, 'white');
+  const f = filter(ctx, 'bandpass', 2600 * rand(0.85, 1.15), 1.2);
+  f.frequency.setValueAtTime(1800, t);
+  f.frequency.linearRampToValueAtTime(3400, t + 0.2);
+  src.connect(f).connect(envASR(ctx, t, 0.02, 0.1, 0.08, 0.18)).connect(out);
+  return 0.24;
+}
+
+/** Trésor dégagé : arpège de clochettes qui monte. */
+export function treasureSound(ctx, out, t) {
+  [76, 81, 85, 88].forEach((m, i) => {
+    const f = 440 * 2 ** ((m - 69) / 12);
+    const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = f;
+    o.connect(envAD(ctx, t + i * 0.07, 0.004, 0.5, 0.22)).connect(out);
+    o.start(t + i * 0.07); o.stop(t + i * 0.07 + 0.6);
+  });
+  return 0.9;
+}
+
+/** Talisman de survie : souffle qui enfle, accord majeur éclatant et scintillement. */
+export function talismanSound(ctx, out, t) {
+  noise(ctx, t, 0.6, 'pink').connect(filter(ctx, 'lowpass', 1800, 0.8)).connect(envASR(ctx, t, 0.35, 0.05, 0.3, 0.3)).connect(out);
+  for (const [m, d] of [[60, 0.4], [64, 0.45], [67, 0.5], [72, 0.55], [76, 0.62]]) {
+    const o = sweepOsc(ctx, t + 0.35, 'sawtooth', 440 * 2 ** ((m - 69) / 12) * 0.985, 440 * 2 ** ((m - 69) / 12), 1.6);
+    o.connect(filter(ctx, 'lowpass', 2400, 0.7)).connect(envASR(ctx, t + 0.35, 0.02, d, 1.0, 0.09)).connect(out);
+  }
+  for (let i = 0; i < 8; i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(1800, 3600);
+    const s = t + 0.4 + i * 0.09;
+    o.connect(envAD(ctx, s, 0.003, 0.25, 0.07)).connect(out); o.start(s); o.stop(s + 0.3);
+  }
+  return 2.2;
+}
+
+/** Corne d'appel : note grave et longue, un peu rauque, qui monte légèrement puis retombe. */
+export function hornSound(ctx, out, t) {
+  const base = rand(150, 175);
+  const o = sweepOsc(ctx, t, 'sawtooth', base * 0.94, base * 1.02, 0.5);
+  o.frequency.linearRampToValueAtTime(base * 0.97, t + 2.2);
+  const o2 = sweepOsc(ctx, t, 'square', base * 1.497, base * 1.53, 2.4);
+  const mix = envASR(ctx, t, 0.12, 1.6, 0.6, 0.32);
+  o.connect(filter(ctx, 'lowpass', 1100, 1.4)).connect(mix);
+  const g2 = ctx.createGain(); g2.gain.value = 0.25;
+  o2.connect(filter(ctx, 'lowpass', 900, 1)).connect(g2).connect(mix);
+  mix.connect(out);
+  return 2.5;
+}
