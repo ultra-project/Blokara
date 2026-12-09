@@ -45,6 +45,17 @@ export const MOODS = {
     prog: [[0, 0, -2, 0], [0, 3, 0, -2], [0, -4, 0, 0]],
     register: [53, 77], density: 0.3, sparkle: 0.22, bass: 0.25, drone: true,
   },
+  // Ambiances réservées aux disques de musique.
+  vif: {
+    scale: [0, 2, 4, 5, 7, 9, 11], roots: [50, 52, 55, 57], bpm: [84, 104],
+    prog: [[0, 5, 7, 0], [0, -3, 5, 7], [0, 7, -3, 5]],
+    register: [64, 88], density: 0.9, sparkle: 0.2, bass: 0.75, drone: false,
+  },
+  songe: {
+    scale: [0, 2, 4, 7, 9], roots: [44, 46, 49, 51], bpm: [50, 60],
+    prog: [[0, -3, 5, 0], [0, 5, -3, 7], [0, 7, 5, -3]],
+    register: [60, 84], density: 0.55, sparkle: 0.5, bass: 0.4, drone: true,
+  },
 };
 
 const CHORD_BEATS = 8;

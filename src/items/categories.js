@@ -56,7 +56,7 @@ export function itemCategory(key) {
   }
   if (it.kind === 'spawn_egg') return 'creatures';
   if (it.kind === 'food') return 'nourriture';
-  if (it.kind === 'bucket') return 'fonctionnels';
+  if (it.kind === 'bucket' || it.kind === 'disc') return 'fonctionnels';
   if (it.kind === 'armor' || /^(casque|plastron|jambieres|bottes)_/.test(key)) return 'combat';
   if (it.kind === 'shield') return 'combat';
   if (it.kind === 'gadget' || it.kind === 'vehicle') return 'outils';
