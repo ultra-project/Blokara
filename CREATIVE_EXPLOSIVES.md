@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "explosives.js"
+community: "BLOCK_DEFS"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosivesjs
+  - community/BLOCK_DEFS
 ---
 
 # CREATIVE_EXPLOSIVES
@@ -16,4 +16,4 @@ tags:
 - [[explosives.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosivesjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

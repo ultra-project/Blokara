@@ -1,12 +1,12 @@
 ---
 source_file: "tests/throwables.test.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/getItem
 ---
 
 # throwables.test.js
@@ -36,11 +36,11 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[seen()_1]] - `contains` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[throwables.js]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
-- [[world_2]] - `contains` [EXTRACTED]
+- [[world_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/getItem

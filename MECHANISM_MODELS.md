@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "blocks.js"
+community: "getItem"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # MECHANISM_MODELS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[categories.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

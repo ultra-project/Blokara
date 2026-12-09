@@ -1,17 +1,18 @@
 ---
-source_file: "tests/epreuves.test.js"
+source_file: "tests/portal.test.js"
 type: "code"
-community: "withState"
-location: "L22"
+community: "behaviors.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/behaviorsjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[epreuves.test.js]] - `contains` [EXTRACTED]
+- [[neighborChanged()]] - `calls` [EXTRACTED]
+- [[portal.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

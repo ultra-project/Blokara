@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-comet()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

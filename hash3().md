@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".fillChunk"
-location: "L67"
+community: "EliseGenerator"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fillChunk
+  - community/EliseGenerator
 ---
 
 # hash3()
@@ -16,4 +16,4 @@ tags:
 - [[dot-oreAt()]] - `calls` [EXTRACTED]
 - [[EliseGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fillChunk
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "withState"
+community: "asie.js"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/asiejs
 ---
 
 # mainPiece()
@@ -18,4 +18,4 @@ tags:
 - [[pyramid.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/asiejs

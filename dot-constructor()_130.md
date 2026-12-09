@@ -1,17 +1,22 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "keybinds.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/keybindsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

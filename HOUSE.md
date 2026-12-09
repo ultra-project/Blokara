@@ -2,7 +2,7 @@
 source_file: "src/world/EliseGenerator.js"
 type: "code"
 community: "EliseGenerator.js"
-location: "L107"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED

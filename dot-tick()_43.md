@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Mob.js"
-location: "L478"
+community: "ai.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[StingGoal]] - `method` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/aijs

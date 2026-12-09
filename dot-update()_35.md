@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "Weather.js"
-location: "L102"
+community: "BlockReader"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
-- [[run()_14]] - `calls` [INFERRED]
+- [[dot-advance()]] - `calls` [EXTRACTED]
+- [[Blast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

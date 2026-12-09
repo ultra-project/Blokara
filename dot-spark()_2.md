@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-add()_5]] - `calls` [EXTRACTED]
 - [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
 - [[dot-release()_1]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

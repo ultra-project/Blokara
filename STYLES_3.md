@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/village.js"
+source_file: "src/world/EliseCity.js"
 type: "code"
-community: "withState"
-location: "L30"
+community: "EliseCity.js"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/EliseCityjs
 ---
 
 # STYLES
 
 ## Connections
-- [[village.js]] - `contains` [EXTRACTED]
+- [[EliseCity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/EliseCityjs

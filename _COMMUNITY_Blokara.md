@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Blokara
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[Architecture]] - document - README.md
@@ -16,7 +16,8 @@ members: 24
 - [[Contenu « nature »]] - document - README.md
 - [[Contrôles (§7.1)]] - document - README.md
 - [[Créatures inventées]] - document - README.md
-- [[Dragons]] - document - README.md
+- [[Faune marine]] - document - README.md
+- [[Faune réelle]] - document - README.md
 - [[Interfaces (style « Verre givré »)]] - document - README.md
 - [[Jouer en ligne]] - document - README.md
 - [[Lancer]] - document - README.md
@@ -30,8 +31,8 @@ members: 24
 - [[Survie approfondie]] - document - README.md
 - [[Textures des blocs de construction]] - document - README.md
 - [[Transport et tir]] - document - README.md
-- [[Élise  la ville]] - document - README.md
 - [[État par rapport au cahier des charges]] - document - README.md
+- [[Ελίζ  la ville]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,10 +42,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_rgb]]
 - 1 edge to [[_COMMUNITY_FugitiveGoal]]
+- 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
 - [[Blokara]] - degree 25, connects to 2 communities
-- [[Dragons]] - degree 2, connects to 1 community
+- [[Faune réelle]] - degree 3, connects to 1 community
+- [[Faune marine]] - degree 2, connects to 1 community

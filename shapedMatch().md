@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "stations.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/stationsjs
 ---
 
 # shapedMatch()
@@ -16,4 +16,4 @@ tags:
 - [[findRecipe()]] - `calls` [EXTRACTED]
 - [[matches()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/quality.test.js"
 type: "code"
-community: "blocks.js"
-location: "L58"
+community: "Quality.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/Qualityjs
 ---
 
 # run()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()]] - `calls` [INFERRED]
+- [[quality.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

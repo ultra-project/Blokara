@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "Goal"
-location: "L52"
+community: "WaterfallFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/WaterfallFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

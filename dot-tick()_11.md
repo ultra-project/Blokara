@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L126"
+community: "LucineGoal"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[dot-drop()_2]] - `calls` [EXTRACTED]
+- [[dot-findItem()]] - `calls` [EXTRACTED]
+- [[dot-wander()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

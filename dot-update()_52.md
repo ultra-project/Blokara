@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "EnchantTables"
-location: "L582"
+community: "passageFX.js"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/passageFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/passageFXjs

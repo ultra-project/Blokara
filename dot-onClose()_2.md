@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "t"
-location: "L55"
+community: "InventoryScreen"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/InventoryScreen
 ---
 
 # .onClose()
 
 ## Connections
 - [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

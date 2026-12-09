@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.js"
+community: "withState"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/withState
 ---
 
 # SPONGE_MAX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/withState

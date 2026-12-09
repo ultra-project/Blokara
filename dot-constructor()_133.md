@@ -1,19 +1,22 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "PlayerView"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/PlayerView
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

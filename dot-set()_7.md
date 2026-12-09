@@ -1,26 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Player"
-location: "L26"
+community: "AchievementsView.js"
+location: "L199"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Player
+  - graphify/EXTRACTED
+  - community/AchievementsViewjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_5]] - `calls` [INFERRED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Player
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

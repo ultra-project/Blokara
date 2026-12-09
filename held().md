@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L83"
+community: "behaviors.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/behaviorsjs
 ---
 
 # held()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[heldItem()]] - `calls` [EXTRACTED]
-- [[swapHeld()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/stackIcons.js"
+source_file: ".github/workflows/pages.yml"
 type: "code"
-community: "bannerPatterns.js"
-location: "L9"
+community: "pages.yml"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/pagesyml
 ---
 
 # cache
 
 ## Connections
-- [[stackIcons.js]] - `contains` [EXTRACTED]
+- [[with_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/pagesyml

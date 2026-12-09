@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Weather.js"
-location: "L60"
+community: "explosionFX.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Arrow.js"
-location: "L32"
+community: "TerrainMaterial.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrowjs
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrowjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

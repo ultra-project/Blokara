@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "EntityManager.js"
+community: "merveilles.js"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/merveillesjs
 ---
 
 # tickSulfur()
@@ -18,4 +18,4 @@ tags:
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[tickMerveilles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

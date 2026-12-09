@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "buildChunkMesh"
+community: "Player.js"
 location: "L675"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/Playerjs
 ---
 
 # texVariant()
@@ -18,4 +18,4 @@ tags:
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/Playerjs

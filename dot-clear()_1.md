@@ -12,7 +12,7 @@ tags:
 # .clear()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

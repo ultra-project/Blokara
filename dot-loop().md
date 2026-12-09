@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "buildHeldItem"
+community: "three"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/three
 ---
 
 # .loop()
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-show()_1]] - `calls` [EXTRACTED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/three

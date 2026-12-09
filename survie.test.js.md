@@ -1,12 +1,12 @@
 ---
 source_file: "tests/survie.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/eventsjs
 ---
 
 # survie.test.js
@@ -62,7 +62,7 @@ tags:
 - [[ignoresWear()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_16]] - `contains` [EXTRACTED]
+- [[makeWorld()_9]] - `contains` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 - [[miningMultiplier()]] - `imports` [EXTRACTED]
 - [[mobXp()]] - `imports` [EXTRACTED]
@@ -94,4 +94,4 @@ tags:
 - [[xp.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

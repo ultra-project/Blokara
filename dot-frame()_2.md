@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/elytraFX.js"
 type: "code"
-community: "ElytraFX"
+community: "SHAPE"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/SHAPE
 ---
 
 # .frame()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-onBoost()]] - `calls` [EXTRACTED]
 - [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/SHAPE

@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "buildHeldItem"
-location: "L148"
+community: "main.js"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/mainjs
 ---
 
 # .hide()
 
 ## Connections
-- [[dot-show()_1]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[startWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/mainjs

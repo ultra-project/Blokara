@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 31
 ---
 
 # vnoise
 
-**Members:** 28 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[arpenteur()]] - code - src/entity/models.js
@@ -17,12 +17,15 @@ members: 28
 - [[boule_feu()]] - code - src/entity/models.js
 - [[bourrasque()]] - code - src/entity/models.js
 - [[calmar()]] - code - src/entity/models.js
+- [[cochon()]] - code - src/entity/models.js
+- [[cochonGarrigue()]] - code - src/entity/models.js
+- [[cochonLaineux()]] - code - src/entity/models.js
+- [[cochonTempere()]] - code - src/entity/models.js
 - [[crabe()]] - code - src/entity/models.js
 - [[cube_magma()]] - code - src/entity/models.js
 - [[engoulevent()]] - code - src/entity/models.js
 - [[flambeur()]] - code - src/entity/models.js
 - [[glow()]] - code - src/entity/models.js
-- [[groinard()]] - code - src/entity/models.js
 - [[groinard_zombifie()]] - code - src/entity/models.js
 - [[meduse()]] - code - src/entity/models.js
 - [[moussard()]] - code - src/entity/models.js
@@ -45,16 +48,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_rgb]]
-- 37 edges to [[_COMMUNITY_models.js]]
-- 17 edges to [[_COMMUNITY_mul]]
-- 15 edges to [[_COMMUNITY_retintAll]]
+- 45 edges to [[_COMMUNITY_rgb]]
+- 38 edges to [[_COMMUNITY_models.js]]
+- 19 edges to [[_COMMUNITY_mul_1]]
+- 13 edges to [[_COMMUNITY_retintAll]]
 - 11 edges to [[_COMMUNITY_headPainter]]
-- 10 edges to [[_COMMUNITY_mix]]
+- 4 edges to [[_COMMUNITY_cloudModel]]
+- 4 edges to [[_COMMUNITY_momie]]
 
 ## Top bridge nodes
-- [[vnoise()]] - degree 93, connects to 6 communities
+- [[vnoise()]] - degree 93, connects to 7 communities
 - [[glow()]] - degree 14, connects to 4 communities
-- [[rodeur()]] - degree 6, connects to 3 communities
+- [[biped()]] - degree 9, connects to 3 communities
 - [[sentinelle()]] - degree 6, connects to 3 communities
-- [[groinard()]] - degree 5, connects to 3 communities
+- [[cochonLaineux()]] - degree 5, connects to 3 communities

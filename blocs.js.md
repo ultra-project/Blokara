@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/withState
 ---
 
 # blocs.js
@@ -29,10 +29,10 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[chainBox()]] - `indirect_call` [INFERRED]
-- [[currentPlayer()]] - `imports` [EXTRACTED]
+- [[currentPlayer()_1]] - `imports` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
-- [[def()]] - `contains` [EXTRACTED]
+- [[def()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[waxResult()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/withState

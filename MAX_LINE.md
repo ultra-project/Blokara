@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "crafting.js"
+community: "events.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/eventsjs
 ---
 
 # MAX_LINE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fishing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

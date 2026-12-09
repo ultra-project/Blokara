@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Mob.js"
-location: "L149"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

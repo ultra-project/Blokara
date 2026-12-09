@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "survival.js"
-location: "L143"
+community: "StationAnimations"
+location: "L1436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/StationAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

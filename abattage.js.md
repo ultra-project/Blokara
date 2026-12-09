@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "crafting.js"
+community: "treeFall.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/treeFalljs
 ---
 
 # abattage.js
@@ -39,4 +39,4 @@ tags:
 - [[isTreeLog()]] - `contains` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

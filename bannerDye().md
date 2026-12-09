@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "stations.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/stationsjs
 ---
 
 # bannerDye()
@@ -16,4 +16,4 @@ tags:
 - [[loomOptions()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "WeaponFX"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/WeaponFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

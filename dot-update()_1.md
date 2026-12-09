@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "WeaponFX"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/WeaponFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

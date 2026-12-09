@@ -1,12 +1,12 @@
 ---
 source_file: "tests/pyramides.test.js"
 type: "code"
-community: "pyramides.test.js"
+community: "blocks.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidestestjs
+  - community/blocksjs
 ---
 
 # all
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidestestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

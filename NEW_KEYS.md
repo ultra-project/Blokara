@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "blocks.js"
+community: "voltite-machines.js"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/voltite-machinesjs
 ---
 
 # NEW_KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

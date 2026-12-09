@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "buildHeldItem"
+community: "PlayerView"
 location: "L453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/PlayerView
 ---
 
 # .ensureArrow()
@@ -16,4 +16,4 @@ tags:
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "discFX.js"
-location: "L56"
+community: "StationAnimations"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "discFX.js"
-location: "L177"
+community: "StriderGoal"
+location: "L861"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/StriderGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

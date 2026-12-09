@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-impactElise()]] - `calls` [EXTRACTED]
-- [[dot-start()_9]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-start()_25]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 

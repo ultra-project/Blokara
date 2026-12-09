@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "sampleFace"
+community: "cloudModel"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/cloudModel
 ---
 
 # Atlas
 
 ## Connections
 - [[dot-alloc()]] - `method` [EXTRACTED]
-- [[dot-constructor()_32]] - `method` [EXTRACTED]
-- [[dot-set()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_35]] - `method` [EXTRACTED]
+- [[dot-set()_4]] - `method` [EXTRACTED]
 - [[dot-texture()]] - `method` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/cloudModel

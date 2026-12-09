@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[eyes()]] - `calls` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()_6]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]

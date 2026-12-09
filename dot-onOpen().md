@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/elytraFX.js"
 type: "code"
-community: "ElytraFX"
+community: "SHAPE"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/SHAPE
 ---
 
 # .onOpen()
@@ -15,6 +15,6 @@ tags:
 - [[dot-frame()_2]] - `calls` [EXTRACTED]
 - [[dot-light()_1]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/SHAPE

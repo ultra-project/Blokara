@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "buildHeldItem"
-location: "L14"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

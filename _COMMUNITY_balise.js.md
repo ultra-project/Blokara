@@ -46,15 +46,17 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_potions-lot10.test.js]]
 - 8 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
 - 3 edges to [[_COMMUNITY_InventoryScreen]]
 - 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_beaconBeams.js]]
-- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[balise.js]] - degree 40, connects to 7 communities
+- [[balise.js]] - degree 40, connects to 9 communities
 - [[chooseBeaconPowers()]] - degree 7, connects to 3 communities
 - [[beaconRange()]] - degree 5, connects to 3 communities
 - [[powersFor()]] - degree 5, connects to 3 communities

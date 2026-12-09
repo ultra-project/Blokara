@@ -1,23 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Player"
-location: "L108"
+community: "EntityManager"
+location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/EntityManager
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-effectLevel()]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/EntityManager

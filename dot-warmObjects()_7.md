@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1443"
+community: "PotionFX"
+location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/PotionFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

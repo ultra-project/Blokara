@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "Hud.js"
+community: "Menus.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/Menusjs
 ---
 
 # CARDINALS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hud.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

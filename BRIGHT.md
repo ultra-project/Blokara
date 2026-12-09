@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "items.js"
+community: "blocks.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/blocksjs
 ---
 
 # BRIGHT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "ai.js"
+community: "BlockReader"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/BlockReader
 ---
 
 # findPath()
@@ -19,4 +19,4 @@ tags:
 - [[floorOffset()]] - `calls` [EXTRACTED]
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "textures.test.js"
-location: "L66"
+community: "Weather.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/Weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[run()_11]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

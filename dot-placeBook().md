@@ -12,9 +12,9 @@ tags:
 # .placeBook()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_47]] - `calls` [EXTRACTED]
-- [[dot-open()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

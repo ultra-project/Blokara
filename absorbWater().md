@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.js"
+community: "withState"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/withState
 ---
 
 # absorbWater()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/withState

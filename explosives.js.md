@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "explosives.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosivesjs
+  - community/BLOCK_DEFS
 ---
 
 # explosives.js
@@ -26,4 +26,4 @@ tags:
 - [[rayGrid()]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosivesjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

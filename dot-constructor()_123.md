@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Player"
-location: "L8"
+community: "Goal"
+location: "L885"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Goal

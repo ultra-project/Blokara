@@ -1,22 +1,18 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ChunkWriter"
-location: "L220"
+community: "three"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/three
 ---
 
 # .place()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [INFERRED]
-- [[dot-inside()]] - `calls` [INFERRED]
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[dot-touches()]] - `calls` [INFERRED]
-- [[ChunkWriter]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/three

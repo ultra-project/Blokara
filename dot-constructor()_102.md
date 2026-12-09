@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "Mob.js"
-location: "L37"
+community: "frissons.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/frissonsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GuetteurGoal]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

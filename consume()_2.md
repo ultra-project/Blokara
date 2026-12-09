@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "fire.js"
-location: "L63"
+community: "merveilles.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/merveillesjs
 ---
 
 # consume()
 
 ## Connections
-- [[chainFuse()]] - `calls` [EXTRACTED]
-- [[explosiveKey()]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[setAge()]] - `calls` [EXTRACTED]
+- [[creative()_2]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

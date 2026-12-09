@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "pyramides.test.js"
+community: "blocks.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidestestjs
+  - community/blocksjs
 ---
 
 # LOOT_TABLES
@@ -22,4 +22,4 @@ tags:
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidestestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

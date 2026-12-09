@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "ai.js"
-location: "L885"
+community: "Weather.js"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "survival.js"
-location: "L90"
+community: "dynamite.test.js"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-render()_6]] - `calls` [INFERRED]
+- [[dot-tick()_36]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

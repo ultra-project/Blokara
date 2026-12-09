@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Stats

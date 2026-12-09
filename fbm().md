@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "ramp"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ramp
 ---
 
 # fbm()
@@ -15,8 +15,8 @@ tags:
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[fineRock()]] - `calls` [EXTRACTED]
 - [[marble()]] - `calls` [EXTRACTED]
-- [[mushroom()_1]] - `calls` [EXTRACTED]
+- [[mushroom()]] - `calls` [EXTRACTED]
 - [[reefStone()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ramp

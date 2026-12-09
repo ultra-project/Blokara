@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/enchantFX.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "enchantFX.js"
-location: "L10"
+community: "texTile"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXjs
+  - community/texTile
 ---
 
 # rng()
 
 ## Connections
-- [[build()]] - `calls` [EXTRACTED]
-- [[enchantFX.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXjs
+#graphify/code #graphify/EXTRACTED #community/texTile

@@ -1,24 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player"
-location: "L22"
+community: "potions-lot10.test.js"
+location: "L78"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Player
+  - graphify/EXTRACTED
+  - community/potions-lot10testjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-selectedStack()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[selectedStack()]] - `calls` [INFERRED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Player
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

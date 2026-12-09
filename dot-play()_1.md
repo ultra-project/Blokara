@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-brewed()]] - `calls` [EXTRACTED]
-- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-closed()]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[animatedStation()]] - `calls` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]

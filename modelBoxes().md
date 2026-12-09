@@ -1,25 +1,25 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "behaviors.js"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/behaviorsjs
 ---
 
 # modelBoxes()
 
 ## Connections
-- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-shatter()_1]] - `calls` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
 - [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
-- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
@@ -56,4 +56,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -13,14 +13,14 @@ tags:
 
 ## Connections
 - [[dot-animateStage()]] - `method` [EXTRACTED]
-- [[dot-constructor()_12]] - `method` [EXTRACTED]
+- [[dot-constructor()_25]] - `method` [EXTRACTED]
 - [[dot-finish()]] - `method` [EXTRACTED]
 - [[dot-frame()]] - `method` [EXTRACTED]
-- [[dot-place()]] - `method` [EXTRACTED]
+- [[dot-place()_1]] - `method` [EXTRACTED]
 - [[dot-released()]] - `method` [EXTRACTED]
 - [[dot-setProgress()]] - `method` [EXTRACTED]
 - [[dot-skip()_1]] - `method` [EXTRACTED]
-- [[dot-start()_1]] - `method` [EXTRACTED]
+- [[dot-start()_5]] - `method` [EXTRACTED]
 - [[Intro.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

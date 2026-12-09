@@ -1,21 +1,18 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "audio.test.js"
-location: "L470"
+community: "AudioEngine"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/AudioEngine
 ---
 
 # .update()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_4]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-sweep()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/AudioEngine

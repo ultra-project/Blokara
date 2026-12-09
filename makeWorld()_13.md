@@ -1,25 +1,17 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "World"
-location: "L28"
+community: "EntityManager.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/EntityManagerjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[BlockEntities]] - `calls` [EXTRACTED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
-- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

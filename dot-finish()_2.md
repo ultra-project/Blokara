@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_4]] - `calls` [EXTRACTED]
+- [[dot-dispose()_6]] - `calls` [EXTRACTED]
 - [[dot-dread()]] - `calls` [EXTRACTED]
 - [[dot-placePlayer()]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
 - [[openFrame()]] - `calls` [EXTRACTED]

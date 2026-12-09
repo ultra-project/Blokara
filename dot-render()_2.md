@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Keybinds"
-location: "L171"
+community: "three"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/three
 ---
 
 # .render()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_41]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_8]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/three

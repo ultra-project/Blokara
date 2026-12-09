@@ -1,26 +1,47 @@
 ---
 type: community
-members: 13
+members: 34
 ---
 
 # heldItem.js
 
-**Members:** 13 nodes
+**Members:** 34 nodes
 
 ## Members
+- [[BRONZE]] - code - src/render/tridentModel.js
+- [[BRONZE_L]] - code - src/render/tridentModel.js
+- [[LEATHER_1]] - code - src/render/tridentModel.js
+- [[LEATHER_L]] - code - src/render/tridentModel.js
+- [[PARTS_2]] - code - src/render/tridentModel.js
+- [[PATINA]] - code - src/render/tridentModel.js
+- [[STEEL_1]] - code - src/render/tridentModel.js
+- [[STEEL_D]] - code - src/render/tridentModel.js
+- [[STEEL_L]] - code - src/render/tridentModel.js
+- [[WOOD_1]] - code - src/render/tridentModel.js
+- [[WOOD_D]] - code - src/render/tridentModel.js
 - [[blockGeometries()]] - code - src/player/heldItem.js
 - [[blockGeos]] - code - src/player/heldItem.js
 - [[boxGeometry()]] - code - src/player/heldItem.js
 - [[buildBlockMesh()]] - code - src/player/heldItem.js
+- [[buildHeldItem()]] - code - src/player/heldItem.js
 - [[buildTerrainBlock()]] - code - src/player/heldItem.js
+- [[buildTrident()]] - code - src/render/tridentModel.js
+- [[cache_9]] - code - src/render/tridentModel.js
+- [[disposeTrident()]] - code - src/render/tridentModel.js
 - [[faceTexture()]] - code - src/player/heldItem.js
 - [[faceTextures]] - code - src/player/heldItem.js
+- [[flatGeometry()]] - code - src/player/heldItem.js
 - [[flatGeos]] - code - src/player/heldItem.js
+- [[hash()_11]] - code - src/render/tridentModel.js
 - [[heldItem.js]] - code - src/player/heldItem.js
-- [[iconBoxes()]] - code - src/items/icons.js
 - [[isFlatBlockIcon()]] - code - src/items/icons.js
-- [[setTerrainMaterial()]] - code - src/player/heldItem.js
+- [[material()_1]] - code - src/render/tridentModel.js
+- [[mix()_7]] - code - src/render/tridentModel.js
+- [[paintTexture()]] - code - src/render/tridentModel.js
+- [[terrainGeometry()]] - code - src/player/heldItem.js
 - [[terrainGeos]] - code - src/player/heldItem.js
+- [[tintTridents()]] - code - src/render/tridentModel.js
+- [[tridentModel.js]] - code - src/render/tridentModel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,33 +51,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_buildHeldItem]]
+- 13 edges to [[_COMMUNITY_three]]
 - 6 edges to [[_COMMUNITY_itemsicons.js]]
+- 6 edges to [[_COMMUNITY_main.js]]
 - 4 edges to [[_COMMUNITY_treeFall.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_simulation.js]]
-- 3 edges to [[_COMMUNITY_constants.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_buildChunkMesh]]
-- 2 edges to [[_COMMUNITY_tridentModel.js]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_chestAnimations.js]]
+- 4 edges to [[_COMMUNITY_blockAnimations.js]]
+- 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_stationAnimations.js]]
+- 3 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_enchantGlint.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_BlockAnimations]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_bannerPatterns.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 2 edges to [[_COMMUNITY_PlayerView]]
+- 2 edges to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_StationAnimations]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[heldItem.js]] - degree 47, connects to 20 communities
-- [[buildBlockMesh()]] - degree 9, connects to 4 communities
-- [[iconBoxes()]] - degree 7, connects to 4 communities
-- [[isFlatBlockIcon()]] - degree 5, connects to 3 communities
-- [[buildTerrainBlock()]] - degree 3, connects to 1 community
+- [[heldItem.js]] - degree 47, connects to 17 communities
+- [[buildHeldItem()]] - degree 25, connects to 9 communities
+- [[buildBlockMesh()]] - degree 9, connects to 3 communities
+- [[tridentModel.js]] - degree 22, connects to 2 communities
+- [[terrainGeometry()]] - degree 7, connects to 2 communities

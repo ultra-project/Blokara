@@ -1,18 +1,20 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "isSolid"
-location: "L53"
+community: "obtention.test.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/obtentiontestjs
 ---
 
 # key()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
+- [[setTrialState()]] - `calls` [EXTRACTED]
+- [[tickTrials()]] - `calls` [EXTRACTED]
+- [[tickVaults()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

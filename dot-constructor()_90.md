@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "dynamite.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

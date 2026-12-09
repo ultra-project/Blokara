@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
 - [[dot-deactivate()]] - `calls` [EXTRACTED]
 - [[dot-suck()]] - `calls` [EXTRACTED]
 - [[dot-tierSparks()]] - `calls` [EXTRACTED]

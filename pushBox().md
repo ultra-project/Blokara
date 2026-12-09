@@ -12,9 +12,9 @@ tags:
 # pushBox()
 
 ## Connections
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
-- [[lightAt()]] - `calls` [EXTRACTED]
+- [[lightAt()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]

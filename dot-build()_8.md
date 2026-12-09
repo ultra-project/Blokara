@@ -1,27 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L417"
+community: "Weather.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/Weatherjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()_1]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()_1]] - `calls` [EXTRACTED]
-- [[pixelDisc()]] - `calls` [EXTRACTED]
-- [[splitStation()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

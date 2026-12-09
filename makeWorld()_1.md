@@ -1,17 +1,18 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "blocks.js"
-location: "L22"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

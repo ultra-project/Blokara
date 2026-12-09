@@ -1,24 +1,23 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "World"
-location: "L22"
+community: "Chunk"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/Chunk
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-key()]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/Chunk

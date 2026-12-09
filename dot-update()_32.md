@@ -1,25 +1,20 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "discFX.js"
-location: "L219"
+community: "minimap.test.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-glyph()]] - `calls` [EXTRACTED]
-- [[dot-push()_1]] - `calls` [INFERRED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[bassLevel()]] - `calls` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

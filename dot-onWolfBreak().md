@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "MobArmorFX"
+community: "FLAG"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/FLAG
 ---
 
 # .onWolfBreak()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-light()_2]] - `calls` [EXTRACTED]
 - [[MobArmorFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/FLAG

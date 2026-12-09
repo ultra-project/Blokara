@@ -1,17 +1,18 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
-location: "L2135"
+community: "particles.js"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/particlesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
+community: "momie"
 location: "L2594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/momie
 ---
 
 # momie()
@@ -20,4 +20,4 @@ tags:
 - [[vnoise()]] - `calls` [EXTRACTED]
 - [[zombie()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/momie

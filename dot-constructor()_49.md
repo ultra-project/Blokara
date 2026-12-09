@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "treeFall.js"
-location: "L163"
+community: "PostFX"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/PostFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/PostFX

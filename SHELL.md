@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/elytraFX.js"
 type: "code"
-community: "particles.js"
+community: "SHAPE"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/SHAPE
 ---
 
 # SHELL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elytraFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/SHAPE

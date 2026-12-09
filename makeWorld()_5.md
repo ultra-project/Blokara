@@ -1,17 +1,23 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "items.js"
-location: "L24"
+community: "Chunk"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/Chunk
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/Chunk

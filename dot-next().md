@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-burst()_3]] - `calls` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
 - [[dot-confetti()_1]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
 - [[dot-ensureDom()]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "ParticlePool"
-location: "L31"
+community: "WorldStorage"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/WorldStorage
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

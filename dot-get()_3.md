@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L78"
+community: "texTile"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/texTile
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-each()_1]] - `calls` [EXTRACTED]
+- [[dot-shade()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/texTile

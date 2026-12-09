@@ -1,21 +1,25 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "BannerCloth"
-location: "L60"
+community: "Options.js"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/Optionsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[bannerSig()]] - `calls` [EXTRACTED]
-- [[clothRect()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_5]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-slider()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

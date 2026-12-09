@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Player"
-location: "L9"
+community: "Goal"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Goal

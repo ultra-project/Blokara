@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player"
+community: "Vitals"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Vitals
 ---
 
 # .canSprint()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -1,19 +1,21 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "surroundings.js"
-location: "L178"
+community: "TrialFX"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
+- [[dot-ambient()]] - `calls` [EXTRACTED]
 - [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

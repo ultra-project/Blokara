@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Keybinds"
-location: "L145"
+community: "BookScreen"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/BookScreen
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-render()]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/BookScreen

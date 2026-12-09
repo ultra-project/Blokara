@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "Chunk"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Chunk
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Chunk

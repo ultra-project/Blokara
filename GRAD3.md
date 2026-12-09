@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "withState"
+community: "noise.js"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/noisejs
 ---
 
 # GRAD3
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[noise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/noisejs

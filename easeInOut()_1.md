@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-level()_1]] - `calls` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[clamp01()_2]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

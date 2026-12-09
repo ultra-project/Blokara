@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "ai.js"
-location: "L536"
+community: "Weather.js"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[dot-onStrike()]] - `calls` [INFERRED]
+- [[dot-strike()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
+- [[WeatherState]] - `calls` [EXTRACTED]
+- [[createPrecipLayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

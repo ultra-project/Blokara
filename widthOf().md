@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "SlimeGoal"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/SlimeGoal
 ---
 
 # widthOf()
 
 ## Connections
-- [[dot-tick()_47]] - `calls` [EXTRACTED]
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-tick()_3]] - `calls` [EXTRACTED]
+- [[dot-tick()_5]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/SlimeGoal

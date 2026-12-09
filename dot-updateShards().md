@@ -12,7 +12,7 @@ tags:
 # .updateShards()
 
 ## Connections
-- [[dot-update()_34]] - `calls` [EXTRACTED]
+- [[dot-update()_40]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 - [[easeIn()_1]] - `calls` [EXTRACTED]
 

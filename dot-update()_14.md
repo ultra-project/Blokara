@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: ".update"
-location: "L84"
+community: "SHAPE"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/SHAPE
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/SHAPE

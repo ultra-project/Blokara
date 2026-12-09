@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/eventsjs
 ---
 
 # simulation.test.js
@@ -41,12 +41,12 @@ tags:
 - [[isMature()]] - `imports` [EXTRACTED]
 - [[isMoist()]] - `imports` [EXTRACTED]
 - [[isWater()_1]] - `indirect_call` [INFERRED]
-- [[keyAt()]] - `contains` [EXTRACTED]
+- [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[levelAt()]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
 - [[liquidBlock()]] - `imports` [EXTRACTED]
 - [[makeField()]] - `contains` [EXTRACTED]
-- [[makeWorld()_15]] - `contains` [EXTRACTED]
+- [[makeWorld()_8]] - `contains` [EXTRACTED]
 - [[matureBonus()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

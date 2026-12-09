@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-syncWitherEffect()]] - `calls` [EXTRACTED]
-- [[dot-tick()_30]] - `calls` [EXTRACTED]
+- [[dot-tick()_36]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

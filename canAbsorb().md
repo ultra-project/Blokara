@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "ai-merveilles.js"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/ai-merveillesjs
 ---
 
 # canAbsorb()
@@ -16,4 +16,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

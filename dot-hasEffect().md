@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player"
+community: "Vitals"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Vitals
 ---
 
 # .hasEffect()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [INFERRED]
 - [[dot-effect()]] - `calls` [EXTRACTED]
-- [[dot-tick()_54]] - `calls` [EXTRACTED]
+- [[dot-tick()_6]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Vitals

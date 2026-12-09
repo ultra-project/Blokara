@@ -1,18 +1,18 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "isSolid"
-location: "L49"
+community: "voltite-machines.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/voltite-machinesjs
 ---
 
 # st()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

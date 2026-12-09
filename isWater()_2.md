@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "merveilles.js"
-location: "L56"
+community: "BLOCK_DEFS"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/BLOCK_DEFS
 ---
 
 # isWater()
 
 ## Connections
-- [[hydrateTick()]] - `calls` [EXTRACTED]
-- [[keyOf()_1]] - `calls` [EXTRACTED]
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

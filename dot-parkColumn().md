@@ -2,7 +2,7 @@
 source_file: "src/world/EliseGenerator.js"
 type: "code"
 community: "EliseGenerator"
-location: "L334"
+location: "L335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,10 @@ tags:
 # .parkColumn()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[dot-houseColumn()]] - `calls` [EXTRACTED]
 - [[dot-monument()]] - `calls` [EXTRACTED]
 - [[dot-parkLamp()]] - `calls` [EXTRACTED]
-- [[dot-parkLyrette()]] - `calls` [EXTRACTED]
 - [[dot-parkTree()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 - [[distToLine()]] - `calls` [EXTRACTED]

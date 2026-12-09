@@ -12,7 +12,7 @@ tags:
 # .startShatter()
 
 ## Connections
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[rnd()_8]] - `calls` [EXTRACTED]
 

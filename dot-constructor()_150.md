@@ -1,8 +1,8 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/world/light.js"
 type: "code"
 community: "LightEngine"
-location: "L16"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LightEngine

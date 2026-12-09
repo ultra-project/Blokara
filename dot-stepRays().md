@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast.js"
+community: "BlockReader"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/BlockReader
 ---
 
 # .stepRays()
@@ -16,4 +16,4 @@ tags:
 - [[Blast]] - `method` [EXTRACTED]
 - [[keyOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

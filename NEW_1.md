@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets.test.js"
 type: "code"
-community: "blocks.js"
+community: "getItem"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # NEW
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[objets.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

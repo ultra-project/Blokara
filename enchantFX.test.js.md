@@ -32,7 +32,7 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[removeGlint()]] - `imports` [EXTRACTED]
 - [[rune()]] - `imports` [EXTRACTED]
-- [[setup()_4]] - `contains` [EXTRACTED]
+- [[setup()_6]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "pyramides.test.js"
-location: "L14"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidestestjs
+  - community/getItem
 ---
 
 # g
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "portalOpening.js"
-location: "L189"
+community: "shellBoxes.js"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/shellBoxesjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

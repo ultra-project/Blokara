@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast.js"
+community: "BlockReader"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/BlockReader
 ---
 
 # .advance()
@@ -15,10 +15,10 @@ tags:
 - [[dot-after()]] - `calls` [EXTRACTED]
 - [[dot-drain()]] - `calls` [EXTRACTED]
 - [[dot-hurtRing()]] - `calls` [EXTRACTED]
-- [[dot-reset()_1]] - `calls` [INFERRED]
+- [[dot-reset()_5]] - `calls` [INFERRED]
 - [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
 - [[now()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

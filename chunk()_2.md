@@ -1,19 +1,19 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "constants.js"
-location: "L27"
+community: "blocks.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blocksjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [INFERRED]
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

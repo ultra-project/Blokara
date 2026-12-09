@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "simulation.js"
+community: "blocks.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/blocksjs
 ---
 
 # meshAll()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockAnimations.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

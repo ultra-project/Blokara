@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/texAtlasWorker.js"
 type: "code"
-community: "textures.test.js"
+community: "TerrainMaterial.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/TerrainMaterialjs
 ---
 
 # { data }
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[texAtlasWorker.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

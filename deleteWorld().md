@@ -12,7 +12,7 @@ tags:
 # deleteWorld()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[removeAchievements()]] - `calls` [EXTRACTED]
 - [[removeStats()]] - `calls` [EXTRACTED]

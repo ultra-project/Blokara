@@ -1,20 +1,31 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L21"
+community: "withState"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/withState
 ---
 
 # def()
 
 ## Connections
-- [[cauldronUse()]] - `calls` [EXTRACTED]
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[isCampfire()]] - `calls` [EXTRACTED]
-- [[solidBoxes()]] - `calls` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
+- [[canSurvive()]] - `calls` [EXTRACTED]
+- [[chestBox()]] - `calls` [EXTRACTED]
+- [[connectedState()]] - `calls` [EXTRACTED]
+- [[freeAt()]] - `calls` [EXTRACTED]
+- [[onBroken()]] - `calls` [EXTRACTED]
+- [[partnerOf()]] - `calls` [EXTRACTED]
+- [[railShape()]] - `calls` [EXTRACTED]
+- [[removeBlock()]] - `calls` [EXTRACTED]
+- [[settleAround()]] - `calls` [EXTRACTED]
+- [[sturdy()]] - `calls` [EXTRACTED]
+- [[toggle()]] - `calls` [EXTRACTED]
+- [[topSupport()]] - `calls` [EXTRACTED]
+- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/withState

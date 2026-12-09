@@ -1,18 +1,25 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "mobilier.js"
-location: "L9"
+community: "voltite-machines.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/voltite-machinesjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()_1]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[bulbTick()]] - `calls` [EXTRACTED]
+- [[dispense()]] - `calls` [EXTRACTED]
+- [[hookLine()]] - `calls` [EXTRACTED]
+- [[hopperStep()]] - `calls` [EXTRACTED]
+- [[placeLiquid()]] - `calls` [EXTRACTED]
+- [[readBlock()]] - `calls` [EXTRACTED]
+- [[sideInput()]] - `calls` [EXTRACTED]
+- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[wakeHooks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

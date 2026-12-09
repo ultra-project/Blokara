@@ -15,12 +15,12 @@ tags:
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[bowModel.js]] - `contains` [EXTRACTED]
-- [[box()_1]] - `calls` [EXTRACTED]
+- [[box()]] - `calls` [EXTRACTED]
 - [[limbBend()]] - `calls` [EXTRACTED]
 - [[lookQuat()]] - `contains` [EXTRACTED]
 - [[mat()]] - `calls` [EXTRACTED]
 - [[placeStrand()]] - `contains` [EXTRACTED]
-- [[update()]] - `contains` [EXTRACTED]
+- [[update()_1]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerViewjs

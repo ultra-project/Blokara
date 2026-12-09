@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "introWater.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[buildIsland()]] - `calls` [EXTRACTED]
+- [[depthOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()]] - `contains` [EXTRACTED]
+- [[addEventListener()_5]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]

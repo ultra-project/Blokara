@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "sleep.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/eventsjs
 ---
 
 # sleep.js
@@ -36,4 +36,4 @@ tags:
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[survival.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

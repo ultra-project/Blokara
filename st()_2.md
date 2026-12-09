@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "isSolid"
+community: "voltite-machines.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/voltite-machinesjs
 ---
 
 # st()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()]] - `calls` [INFERRED]
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

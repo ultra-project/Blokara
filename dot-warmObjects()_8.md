@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "PotionFX"
-location: "L423"
+community: "beaconBeams.js"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/beaconBeamsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

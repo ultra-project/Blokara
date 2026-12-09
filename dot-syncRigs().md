@@ -12,11 +12,11 @@ tags:
 # .syncRigs()
 
 ## Connections
-- [[dot-acquire()_1]] - `calls` [EXTRACTED]
+- [[dot-acquire()]] - `calls` [EXTRACTED]
 - [[dot-enchant()]] - `calls` [EXTRACTED]
 - [[dot-note()_1]] - `calls` [EXTRACTED]
 - [[dot-release()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

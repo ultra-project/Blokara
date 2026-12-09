@@ -1,18 +1,18 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "items.js"
-location: "L10"
+community: "Vitals"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/Vitals
 ---
 
 # makePlayer()
 
 ## Connections
-- [[platform()]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

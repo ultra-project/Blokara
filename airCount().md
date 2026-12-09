@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "explosifs.test.js"
+community: "BLOCK_DEFS"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/BLOCK_DEFS
 ---
 
 # airCount()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

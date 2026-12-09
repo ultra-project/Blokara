@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Mob.js"
-location: "L158"
+community: "AchievementsView.js"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/AchievementsViewjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()_4]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

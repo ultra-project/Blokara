@@ -12,8 +12,8 @@ tags:
 # .scream()
 
 ## Connections
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 - [[faceOf()]] - `calls` [EXTRACTED]
 - [[screamSound()]] - `indirect_call` [INFERRED]

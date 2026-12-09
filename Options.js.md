@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Keybinds"
+community: "Options.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Optionsjs
 ---
 
 # Options.js
@@ -34,4 +34,4 @@ tags:
 - [[saveOptions()]] - `contains` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

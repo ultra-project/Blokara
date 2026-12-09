@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[findWitherFrame()]] - `calls` [EXTRACTED]
-- [[isWater()_2]] - `calls` [EXTRACTED]
+- [[isWater()_3]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[tickSulfur()]] - `calls` [EXTRACTED]
 - [[tryBuildGolem()]] - `calls` [EXTRACTED]

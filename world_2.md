@@ -1,17 +1,17 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "src/main.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L17"
+community: "main.js"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/mainjs
 ---
 
 # world
 
 ## Connections
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".fillChunk"
-location: "L660"
+community: "EliseGenerator"
+location: "L640"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fillChunk
+  - community/EliseGenerator
 ---
 
 # .institutionTower()
@@ -18,4 +18,4 @@ tags:
 - [[textPixel()]] - `calls` [EXTRACTED]
 - [[textWidth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fillChunk
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

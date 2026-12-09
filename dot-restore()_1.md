@@ -1,20 +1,23 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "survival.js"
-location: "L75"
+community: ".applyPhysics"
+location: "L1248"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/survivaljs
+  - graphify/INFERRED
+  - community/applyPhysics
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[dot-restore()_7]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [INFERRED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
+- [[dot-restore()]] - `calls` [INFERRED]
+- [[dot-restore()_3]] - `calls` [INFERRED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/INFERRED #community/applyPhysics

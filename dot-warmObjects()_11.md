@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "Weather"
-location: "L387"
+community: "passageFX.js"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/passageFXjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/passageFXjs

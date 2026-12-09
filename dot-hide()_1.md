@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "main.js"
-location: "L208"
+community: "three"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/three
 ---
 
 # .hide()
 
 ## Connections
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[startWorld()]] - `calls` [INFERRED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/three

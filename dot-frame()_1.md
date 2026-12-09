@@ -18,6 +18,6 @@ tags:
 - [[LoadingScreen]] - `method` [EXTRACTED]
 - [[dropOffset()]] - `calls` [EXTRACTED]
 - [[project()]] - `calls` [EXTRACTED]
-- [[rng()_2]] - `calls` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

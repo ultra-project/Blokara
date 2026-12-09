@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/Clouds.js"
 type: "code"
-community: "textures.test.js"
+community: "TerrainMaterial.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/TerrainMaterialjs
 ---
 
 # Clouds
 
 ## Connections
-- [[dot-constructor()_111]] - `method` [EXTRACTED]
-- [[dot-update()_36]] - `method` [EXTRACTED]
+- [[dot-constructor()_134]] - `method` [EXTRACTED]
+- [[dot-update()_46]] - `method` [EXTRACTED]
 - [[Clouds.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

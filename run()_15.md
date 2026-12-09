@@ -1,18 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "passage.js"
-location: "L44"
+community: "voltite-machines.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/voltite-machinesjs
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

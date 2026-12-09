@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconMasks.js"
 type: "code"
-community: "passageFX.js"
+community: "TrialFX"
 location: "L888"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passageFXjs
+  - community/TrialFX
 ---
 
 # SHERD_MOTIFS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[iconMasks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passageFXjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

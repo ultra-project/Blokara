@@ -24,7 +24,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[parchmentTexture()]] - `contains` [EXTRACTED]
 - [[plankTexture()]] - `contains` [EXTRACTED]
-- [[rng()_7]] - `contains` [EXTRACTED]
+- [[rng()_6]] - `contains` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

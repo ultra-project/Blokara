@@ -12,7 +12,7 @@ tags:
 # QualityGovernor
 
 ## Connections
-- [[dot-constructor()]] - `method` [EXTRACTED]
+- [[dot-constructor()_1]] - `method` [EXTRACTED]
 - [[dot-level()]] - `method` [EXTRACTED]
 - [[dot-reset()]] - `method` [EXTRACTED]
 - [[dot-step()]] - `method` [EXTRACTED]

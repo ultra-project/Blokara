@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "blockDecor.js"
-location: "L162"
+community: "TrialFX"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/TrialFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

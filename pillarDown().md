@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "citadelle.js"
+community: "noise.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/noisejs
 ---
 
 # pillarDown()
@@ -15,7 +15,7 @@ tags:
 - [[bastion.js]] - `imports` [EXTRACTED]
 - [[blazeRoom()]] - `calls` [EXTRACTED]
 - [[citadelle.js]] - `imports` [EXTRACTED]
-- [[column()_1]] - `calls` [EXTRACTED]
+- [[column()]] - `calls` [EXTRACTED]
 - [[crossing()]] - `calls` [EXTRACTED]
 - [[isLoose()]] - `calls` [EXTRACTED]
 - [[nethercommon.js]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[underside()]] - `calls` [EXTRACTED]
 - [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/noisejs

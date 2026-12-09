@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "stationAnimations.js"
+community: "stationModels.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/stationModelsjs
 ---
 
 # pixelDisc()
 
 ## Connections
-- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[stationModels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/stationModelsjs

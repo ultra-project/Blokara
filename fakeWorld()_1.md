@@ -1,8 +1,8 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
 community: "blocks.js"
-location: "L23"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # fakeWorld()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

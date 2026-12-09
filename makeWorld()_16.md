@@ -1,23 +1,18 @@
 ---
-source_file: "tests/survie.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "World"
-location: "L32"
+community: "BLOCK_DEFS"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/BLOCK_DEFS
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[survie.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -13,7 +13,7 @@ members: 29
 - [[ELISE_CRYSTALS]] - code - src/world/EliseGenerator.js
 - [[EYE]] - code - src/gameplay/passage.js
 - [[FRUIT_RANGE]] - code - src/gameplay/passage.js
-- [[FULL()]] - code - src/gameplay/passage.js
+- [[FULL()_1]] - code - src/gameplay/passage.js
 - [[PEARL]] - code - src/gameplay/passage.js
 - [[def()_7]] - code - src/gameplay/passage.js
 - [[destroy()_1]] - code - src/gameplay/passage.js
@@ -28,7 +28,7 @@ members: 29
 - [[lyretteHolds()]] - code - src/gameplay/passage.js
 - [[passage.js]] - code - src/gameplay/passage.js
 - [[registerNeighborUpdate()]] - code - src/world/behaviors.js
-- [[run()_15]] - code - tests/passage.test.js
+- [[run()_13]] - code - tests/passage.test.js
 - [[solidAt()_2]] - code - src/gameplay/passage.js
 - [[stepEye()]] - code - src/gameplay/passage.js
 - [[stepPearl()]] - code - src/gameplay/passage.js
@@ -46,22 +46,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
+- 13 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_events.js]]
 - 3 edges to [[_COMMUNITY_passageFX.js]]
-- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[passage.js]] - degree 48, connects to 10 communities
+- [[passage.js]] - degree 48, connects to 9 communities
 - [[registerNeighborUpdate()]] - degree 6, connects to 5 communities
 - [[tickPassage()]] - degree 9, connects to 2 communities
 - [[growLyrette()]] - degree 7, connects to 2 communities

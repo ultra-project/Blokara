@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "BLOCK_DEFS"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/BLOCK_DEFS
 ---
 
 # fireAge()
@@ -15,6 +15,6 @@ tags:
 - [[agesOf()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
-- [[posKey()_3]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

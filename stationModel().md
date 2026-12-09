@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "stationAnimations.js"
+community: "stationModels.js"
 location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/stationModelsjs
 ---
 
 # stationModel()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[stationModels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/stationModelsjs

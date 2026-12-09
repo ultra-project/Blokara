@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "trees.js"
+community: "creatures-lot6d.test.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/creatures-lot6dtestjs
 ---
 
 # LEVITATION_SECONDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

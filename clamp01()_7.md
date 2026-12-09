@@ -12,8 +12,8 @@ tags:
 # clamp01()
 
 ## Connections
-- [[dot-restore()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_36]] - `calls` [EXTRACTED]
 - [[weather.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weatherjs

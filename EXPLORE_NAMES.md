@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "withState"
+community: "getItem"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/getItem
 ---
 
 # EXPLORE_NAMES
@@ -15,4 +15,4 @@ tags:
 - [[cartes.js]] - `contains` [EXTRACTED]
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/getItem

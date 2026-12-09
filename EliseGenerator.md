@@ -2,7 +2,7 @@
 source_file: "src/world/EliseGenerator.js"
 type: "code"
 community: "EliseGenerator"
-location: "L240"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[dot-archiveColumn()]] - `method` [EXTRACTED]
 - [[dot-buildingColumn()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
 - [[dot-cityColumn()]] - `method` [EXTRACTED]
-- [[dot-constructor()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_132]] - `method` [EXTRACTED]
 - [[dot-courtroom()]] - `method` [EXTRACTED]
-- [[dot-fillChunk()]] - `method` [EXTRACTED]
-- [[dot-getBiome()]] - `method` [EXTRACTED]
-- [[dot-getBiome3D()]] - `method` [EXTRACTED]
-- [[dot-getHeight()]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome3D()_2]] - `method` [EXTRACTED]
+- [[dot-getHeight()_2]] - `method` [EXTRACTED]
 - [[dot-houseColumn()]] - `method` [EXTRACTED]
 - [[dot-inscription()]] - `method` [EXTRACTED]
 - [[dot-institutionTower()]] - `method` [EXTRACTED]
@@ -33,7 +33,6 @@ tags:
 - [[dot-palaisChests()]] - `method` [EXTRACTED]
 - [[dot-parkColumn()]] - `method` [EXTRACTED]
 - [[dot-parkLamp()]] - `method` [EXTRACTED]
-- [[dot-parkLyrette()]] - `method` [EXTRACTED]
 - [[dot-parkTree()]] - `method` [EXTRACTED]
 - [[dot-plotOf()]] - `method` [EXTRACTED]
 - [[dot-stairColumn()]] - `method` [EXTRACTED]

@@ -12,12 +12,12 @@ tags:
 # tickPassage()
 
 ## Connections
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[fruitTeleport()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
-- [[run()_15]] - `calls` [EXTRACTED]
+- [[run()_13]] - `calls` [EXTRACTED]
 - [[stepEye()]] - `calls` [EXTRACTED]
 - [[stepPearl()]] - `calls` [EXTRACTED]
 - [[tickCrystals()]] - `calls` [EXTRACTED]

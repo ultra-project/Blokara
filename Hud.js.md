@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "Hud.js"
+community: "Menus.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/Menusjs
 ---
 
 # Hud.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CARDINALS]] - `contains` [EXTRACTED]
 - [[Hud]] - `contains` [EXTRACTED]
-- [[ICONS_1]] - `contains` [EXTRACTED]
+- [[ICONS]] - `contains` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[MAX_AIR]] - `imports` [EXTRACTED]
 - [[MAX_HEALTH]] - `imports` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[slotInner()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

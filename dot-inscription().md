@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".fillChunk"
-location: "L689"
+community: "EliseGenerator"
+location: "L669"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fillChunk
+  - community/EliseGenerator
 ---
 
 # .inscription()
@@ -17,4 +17,4 @@ tags:
 - [[textPixel()]] - `calls` [EXTRACTED]
 - [[textWidth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fillChunk
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

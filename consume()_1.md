@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "merveilles.js"
-location: "L42"
+community: "BLOCK_DEFS"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/BLOCK_DEFS
 ---
 
 # consume()
 
 ## Connections
-- [[creative()_1]] - `calls` [EXTRACTED]
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[chainFuse()]] - `calls` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[ignite()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

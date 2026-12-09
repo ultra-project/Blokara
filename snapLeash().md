@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[attelage.js]] - `contains` [EXTRACTED]
 - [[collarPoint()]] - `calls` [EXTRACTED]
-- [[drop()_1]] - `calls` [EXTRACTED]
+- [[drop()]] - `calls` [EXTRACTED]
 - [[tickLeashes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/attelagejs

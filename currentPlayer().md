@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocs.js"
-location: "L416"
+community: "withState"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/withState
 ---
 
 # currentPlayer()
 
 ## Connections
-- [[blocs.js]] - `imports` [EXTRACTED]
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[removeBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/withState

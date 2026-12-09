@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L273"
+community: "frissons.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/frissonsjs
 ---
 
 # haloTexture()
 
 ## Connections
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "SHAPE"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/SHAPE
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/SHAPE

@@ -1,17 +1,22 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "Player.js"
-location: "L44"
+community: "noise.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/noisejs
 ---
 
 # column()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[bastion.js]] - `contains` [EXTRACTED]
+- [[cellHash()]] - `calls` [EXTRACTED]
+- [[clear()]] - `calls` [EXTRACTED]
+- [[pillarDown()]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
+- [[wallBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/noisejs

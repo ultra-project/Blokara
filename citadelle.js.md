@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "citadelle.js"
+community: "noise.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/noisejs
 ---
 
 # citadelle.js
@@ -26,8 +26,8 @@ tags:
 - [[covered()]] - `contains` [EXTRACTED]
 - [[crossing()]] - `contains` [EXTRACTED]
 - [[fenceAlong()]] - `contains` [EXTRACTED]
-- [[frame()_2]] - `contains` [EXTRACTED]
-- [[int()_1]] - `imports` [EXTRACTED]
+- [[frame()_1]] - `contains` [EXTRACTED]
+- [[int()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nethercommon.js]] - `imports_from` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[wartRoom()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/noisejs

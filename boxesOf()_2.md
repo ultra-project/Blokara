@@ -1,19 +1,20 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "mesher.js"
-location: "L86"
+community: "voltite.js"
+location: "L821"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/voltitejs
 ---
 
 # boxesOf()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[clip()]] - `calls` [EXTRACTED]
 - [[def()_4]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
+- [[voltite.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/voltitejs
