@@ -15,6 +15,7 @@ import { Experience } from '../gameplay/xp.js';
 import { bedRespawnSpot } from '../gameplay/sleep.js';
 import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
 import { updateDrawing } from '../gameplay/tir.js';
+import { fellTree } from '../gameplay/abattage.js';
 import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 import { SPECIES } from '../entity/species.js';
@@ -807,6 +808,8 @@ export class Player {
     this.actionCooldown = CREATIVE_REPEAT;
     events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
+    // Pied d'un tronc cassé à la hache : tout l'arbre tombe (gameplay/abattage.js, render/treeFall.js).
+    fellTree(this, p.x, p.y, p.z, id);
 
     // Malle de voyage : elle part avec tout son contenu, dans un seul objet.
     if (BLOCK_DEFS[id]?.keepsContents) {
