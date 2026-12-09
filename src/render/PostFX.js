@@ -67,7 +67,8 @@ export class PostFX {
     this.composer = new EffectComposer(renderer);
     this.composer.addPass(new RenderPass(scene, camera));
     this.overlayIndex = 1; // les calques (main à la 1re personne) s'insèrent juste après le rendu du monde
-    this.composer.addPass(new ShaderPass(SanitizeShader));
+    this.sanitize = new ShaderPass(SanitizeShader);
+    this.composer.addPass(this.sanitize);
     const size = new THREE.Vector2();
     renderer.getSize(size);
     this.bloom = new UnrealBloomPass(size, 0.45, 0.7, 0.88);
@@ -92,6 +93,16 @@ export class PostFX {
 
   setSize(w, h) {
     this.composer.setSize(w, h);
+  }
+
+  /**
+   * Qualité (render/Quality.js) : halo coupé sur les petites machines (il coûte plusieurs passes
+   * plein écran), résolution des images intermédiaires alignée sur celle du rendu.
+   */
+  setQuality({ bloom, pixelRatio }) {
+    this.bloom.enabled = bloom;
+    this.sanitize.enabled = bloom; // le nettoyage ne sert qu'à protéger le halo
+    if (pixelRatio && this.composer._pixelRatio !== pixelRatio) this.composer.setPixelRatio(pixelRatio);
   }
 
   render(time, underwater) {

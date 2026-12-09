@@ -10,6 +10,7 @@ import { Sky } from './render/Sky.js';
 import { Clouds } from './render/Clouds.js';
 import { DayCycle, DAY_LENGTH } from './render/DayCycle.js';
 import { PostFX } from './render/PostFX.js';
+import { QualityGovernor, QUALITY_LEVELS, detectLevel, levelById, pixelRatioFor, renderDistanceFor } from './render/Quality.js';
 import { WorldStorage } from './storage/WorldStorage.js';
 import { Minimap } from './ui/Minimap.js';
 import { Hud } from './ui/Hud.js';
@@ -79,11 +80,15 @@ if (chunkStorage && chunkStorage !== storage) dimChunks = await chunkStorage.lis
 const dimMeta = meta?.dims?.[dimensionId] ?? (dimensionId === 'surface' ? meta : null) ?? {};
 
 // --- Rendu -------------------------------------------------------------------
-const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+// Pas d'anticrénelage sur le canevas : l'image passe par le post-traitement (PostFX), qui dessine
+// dans des textures sans anticrénelage ; il ne faisait que coûter de la mémoire et du remplissage.
+const renderer = new THREE.WebGLRenderer({ antialias: false, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1));
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+// Les ombres sont recalculées à la demande (toutes les N images selon la qualité).
+renderer.shadowMap.autoUpdate = false;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
 document.body.prepend(renderer.domElement);
@@ -97,6 +102,28 @@ const gpuName = (() => {
 })();
 const gpuSoftware = /swiftshader|llvmpipe|software|basic render/i.test(gpuName);
 
+// --- Qualité graphique adaptative (render/Quality.js) ------------------------
+// En « Auto », le premier niveau vient de la machine (ou de la dernière partie), puis le régulateur
+// le corrige d'après les FPS réels. Un niveau choisi à la main dans les options reste fixe.
+const QUALITY_KEY = 'blokara.quality.auto';
+const storedAuto = (() => { try { return localStorage.getItem(QUALITY_KEY); } catch { return null; } })();
+const hwLevel = detectLevel({
+  gpu: gpuName,
+  cores: navigator.hardwareConcurrency || 4,
+  memory: navigator.deviceMemory,
+  mobile: /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent),
+  pixels: window.screen.width * window.screen.height * (window.devicePixelRatio || 1) ** 2,
+});
+// Plafond : jamais plus haut que deux crans au-dessus de ce que la machine laisse supposer.
+const governor = new QualityGovernor({
+  level: QUALITY_LEVELS.some((l) => l.id === storedAuto) ? storedAuto : hwLevel,
+  max: Math.min(QUALITY_LEVELS.length - 1, QUALITY_LEVELS.findIndex((l) => l.id === hwLevel) + 2),
+});
+let qualityChoice = 'auto';
+let shadowEvery = 1;
+let minimapEvery = 1;
+const qualityLevel = () => (qualityChoice === 'auto' ? governor.level : levelById(qualityChoice));
+
 const scene = new THREE.Scene();
 let fogFar = renderDistance * CHUNK_SIZE;
 scene.fog = new THREE.Fog(0x87b7e8, fogFar * 0.72, fogFar * 1.02);
@@ -109,6 +136,9 @@ scene.add(sky.mesh);
 const clouds = new Clouds(200);
 scene.add(clouds.mesh);
 const postfx = new PostFX(renderer, scene, camera);
+// Ombres et nuages selon la dimension (la Fournaise n'en a pas), puis selon la qualité.
+const dimShadows = dimension.hasSky || dimension.fixedDay === true;
+const dimClouds = dimension.hasSky || dimension.fixedDay === true;
 
 // --- Monde & joueur ----------------------------------------------------------
 const world = new World(scene, { seed, renderDistance, storage: chunkStorage, savedChunks: dimChunks, dimension: dimensionId });
@@ -195,8 +225,6 @@ blockEntities.onCreate = (be, x, y, z) => {
 // Ambiance de la dimension : ciel, nuages, ombres, lumière ambiante des shaders.
 if (!dimension.hasSky) {
   sky.mesh.visible = false;
-  clouds.mesh.visible = dimension.fixedDay === true;
-  cycle.sun.castShadow = dimension.fixedDay === true;
   scene.background = new THREE.Color(dimension.fogColor);
 }
 // Élise : plein jour permanent, soleil fixe (ombres des tours), pour les shaders et les créatures.
@@ -389,6 +417,38 @@ function setDifficulty(d) {
 function removeHostiles() {
   for (const m of entities.mobs ?? []) if (m.hostile && !m.dead) m.removed = true; // disparaissent sans butin
 }
+let wantedRenderDistance = renderDistance;
+/** Distance de rendu : celle des options, plafonnée par la qualité ; celle de l'URL (?rd=) prime. */
+function applyRenderDistance() {
+  const rd = params.get('rd') ? renderDistance : renderDistanceFor(qualityLevel(), wantedRenderDistance);
+  if (world.renderDistance !== rd) {
+    world.renderDistance = rd;
+    world.center = null; // recalcule les chunks voulus et décharge les lointains
+  }
+  fogFar = rd * CHUNK_SIZE;
+}
+/** Applique le niveau de qualité courant au rendu (résolution, ombres, halo, nuages, particules…). */
+function applyQuality() {
+  const L = qualityLevel();
+  const pr = pixelRatioFor(L, window.devicePixelRatio);
+  if (renderer.getPixelRatio() !== pr) renderer.setPixelRatio(pr);
+  postfx.setQuality({ bloom: L.bloom, pixelRatio: pr });
+  const sun = cycle.sun;
+  const shadows = dimShadows && L.shadows > 0;
+  if (shadows && sun.shadow.mapSize.x !== L.shadows) {
+    sun.shadow.mapSize.set(L.shadows, L.shadows);
+    sun.shadow.map?.dispose();
+    sun.shadow.map = null; // recréée à la bonne taille au prochain rendu
+  }
+  sun.castShadow = shadows;
+  renderer.shadowMap.needsUpdate = true;
+  shadowEvery = L.shadowEvery;
+  minimapEvery = L.minimapEvery;
+  clouds.mesh.visible = dimClouds && L.clouds;
+  fx.particles.pool.density = L.particles;
+  world.meshBudgetMs = L.meshBudgetMs;
+  applyRenderDistance();
+}
 const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH, setDifficulty }));
 chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
 // Tutoriel du premier lancement : démarre à la première entrée en jeu.
@@ -403,19 +463,24 @@ const options = new Options({
     hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
     minimap.setEnabled(o.showMinimap !== false);
     screen.fit?.();
-    // La distance de l'URL (?rd=) reste prioritaire si elle est donnée.
-    const rd = params.get('rd') ? renderDistance : o.renderDistance;
-    if (world.renderDistance !== rd) {
-      world.renderDistance = rd;
-      world.center = null; // recalcule les chunks voulus et décharge les lointains
-    }
-    fogFar = rd * CHUNK_SIZE;
+    wantedRenderDistance = o.renderDistance;
+    if (qualityChoice !== (o.quality ?? 'auto')) {
+      qualityChoice = o.quality ?? 'auto';
+      applyQuality();
+    } else applyRenderDistance();
   },
+  getQuality: () => ({
+    levels: QUALITY_LEVELS.map(({ id, label }) => ({ id, label })),
+    current: qualityLevel(),
+    renderDistance: renderDistanceFor(qualityLevel(), 99),
+  }),
   getAudio: () => window.blokara?.audio ?? null,
   getDifficulty: () => player.difficulty,
   setDifficulty,
   onClose: () => {},
 });
+applyQuality(); // niveau de départ (Auto : selon la machine ou la dernière partie)
+
 document.getElementById('options-btn').addEventListener('click', () => {
   pauseEl.classList.add('hidden');
   options.open(() => showPause());
@@ -544,12 +609,23 @@ const clock = new THREE.Clock();
 let elapsed = 0;
 let fps = 0, frames = 0, fpsTimer = 0;
 let lastLoadingRender = -1;
+let frameNo = 0;
 
 function frame() {
   const dt = clock.getDelta();
   elapsed += dt;
   frames++; fpsTimer += dt;
   if (fpsTimer >= 0.5) { fps = Math.round(frames / fpsTimer); frames = 0; fpsTimer = 0; }
+  frameNo++;
+  // Qualité automatique : mesurée seulement en jeu (ni chargement, ni menu, ni écran de mort).
+  if (qualityChoice === 'auto' && readyTime !== null && !arrival && player.locked && !document.hidden) {
+    const change = governor.tick(dt);
+    if (change) {
+      applyQuality();
+      try { localStorage.setItem(QUALITY_KEY, governor.level.id); } catch { /* ignoré */ }
+      hud.toast(`Qualité ${change < 0 ? 'baissée' : 'remontée'} : ${governor.level.label}`, 'info', 'eye');
+    }
+  }
 
   if (arrival) {
     if (world.spawnProgress(player.position, 2) >= 1) completeArrival();
@@ -598,6 +674,7 @@ function frame() {
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
       events.emit('world:ready', {});
+      if (gpuSoftware) hud.toast('Accélération matérielle désactivée dans le navigateur : le jeu sera lent', 'warn');
     }
   } else {
     // Écran titre : la caméra tourne lentement pour faire un panorama du monde.
@@ -616,7 +693,7 @@ function frame() {
   stats.tick(dt, player, player.locked && readyTime !== null);
   tutorial.update(dt);
   hud.update();
-  if (readyTime !== null && !title.isOpen) minimap.update();
+  if (readyTime !== null && !title.isOpen && frameNo % minimapEvery === 0) minimap.update();
   survivalHud.update();
   screen.update();
   // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par
@@ -624,6 +701,7 @@ function frame() {
   const loading = readyTime === null || !!arrival;
   if (!loading || elapsed - lastLoadingRender >= 0.5) {
     lastLoadingRender = elapsed;
+    if (frameNo % shadowEvery === 0 || loading) renderer.shadowMap.needsUpdate = true;
     view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));
     postfx.render(elapsed, player.headInWater || player.headInLava);
   }
@@ -669,7 +747,8 @@ function debugLines() {
   const tg = player.target;
   const mem = performance.memory ? `${Math.round(performance.memory.usedJSHeapSize / 1048576)} Mo` : 'n/d';
   return [
-    `Blokara · ${fps} FPS · distance ${renderDistance} chunks`,
+    `Blokara · ${fps} FPS · distance ${world.renderDistance} chunks`,
+    `Qualité ${qualityLevel().label}${qualityChoice === 'auto' ? ` (auto, machine : ${levelById(hwLevel).label})` : ''} · résolution ×${renderer.getPixelRatio().toFixed(2)} · ombres ${cycle.sun.castShadow ? cycle.sun.shadow.mapSize.x : 'non'} · halo ${postfx.bloom.enabled ? 'oui' : 'non'}`,
     `XYZ ${p.x.toFixed(2)} / ${p.y.toFixed(2)} / ${p.z.toFixed(2)}`,
     `Bloc ${bx} ${by} ${bz} · chunk ${cx} ${cz} (local ${bx - cx * CHUNK_SIZE} ${bz - cz * CHUNK_SIZE})`,
     `${dimension.name} · biome ${BIOME_NAMES[world.generator.getBiome3D?.(bx, by, bz) ?? world.generator.getBiome(bx, bz)] ?? world.generator.getBiome(bx, bz)} · face ${facing}`,

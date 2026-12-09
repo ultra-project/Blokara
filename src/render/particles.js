@@ -25,6 +25,7 @@ export class ParticlePool {
     this.cursor = 0;      // prochaine particule recyclée quand le pool est plein
     this.spawned = 0;
     this.recycled = 0;
+    this.density = 1;     // part des particules gardées (qualité graphique, render/Quality.js)
     this.position = new Float32Array(capacity * 3);
     this.color = new Float32Array(capacity * 4);
     this.info = new Float32Array(capacity * 2); // (taille en blocs, forme)
@@ -46,6 +47,7 @@ export class ParticlePool {
    * tour est écrasée (le nombre de particules ne dépasse jamais la capacité).
    */
   spawn(x, y, z, vx, vy, vz, life, size, r, g, b, alpha = 1, shape = 0, gravity = 0, drag = 0, flags = 0, grow = 0) {
+    if (this.density < 1 && Math.random() >= this.density) return -1;
     let i;
     if (this.count < this.capacity) i = this.count++;
     else { i = this.cursor; this.cursor = (this.cursor + 1) % this.capacity; this.recycled++; }

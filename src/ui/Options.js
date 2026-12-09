@@ -7,7 +7,7 @@ import { keybinds, ACTIONS, RESERVED } from '../input/keybinds.js';
 const KEY = 'blokara.options';
 const VOLUME_LABELS = { general: 'Volume général', musique: 'Musique', blocs: 'Blocs', creatures: 'Créatures', joueur: 'Joueur', ambiance: 'Ambiance' };
 export const DEFAULT_OPTIONS = {
-  renderDistance: 8, fov: 75, sensitivity: 1, invertY: false,
+  quality: 'auto', renderDistance: 8, fov: 75, sensitivity: 1, invertY: false,
   uiScale: 1, showFps: false, showCoords: false, showCompass: true, showMinimap: true,
 };
 const DIFFICULTIES = [
@@ -48,7 +48,8 @@ const TABS = [
 
 export class Options {
   /** apply(options) applique les réglages ; getAudio() rend le moteur audio ou null. */
-  constructor({ apply, getAudio, getDifficulty, setDifficulty, onClose, tutorial = null }) {
+  constructor({ apply, getAudio, getDifficulty, setDifficulty, onClose, tutorial = null, getQuality = null }) {
+    this.getQuality = getQuality; // () => { levels: [{ id, label }], current: { id, label }, renderDistance }
     this.tutorial = tutorial; // { restart(), skip(), active } facultatif
     this.capturing = null; // action dont on attend la nouvelle touche
     this.apply = apply;
@@ -77,6 +78,8 @@ export class Options {
         this.build();
         return;
       }
+      const q = e.target.closest('[data-quality]');
+      if (q) { this.set('quality', q.dataset.quality); this.build(); return; }
       const d = e.target.closest('[data-difficulty]');
       if (d) { this.setDifficulty(d.dataset.difficulty); this.build(); return; }
       const sw = e.target.closest('[data-toggle]');
@@ -175,7 +178,17 @@ export class Options {
       `<button class="seg-tab${id === this.tab ? ' active' : ''}" data-tab="${id}">${icon(ico)}${label}</button>`).join('');
     let html = '';
     if (this.tab === 'affichage') {
-      html = this.slider('renderDistance', 'Distance de rendu', 2, 16, 1, o.renderDistance, FORMATS.renderDistance, 'Plus loin = plus beau, mais plus lourd')
+      const q = this.getQuality?.();
+      if (q) {
+        const auto = o.quality === 'auto';
+        const hint = auto ? `S'adapte tout seul à ton PC · en ce moment : ${q.current.label}` : 'Niveau fixe, choisi à la main';
+        html += `<div class="opt"><span class="opt-label">Qualité graphique<small>${escapeHtml(hint)}</small></span><div class="opt-choices">
+          ${[{ id: 'auto', label: 'Auto' }, ...q.levels].map(({ id, label }) => `<button class="choice${id === o.quality ? ' active' : ''}" data-quality="${id}">${escapeHtml(label)}</button>`).join('')}
+          </div></div>`;
+      }
+      const capped = q && q.renderDistance < o.renderDistance;
+      html += this.slider('renderDistance', 'Distance de rendu', 2, 16, 1, o.renderDistance, FORMATS.renderDistance,
+        capped ? `Limitée à ${q.renderDistance} chunks par la qualité « ${q.current.label} »` : 'Plus loin = plus beau, mais plus lourd')
         + this.slider('fov', 'Champ de vision', 50, 110, 1, o.fov, FORMATS.fov, 'Angle de vue de la caméra');
     } else if (this.tab === 'interface') {
       html = this.slider('uiScale', 'Taille de l\'interface', 0.75, 1.3, 0.05, o.uiScale, FORMATS.uiScale)
