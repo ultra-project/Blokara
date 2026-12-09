@@ -14,11 +14,9 @@ import osm from '../data/elise-osm.json' with { type: 'json' };
 import { hash2D } from './noise.js';
 import { BLOCK, withState } from './blocks.js';
 import { CHUNK_SIZE as S, MIN_Y, blockIndex } from './constants.js';
+import { CELL, ROAD, WALK, districtOf, DISTRICT_BIOME, streetColumn, sidewalkColumn, blockColumn } from './EliseCity.js';
 
 export const GROUND = 64;            // dessus du sol de la ville
-const CELL = 64;                     // pas de la grille des rues
-const ROAD = 10;                     // largeur des rues (asphalte + marquage)
-const WALK = 3;                      // trottoir
 const PARK = 120;                    // demi-côté du grand parc central
 export const ARCHIVE_FLOOR = GROUND - 12; // sol des archives souterraines des palais
 const ORE_CELL = 6;                  // grille des filons d'équitine
@@ -72,6 +70,10 @@ export const ELISE_BIOME_NAMES_FR = {
   elise_ville: 'Ville d’Élise',
   elise_parc: 'Parc d’Élise',
   elise_justice: 'Quartier de la Justice',
+  elise_affaires: 'Quartier des Affaires',
+  elise_residences: 'Quartier des Résidences',
+  elise_ateliers: 'Quartier des Ateliers',
+  elise_jardins: 'Square d’Élise',
 };
 
 // --- La parcelle OpenStreetMap ---------------------------------------------------------------
@@ -248,7 +250,8 @@ export class EliseGenerator {
   getBiome(x, z) {
     if (Math.abs(x) < PARK && Math.abs(z) < PARK) return 'elise_parc';
     const plot = this.plotOf(x, z);
-    return plot && plot.landmark ? 'elise_justice' : 'elise_ville';
+    if (!plot) return 'elise_ville';
+    return plot.landmark ? 'elise_justice' : DISTRICT_BIOME[plot.district] ?? 'elise_ville';
   }
 
   getBiome3D(x, y, z) {
@@ -265,7 +268,8 @@ export class EliseGenerator {
     const ring = Math.max(Math.abs(gx * CELL + CELL / 2), Math.abs(gz * CELL + CELL / 2)) < PARK + CELL * 1.2;
     const landmark = ring || h < 0.12 ? LANDMARKS[Math.floor(hash2D(gx, gz, this.seed + 405) * LANDMARKS.length)] : null;
     const x0 = gx * CELL + ROAD, z0 = gz * CELL + ROAD, size = CELL - ROAD;
-    return { gx, gz, lx: lx - ROAD, lz: lz - ROAD, x0, z0, size, h, landmark };
+    const district = landmark ? 'justice' : districtOf(gx, gz, this.seed);
+    return { gx, gz, lx: lx - ROAD, lz: lz - ROAD, x0, z0, size, h, landmark, district };
   }
 
   fillChunk(cx, cz, data) {
@@ -459,60 +463,18 @@ export class EliseGenerator {
   cityColumn(x, z, col) {
     const plot = this.plotOf(x, z);
     if (!plot) {
-      // Rue : asphalte, ligne médiane pointillée, trottoirs le long des parcelles.
       const lx = ((x % CELL) + CELL) % CELL, lz = ((z % CELL) + CELL) % CELL;
-      const ix = lx < ROAD, iz = lz < ROAD;
-      const cross = ix && iz;
-      const mid = (ix && !iz && lx === ROAD >> 1 && lz % 6 < 3) || (iz && !ix && lz === ROAD >> 1 && lx % 6 < 3);
-      col(GROUND, cross || !mid ? BLOCK.ASPHALTE : BLOCK.MARQUAGE_ROUTE);
+      streetColumn(x, z, lx, lz, col, GROUND);
       return;
     }
     const { lx, lz, size } = plot;
-    // Trottoir autour de chaque îlot, avec lampadaires.
     if (lx < WALK || lz < WALK || lx >= size - WALK || lz >= size - WALK) {
-      col(GROUND, BLOCK.TROTTOIR);
-      if ((lx === 1 || lx === size - 2) && lz % 16 === 8 || (lz === 1 || lz === size - 2) && lx % 16 === 8) {
-        for (let y = GROUND + 1; y <= GROUND + 4; y++) col(y, BLOCK.BARREAUX_FER);
-        col(GROUND + 5, BLOCK.LAMPADAIRE);
-      }
+      sidewalkColumn(this, plot, x, z, col, GROUND);
       return;
     }
     col(GROUND, BLOCK.TROTTOIR);
     if (plot.landmark) this.landmarkColumn(plot, x, z, col);
-    else this.towerColumn(plot, x, z, col);
-  }
-
-  /** Tour de bureaux : façade de verre vert clair, poteaux et dalles en béton, toit technique. */
-  towerColumn(plot, x, z, col) {
-    const { lx, lz, size, h, gx, gz } = plot;
-    const inset = 6 + Math.floor(hash2D(gx, gz, this.seed + 406) * 6);
-    const a = inset, bnd = size - 1 - inset;
-    if (lx < a || lz < a || lx > bnd || lz > bnd) {
-      // Esplanade : pelouse et bancs d'arbustes.
-      col(GROUND, BLOCK.BLOC_HERBE);
-      if ((lx + lz) % 7 === 0 && hash2D(x, z, this.seed + 30) < 0.25) col(GROUND + 1, BLOCK.FEUILLES_BOULEAU);
-      return;
-    }
-    const height = 24 + Math.floor(h * h * 120);
-    const top = GROUND + height;
-    const edge = lx === a || lz === a || lx === bnd || lz === bnd;
-    const corner = (lx === a || lx === bnd) && (lz === a || lz === bnd);
-    const white = hash2D(gx, gz, this.seed + 407) < 0.35;
-    const frame = white ? BLOCK.BETON_BLANC : BLOCK.BETON_VERT_CLAIR;
-    for (let y = GROUND + 1; y <= top; y++) {
-      const floorLine = (y - GROUND) % 4 === 0;
-      if (edge) {
-        const pillar = corner || (lx - a) % 5 === 0 && (lz === a || lz === bnd) || (lz - a) % 5 === 0 && (lx === a || lx === bnd);
-        col(y, pillar || floorLine ? frame : BLOCK.VERRE_VERT_CLAIR);
-      } else if (floorLine) {
-        col(y, frame);
-      }
-    }
-    // Toit : rebord et petit édicule.
-    col(top + 1, edge ? frame : 0);
-    if (!edge && Math.abs(lx - (a + bnd) / 2) < 3 && Math.abs(lz - (a + bnd) / 2) < 3) {
-      for (let y = top + 1; y <= top + 3; y++) col(y, frame);
-    }
+    else blockColumn(this, plot, x, z, col, GROUND);
   }
 
   /** Palais de justice (colonnade, fronton, marches) ou tour institutionnelle, avec inscription. */

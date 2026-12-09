@@ -288,6 +288,24 @@ l'inventaire pour tirer (sauf en Créatif). Les rails restent à plat (pas de pe
 
 Code : `src/entity/Vehicle.js`, `src/gameplay/vehicules.js`, `src/gameplay/tir.js` ; tests : `tests/transport.test.js`.
 
+## Élise : la ville
+
+Autour du grand parc (gardé tel quel) et du quartier de la Justice, Élise est une métropole vert clair en quatre
+quartiers, qui s'annoncent à l'écran quand on y entre :
+
+| Quartier | Ce qu'on y voit |
+| --- | --- |
+| **Affaires** | Gratte-ciel de 48 à 158 blocs sur parvis dallé : tour de verre à ailettes, tour en gradins à terrasses plantées, tour ronde à flèche, tours jumelles reliées par une passerelle ; socles vitrés, héliports, couronnes lumineuses |
+| **Résidences** | Îlots haussmanniens fermés autour d'une cour plantée (érables, cerisiers, massifs) : façades de pierre claire, balcons filants, boutiques à auvents rayés, toits mansardés en cuivre patiné, lucarnes, cheminées, porches vers la cour |
+| **Ateliers** | Rangées de maisons de ville colorées, toits de tuiles à deux pans, jardinets clos à l'arrière |
+| **Squares** | Jardins publics : haie, allées en croix et en diagonale, fontaine, bancs, cerisiers et érables, kiosque à musique |
+
+Les rues gardent la grille de 64 blocs : passages piétons à chaque carrefour, et un **boulevard** planté (terre-plein
+d'arbres, de massifs et de lampadaires) une rue sur trois. Le maillage est aussi léger qu'avant (≈ 22 000 triangles
+par chunk en moyenne, contre 23 000), donc rien ne change pour les petits PC.
+
+Code : `src/world/EliseCity.js` ; tests : `tests/elise-ville.test.js`.
+
 ## Élise : des raisons d'y aller
 
 La dimension du droit (portail de bibliothèques ouvert au marteau de juge) a maintenant ses ressources, ses lieux
