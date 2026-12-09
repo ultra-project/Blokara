@@ -545,7 +545,7 @@
    "id": "blokara:etabli",
    "key": "etabli",
    "pattern": "table",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -553,9 +553,18 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#a87a45",
-    "side": "#9c6f3e",
-    "bottom": "#b8945f"
+    "top": "#9c6a3a",
+    "side": "#8e5f33",
+    "bottom": "#7a512b"
+   },
+   "model": "workbench",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {

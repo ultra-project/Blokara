@@ -411,7 +411,7 @@ export class FollowOwnerGoal extends Goal {
 }
 
 /** Base des buts d'attaque : poursuite de la cible par A*, recalculé toutes les 10 à 40 ticks. */
-class ChaseGoal extends Goal {
+export class ChaseGoal extends Goal {
   constructor(mob, priority) { super(mob, priority, MOVE | LOOK); this.repathAt = 0; }
   canStart() { return this.mob.target !== null; }
   start() { this.repathAt = 0; }

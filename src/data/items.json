@@ -4459,6 +4459,46 @@
     "shape": "arrow_tipped",
     "color": "#4a4e4a"
    }
+  },
+  {
+   "key": "coquille_nautile",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "coquille_nautile",
+    "color": "#eadcbc",
+    "spots": "#a4502c"
+   }
+  },
+  {
+   "key": "tige_bourrasque",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "tige_bourrasque",
+    "color": "#c8d4f0",
+    "spots": "#8496c8"
+   }
+  },
+  {
+   "key": "charge_vent",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "charge_vent",
+    "color": "#d8e6f6",
+    "spots": "#9ab0d4"
+   }
+  },
+  {
+   "key": "coquille_clapet",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "coquille_clapet",
+    "color": "#8a8ea8",
+    "spots": "#9aa86a"
+   }
   }
  ]
 }

@@ -362,6 +362,14 @@ export const MASKS_OBJETS = {
     '....oDDhhDDoo...', '.....ooDDoooDo..', '.......oo..oDo..', '............o...',
   ],
   // Poche d'encre luisante : la même poche, constellée de points lumineux (p) et d'un halo (P) autour.
+  // Tige de bourrasque : bâton pâle en diagonale, nœuds plus sombres (p), deux volutes de vent (w) autour.
+  tige_bourrasque: ['................','............oo..','...ww......oHho.','..w..w....oHhDo.','..w......oHhDo..','...w....oPhDo...','.......oHhDo....','......oHhPo..ww.','.....oHhDo..w..w','....oPhDo.....w.','...oHhDo...w..w.','..oHhDo.....ww..','.oHPDo..........','.oDDo...........','..oo............','................'],
+  // Charge de vent : boule de tourbillons pâles (h, H) aux bandes plus sombres (p), cœur clair (w).
+  charge_vent: ['................','.....oooooo.....','...ooHHhhhhoo...','..oHHpphhhhhDo..','..oHppHHHhhpDo..','.oHhpHwwwHhppDo.','.oHhpHwwwwHhpDo.','.ohhpHwwwwhhpDo.','.ohhppHwwhhppDo.','.oDhhppphhppDDo.','..oDhhhppppDDo..','..oDDhhhhhDDDo..','...ooDDDDDDoo...','.....oooooo.....','................','................'],
+  // Coquille de clapet : valve en éventail d'ardoise (h), côtes sombres (D), lichen (p), charnière (k).
+  coquille_clapet: ['................','................','....oooooooo....','..ooHhDhhDhHoo..','.oHhhDhhDhhDhho.','.oHhpDhhDhphDho.','oHhhhDhhDhhhDhho','oHhhhDhpDhhhDhho','ohhDhhDhhDhDhhDo','ohhhDhDhhDhDhhDo','.ohhhDhDDhDhhDo.','..ohhhDhhDhhho..','...oohhDDhhoo...','.....ookkoo.....','.......oo.......','................'],
+  // Coquille de nautile : spirale crème (h), flammes brun-roux (P) sur le dos, ouverture sombre (k) à droite.
+  coquille_nautile: ['................','....oooooo......','..ooPHHPHhoo....','.oPHhPHhPhhhoo..','.oHPhhPhhPhhhoo.','oHhPhooooohhhDko','oHPhoDhhhDohhDko','ohPhoDhkhDohhDko','oPhhoDkkkDohhDko','ohPhooDhDoohhDko','oPhhhooooohhhDko','.oPhhhhhhhhhDDo.','.oDPhhhhhhhDDoo.','..ooDDhhhDDDoo..','....oooooooo....','................'],
   // Œil d'araignée fermenté : l'œil (h) tourné, pupille sombre (k), coiffé d'un champignon brun (p/P), grains de sucre (w).
   fermented_eye: [
     '................', '.........oooo...', '........oPppPo..', '.......oPpwpppo.',

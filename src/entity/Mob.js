@@ -14,6 +14,8 @@ import {
   CounselGoal, FollowPartnerGoal, PaperGoal, FugitiveGoal, BossGoal,
 } from './ai.js';
 import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
+import { ConjureGoal, VexGoal, LaserGoal } from './ai-illageois.js';
+import { GuetteurGoal, SniffGoal, GustGoal, StumpGoal, ShellGoal, SONIC_CHARGE } from './ai-profondeurs.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
@@ -51,6 +53,15 @@ function buildGoals(m) {
   if (s.boss) return [new BossGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   if (s.fugitive) return [new FugitiveGoal(m), new WanderGoal(m), ...look()];
   if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
+  // Lot 6c : conjureur, tourmentin, veilleurs des abysses.
+  if (s.conjures) return [new ConjureGoal(m), new WanderGoal(m), ...look()];
+  if (s.vex) return [new VexGoal(m)];
+  if (s.laser) return [new LaserGoal(m)];
+  // Lot 6d : guetteur des abîmes, bourrasque, souche errante, clapet.
+  if (s.blind) return [new GuetteurGoal(m), new SniffGoal(m)];
+  if (s.gusts) return [new GustGoal(m), new WanderGoal(m), ...look()];
+  if (s.stump) return [new StumpGoal(m)];
+  if (s.shellMob) return [new ShellGoal(m)];
   // Créatures inventées.
   if (s.swoops) return [new SwoopGoal(m)];
   if (s.collects) return [new LucineGoal(m)];
@@ -146,6 +157,20 @@ export class Mob {
     this.shudder = 0;             // tremblement (guérison, zombification) : 0 à 1
     this.cureTicks = 0;           // villageois zombie : temps restant avant la guérison
     this.zombTicks = 0;           // groinard, sanglier ardent hors de la Fournaise : temps avant la zombification
+    this.castTicks = 0;           // conjureur : incantation en cours ; saccageur : rugissement
+    this.castSpell = null;        // sort en préparation ('line', 'circle', 'summon')
+    this.owner = null;            // tourmentin : son invocateur
+    this.laserTarget = null;      // veilleur : cible du rayon
+    this.roarTicks = 0;           // saccageur : rugissement en cours
+    this.roarCooldown = 0;        // saccageur : attente avant le prochain rugissement
+    this.dashTicks = 0;           // nautile monté : ruée en cours
+    this.dashCooldown = 0;        // nautile monté : attente avant la prochaine ruée
+    this.sniffTicks = 0;          // guetteur : il renifle l'air
+    this.anger = 0;               // guetteur : colère accumulée par les vibrations (0 à 100)
+    this.frozen = false;          // souche errante : figée sous le regard du joueur
+    this.heart = null;            // souche errante : position de son cœur sylvestre
+    this.open = 0;                // clapet : ouverture du couvercle (0 à 1)
+    this.closedTicks = 0;         // clapet : reste fermé après un coup
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -274,6 +299,24 @@ export class Mob {
     }
     this.faceYaw = Math.atan2(fx, fz); // la monture se tourne avec le regard du cavalier
     this.lookAt = null;
+    if (s.swims) {
+      // Monture nageuse (nautile) : elle file où regarde le cavalier, en montant ou en plongeant ; course : ruée.
+      const pitch = r.pitch ?? 0, k = Math.cos(pitch);
+      const sp = (RIDEABLE[this.type]?.speed ?? s.runSpeed) * (this.dashTicks > 0 ? 2.4 : 1);
+      if (fwd > 0 || this.dashTicks > 0) {
+        const p = this.position;
+        this.swimTarget = { x: p.x + fx * k * 3, y: p.y + Math.sin(pitch) * 3 + (r.isAction('jump') ? 1.5 : 0), z: p.z + fz * k * 3 };
+      } else this.swimTarget = r.isAction('jump') ? { x: this.position.x, y: this.position.y + 2, z: this.position.z } : null;
+      this.swimSpeed = sp;
+      if (this.dashTicks > 0) this.dashTicks--;
+      if (this.dashCooldown > 0) this.dashCooldown--;
+      if (r.isAction('sprint') && this.dashCooldown <= 0 && this.body.inWater) {
+        this.dashTicks = 14; this.dashCooldown = 60;
+        const p = this.position;
+        events.emit('mount:dash', { mob: this, x: p.x, y: p.y + this.spec.height / 2, z: p.z, yaw: Math.atan2(fx, fz), pitch });
+      }
+      return;
+    }
     if (r.isAction('jump') && this.body.onGround) {
       this.body.velocity.y = RIDEABLE[this.type]?.jump ?? JUMP_SPEED;
       this.body.onGround = false;
@@ -734,7 +777,7 @@ export class Mob {
 
   /** Dégâts d'environnement (chute, feu, lave, asphyxie) : pas d'invulnérabilité ni de recul. */
   damage(amount) {
-    if (this.dead || amount <= 0) return;
+    if (this.dead || amount <= 0 || this.base.invulnerable) return;
     this.hp -= amount;
     this.flash = 0.25;
     const p = this.position;
@@ -748,6 +791,20 @@ export class Mob {
    */
   hurt(amount, dir, { critical = false, attacker = null, knockback = 1 } = {}) {
     if (this.dead || this.removed || this.hurtTime > 0) return false;
+    if (this.base.invulnerable) {
+      // Souche errante : les coups ne lui font rien (seul son cœur peut l'abattre).
+      this.hurtTime = INVULNERABLE;
+      const p = this.position;
+      events.emit('souche:shrug', { mob: this, x: p.x, y: p.y + this.spec.height * 0.6, z: p.z });
+      if (attacker === this.ctx?.player) this.provoke?.(attacker);
+      return false;
+    }
+    if (this.base.shellMob) {
+      // Clapet : fermé, sa coquille encaisse presque tout ; touché, il se referme un instant.
+      if (this.open < 0.3) amount *= 0.2;
+      this.closedTicks = 30;
+      if (this.hp - amount < this.maxHp / 2 && this.hp - amount > 0) events.emit('clapet:hurt', { mob: this });
+    }
     this.hp -= amount;
     this.hurtTime = INVULNERABLE;
     this.flash = critical ? 0.45 : 0.3;
@@ -869,8 +926,10 @@ export class Mob {
       aiming: this.aim, graze: this.graze, sit: this.shownSit, flying: this.flying && !this.hanging,
       hanging: this.hanging, inWater: b.inWater, vy: b.velocity.y, speed,
       fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
-      charge: this.chargeTicks / 20, barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
+      cast: this.castTicks > 0 ? 1 : 0, roar: this.roarTicks > 0 ? Math.min(1, this.roarTicks / 6) : 0,
+      charge: this.chargeTicks / (s.laser ? 60 : s.sonic ? SONIC_CHARGE : 20), barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
       counsel: this.counselTicks > 0 ? 1 : 0,
+      open: this.open, sniff: this.sniffTicks > 0 ? 1 : 0, frozen: this.frozen ? 1 : 0, anger: this.anger / 100,
       holding: this.heldBlock != null ? 1 : 0,
     });
 
@@ -949,6 +1008,14 @@ export class Mob {
       const k = Math.min(1, this.chargeTicks / 20);
       glow *= 1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0);
     }
+    if (s.blind) {
+      // Guetteur : les âmes de sa poitrine battent comme un cœur, plus vite quand il est en colère.
+      const bpm = 0.9 + this.anger / 40 + (this.target ? 1.2 : 0), ph = (time * bpm) % 1;
+      glow *= 0.6 + (ph < 0.12 ? 1.6 : ph > 0.22 && ph < 0.32 ? 1.0 : 0) + Math.min(1, this.chargeTicks / SONIC_CHARGE) * 2;
+    }
+    if (s.stump) glow *= this.frozen ? 0.25 : 1.5; // les yeux de résine s'éteignent quand on la regarde
+    if (s.vex) glow *= 1 + Math.min(1, this.chargeTicks / 20) * 1.6; // le tourmentin rougeoie quand il fonce
+    if (s.laser && this.chargeTicks > 0) glow *= 1 + Math.min(1, this.chargeTicks / 60) * 1.2; // l'œil s'allume avant le rayon
     if (this.cureTicks > 0) glow *= 1.6 + Math.sin(time * (6 + this.shudder * 10)) * 0.6; // lueur dorée qui bat
     if (s.glows) {
       // Calmar luisant : lueur qui respire lentement ; touché, il s'éteint puis se rallume peu à peu.

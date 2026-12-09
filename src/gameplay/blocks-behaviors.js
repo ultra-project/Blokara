@@ -96,6 +96,8 @@ registerShape('bed', { collision: () => [B(0, 0, 0, 16, 9, 16)] });
 // Double coffre : la caisse va jusqu'à la jointure (mesher.js).
 const chestBox = (n) => { const b = modelBoxes(def(n))[0]; return [[b[0], 0, b[2], b[3], 14 / 16, b[5]]]; };
 registerShape('chest', { collision: chestBox, selection: chestBox });
+// Établi : on marche sur le plateau (15/16) ; le marteau posé dessus dépasse jusqu'en haut du bloc.
+registerShape('workbench', { collision: () => [B(0, 0, 0, 16, 15, 16)], selection: () => [B(0, 0, 0, 16, 16, 16)] });
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
 registerShape('bamboo', { collision: () => [B(5, 0, 5, 11, 16, 11)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
@@ -428,6 +430,12 @@ registerPlacement('slab', (ctx) => {
     return placeDirect(ctx, [{ x: ctx.x, y: ctx.y, z: ctx.z, num: withState(here, { type: 'double' }) }]);
   }
   return one(ctx, withState(ctx.num, { type: upperHalf(ctx) ? 'top' : 'bottom' }));
+});
+
+// Établi : tiroir et presse du côté du joueur.
+registerPlacement('workbench', (ctx) => {
+  remember(ctx);
+  return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));
 });
 
 // Pose : façade vers le joueur. À côté d'un coffre seul de la même sorte, tourné pareil, les deux

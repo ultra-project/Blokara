@@ -1709,5 +1709,22 @@
  "mob.squelette_sables": "Sand skeleton",
  "mob.dromadaire_momie": "Mummy camel",
  "mob.sanglier_zombifie": "Zombified boar",
- "mob.groinard_barbare": "Groinard brute"
+ "mob.groinard_barbare": "Groinard brute",
+ "item.coquille_nautile": "Nautilus shell",
+ "mob.pourfendeur": "Cleaver",
+ "mob.conjureur": "Conjurer",
+ "mob.tourmentin": "Tormentling",
+ "mob.saccageur": "Wrecker",
+ "mob.veilleur": "Abyss watcher",
+ "mob.grand_veilleur": "Elder watcher",
+ "mob.nautile": "Nautilus",
+ "mob.nautile_zombie": "Zombie nautilus",
+ "item.tige_bourrasque": "Gust rod",
+ "item.charge_vent": "Wind charge",
+ "item.coquille_clapet": "Lidshell shell",
+ "mob.guetteur": "Deep lurker",
+ "mob.bourrasque": "Gust",
+ "mob.souche_errante": "Wandering stump",
+ "mob.mite_ombre": "Shadow mite",
+ "mob.clapet": "Lidshell"
 }

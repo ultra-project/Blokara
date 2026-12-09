@@ -15,11 +15,13 @@ export const RIDEABLE = {
   cheval_zombie: { speed: 7.5, jump: 12.5, part: 'body' },
   cheval_squelette: { speed: 9, jump: 13, part: 'body' },
   dromadaire_momie: { speed: 5.2, jump: 10.5, part: 'hump' },
+  nautile: { speed: 6.5, jump: 0, part: 'shell', swims: true },
+  nautile_zombie: { speed: 6, jump: 0, part: 'shell', swims: true },
   cochon: { speed: 3.6, jump: 9.6 },
   arpenteur: { speed: 3.8, jump: 9.6 },
 };
 
-export const canSaddle = (mob) => !!RIDEABLE[mob.type] && !mob.baby && !mob.dead;
+export const canSaddle = (mob) => !!RIDEABLE[mob.type] && !mob.baby && !mob.dead && (!mob.base?.tameFirst || !!mob.trusting);
 
 /** Hauteur (repère du modèle, échelle 1) du dessus de la partie qui porte la selle. */
 export function saddleTop(mob) {

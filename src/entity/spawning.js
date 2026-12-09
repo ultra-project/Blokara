@@ -111,7 +111,7 @@ const FARM = [['vache', 3], ['mouton', 3], ['cochon', 2], ['poulet', 2]];
 const FISH = [['poisson', 4], ['calmar', 1]];
 const HOSTILES_DEFAULT = [['zombie', 35], ['squelette', 25], ['araignee', 22], ['rampeur', 18], ['villageois_zombie', 3]];
 // Sous terre s'y ajoutent l'araignée venimeuse et le lépisme.
-const HOSTILES_UNDERGROUND = [...HOSTILES_DEFAULT, ['araignee_venimeuse', 7], ['lepisme', 3]];
+const HOSTILES_UNDERGROUND = [...HOSTILES_DEFAULT, ['araignee_venimeuse', 7], ['lepisme', 3], ['bourrasque', 1.2]];
 // Chevaux morts-vivants : ils sortent de terre la nuit dans les grandes étendues.
 const UNDEAD_HORSES = [['cheval_squelette', 1.5], ['cheval_zombie', 1]];
 // En surface s'y ajoutent le rôdeur d'ombre et l'engoulevent de nuit (jamais sous terre).
@@ -122,14 +122,16 @@ const HOSTILES_SURFACE = [...HOSTILES_DEFAULT, ...NIGHT];
 const DESERT_HOSTILES = [['momie', 32], ['zombie', 5], ['squelette', 10], ['squelette_sables', 16], ['araignee', 22], ['rampeur', 18], ['dromadaire_momie', 2], ...NIGHT];
 const SHORE_HOSTILES = [['noye', 25], ['zombie', 12], ['squelette', 25], ['araignee', 20], ['rampeur', 18], ...NIGHT];
 const COLD_HOSTILES = [['zombie', 30], ['squelette_givre', 22], ['squelette', 5], ['araignee', 20], ['rampeur', 18], ...NIGHT];
-const OPEN_HOSTILES = [...HOSTILES_SURFACE, ['brigand', 7], ...UNDEAD_HORSES];
+// Pillards : le pourfendeur en petites bandes, le saccageur plus rarement.
+const RAIDERS = [['pourfendeur', 3], ['saccageur', 0.6]];
+const OPEN_HOSTILES = [...HOSTILES_SURFACE, ['brigand', 7], ...RAIDERS, ...UNDEAD_HORSES];
 const SWAMP_HOSTILES = [['zombie', 30], ['noye', 8], ['squelette', 8], ['squelette_marais', 16], ['araignee', 20], ['rampeur', 15], ['herboriste', 9], ...NIGHT];
 
 export const BIOME_SPAWNS = {
-  ocean: { passive: [], water: [['poisson', 4], ['calmar', 2], ['poisson_tropical', 2], ['poisson_globe', 0.6], ['saumon', 0.6], ['dauphin', 1], ['raie', 0.6], ['meduse', 0.8], ['pieuvre', 0.6], ['hippocampe', 0.5], ['requin', 0.3], ['orque', 0.2]], hostile: SHORE_HOSTILES },
-  ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3], ['calmar_luisant', 1.2], ['dauphin', 2], ['baudroie', 1], ['baleine', 0.6], ['requin', 0.6], ['orque', 0.4], ['raie', 0.5], ['meduse', 0.8], ['beluga', 0.3]], hostile: SHORE_HOSTILES },
+  ocean: { passive: [], water: [['poisson', 4], ['calmar', 2], ['poisson_tropical', 2], ['poisson_globe', 0.6], ['saumon', 0.6], ['dauphin', 1], ['raie', 0.6], ['meduse', 0.8], ['pieuvre', 0.6], ['hippocampe', 0.5], ['requin', 0.3], ['orque', 0.2], ['nautile', 0.5]], hostile: SHORE_HOSTILES },
+  ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3], ['calmar_luisant', 1.2], ['dauphin', 2], ['baudroie', 1], ['baleine', 0.6], ['requin', 0.6], ['orque', 0.4], ['raie', 0.5], ['meduse', 0.8], ['beluga', 0.3], ['veilleur', 0.4], ['grand_veilleur', 0.05], ['nautile_zombie', 0.3]], hostile: SHORE_HOSTILES },
   ocean_gele: { passive: [['ours_polaire', 3], ['phoque', 3], ['lapin', 1]], water: [['poisson', 3], ['saumon', 3], ['calmar', 1], ['beluga', 2], ['orque', 0.4]], hostile: COLD_HOSTILES },
-  plage: { passive: [['tortue', 1], ['crabe', 2]], water: [...FISH, ['poisson_tropical', 2], ['poisson_globe', 0.5], ['hippocampe', 0.6], ['pieuvre', 0.3]], hostile: SHORE_HOSTILES },
+  plage: { passive: [['tortue', 1], ['crabe', 2]], water: [...FISH, ['poisson_tropical', 2], ['poisson_globe', 0.5], ['hippocampe', 0.6], ['pieuvre', 0.3], ['nautile', 0.5]], hostile: SHORE_HOSTILES },
   riviere: { passive: [['grenouille', 1], ['canard', 1]], water: [['poisson', 1], ['saumon', 2]], hostile: SHORE_HOSTILES },
   plaines: { passive: [...FARM, ['cheval', 1], ['ane', 0.5], ['abeille', 0.5], ['lapin', 1], ['papillon', 1], ['canard', 0.5], ['herisson', 0.5], ['fouisseur', 0.3]], hostile: OPEN_HOSTILES },
   plaines_fleuries: { passive: [...FARM, ['abeille', 3], ['cheval', 1], ['lapin', 3], ['papillon', 4]] },
@@ -138,7 +140,7 @@ export const BIOME_SPAWNS = {
   foret_bouleaux: { passive: [['cochon', 2], ['poulet', 2], ['vache', 2], ['mouton', 2], ['lapin', 1], ['cerf', 2], ['herisson', 1]] },
   foret_sombre: {
     passive: [['cochon', 2], ['vache', 1], ['loup', 1], ['moussard', 2]],
-    hostile: [['zombie', 30], ['squelette', 25], ['araignee', 30], ['rampeur', 15], ['rodeur', 8], ['engoulevent', 3]],
+    hostile: [['zombie', 30], ['squelette', 25], ['araignee', 30], ['rampeur', 15], ['rodeur', 8], ['engoulevent', 3], ['conjureur', 1.2], ['pourfendeur', 4]],
   },
   bosquet_cerisiers: { passive: [['abeille', 2], ['mouton', 3], ['lapin', 3], ['cochon', 2], ['poulet', 1], ['papillon', 3], ['cerf', 1], ['lucine', 1]] },
   taiga: { passive: [['renard', 3], ['loup', 3], ['lapin', 2], ['mouton', 1], ['cerf', 2], ['moussard', 0.5]], hostile: OPEN_HOSTILES },
@@ -151,7 +153,7 @@ export const BIOME_SPAWNS = {
   champs_champignons: { passive: [['vache_champignon', 1]], hostile: [] },
   prairie_alpine: { passive: [['lama', 1], ['cheval', 1], ['lapin', 3], ['mouton', 3], ['chevre', 2], ['vache', 1], ['papillon', 2], ['cerf', 1], ['fouisseur', 0.5]], hostile: OPEN_HOSTILES },
   montagnes: { passive: [['lama', 2], ['chevre', 4], ['mouton', 2], ['vache', 1]] },
-  pics_enneiges: { passive: [['chevre', 4], ['lapin', 1], ['ours_polaire', 1], ['bonhomme_givre', 0.4]], hostile: COLD_HOSTILES },
+  pics_enneiges: { passive: [['chevre', 4], ['lapin', 1], ['ours_polaire', 1], ['bonhomme_givre', 0.4]], hostile: [...COLD_HOSTILES, ['clapet', 2]] },
   grottes_luxuriantes: { passive: [], water: [['poisson', 1], ['axolotl', 3], ['calmar_luisant', 1.5], ['tetard', 0.4]] },
   grottes_concretions: { passive: [] },
 };
@@ -189,6 +191,8 @@ export function pickWaterType(biome, rng = Math.random) {
  */
 export function pickHostileType(biome, y, rng = Math.random, underground = y < SLIME_MAX_Y) {
   const spawns = biomeSpawns(biome);
+  // Guetteur des abîmes : très rare, seulement dans les grandes profondeurs.
+  if (underground && y < -24 && rng() < 0.012) return 'guetteur';
   if (y < SLIME_MAX_Y) { if (rng() < 0.22) return 'slime'; }
   else if (!underground && spawns.slimes && rng() < 0.4) return 'slime';
   return weighted(underground ? HOSTILES_UNDERGROUND : spawns.hostile ?? HOSTILES_SURFACE, rng);
@@ -215,6 +219,10 @@ export function herdSize(type) {
     case 'cheval_zombie': case 'cheval_squelette': case 'dromadaire_momie': case 'villageois_zombie': return [1, 1];
     case 'araignee_venimeuse': case 'squelette_marais': case 'squelette_sables': return [1, 2];
     case 'lepisme': return [2, 4];
+    case 'pourfendeur': return [1, 3];
+    case 'conjureur': case 'saccageur': case 'veilleur': case 'grand_veilleur': case 'nautile_zombie': return [1, 1];
+    case 'nautile': return [1, 2];
+    case 'guetteur': case 'bourrasque': case 'clapet': return [1, 1];
     default: return [2, 4];
   }
 }
