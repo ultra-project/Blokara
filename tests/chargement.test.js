@@ -9,8 +9,8 @@ test('le nombre de workers suit les cœurs et la mémoire de la machine', () => 
   assert.equal(workerCount({ cores: 1 }), 1);
   assert.equal(workerCount({ cores: 2 }), 1);
   assert.equal(workerCount({ cores: 4 }), 3);
-  assert.equal(workerCount({ cores: 8 }), 6);
-  assert.equal(workerCount({ cores: 32 }), 8);
+  assert.equal(workerCount({ cores: 8 }), 4);
+  assert.equal(workerCount({ cores: 32 }), 4, 'pas plus de 4 : la génération est rapide');
   assert.equal(workerCount({ cores: 8, memory: 4 }), 2, 'peu de mémoire : moins de workers');
   assert.equal(workerCount({ cores: 8, memory: 2 }), 1);
 });
@@ -58,4 +58,35 @@ test('la clé du cache d\'icônes suit la version publiée du jeu', () => {
   globalThis.caches ??= {};
   assert.equal(iconCacheKey('https://x.github.io/Blokara/assets/index-BRGJqAF5.js'), 'https://x.github.io/Blokara/assets/icones-BRGJqAF5.bin');
   assert.equal(iconCacheKey('http://localhost:5173/src/items/icons.js'), null, 'pas de cache en développement');
+});
+
+test('l\'île de l\'écran de chargement se construit de bas en haut, sans cube en double', async () => {
+  const { buildIsland, facePixel, dropOffset, rng } = await import('../src/ui/loadingIsland.js');
+  const cubes = buildIsland(7);
+  assert.ok(cubes.length > 150 && cubes.length < 500, `${cubes.length} cubes`);
+  const keys = new Set(cubes.map((c) => `${c.x},${c.y},${c.z}`));
+  assert.equal(keys.size, cubes.length);
+  // Le tronc est posé avant les feuilles, la roche du dessous avant l'herbe.
+  const first = (t) => cubes.findIndex((c) => c.type === t);
+  assert.ok(first('stone') < first('grass'));
+  assert.ok(first('log') < first('leaves'));
+  assert.ok(cubes.some((c) => c.type === 'water') && cubes.some((c) => c.type === 'sand'));
+  // Chaque pixel de face a une couleur valide.
+  const r = rng(3);
+  for (const t of new Set(cubes.map((c) => c.type))) {
+    for (const f of ['top', 'left', 'right']) {
+      const [cr, cg, cb, ca] = facePixel(t, f, 3, 5, r);
+      for (const v of [cr, cg, cb, ca]) assert.ok(v >= 0 && v <= 255, `${t} ${f}`);
+    }
+  }
+  assert.equal(dropOffset(0), 1);
+  assert.equal(dropOffset(1), 0);
+});
+
+test('les deux temps du chargement : 30 % avant l\'écran titre, 70 % après « Jouer »', async () => {
+  const fs = await import('node:fs');
+  const main = fs.readFileSync(new URL('../src/main.js', import.meta.url), 'utf8');
+  assert.match(main, /const BOOT_SHARE = 0\.3;/);
+  assert.match(main, /onPlay: \(\) => \(started \? player\.lock\(\) : startWorld\(\)\)/);
+  assert.doesNotMatch(main, /^world\.prefetch\(/m, 'aucune génération avant « Jouer »');
 });

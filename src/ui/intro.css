@@ -31,6 +31,7 @@
 
 /* Pendant l'ouverture, le logo de l'écran titre attend que le logo en cases vienne se poser dessus. */
 body.intro-on .title-screen .logo-img,
-body.intro-on .title-screen .splash { visibility: hidden; }
+body.intro-on .title-screen .splash,
+body.intro-on #loading .loading-logo { visibility: hidden; }
 
 @keyframes intro-failsafe { to { opacity: 0; visibility: hidden; pointer-events: none; } }
