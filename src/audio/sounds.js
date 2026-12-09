@@ -2,8 +2,8 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
-  shellOpenSound, shellCloseSound, mannequinSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, anvilClangSound, anvilShatterSound, grindSound, disenchantSound, sawSpinSound, sawCutSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
+  shellOpenSound, shellCloseSound, mannequinSound, elytraSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -142,6 +142,11 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('fletri:birth', (e) => engine.play('fletri:birth', witherSound, { kind: 'birth' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
     events.on('fletri:shoot', (e) => engine.play('fletri:shoot', witherSound, { blue: e.blue }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('fletri:armor', (e) => engine.play('fletri:armor', witherSound, { kind: 'armor' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('elytres:open', (e) => engine.play('elytres:open', elytraSound, { kind: 'open' }, { category: 'joueur', priority: P.high })),
+    events.on('elytres:wind', (e) => engine.play('elytres:wind', elytraSound, { kind: 'wind', speed: e.speed }, { category: 'joueur', priority: P.low })),
+    events.on('elytres:boost', (e) => engine.play('elytres:boost', elytraSound, { kind: 'boost' }, { category: 'joueur', priority: P.high })),
+    events.on('elytres:crash', (e) => engine.play('elytres:crash', elytraSound, { kind: 'crash' }, { category: 'joueur', priority: P.high })),
+    events.on('elytres:close', (e) => { if (e.reason === 'ground') engine.play('elytres:close', elytraSound, { kind: 'land' }, { category: 'joueur', priority: P.normal }); }),
     ...['place', 'hit', 'dress', 'undress', 'pose', 'break'].map((kind) => events.on(`mannequin:${kind}`, (e) => engine.play(`mannequin:${kind}`, mannequinSound, { kind, metal: e.metal },
       { category: 'blocs', x: e.x + 0.5, y: e.y + 1, z: e.z + 0.5, priority: kind === 'break' ? P.high : P.normal }))),
     events.on('clapet:open', (e) => engine.play('clapet:open', shellOpenSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
@@ -197,6 +202,12 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('fletch:shoot', (e) => engine.play('fletch:shoot', arrowWhooshSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('loom:shuttle', (e) => engine.play('loom:shuttle', shuttleSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('loom:beat', (e) => engine.play('loom:beat', loomBeatSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('anvil:clang', (e) => engine.play('anvil:clang', anvilClangSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('anvil:shatter', (e) => engine.play('anvil:shatter', anvilShatterSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('grind:spin', (e) => engine.play('grind:spin', grindSound, { dur: e.dur }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('grind:runes', (e) => engine.play('grind:runes', disenchantSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('saw:spin', (e) => engine.play('saw:spin', sawSpinSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('saw:cut', (e) => engine.play('saw:cut', sawCutSound, { dur: e.dur }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('workbench:hit', (e) => engine.play('workbench:hit', workbenchHitSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('workbench:craft', (e) => engine.play('workbench:craft', workbenchCraftSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('craft:make', () => engine.play('craft:make', craftTakeSound, null, { category: 'joueur', priority: P.normal })),

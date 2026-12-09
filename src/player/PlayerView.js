@@ -7,7 +7,7 @@ import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from './heldItem.js';
 import { addGlint, isEnchanted } from '../render/enchantGlint.js';
-import { applyArmor, tintArmor } from './armorModel.js';
+import { applyArmor, tintArmor, setWings } from './armorModel.js';
 import { events } from '../events.js';
 import { BOW_FULL, CROSSBOW_LOAD } from '../gameplay/tir.js';
 import {
@@ -374,13 +374,17 @@ export class PlayerView {
     this.poleAmt = ease(this.poleAmt, p.pole ? 1 : 0, Math.min(1, dt * (p.pole ? 12 : 6)));
     this.poleSpeed = ease(this.poleSpeed, p.pole?.speed ?? 0, Math.min(1, dt * 6));
     this.landDip = Math.max(0, (this.landDip ?? 0) - dt * 1.4);
+    // Élytres : ouverture des ailes et vitesse du vol plané (champ de vision, pose du corps).
+    this.glideAmt = ease(this.glideAmt ?? 0, p.gliding ? 1 : 0, Math.min(1, dt * (p.gliding ? 7 : 5)));
+    this.glideSpeed = Math.hypot(p.velocity.x, p.velocity.y, p.velocity.z);
     this.blastShake = Math.max(0, this.blastShake - dt * 1.4);
 
     // Champ de vision : plus large en sprint et en vol.
     const zoom = p.mouse?.right && p.heldItem?.zoom ? p.heldItem.zoom : 1; // longue-vue
     const bowZoom = 1 - (1 - BOW_ZOOM) * this.draw * this.draw;        // on vise en bandant l'arc
     const poleRush = 1 + 0.2 * Math.min(1, this.poleSpeed / 14) * this.poleAmt; // la vue s'élargit avec la vitesse
-    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom * bowZoom * poleRush;
+    const glideRush = 1 + 0.28 * Math.min(1, this.glideSpeed / 34) * this.glideAmt;  // plané : la vue s'ouvre avec la vitesse
+    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom * bowZoom * poleRush * glideRush;
     this.fovScale = ease(this.fovScale, fovTarget, Math.min(1, dt * 10));
     const fov = this.baseFov * this.fovScale;
     if (Math.abs(this.camera.fov - fov) > 0.01) {
@@ -546,6 +550,14 @@ export class PlayerView {
     return max;
   }
 
+  /** Élytres : inclinaison du corps couché dans le sens de la trajectoire (0 debout). */
+  glideTilt() {
+    const ga = smooth(this.glideAmt ?? 0);
+    if (ga <= 0.001) return 0;
+    const v = this.player.velocity, path = Math.atan2(v.y, Math.hypot(v.x, v.z));
+    return ga * (Math.PI / 2 - path * 0.85);
+  }
+
   /** Modèle du joueur, visible à la 3e personne. */
   updateModel(dt, time) {
     const p = this.player;
@@ -582,7 +594,7 @@ export class PlayerView {
     g.rotation.set(0, this.bodyYaw + Math.PI, 0);
     animateModel(this.model, {
       walk: this.walkDist * 2.4, amount: this.walkAmount * (p.sprinting ? 1.3 : 1),
-      headYaw: diff, headPitch: p.pitch, time,
+      headYaw: diff, headPitch: p.pitch + this.glideTilt() * 0.85, time,
       attack: this.swing, swingKind: this.swingKind === 'punch' ? 'default' : this.swingKind,
       swingBody: this.swing < 1 || this.blend > 0 ? this.bodyNow : null,
       airborne: !p.onGround, sneak: p.sneaking ? 1 : 0, holding: !!this.held3,
@@ -602,6 +614,19 @@ export class PlayerView {
     this.model.material.color.setScalar(k);
     if (p.armor) applyArmor(this.model, p.armor.slots);
     tintArmor(this.model, k);
+    // Élytres : les ailes s'écartent, le corps se couche dans le sens de la trajectoire.
+    const ga = smooth(this.glideAmt ?? 0);
+    setWings(this.model, ga, ga * Math.min(1, (this.glideSpeed ?? 0) / 20), time);
+    if (ga > 0.001) {
+      const tilt = this.glideTilt();
+      g.rotation.order = 'YXZ';
+      g.rotation.x = tilt;
+      // On pivote autour du milieu du corps, pas des pieds.
+      const c = 0.9;
+      g.position.y += c - c * Math.cos(tilt);
+      g.position.x -= Math.sin(g.rotation.y) * c * Math.sin(tilt);
+      g.position.z -= Math.cos(g.rotation.y) * c * Math.sin(tilt);
+    } else g.rotation.x = 0;
     if (this.held3?.bow) this.updateBow3(this.held3);
     if (this.held3?.setLight) this.held3.setLight(this.skyLevel, this.blockLevel);
     else if (this.held3) tintHeldItem(this.held3, 0.3 + 0.75 * this.light);

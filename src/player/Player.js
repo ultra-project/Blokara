@@ -5,6 +5,7 @@ import { Inventory } from '../items/Inventory.js';
 import { getItem, itemKeyForBlock, maxDurability } from '../items/items.js';
 import { Vitals } from './Vitals.js';
 import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
+import { canGlide, glideStep, fallFromSpeed, wallDamage, wearElytra } from '../gameplay/elytres.js';
 import { breakTime, harvestDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { stationOf } from '../gameplay/stations.js';
@@ -245,6 +246,8 @@ export class Player {
       if (now - this.lastTap.forward < DOUBLE_TAP && this.vitals.canSprint) this.sprinting = true;
       this.lastTap.forward = now;
     }
+    // Saut en l'air avec des élytres : elles se déploient (src/gameplay/elytres.js).
+    if (keybinds.matches('jump', code) && canGlide(this) && this.velocity.y < 2) this.startGliding();
     // Double appui sur sauter = activer / couper le vol (Créatif).
     if (keybinds.matches('jump', code) && this.creative) {
       if (now - this.lastTap.jump < DOUBLE_TAP) {
@@ -307,6 +310,7 @@ export class Player {
     }
 
     this.updateEnvironment();
+    if (this.gliding && (this.vehicle || this.dead)) this.stopGliding('other');
     if (this.vehicle) this.ride();
     if (!this.vehicle) {
       this.applyInput(dt);
@@ -393,6 +397,11 @@ export class Player {
     if (this.isAction('left')) move.sub(right);
     if (this.isAction('right')) move.add(right);
 
+    if (this.gliding) {
+      // En plané, on se dirige du regard (applyPhysics) : ni marche, ni sprint, ni accroupi.
+      this.sneaking = false; this.sprinting = false; this.climbing = false;
+      return;
+    }
     this.sneaking = this.isAction('sneak') && !this.flying;
     // Sprint : Ctrl maintenu en avançant (même si Ctrl a été pressé avant d'avancer), ou double appui sur avancer.
     if (goingForward && !this.sneaking && keybinds.isDown('sprint', this.keys) && (this.creative || this.vitals.canSprint)) this.sprinting = true;
@@ -491,7 +500,10 @@ export class Player {
   }
 
   applyPhysics(dt) {
-    if (!this.flying && !this.pole) {
+    if (this.gliding) {
+      this.boostTime = Math.max(0, (this.boostTime ?? 0) - dt);
+      glideStep(this.velocity, this.yaw, this.pitch, dt, this.boostTime > 0);
+    } else if (!this.flying && !this.pole) {
       if (this.inLiquid) {
         this.velocity.y = Math.max(this.velocity.y - 6 * dt, -3.5);
       } else {
@@ -505,12 +517,14 @@ export class Player {
     const before = this.position.clone();
     const wasOnGround = this.onGround;
     const fallSpeed = this.velocity.y; // avant la collision (rebond sur le bloc de slime)
+    const hBefore = Math.hypot(this.velocity.x, this.velocity.z); // choc des élytres contre un mur
     this.onGround = false;
     // Ordre du cahier des charges : Y puis X puis Z.
     this.moveAxis('y', this.velocity.y * dt, wasOnGround);
     this.moveAxis('x', this.velocity.x * dt, wasOnGround);
     this.moveAxis('z', this.velocity.z * dt, wasOnGround);
     if (this.flying && this.onGround) this.flying = false;
+    if (this.gliding) this.updateGliding(dt, before, hBefore);
 
     // Épuisement (§7.2) : sprint 0,1 / m, nage 0,01 / m.
     const horiz = Math.hypot(this.position.x - before.x, this.position.z - before.z);
@@ -526,6 +540,10 @@ export class Player {
       this.pole = null;
       this.poleRegrip = 0.15;
       events.emit('pole:land', { x: p.x, y: this.position.y, z: p.z, speed: p.speed, num: this.blockUnderFeet() });
+    }
+    else if (this.gliding || this.glideLanding) {
+      this.fallDistance = this.creative || this.inLiquid ? 0 : fallFromSpeed(fallSpeed);
+      this.glideLanding = false;
     }
     else if (dy < 0) this.fallDistance -= dy;
     if (this.onGround && !wasOnGround) {
@@ -560,6 +578,37 @@ export class Player {
       // Filet de sécurité (Créatif, ou mort ratée) : retour au point de réapparition.
       this.respawnPosition();
     }
+  }
+
+  /** Déploie les élytres. */
+  startGliding() {
+    this.gliding = true;
+    this.glideTime = 0;
+    this.sprinting = false;
+    events.emit('elytres:open', { x: this.position.x, y: this.position.y, z: this.position.z, player: this });
+  }
+
+  /** Replie les élytres (`reason` : 'ground', 'water', 'worn', 'vehicle'…). */
+  stopGliding(reason = 'ground') {
+    if (!this.gliding) return;
+    this.gliding = false;
+    this.boostTime = 0;
+    events.emit('elytres:close', { x: this.position.x, y: this.position.y, z: this.position.z, reason, speed: Math.hypot(this.velocity.x, this.velocity.y, this.velocity.z) });
+  }
+
+  /** Pendant le plané : usure, choc contre un mur, atterrissage. */
+  updateGliding(dt, before, wanted) {
+    this.glideTime = (this.glideTime ?? 0) + dt;
+    const moved = Math.hypot(this.position.x - before.x, this.position.z - before.z) / dt;
+    if (wanted - moved > 8) {
+      const dmg = wallDamage(wanted - moved);
+      if (dmg > 0 && !this.creative) this.damage(dmg, { source: 'chute' });
+      events.emit('elytres:crash', { x: this.position.x, y: this.position.y, z: this.position.z, speed: wanted });
+    }
+    if (this.onGround) { this.glideLanding = true; this.stopGliding('ground'); return; }
+    if (this.inLiquid) { this.stopGliding('water'); return; }
+    if (this.flying || this.vehicle || this.pole) { this.stopGliding('other'); return; }
+    if (!wearElytra(this, dt)) this.stopGliding('worn');
   }
 
   /** Boîte du joueur [minX, minY, minZ, maxX, maxY, maxZ] (à une position donnée). */
@@ -1079,7 +1128,7 @@ export class Player {
         const wear = Math.max(1, Math.floor(amount / 4));
         for (let i = 0; i < 4; i++) {
           const st = this.armor.get(i);
-          if (!st || ignoresWear(st)) continue;
+          if (!st || ignoresWear(st) || getItem(st.id)?.elytra) continue;
           st.damage = (st.damage ?? 0) + wear;
           if (st.damage >= maxDurability(st.id)) this.armor.set(i, null);
         }
@@ -1132,6 +1181,7 @@ export class Player {
   die() {
     if (DEATH_SAVERS.some((save) => save(this))) return; // talisman de survie
     if (this.vehicle) this.dismount();
+    this.stopGliding('death');
     this.dead = true;
     this.sleeping = null;
     this.eating = 0;
