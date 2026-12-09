@@ -53,6 +53,8 @@ export class Vitals {
   /** Ajoute (ou prolonge) un effet. Les effets instantanés (soin) s'appliquent tout de suite. */
   addEffect(type, seconds, { amount = 0, level = 1 } = {}) {
     if (type === 'soin') { this.heal(amount || 4); return; }
+    // Blessure (lot 10) : dégâts magiques immédiats, la résistance ne les arrête pas.
+    if (type === 'blessure') { this.damage(amount || 6, 'magie', { bypass: true }); return; }
     const cur = this.effect(type);
     if (cur) { cur.seconds = Math.max(cur.seconds, seconds); if (level > 1 || cur.level) cur.level = Math.max(cur.level ?? 1, level); }
     else this.effects.push(level > 1 ? { type, seconds, level } : { type, seconds });
@@ -75,7 +77,9 @@ export class Vitals {
     if (this.dead || amount <= 0) return false;
     if (!bypass && this.invulnerable > 0) return false;
     // Résistance (balise) : -20 % des coups par niveau, jamais moins d'un demi-cœur.
-    const res = bypass ? 0 : this.effectLevel('resistance');
+    // Carapace : comme une résistance III (IV renforcée).
+    const shell = this.effectLevel('carapace');
+    const res = bypass ? 0 : Math.max(this.effectLevel('resistance'), shell ? 2 + shell : 0);
     if (res) amount = Math.max(1, Math.round(amount * (1 - 0.2 * res)));
     this.health = Math.max(0, this.health - amount);
     if (!bypass) this.invulnerable = 0.5;
@@ -111,7 +115,7 @@ export class Vitals {
       this.air = MAX_AIR;
       this.fire = 0;
       for (const e of this.effects) e.seconds -= dt;
-      this.effects = this.effects.filter((e) => e.seconds > 0 && e.type !== 'poison' && e.type !== 'faim');
+      this.effects = this.effects.filter((e) => e.seconds > 0 && e.type !== 'poison' && e.type !== 'faim' && e.type !== 'deperissement');
       return;
     }
 
@@ -123,8 +127,13 @@ export class Vitals {
     this.effects = this.effects.filter((e) => e.seconds > 0);
     if (this.hasEffect('poison')) {
       t.poison = (t.poison ?? 0) + dt;
-      if (t.poison >= 1.25) { t.poison = 0; if (this.health > 1) this.damage(1, 'poison', { bypass: true }); }
+      if (t.poison >= 1.25 / this.effectLevel('poison')) { t.poison = 0; if (this.health > 1) this.damage(1, 'poison', { bypass: true }); }
     } else t.poison = 0;
+    // Dépérissement : 1 PV toutes les 2 s (plus vite aux niveaux supérieurs), et il peut tuer.
+    if (this.hasEffect('deperissement')) {
+      t.wither = (t.wither ?? 0) + dt;
+      if (t.wither >= 2 / this.effectLevel('deperissement')) { t.wither = 0; this.damage(1, 'deperissement', { bypass: true }); }
+    } else t.wither = 0;
     if (this.hasEffect('regeneration')) {
       t.potionRegen = (t.potionRegen ?? 0) + dt;
       if (t.potionRegen >= 2.5 / this.effectLevel('regeneration')) { t.potionRegen = 0; this.heal(1); }

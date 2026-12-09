@@ -106,6 +106,7 @@ export class EntityManager {
     this.reader = new BlockReader(world);
     this.followRange = FOLLOW_RANGE;
     this.spawning = true;          // apparitions naturelles (désactivable pour les tests)
+    this.aiBudgetMs = AI_BUDGET_MS; // budget des chemins par tick (les tests le lèvent : résultats indépendants de la charge)
     this.playerHolds = null;       // clé de l'objet tenu par le joueur (mise à jour à chaque tick)
 
     this.mobs = [];
@@ -251,7 +252,7 @@ export class EntityManager {
       const res = m.computePath(this.reader);
       this.stats.paths++;
       this.stats.pathNodes += res.expanded;
-      if (performance.now() - t0 > AI_BUDGET_MS) {
+      if (performance.now() - t0 > this.aiBudgetMs) {
         this.pathCursor = (this.pathCursor + k + 1) % n;
         return;
       }
@@ -676,8 +677,8 @@ export class EntityManager {
     if (!e || !target) return;
     if (target === this.player) {
       const v = target.vitals;
-      if (e.type === 'soin') v?.addEffect?.('soin', 0, { amount: Math.max(1, Math.round((e.amount ?? 4) / 2)) });
-      else v?.addEffect?.(e.type, Math.max(3, Math.round((e.seconds ?? 0) / 8)), { amount: e.amount });
+      if (e.type === 'soin' || e.type === 'blessure') v?.addEffect?.(e.type, 0, { amount: Math.max(1, Math.round((e.amount ?? 4) / 2)) });
+      else v?.addEffect?.(e.type, Math.max(3, Math.round((e.seconds ?? 0) / 8)), { amount: e.amount, level: e.level ?? 1 });
     } else target.applyEffect?.(e, arrow.color);
     events.emit('arrow:effect', { x: at.x, y: at.y, z: at.z, color: arrow.color, target });
   }

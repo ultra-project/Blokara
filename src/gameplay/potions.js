@@ -23,10 +23,49 @@ export const BREWING = {
     patte_lapin: 'potion_saut',
     oeil_araignee: 'potion_poison',
     oeil_araignee_fermente: 'potion_faiblesse',
+    membrane_engoulevent: 'potion_plume',
+    ecaille_tortue: 'potion_carapace',
+    crane_fletri: 'potion_deperissement',
+    charge_vent: 'potion_bourrasque',
+    toile: 'potion_toile',
+    bloc_slime: 'potion_gelee',
+    pierre: 'potion_vermine',
   },
   // L'œil fermenté se passe de base : versé dans une fiole d'eau, il donne directement la faiblesse.
-  fiole_eau: { verrue_ardente: 'potion_etrange', oeil_araignee_fermente: 'potion_faiblesse' },
+  fiole_eau: { verrue_ardente: 'potion_etrange', oeil_araignee_fermente: 'potion_faiblesse', poudre_voltite: 'potion_fade', poudre_lumineuse: 'potion_trouble' },
 };
+
+/**
+ * Renforcer une potion (lot 10) : la poudre de voltite la prolonge, la poudre lumineuse la rend plus
+ * forte (II, ou IV pour la lenteur) ; items.json : `potion.variantOf` et `potion.mod`.
+ */
+export const MOD_INGREDIENTS = { prolongee: 'poudre_voltite', ii: 'poudre_lumineuse' };
+/** L'œil fermenté renverse une potion : soin → blessure, vision nocturne → invisibilité… */
+export const CORRUPTIONS = { soin: 'blessure', poison: 'blessure', vision_nocturne: 'invisibilite', rapidite: 'lenteur', saut: 'lenteur' };
+export const CORRUPTER = 'oeil_araignee_fermente';
+
+/** Famille et renfort d'une potion : { family: 'force', mod: null | 'prolongee' | 'ii' }. */
+export function potionVariant(id) {
+  const p = getItem(id)?.potion;
+  if (!p?.effect || p.thrown) return null;
+  return { family: p.effect.type, mod: p.mod ?? null };
+}
+
+{
+  const byFamily = {}; // famille → renfort → clé de la potion à boire
+  for (const it of Object.values(ITEMS)) {
+    const p = it.potion;
+    if (!p?.effect || p.thrown || !it.key.startsWith('potion_')) continue;
+    (byFamily[p.effect.type] ??= {})[p.mod ?? 'base'] = it.key;
+    if (p.variantOf && p.mod) (BREWING[p.variantOf] ??= {})[MOD_INGREDIENTS[p.mod]] = it.key;
+  }
+  for (const [from, to] of Object.entries(CORRUPTIONS)) {
+    for (const [mod, key] of Object.entries(byFamily[from] ?? {})) {
+      const out = byFamily[to]?.[mod] ?? byFamily[to]?.base;
+      if (out) (BREWING[key] ??= {})[CORRUPTER] = out;
+    }
+  }
+}
 
 /**
  * Potions à lancer : potion + poudre à canon → potion jetable ; jetable + éclat d'améthyste →
@@ -63,6 +102,23 @@ export function canBrew(be) {
   return [0, 1, 2].some((i) => be.slots[i] && brewResult(be.slots[i].id, ing.id));
 }
 
+/** Dernière infusion de chaque alambic (pour l'animation) : { kind, out, color, badge }. */
+export const BREWED = new WeakMap();
+
+/**
+ * Nature d'une infusion : 'prolongee' (voltite), 'renfort' (poudre lumineuse), 'renverse' (œil fermenté
+ * qui change la famille), ou 'infusion'. Avec la potion obtenue, sa couleur et sa marque (II, IV…).
+ */
+export function brewKind(from, ingredient, out) {
+  const o = getItem(out), f = getItem(from);
+  const p = o?.potion ?? {};
+  let kind = 'infusion';
+  if (ingredient === MOD_INGREDIENTS.prolongee && p.mod === 'prolongee') kind = 'prolongee';
+  else if (ingredient === MOD_INGREDIENTS.ii && p.mod === 'ii') kind = 'renfort';
+  else if (ingredient === CORRUPTER && f?.potion?.effect && p.effect && f.potion.effect.type !== p.effect.type) kind = 'renverse';
+  return { kind, out, color: o?.icon?.color ?? '#ffffff', badge: o?.icon?.badge ?? null };
+}
+
 /** Un pas de simulation d'un alambic. Rend true quand une infusion se termine. */
 export function tickBrewingStand(be, dt) {
   if (!canBrew(be)) { be.brew = 0; return false; }
@@ -78,11 +134,13 @@ export function tickBrewingStand(be, dt) {
   be.brew = 0;
   be.fuel--;
   const ing = be.slots[3];
+  let made = null;
   for (let i = 0; i < 3; i++) {
     const b = be.slots[i];
     const out = b && brewResult(b.id, ing.id);
-    if (out) be.slots[i] = { id: out, count: 1 };
+    if (out) { made ??= brewKind(b.id, ing.id, out); be.slots[i] = { id: out, count: 1 }; }
   }
+  BREWED.set(be, made);
   ing.count--;
   if (ing.count <= 0) be.slots[3] = null;
   return true;
@@ -95,7 +153,7 @@ export function tickBrewingStand(be, dt) {
 export function drinkPotion(vitals, id) {
   const p = getItem(id)?.potion;
   const e = p?.effect;
-  if (e) vitals.addEffect(e.type, e.seconds ?? 0, { amount: e.amount });
+  if (e) vitals.addEffect(e.type, e.seconds ?? 0, { amount: e.amount, level: e.level ?? 1 });
   // Seau de lait : chasse tous les effets (poison compris) et rend le seau.
   if (p?.clears) vitals.effects = [];
   return { id: p?.returns ?? 'fiole', count: 1 };
@@ -119,7 +177,19 @@ export const EFFECT_INFO = {
   repos: { name: 'Bien reposé', color: '#f0d27a' },
   celerite: { name: 'Célérité', color: '#e8c84a' },
   resistance: { name: 'Résistance', color: '#9a6ad0' },
+  invisibilite: { name: 'Invisibilité', color: '#c4cad8' },
+  plume: { name: 'Plume', color: '#efe6d2' },
+  carapace: { name: 'Carapace', color: '#6e7a4a' },
+  deperissement: { name: 'Dépérissement', color: '#3e2c2a' },
+  bourrasque: { name: 'Bourrasque', color: '#b4cce6' },
+  toile: { name: 'Toile', color: '#cfcfc4' },
+  gelee: { name: 'Gelée', color: '#5aae46' },
+  vermine: { name: 'Vermine', color: '#8c8a78' },
+  presage: { name: 'Présage funeste', color: '#2f8a78' },
 };
+
+/** Chiffres romains des niveaux d'effet (HUD, messages). */
+export const ROMAN = ['', '', ' II', ' III', ' IV', ' V', ' VI'];
 
 /** Niveau d'un effet (0 absent, 1, 2…), aussi pour les objets de test qui n'ont que hasEffect. */
 const lvl = (v, type) => v?.effectLevel?.(type) ?? (v?.hasEffect?.(type) ? 1 : 0);
@@ -127,7 +197,10 @@ const lvl = (v, type) => v?.effectLevel?.(type) ?? (v?.hasEffect?.(type) ? 1 : 0
 /** Bonus de déplacement (Rapidité : +40 %, Lenteur : -30 %), de saut (≈ 2,3 blocs au lieu de 1,25) et de dégâts (Force : +3). */
 export function speedFactor(vitals) {
   const r = lvl(vitals, 'rapidite');
-  return (r ? 1.15 + 0.25 * r : 1) * (vitals.hasEffect?.('lenteur') ? 0.7 : 1);
+  // Lenteur : -15 % par niveau (IV : -60 %) ; la carapace alourdit comme une lenteur IV (VI renforcée).
+  const c = lvl(vitals, 'carapace');
+  const l = Math.max(lvl(vitals, 'lenteur'), c ? 2 + 2 * c : 0);
+  return (r ? 1.15 + 0.25 * r : 1) * (l ? Math.max(0.1, 1 - 0.15 * l) : 1);
 }
 
 export function jumpFactor(vitals) {
@@ -146,8 +219,10 @@ export function drinkMessage(id) {
   const e = p?.effect;
   if (!e) return p?.base ? 'Pas d\'effet : c\'est une base pour l\'alambic' : null;
   if (e.type === 'soin') return `Soin : +${(e.amount ?? 4) / 2} cœurs`;
+  if (e.type === 'blessure') return `Blessure : -${(e.amount ?? 6) / 2} cœurs`;
   const s = e.seconds ?? 0;
-  return `${EFFECT_INFO[e.type]?.name ?? e.type} · ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  const time = s >= 3600 ? `${Math.floor(s / 3600)}:${String(Math.floor(s / 60) % 60).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  return `${EFFECT_INFO[e.type]?.name ?? e.type}${ROMAN[e.level ?? 1] ?? ''} · ${time}`;
 }
 
 /** Bonus de dégâts au corps à corps : Force +3, Faiblesse -4 (les coups ne descendent jamais sous zéro). */

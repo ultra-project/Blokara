@@ -1,0 +1,497 @@
+{
+ "_comment": "Recettes du lot 10 : flèches à effet (variantes et nouvelles potions), poudre lumineuse.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_lenteur_persistante"
+   },
+   "result": {
+    "id": "fleche_lenteur",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_lenteur_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_lenteur_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_lenteur_iv_persistante"
+   },
+   "result": {
+    "id": "fleche_lenteur_iv",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_blessure_persistante"
+   },
+   "result": {
+    "id": "fleche_blessure",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_blessure_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_blessure_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_invisibilite_persistante"
+   },
+   "result": {
+    "id": "fleche_invisibilite",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_invisibilite_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_invisibilite_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_plume_persistante"
+   },
+   "result": {
+    "id": "fleche_plume",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_plume_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_plume_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_carapace_persistante"
+   },
+   "result": {
+    "id": "fleche_carapace",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_carapace_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_carapace_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_carapace_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_carapace_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_deperissement_persistante"
+   },
+   "result": {
+    "id": "fleche_deperissement",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_bourrasque_persistante"
+   },
+   "result": {
+    "id": "fleche_bourrasque",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_toile_persistante"
+   },
+   "result": {
+    "id": "fleche_toile",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_gelee_persistante"
+   },
+   "result": {
+    "id": "fleche_gelee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_vermine_persistante"
+   },
+   "result": {
+    "id": "fleche_vermine",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_soin_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_soin_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_regeneration_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_regeneration_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_regeneration_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_regeneration_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_rapidite_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_rapidite_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_rapidite_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_rapidite_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_force_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_force_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_force_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_force_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_saut_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_saut_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_saut_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_saut_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_poison_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_poison_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_poison_ii_persistante"
+   },
+   "result": {
+    "id": "fleche_poison_ii",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_faiblesse_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_faiblesse_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_resistance_feu_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_resistance_feu_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_respiration_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_respiration_prolongee",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_vision_nocturne_prolongee_persistante"
+   },
+   "result": {
+    "id": "fleche_vision_nocturne_prolongee",
+    "count": 8
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "pierre_lumineuse"
+   ],
+   "result": {
+    "id": "poudre_lumineuse",
+    "count": 4
+   }
+  }
+ ]
+}

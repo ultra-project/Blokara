@@ -18,6 +18,7 @@ import recipesBois from '../data/recipes-bois.json' with { type: 'json' };
 import recipesObjetsLot5 from '../data/recipes-objets-lot5.json' with { type: 'json' };
 import recipesObjetsLot6 from '../data/recipes-objets-lot6.json' with { type: 'json' };
 import recipesObjetsLot9 from '../data/recipes-objets-lot9.json' with { type: 'json' };
+import recipesObjetsLot10 from '../data/recipes-objets-lot10.json' with { type: 'json' };
 import recipesMobilier from '../data/recipes-mobilier.json' with { type: 'json' };
 import recipesFonctionnels from '../data/recipes-fonctionnels.json' with { type: 'json' };
 import recipesAsie from '../data/recipes-asie.json' with { type: 'json' };
@@ -33,7 +34,7 @@ import lootVoltite from '../data/loot-voltite.json' with { type: 'json' };
 
 // Chaque chantier a ses fichiers de recettes et de butin ; on les fusionne ici.
 const recipes = { tags: {}, shaped: [], shapeless: [], smelting: [], fuels: {}, smeltSeconds: baseRecipes.smeltSeconds };
-for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9]) {
+for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9, recipesObjetsLot10]) {
   for (const [k, v] of Object.entries(r.tags ?? {})) recipes.tags[k] = [...new Set([...(recipes.tags[k] ?? []), ...v])];
   recipes.shaped.push(...(r.shaped ?? []));
   recipes.shapeless.push(...(r.shapeless ?? []));

@@ -64,6 +64,9 @@ function makeManager(playerProps = {}, world = makeWorld()) {
   };
   const entities = new EntityManager({ scene: null, world, player, cycle: { daylight: 1 }, rng: seeded(3) });
   entities.spawning = false;
+  // Chemins calculés à chaque tick quelle que soit la charge de la machine (sinon, suite complète en
+  // parallèle, le budget de temps repousse les chemins et le boss ne frappe parfois pas à temps).
+  entities.aiBudgetMs = Infinity;
   player.entities = entities;
   return { entities, player, world };
 }
@@ -260,8 +263,10 @@ test('Grand Contentieux : Recueil du droit sur la barre, boss unique, renforts, 
   other.world.dimension = { id: 'surface' };
   useItem({ player: other.player, item: getItem('recueil_droit'), target });
   assert.equal(other.entities.boss, null);
-  // Combat : renforts, volées de boulettes, colère.
-  run(entities, 15);
+  // Combat : renforts, volées de boulettes, colère. Hasard des créatures fixé (Math.random de l'IA).
+  const random = Math.random, rand = seeded(11);
+  Math.random = rand;
+  try { run(entities, 15); } finally { Math.random = random; }
   assert.ok(entities.mobs.some((m) => m.type === 'vice_de_procedure'), 'il appelle des vices de procédure');
   assert.ok(entities.mobs.filter((m) => m.type === 'vice_de_procedure').length <= 5);
   assert.ok(player.hits.length > 0, 'il frappe ou lance des boulettes');

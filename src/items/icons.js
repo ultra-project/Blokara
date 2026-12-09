@@ -2096,6 +2096,36 @@ function drawIcon(ctx, key) {
   } else if (item) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
     drawMask(ctx, iconMask(key) ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
+    if (item.icon?.badge) drawBadge(ctx, item.icon.badge);
+  }
+}
+
+// Marque des potions renforcées (lot 10), en haut à droite : chiffres romains dorés (II, IV…) ou
+// croix de voltite (+) pour une potion prolongée. Pixels de 2 × 2, comme le reste de l'icône.
+const ROMAN_GLYPHS = { I: ['x', 'x', 'x', 'x'], V: ['x.x', 'x.x', 'x.x', '.x.'] };
+export function badgeRows(badge) {
+  if (badge === 'prolongee') return ['.x.', 'xxx', '.x.'];
+  const rows = ['', '', '', ''];
+  [...badge].forEach((ch, i) => {
+    const g = ROMAN_GLYPHS[ch];
+    for (let r = 0; r < 4; r++) rows[r] += (i ? '.' : '') + g[r];
+  });
+  return rows;
+}
+function drawBadge(ctx, badge) {
+  const rows = badgeRows(badge);
+  const w = rows[0].length, x0 = 15 - w, y0 = badge === 'prolongee' ? 1 : 0;
+  const [fill, light] = badge === 'prolongee' ? ['#e02b2b', '#ff8a6a'] : ['#e8b830', '#fff0a0'];
+  for (let r = 0; r < rows.length; r++) for (let c = 0; c < w; c++) {
+    if (rows[r][c] !== 'x') continue;
+    // Contour sombre (un pixel autour), puis le glyphe, éclairé en haut.
+    ctx.fillStyle = 'rgba(20,16,12,0.9)';
+    ctx.fillRect((x0 + c) * 2 - 1, (y0 + r) * 2 - 1, 4, 4);
+  }
+  for (let r = 0; r < rows.length; r++) for (let c = 0; c < w; c++) {
+    if (rows[r][c] !== 'x') continue;
+    ctx.fillStyle = r === 0 ? light : fill;
+    ctx.fillRect((x0 + c) * 2, (y0 + r) * 2, 2, 2);
   }
 }
 

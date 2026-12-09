@@ -18,5 +18,5 @@ test('alambic : brew:bubble pendant l\'infusion, brew:done quand la potion est p
   assert.ok(got.some(([k]) => k === 'bubble'));
   const done = got.find(([k]) => k === 'done');
   assert.ok(done, 'potion prête');
-  assert.deepEqual(done[1], { x: 3, y: 4, z: 5 });
+  assert.deepEqual(done[1], { x: 3, y: 4, z: 5, kind: 'infusion', out: 'potion_etrange', color: '#4a62c8', badge: null });
 });
