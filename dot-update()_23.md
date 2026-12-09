@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "minimap.test.js"
-location: "L215"
+community: "keybinds.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/keybindsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

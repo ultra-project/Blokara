@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L102"
+community: "TerrainMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

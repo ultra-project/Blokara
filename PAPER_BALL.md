@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "entity.test.js"
+community: "Arrow.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Arrowjs
 ---
 
 # PAPER_BALL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

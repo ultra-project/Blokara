@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "Vehicle.js"
-location: "L21"
+community: "blockIndex"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

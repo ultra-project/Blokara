@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Fireball"
-location: "L116"
+community: "Mob"
+location: "L878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Mob
 ---
 
 # .detach()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-trySpawn()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[disposeGear()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Mob

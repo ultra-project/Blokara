@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "rand"
+community: "offline.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/offlinejs
 ---
 
 # VOICES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/offlinejs

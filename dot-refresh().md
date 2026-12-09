@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "audio.test.js"
+community: "WaterfallFX"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/WaterfallFX
 ---
 
 # .refresh()
 
 ## Connections
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

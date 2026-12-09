@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "getItem"
+community: "events.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/eventsjs
 ---
 
 # isBundle()
@@ -23,4 +23,4 @@ tags:
 - [[stackSig()]] - `calls` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/eventsjs

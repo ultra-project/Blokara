@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "getItem"
+community: "events.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/eventsjs
 ---
 
 # bundleFill()
@@ -18,4 +18,4 @@ tags:
 - [[sacs.js]] - `contains` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/eventsjs

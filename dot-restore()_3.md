@@ -1,18 +1,21 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".die"
-location: "L191"
+community: "EntityManager"
+location: "L1818"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/die
+  - community/EntityManager
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_2]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-clear()_2]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/die
+#graphify/code #graphify/EXTRACTED #community/EntityManager

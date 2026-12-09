@@ -1,17 +1,23 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "TemptGoal"
-location: "L236"
+community: "workbenchAnimations.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/workbenchAnimationsjs
 ---
 
 # .start()
 
 ## Connections
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerFrame()]] - `calls` [EXTRACTED]
+- [[timeline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -12,13 +12,13 @@ tags:
 # Fishing
 
 ## Connections
-- [[dot-active()_1]] - `method` [EXTRACTED]
+- [[dot-active()]] - `method` [EXTRACTED]
 - [[dot-cancel()]] - `method` [EXTRACTED]
 - [[dot-cast()]] - `method` [EXTRACTED]
-- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `method` [EXTRACTED]
 - [[dot-reel()]] - `method` [EXTRACTED]
-- [[dot-step()_2]] - `method` [EXTRACTED]
-- [[dot-update()_12]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `method` [EXTRACTED]
+- [[dot-update()_7]] - `method` [EXTRACTED]
 - [[dot-use()]] - `method` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]

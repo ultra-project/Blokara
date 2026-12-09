@@ -12,7 +12,7 @@ tags:
 # .stepScan()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

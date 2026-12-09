@@ -10,7 +10,7 @@ members: 21
 ## Members
 - [[dot-constructor()_107]] - code - src/render/Quality.js
 - [[dot-level()_1]] - code - src/render/Quality.js
-- [[dot-reset()_4]] - code - src/render/Quality.js
+- [[dot-reset()_3]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
 - [[dot-step()_7]] - code - src/render/Quality.js
 - [[dot-tick()_51]] - code - src/render/Quality.js
@@ -40,7 +40,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 

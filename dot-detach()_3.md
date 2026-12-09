@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Vehicle.js"
-location: "L375"
+community: "Arrow.js"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Arrowjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_3]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

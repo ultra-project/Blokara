@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L63"
+community: "ChestAnimations"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

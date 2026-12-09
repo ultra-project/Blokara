@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Vehicle.js"
+community: "EntityManager"
 location: "L725"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/EntityManager
 ---
 
 # .primeDynamite()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [INFERRED]
+- [[dot-attach()_1]] - `calls` [INFERRED]
 - [[dot-explode()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[PrimedDynamite]] - `calls` [EXTRACTED]
 - [[buildBlockMesh()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

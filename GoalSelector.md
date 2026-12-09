@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob"
+community: "Mob.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Mobjs
 ---
 
 # GoalSelector
 
 ## Connections
-- [[dot-active()]] - `method` [EXTRACTED]
-- [[dot-constructor()_43]] - `calls` [EXTRACTED]
-- [[dot-constructor()_42]] - `method` [EXTRACTED]
+- [[dot-active()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_88]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `method` [EXTRACTED]
 - [[dot-stopAll()]] - `method` [EXTRACTED]
-- [[dot-tick()_28]] - `method` [EXTRACTED]
+- [[dot-tick()_11]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Mobjs

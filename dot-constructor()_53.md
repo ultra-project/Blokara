@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "minimap.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

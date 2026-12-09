@@ -1,26 +1,26 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L224"
+community: "workbenchAnimations.js"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/workbenchAnimationsjs
 ---
 
 # disposeHeldItem()
 
 ## Connections
 - [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-clear()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_2]] - `calls` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [EXTRACTED]
 - [[dot-dispose()_6]] - `calls` [EXTRACTED]
+- [[dot-dispose()_4]] - `calls` [EXTRACTED]
 - [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
 - [[dot-finish()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

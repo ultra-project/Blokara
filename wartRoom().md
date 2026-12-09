@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "citadelle.js"
+community: "mulberry32"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/mulberry32
 ---
 
 # wartRoom()
@@ -23,4 +23,4 @@ tags:
 - [[put()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

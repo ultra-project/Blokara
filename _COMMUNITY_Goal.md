@@ -1,66 +1,55 @@
 ---
 type: community
-members: 54
+members: 43
 ---
 
 # Goal
 
-**Members:** 54 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-canContinue()_14]] - code - src/entity/ai.js
-- [[dot-canContinue()_15]] - code - src/entity/ai.js
-- [[dot-canContinue()_16]] - code - src/entity/ai.js
-- [[dot-canContinue()_17]] - code - src/entity/ai.js
-- [[dot-canContinue()_18]] - code - src/entity/ai.js
-- [[dot-canContinue()_19]] - code - src/entity/ai.js
-- [[dot-canStart()_14]] - code - src/entity/ai.js
-- [[dot-canStart()_15]] - code - src/entity/ai.js
-- [[dot-canStart()_16]] - code - src/entity/ai.js
-- [[dot-canStart()_17]] - code - src/entity/ai.js
-- [[dot-canStart()_18]] - code - src/entity/ai.js
-- [[dot-canStart()_19]] - code - src/entity/ai.js
-- [[dot-canStart()_20]] - code - src/entity/ai.js
-- [[dot-canStart()_21]] - code - src/entity/ai.js
-- [[dot-constructor()_32]] - code - src/entity/ai.js
-- [[dot-constructor()_33]] - code - src/entity/ai.js
-- [[dot-constructor()_34]] - code - src/entity/ai.js
-- [[dot-constructor()_35]] - code - src/entity/ai.js
-- [[dot-constructor()_36]] - code - src/entity/ai.js
+- [[dot-canContinue()_6]] - code - src/entity/ai.js
+- [[dot-canContinue()_7]] - code - src/entity/ai.js
+- [[dot-canContinue()_8]] - code - src/entity/ai.js
+- [[dot-canContinue()_9]] - code - src/entity/ai.js
+- [[dot-canContinue()_10]] - code - src/entity/ai.js
+- [[dot-canStart()_8]] - code - src/entity/ai.js
+- [[dot-canStart()_9]] - code - src/entity/ai.js
+- [[dot-canStart()_10]] - code - src/entity/ai.js
+- [[dot-canStart()_11]] - code - src/entity/ai.js
+- [[dot-canStart()_12]] - code - src/entity/ai.js
+- [[dot-canStart()_13]] - code - src/entity/ai.js
 - [[dot-constructor()_37]] - code - src/entity/ai.js
 - [[dot-constructor()_38]] - code - src/entity/ai.js
 - [[dot-constructor()_39]] - code - src/entity/ai.js
+- [[dot-constructor()_40]] - code - src/entity/ai.js
+- [[dot-constructor()_41]] - code - src/entity/ai.js
+- [[dot-constructor()_42]] - code - src/entity/ai.js
 - [[dot-grassAt()]] - code - src/entity/ai.js
+- [[dot-near()_1]] - code - src/entity/ai.js
 - [[dot-pick()_2]] - code - src/entity/ai.js
-- [[dot-start()_14]] - code - src/entity/ai.js
-- [[dot-start()_15]] - code - src/entity/ai.js
-- [[dot-start()_16]] - code - src/entity/ai.js
-- [[dot-start()_17]] - code - src/entity/ai.js
-- [[dot-start()_18]] - code - src/entity/ai.js
-- [[dot-start()_19]] - code - src/entity/ai.js
-- [[dot-stop()_14]] - code - src/entity/ai.js
-- [[dot-stop()_15]] - code - src/entity/ai.js
-- [[dot-stop()_16]] - code - src/entity/ai.js
-- [[dot-stop()_17]] - code - src/entity/ai.js
-- [[dot-stop()_18]] - code - src/entity/ai.js
-- [[dot-stop()_19]] - code - src/entity/ai.js
-- [[dot-stop()_20]] - code - src/entity/ai.js
-- [[dot-stop()_21]] - code - src/entity/ai.js
-- [[dot-tick()_20]] - code - src/entity/ai.js
-- [[dot-tick()_21]] - code - src/entity/ai.js
-- [[dot-tick()_22]] - code - src/entity/ai.js
-- [[dot-tick()_23]] - code - src/entity/ai.js
-- [[dot-tick()_24]] - code - src/entity/ai.js
-- [[dot-tick()_25]] - code - src/entity/ai.js
-- [[dot-tick()_26]] - code - src/entity/ai.js
-- [[dot-tick()_27]] - code - src/entity/ai.js
-- [[BarterGoal]] - code - src/entity/ai.js
-- [[BreedGoal]] - code - src/entity/ai.js
+- [[dot-start()_8]] - code - src/entity/ai.js
+- [[dot-start()_9]] - code - src/entity/ai.js
+- [[dot-start()_10]] - code - src/entity/ai.js
+- [[dot-start()_11]] - code - src/entity/ai.js
+- [[dot-start()_12]] - code - src/entity/ai.js
+- [[dot-stop()_7]] - code - src/entity/ai.js
+- [[dot-stop()_8]] - code - src/entity/ai.js
+- [[dot-stop()_9]] - code - src/entity/ai.js
+- [[dot-stop()_10]] - code - src/entity/ai.js
+- [[dot-stop()_11]] - code - src/entity/ai.js
+- [[dot-stop()_12]] - code - src/entity/ai.js
+- [[dot-tick()_14]] - code - src/entity/ai.js
+- [[dot-tick()_15]] - code - src/entity/ai.js
+- [[dot-tick()_16]] - code - src/entity/ai.js
+- [[dot-tick()_17]] - code - src/entity/ai.js
+- [[dot-tick()_18]] - code - src/entity/ai.js
+- [[dot-tick()_19]] - code - src/entity/ai.js
 - [[CounselGoal]] - code - src/entity/ai.js
 - [[EatGrassGoal]] - code - src/entity/ai.js
-- [[FollowParentGoal]] - code - src/entity/ai.js
 - [[Goal]] - code - src/entity/ai.js
 - [[IdleLookGoal]] - code - src/entity/ai.js
+- [[LookAtPlayerGoal]] - code - src/entity/ai.js
 - [[StriderGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -71,20 +60,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Mob.js]]
-- 15 edges to [[_COMMUNITY_ai.js]]
+- 16 edges to [[_COMMUNITY_Mob.js]]
+- 8 edges to [[_COMMUNITY_buildGoals]]
+- 5 edges to [[_COMMUNITY_findGround]]
 - 4 edges to [[_COMMUNITY_FugitiveGoal]]
-- 2 edges to [[_COMMUNITY_EntityManager]]
+- 4 edges to [[_COMMUNITY_LucineGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
-- 1 edge to [[_COMMUNITY_GoHomeGoal]]
-- 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
-- 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
-- 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
+- 1 edge to [[_COMMUNITY_GhastGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
 
 ## Top bridge nodes
-- [[Goal]] - degree 36, connects to 10 communities
+- [[Goal]] - degree 36, connects to 8 communities
 - [[EatGrassGoal]] - degree 11, connects to 2 communities
-- [[BreedGoal]] - degree 10, connects to 2 communities
+- [[LookAtPlayerGoal]] - degree 11, connects to 2 communities
 - [[IdleLookGoal]] - degree 10, connects to 2 communities
 - [[StriderGoal]] - degree 10, connects to 2 communities

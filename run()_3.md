@@ -1,8 +1,8 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
 community: "EntityManager"
-location: "L70"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_1]] - `calls` [INFERRED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_12]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

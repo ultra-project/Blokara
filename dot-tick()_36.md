@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Mob.js"
-location: "L181"
+community: "Arrow.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Arrowjs
 ---
 
 # .tick()
 
 ## Connections
-- [[StingGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

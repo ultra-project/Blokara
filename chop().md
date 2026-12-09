@@ -1,12 +1,12 @@
 ---
 source_file: "tests/abattage.test.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # chop()
@@ -15,4 +15,4 @@ tags:
 - [[abattage.test.js]] - `contains` [EXTRACTED]
 - [[fellTree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

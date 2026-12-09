@@ -1,20 +1,38 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ai.js"
-location: "L105"
+community: "EntityManager"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EntityManager
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-findItem()]] - `calls` [EXTRACTED]
-- [[dot-wander()]] - `calls` [EXTRACTED]
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-computePaths()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-separate()]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
+- [[dot-tick()_24]] - `calls` [INFERRED]
+- [[dot-tick()_13]] - `calls` [INFERRED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-updateItems()]] - `calls` [EXTRACTED]
+- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
+- [[dot-updateWither()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[carryItems()]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [INFERRED]
+- [[run()_4]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
+- [[run()_7]] - `calls` [INFERRED]
+- [[run()_8]] - `calls` [INFERRED]
+- [[run()_9]] - `calls` [INFERRED]
+- [[run()_10]] - `calls` [INFERRED]
+- [[specialTick()]] - `calls` [EXTRACTED]
+- [[ticks()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,22 +1,19 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "Throwables"
-location: "L159"
+community: "surroundings.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/surroundingsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_9]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

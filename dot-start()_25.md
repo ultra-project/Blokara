@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
-location: "L152"
+community: "FugitiveGoal"
+location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/FugitiveGoal
 ---
 
 # .start()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -2,7 +2,7 @@
 source_file: "src/render/treeFall.js"
 type: "code"
 community: "TreeFalls"
-location: "L203"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
 - [[dot-touching()]] - `calls` [EXTRACTED]
 - [[dot-updateFrags()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]

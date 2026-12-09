@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "Goal"
-location: "L871"
+community: "buildModel"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/buildModel
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/buildModel

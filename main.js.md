@@ -54,7 +54,7 @@ tags:
 - [[ItemPreview]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES_1]] - `contains` [EXTRACTED]
 - [[LeashRenderer]] - `imports` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]
@@ -201,7 +201,7 @@ tags:
 - [[previewWarmObjects()]] - `imports` [EXTRACTED]
 - [[qualityLevel()]] - `contains` [EXTRACTED]
 - [[quitToTitle()]] - `contains` [EXTRACTED]
-- [[ready()]] - `contains` [EXTRACTED]
+- [[ready()_1]] - `contains` [EXTRACTED]
 - [[removeHostiles()]] - `contains` [EXTRACTED]
 - [[removeStats()]] - `imports` [EXTRACTED]
 - [[renderDistance]] - `contains` [EXTRACTED]
@@ -253,7 +253,7 @@ tags:
 - [[warmUp()]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnims]] - `contains` [EXTRACTED]
-- [[world_2]] - `contains` [EXTRACTED]
+- [[world_3]] - `contains` [EXTRACTED]
 - [[worldMap_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

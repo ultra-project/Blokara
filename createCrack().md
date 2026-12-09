@@ -12,7 +12,7 @@ tags:
 # createCrack()
 
 ## Connections
-- [[dot-constructor()_15]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/constructor

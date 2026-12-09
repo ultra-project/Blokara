@@ -1,22 +1,17 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "PlayerView"
-location: "L87"
+community: "buildGoals"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
-- [[isRummaged()]] - `calls` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/buildGoals

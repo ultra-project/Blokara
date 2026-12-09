@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
-location: "L644"
+community: "TreeFalls"
+location: "L689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # bindTreeFalls()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

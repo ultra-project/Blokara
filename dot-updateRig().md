@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
 - [[dot-updateBurst()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[clamp01()_1]] - `calls` [EXTRACTED]

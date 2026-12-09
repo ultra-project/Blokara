@@ -12,7 +12,7 @@ tags:
 # .trySpawn()
 
 ## Connections
-- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-detach()]] - `calls` [INFERRED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
 - [[dot-spawnBats()]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]

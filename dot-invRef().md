@@ -12,7 +12,7 @@ tags:
 # .invRef()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 

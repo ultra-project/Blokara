@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Vehicle.js"
-location: "L76"
+community: "Arrow.js"
+location: "L108"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Vehiclejs
+  - graphify/INFERRED
+  - community/Arrowjs
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-primeDynamite()]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-dispenseArrow()]] - `calls` [INFERRED]
+- [[dot-shootArrow()]] - `calls` [INFERRED]
+- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
+- [[Arrow]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/INFERRED #community/Arrowjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "Player.js"
-location: "L8"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

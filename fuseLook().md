@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Vehicle.js"
+community: "BLOCK"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/BLOCK
 ---
 
 # fuseLook()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

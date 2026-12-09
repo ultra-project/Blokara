@@ -29,7 +29,7 @@ members: 42
 - [[SKINS]] - code - src/entity/models.js
 - [[VILLAGER_ROBES]] - code - src/entity/models.js
 - [[WOOL_COLORS]] - code - src/entity/models.js
-- [[cache_4]] - code - src/entity/models.js
+- [[cache_3]] - code - src/entity/models.js
 - [[dragonModel()]] - code - src/entity/models.js
 - [[dragon_braise()]] - code - src/entity/models.js
 - [[dragon_givre()]] - code - src/entity/models.js
@@ -39,7 +39,7 @@ members: 42
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_2]] - code - src/entity/models.js
+- [[hash()_1]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[perroquet()]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
@@ -63,23 +63,21 @@ SORT file.name ASC
 - 35 edges to [[_COMMUNITY_mul]]
 - 32 edges to [[_COMMUNITY_vnoise]]
 - 19 edges to [[_COMMUNITY_headPainter]]
-- 16 edges to [[_COMMUNITY_entity.test.js]]
 - 15 edges to [[_COMMUNITY_retintAll]]
 - 14 edges to [[_COMMUNITY_glow]]
+- 11 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_buildModel]]
 - 4 edges to [[_COMMUNITY_Atlas]]
-- 3 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_Arrow.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_blockReader.js]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 205, connects to 17 communities
+- [[models.js]] - degree 205, connects to 15 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities
 - [[saumon()]] - degree 5, connects to 2 communities

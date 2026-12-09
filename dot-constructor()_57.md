@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L62"
+community: "Menus.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

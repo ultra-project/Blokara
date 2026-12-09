@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "InventoryScreen"
-location: "L38"
+community: "Options.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Optionsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_114]] - `calls` [EXTRACTED]
-- [[dot-onClose()_3]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-constructor()_105]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

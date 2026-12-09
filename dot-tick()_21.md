@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
-location: "L266"
+community: "findGround"
+location: "L893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/findGround
 ---
 
 # .tick()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/findGround

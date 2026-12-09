@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "behaviors.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BLOCK
 ---
 
 # nature.test.js
@@ -18,11 +18,11 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[ESSENCES_2]] - `contains` [EXTRACTED]
-- [[FLOWERS]] - `contains` [EXTRACTED]
+- [[ESSENCES_1]] - `contains` [EXTRACTED]
+- [[FLOWERS_1]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[NEW_BLOCKS]] - `contains` [EXTRACTED]
 - [[NEW_MOBS]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

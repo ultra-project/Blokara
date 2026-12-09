@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "InventoryScreen"
-location: "L90"
+community: "t"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/t
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[dot-close()_7]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/t

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L217"
+community: "workbenchAnimations.js"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/workbenchAnimationsjs
 ---
 
 # tintHeldItem()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyLight()]] - `calls` [EXTRACTED]
 - [[dot-light()]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

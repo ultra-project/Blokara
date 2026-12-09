@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "InventoryScreen"
+community: "t"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/t
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-close()_6]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/t

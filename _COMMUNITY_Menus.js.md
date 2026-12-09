@@ -1,23 +1,22 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Menus.js
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
 - [[dot-close()_4]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_62]] - code - src/ui/Menus.js
-- [[dot-constructor()_63]] - code - src/ui/Menus.js
+- [[dot-constructor()_57]] - code - src/ui/Menus.js
+- [[dot-constructor()_58]] - code - src/ui/Menus.js
 - [[dot-hide()_1]] - code - src/ui/Menus.js
 - [[dot-isOpen()_3]] - code - src/ui/Menus.js
 - [[dot-isOpen()_4]] - code - src/ui/Menus.js
 - [[dot-nextTip()]] - code - src/ui/Menus.js
-- [[dot-setProgress()]] - code - src/ui/Menus.js
 - [[dot-show()_1]] - code - src/ui/Menus.js
 - [[dot-show()_2]] - code - src/ui/Menus.js
 - [[dot-showMain()]] - code - src/ui/Menus.js
@@ -36,7 +35,7 @@ members: 38
 - [[controlsHtml()]] - code - src/ui/Menus.js
 - [[creditsHtml()]] - code - src/ui/Menus.js
 - [[decorate()]] - code - src/ui/icons.js
-- [[escapeHtml()]] - code - src/ui/Menus.js
+- [[escapeHtml()_1]] - code - src/ui/Menus.js
 - [[formatDistance()]] - code - src/ui/Stats.js
 - [[formatDuration()]] - code - src/ui/Stats.js
 - [[groups()]] - code - src/ui/Menus.js
@@ -57,14 +56,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_main.js]]
 - 9 edges to [[_COMMUNITY_Hud.js]]
-- 5 edges to [[_COMMUNITY_Options.js]]
 - 5 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_Options.js]]
 - 3 edges to [[_COMMUNITY_minimap.test.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_keybinds.js]]
 - 1 edge to [[_COMMUNITY_Keybinds]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_WorldStorage]]
+- 1 edge to [[_COMMUNITY_WorldStorage.js]]
 
 ## Top bridge nodes
 - [[icon()]] - degree 18, connects to 5 communities

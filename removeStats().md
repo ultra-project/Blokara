@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Stats.js"
 type: "code"
-community: "WorldStorage"
+community: "WorldStorage.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/WorldStoragejs
 ---
 
 # removeStats()
@@ -16,4 +16,4 @@ tags:
 - [[deleteWorld()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

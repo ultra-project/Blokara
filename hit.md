@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "entity.test.js"
+community: "BLOCK"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/BLOCK
 ---
 
 # hit
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Body.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

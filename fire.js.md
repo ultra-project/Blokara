@@ -12,7 +12,7 @@ tags:
 # fire.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[AGES]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -21,8 +21,8 @@ tags:
 - [[ETERNAL]] - `contains` [EXTRACTED]
 - [[FIRE_MAX_AGE]] - `contains` [EXTRACTED]
 - [[FIRE_TICK]] - `contains` [EXTRACTED]
-- [[N6_1]] - `contains` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[N6_2]] - `contains` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[agesOf()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[flammability.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]
-- [[isWater()]] - `contains` [EXTRACTED]
+- [[isWater()_1]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]

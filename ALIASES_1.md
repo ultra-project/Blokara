@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/commands.js"
+source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "InventoryScreen"
-location: "L171"
+community: "offline.js"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/offlinejs
 ---
 
 # ALIASES
 
 ## Connections
-- [[commands.js]] - `contains` [EXTRACTED]
+- [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/offlinejs

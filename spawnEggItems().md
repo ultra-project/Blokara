@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/spawnEggs.js"
 type: "code"
-community: "entity.test.js"
+community: "BLOCK"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/BLOCK
 ---
 
 # spawnEggItems()
@@ -16,4 +16,4 @@ tags:
 - [[items.js]] - `imports` [EXTRACTED]
 - [[spawnEggs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

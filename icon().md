@@ -12,11 +12,11 @@ tags:
 # icon()
 
 ## Connections
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_92]] - `calls` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
 - [[dot-recipeHtml()]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-showLoader()]] - `calls` [EXTRACTED]

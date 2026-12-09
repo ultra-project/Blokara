@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "BlockReader"
-location: "L99"
+community: "workbenchAnimations.js"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/workbenchAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

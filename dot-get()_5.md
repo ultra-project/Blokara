@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L65"
+community: "audio.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/audiotestjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

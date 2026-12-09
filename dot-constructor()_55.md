@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "BlockReader"
-location: "L97"
+community: "Vehicle.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

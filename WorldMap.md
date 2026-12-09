@@ -12,17 +12,17 @@ tags:
 # WorldMap
 
 ## Connections
-- [[dot-close()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_92]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_53]] - `method` [EXTRACTED]
 - [[dot-drawBase()]] - `method` [EXTRACTED]
 - [[dot-fillPreviews()]] - `method` [EXTRACTED]
-- [[dot-isOpen()_5]] - `method` [EXTRACTED]
+- [[dot-isOpen()_2]] - `method` [EXTRACTED]
 - [[dot-local()]] - `method` [EXTRACTED]
-- [[dot-open()_6]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `method` [EXTRACTED]
 - [[dot-prunePreviews()]] - `method` [EXTRACTED]
 - [[dot-recenter()]] - `method` [EXTRACTED]
 - [[dot-resize()]] - `method` [EXTRACTED]
-- [[dot-update()_23]] - `method` [EXTRACTED]
+- [[dot-update()_17]] - `method` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # .getVolume()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
+- [[dot-get()_5]] - `calls` [INFERRED]
 - [[AudioEngine]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 

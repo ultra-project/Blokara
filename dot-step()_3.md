@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-hit()_1]] - `calls` [EXTRACTED]
+- [[dot-hit()]] - `calls` [EXTRACTED]
 - [[dot-pop()]] - `calls` [EXTRACTED]
 - [[dot-pose()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[hammerAngle()]] - `calls` [EXTRACTED]
 

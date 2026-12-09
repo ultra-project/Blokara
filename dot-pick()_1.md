@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "GhastGoal"
 location: "L788"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/GhastGoal
 ---
 
 # .pick()
 
 ## Connections
-- [[dot-tick()_10]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
 - [[GhastGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/GhastGoal

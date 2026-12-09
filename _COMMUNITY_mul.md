@@ -52,8 +52,8 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_headPainter]]
 - 13 edges to [[_COMMUNITY_retintAll]]
 - 6 edges to [[_COMMUNITY_glow]]
-- 1 edge to [[_COMMUNITY_entity.test.js]]
 - 1 edge to [[_COMMUNITY_Atlas]]
+- 1 edge to [[_COMMUNITY_buildModel]]
 
 ## Top bridge nodes
 - [[mul()]] - degree 63, connects to 7 communities

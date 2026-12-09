@@ -12,8 +12,8 @@ tags:
 # .submit()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[dot-constructor()_114]] - `calls` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
 - [[Chat]] - `method` [EXTRACTED]
 - [[runCommand()]] - `calls` [EXTRACTED]
 

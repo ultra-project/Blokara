@@ -9,7 +9,7 @@ members: 33
 
 ## Members
 - [[dot-applySettings()]] - code - src/ui/Hud.js
-- [[dot-constructor()_83]] - code - src/ui/Hud.js
+- [[dot-constructor()_69]] - code - src/ui/Hud.js
 - [[dot-flashHurt()]] - code - src/ui/Hud.js
 - [[dot-renderHotbar()]] - code - src/ui/Hud.js
 - [[dot-scheduleOut()]] - code - src/ui/Hud.js
@@ -30,14 +30,14 @@ members: 33
 - [[MAX_AIR]] - code - src/player/Vitals.js
 - [[MAX_HEALTH]] - code - src/player/Vitals.js
 - [[MAX_HUNGER]] - code - src/player/Vitals.js
-- [[NIGHT]] - code - src/ui/SkyClock.js
+- [[NIGHT_1]] - code - src/ui/SkyClock.js
 - [[SkyClock.js]] - code - src/ui/SkyClock.js
 - [[TWILIGHT]] - code - src/ui/SkyClock.js
 - [[applySky()]] - code - src/ui/SkyClock.js
 - [[bar()]] - code - src/ui/Hud.js
 - [[headingOf()_1]] - code - src/ui/Hud.js
 - [[hex()]] - code - src/ui/SkyClock.js
-- [[lerp()_1]] - code - src/ui/SkyClock.js
+- [[lerp()]] - code - src/ui/SkyClock.js
 - [[mix()]] - code - src/ui/SkyClock.js
 - [[skyHtml()]] - code - src/ui/SkyClock.js
 - [[skyState()]] - code - src/ui/SkyClock.js
@@ -51,11 +51,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Menus.js]]
+- 6 edges to [[_COMMUNITY_events.js]]
 - 4 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[Hud.js]] - degree 21, connects to 6 communities

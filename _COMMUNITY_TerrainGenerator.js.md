@@ -1,78 +1,64 @@
 ---
 type: community
-members: 65
+members: 51
 ---
 
 # TerrainGenerator.js
 
-**Members:** 65 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[dot-blob()]] - code - src/world/TerrainGenerator.js
-- [[dot-classify()]] - code - src/world/TerrainGenerator.js
-- [[dot-fillChunk()]] - code - src/world/TerrainGenerator.js
-- [[dot-getBiome()]] - code - src/world/TerrainGenerator.js
-- [[dot-getBiome3D()]] - code - src/world/TerrainGenerator.js
-- [[dot-getHeight()]] - code - src/world/TerrainGenerator.js
-- [[dot-inCaveBiomeRange()]] - code - src/world/TerrainGenerator.js
-- [[dot-isCave()]] - code - src/world/TerrainGenerator.js
-- [[dot-isCaveAt()]] - code - src/world/TerrainGenerator.js
-- [[dot-isSnowyColumn()]] - code - src/world/TerrainGenerator.js
 - [[dot-placeOre()]] - code - src/world/TerrainGenerator.js
-- [[dot-placeRocks()]] - code - src/world/TerrainGenerator.js
-- [[dot-prepareCaveColumn()]] - code - src/world/TerrainGenerator.js
-- [[dot-sample()]] - code - src/world/TerrainGenerator.js
-- [[dot-subSurfaceBlock()]] - code - src/world/TerrainGenerator.js
-- [[dot-surfaceBlock()]] - code - src/world/TerrainGenerator.js
-- [[AQUIFER_CELL]] - code - src/world/features/water.js
+- [[AMETHYST]] - code - src/world/features/vegetation.js
 - [[B]] - code - src/world/features/biomes.js
+- [[BERRY_BIOMES]] - code - src/world/features/vegetation.js
 - [[BIOMES]] - code - src/world/features/biomes.js
 - [[BIOME_NAMES_FR]] - code - src/world/features/biomes.js
+- [[CAVE_ROCK]] - code - src/world/features/vegetation.js
+- [[CLOVER_BIOMES]] - code - src/world/features/vegetation.js
 - [[CONTINENT_SPLINE]] - code - src/world/TerrainGenerator.js
-- [[DX]] - code - src/world/features/water.js
-- [[DZ]] - code - src/world/features/water.js
-- [[LAVA_FALLING]] - code - src/world/features/water.js
-- [[LICHEN]] - code - src/world/features/water.js
+- [[CORALS]] - code - src/world/features/vegetation.js
+- [[DEAD_PLANTS]] - code - src/world/features/vegetation.js
+- [[FANS]] - code - src/world/features/vegetation.js
+- [[FLOWERS]] - code - src/world/features/vegetation.js
+- [[GREEN_SOIL]] - code - src/world/features/vegetation.js
+- [[LUSH_FLOWERS]] - code - src/world/features/vegetation.js
+- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[ORES]] - code - src/world/TerrainGenerator.js
 - [[ORE_COAL_MOUNTAIN]] - code - src/world/TerrainGenerator.js
 - [[ORE_COPPER_DRIPSTONE]] - code - src/world/TerrainGenerator.js
 - [[ORE_EMERALD]] - code - src/world/TerrainGenerator.js
 - [[ORE_GOLD_BADLANDS]] - code - src/world/TerrainGenerator.js
 - [[ORE_INFESTED]] - code - src/world/TerrainGenerator.js
-- [[ROCK]] - code - src/world/features/water.js
 - [[ROCK_BLOBS]] - code - src/world/TerrainGenerator.js
-- [[SCRATCH]] - code - src/world/features/water.js
+- [[SCRATCH_1]] - code - src/world/features/treePlacement.js
+- [[SCRATCH2]] - code - src/world/features/treePlacement.js
 - [[SCRATCH_AQ]] - code - src/world/TerrainGenerator.js
-- [[SOFT]] - code - src/world/features/water.js
+- [[SEABED]] - code - src/world/features/vegetation.js
+- [[SEA_LEVEL]] - code - src/world/constants.js
 - [[STRATA]] - code - src/world/TerrainGenerator.js
-- [[TerrainGenerator]] - code - src/world/TerrainGenerator.js
+- [[SULFUR_TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[SULFUR_TIP_UP]] - code - src/world/features/vegetation.js
+- [[TABLE]] - code - src/world/features/treePlacement.js
+- [[TALL_FLOWERS]] - code - src/world/features/vegetation.js
+- [[TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[TIP_UP]] - code - src/world/features/vegetation.js
 - [[TerrainGenerator.js]] - code - src/world/TerrainGenerator.js
-- [[WATERFALL_CHANCE]] - code - src/world/features/water.js
-- [[WATERFALL_MIN_DROP]] - code - src/world/features/water.js
-- [[WATER_FALLING]] - code - src/world/features/water.js
-- [[aquiferAt()]] - code - src/world/features/water.js
+- [[VEG]] - code - src/world/features/vegetation.js
+- [[VINE_E]] - code - src/world/features/vegetation.js
+- [[VINE_N]] - code - src/world/features/vegetation.js
+- [[VINE_S]] - code - src/world/features/vegetation.js
+- [[VINE_W]] - code - src/world/features/vegetation.js
 - [[biomes.js]] - code - src/world/features/biomes.js
-- [[blockAt()]] - code - tests/water.test.js
-- [[blockIndexOffset]] - code - src/world/features/water.js
-- [[cache_2]] - code - tests/water.test.js
-- [[cavernBoost()]] - code - src/world/features/water.js
-- [[cellLevel()]] - code - src/world/features/water.js
-- [[chunk()]] - code - tests/water.test.js
-- [[chunk()_1]] - code - tests/world.test.js
-- [[decorateDeep()]] - code - src/world/features/vegetation.js
-- [[decorateLakes()]] - code - src/world/features/water.js
-- [[decorateSulfur()]] - code - src/world/features/vegetation.js
-- [[floodStructures()]] - code - src/world/features/water.js
-- [[g]] - code - tests/water.test.js
-- [[placeCaveFalls()]] - code - src/world/features/water.js
-- [[placeWaterfalls()]] - code - src/world/features/water.js
-- [[smooth()_1]] - code - src/world/features/water.js
-- [[smooth()_2]] - code - src/world/TerrainGenerator.js
-- [[spline()]] - code - src/world/TerrainGenerator.js
+- [[featuresvegetation.js]] - code - src/world/features/vegetation.js
+- [[isSoil()]] - code - src/world/features/treePlacement.js
+- [[placeTrees()]] - code - src/world/features/treePlacement.js
+- [[table()]] - code - src/world/features/treePlacement.js
 - [[touchesAir()]] - code - src/world/TerrainGenerator.js
+- [[treeAt()]] - code - src/world/features/treePlacement.js
+- [[treePlacement.js]] - code - src/world/features/treePlacement.js
 - [[triangular()]] - code - src/world/TerrainGenerator.js
-- [[water.js]] - code - src/world/features/water.js
-- [[water.test.js]] - code - tests/water.test.js
+- [[veg()]] - code - src/world/features/vegetation.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,31 +68,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_constants.js]]
-- 13 edges to [[_COMMUNITY_asie.test.js]]
-- 13 edges to [[_COMMUNITY_hash2D]]
-- 12 edges to [[_COMMUNITY_blockIndex]]
-- 9 edges to [[_COMMUNITY_biomes.test.js]]
-- 9 edges to [[_COMMUNITY_featuresvegetation.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
+- 31 edges to [[_COMMUNITY_blocks.js]]
+- 23 edges to [[_COMMUNITY_blockIndex]]
+- 8 edges to [[_COMMUNITY_TerrainGenerator]]
+- 7 edges to [[_COMMUNITY_withState]]
 - 7 edges to [[_COMMUNITY_structuresindex.js]]
-- 6 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 6 edges to [[_COMMUNITY_water.js]]
+- 4 edges to [[_COMMUNITY_mulberry32]]
 - 4 edges to [[_COMMUNITY_minimap.test.js]]
-- 4 edges to [[_COMMUNITY_asie.js]]
-- 3 edges to [[_COMMUNITY_world.test.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_ChunkWriter]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_rand]]
-- 2 edges to [[_COMMUNITY_buildChunkMesh]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_saplings.js]]
+- 2 edges to [[_COMMUNITY_trees.js]]
+- 1 edge to [[_COMMUNITY_ChunkWriter]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[TerrainGenerator.js]] - degree 59, connects to 14 communities
-- [[water.test.js]] - degree 31, connects to 8 communities
-- [[water.js]] - degree 34, connects to 7 communities
-- [[TerrainGenerator]] - degree 32, connects to 7 communities
-- [[dot-fillChunk()]] - degree 28, connects to 7 communities
+- [[TerrainGenerator.js]] - degree 59, connects to 10 communities
+- [[SEA_LEVEL]] - degree 15, connects to 7 communities
+- [[featuresvegetation.js]] - degree 41, connects to 6 communities
+- [[treePlacement.js]] - degree 25, connects to 6 communities
+- [[biomes.js]] - degree 12, connects to 4 communities

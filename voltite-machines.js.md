@@ -12,7 +12,7 @@ tags:
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[B()_3]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[containerAt()]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()_5]] - `contains` [EXTRACTED]
+- [[def()_3]] - `contains` [EXTRACTED]
 - [[dispense()]] - `contains` [EXTRACTED]
 - [[emitPower()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
@@ -87,12 +87,12 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[same()]] - `contains` [EXTRACTED]
+- [[same()_1]] - `contains` [EXTRACTED]
 - [[schedule()]] - `imports` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `contains` [EXTRACTED]
 - [[setPowerState()]] - `imports` [EXTRACTED]
 - [[sideInput()]] - `contains` [EXTRACTED]
-- [[sideOf()_1]] - `imports` [EXTRACTED]
+- [[sideOf()]] - `imports` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[spitItem()]] - `contains` [EXTRACTED]
 - [[takeOne()]] - `contains` [EXTRACTED]

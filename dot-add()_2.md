@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "main.js"
-location: "L15"
+community: "explosionFX.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/explosionFXjs
 ---
 
 # .add()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "ParticleSystem"
-location: "L263"
+community: "BLOCK"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/BLOCK
 ---
 
 # .count()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/BLOCK

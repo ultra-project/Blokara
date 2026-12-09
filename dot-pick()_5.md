@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "FugitiveGoal"
-location: "L978"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # .pick()
 
 ## Connections
-- [[dot-start()_30]] - `calls` [EXTRACTED]
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-start()_26]] - `calls` [EXTRACTED]
+- [[dot-tick()_34]] - `calls` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 - [[fleeFrom()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

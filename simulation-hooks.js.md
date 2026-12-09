@@ -12,7 +12,7 @@ tags:
 # simulation-hooks.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[BAMBOO_SOILS]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[isMature()]] - `contains` [EXTRACTED]
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
-- [[isWater()_1]] - `imports` [EXTRACTED]
+- [[isWater()]] - `imports` [EXTRACTED]
 - [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[matureBonus()]] - `contains` [EXTRACTED]

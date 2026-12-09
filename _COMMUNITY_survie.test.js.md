@@ -1,59 +1,75 @@
 ---
 type: community
-members: 50
+members: 66
 ---
 
 # survie.test.js
 
-**Members:** 50 nodes
+**Members:** 66 nodes
 
 ## Members
-- [[dot-active()_1]] - code - src/gameplay/fishing.js
+- [[dot-active()]] - code - src/gameplay/fishing.js
 - [[dot-cancel()]] - code - src/gameplay/fishing.js
 - [[dot-cast()]] - code - src/gameplay/fishing.js
-- [[dot-clear()_4]] - code - src/gameplay/xpOrbs.js
-- [[dot-constructor()_51]] - code - src/gameplay/fishing.js
-- [[dot-constructor()_52]] - code - src/gameplay/xpOrbs.js
+- [[dot-clear()_1]] - code - src/gameplay/xpOrbs.js
+- [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
+- [[dot-constructor()_21]] - code - src/gameplay/fishing.js
 - [[dot-pending()]] - code - src/gameplay/xpOrbs.js
 - [[dot-reel()]] - code - src/gameplay/fishing.js
-- [[dot-remove()]] - code - src/gameplay/xpOrbs.js
+- [[dot-remove()_1]] - code - src/gameplay/xpOrbs.js
+- [[dot-renderEnchant()]] - code - src/ui/InventoryScreen.js
 - [[dot-spawn()_1]] - code - src/gameplay/xpOrbs.js
-- [[dot-step()_2]] - code - src/gameplay/fishing.js
-- [[dot-update()_12]] - code - src/gameplay/fishing.js
-- [[dot-update()_13]] - code - src/gameplay/xpOrbs.js
+- [[dot-step()_1]] - code - src/gameplay/fishing.js
+- [[dot-update()_7]] - code - src/gameplay/fishing.js
+- [[dot-update()_8]] - code - src/gameplay/xpOrbs.js
 - [[dot-use()]] - code - src/gameplay/fishing.js
 - [[BITE_WINDOW]] - code - src/gameplay/fishing.js
-- [[FACING]] - code - src/gameplay/sleep.js
-- [[FALL_ASLEEP]] - code - src/gameplay/sleep.js
+- [[EXCLUSIVE]] - code - src/gameplay/enchanting.js
+- [[FISH_1]] - code - src/gameplay/fishing.js
 - [[Fishing]] - code - src/gameplay/fishing.js
+- [[JUNK]] - code - src/gameplay/fishing.js
 - [[MAX_LINE]] - code - src/gameplay/fishing.js
 - [[ORE_XP]] - code - src/gameplay/xp.js
-- [[RESTED_SECONDS]] - code - src/gameplay/sleep.js
+- [[ROMAN]] - code - src/gameplay/enchanting.js
 - [[SMELT_XP]] - code - src/gameplay/xp.js
-- [[WAKE_FADE]] - code - src/gameplay/sleep.js
+- [[TOOLS]] - code - src/gameplay/enchanting.js
+- [[TREASURE]] - code - src/gameplay/fishing.js
 - [[XpOrbs]] - code - src/gameplay/xpOrbs.js
-- [[addCompost()]] - code - src/gameplay/farming.js
-- [[bedRespawnSpot()]] - code - src/gameplay/sleep.js
+- [[applicableEnchants()]] - code - src/gameplay/enchanting.js
+- [[applyBook()]] - code - src/gameplay/enchanting.js
+- [[applyOffer()]] - code - src/gameplay/enchanting.js
+- [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
 - [[biteDelay()]] - code - src/gameplay/fishing.js
+- [[bonusDamage()]] - code - src/gameplay/enchanting.js
+- [[bookCost()]] - code - src/gameplay/enchanting.js
 - [[catchCategory()]] - code - src/gameplay/fishing.js
-- [[compostChance()]] - code - src/gameplay/farming.js
+- [[compatible()]] - code - src/gameplay/enchanting.js
+- [[countBookshelves()]] - code - src/gameplay/enchanting.js
+- [[describeEnchants()]] - code - src/gameplay/enchanting.js
 - [[drinkMessage()]] - code - src/gameplay/potions.js
+- [[enchantLabel()]] - code - src/gameplay/enchanting.js
+- [[enchantLevel()]] - code - src/gameplay/enchanting.js
+- [[enchantOffers()]] - code - src/gameplay/enchanting.js
+- [[enchanting.js]] - code - src/gameplay/enchanting.js
 - [[fishing.js]] - code - src/gameplay/fishing.js
+- [[fortuneDrops()]] - code - src/gameplay/enchanting.js
+- [[hashKey()]] - code - src/gameplay/enchanting.js
 - [[initSurvival()]] - code - src/gameplay/survival.js
-- [[isBed()]] - code - src/gameplay/sleep.js
+- [[isEnchantable()]] - code - src/gameplay/enchanting.js
 - [[isWaterNum()]] - code - src/gameplay/fishing.js
+- [[miningMultiplier()]] - code - src/gameplay/enchanting.js
 - [[mobXp()]] - code - src/gameplay/xp.js
-- [[orbTexture()]] - code - src/gameplay/xpOrbs.js
+- [[offerCosts()]] - code - src/gameplay/enchanting.js
 - [[oreXp()]] - code - src/gameplay/xp.js
 - [[pick()]] - code - src/gameplay/fishing.js
 - [[randomBook()]] - code - src/gameplay/enchanting.js
 - [[rollCatch()]] - code - src/gameplay/fishing.js
+- [[rollEnchants()]] - code - src/gameplay/enchanting.js
 - [[seq()]] - code - tests/survie.test.js
 - [[setFishing()]] - code - src/gameplay/fishing.js
-- [[sleep.js]] - code - src/gameplay/sleep.js
+- [[setSimulationContext()]] - code - src/gameplay/simulation-hooks.js
 - [[smeltXp()]] - code - src/gameplay/xp.js
 - [[splitXp()]] - code - src/gameplay/xpOrbs.js
-- [[standable()]] - code - src/gameplay/sleep.js
 - [[survie.test.js]] - code - tests/survie.test.js
 - [[survival.js]] - code - src/gameplay/survival.js
 - [[totalForLevel()]] - code - src/gameplay/xp.js
@@ -67,29 +83,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_blocks.js]]
-- 18 edges to [[_COMMUNITY_Player.js]]
-- 18 edges to [[_COMMUNITY_events.js]]
-- 12 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 10 edges to [[_COMMUNITY_crafting.js]]
-- 10 edges to [[_COMMUNITY_enchanting.js]]
-- 8 edges to [[_COMMUNITY_behaviors.js]]
+- 36 edges to [[_COMMUNITY_Player.js]]
+- 14 edges to [[_COMMUNITY_BLOCK]]
+- 13 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 13 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_events.js]]
+- 11 edges to [[_COMMUNITY_behaviors.js]]
+- 9 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 9 edges to [[_COMMUNITY_crafting.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen]]
 - 7 edges to [[_COMMUNITY_Experience]]
-- 6 edges to [[_COMMUNITY_blockIndex]]
-- 6 edges to [[_COMMUNITY_constants.js]]
-- 5 edges to [[_COMMUNITY_isSolid]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_asie.test.js]]
-- 4 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_dot-damage]]
+- 3 edges to [[_COMMUNITY_Chunk]]
+- 3 edges to [[_COMMUNITY_dot-updateActions]]
+- 3 edges to [[_COMMUNITY_mulberry32]]
+- 3 edges to [[_COMMUNITY_TreeFalls]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_enchantFX.js]]
+- 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_dot-die]]
-- 1 edge to [[_COMMUNITY_entity.test.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[survie.test.js]] - degree 81, connects to 14 communities
-- [[fishing.js]] - degree 26, connects to 7 communities
+- [[survie.test.js]] - degree 81, connects to 16 communities
+- [[enchanting.js]] - degree 38, connects to 8 communities
 - [[survival.js]] - degree 25, connects to 7 communities
-- [[sleep.js]] - degree 23, connects to 6 communities
-- [[bedRespawnSpot()]] - degree 8, connects to 4 communities
+- [[fishing.js]] - degree 26, connects to 6 communities
+- [[setSimulationContext()]] - degree 8, connects to 4 communities

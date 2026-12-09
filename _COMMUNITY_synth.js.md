@@ -1,14 +1,14 @@
 ---
 type: community
-members: 89
+members: 93
 ---
 
 # synth.js
 
-**Members:** 89 nodes
+**Members:** 93 nodes
 
 ## Members
-- [[ACTIONS_1]] - code - src/audio/synth.js
+- [[ACTIONS]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -17,6 +17,7 @@ members: 89
 - [[bindSoundEvents()]] - code - src/audio/sounds.js
 - [[blockSound()]] - code - src/audio/synth.js
 - [[brushSound()]] - code - src/audio/synth.js
+- [[bubble()]] - code - src/audio/synth.js
 - [[bundleEmptySound()]] - code - src/audio/synth.js
 - [[bundleSound()]] - code - src/audio/synth.js
 - [[castSound()]] - code - src/audio/synth.js
@@ -64,6 +65,7 @@ members: 89
 - [[pistonSound()]] - code - src/audio/synth.js
 - [[playerVoice()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
+- [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[roarSound()]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
@@ -78,6 +80,8 @@ members: 89
 - [[sonicBoomSound()]] - code - src/audio/synth.js
 - [[sonicChargeSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
+- [[spawnLaidSound()]] - code - src/audio/synth.js
+- [[splashSound()]] - code - src/audio/synth.js
 - [[sporeSound()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
 - [[swingSound()]] - code - src/audio/synth.js
@@ -106,15 +110,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 114 edges to [[_COMMUNITY_rand]]
-- 28 edges to [[_COMMUNITY_portalOpening.js]]
+- 70 edges to [[_COMMUNITY_offline.js]]
+- 33 edges to [[_COMMUNITY_portalOpening.js]]
 - 8 edges to [[_COMMUNITY_audio.test.js]]
-- 3 edges to [[_COMMUNITY_music.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
+- 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
 - [[synth.js]] - degree 107, connects to 4 communities
-- [[heartbeatSound()]] - degree 8, connects to 3 communities
 - [[sounds.js]] - degree 82, connects to 2 communities
 - [[noise()]] - degree 79, connects to 2 communities
 - [[bindSoundEvents()]] - degree 76, connects to 2 communities
+- [[envAD()]] - degree 71, connects to 2 communities

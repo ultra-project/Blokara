@@ -1,18 +1,19 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "chestAnimations.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # getTerrainMaterial()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-batch()]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[dot-onFell()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
@@ -20,4 +21,4 @@ tags:
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

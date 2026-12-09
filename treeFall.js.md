@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "chestAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/chestAnimationsjs
 ---
 
 # treeFall.js
@@ -21,7 +21,7 @@ tags:
 - [[MAX_FALLS]] - `contains` [EXTRACTED]
 - [[MAX_FRAGMENTS]] - `contains` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[PAD_1]] - `imports` [EXTRACTED]
+- [[PAD]] - `imports` [EXTRACTED]
 - [[REST_TIME]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
 - [[SHATTER_SPREAD]] - `contains` [EXTRACTED]
@@ -42,13 +42,14 @@ tags:
 - [[isTreeLog()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
+- [[octant()]] - `contains` [EXTRACTED]
+- [[octantGeometry()]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_4]] - `contains` [EXTRACTED]
-- [[shadedCube()_1]] - `contains` [EXTRACTED]
-- [[srgbToLinear()]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
+- [[terrainGeometry()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tipAcceleration()]] - `contains` [EXTRACTED]
 - [[tipModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

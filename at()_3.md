@@ -1,25 +1,20 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L557"
+community: "TerrainGenerator"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/TerrainGenerator
 ---
 
 # at()
 
 ## Connections
-- [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[cornerLight()]] - `calls` [EXTRACTED]
-- [[liquidCorner()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[pushBox()]] - `calls` [EXTRACTED]
-- [[pushFire()]] - `calls` [EXTRACTED]
-- [[pushLiquid()]] - `calls` [EXTRACTED]
-- [[pushModel()]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[key()_3]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

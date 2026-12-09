@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ChunkWriter"
-location: "L145"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/BlockReader

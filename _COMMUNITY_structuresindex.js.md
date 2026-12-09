@@ -1,19 +1,19 @@
 ---
 type: community
-members: 53
+members: 46
 ---
 
 # structures/index.js
 
-**Members:** 53 nodes
+**Members:** 46 nodes
 
 ## Members
 - [[CRYPT]] - code - src/world/structures/pyramid.js
 - [[DEEP_ORE]] - code - src/world/structures/underground.js
-- [[DIRS]] - code - src/world/structures/underground.js
+- [[DIRS_2]] - code - src/world/structures/underground.js
 - [[DUNGEON_REGION]] - code - src/world/structures/underground.js
-- [[KINDS]] - code - src/world/structures/index.js
-- [[LOOSE]] - code - src/world/structures/common.js
+- [[KINDS_2]] - code - src/world/structures/index.js
+- [[LOOSE_1]] - code - src/world/structures/common.js
 - [[MINE_EXTENT]] - code - src/world/structures/underground.js
 - [[MINE_REGION]] - code - src/world/structures/underground.js
 - [[PYRAMID_EXTENT]] - code - src/world/structures/pyramid.js
@@ -22,6 +22,7 @@ members: 53
 - [[QUARRY_REGION]] - code - src/world/structures/quarries.js
 - [[SHAFT_REGION]] - code - src/world/structures/quarries.js
 - [[STAIR_B]] - code - src/world/structures/pyramid.js
+- [[STRUCTURE_CHESTS]] - code - src/world/structures/index.js
 - [[SURFACE_KINDS]] - code - src/world/structures/index.js
 - [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
 - [[TEMPLE_REGION]] - code - src/world/structures/asie.js
@@ -37,22 +38,14 @@ members: 53
 - [[desertCandidates()]] - code - src/world/structures/pyramid.js
 - [[desertSite()]] - code - src/world/structures/pyramid.js
 - [[facingBlock()]] - code - src/world/structures/pyramid.js
-- [[growGalleries()]] - code - src/world/structures/underground.js
-- [[int()]] - code - src/world/structures/common.js
 - [[miniPiece()]] - code - src/world/structures/pyramid.js
-- [[mulberry32()]] - code - src/world/noise.js
 - [[nearVillage()]] - code - src/world/structures/quarries.js
 - [[oreAt()]] - code - src/world/structures/underground.js
-- [[planBastion()]] - code - src/world/structures/nether/bastion.js
-- [[planDungeon()]] - code - src/world/structures/underground.js
-- [[planMine()]] - code - src/world/structures/underground.js
 - [[planPyramid()]] - code - src/world/structures/pyramid.js
 - [[planQuarry()]] - code - src/world/structures/quarries.js
-- [[planShaft()]] - code - src/world/structures/quarries.js
 - [[pyramid.js]] - code - src/world/structures/pyramid.js
 - [[quarries.js]] - code - src/world/structures/quarries.js
 - [[recorded]] - code - src/world/structures/index.js
-- [[regionSeed()]] - code - src/world/structures/common.js
 - [[room()]] - code - src/world/structures/underground.js
 - [[shaftPiece()]] - code - src/world/structures/quarries.js
 - [[siteOk()]] - code - src/world/structures/quarries.js
@@ -70,26 +63,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_asie.js]]
-- 22 edges to [[_COMMUNITY_citadelle.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_constants.js]]
-- 8 edges to [[_COMMUNITY_withState]]
-- 8 edges to [[_COMMUNITY_hash2D]]
+- 37 edges to [[_COMMUNITY_mulberry32]]
+- 18 edges to [[_COMMUNITY_blocks.js]]
+- 17 edges to [[_COMMUNITY_withState]]
+- 7 edges to [[_COMMUNITY_blockIndex]]
 - 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 6 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 6 edges to [[_COMMUNITY_asie.test.js]]
 - 3 edges to [[_COMMUNITY_ChunkWriter]]
-- 2 edges to [[_COMMUNITY_enchanting.js]]
-- 2 edges to [[_COMMUNITY_trees.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_biomes.test.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
 
 ## Top bridge nodes
 - [[structuresindex.js]] - degree 41, connects to 9 communities
-- [[mulberry32()]] - degree 31, connects to 8 communities
-- [[quarries.js]] - degree 28, connects to 7 communities
-- [[pyramid.js]] - degree 28, connects to 6 communities
+- [[quarries.js]] - degree 28, connects to 6 communities
 - [[structurescommon.js]] - degree 19, connects to 6 communities
+- [[pyramid.js]] - degree 28, connects to 5 communities
+- [[underground.js]] - degree 27, connects to 5 communities

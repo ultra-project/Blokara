@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L767"
+community: "mobilier.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/mobilierjs
 ---
 
 # sideOf()
 
 ## Connections
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[face6()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

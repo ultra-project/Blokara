@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[mobilier.js]] - `contains` [EXTRACTED]
-- [[sideOf()]] - `calls` [EXTRACTED]
+- [[sideOf()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mobilierjs

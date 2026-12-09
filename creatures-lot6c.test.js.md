@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6c.test.js"
 type: "code"
-community: "entity.test.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/BLOCK
 ---
 
 # creatures-lot6c.test.js
@@ -22,7 +22,7 @@ tags:
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
 - [[LASER_CHARGE]] - `imports` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[LOT6C]] - `contains` [EXTRACTED]
 - [[LaserGoal]] - `imports` [EXTRACTED]
 - [[ROAR_TICKS]] - `imports` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[tickIllageois()]] - `imports` [EXTRACTED]
 - [[trample()_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 38
 ---
 
 # voltite-machines.js
 
-**Members:** 35 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[B()_3]] - code - src/gameplay/voltite-machines.js
@@ -20,24 +20,27 @@ members: 35
 - [[addToCampfire()]] - code - src/gameplay/fonctionnels.js
 - [[axisOf()]] - code - src/gameplay/voltite-machines.js
 - [[blockEntities()]] - code - src/gameplay/voltite-machines.js
-- [[bulbTick()]] - code - src/gameplay/voltite-machines.js
 - [[comparatorOutput()]] - code - src/gameplay/voltite-machines.js
 - [[containerAt()]] - code - src/gameplay/voltite-machines.js
-- [[def()_5]] - code - src/gameplay/voltite-machines.js
+- [[def()_3]] - code - src/gameplay/voltite-machines.js
 - [[dispense()]] - code - src/gameplay/voltite-machines.js
 - [[extractSlots()]] - code - src/gameplay/voltite-machines.js
+- [[fullness()]] - code - src/gameplay/voltite-machines.js
 - [[hookLine()]] - code - src/gameplay/voltite-machines.js
 - [[hopperStep()]] - code - src/gameplay/voltite-machines.js
 - [[insertOne()]] - code - src/gameplay/voltite-machines.js
 - [[now()]] - code - src/gameplay/voltite-machines.js
 - [[onVoltiteFrame()]] - code - src/gameplay/voltite.js
+- [[one()_1]] - code - src/gameplay/voltite.js
 - [[openTrapped]] - code - src/gameplay/voltite-machines.js
 - [[placeLiquid()]] - code - src/gameplay/voltite-machines.js
 - [[posKey()_1]] - code - src/gameplay/voltite-machines.js
 - [[readBlock()]] - code - src/gameplay/voltite-machines.js
 - [[registerDispense()]] - code - src/gameplay/voltite-machines.js
-- [[same()]] - code - src/gameplay/voltite-machines.js
-- [[sideOf()_1]] - code - src/gameplay/voltite.js
+- [[same()_1]] - code - src/gameplay/voltite-machines.js
+- [[schedule()]] - code - src/gameplay/voltite.js
+- [[sideInput()]] - code - src/gameplay/voltite-machines.js
+- [[sideOf()]] - code - src/gameplay/voltite.js
 - [[spitItem()]] - code - src/gameplay/voltite-machines.js
 - [[takeOne()]] - code - src/gameplay/voltite-machines.js
 - [[targetPower()]] - code - src/gameplay/voltite-machines.js
@@ -52,24 +55,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_voltite.js]]
-- 17 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_mobilier.js]]
-- 6 edges to [[_COMMUNITY_crafting.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_fonctionnels.js]]
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 26 edges to [[_COMMUNITY_voltite.js]]
+- 16 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 7 edges to [[_COMMUNITY_mobilier.js]]
+- 6 edges to [[_COMMUNITY_fonctionnels.js]]
+- 6 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_blocs.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_Chunk]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[voltite-machines.js]] - degree 90, connects to 15 communities
+- [[voltite-machines.js]] - degree 90, connects to 19 communities
 - [[dispense()]] - degree 9, connects to 3 communities
 - [[containerAt()]] - degree 9, connects to 2 communities
 - [[hopperStep()]] - degree 8, connects to 2 communities

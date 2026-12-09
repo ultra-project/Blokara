@@ -1,17 +1,17 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "blocks.js"
-location: "L56"
+community: "BLOCK_DEFS"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

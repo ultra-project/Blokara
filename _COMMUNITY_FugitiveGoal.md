@@ -8,31 +8,31 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-canContinue()_24]] - code - src/entity/ai.js
-- [[dot-canContinue()_25]] - code - src/entity/ai.js
-- [[dot-canStart()_28]] - code - src/entity/ai.js
-- [[dot-canStart()_29]] - code - src/entity/ai.js
-- [[dot-canStart()_30]] - code - src/entity/ai.js
-- [[dot-canStart()_31]] - code - src/entity/ai.js
-- [[dot-constructor()_87]] - code - src/entity/ai.js
-- [[dot-constructor()_88]] - code - src/entity/ai.js
-- [[dot-constructor()_89]] - code - src/entity/ai.js
-- [[dot-constructor()_90]] - code - src/entity/ai.js
+- [[dot-canContinue()_20]] - code - src/entity/ai.js
+- [[dot-canContinue()_21]] - code - src/entity/ai.js
+- [[dot-canStart()_23]] - code - src/entity/ai.js
+- [[dot-canStart()_24]] - code - src/entity/ai.js
+- [[dot-canStart()_25]] - code - src/entity/ai.js
+- [[dot-canStart()_26]] - code - src/entity/ai.js
+- [[dot-constructor()_71]] - code - src/entity/ai.js
+- [[dot-constructor()_72]] - code - src/entity/ai.js
+- [[dot-constructor()_73]] - code - src/entity/ai.js
+- [[dot-constructor()_74]] - code - src/entity/ai.js
 - [[dot-near()_3]] - code - src/entity/ai.js
 - [[dot-near()_4]] - code - src/entity/ai.js
+- [[dot-pick()_3]] - code - src/entity/ai.js
 - [[dot-pick()_4]] - code - src/entity/ai.js
 - [[dot-pick()_5]] - code - src/entity/ai.js
-- [[dot-pick()_6]] - code - src/entity/ai.js
-- [[dot-start()_29]] - code - src/entity/ai.js
-- [[dot-start()_30]] - code - src/entity/ai.js
-- [[dot-start()_31]] - code - src/entity/ai.js
-- [[dot-stop()_27]] - code - src/entity/ai.js
-- [[dot-stop()_28]] - code - src/entity/ai.js
-- [[dot-stop()_29]] - code - src/entity/ai.js
-- [[dot-tick()_46]] - code - src/entity/ai.js
-- [[dot-tick()_47]] - code - src/entity/ai.js
-- [[dot-tick()_48]] - code - src/entity/ai.js
-- [[dot-tick()_49]] - code - src/entity/ai.js
+- [[dot-start()_24]] - code - src/entity/ai.js
+- [[dot-start()_25]] - code - src/entity/ai.js
+- [[dot-start()_26]] - code - src/entity/ai.js
+- [[dot-stop()_22]] - code - src/entity/ai.js
+- [[dot-stop()_23]] - code - src/entity/ai.js
+- [[dot-stop()_24]] - code - src/entity/ai.js
+- [[dot-tick()_31]] - code - src/entity/ai.js
+- [[dot-tick()_32]] - code - src/entity/ai.js
+- [[dot-tick()_33]] - code - src/entity/ai.js
+- [[dot-tick()_34]] - code - src/entity/ai.js
 - [[AvoidPlayerGoal]] - code - src/entity/ai.js
 - [[BossGoal]] - code - src/entity/ai.js
 - [[FugitiveGoal]] - code - src/entity/ai.js
@@ -48,10 +48,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Mob.js]]
-- 5 edges to [[_COMMUNITY_ai.js]]
+- 9 edges to [[_COMMUNITY_Mob.js]]
 - 4 edges to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 4 edges to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_findGround]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes

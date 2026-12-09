@@ -1,18 +1,18 @@
 ---
 source_file: "tests/blocs.test.js"
 type: "code"
-community: "blockIndex"
+community: "Chunk"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Chunk
 ---
 
 # flatWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-key()_1]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[blocs.test.js]] - `contains` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Chunk

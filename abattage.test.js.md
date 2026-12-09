@@ -1,12 +1,12 @@
 ---
 source_file: "tests/abattage.test.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # abattage.test.js
@@ -21,7 +21,7 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fakePlayer()_3]] - `contains` [EXTRACTED]
-- [[fakeWorld()_5]] - `contains` [EXTRACTED]
+- [[fakeWorld()_3]] - `contains` [EXTRACTED]
 - [[fellTree()]] - `imports` [EXTRACTED]
 - [[findTree()]] - `imports` [EXTRACTED]
 - [[isTreeLeaf()]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[tipModel()]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

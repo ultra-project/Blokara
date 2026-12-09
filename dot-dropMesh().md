@@ -12,7 +12,7 @@ tags:
 # .dropMesh()
 
 ## Connections
-- [[dot-clear()_10]] - `calls` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [EXTRACTED]
 - [[dot-finishPop()]] - `calls` [EXTRACTED]
 - [[dot-onBreak()]] - `calls` [EXTRACTED]
 - [[dot-updateFalling()]] - `calls` [EXTRACTED]

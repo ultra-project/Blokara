@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/commands.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "InventoryScreen"
-location: "L9"
+community: "Options.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Optionsjs
 ---
 
 # DIFFICULTIES
 
 ## Connections
-- [[commands.js]] - `contains` [EXTRACTED]
+- [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

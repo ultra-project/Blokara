@@ -12,7 +12,7 @@ tags:
 # objets.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[ARCHEO]] - `contains` [EXTRACTED]
 - [[ARCHEO_ITEMS]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[brush()]] - `indirect_call` [INFERRED]
-- [[def()_1]] - `contains` [EXTRACTED]
+- [[def()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
