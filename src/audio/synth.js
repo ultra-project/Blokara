@@ -490,3 +490,64 @@ export function gavelSlamSound(ctx, out, t) {
   }
   return 3.2;
 }
+
+/** Battement de cœur : deux coups sourds (« boum-boum »). `strength` 0..1,2. */
+export function heartbeatSound(ctx, out, t, p = {}) {
+  const k = p.strength ?? 1;
+  for (const [dt, a] of [[0, 1], [0.2, 0.7]]) {
+    sweepOsc(ctx, t + dt, 'sine', 70, 38, 0.18).connect(envAD(ctx, t + dt, 0.006, 0.17, 0.9 * a * k)).connect(out);
+    noise(ctx, t + dt, 0.08, 'brown').connect(filter(ctx, 'lowpass', 160, 0.7)).connect(envAD(ctx, t + dt, 0.004, 0.07, 0.6 * a * k)).connect(out);
+  }
+  return 0.45;
+}
+
+/** Grondement des profondeurs : basses qui battent entre elles et bruit sourd qui enfle. */
+export function portalDroneSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 2.2;
+  for (const f of [41, 43.5, 55]) {
+    const o = sweepOsc(ctx, t, 'sawtooth', f, f * 0.94, dur);
+    o.connect(filter(ctx, 'lowpass', 180, 1.2)).connect(envASR(ctx, t, dur * 0.6, dur * 0.3, dur * 0.1, 0.22)).connect(out);
+  }
+  const lp = filter(ctx, 'lowpass', 120, 0.8);
+  lp.frequency.setValueAtTime(120, t);
+  lp.frequency.exponentialRampToValueAtTime(600, t + dur);
+  noise(ctx, t, dur, 'brown').connect(lp).connect(envASR(ctx, t, dur * 0.8, dur * 0.1, dur * 0.1, 0.9)).connect(out);
+  return dur + 0.05;
+}
+
+/** Grognement de bête : voix rauque très grave (dents de scie filtrées en formants, vibrato instable). */
+export function demonGrowlSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 1.4;
+  const o = sweepOsc(ctx, t, 'sawtooth', 62, 48, dur);
+  const lfo = ctx.createOscillator();
+  lfo.frequency.value = 9;
+  const depth = ctx.createGain();
+  depth.gain.value = 9;
+  lfo.connect(depth).connect(o.frequency);
+  lfo.start(t); lfo.stop(t + dur + 0.05);
+  const env = envASR(ctx, t, dur * 0.3, dur * 0.5, dur * 0.2, 0.55);
+  for (const [f, q] of [[320, 4], [700, 5], [1100, 6]]) o.connect(filter(ctx, 'bandpass', f, q)).connect(env);
+  env.connect(out);
+  // Râle : bruit filtré qui gratte.
+  noise(ctx, t, dur).connect(filter(ctx, 'bandpass', 450, 3)).connect(envASR(ctx, t, dur * 0.4, dur * 0.4, dur * 0.2, 0.3)).connect(out);
+  return dur + 0.1;
+}
+
+/** Rugissement : hurlement rauque qui monte puis retombe, sur un choc énorme et un écho de caverne. */
+export function demonRoarSound(ctx, out, t) {
+  const dur = 1.9;
+  const tail = echo(ctx, out, t, 0.27, 0.5, 2.4);
+  const o = ctx.createOscillator();
+  o.type = 'sawtooth';
+  o.frequency.setValueAtTime(70, t);
+  o.frequency.exponentialRampToValueAtTime(150, t + 0.25);
+  o.frequency.exponentialRampToValueAtTime(55, t + dur);
+  o.start(t); o.stop(t + dur + 0.05);
+  const o2 = sweepOsc(ctx, t, 'square', 74, 52, dur);
+  const env = envASR(ctx, t, 0.06, dur * 0.55, dur * 0.4, 0.5);
+  for (const [f, q] of [[380, 3], [850, 4], [1500, 5], [2600, 6]]) { o.connect(filter(ctx, 'bandpass', f, q)).connect(env); o2.connect(filter(ctx, 'bandpass', f, q)).connect(env); }
+  env.connect(out); env.connect(tail);
+  noise(ctx, t, dur).connect(filter(ctx, 'bandpass', 900, 1.2)).connect(envASR(ctx, t, 0.05, dur * 0.5, dur * 0.45, 0.5)).connect(tail);
+  sweepOsc(ctx, t, 'sine', 60, 20, 1.6).connect(envAD(ctx, t, 0.004, 1.6, 1.4)).connect(out);
+  return dur + 2;
+}

@@ -750,3 +750,4 @@ body::before, body::after {
 body::before { top: 0; }
 body::after { bottom: 0; }
 body.cinematic::before, body.cinematic::after { height: 11vh; }
+#portal-dread { position: fixed; inset: 0; pointer-events: none; opacity: 0; z-index: 4; background: #7a0400; mix-blend-mode: multiply; }
