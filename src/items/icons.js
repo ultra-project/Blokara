@@ -1201,7 +1201,53 @@ function stylePixel(def, fi, x, y, col, k, flat) {
   return null;
 }
 
+/**
+ * Dynamite : faisceau de 4 × 4 bâtons de papier rouge, deux bandes de chatterton noir sur les côtés ;
+ * dessus et dessous, les bouts des bâtons (papier roulé puis replié) et, sur le dessus,
+ * la mèche tressée. `face` : 0 dessus, 1 dessous, 2 côté ; (px, py) de 0 à 15, py = 15 en haut.
+ * Même dessin que le shader du terrain (render/TerrainMaterial.js, P_DYNAMITE).
+ * @returns [[r, g, b], k]
+ */
+export function dynamitePixel(face, px, py, paper, grain = 0.5) {
+  const g = 0.95 + grain * 0.1;
+  const lx = px & 3, stick = px >> 2;
+  if (face === 2) {
+    const shade = [0.62, 1.14, 1.0, 0.72][lx];
+    const tape = py === 3 || py === 4 || py === 11 || py === 12;
+    if (tape) {
+      if (lx === 1 && (py === 4 || py === 12)) return [[0.26, 0.26, 0.27], 1];            // reflet du ruban
+      return [[0.085, 0.08, 0.08], shade * (py === 3 || py === 11 ? 0.85 : 1.1) * g];
+    }
+    let k = shade * [1, 0.94, 1.05, 0.97][stick] * g;
+    if (py === 2 || py === 10) k *= 0.78;                                                 // ombre sous le ruban
+    if (py === 5 || py === 13) k *= 0.9;
+    if (py === 15) k *= 1.1;                                                              // bord roulé
+    if (py === 0) k *= 0.68;
+    if (lx === 2 && (py + stick * 5) % 7 === 0) k *= 0.86;                                // spirale du papier
+    if (lx === 1 && py >= 6 && py <= 9 && stick % 2 === 0) k *= 1.06;
+    return [paper, k];
+  }
+  const ly = py & 3;
+  const corner = (lx === 0 || lx === 3) && (ly === 0 || ly === 3);
+  // Mèche : sort du bâton (1, 2) et se couche vers le coin.
+  if (face === 0) {
+    const inFuseStick = stick === 1 && (py >> 2) === 2 && lx >= 1 && lx <= 2 && ly >= 1 && ly <= 2;
+    const trail = (px === 7 && py === 10) || (px === 8 && py === 10) || (px === 9 && py === 11) || (px === 10 && py === 11) || (px === 11 && py === 12);
+    if (inFuseStick || trail) return [(px + py) % 2 ? [0.25, 0.22, 0.18] : [0.13, 0.12, 0.1], px === 6 && py === 10 ? 1.4 : g];
+  }
+  if (corner) return [[0.17, 0.05, 0.04], 1];                                            // creux entre les bâtons
+  if (lx === 0 || lx === 3 || ly === 0 || ly === 3) return [paper, (lx === 0 || ly === 3 ? 1.1 : 0.8) * g];
+  // Bout du bâton : papier replié vers le centre, un pli clair et un creux sombre.
+  return [paper, (lx === 1 && ly === 2 ? 0.95 : lx === 2 && ly === 1 ? 0.58 : 0.76) * g];
+}
+
 function blockPixel(def, fi, x, y, color, k, flat = false) {
+  if (def.pattern === 'dynamite') {
+    const [px, py] = facePx(fi, x, y, flat);
+    const face = fi === 0 ? 0 : 2;
+    const [c, kk] = dynamitePixel(face, px, py, color, hashPix(px, py, 13));
+    return [c, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
+  }
   const styled = stylePixel(def, fi, x, y, color, k, flat);
   if (styled) return [styled[0], styled[1] * (flat ? 1 : [1, 0.8, 0.62][fi])];
   let col = color;

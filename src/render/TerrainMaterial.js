@@ -499,6 +499,49 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float mortar = clamp(step(b.x, 0.08) + step(b.y, 0.12), 0.0, 1.0);
             detail = mix(detail, 1.35, mortar);
             col *= mix(vec3(1.0), vec3(0.75, 0.72, 0.7), mortar);
+          } else if (bPat == P_DYNAMITE) {
+            // Dynamite : faisceau de 4 × 4 bâtons de papier rouge, deux bandes de chatterton noir ;
+            // dessus et dessous, bouts des bâtons (papier roulé puis replié), mèche tressée dessus.
+            // Même dessin que dynamitePixel (items/icons.js).
+            float g = 0.95 + grain * 0.1;
+            float lx = mod(p.x, 4.0), stick = floor(p.x / 4.0);
+            if (bFace == 2.0) {
+              float shade = lx == 0.0 ? 0.62 : lx == 1.0 ? 1.14 : lx == 2.0 ? 1.0 : 0.72;
+              bool tape = p.y == 3.0 || p.y == 4.0 || p.y == 11.0 || p.y == 12.0;
+              if (tape) {
+                if (lx == 1.0 && (p.y == 4.0 || p.y == 12.0)) { col = vec3(0.26, 0.26, 0.27); detail = 1.0; }
+                else { col = vec3(0.085, 0.08, 0.08); detail = shade * (p.y == 3.0 || p.y == 11.0 ? 0.85 : 1.1) * g; }
+              } else {
+                detail = shade * (stick == 0.0 ? 1.0 : stick == 1.0 ? 0.94 : stick == 2.0 ? 1.05 : 0.97) * g;
+                if (p.y == 2.0 || p.y == 10.0) detail *= 0.78;
+                if (p.y == 5.0 || p.y == 13.0) detail *= 0.9;
+                if (p.y == 15.0) detail *= 1.1;
+                if (p.y == 0.0) detail *= 0.68;
+                if (lx == 2.0 && mod(p.y + stick * 5.0, 7.0) == 0.0) detail *= 0.86;
+                if (lx == 1.0 && p.y >= 6.0 && p.y <= 9.0 && mod(stick, 2.0) == 0.0) detail *= 1.06;
+              }
+            } else {
+              float ly = mod(p.y, 4.0);
+              bool corner = (lx == 0.0 || lx == 3.0) && (ly == 0.0 || ly == 3.0);
+              bool fuse = false;
+              if (bFace == 0.0) {
+                bool inStick = stick == 1.0 && floor(p.y / 4.0) == 2.0 && lx >= 1.0 && lx <= 2.0 && ly >= 1.0 && ly <= 2.0;
+                bool trail = (p.x == 7.0 && p.y == 10.0) || (p.x == 8.0 && p.y == 10.0) || (p.x == 9.0 && p.y == 11.0)
+                  || (p.x == 10.0 && p.y == 11.0) || (p.x == 11.0 && p.y == 12.0);
+                fuse = inStick || trail;
+              }
+              if (fuse) {
+                col = mod(p.x + p.y, 2.0) == 1.0 ? vec3(0.25, 0.22, 0.18) : vec3(0.13, 0.12, 0.1);
+                detail = (p.x == 6.0 && p.y == 10.0) ? 1.4 : g;
+              } else if (corner) {
+                col = vec3(0.17, 0.05, 0.04); detail = 1.0; // creux entre les bâtons
+              } else if (lx == 0.0 || lx == 3.0 || ly == 0.0 || ly == 3.0) {
+                detail = (lx == 0.0 || ly == 3.0 ? 1.1 : 0.8) * g;
+              } else {
+                // Bout du bâton : papier replié vers le centre, un pli clair et un creux sombre.
+                detail = (lx == 1.0 && ly == 2.0 ? 0.95 : lx == 2.0 && ly == 1.0 ? 0.58 : 0.76) * g;
+              }
+            }
           } else if (bPat == P_WOOL && bVar == 1.0) {
             // Tatami : paille tressée en rangs serrés, bordée de tissu vert sombre.
             detail = (mod(p.y, 2.0) == 0.0 ? 0.9 : 1.06) * mix(0.95, 1.05, grain) * (mod(p.x + p.y * 3.0, 7.0) == 0.0 ? 0.9 : 1.0);
