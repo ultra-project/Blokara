@@ -1,5 +1,5 @@
 {
- "_comment": "Recettes des rails, wagonnets, bateaux et de l'arbalète.",
+ "_comment": "Recettes des rails, wagonnets, bateaux et de l'arbalète. Barque : 6 planches de l'essence et 2 bâtons (les avirons). Wagonnet : caisse de planches cerclée de fer, 6 lingots de fer et 2 planches.",
  "tags": {},
  "shaped": [
   {
@@ -35,11 +35,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "I I",
+    "PIP",
+    "III"
    ],
    "key": {
-    "X": "lingot_fer"
+    "I": "lingot_fer",
+    "P": "#planches"
    },
    "result": {
     "id": "wagonnet",
@@ -64,11 +66,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_chene"
+    "P": "planches_chene",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_chene",
@@ -77,11 +81,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_epicea"
+    "P": "planches_epicea",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_epicea",
@@ -90,11 +96,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_bouleau"
+    "P": "planches_bouleau",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_bouleau",
@@ -103,11 +111,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_acajou"
+    "P": "planches_acajou",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_acajou",
@@ -116,11 +126,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_acacia"
+    "P": "planches_acacia",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_acacia",
@@ -129,11 +141,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_chene_noir"
+    "P": "planches_chene_noir",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_chene_noir",
@@ -142,11 +156,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_cerisier"
+    "P": "planches_cerisier",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_cerisier",
@@ -155,11 +171,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_erable"
+    "P": "planches_erable",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_erable",
@@ -168,11 +186,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_saule"
+    "P": "planches_saule",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_saule",
@@ -181,11 +201,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_sylvelune"
+    "P": "planches_sylvelune",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_sylvelune",
@@ -194,11 +216,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_paletuvier"
+    "P": "planches_paletuvier",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_paletuvier",
@@ -207,11 +231,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_chene_pale"
+    "P": "planches_chene_pale",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_chene_pale",
@@ -220,11 +246,13 @@
   },
   {
    "pattern": [
-    "X X",
-    "XXX"
+    "SPS",
+    "P P",
+    "PPP"
    ],
    "key": {
-    "X": "planches_peuplier"
+    "P": "planches_peuplier",
+    "S": "baton"
    },
    "result": {
     "id": "bateau_peuplier",

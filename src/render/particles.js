@@ -5,7 +5,7 @@
 // fixe : des tableaux typés alloués une fois, les particules vivantes tassées au début, aucune
 // allocation par image. Quand le pool est plein, les plus anciennes sont recyclées.
 import * as THREE from 'three';
-import { BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK_DEFS, BASES } from '../world/blocks.js';
 
 /**
  * Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle), rune.
@@ -318,6 +318,63 @@ export class ParticleSystem {
       this.chip(num, x + Math.cos(a) * 0.25, y + 0.05, z + Math.sin(a) * 0.25,
         Math.cos(a) * s, rnd(0.6, 1.8), Math.sin(a) * s, light, rnd(0.05, 0.09), rnd(0.25, 0.5));
     }
+  }
+
+  /**
+   * Sillage d'une barque : écume qui s'ouvre en V à l'étrave et s'étale derrière le tableau, gouttes
+   * projetées par la proue quand elle va vite. `yaw` : cap (avant vers +Z à 0).
+   */
+  boatWake(x, y, z, yaw, speed) {
+    const fx = Math.sin(yaw), fz = Math.cos(yaw), k = Math.min(1, speed / 7);
+    const light = this.lightAt(x, y + 0.5, z);
+    const foam = (px, pz, vx, vz, life, size) => {
+      const w = light * rnd(0.88, 1.02);
+      this.pool.spawn(px, y + 0.02, pz, vx, 0, vz, life, size, 0.9 * w, 0.95 * w, 1.0 * w, 0.75, SHAPE.SQUARE, 0, 1.6, FLAG.FADE, 0.9);
+    };
+    for (const side of [1, -1]) {
+      // Moustaches d'étrave : l'eau s'écarte des deux côtés de la proue.
+      const bx = x + fx * 1.3 + fz * side * 0.25, bz = z + fz * 1.3 - fx * side * 0.25;
+      if (Math.random() < 0.5 + k * 0.5) foam(bx, bz, fz * side * speed * 0.35 - fx * speed * 0.2, -fx * side * speed * 0.35 - fz * speed * 0.2, rnd(0.6, 1.1), rnd(0.07, 0.12));
+      // Remous derrière le tableau.
+      const sx = x - fx * 1.25 + fz * side * rnd(0, 0.45), sz = z - fz * 1.25 - fx * side * rnd(0, 0.45);
+      foam(sx, sz, fz * side * 0.3 - fx * 0.4, -fx * side * 0.3 - fz * 0.4, rnd(1.0, 1.8), rnd(0.08, 0.15));
+    }
+    if (speed > 4.5 && Math.random() < k) {
+      const s = rnd(0.4, 1.2) * (Math.random() < 0.5 ? 1 : -1);
+      this.pool.spawn(x + fx * 1.35, y + 0.1, z + fz * 1.35, fz * s + fx * speed * 0.6, rnd(1.4, 2.6), -fx * s + fz * speed * 0.6,
+        rnd(0.35, 0.6), rnd(0.04, 0.07), 0.7 * light, 0.85 * light, 1.0 * light, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+  }
+
+  /** Coup de rame : la pelle entre dans l'eau, petite gerbe et cercle d'écume. */
+  oarSplash(x, y, z) {
+    const light = this.lightAt(x, y + 0.5, z);
+    for (let i = 0; i < 7; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(0.3, 1.1);
+      this.pool.spawn(x, y + 0.05, z, Math.cos(a) * s, rnd(1.2, 2.6), Math.sin(a) * s, rnd(0.3, 0.55), rnd(0.035, 0.06),
+        0.7 * light, 0.86 * light, 1.0 * light, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = (i / 6) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.12, y + 0.02, z + Math.sin(a) * 0.12, Math.cos(a) * 0.5, 0, Math.sin(a) * 0.5,
+        rnd(0.7, 1.1), rnd(0.06, 0.09), 0.9 * light, 0.95 * light, light, 0.7, SHAPE.SQUARE, 0, 1.5, FLAG.FADE, 0.8);
+    }
+  }
+
+  /** Étincelles de roues (freinage, virage serré à grande vitesse, butée). */
+  wheelSparks(x, y, z, n = 3) {
+    for (let i = 0; i < n * 3; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(1, 3.5);
+      this.spark(x + rnd(-0.35, 0.35), y, z + rnd(-0.35, 0.35), Math.cos(a) * s, rnd(0.8, 3), Math.sin(a) * s, rnd(0.2, 0.45), rnd(0.03, 0.06), 14);
+    }
+  }
+
+  /** Véhicule cassé : éclats de planches (et de fer pour le wagonnet). */
+  vehicleBreak(x, y, z, type, wood = 'chene') {
+    const planks = BASES[`planches_${wood}`]?.first ?? BASES.planches_chene?.first;
+    const iron = BASES.bloc_fer?.first;
+    for (const [dx, dz] of [[0, -0.6], [0, 0.6], [0, 0]]) if (planks !== undefined) this.blockBreak(x - 0.5 + dx, y, z - 0.5 + dz, planks, 14);
+    if (type === 'wagonnet' && iron !== undefined) this.blockBreak(x - 0.5, y, z - 0.5, iron, 14);
   }
 
   /** Éclaboussure : gouttes projetées en couronne et quelques bulles. */
@@ -1257,6 +1314,15 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('player:step', (e) => { if (e.sprint && e.num) particles.dust(e.x, e.y, e.z, e.num, 3, 0.8); }),
     events.on('player:land', (e) => { if (e.fall > 1.5 && e.num) particles.dust(e.x, e.y, e.z, e.num, Math.min(22, Math.round(e.fall * 3)), 1.8); }),
     events.on('player:splash', (e) => particles.splash(e.x, Math.floor(e.y) + 0.9, e.z)),
+    events.on('vehicle:wake', (e) => particles.boatWake(e.x, e.y, e.z, e.yaw, e.speed)),
+    events.on('vehicle:oar', (e) => particles.oarSplash(e.x, e.y, e.z)),
+    events.on('vehicle:sparks', (e) => particles.wheelSparks(e.x, e.y, e.z, e.n)),
+    events.on('vehicle:bump', (e) => {
+      if (e.type === 'wagonnet') particles.wheelSparks(e.x, e.y + 0.2, e.z, 5);
+      else particles.splash(e.x, e.y + 0.1, e.z, 14);
+    }),
+    events.on('vehicle:break', (e) => particles.vehicleBreak(e.x, e.y, e.z, e.type, e.wood)),
+    events.on('vehicle:place', (e) => { if (e.type === 'bateau') particles.splash(e.x, e.y + 0.3, e.z, 18); }),
     events.on('player:eat', () => {
       if (!camera && !player) return;
       if (player) dir.copy(player.lookDir); else camera.getWorldDirection(dir);

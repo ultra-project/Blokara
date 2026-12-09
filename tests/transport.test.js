@@ -72,11 +72,13 @@ test('transport : objets, recettes, noms, catégories, icônes et modèles', () 
     assert.ok(fr[name] && en[name], `nom de ${id}`);
   }
   assert.equal(findRecipe(['lingot_fer', null, 'lingot_fer', 'lingot_fer', 'baton', 'lingot_fer', 'lingot_fer', null, 'lingot_fer'], 3, 3)?.id, 'rail');
-  assert.equal(findRecipe(['lingot_fer', null, 'lingot_fer', 'lingot_fer', 'lingot_fer', 'lingot_fer', null, null, null], 3, 3)?.id, 'wagonnet');
+  const I = 'lingot_fer', P = 'planches_epicea';
+  assert.equal(findRecipe([I, null, I, P, I, P, I, I, I], 3, 3)?.id, 'wagonnet', 'caisse de planches cerclée de fer');
+  assert.equal(findRecipe([I, null, I, I, I, I, null, null, null], 3, 3), null, 'l\'ancienne recette ne marche plus');
   assert.equal(findRecipe(['baton', 'lingot_fer', 'baton', 'ficelle', null, 'ficelle', null, 'baton', null], 3, 3)?.id, 'arbalete');
   for (const e of ESSENCES) {
     const p = `planches_${e}`;
-    assert.equal(findRecipe([p, null, p, p, p, p, null, null, null], 3, 3)?.id, `bateau_${e}`, e);
+    assert.equal(findRecipe(['baton', p, 'baton', p, null, p, p, p, p], 3, 3)?.id, `bateau_${e}`, e);
     disposeModel(buildModel('bateau', e));
   }
   disposeModel(buildModel('wagonnet'));
@@ -120,6 +122,64 @@ test('wagonnet : il suit les rails, prend les virages et garde son élan', () =>
   assert.ok(cart.onRail);
 });
 
+test('rails en pente : forme, montée, descente, retour en arrière', () => {
+  const world = makeWorld();
+  // Voie plate de x = 0 à 4 (y = 1), pente de x = 5 (monte vers l'est), palier de x = 6 à 12 (y = 2).
+  for (let x = 6; x <= 12; x++) world.setBlock(x, 1, 0, PIERRE);
+  world.setBlock(5, 0, 0, PIERRE);
+  const cells = [];
+  for (let x = 0; x <= 5; x++) cells.push([x, 1, 0]);
+  for (let x = 6; x <= 12; x++) cells.push([x, 2, 0]);
+  for (const [x, y, z] of cells) world.setBlock(x, y, z, RAIL);
+  for (const [x, y, z] of cells) updateConnectionsAround(world, x, y, z);
+  const shape = (x, y) => stateOf(world.getBlock(x, y, 0)).shape;
+  assert.equal(shape(5, 1), 'ae', 'la case au pied du palier monte vers l\'est');
+  assert.equal(shape(4, 1), 'ew');
+  assert.equal(shape(6, 2), 'ew');
+  assert.deepEqual(railExits('ae'), [[1, 0], [-1, 0]]);
+
+  // Lancé à 6 blocs/s, il monte la pente et continue sur le palier.
+  const { entities } = makeManager(world);
+  const cart = entities.spawnVehicle('wagonnet', 1.5, 1, 0.5);
+  cart.body.velocity.set(6, 0, 0);
+  let climbed = false;
+  for (let i = 0; i < 40; i++) { entities.tick(); if (cart.position.y > 1.4 && cart.position.y < 1.9) climbed = true; }
+  assert.ok(climbed, 'il passe par la pente');
+  assert.ok(cart.position.x > 7 && Math.abs(cart.position.y - 2) < 0.01, `sur le palier (x = ${cart.position.x.toFixed(2)}, y = ${cart.position.y.toFixed(2)})`);
+  assert.ok(cart.position.x <= 12.71, 'il s\'arrête au bout de la voie');
+
+  // Lâché sans élan en haut de la pente, il descend et prend de la vitesse.
+  const down = entities.spawnVehicle('wagonnet', 5.5, 1.5, 0.5, { yaw: -Math.PI / 2 });
+  run(entities, 0.5);
+  assert.ok(down.position.x < 5 && Math.abs(down.position.y - 1) < 0.01, `il redescend (x = ${down.position.x.toFixed(2)})`);
+  assert.ok(down.body.velocity.x < -2, `avec de l'élan (${down.body.velocity.x.toFixed(2)} blocs/s)`);
+
+  // Trop lent pour monter : il repart en arrière.
+  const slow = entities.spawnVehicle('wagonnet', 3.5, 1, 0.5);
+  slow.body.velocity.set(2.5, 0, 0);
+  run(entities, 2);
+  assert.ok(slow.position.y < 1.01 && slow.body.velocity.x < 0, 'il retombe et repart vers l\'ouest');
+});
+
+test('wagonnet : on pousse un wagonnet vide en marchant dedans ; on descend à côté de la voie', () => {
+  const world = makeWorld();
+  const cells = [];
+  for (let x = 0; x <= 20; x++) cells.push([x, 0]);
+  layRails(world, cells);
+  const { entities, player } = makeManager(world);
+  const cart = entities.spawnVehicle('wagonnet', 5.5, 1, 0.5);
+  player.position.set(5.0, 1, 0.5);
+  player.velocity = new THREE.Vector3(4.3, 0, 0);
+  run(entities, 0.2);
+  player.position.set(-30, 1, 0);
+  run(entities, 0.5);
+  assert.ok(cart.position.x > 6.5, `poussé vers l'est (x = ${cart.position.x.toFixed(2)})`);
+  // Sortie : sur le côté de la voie, pieds sur le sol.
+  const spot = cart.exitSpot((x, y, z) => world.getBlock(x, y, z));
+  assert.equal(spot.y, 1);
+  assert.ok(Math.abs(spot.z - 0.5) >= 1, `à côté de la voie (z = ${spot.z})`);
+});
+
 test('rail propulseur : il relance le wagonnet', () => {
   const world = makeWorld();
   const cells = [];
@@ -146,6 +206,15 @@ test('bateau : il flotte, avance et tourne avec le passager ; on monte, descend 
   const yaw = boat.yaw;
   run(entities, 0.5);
   assert.ok(boat.yaw > yaw, 'tourne');
+  // La vue du passager tourne avec la barque ; une seule rame travaille.
+  player.yaw = 0;
+  boat.render(1);
+  const y0 = player.yaw;
+  run(entities, 0.5);
+  boat.render(1);
+  assert.ok(player.yaw - y0 > 0.3, `la vue suit le virage (${(player.yaw - y0).toFixed(2)} rad)`);
+  assert.ok(boat.oars.pr > boat.oars.pl, 'virage à gauche : la rame de droite rame plus');
+  assert.ok(Math.abs(boat.position.y - (3.9 - 0.13)) < 0.2, 'la coque s\'enfonce de son tirant d\'eau');
   player.keys.clear();
 
   // Deux coups le cassent : il rend son objet, le passager descend.

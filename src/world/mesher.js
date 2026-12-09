@@ -878,8 +878,10 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
     }
     case 'rail': {
       // À plat, juste au-dessus du sol ; l'image de chaque état (droit ou virage) est déjà orientée.
-      const yy = y + 0.02;
-      pushQuad(t, [x, yy, z + 1, x + 1, yy, z + 1, x + 1, yy, z, x, yy, z], 0, 1, 0, WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, UV_FULL, tint, sky, blk, true);
+      // Pente (an, ae, as, aw) : le bord du côté montant est un bloc plus haut.
+      const yy = y + 0.02, up = st.shape?.[0] === 'a' ? st.shape[1] : null;
+      const h = (cx, cz) => yy + (up === 'n' ? 1 - cz : up === 's' ? cz : up === 'e' ? cx : up === 'w' ? 1 - cx : 0);
+      pushQuad(t, [x, h(0, 1), z + 1, x + 1, h(1, 1), z + 1, x + 1, h(1, 0), z, x, h(0, 0), z], 0, 1, 0, WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, UV_FULL, tint, sky, blk, true);
       return;
     }
     case 'lily': {

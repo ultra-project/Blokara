@@ -2978,43 +2978,201 @@ export const BOAT_WOODS = {
   paletuvier: 0x8a3a30, chene_pale: 0xe6dcd4, peuplier: 0xe0cc96,
 };
 
+/**
+ * Barque à rames, bordée à clin : trois virures de planches qui se chevauchent et s'évasent vers le haut,
+ * étrave inclinée montée en gradins, tableau arrière plat et gouvernail, quille, couples cloués de cuivre,
+ * plancher à lattes, trois bancs, plat-bord, dames de nage en fer et deux avirons à pelle. Les œuvres vives
+ * (sous la flottaison) sont goudronnées. Longueur 2,8 blocs, largeur 1,3.
+ */
+const BOAT_RIBS = [-0.62, -0.2, 0.22, 0.64];
 function bateau(key = 'chene') {
-  const wood = rgb(BOAT_WOODS[key] ?? BOAT_WOODS.chene), dark = mul(wood, 0.72), seam = mul(wood, 0.55);
-  const plank = (p) => (Math.abs(Math.round(p.my * 10) - p.my * 10) < 0.12 ? seam : vnoise(p.mx * 3, p.my * 12, p.mz * 3, 1201) > 0.7 ? dark : wood);
-  const oar = rgb(0x6a4a2a);
-  return {
-    kind: 'vehicle', density: 12,
-    parts: [
-      { name: 'hull', size: [1.2, 0.12, 1.8], pivot: [0, 0.06, 0], paint: plank },
-      { name: 'sideL', geo: 'side', size: [0.1, 0.42, 1.8], pivot: [0.55, 0.33, 0], paint: plank },
-      { name: 'sideR', geo: 'side', size: [0.1, 0.42, 1.8], pivot: [-0.55, 0.33, 0] },
-      { name: 'bow', size: [1.0, 0.42, 0.1], pivot: [0, 0.33, 0.85], paint: plank },
-      { name: 'stern', size: [1.0, 0.42, 0.1], pivot: [0, 0.33, -0.85], paint: plank },
-      { name: 'prow', size: [0.5, 0.3, 0.3], pivot: [0, 0.38, 0.98], paint: (p) => mul(plank(p), 0.9) },
-      { name: 'seat', size: [1.0, 0.06, 0.3], pivot: [0, 0.3, -0.15], paint: () => dark },
-      { name: 'oarL', geo: 'oar', size: [0.06, 0.06, 1.1], pivot: [0.62, 0.5, -0.1], center: [0, 0, 0], rot: [0.25, 0.5, 0], paint: (p) => (p.z < -0.35 ? dark : oar) },
-      { name: 'oarR', geo: 'oar', size: [0.06, 0.06, 1.1], pivot: [-0.62, 0.5, -0.1], center: [0, 0, 0], rot: [0.25, -0.5, 0] },
-    ],
+  const base = rgb(BOAT_WOODS[key] ?? BOAT_WOODS.chene);
+  const light = mul(base, 1.14), dark = mul(base, 0.76), seam = mul(base, 0.46), inner = mul(base, 0.84);
+  const tar = rgb(0x2c2219), tarHi = rgb(0x463628), copper = rgb(0xc08048), copperDk = rgb(0x7a4a2a);
+  const iron = rgb(0x4a4b52), ironHi = rgb(0x8a8c96);
+  // Bois : veinage étiré dans le sens de la planche, nœuds, chaque planche un peu différente.
+  const grainZ = (p, row) => {
+    const g = vnoise(p.mx * 5 + row * 3.1, p.my * 34 + row * 7, p.mz * 1.3, 1201);
+    let c = g > 0.7 ? dark : g < 0.24 ? light : base;
+    if (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1207) > 0.9) c = seam; // nœud
+    return mul(c, 0.9 + 0.18 * hash(row, 5, 9, 1203));
   };
+  // Bordé : planches de 7 cm, joints calfatés, abouts décalés, clous de cuivre sur les couples ; goudron
+  // sous la flottaison (y < 0,16).
+  const strake = (p) => {
+    const row = Math.floor(p.my / 0.075), f = p.my / 0.075 - row;
+    if (p.my < 0.16 && p.face !== 'py') return f < 0.14 ? tar : mul(vnoise(p.mx * 6, p.my * 20, p.mz * 3, 1211) > 0.6 ? tarHi : tar, 1);
+    if (f < 0.14) return seam;
+    const off = hash(row, 3, 7, 1205) * 1.3;
+    const zz = (((p.mz + off) % 1.3) + 1.3) % 1.3;
+    if (zz < 0.022) return seam; // about de planche
+    if (f > 0.35 && f < 0.7 && BOAT_RIBS.some((rz) => Math.abs(p.mz - rz) < 0.022)) return p.face === 'px' || p.face === 'nx' ? copper : copperDk;
+    let c = grainZ(p, row);
+    // Virure de tonture (la plus haute) et liston : bois huilé plus sombre, qui dessine la ligne de la coque.
+    if (p.my > 0.43) c = mul(c, 0.78);
+    // Faces intérieures un peu plus sombres (ombre de la coque).
+    return (p.face === 'px' || p.face === 'nx') && Math.sign(p.mx) !== (p.face === 'px' ? 1 : -1) ? mul(c, 0.82) : c;
+  };
+  // Pièces transversales (étrave, tableau) : planches horizontales le long de x.
+  const crossPlank = (p) => {
+    if (p.my < 0.16) return tar;
+    const row = Math.floor(p.my / 0.075), f = p.my / 0.075 - row;
+    if (f < 0.14) return seam;
+    const g = vnoise(p.mx * 1.3, p.my * 34 + row * 7, p.mz * 5, 1213);
+    return mul(g > 0.7 ? dark : g < 0.24 ? light : base, 0.9 + 0.18 * hash(row, 11, 3, 1215));
+  };
+  const solid = (c) => (p) => mul(vnoise(p.mx * 4, p.my * 18, p.mz * 4, 1217) > 0.68 ? dark : c, 1);
+  const slats = (p) => (Math.abs(((p.mx + 0.3) % 0.1 + 0.1) % 0.1 - 0.05) > 0.042 ? seam : mul(inner, 0.9 + 0.2 * vnoise(p.mx * 3, 0, p.mz * 12, 1219)));
+  const thwart = (p) => {
+    if (p.face === 'py') return Math.abs(p.mz % 0.15) < 0.01 ? seam : mul(light, 0.92 + 0.12 * vnoise(p.mx * 14, 0, p.mz * 2, 1221));
+    return dark;
+  };
+  const gunwale = (p) => (p.face === 'py' ? mul(light, 0.95 + 0.1 * vnoise(0, 0, p.mz * 16, 1223)) : mul(dark, 0.75));
+  const ironPaint = (p) => (p.face === 'py' || p.y > 0.03 ? ironHi : iron);
+  const loom = (p) => {
+    const lx = Math.abs(p.mx) - 0.62; // distance à la dame de nage
+    if (lx < -0.18) return mul(rgb(0x5a3a22), 0.85 + 0.15 * vnoise(p.mx * 30, 0, 0, 1225)); // poignée polie par les mains
+    if (Math.abs(lx) < 0.05) return rgb(0x3a2a1a); // garniture de cuir
+    return mul(rgb(0xb89060), 0.9 + 0.12 * vnoise(p.mx * 6, p.my * 40, p.mz * 40, 1227));
+  };
+  const blade = (p) => (Math.abs(p.x) > 0.18 || Math.abs(p.y) > 0.07 ? rgb(0x7a5432) : mul(rgb(0xc8a070), 0.9 + 0.12 * vnoise(p.mx * 6, p.my * 22, 0, 1229)));
+  const rudder = (p) => (p.my < 0.16 ? tar : Math.abs(p.my - 0.4) < 0.02 ? iron : solid(dark)(p));
+  const parts = [
+    // Quille et fond.
+    { name: 'keel', size: [0.14, 0.08, 2.4], pivot: [0, 0.04, 0.02], paint: () => tar },
+    { name: 'bottom', size: [0.74, 0.1, 2.0], pivot: [0, 0.11, -0.02], paint: strake },
+    // Bordé à clin : chaque virure déborde à l'extérieur de celle du dessous.
+    { name: 'strake1L', size: [0.1, 0.16, 2.0], pivot: [0.41, 0.22, -0.02], paint: strake },
+    { name: 'strake1R', size: [0.1, 0.16, 2.0], pivot: [-0.41, 0.22, -0.02], paint: strake },
+    { name: 'strake2L', size: [0.1, 0.16, 2.12], pivot: [0.5, 0.36, 0.0], paint: strake },
+    { name: 'strake2R', size: [0.1, 0.16, 2.12], pivot: [-0.5, 0.36, 0.0], paint: strake },
+    { name: 'strake3L', size: [0.1, 0.15, 2.2], pivot: [0.59, 0.5, 0.02], paint: strake },
+    { name: 'strake3R', size: [0.1, 0.15, 2.2], pivot: [-0.59, 0.5, 0.02], paint: strake },
+    { name: 'gunwaleL', geo: 'gunwale', size: [0.16, 0.05, 2.2], pivot: [0.6, 0.6, 0.02], paint: gunwale },
+    { name: 'gunwaleR', geo: 'gunwale', size: [0.16, 0.05, 2.2], pivot: [-0.6, 0.6, 0.02] },
+    // Étrave en gradins (elle s'avance en montant) et étrave.
+    { name: 'bow1a', size: [0.72, 0.16, 0.14], pivot: [0, 0.22, 1.05], paint: crossPlank },
+    { name: 'bow1b', size: [0.4, 0.16, 0.12], pivot: [0, 0.22, 1.18], paint: crossPlank },
+    { name: 'bow2a', size: [0.9, 0.16, 0.14], pivot: [0, 0.36, 1.13], paint: crossPlank },
+    { name: 'bow2b', size: [0.5, 0.16, 0.12], pivot: [0, 0.36, 1.26], paint: crossPlank },
+    { name: 'bow3a', size: [1.08, 0.15, 0.14], pivot: [0, 0.5, 1.19], paint: crossPlank },
+    { name: 'bow3b', size: [0.64, 0.15, 0.12], pivot: [0, 0.5, 1.32], paint: crossPlank },
+    { name: 'bow3c', size: [0.26, 0.15, 0.1], pivot: [0, 0.5, 1.42], paint: crossPlank },
+    { name: 'bowDeck', size: [0.9, 0.04, 0.36], pivot: [0, 0.6, 1.22], paint: thwart },
+    { name: 'stem', size: [0.13, 0.72, 0.12], pivot: [0, 0.03, 1.24], center: [0, 0.34, 0], rot: [0.32, 0, 0], paint: (p) => (p.my < 0.16 ? tar : solid(dark)(p)) },
+    // Tableau arrière, gouvernail et sa barre.
+    { name: 'transom1', size: [0.74, 0.16, 0.1], pivot: [0, 0.22, -1.06], paint: crossPlank },
+    { name: 'transom2', size: [0.92, 0.16, 0.1], pivot: [0, 0.36, -1.1], paint: crossPlank },
+    { name: 'transom3', size: [1.1, 0.15, 0.1], pivot: [0, 0.5, -1.13], paint: crossPlank },
+    { name: 'rudder', size: [0.05, 0.56, 0.26], pivot: [0, 0.3, -1.3], paint: rudder },
+    { name: 'tiller', size: [0.05, 0.05, 0.4], pivot: [0, 0.6, -1.12], center: [0, 0, 0.16], rot: [-0.15, 0, 0], paint: (p) => mul(rgb(0x5a3a22), 0.9 + 0.2 * vnoise(0, 0, p.mz * 20, 1231)) },
+    // Intérieur : couples, plancher à lattes, bancs.
+    ...BOAT_RIBS.flatMap((z, i) => [
+      { name: `ribL${i}`, geo: 'rib', size: [0.05, 0.42, 0.06], pivot: [0.43, 0.37, z], paint: solid(inner) },
+      { name: `ribR${i}`, geo: 'rib', size: [0.05, 0.42, 0.06], pivot: [-0.43, 0.37, z] },
+    ]),
+    { name: 'floor', size: [0.6, 0.03, 1.7], pivot: [0, 0.175, 0], paint: slats },
+    { name: 'thwart', size: [1.02, 0.06, 0.3], pivot: [0, 0.42, -0.08], paint: thwart },
+    { name: 'sternSeat', size: [0.96, 0.06, 0.34], pivot: [0, 0.42, -0.84], paint: thwart },
+    { name: 'bowSeat', size: [0.86, 0.06, 0.2], pivot: [0, 0.44, 0.86], paint: thwart },
+    // Dames de nage et avirons (la rame tourne autour de sa dame : voir Vehicle.render).
+    { name: 'lockL', geo: 'lock', size: [0.06, 0.12, 0.06], pivot: [0.62, 0.68, 0.06], paint: ironPaint },
+    { name: 'lockR', geo: 'lock', size: [0.06, 0.12, 0.06], pivot: [-0.62, 0.68, 0.06] },
+    { name: 'oarL', geo: 'loomL', size: [1.75, 0.055, 0.055], pivot: [0.62, 0.68, 0.06], center: [0.45, 0, 0], rot: [0, 0.42, -0.36], paint: loom },
+    { name: 'oarR', geo: 'loomR', size: [1.75, 0.055, 0.055], pivot: [-0.62, 0.68, 0.06], center: [-0.45, 0, 0], rot: [0, -0.42, 0.36], paint: loom },
+    { name: 'bladeL', parent: 'oarL', geo: 'blade', size: [0.46, 0.18, 0.035], pivot: [1.3, 0, 0], center: [0.22, 0, 0], paint: blade },
+    { name: 'bladeR', parent: 'oarR', geo: 'blade', size: [0.46, 0.18, 0.035], pivot: [-1.3, 0, 0], center: [-0.22, 0, 0] },
+  ];
+  return { kind: 'vehicle', density: 16, atlas: 256, parts };
 }
 
+/**
+ * Wagonnet de mine : caisse de planches de chêne évasée vers le haut, cerclée de feuillards rivetés,
+ * cornières et rebord en fer, châssis sur deux essieux, quatre roues à rayons et boudin (elles tournent),
+ * tampons et maillons d'attelage, lanterne de mineur accrochée à l'avant.
+ */
 function wagonnet() {
-  const metal = rgb(0x8e9098), dark = rgb(0x5a5c62), rust = rgb(0x8a5a3a), wheel = rgb(0x2a2a2e);
-  const plate = (p) => (Math.abs(p.my * 10 - Math.round(p.my * 10)) < 0.1 ? dark : vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1211) > 0.78 ? rust : metal);
-  return {
-    kind: 'vehicle', density: 16,
-    parts: [
-      { name: 'floor', size: [0.9, 0.08, 1.1], pivot: [0, 0.18, 0], paint: () => dark },
-      { name: 'sideL', geo: 'side', size: [0.06, 0.5, 1.1], pivot: [0.42, 0.45, 0], paint: plate },
-      { name: 'sideR', geo: 'side', size: [0.06, 0.5, 1.1], pivot: [-0.42, 0.45, 0] },
-      { name: 'front', geo: 'end', size: [0.78, 0.5, 0.06], pivot: [0, 0.45, 0.52], paint: plate },
-      { name: 'back', geo: 'end', size: [0.78, 0.5, 0.06], pivot: [0, 0.45, -0.52] },
-      { name: 'wheelFL', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [0.43, 0.1, 0.35], paint: () => wheel },
-      { name: 'wheelFR', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [-0.43, 0.1, 0.35] },
-      { name: 'wheelBL', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [0.43, 0.1, -0.35] },
-      { name: 'wheelBR', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [-0.43, 0.1, -0.35] },
-    ],
+  const oak = rgb(0x8a6a42), oakDk = rgb(0x5e4428), oakLt = rgb(0xa8845a), seam = rgb(0x3a2816);
+  const iron = rgb(0x4e5158), ironDk = rgb(0x2e3036), ironHi = rgb(0x9a9ea8), rust = rgb(0x7a4a2a), rustLt = rgb(0x9a6034);
+  const rusty = (p, c) => {
+    const r = vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1241);
+    return r > 0.8 ? rustLt : r > 0.7 ? rust : c;
   };
+  // Planches horizontales (8 cm), joints sombres, veinage ; feuillards de fer rivetés à deux hauteurs.
+  const BANDS = [0.47, 0.8];
+  const wall = (p) => {
+    const band = BANDS.find((y) => Math.abs(p.my - y) < 0.032);
+    if (band !== undefined) {
+      const along = p.face === 'px' || p.face === 'nx' ? p.mz : p.mx;
+      const rivet = Math.abs(p.my - band) < 0.014 && Math.abs(((along + 1) % 0.16) - 0.08) < 0.016;
+      return rivet ? ironHi : rusty(p, Math.abs(p.my - band) > 0.024 ? ironDk : iron);
+    }
+    const row = Math.floor(p.my / 0.08), f = p.my / 0.08 - row;
+    if (f < 0.12) return seam;
+    const along = p.face === 'px' || p.face === 'nx' ? p.mz : p.mx;
+    const g = vnoise(along * 1.5 + row * 3, p.my * 30, row * 2.3, 1243);
+    let c = g > 0.7 ? oakDk : g < 0.24 ? oakLt : oak;
+    if (vnoise(along * 10, p.my * 10, row, 1245) > 0.9) c = seam; // nœud
+    c = mul(c, 0.88 + 0.2 * hash(row, Math.floor((along + 2) / 0.7), 1, 1247));
+    // Intérieur noirci par le minerai et la poussière.
+    const inside = (p.face === 'px' && p.mx < 0) || (p.face === 'nx' && p.mx > 0) || (p.face === 'pz' && p.mz < 0) || (p.face === 'nz' && p.mz > 0);
+    return inside ? mul(c, 0.62) : c;
+  };
+  const floor = (p) => (Math.abs(((p.mx + 1) % 0.14) - 0.07) > 0.062 ? seam : mul(oakDk, 0.75 + 0.2 * vnoise(p.mx * 4, 0, p.mz * 20, 1249)));
+  const ironPaint = (p) => rusty(p, p.face === 'py' ? ironHi : p.face === 'ny' ? ironDk : iron);
+  const rim = (p) => (p.face === 'py' ? (Math.abs(((p.mz + p.mx + 2) % 0.2) - 0.1) < 0.012 ? ironHi : mix(iron, ironHi, 0.4)) : rusty(p, iron));
+  // Roue : bandage d'acier luisant, boudin, rayons, moyeu ; entre les rayons, l'ombre du châssis.
+  const wheel = (p) => {
+    if (p.face !== 'px' && p.face !== 'nx') return mix(ironHi, iron, 0.3 + 0.4 * vnoise(p.my * 30, p.mz * 30, 0, 1251));
+    const r = Math.hypot(p.y, p.z), a = Math.atan2(p.y, p.z);
+    if (r > 0.15) return ironHi;           // bandage
+    if (r > 0.125) return iron;            // jante
+    if (r < 0.035) return r < 0.018 ? ironHi : iron; // moyeu et écrou
+    const spoke = Math.abs(((a / (Math.PI / 3)) % 1 + 1) % 1 - 0.5) > 0.36;
+    return spoke ? rusty(p, mix(iron, ironHi, 0.25)) : ironDk;
+  };
+  const beam = (p) => rusty(p, p.face === 'py' ? mix(oak, oakDk, 0.4) : oakDk);
+  const lantern = (p) => {
+    if (Math.abs(p.y) > 0.055) return ironDk;           // chapeau et socle
+    if (Math.abs(p.x) > 0.04 && Math.abs(p.z) > 0.04) return iron; // montants
+    return [255, 196, 96, 1];                           // flamme derrière le verre
+  };
+  const parts = [
+    // Châssis, essieux, roues.
+    { name: 'beamL', geo: 'beam', size: [0.1, 0.1, 1.26], pivot: [0.3, 0.3, 0], paint: beam },
+    { name: 'beamR', geo: 'beam', size: [0.1, 0.1, 1.26], pivot: [-0.3, 0.3, 0] },
+    { name: 'axleF', geo: 'axle', size: [0.74, 0.05, 0.05], pivot: [0, 0.17, 0.37], paint: ironPaint },
+    { name: 'axleB', geo: 'axle', size: [0.74, 0.05, 0.05], pivot: [0, 0.17, -0.37] },
+    ...[['FL', 0.33, 0.37], ['FR', -0.33, 0.37], ['BL', 0.33, -0.37], ['BR', -0.33, -0.37]].flatMap(([k, x, z]) => [
+      { name: `wheel${k}`, geo: 'wheel', size: [0.07, 0.34, 0.34], pivot: [x, 0.17, z], paint: wheel },
+      { name: `wheel${k}2`, parent: `wheel${k}`, geo: 'wheel2', size: [0.07, 0.34, 0.34], pivot: [0, 0, 0], rot: [Math.PI / 4, 0, 0], paint: wheel },
+    ]),
+    // Caisse évasée : parois basses, puis parois hautes un peu plus larges.
+    { name: 'floor', size: [0.84, 0.06, 1.12], pivot: [0, 0.38, 0], paint: floor },
+    { name: 'sideL', geo: 'sideLow', size: [0.06, 0.3, 1.12], pivot: [0.42, 0.56, 0], paint: wall },
+    { name: 'sideR', geo: 'sideLowR', size: [0.06, 0.3, 1.12], pivot: [-0.42, 0.56, 0], paint: wall },
+    { name: 'front', geo: 'endLow', size: [0.78, 0.3, 0.06], pivot: [0, 0.56, 0.53], paint: wall },
+    { name: 'back', geo: 'endLowB', size: [0.78, 0.3, 0.06], pivot: [0, 0.56, -0.53], paint: wall },
+    { name: 'sideL2', geo: 'sideHigh', size: [0.06, 0.26, 1.26], pivot: [0.48, 0.84, 0], paint: wall },
+    { name: 'sideR2', geo: 'sideHighR', size: [0.06, 0.26, 1.26], pivot: [-0.48, 0.84, 0], paint: wall },
+    { name: 'front2', geo: 'endHigh', size: [0.9, 0.26, 0.06], pivot: [0, 0.84, 0.6], paint: wall },
+    { name: 'back2', geo: 'endHighB', size: [0.9, 0.26, 0.06], pivot: [0, 0.84, -0.6], paint: wall },
+    // Rebord et cornières de fer.
+    { name: 'rimL', geo: 'rimS', size: [0.1, 0.05, 1.32], pivot: [0.48, 0.99, 0], paint: rim },
+    { name: 'rimR', geo: 'rimS', size: [0.1, 0.05, 1.32], pivot: [-0.48, 0.99, 0] },
+    { name: 'rimF', geo: 'rimE', size: [1.06, 0.05, 0.1], pivot: [0, 0.99, 0.6], paint: rim },
+    { name: 'rimB', geo: 'rimE', size: [1.06, 0.05, 0.1], pivot: [0, 0.99, -0.6] },
+    ...[[1, 1], [1, -1], [-1, 1], [-1, -1]].map(([sx, sz], i) => (
+      { name: `corner${i}`, geo: 'corner', size: [0.07, 0.6, 0.07], pivot: [sx * 0.49, 0.69, sz * 0.61], paint: ironPaint })),
+    // Tampons, attelage, lanterne.
+    { name: 'bufferF', geo: 'buffer', size: [0.72, 0.1, 0.08], pivot: [0, 0.3, 0.67], paint: beam },
+    { name: 'bufferB', geo: 'buffer', size: [0.72, 0.1, 0.08], pivot: [0, 0.3, -0.67] },
+    { name: 'linkF', geo: 'link', size: [0.06, 0.05, 0.14], pivot: [0, 0.3, 0.76], paint: ironPaint },
+    { name: 'linkB', geo: 'link', size: [0.06, 0.05, 0.14], pivot: [0, 0.3, -0.76] },
+    { name: 'hook', size: [0.03, 0.12, 0.03], pivot: [0.3, 1.04, 0.66], paint: () => ironDk },
+    { name: 'lantern', size: [0.12, 0.16, 0.12], pivot: [0.3, 0.92, 0.7], paint: lantern },
+  ];
+  return { kind: 'vehicle', density: 16, atlas: 256, parts };
 }
 
 /**
@@ -4142,6 +4300,24 @@ export function animateModel(model, s) {
       P.legR.rotation.x = P.legR.rotation.x * (1 - ride) - 1.05 * ride;
       P.legL.rotation.z = 0.5 * ride;
       P.legR.rotation.z = -0.5 * ride;
+      // Assis dans une barque ou un wagonnet : jambes allongées vers l'avant, genoux un peu écartés ;
+      // en ramant, les bras tirent les avirons d'avant en arrière.
+      const seat = s.seat ?? 0;
+      if (seat > 0) {
+        P.legL.rotation.x = P.legL.rotation.x * (1 - seat) - 1.45 * seat;
+        P.legR.rotation.x = P.legR.rotation.x * (1 - seat) - 1.45 * seat;
+        P.legL.rotation.z = 0.1 * seat;
+        P.legR.rotation.z = -0.1 * seat;
+        const row = s.row ?? 0;
+        if (row > 0.01) {
+          const ph = s.rowPhase ?? 0;
+          for (const [arm, side] of [[P.armL, 1], [P.armR, -1]]) {
+            arm.rotation.x = arm.rotation.x * (1 - row) + (-1.25 + Math.sin(ph) * 0.45) * row;
+            arm.rotation.z = arm.rotation.z * (1 - row) + side * 0.18 * row;
+          }
+          P.torso.rotation.x += Math.sin(ph) * 0.12 * row;
+        }
+      }
       break;
     }
     case 'zombie': {

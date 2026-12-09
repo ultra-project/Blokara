@@ -14465,7 +14465,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ]
    },
    "collision": false,
@@ -14495,7 +14499,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ]
    },
    "collision": false,
@@ -15388,7 +15396,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ],
     "powered": [
      false,
@@ -15423,7 +15435,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ],
     "powered": [
      false,
