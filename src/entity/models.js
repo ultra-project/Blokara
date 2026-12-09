@@ -3124,25 +3124,33 @@ export function animateModel(model, s) {
       const hold = s.holding ? 0.25 : 0;
       // Bras droit : balancement, puis le geste en cours.
       let rx = swing * 0.9 - hold, ry = 0, rz = 0.05;
-      if (kind === 'slash') { rx -= hit * 1.5; ry = -0.9 + 1.8 * (s.attack ?? 1); rz += hit * 0.5; ry *= hit; }
+      const sb = s.swingBody; // geste par images clés (vues du joueur) : armé, frappe, accompagnement
+      if (sb) { rx += sb.armX; ry += sb.armY; rz += sb.armZ; }
+      else if (kind === 'slash') { rx -= hit * 1.5; ry = -0.9 + 1.8 * (s.attack ?? 1); rz += hit * 0.5; ry *= hit; }
       else if (kind === 'chop') { rx -= hit * 2.6 - Math.max(0, (s.attack ?? 1) - 0.5) * 2; }
       else if (kind === 'thrust') { rx = rx * (1 - hit) - hit * 1.45; }
       else { rx -= hit * 1.6; ry = hit * 0.4; rz += hit * 0.2; }
       const level = -Math.PI / 2 - s.headPitch; // bras à l'horizontale du regard
-      rx = rx * (1 - aim) + level * aim;
-      ry = ry * (1 - aim) + 0.3 * aim; // vers l'intérieur
+      // Arc : le bras droit tire la corde vers la joue (il se replie vers le visage avec la tension), puis
+      // file vers l'arrière à la décoche.
+      const pull = s.bowString ?? 0, rel = s.bowRelease ?? 0;
+      rx = rx * (1 - aim) + (level - 0.05 * pull + 0.25 * rel) * aim;
+      ry = ry * (1 - aim) + (0.3 + 0.75 * pull - 0.5 * rel) * aim; // vers l'intérieur
       rx = rx * (1 - block) - 1.05 * block; ry = ry * (1 - block) + 0.55 * block;
       rx = rx * (1 - load) - 0.75 * load; ry = ry * (1 - load) + 0.35 * load;
       rx -= eat * 1.3 + drink * 1.6; ry += eat * 0.5 + drink * 0.45;
       P.armR.rotation.x = rx; P.armR.rotation.y = ry; P.armR.rotation.z = rz;
       // Bras gauche : il tient l'arc ou l'arbalète (le droit tire la corde) ou aide à charger.
       const lAim = Math.max(aim, load * 0.8);
-      P.armL.rotation.x = (-swing * 0.9 - 0.1 * sneak) * (1 - lAim) + (level - (s.bowString ?? 0) * 0.15) * aim - 0.9 * load;
+      P.armL.rotation.x = (-swing * 0.9 - 0.1 * sneak) * (1 - lAim) + (level - pull * 0.04 + rel * 0.3) * aim - 0.9 * load;
       P.armL.rotation.y = -0.45 * aim - 0.45 * load;
       P.armL.rotation.z = -0.05;
       P.torso.rotation.x = 0.45 * sneak;
-      P.torso.rotation.y = kind === 'slash' ? -hit * 0.5 : kind === 'chop' ? 0 : -hit * 0.35;
-      if (kind === 'chop') P.torso.rotation.x += hit * 0.25;
+      if (sb) { P.torso.rotation.y = sb.torsoY; P.torso.rotation.x += sb.torsoX; }
+      else {
+        P.torso.rotation.y = kind === 'slash' ? -hit * 0.5 : kind === 'chop' ? 0 : -hit * 0.35;
+        if (kind === 'chop') P.torso.rotation.x += hit * 0.25;
+      }
       // Marche : le corps monte et descend à chaque pas, les épaules tournent à l'opposé des hanches,
       // la tête reste stable. Au repos : respiration (épaules qui se soulèvent, bras qui s'écartent à peine).
       const amt = s.amount ?? 0;

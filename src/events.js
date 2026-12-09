@@ -14,7 +14,7 @@
 //   player:hurt  { amount, source }
 //   player:death { cause }
 //   player:eat   { id }
-//   player:swing {}                           coup dans le vide ou sur une créature
+//   player:swing { hit? }                     coup dans le vide ou sur une créature (hit : touchée)
 //   player:splash { x, y, z }                 entrée dans l'eau
 //   item:pickup  { id, count }
 //   mob:hurt     { mob, x, y, z, type }

@@ -211,7 +211,10 @@ export function buildHeldItem(key) {
 
 /** Teinte (0..1+) de tous les matériaux d'un objet tenu. */
 export function tintHeldItem(held, k) {
-  for (const m of held.materials) m.color.setScalar(k);
+  for (const m of held.materials) {
+    if (m.userData.base) m.color.copy(m.userData.base).multiplyScalar(k); // pièces colorées (arc 3D)
+    else m.color.setScalar(k);
+  }
 }
 
 export function disposeHeldItem(held) {

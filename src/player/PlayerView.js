@@ -4,19 +4,36 @@
 import * as THREE from 'three';
 import { buildModel, animateModel } from '../entity/models.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
+import { getItem } from '../items/items.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from './heldItem.js';
 import { applyArmor, tintArmor } from './armorModel.js';
 import { events } from '../events.js';
 import { BOW_FULL, CROSSBOW_LOAD } from '../gameplay/tir.js';
+import {
+  SWING_KIND, SWING_TIMES, COMBO_WINDOW, swingHand, swingCamera, swingBody, impactTime, Spring,
+  drawCurve, stringVibration, holdTremble, releaseFollow,
+} from './weaponAnim.js';
+import { buildBow, DRAW_LENGTH } from './bowModel.js';
 
 export const VIEWS = ['premiere', 'dos', 'face'];
 export const VIEW_NAMES = { premiere: 'Première personne', dos: 'Troisième personne (dos)', face: 'Troisième personne (face)' };
 const STORAGE_KEY = 'blokara.view';
 const THIRD_DISTANCE = 4;      // blocs entre les yeux et la caméra
-const SWING_TIME = 0.3;        // s : un coup de bras (outil, poing)
-// Geste selon l'arme : taille d'épée, coup de hache par-dessus l'épaule, estoc de lance, coup de poing.
-const SWING_KIND = { epee: 'slash', hache: 'chop', lance: 'thrust', marteau: 'chop', canne: 'chop' };
-const SWING_TIMES = { slash: 0.34, chop: 0.42, thrust: 0.3, punch: 0.25, default: SWING_TIME };
+const SWING_TIME = SWING_TIMES.default;
+const HIT_STOP = 0.065;        // s : arrêt sur image quand l'arme touche une créature
+const BLEND_TIME = 0.09;       // s : fondu entre deux gestes qui s'enchaînent
+// Arc à la 3e personne (repère du bras gauche : −Y le long du bras, +Z devant) : au repos, pendu vers le
+// bas, la corde contre le corps ; en visant (bras tendu), dressé, la corde vers l'archer.
+const BOW3_REST_Q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(
+  new THREE.Vector3(0, 0, -1), new THREE.Vector3(0, -1, 0), new THREE.Vector3(-1, 0, 0)));
+const BOW3_AIM_Q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(
+  new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(0, 1, 0)));
+const RELEASE_HOLD = 0.4;      // s : l'archer garde la pose après la décoche
+// Objets tenus sans poing visible (posture propre) ; point de prise le long de la diagonale de l'icône.
+const NOT_WIELDED = new Set(['arc', 'arbalete', 'bouclier']);
+const GRIP_AT = { lance: 0.22, canne: 0.36 };
+// Orientation du poing au repos (la lance pointe vers la cible, les autres lames vers le haut).
+const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
 const q1 = new THREE.Quaternion(), q2 = new THREE.Quaternion(), e1 = new THREE.Euler();
@@ -25,6 +42,9 @@ const SPRINT_FOV = 1.13;       // champ de vision élargi en sprint
 const FLY_FOV = 1.05;
 
 const ease = (a, b, k) => a + (b - a) * k;
+const _v1 = new THREE.Vector3(), _v2 = new THREE.Vector3(), _v3 = new THREE.Vector3(), _v4 = new THREE.Vector3();
+const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _c = new THREE.Vector3();
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion();
 
 /** Pose d'un objet tenu dans la main du modèle (repère du bras : −Y le long du bras, +Z devant). */
 export function placeInHand(held) {
@@ -66,7 +86,6 @@ export class PlayerView {
     this.thirdDist = THIRD_DISTANCE;
     this.lastYaw = player.yaw;
     this.lastPitch = player.pitch;
-    this.sway = new THREE.Vector2();
 
     // Modèle du joueur (3e personne).
     this.model = buildModel('joueur');
@@ -100,13 +119,88 @@ export class PlayerView {
     this.armHolder.add(this.arm);
     this.rig.add(this.armHolder);
     this.held1 = null;
+    // Objet tenu au poing : `grip` est la main (origine = centre du poing, +Y = sens de la lame).
+    this.grip = new THREE.Group();
+    this.rig.add(this.grip);
+    // Bras qui tiennent les armes à la 1re personne : posés chaque image de l'épaule (hors écran) au
+    // poing, pour que le bras suive l'arme sans jamais pivoter autour de la main.
+    const armsModel = buildModel('joueur');
+    this.weaponArmMaterial = armsModel.material;
+    this.armR1 = this.makeArmHolder(armsModel.parts.armR);
+    this.armL1 = this.makeArmHolder(armsModel.parts.armL);
+    // Arc 3D (1re et 3e personne), créé à la demande.
+    this.bow1 = null;
+    this.bow3 = null;
+    this.handSocketL = new THREE.Group(); // au bout du bras gauche (l'arc s'y tient)
+    this.handSocketL.position.set(0, -0.66, 0.02);
+    this.model.parts.armL.add(this.handSocketL);
 
-    events.on('player:swing', () => this.startSwing());
-    events.on('player:shoot', () => { this.kick = 1; });
+    // Geste en cours : côté (coup droit / revers), impact, fondu depuis la pose précédente.
+    this.clock = 0;
+    this.swingSide = 1;
+    this.swingEnd = -10;
+    this.swingHit = false;
+    this.impactDone = true;
+    this.hitStop = 0;
+    this.blend = 0;
+    this.handNow = [0, 0, 0, 0, 0, 0];
+    this.handFrom = [0, 0, 0, 0, 0, 0];
+    this.bodyNow = { armX: 0, armY: 0, armZ: 0, torsoY: 0, torsoX: 0 };
+    this.bodyFrom = { ...this.bodyNow };
+    this.camKick = [0, 0, 0];
+    // Inertie de l'arme (ressorts) : retard quand on tourne la tête, rebond à l'atterrissage, impact.
+    this.springs = {
+      x: new Spring(90, 13), y: new Spring(90, 13), roll: new Spring(70, 11),
+      fall: new Spring(110, 10), impact: new Spring(260, 18), shake: new Spring(300, 14),
+    };
+    this.yawVel = 0;
+    this.pitchVel = 0;
+    this.sprintAmt = 0;
+    // Arc : temps depuis la décoche, puissance du tir, temps passé à pleine tension.
+    this.releaseT = 10;
+    this.releasePower = 0;
+    this.heldFull = 0;
+    this.drawShown = 0;
+
+    events.on('player:swing', (e) => this.startSwing(false, !!e?.hit));
+    events.on('player:shoot', (e) => {
+      this.kick = 1;
+      if (e?.weapon === 'arc') { this.releaseT = 0; this.releasePower = e.power ?? 1; }
+    });
     events.on('fishing:cast', () => this.startSwing(true));
     events.on('fishing:reel', () => this.startSwing(true));
     events.on('block:place', (e) => { if (e.by === 'player') this.startSwing(); });
     events.on('player:hurt', (e) => { if ((e.amount ?? 1) > 0) this.hurtShake = 1; });
+    events.on('player:land', (e) => this.springs.fall.kick(-Math.min(3, 0.6 + (e.fall ?? 0) * 0.35)));
+    events.on('player:jump', () => this.springs.fall.kick(0.9));
+  }
+
+  /** Bras d'un modèle du joueur, prêt à être posé de l'épaule au poing (voir placeArm). */
+  makeArmHolder(arm) {
+    arm.removeFromParent();
+    arm.rotation.set(0, 0, 0);
+    arm.position.set(0, 0.6, 0); // le centre de la main (−0,6 sous l'épaule) tombe sur l'origine
+    const holder = new THREE.Group();
+    holder.add(arm);
+    holder.visible = false;
+    this.handScene.add(holder);
+    return holder;
+  }
+
+  /**
+   * Pose un bras : la main en `hand`, le bras remontant vers `shoulder` ; `twist` (direction) oriente le
+   * dos de la main. Repère de la scène de la main (celui de la caméra).
+   */
+  placeArm(holder, hand, shoulder, twist) {
+    const yAxis = _a.subVectors(shoulder, hand).normalize();
+    const zAxis = _b.copy(twist).addScaledVector(yAxis, -twist.dot(yAxis));
+    if (zAxis.lengthSq() < 1e-6) zAxis.set(0, 0, 1).addScaledVector(yAxis, -yAxis.z);
+    zAxis.normalize();
+    const xAxis = _c.crossVectors(yAxis, zAxis);
+    _m.makeBasis(xAxis, yAxis, zAxis);
+    holder.quaternion.setFromRotationMatrix(_m);
+    holder.position.copy(hand);
+    holder.visible = true;
   }
 
   get firstPerson() {
@@ -125,12 +219,23 @@ export class PlayerView {
     return VIEW_NAMES[this.view];
   }
 
-  startSwing(force = false) {
+  startSwing(force = false, hit = false) {
+    if (hit) this.swingHit = true;
     // Un nouveau coup ne repart qu'à mi-course du précédent (minage en continu : mouvement régulier).
     if (this.swing < 0.5 && !force) return;
     const item = this.player.heldItem;
-    this.swingKind = !item ? 'punch' : SWING_KIND[item.tool?.type] ?? 'default';
+    const kind = !item ? 'punch' : SWING_KIND[item.tool?.type] ?? 'default';
+    // Coups d'épée enchaînés : coup droit, revers, coup droit…
+    const chained = kind === 'slash' && this.swingKind === 'slash' && (this.swing < 1 || this.clock - this.swingEnd < COMBO_WINDOW);
+    this.swingSide = chained ? -this.swingSide : 1;
+    // Le nouveau geste part de la pose actuelle (fondu), pas d'un saut au repos.
+    this.handFrom = this.handNow.slice();
+    this.bodyFrom = { ...this.bodyNow };
+    this.blend = this.swing < 1 ? 1 : 0;
+    this.swingKind = kind;
     this.swing = 0;
+    this.swingHit = hit;
+    this.impactDone = false;
   }
 
   resize(w, h) {
@@ -161,9 +266,25 @@ export class PlayerView {
     this.walkAmount = ease(this.walkAmount, Math.min(1, walking / 4.3), Math.min(1, dt * 8));
 
     // Coup : en continu tant qu'on mine.
+    this.clock += dt;
     if (p.mouse?.left && p.mining?.key && !p.creative) this.startSwing();
-    this.swing = Math.min(1, this.swing + dt / (SWING_TIMES[this.swingKind] ?? SWING_TIME));
+    if (this.hitStop > 0) this.hitStop -= dt; // l'arme marque l'impact
+    else if (this.swing < 1) {
+      this.swing = Math.min(1, this.swing + dt / (SWING_TIMES[this.swingKind] ?? SWING_TIME));
+      if (this.swing >= 1) this.swingEnd = this.clock;
+    }
+    this.blend = Math.max(0, this.blend - dt / BLEND_TIME);
+    if (!this.impactDone && this.swing >= impactTime(this.swingKind, this.swingSide)) {
+      this.impactDone = true;
+      if (this.swingHit) {
+        this.hitStop = HIT_STOP;
+        this.springs.impact.kick(this.swingKind === 'chop' ? 2.2 : 1.6); // l'arme rebondit sur la cible
+        this.springs.shake.kick(1);
+      }
+    }
+    this.sampleSwing();
     this.kick = Math.max(0, this.kick - dt * 5);
+    this.releaseT += dt;
     this.updatePose(dt);
 
     // Changement d'objet tenu.
@@ -195,15 +316,32 @@ export class PlayerView {
     document.body.classList.toggle('view-face', !this.firstPerson && this.view === 'face');
   }
 
+  /** Pose du geste en cours (main, corps, caméra), avec fondu depuis le geste précédent. */
+  sampleSwing() {
+    const kind = this.swingKind, t = this.swing, side = this.swingSide;
+    const h = swingHand(kind, t, side, this.handNow);
+    const b = swingBody(kind, t, side);
+    const w = this.blend * this.blend * (3 - 2 * this.blend);
+    for (let i = 0; i < 6; i++) h[i] = ease(h[i], this.handFrom[i], w);
+    for (const n in b) this.bodyNow[n] = ease(b[n], this.bodyFrom[n], w);
+    swingCamera(kind, t, side, this.camKick);
+    for (let i = 0; i < 3; i++) this.camKick[i] *= 1 - w;
+  }
+
   /** Postures de l'objet tenu : arc, arbalète, bouclier, longue-vue, potion. */
   updatePose(dt) {
     const p = this.player;
     const item = p.heldItem;
     const key = item?.key;
     const drawing = p.drawing > 0 ? p.drawing : 0;
-    this.draw = key === 'arc' ? Math.min(1, drawing / BOW_FULL) : 0;
+    const raw = key === 'arc' ? Math.min(1, drawing / BOW_FULL) : 0;
+    this.bowDrawing = key === 'arc' && drawing > 0;
+    // La main ralentit à mesure que l'arc résiste ; à la décoche, la corde part d'un coup.
+    this.draw = drawCurve(raw);
+    this.heldFull = raw >= 1 ? this.heldFull + dt : 0;
+    if (key !== 'arc') this.releaseT = 10;
     const target = {
-      aim: key === 'arc' && drawing > 0 ? 1 : 0,
+      aim: this.bowDrawing || (key === 'arc' && this.releaseT < RELEASE_HOLD) ? 1 : 0,
       load: key === 'arbalete' && drawing > 0 ? 1 : 0,
       loaded: key === 'arbalete' && p.selectedStack?.loaded && !(drawing > 0) ? 1 : 0,
       block: p.blocking ? 1 : 0,
@@ -229,10 +367,24 @@ export class PlayerView {
     disposeHeldItem(this.held3);
     this.held1 = this.held3 = null;
     if (!this.heldKey) return;
+    if (this.heldKey === 'arc') {
+      // Arc en 3D : tenu dans la main gauche (1re et 3e personne), la droite tire la corde.
+      this.held1 = buildBow();
+      this.held3 = buildBow();
+      this.rig.add(this.held1.group);
+      this.handSocketL.add(this.held3.group);
+      this.held3.group.scale.setScalar(0.78);
+      return;
+    }
     this.held1 = buildHeldItem(this.heldKey);
     this.held3 = buildHeldItem(this.heldKey);
     if (this.held1.kind === 'none') { this.held1 = this.held3 = null; return; }
-    this.rig.add(this.held1.group);
+    const tool = getItem(this.heldKey)?.tool;
+    // Armes et outils : tenus au poing, bras visible ; le reste flotte devant soi comme avant.
+    this.held1.wield = !!tool && !NOT_WIELDED.has(tool.type);
+    this.held1.gripAt = GRIP_AT[tool?.type] ?? 0.42;
+    this.held1.gripRot = GRIP_ROT[tool?.type] ?? GRIP_ROT.default;
+    (this.held1.wield ? this.grip : this.rig).add(this.held1.group);
     this.handSocket.add(this.held3.group);
     placeInHand(this.held3);
   }
@@ -242,7 +394,15 @@ export class PlayerView {
     const p = this.player;
     const cam = this.camera;
     if (this.hurtShake > 0) cam.rotateZ(Math.sin(this.hurtShake * Math.PI) * 0.06 * (this.hurtShake > 0.5 ? 1 : 0.6));
-    if (this.firstPerson) return;
+    if (this.firstPerson) {
+      // Le corps accompagne le coup (tangage, lacet, roulis) ; secousse brève à l'impact, recul de l'arc.
+      const k = this.camKick, sh = this.springs.shake.x;
+      const rel = releaseFollow(this.releaseT) * this.releasePower;
+      cam.rotateX(k[0] + sh * 0.012 * Math.sin(this.clock * 90) + rel * 0.012);
+      cam.rotateY(k[1] + sh * 0.008 * Math.sin(this.clock * 70 + 1));
+      cam.rotateZ(k[2]);
+      return;
+    }
     const dir = p.lookDir;
     const back = this.view === 'dos' ? -1 : 1; // de dos : derrière le regard ; de face : devant
     const ray = dir.clone().multiplyScalar(back);
@@ -293,69 +453,93 @@ export class PlayerView {
       walk: this.walkDist * 2.4, amount: this.walkAmount * (p.sprinting ? 1.3 : 1),
       headYaw: diff, headPitch: p.pitch, time,
       attack: this.swing, swingKind: this.swingKind === 'punch' ? 'default' : this.swingKind,
+      swingBody: this.swing < 1 || this.blend > 0 ? this.bodyNow : null,
       airborne: !p.onGround, sneak: p.sneaking ? 1 : 0, holding: !!this.held3,
       eat: p.eating > 0 && !this.pose.drink ? 0.8 + Math.sin(time * 20) * 0.1 : 0,
       drink: this.pose.drink * (0.9 + Math.sin(time * 9) * 0.06),
-      aim: Math.max(this.pose.aim, this.pose.loaded), bowString: this.draw,
+      aim: Math.max(this.pose.aim, this.pose.loaded), bowString: this.bowDrawing ? this.draw : 0,
+      bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
     if (p.armor) applyArmor(this.model, p.armor.slots);
     tintArmor(this.model, k);
+    if (this.held3?.bow) this.updateBow3(this.held3);
     if (this.held3?.setLight) this.held3.setLight(this.skyLevel, this.blockLevel);
     else if (this.held3) tintHeldItem(this.held3, 0.3 + 0.75 * this.light);
+  }
+
+  /**
+   * Arc à la 3e personne, dans la main gauche : pendu le long de la jambe au repos, dressé à la verticale
+   * en visant ; la corde va jusqu'à la main droite qui la tire.
+   */
+  updateBow3(bow) {
+    const A = smooth(Math.min(1, this.pose.aim));
+    bow.group.quaternion.copy(BOW3_REST_Q).slerp(BOW3_AIM_Q, A);
+    bow.group.position.set(0, 0.02, 0.02);
+    const drawing = this.bowDrawing;
+    let nock = null;
+    if (drawing && A > 0.5) {
+      this.model.group.updateMatrixWorld(true);
+      const hand = this.model.parts.armR.localToWorld(_v4.set(0, -0.6, 0));
+      nock = bow.group.worldToLocal(hand);
+      // La corde ne se déforme que dans le plan de l'arc, et pas au-delà de l'allonge.
+      nock.x = Math.max(-0.06, Math.min(0.06, nock.x));
+      nock.y = Math.max(-0.1, Math.min(0.1, nock.y));
+      nock.z = Math.max(0.1, Math.min(0.1 + DRAW_LENGTH * 1.05, nock.z));
+    }
+    const vib = stringVibration(this.releaseT, this.releasePower);
+    bow.update({ draw: drawing ? this.draw : 0, vib, arrow: drawing && A > 0.6, nock });
   }
 
   /** Main et objet tenu à la 1re personne. */
   updateHand(dt, time) {
     const p = this.player;
-    // Retard de la main quand on tourne la tête.
+    const S = this.springs;
+    // Inertie : l'arme traîne derrière le regard (ressorts), puis revient en oscillant à peine.
     const dyaw = Math.atan2(Math.sin(p.yaw - this.lastYaw), Math.cos(p.yaw - this.lastYaw));
-    this.sway.x = ease(this.sway.x, Math.max(-0.12, Math.min(0.12, dyaw * 2)), Math.min(1, dt * 10));
-    this.sway.y = ease(this.sway.y, Math.max(-0.12, Math.min(0.12, (p.pitch - this.lastPitch) * 2)), Math.min(1, dt * 10));
+    const inv = 1 / Math.max(dt, 1e-3);
+    const kv = Math.min(1, dt * 25);
+    this.yawVel = ease(this.yawVel, dyaw * inv, kv);
+    this.pitchVel = ease(this.pitchVel, (p.pitch - this.lastPitch) * inv, kv);
     this.lastYaw = p.yaw; this.lastPitch = p.pitch;
+    const clamp = (v, m) => Math.max(-m, Math.min(m, v));
+    S.x.step(clamp(this.yawVel * 0.022, 0.11), dt);
+    S.y.step(clamp(-this.pitchVel * 0.022, 0.11), dt);
+    S.roll.step(clamp(-this.yawVel * 0.045, 0.22), dt);
+    S.fall.step(0, dt); S.impact.step(0, dt); S.shake.step(0, dt);
+    this.sprintAmt = ease(this.sprintAmt, p.sprinting && this.walkAmount > 0.4 && !p.flying ? 1 : 0, Math.min(1, dt * 6));
 
+    const held = this.held1;
+    const bow = held?.bow ? held : null;
+    const wield = !!held?.wield;
     const bobPhase = this.walkDist * 2.4;
     const P = this.pose;
     const busy = Math.max(P.aim, P.load, P.loaded, P.block, P.drink);
-    const bob = this.walkAmount * (1 - 0.7 * busy);
-    const s = this.swing < 1 ? this.swing : 1;
-    const env = Math.sin(s * Math.PI);              // 0 → 1 → 0
-    const swingB = Math.sin(Math.sqrt(s) * Math.PI); // départ plus vif
+    const bob = this.walkAmount * (1 - 0.75 * busy);
+    const run = this.sprintAmt * (1 - busy);
+    const h = this.handNow;
     const eat = p.eating > 0 && !P.drink ? Math.min(1, p.eating * 4) : 0;
-    const drop = this.equip;
+    const drop = smooth(Math.min(1, this.equip));
     // Après un coup, l'arme remonte à mesure que l'attaque se recharge.
     const cooldown = p.lastAttack > -10 ? 1 - (p.attackCharge ?? 1) : 0;
     const shake = (amp, f) => Math.sin(time * f) * amp;
+    const breath = Math.sin(time * 1.7) * (1 - this.walkAmount);
 
-    // Position et rotation de base, puis geste en cours.
-    let x = 0.5, y = -0.4, z = -0.9, rx = 0, ry = 0, rz = 0;
-    switch (this.swingKind) {
-      case 'slash': { // taille : de la droite vers la gauche, lame inclinée
-        const a = smooth(s);
-        x += (0.2 - 0.75 * a) * env; y += 0.12 * env; z -= 0.12 * env;
-        ry += (0.9 - 1.2 * a) * env; rz += (-0.8 + 1.6 * a) * env; rx -= 0.5 * env;
-        break;
-      }
-      case 'chop': { // on lève l'arme puis on l'abat
-        const lift = 1.6 * env * (1 - 2.6 * s);
-        rx += lift; y += 0.18 * env - 0.1 * Math.max(0, -lift); z -= 0.1 * env; x -= 0.12 * env;
-        break;
-      }
-      case 'thrust': case 'punch': { // estoc, coup de poing : droit devant
-        const jab = Math.sin(Math.min(1, s * 1.6) * Math.PI) * (s < 0.6 ? 1 : 0.6);
-        z -= 0.38 * jab; x -= 0.18 * jab; y += 0.06 * jab; rx -= 0.2 * jab;
-        break;
-      }
-      default: // outils : coup vers le bas et vers la gauche
-        x -= swingB * 0.22; y += swingB * 0.12; z -= env * 0.12;
-        rx -= env * 0.9; ry += swingB * 0.35; rz -= env * 0.25;
-    }
-    // Arc bandé : au centre, tiré vers soi, tremblant à pleine tension.
-    const tremble = this.draw >= 1 ? 1 : 0;
-    x = ease(x, 0.16 + shake(0.004, 47) * tremble, P.aim); y = ease(y, -0.27 + shake(0.004, 39) * tremble, P.aim);
-    z = ease(z, -0.78 + 0.07 * this.draw, P.aim);
+    // Pose de repos selon l'objet, puis le geste en cours (courbes d'images clés).
+    let x = 0.5, y = -0.4, z = -0.9;
+    if (wield) { x = 0.4; y = -0.35; z = -0.8; }
+    if (bow) { x = -0.34; y = -0.36; z = -0.95; }
+    x += h[0]; y += h[1]; z += h[2];
+    let rx = h[3], ry = h[4], rz = h[5];
+    // Marche (trajet en huit), course (arme abaissée et penchée), respiration au repos.
+    const amp = 1 + 0.7 * this.sprintAmt;
+    x += Math.sin(bobPhase) * 0.035 * bob * amp;
+    y -= Math.abs(Math.cos(bobPhase)) * 0.04 * bob * amp;
+    rz += Math.sin(bobPhase) * 0.035 * bob * amp;
+    x += 0.05 * run; y -= 0.07 * run; rx -= 0.25 * run; rz -= 0.3 * run; ry += 0.15 * run;
+    y += breath * 0.006; rx += breath * 0.012;
     // Arbalète : en chargement, relevée contre soi et secouée ; chargée, tenue à plat pour viser.
     x = ease(x, 0.3 + shake(0.008, 33), P.load); y = ease(y, -0.5, P.load); z = ease(z, -0.72, P.load);
     rx += (0.55 + shake(0.03, 21)) * P.load;
@@ -366,31 +550,62 @@ export class PlayerView {
     x = ease(x, 0.16, P.drink); y = ease(y, -0.2 + Math.abs(shake(0.03, 9)), P.drink); z = ease(z, -0.55, P.drink);
     rx += 0.95 * P.drink;
 
+    // Arc : de la hanche à la ligne de visée ; la main d'arc pousse pendant que l'autre tire ; à pleine
+    // tension le bras fatigue et tremble ; à la décoche l'arc part en avant et bascule.
+    const rel = releaseFollow(this.releaseT) * this.releasePower;
+    if (bow) {
+      const A = smooth(P.aim);
+      const [tx, ty] = holdTremble(time, this.heldFull);
+      // Visée : la flèche passe sous l'œil et file vers le réticule ; l'arc est un peu incliné.
+      x = ease(x, -0.1 + tx * 0.004, A);
+      y = ease(y, -0.07 + ty * 0.004, A);
+      z = ease(z, -0.95 - 0.03 * this.draw - 0.06 * rel, A);
+      rx = ease(rx, -0.3, 1 - A); ry = ease(ry, 0.7, 1 - A); rz = ease(rz, 0.45, 1 - A);
+      rx += A * (0.02 - 0.45 * rel); ry += A * 0.06; rz += A * (-0.2 + 0.12 * rel);
+    }
+
     const r = this.rig;
     r.position.set(
-      x + Math.sin(bobPhase) * 0.035 * bob + this.sway.x * 0.4 - eat * 0.3,
-      y - Math.abs(Math.cos(bobPhase)) * 0.035 * bob - this.sway.y * 0.4 - drop * 0.6 - cooldown * 0.25
+      x + S.x.x - eat * 0.3,
+      y + S.y.x + S.fall.x * 0.05 + clamp(-p.velocity.y * 0.004, 0.04) - drop * 0.6 - cooldown * 0.22
         + eat * (0.12 + Math.abs(Math.sin(time * 18)) * 0.05),
-      z + 0.12 * this.kick,
+      z + 0.12 * this.kick * (bow ? 0 : 1) + S.impact.x * 0.035,
     );
-    r.rotation.set(rx + 0.35 * this.kick, ry + eat * 0.6, rz);
+    // Armes au poing : roulis appliqué en dernier, dans le plan de l'écran (la lame balaie la vue).
+    r.rotation.order = wield ? 'ZYX' : 'XYZ';
+    r.rotation.set(
+      rx + 0.35 * this.kick * (bow ? 0 : 1) + drop * 0.9 - cooldown * 0.25 + S.impact.x * 0.14,
+      ry + eat * 0.6,
+      rz + S.roll.x,
+    );
     r.visible = P.zoom < 0.5; // longue-vue à l'œil : on ne voit plus la main
 
-    const held = this.held1;
     this.armHolder.visible = !held;
-    if (held) {
+    this.armR1.visible = false;
+    this.armL1.visible = false;
+    if (held && bow) this.updateBow1(held, rel);
+    else if (held) {
       const g = held.group;
       if (held.kind === 'block') {
         g.scale.setScalar(0.3);
         g.position.set(0, 0, 0);
         g.rotation.set(0, Math.PI / 4, 0);
+      } else if (wield) {
+        // Au poing : la lame dans l'axe +Y de la main, le manche serré au point de prise.
+        const sc = 0.56;
+        g.scale.setScalar(sc);
+        g.rotation.set(0, 0, Math.PI / 4);
+        g.position.set(0, held.gripAt * sc, 0);
+        this.grip.rotation.set(...held.gripRot);
+        r.updateMatrixWorld(true);
+        this.grip.getWorldPosition(_v4);
+        const twist = _v1.set(0, 0, 1).applyQuaternion(this.grip.getWorldQuaternion(_q)).clone();
+        this.armR1.scale.setScalar(1);
+        this.placeArm(this.armR1, _v4, _v2.set(0.68, -1.0, 0.15), twist);
       } else {
-        g.scale.setScalar(0.5 - 0.08 * P.aim);
+        g.scale.setScalar(0.5);
         g.position.set(0.02, 0.1, 0.05);
-        // Outil : manche dans la main en bas, pointe vers le haut et vers l'avant.
-        g.quaternion.setFromEuler(e1.set(0, -Math.PI / 2 + 0.25, held.tool ? 0.35 : 0.2));
-        // Arc bandé : on voit le bois de face, la corde vers soi.
-        if (P.aim > 0.01) g.quaternion.slerp(q2.setFromEuler(e1.set(0, -Math.PI / 2 + 0.75, -0.3)), P.aim);
+        g.quaternion.setFromEuler(e1.set(0, -Math.PI / 2 + 0.25, 0.2));
         // Arbalète : couchée à plat, les branches devant.
         const flat = Math.max(P.load, P.loaded);
         if (flat > 0.01) g.quaternion.slerp(q2.setFromEuler(e1.set(-Math.PI / 2 + 0.25, 0, -Math.PI / 4)), flat);
@@ -403,20 +618,15 @@ export class PlayerView {
       this.armHolder.rotation.set(1.85, 0.25, 0.3);
       this.armHolder.scale.setScalar(1);
     }
-    // Flèche encochée : elle recule avec la corde ; sur l'arbalète chargée, posée dans l'axe.
-    const showArrow = (P.aim > 0.5 && this.draw > 0.05) || P.loaded > 0.5;
-    if (showArrow || this.arrow1) {
+    // Carreau posé dans l'axe de l'arbalète chargée.
+    const showBolt = P.loaded > 0.5 && !bow;
+    if (showBolt || this.arrow1) {
       const a = this.ensureArrow();
-      a.group.visible = showArrow;
-      if (showArrow) {
+      a.group.visible = showBolt;
+      if (showBolt) {
         a.group.scale.setScalar(0.42);
-        if (P.loaded > 0.5) {
-          a.group.position.set(0.0, 0.07, -0.02);
-          a.group.rotation.set(0, Math.PI / 2, -Math.PI / 4);
-        } else {
-          a.group.position.set(-0.02, 0.1, -0.12 + 0.2 * this.draw);
-          a.group.rotation.set(0, Math.PI / 2, -Math.PI / 4);
-        }
+        a.group.position.set(0.0, 0.07, -0.02);
+        a.group.rotation.set(0, Math.PI / 2, -Math.PI / 4);
         tintHeldItem(a, 0.22 + 0.9 * this.light);
       }
     }
@@ -428,6 +638,35 @@ export class PlayerView {
     if (held?.setLight) held.setLight(this.skyLevel, this.blockLevel);
     else if (held) tintHeldItem(held, k);
     this.armMaterial.color.setScalar(k);
+    this.weaponArmMaterial.color.setScalar(k);
+  }
+
+  /** Arc à la 1re personne : branches, corde tirée par la main droite, flèche encochée, décoche. */
+  updateBow1(bow, rel) {
+    const P = this.pose;
+    const g = bow.group;
+    g.scale.setScalar(1.05);
+    g.position.set(0, 0, 0);
+    g.rotation.set(0, 0, 0);
+    this.rig.updateMatrixWorld(true);
+    const drawing = this.bowDrawing;
+    const vib = stringVibration(this.releaseT, this.releasePower);
+    const nock = bow.update({ draw: drawing ? this.draw : 0, vib, arrow: drawing && P.aim > 0.6 });
+    // Main d'arc : poing serré sur la poignée.
+    g.getWorldPosition(_v4);
+    const bowQ = g.getWorldQuaternion(_q);
+    this.armL1.scale.setScalar(0.8);
+    this.placeArm(this.armL1, _v4, _v2.set(-0.55, -1.05, 0.1), _v1.set(1, 0, 0).applyQuaternion(bowQ).clone());
+    // Main de corde : à l'encoche pendant le bandage, puis elle file vers l'arrière à la décoche.
+    const show = P.aim > 0.35 && (drawing || this.releaseT < RELEASE_HOLD);
+    if (!show) return;
+    const hand = _v3.copy(nock).applyMatrix4(g.matrixWorld);
+    if (drawing) (this.anchor ??= new THREE.Vector3()).copy(hand);
+    else if (this.anchor) hand.copy(this.anchor).add(_v2.set(0.09, 0.015, 0.11).multiplyScalar(rel / Math.max(0.2, this.releasePower)));
+    hand.y -= 0.035; // les doigts accrochent la corde, le poing est juste dessous
+    const shoulder = _v2.set(0.6, -0.3, 0.45).add(hand);
+    this.armR1.scale.setScalar(0.6);
+    this.placeArm(this.armR1, hand.clone(), shoulder.clone(), _v1.set(0, 0, -1));
   }
 
   copyWorldLights() {
