@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "offline.js"
+community: "ambience.js"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/ambiencejs
 ---
 
 # BIG_FIRE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ambience.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/ambiencejs

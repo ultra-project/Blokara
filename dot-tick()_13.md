@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "EntityManager"
-location: "L49"
+community: "Mob.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_12]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Mobjs

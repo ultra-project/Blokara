@@ -8,12 +8,12 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_107]] - code - src/render/Quality.js
+- [[dot-constructor()_108]] - code - src/render/Quality.js
 - [[dot-level()_1]] - code - src/render/Quality.js
 - [[dot-reset()_3]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
-- [[dot-step()_7]] - code - src/render/Quality.js
-- [[dot-tick()_51]] - code - src/render/Quality.js
+- [[dot-step()_6]] - code - src/render/Quality.js
+- [[dot-tick()_48]] - code - src/render/Quality.js
 - [[QUALITY_IDS]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js

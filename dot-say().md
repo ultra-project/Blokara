@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "behaviors.js"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/behaviorsjs
 ---
 
 # .say()
 
 ## Connections
-- [[dot-start()_7]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-start()_19]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[dot-wake()]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

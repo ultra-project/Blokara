@@ -1,21 +1,21 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
-location: "L647"
+community: ".updateTarget"
+location: "L701"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/updateTarget
 ---
 
 # .updateTarget()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 - [[unionBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/updateTarget

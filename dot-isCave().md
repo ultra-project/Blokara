@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator"
+community: "withState"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/withState
 ---
 
 # .isCave()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/withState

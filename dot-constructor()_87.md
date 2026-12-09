@@ -1,17 +1,20 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

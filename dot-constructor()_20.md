@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "events.js"
-location: "L53"
+community: "Mob.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

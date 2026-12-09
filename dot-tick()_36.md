@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Arrow.js"
-location: "L44"
+community: "TemptGoal"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrowjs
+  - community/TemptGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrowjs
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

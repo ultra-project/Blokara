@@ -12,7 +12,7 @@ tags:
 # clockText()
 
 ## Connections
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `contains` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[pauseInfoHtml()]] - `calls` [EXTRACTED]

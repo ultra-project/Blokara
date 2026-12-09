@@ -1,19 +1,25 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "WaterfallFX"
-location: "L15"
+community: "portal.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/portaljs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[waterfalls.js]] - `contains` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-burnFrame()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-geyser()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/portaljs

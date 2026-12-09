@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "water.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/withState
 ---
 
 # water.js
@@ -17,8 +17,8 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DX_1]] - `contains` [EXTRACTED]
-- [[DZ_1]] - `contains` [EXTRACTED]
+- [[DX_2]] - `contains` [EXTRACTED]
+- [[DZ_2]] - `contains` [EXTRACTED]
 - [[LAVA_FALLING]] - `contains` [EXTRACTED]
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
@@ -43,8 +43,8 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[placeCaveFalls()]] - `contains` [EXTRACTED]
 - [[placeWaterfalls()]] - `contains` [EXTRACTED]
-- [[smooth()_5]] - `contains` [EXTRACTED]
+- [[smooth()_2]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/withState

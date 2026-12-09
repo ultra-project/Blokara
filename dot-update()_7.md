@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "survie.test.js"
-location: "L135"
+community: "Vehicle.js"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/survietestjs
+  - graphify/INFERRED
+  - community/Vehiclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/INFERRED #community/Vehiclejs

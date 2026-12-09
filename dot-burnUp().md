@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-ember()]] - `calls` [EXTRACTED]
 - [[dot-fireSmoke()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

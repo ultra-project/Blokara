@@ -1,18 +1,22 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "water.js"
-location: "L15"
+community: ".updateHand"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/updateHand
 ---
 
 # smooth()
 
 ## Connections
-- [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[water.js]] - `contains` [EXTRACTED]
+- [[dot-gripPole()]] - `calls` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/updateHand

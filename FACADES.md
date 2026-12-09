@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "EliseCity.js"
+community: "hash2D"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseCityjs
+  - community/hash2D
 ---
 
 # FACADES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EliseCity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseCityjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "LucineGoal"
+community: "Mob.js"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Mobjs
 ---
 
 # .drop()
 
 ## Connections
-- [[dot-stop()_19]] - `calls` [EXTRACTED]
-- [[dot-tick()_26]] - `calls` [EXTRACTED]
+- [[dot-stop()_12]] - `calls` [EXTRACTED]
+- [[dot-tick()_14]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

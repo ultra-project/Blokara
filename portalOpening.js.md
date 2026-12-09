@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "offline.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/offlinejs
 ---
 
 # portalOpening.js
@@ -19,7 +19,7 @@ tags:
 - [[HIT_STOP]] - `contains` [EXTRACTED]
 - [[PortalOpening]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[STYLES]] - `contains` [EXTRACTED]
+- [[STYLES_1]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildHeldItem()]] - `imports` [EXTRACTED]
@@ -47,10 +47,10 @@ tags:
 - [[portalFlameSound()]] - `imports` [EXTRACTED]
 - [[portalOpenSound()]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[rnd()_1]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
 - [[smooth()]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

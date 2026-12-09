@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "t"
+community: "Player.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Playerjs
 ---
 
 # rng()
 
 ## Connections
-- [[TradeScreen.js]] - `contains` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[enchantFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Playerjs

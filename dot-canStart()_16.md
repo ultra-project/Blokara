@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "findGround"
-location: "L333"
+community: "Mob.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/Mobjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-sheltered()]] - `calls` [EXTRACTED]
-- [[GoHomeGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/Mobjs

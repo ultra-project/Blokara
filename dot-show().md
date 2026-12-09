@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "buildModel"
+community: "ItemEntity.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/ItemEntityjs
 ---
 
 # .show()
@@ -20,4 +20,4 @@ tags:
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

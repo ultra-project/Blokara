@@ -32,20 +32,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_species.js]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 3 edges to [[_COMMUNITY_commerce.js]]
 - 3 edges to [[_COMMUNITY_attelage.js]]
 - 3 edges to [[_COMMUNITY_morts-vivants.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_profondeurs.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
 - 2 edges to [[_COMMUNITY_illageois.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[hooks.js]] - degree 9, connects to 6 communities
 - [[ENTITY_TICKERS]] - degree 8, connects to 6 communities
-- [[faune.js]] - degree 20, connects to 4 communities
 - [[MOB_INTERACTIONS]] - degree 6, connects to 4 communities
+- [[faune.js]] - degree 20, connects to 3 communities
 - [[metamorphose()]] - degree 5, connects to 1 community

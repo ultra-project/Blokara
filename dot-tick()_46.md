@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "buildGoals"
-location: "L153"
+community: "Player.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Playerjs
 ---
 
 # .tick()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L811"
+location: "L840"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,13 +13,14 @@ tags:
 
 ## Connections
 - [[SAME_MODEL()]] - `calls` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[boxStyleColor()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[connectionMask()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
+- [[poleMask()]] - `calls` [EXTRACTED]
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 - [[pushFire()]] - `calls` [EXTRACTED]

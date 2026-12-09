@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "water.js"
-location: "L1180"
+community: "mesher.js"
+location: "L1216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/mesherjs
 ---
 
 # WATER_FALL_FLAG
@@ -15,4 +15,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

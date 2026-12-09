@@ -1,28 +1,45 @@
 ---
 type: community
-members: 15
+members: 32
 ---
 
 # Keybinds
 
-**Members:** 15 nodes
+**Members:** 32 nodes
 
 ## Members
 - [[dot-codesFor()]] - code - src/input/keybinds.js
-- [[dot-constructor()_4]] - code - src/input/keybinds.js
+- [[dot-constructor()_88]] - code - src/input/keybinds.js
 - [[dot-emit()]] - code - src/input/keybinds.js
-- [[dot-get()]] - code - src/input/keybinds.js
+- [[dot-get()_4]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
 - [[dot-isDown()]] - code - src/input/keybinds.js
 - [[dot-label()]] - code - src/input/keybinds.js
 - [[dot-labelFor()]] - code - src/input/keybinds.js
 - [[dot-matches()]] - code - src/input/keybinds.js
-- [[dot-onChange()]] - code - src/input/keybinds.js
+- [[dot-onChange()_2]] - code - src/input/keybinds.js
 - [[dot-rebuild()]] - code - src/input/keybinds.js
-- [[dot-reset()]] - code - src/input/keybinds.js
-- [[dot-save()]] - code - src/input/keybinds.js
-- [[dot-set()]] - code - src/input/keybinds.js
+- [[dot-reset()_2]] - code - src/input/keybinds.js
+- [[dot-save()_2]] - code - src/input/keybinds.js
+- [[dot-set()_3]] - code - src/input/keybinds.js
+- [[ACTIONS]] - code - src/input/keybinds.js
+- [[BY_ID]] - code - src/input/keybinds.js
 - [[Keybinds]] - code - src/input/keybinds.js
+- [[NAMES]] - code - src/input/keybinds.js
+- [[STEPS_2]] - code - src/ui/Tutorial.js
+- [[Tutorial.js]] - code - src/ui/Tutorial.js
+- [[createRoot()]] - code - src/ui/Tutorial.js
+- [[defaultBindings()]] - code - src/input/keybinds.js
+- [[esc()]] - code - src/ui/Tutorial.js
+- [[fakeEvents()]] - code - tests/keybinds.test.js
+- [[kbd()]] - code - src/ui/Tutorial.js
+- [[keybinds_1]] - code - src/input/keybinds.js
+- [[keybinds.js]] - code - src/input/keybinds.js
+- [[keybinds.test.js]] - code - tests/keybinds.test.js
+- [[load()]] - code - src/input/keybinds.js
+- [[ls()]] - code - src/input/keybinds.js
+- [[memoryStorage()]] - code - tests/keybinds.test.js
+- [[safeStorage()]] - code - src/ui/Tutorial.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_keybinds.js]]
-- 2 edges to [[_COMMUNITY_Options.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_Menus.js]]
+- 6 edges to [[_COMMUNITY_Options.js]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_Menus.js]]
+- 3 edges to [[_COMMUNITY_Tutorial]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[Keybinds]] - degree 21, connects to 5 communities
-- [[dot-reset()]] - degree 5, connects to 1 community
-- [[dot-constructor()_4]] - degree 4, connects to 1 community
-- [[dot-label()]] - degree 3, connects to 1 community
+- [[Keybinds]] - degree 21, connects to 4 communities
+- [[keybinds.js]] - degree 15, connects to 4 communities
+- [[keybinds_1]] - degree 6, connects to 4 communities
+- [[Tutorial.js]] - degree 13, connects to 3 communities
+- [[keybinds.test.js]] - degree 11, connects to 2 communities

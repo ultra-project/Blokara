@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "elise-ville.test.js"
+community: "hash2D"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/hash2D
 ---
 
 # ELISE_BIOME_NAMES_FR
@@ -16,4 +16,4 @@ tags:
 - [[elise-ville.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-dropMesh()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
 - [[dot-place()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockAnimations

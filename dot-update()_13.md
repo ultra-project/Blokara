@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "enchantTable.js"
-location: "L580"
+community: "BlockReader"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

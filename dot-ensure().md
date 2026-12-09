@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[newBrewingStand()]] - `calls` [EXTRACTED]
 

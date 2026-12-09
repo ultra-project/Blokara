@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-constructor()_121]] - `calls` [EXTRACTED]
-- [[dot-open()_10]] - `calls` [EXTRACTED]
+- [[dot-open()_9]] - `calls` [EXTRACTED]
 - [[dot-startSign()]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]

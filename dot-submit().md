@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "InventoryScreen"
+community: "Chat"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Chat
 ---
 
 # .submit()
 
 ## Connections
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_2]] - `calls` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_42]] - `calls` [EXTRACTED]
 - [[Chat]] - `method` [EXTRACTED]
 - [[runCommand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Chat

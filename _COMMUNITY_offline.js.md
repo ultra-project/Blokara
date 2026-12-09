@@ -1,48 +1,49 @@
 ---
 type: community
-members: 35
+members: 36
 ---
 
 # offline.js
 
-**Members:** 35 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_3]] - code - src/audio/ambience.js
-- [[dot-constructor()_68]] - code - src/audio/ambience.js
-- [[dot-update()_18]] - code - src/audio/ambience.js
-- [[ALIASES_1]] - code - src/audio/mobVoices.js
-- [[Ambience]] - code - src/audio/ambience.js
-- [[BIG_FIRE]] - code - src/audio/ambience.js
-- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
-- [[RECIPES]] - code - src/audio/offline.js
-- [[VOICES]] - code - src/audio/mobVoices.js
-- [[ambience.js]] - code - src/audio/ambience.js
-- [[birdSong()]] - code - src/audio/ambience.js
-- [[bubblesSound()]] - code - src/audio/ambience.js
-- [[caveWhisper()]] - code - src/audio/ambience.js
-- [[clack()]] - code - src/audio/mobVoices.js
-- [[cricketSound()]] - code - src/audio/ambience.js
-- [[defaultVoice()]] - code - src/audio/mobVoices.js
-- [[dripSound()]] - code - src/audio/ambience.js
-- [[filter()]] - code - src/audio/synth.js
-- [[fireSound()]] - code - src/audio/ambience.js
-- [[hash01()]] - code - src/audio/mobVoices.js
-- [[hiss()]] - code - src/audio/mobVoices.js
-- [[lavaSound()]] - code - src/audio/ambience.js
-- [[mobVoice()]] - code - src/audio/mobVoices.js
-- [[mobVoices.js]] - code - src/audio/mobVoices.js
-- [[noiseBuffer()]] - code - src/audio/synth.js
+- [[FIRST_DELAY]] - code - src/audio/music.js
+- [[HIT_STOP]] - code - src/render/portalOpening.js
+- [[LENGTHS]] - code - src/audio/music.js
+- [[MOODS]] - code - src/audio/music.js
+- [[PAD_HARMONICS]] - code - src/audio/music.js
+- [[PIANO_HARMONICS]] - code - src/audio/music.js
+- [[RECIPES_1]] - code - src/audio/offline.js
+- [[SILENCE]] - code - src/audio/music.js
+- [[STEPS_1]] - code - src/audio/music.js
+- [[STYLES_1]] - code - src/render/portalOpening.js
+- [[bell()]] - code - src/audio/music.js
+- [[composePiece()]] - code - src/audio/music.js
+- [[createMusicBus()]] - code - src/audio/music.js
+- [[demonGrowlSound()]] - code - src/audio/synth.js
+- [[demonRoarSound()]] - code - src/audio/synth.js
+- [[drone()]] - code - src/audio/music.js
+- [[echo()]] - code - src/audio/synth.js
+- [[encodeWav()]] - code - src/audio/offline.js
+- [[gavelSlamSound()]] - code - src/audio/synth.js
+- [[heartbeatSound()]] - code - src/audio/synth.js
+- [[midiToFreq()]] - code - src/audio/music.js
+- [[music.js]] - code - src/audio/music.js
+- [[nearestIndex()]] - code - src/audio/music.js
 - [[offline.js]] - code - src/audio/offline.js
-- [[pick()_1]] - code - src/audio/synth.js
-- [[rumbleSound()]] - code - src/audio/ambience.js
-- [[shape()]] - code - src/audio/mobVoices.js
-- [[shared()]] - code - src/audio/synth.js
-- [[smooth()_2]] - code - src/audio/ambience.js
-- [[vocal()]] - code - src/audio/mobVoices.js
-- [[voiceKeyFor()]] - code - src/audio/mobVoices.js
-- [[waterfallLevel()]] - code - src/audio/ambience.js
+- [[pad()]] - code - src/audio/music.js
+- [[piano()]] - code - src/audio/music.js
+- [[portalBlastSound()]] - code - src/audio/synth.js
+- [[portalDroneSound()]] - code - src/audio/synth.js
+- [[portalFlameSound()]] - code - src/audio/synth.js
+- [[portalOpenSound()]] - code - src/audio/synth.js
+- [[portalOpening.js]] - code - src/render/portalOpening.js
+- [[renderWav()]] - code - src/audio/offline.js
+- [[scaleLadder()]] - code - src/audio/music.js
+- [[scheduleEvent()]] - code - src/audio/music.js
+- [[seededRandom()]] - code - src/audio/music.js
+- [[wave()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,16 +53,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_synth.js]]
-- 15 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_portalOpening.js]]
-- 6 edges to [[_COMMUNITY_music.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_water.js]]
+- 50 edges to [[_COMMUNITY_synth.js]]
+- 25 edges to [[_COMMUNITY_portal.js]]
+- 13 edges to [[_COMMUNITY_audioindex.js]]
+- 9 edges to [[_COMMUNITY_audio.test.js]]
+- 9 edges to [[_COMMUNITY_ambience.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_ItemEntity.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
+- [[portalOpening.js]] - degree 40, connects to 11 communities
 - [[offline.js]] - degree 45, connects to 4 communities
-- [[ambience.js]] - degree 25, connects to 3 communities
-- [[mobVoices.js]] - degree 22, connects to 3 communities
-- [[voiceKeyFor()]] - degree 5, connects to 2 communities
-- [[shared()]] - degree 3, connects to 2 communities
+- [[music.js]] - degree 25, connects to 4 communities
+- [[composePiece()]] - degree 9, connects to 3 communities
+- [[demonRoarSound()]] - degree 9, connects to 2 communities

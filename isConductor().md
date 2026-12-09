@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite.js"
+community: "voltite-machines.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/voltite-machinesjs
 ---
 
 # isConductor()
@@ -20,4 +20,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wireInput()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

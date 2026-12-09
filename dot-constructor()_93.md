@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "buildGoals"
-location: "L79"
+community: "NetherGenerator"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

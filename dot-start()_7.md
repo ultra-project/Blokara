@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L73"
+community: "Mob.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/Mobjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[stateOf()]] - `calls` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

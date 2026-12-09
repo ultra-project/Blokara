@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
+community: "particles.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/particlesjs
 ---
 
 # DEFAULT_CAPACITY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/particlesjs

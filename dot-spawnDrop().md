@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
-location: "L987"
+community: "isLiquid"
+location: "L1041"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/isLiquid
 ---
 
 # .spawnDrop()
@@ -20,4 +20,4 @@ tags:
 - [[dot-useBucket()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/isLiquid

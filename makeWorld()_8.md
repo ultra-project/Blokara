@@ -1,18 +1,25 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "BLOCK"
-location: "L18"
+community: "World"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/World
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_11]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `calls` [EXTRACTED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/World

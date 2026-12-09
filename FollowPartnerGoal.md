@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "findGround"
+community: "FollowPartnerGoal"
 location: "L884"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/FollowPartnerGoal
 ---
 
 # FollowPartnerGoal
 
 ## Connections
-- [[dot-canContinue()_12]] - `method` [EXTRACTED]
-- [[dot-canStart()_15]] - `method` [EXTRACTED]
-- [[dot-constructor()_48]] - `method` [EXTRACTED]
+- [[dot-canContinue()_22]] - `method` [EXTRACTED]
+- [[dot-canStart()_27]] - `method` [EXTRACTED]
+- [[dot-constructor()_46]] - `method` [EXTRACTED]
 - [[dot-far()_1]] - `method` [EXTRACTED]
-- [[dot-start()_15]] - `method` [EXTRACTED]
-- [[dot-stop()_14]] - `method` [EXTRACTED]
-- [[dot-tick()_21]] - `method` [EXTRACTED]
+- [[dot-start()_25]] - `method` [EXTRACTED]
+- [[dot-stop()_23]] - `method` [EXTRACTED]
+- [[dot-tick()_34]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

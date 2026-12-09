@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "TreeFalls"
-location: "L195"
+community: "AvoidPlayerGoal"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/AvoidPlayerGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-canContinue()_18]] - `calls` [EXTRACTED]
+- [[dot-canStart()_23]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

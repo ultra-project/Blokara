@@ -12,7 +12,7 @@ tags:
 # .sweep()
 
 ## Connections
-- [[dot-tick()_12]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

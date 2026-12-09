@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
 community: "Vehicle.js"
-location: "L21"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

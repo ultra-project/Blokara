@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
+community: "particles.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/particlesjs
 ---
 
 # particles.js
@@ -30,11 +30,11 @@ tags:
 - [[mobMid()]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[rune()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/particlesjs

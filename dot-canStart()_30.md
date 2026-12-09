@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L72"
+community: "FugitiveGoal"
+location: "L975"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/FugitiveGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

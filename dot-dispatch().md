@@ -16,7 +16,7 @@ tags:
 - [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[dot-requestData()]] - `calls` [EXTRACTED]
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

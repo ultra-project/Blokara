@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "buildGoals"
+community: "creatures-lot6d.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/creatures-lot6dtestjs
 ---
 
 # ai-profondeurs.js
@@ -35,4 +35,4 @@ tags:
 - [[isWatched()]] - `contains` [EXTRACTED]
 - [[lookDir()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()_1]] - `contains` [EXTRACTED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]

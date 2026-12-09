@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "EliseGenerator.js"
+community: "hash2D"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/hash2D
 ---
 
 # src_data_elise_osm
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EliseGenerator.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/concept #graphify/EXTRACTED #community/hash2D

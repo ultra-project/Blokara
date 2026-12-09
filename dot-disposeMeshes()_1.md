@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "Chunk"
+community: "World"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/World
 ---
 
 # .disposeMeshes()
 
 ## Connections
 - [[dot-applyMesh()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_5]] - `calls` [EXTRACTED]
+- [[dot-dispose()_2]] - `calls` [EXTRACTED]
 - [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/World

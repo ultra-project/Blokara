@@ -17,6 +17,6 @@ tags:
 - [[dot-lightAt()]] - `calls` [EXTRACTED]
 - [[dot-vehicleBreak()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

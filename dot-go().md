@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "findGround"
+community: "GoHomeGoal"
 location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/GoHomeGoal
 ---
 
 # .go()
 
 ## Connections
-- [[dot-start()_16]] - `calls` [EXTRACTED]
-- [[dot-tick()_22]] - `calls` [EXTRACTED]
+- [[dot-start()_22]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/GoHomeGoal

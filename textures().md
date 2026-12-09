@@ -15,6 +15,6 @@ tags:
 - [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
-- [[pixelTexture()]] - `calls` [EXTRACTED]
+- [[pixelTexture()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

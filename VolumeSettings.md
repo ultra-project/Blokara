@@ -1,28 +1,28 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "audio.test.js"
+community: "audio/index.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/audio/indexjs
 ---
 
 # VolumeSettings
 
 ## Connections
-- [[dot-constructor()_113]] - `calls` [EXTRACTED]
-- [[dot-constructor()_117]] - `method` [EXTRACTED]
-- [[dot-get()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_59]] - `calls` [EXTRACTED]
+- [[dot-constructor()_63]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
-- [[dot-onChange()_2]] - `method` [EXTRACTED]
-- [[dot-save()_3]] - `method` [EXTRACTED]
-- [[dot-set()_5]] - `method` [EXTRACTED]
+- [[dot-onChange()_1]] - `method` [EXTRACTED]
+- [[dot-save()_1]] - `method` [EXTRACTED]
+- [[dot-set()_2]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]
 - [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

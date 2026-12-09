@@ -1,12 +1,12 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "Chunk"
+community: "World"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/World
 ---
 
 # makeWorld()
@@ -16,9 +16,9 @@ tags:
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/World

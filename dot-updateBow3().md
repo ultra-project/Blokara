@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView"
-location: "L578"
+community: ".updateHand"
+location: "L614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/updateHand
 ---
 
 # .updateBow3()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
 - [[stringVibration()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/updateHand

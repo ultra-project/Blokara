@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L162"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

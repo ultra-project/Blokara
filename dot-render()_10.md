@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-open()_10]] - `calls` [EXTRACTED]
+- [[dot-open()_9]] - `calls` [EXTRACTED]
 - [[dot-turn()]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]

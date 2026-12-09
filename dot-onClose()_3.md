@@ -12,7 +12,7 @@ tags:
 # .onClose()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
 - [[SignEditor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

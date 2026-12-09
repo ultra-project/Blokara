@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "findGround"
-location: "L354"
+community: "Mob.js"
+location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[GoHomeGoal]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/Mobjs

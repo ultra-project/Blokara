@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "findGround"
-location: "L306"
+community: "BlockEntities"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/BlockEntities
 ---
 
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

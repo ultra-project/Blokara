@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "buildGoals"
-location: "L74"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Simulation

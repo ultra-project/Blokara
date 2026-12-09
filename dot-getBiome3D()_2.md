@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L257"
+community: "withState"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/withState
 ---
 
 # .getBiome3D()
 
 ## Connections
-- [[dot-getBiome()_2]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[dot-inCaveBiomeRange()]] - `calls` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/withState

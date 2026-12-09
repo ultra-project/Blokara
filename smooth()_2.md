@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "offline.js"
-location: "L132"
+community: "withState"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/withState
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_18]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[cavernBoost()]] - `calls` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/withState

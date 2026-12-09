@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "buildGoals"
-location: "L48"
+community: "PoleSlideFX"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/PoleSlideFX
 ---
 
 # .release()
 
 ## Connections
-- [[dot-tick()_39]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-constructor()_102]] - `calls` [EXTRACTED]
+- [[dot-groundBelow()]] - `calls` [EXTRACTED]
+- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

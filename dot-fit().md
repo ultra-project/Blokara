@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_35]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[options_1]] - `calls` [INFERRED]
 

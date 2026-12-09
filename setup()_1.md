@@ -1,12 +1,12 @@
 ---
 source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "enchantTable.js"
+community: "enchantFX.test.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/enchantFXtestjs
 ---
 
 # setup()
@@ -15,6 +15,6 @@ tags:
 - [[EnchantTables]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `calls` [EXTRACTED]
 - [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[fakeWorld()_4]] - `calls` [EXTRACTED]
+- [[fakeWorld()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

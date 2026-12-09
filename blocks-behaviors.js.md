@@ -12,17 +12,17 @@ tags:
 # blocks-behaviors.js
 
 ## Connections
-- [[B()_2]] - `contains` [EXTRACTED]
+- [[B()_3]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CONN]] - `imports` [EXTRACTED]
 - [[CONNECTING]] - `contains` [EXTRACTED]
-- [[DIRS_3]] - `imports` [EXTRACTED]
+- [[DIRS]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[HANGING]] - `contains` [EXTRACTED]
-- [[NEIGHBORS_1]] - `contains` [EXTRACTED]
+- [[NEIGHBORS_2]] - `contains` [EXTRACTED]
 - [[NETHER_SOIL]] - `contains` [EXTRACTED]
 - [[NONE_1]] - `contains` [EXTRACTED]
 - [[OPPOSITE_1]] - `imports` [EXTRACTED]

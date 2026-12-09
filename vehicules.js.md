@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vehicules.js"
 type: "code"
-community: "events.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/blocksjs
 ---
 
 # vehicules.js
@@ -20,4 +20,4 @@ tags:
 - [[lookedAtLiquid()]] - `imports` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-key()]] - `indirect_call` [INFERRED]
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[B()_4]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]

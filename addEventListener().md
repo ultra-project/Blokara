@@ -1,17 +1,17 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "buildModel"
-location: "L6"
+community: "blocks.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/blocksjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/blocksjs

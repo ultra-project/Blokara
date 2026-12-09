@@ -1,12 +1,12 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/survie.test.js"
 type: "code"
-community: "Chunk"
-location: "L23"
+community: "World"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/World
 ---
 
 # makeWorld()
@@ -18,6 +18,6 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[survie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/World

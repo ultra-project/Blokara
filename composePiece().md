@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "offline.js"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/offlinejs
 ---
 
 # composePiece()
@@ -22,4 +22,4 @@ tags:
 - [[scaleLadder()]] - `calls` [EXTRACTED]
 - [[seededRandom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

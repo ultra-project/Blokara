@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[ACTIONS_1]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -76,6 +76,9 @@ tags:
 - [[ping()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]
 - [[playerVoice()]] - `contains` [EXTRACTED]
+- [[poleGrabSound()]] - `contains` [EXTRACTED]
+- [[poleLandSound()]] - `contains` [EXTRACTED]
+- [[poleRubSound()]] - `contains` [EXTRACTED]
 - [[portalBlastSound()]] - `contains` [EXTRACTED]
 - [[portalDroneSound()]] - `contains` [EXTRACTED]
 - [[portalFlameSound()]] - `contains` [EXTRACTED]
@@ -101,6 +104,7 @@ tags:
 - [[spawnLaidSound()]] - `contains` [EXTRACTED]
 - [[splashSound()]] - `contains` [EXTRACTED]
 - [[sporeSound()]] - `contains` [EXTRACTED]
+- [[steelRing()]] - `contains` [EXTRACTED]
 - [[sweepOsc()]] - `contains` [EXTRACTED]
 - [[swingSound()]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `contains` [EXTRACTED]

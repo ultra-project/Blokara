@@ -12,7 +12,7 @@ tags:
 # .affectMob()
 
 ## Connections
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

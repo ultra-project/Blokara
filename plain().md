@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "events.js"
+community: "InventoryScreen"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/InventoryScreen
 ---
 
 # plain()
@@ -15,4 +15,4 @@ tags:
 - [[insertInto()]] - `calls` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

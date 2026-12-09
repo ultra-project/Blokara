@@ -9,10 +9,10 @@ members: 37
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
-- [[dot-close()_4]] - code - src/ui/Menus.js
+- [[dot-close()_3]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_57]] - code - src/ui/Menus.js
-- [[dot-constructor()_58]] - code - src/ui/Menus.js
+- [[dot-constructor()_80]] - code - src/ui/Menus.js
+- [[dot-constructor()_81]] - code - src/ui/Menus.js
 - [[dot-hide()_1]] - code - src/ui/Menus.js
 - [[dot-isOpen()_3]] - code - src/ui/Menus.js
 - [[dot-isOpen()_4]] - code - src/ui/Menus.js
@@ -58,16 +58,15 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Hud.js]]
 - 5 edges to [[_COMMUNITY_InventoryScreen]]
 - 5 edges to [[_COMMUNITY_Options.js]]
+- 3 edges to [[_COMMUNITY_Keybinds]]
 - 3 edges to [[_COMMUNITY_minimap.test.js]]
 - 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_keybinds.js]]
-- 1 edge to [[_COMMUNITY_Keybinds]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_WorldStorage.js]]
+- 1 edge to [[_COMMUNITY_WorldStorage]]
 
 ## Top bridge nodes
 - [[icon()]] - degree 18, connects to 5 communities
 - [[uiicons.js]] - degree 10, connects to 5 communities
-- [[Menus.js]] - degree 26, connects to 4 communities
+- [[Menus.js]] - degree 26, connects to 3 communities
 - [[Stats.js]] - degree 7, connects to 3 communities
 - [[decorate()]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # BLOCK_DEFS
@@ -77,12 +77,14 @@ tags:
 - [[objets.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports` [EXTRACTED]
+- [[poleSlideFX.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 - [[profondeurs.js]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
+- [[rampes.js]] - `imports` [EXTRACTED]
 - [[saplings.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
@@ -105,4 +107,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

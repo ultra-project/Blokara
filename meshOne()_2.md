@@ -1,12 +1,12 @@
 ---
 source_file: "tests/coffres.test.js"
 type: "code"
-community: "chestAnimations.js"
+community: "buildChunkMesh"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/buildChunkMesh
 ---
 
 # meshOne()
@@ -17,4 +17,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

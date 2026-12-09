@@ -60,6 +60,7 @@ tags:
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[quality.test.js]] - `imports_from` [EXTRACTED]
+- [[rampes.test.js]] - `imports_from` [EXTRACTED]
 - [[recipeBook.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]

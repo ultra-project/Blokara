@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "TreeFalls"
-location: "L163"
+community: "surroundings.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

@@ -1,22 +1,22 @@
 ---
 source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "buildModel"
+community: "ItemEntity.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/ItemEntityjs
 ---
 
 # AvatarPreview
 
 ## Connections
-- [[dot-constructor()_34]] - `method` [EXTRACTED]
+- [[dot-constructor()_64]] - `method` [EXTRACTED]
 - [[dot-ensureRenderer()]] - `method` [EXTRACTED]
 - [[dot-prepare()]] - `method` [EXTRACTED]
-- [[dot-update()_14]] - `method` [EXTRACTED]
+- [[dot-update()_11]] - `method` [EXTRACTED]
 - [[AvatarPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

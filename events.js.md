@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "events.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # events.js
@@ -64,6 +64,7 @@ tags:
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
+- [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs.js]] - `imports_from` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
@@ -80,4 +81,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

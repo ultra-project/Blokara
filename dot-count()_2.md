@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "TreeFalls"
-location: "L193"
+community: "ParticleSystem"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/ParticleSystem
 ---
 
 # .count()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

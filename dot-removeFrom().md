@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: ".updateActions"
+community: "isLiquid"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/updateActions
+  - community/isLiquid
 ---
 
 # .removeFrom()
@@ -19,4 +19,4 @@ tags:
 - [[dot-useBucket()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/updateActions
+#graphify/code #graphify/INFERRED #community/isLiquid

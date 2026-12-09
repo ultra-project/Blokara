@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/Playerjs
 ---
 
 # items.js
@@ -71,6 +71,7 @@ tags:
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
+- [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
 - [[recipeBook.js]] - `imports_from` [EXTRACTED]
 - [[recipeBook.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
@@ -89,4 +90,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/Playerjs

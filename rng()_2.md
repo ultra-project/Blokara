@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "introWater.js"
-location: "L27"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/t
 ---
 
 # rng()
 
 ## Connections
-- [[dot-constructor()_60]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[TradeScreen.js]] - `contains` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/t

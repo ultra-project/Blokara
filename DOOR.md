@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator.js"
+community: "hash2D"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/hash2D
 ---
 
 # DOOR
@@ -15,4 +15,4 @@ tags:
 - [[EliseGenerator.js]] - `contains` [EXTRACTED]
 - [[distToLine()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

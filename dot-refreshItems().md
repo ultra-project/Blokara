@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ChestAnimations"
+community: "ItemEntity.js"
 location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/ItemEntityjs
 ---
 
 # .refreshItems()
 
 ## Connections
-- [[dot-open()_9]] - `calls` [EXTRACTED]
+- [[dot-open()_7]] - `calls` [EXTRACTED]
 - [[dot-updateChest()]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

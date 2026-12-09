@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "mesher.js"
-location: "L1290"
+community: "isLiquid"
+location: "L1344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/isLiquid
 ---
 
 # .doubleChestHalves()
@@ -16,4 +16,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[chestPartner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/isLiquid

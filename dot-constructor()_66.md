@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "blockReader.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/blockReaderjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

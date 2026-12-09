@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "mulberry32"
-location: "L19"
+community: "blockReader.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/blockReaderjs
 ---
 
 # DIRS
 
 ## Connections
-- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

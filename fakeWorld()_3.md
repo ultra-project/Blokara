@@ -1,17 +1,17 @@
 ---
-source_file: "tests/abattage.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "TreeFalls"
-location: "L12"
+community: "crafting.js"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/craftingjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[abattage.test.js]] - `contains` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[attelage.js]] - `contains` [EXTRACTED]
-- [[consume()_3]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/attelagejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView"
-location: "L754"
+community: ".updateHand"
+location: "L791"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/updateHand
 ---
 
 # .reachIntoChest()
@@ -18,4 +18,4 @@ tags:
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[rummageGrab()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/updateHand

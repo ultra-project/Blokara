@@ -1,18 +1,21 @@
 ---
-source_file: "tests/simulation.test.js"
+source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L48"
+community: "behaviors.js"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # keyAt()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
-- [[simulation.test.js]] - `contains` [EXTRACTED]
+- [[bambooCanStay()]] - `calls` [EXTRACTED]
+- [[cactusCanStay()]] - `calls` [EXTRACTED]
+- [[caneCanStay()]] - `calls` [EXTRACTED]
+- [[growFruit()]] - `calls` [EXTRACTED]
+- [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

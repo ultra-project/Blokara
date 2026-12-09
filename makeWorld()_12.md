@@ -1,12 +1,12 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "Chunk"
-location: "L28"
+community: "World"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/World
 ---
 
 # makeWorld()
@@ -19,7 +19,7 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/World

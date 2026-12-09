@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
-- [[dot-get()_6]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

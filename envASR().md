@@ -35,6 +35,7 @@ tags:
 - [[mobVoices.js]] - `imports` [EXTRACTED]
 - [[pageSound()]] - `calls` [EXTRACTED]
 - [[playerVoice()]] - `calls` [EXTRACTED]
+- [[poleRubSound()]] - `calls` [EXTRACTED]
 - [[portalDroneSound()]] - `calls` [EXTRACTED]
 - [[portalOpenSound()]] - `calls` [EXTRACTED]
 - [[puffSound()]] - `calls` [EXTRACTED]

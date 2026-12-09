@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "ItemEntity.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/ItemEntityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

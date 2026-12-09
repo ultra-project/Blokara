@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".damage"
-location: "L95"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED

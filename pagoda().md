@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "withState"
+community: "asie.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/asiejs
 ---
 
 # pagoda()
@@ -16,4 +16,4 @@ tags:
 - [[planTemple()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/asiejs

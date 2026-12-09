@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "water.js"
+community: "withState"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/withState
 ---
 
 # WATERFALL_MIN_DROP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "BLOCK"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/three
 ---
 
 # three
@@ -61,8 +61,10 @@ tags:
 - [[package.json]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[player.test.js]] - `imports_from` [EXTRACTED]
+- [[poleSlideFX.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
+- [[rampes.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[three@0.170.0]] - `declares` [EXTRACTED]
@@ -72,4 +74,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/BLOCK
+#graphify/concept #graphify/EXTRACTED #community/three

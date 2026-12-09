@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "InventoryScreen"
+community: "asie.test.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/asietestjs
 ---
 
 # coord()
@@ -15,4 +15,4 @@ tags:
 - [[CommandError]] - `calls` [EXTRACTED]
 - [[commands.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/asietestjs

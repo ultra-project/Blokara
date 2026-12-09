@@ -1,17 +1,24 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "buildModel"
-location: "L15"
+community: "InventoryScreen"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/InventoryScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen
