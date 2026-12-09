@@ -211,7 +211,6 @@ export function crumble(s) {
   const p = s.position;
   events.emit('souche:crumble', { mob: s, x: p.x, y: p.y, z: p.z, h: s.spec.height });
   s.removed = true;
-  s.alive = false;
 }
 
 /** La nuit, un cœur sylvestre fait naître une souche errante non loin, s'il n'en a pas déjà une et que le joueur rôde. */
