@@ -12,8 +12,8 @@ tags:
 # .ensureRenderer()
 
 ## Connections
-- [[dot-prepare()]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
 - [[AvatarPreview]] - `method` [EXTRACTED]
 - [[guardShaders()]] - `calls` [EXTRACTED]
 

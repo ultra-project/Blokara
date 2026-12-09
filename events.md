@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "blocks.js"
+community: "ai.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/aijs
 ---
 
 # events
@@ -20,6 +20,8 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[Tutorial.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports` [EXTRACTED]
+- [[attelage.js]] - `imports` [EXTRACTED]
+- [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
@@ -57,4 +59,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/aijs

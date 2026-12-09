@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[LOOSE_1]] - `contains` [EXTRACTED]
+- [[LOOSE]] - `contains` [EXTRACTED]
 - [[Y_MAX]] - `contains` [EXTRACTED]
 - [[Y_MIN]] - `contains` [EXTRACTED]
 - [[bastion.js]] - `re_exports` [EXTRACTED]

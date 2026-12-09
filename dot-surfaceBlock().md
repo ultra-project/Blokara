@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator"
+community: "NetherGenerator"
 location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/NetherGenerator
 ---
 
 # .surfaceBlock()
@@ -17,4 +17,4 @@ tags:
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

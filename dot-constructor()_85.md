@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "InventoryScreen.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/InventoryScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -12,7 +12,7 @@ tags:
 # WaterfallFX
 
 ## Connections
-- [[dot-constructor()_44]] - `method` [EXTRACTED]
+- [[dot-constructor()_41]] - `method` [EXTRACTED]
 - [[dot-emitLava()]] - `method` [EXTRACTED]
 - [[dot-emitWater()]] - `method` [EXTRACTED]
 - [[dot-refresh()]] - `method` [EXTRACTED]

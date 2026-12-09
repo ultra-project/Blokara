@@ -1,17 +1,18 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "portalOpening.js"
-location: "L99"
+community: "EntityManager"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

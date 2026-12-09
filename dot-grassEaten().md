@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "BlockReader"
-location: "L1099"
+location: "L1119"
 tags:
   - graphify/code
   - graphify/EXTRACTED

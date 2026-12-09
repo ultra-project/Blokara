@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "blockReader.js"
+community: "Fireball.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Fireballjs
 ---
 
 # Fireball.js
@@ -31,4 +31,4 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

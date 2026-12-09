@@ -1,21 +1,21 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # getItem()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [EXTRACTED]
 - [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_34]] - `calls` [EXTRACTED]
 - [[dot-heldItem()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-renderBookList()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[dot-restore()]] - `calls` [EXTRACTED]
-- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-throwPotion()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
@@ -41,6 +41,8 @@ tags:
 - [[armor.js]] - `imports` [EXTRACTED]
 - [[armorModel.js]] - `imports` [EXTRACTED]
 - [[armorStats()]] - `calls` [EXTRACTED]
+- [[arrowPayload()]] - `calls` [EXTRACTED]
+- [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[blockDrops()]] - `calls` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
@@ -71,11 +73,13 @@ tags:
 - [[iconMask()]] - `calls` [EXTRACTED]
 - [[insertSlots()]] - `calls` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
+- [[isArrow()]] - `calls` [EXTRACTED]
 - [[isBottle()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
+- [[makeManager()_2]] - `calls` [EXTRACTED]
+- [[makeManager()_3]] - `calls` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
@@ -89,7 +93,8 @@ tags:
 - [[stations.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[throwables.js]] - `imports` [EXTRACTED]
+- [[tir.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

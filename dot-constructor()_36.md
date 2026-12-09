@@ -1,17 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L10"
+community: "Mob.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/Mobjs

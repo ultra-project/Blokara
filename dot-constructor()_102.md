@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Tutorial"
-location: "L81"
+community: "survival.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-read()]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
-- [[createRoot()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/survivaljs

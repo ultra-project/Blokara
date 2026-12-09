@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "main.js"
-location: "L6"
+community: "Options.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/Optionsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

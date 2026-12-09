@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "main.js"
-location: "L722"
+location: "L730"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -12,16 +12,17 @@ tags:
 # frame()
 
 ## Connections
-- [[dot-pump()]] - `calls` [INFERRED]
+- [[dot-pump()_1]] - `calls` [INFERRED]
 - [[dot-renderHand()]] - `calls` [INFERRED]
 - [[dot-setProgress()]] - `calls` [INFERRED]
 - [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-tick()_40]] - `calls` [INFERRED]
-- [[dot-update()_17]] - `calls` [INFERRED]
-- [[dot-update()_25]] - `calls` [INFERRED]
-- [[dot-update()_6]] - `calls` [INFERRED]
+- [[dot-tick()_32]] - `calls` [INFERRED]
 - [[dot-update()_20]] - `calls` [INFERRED]
-- [[dot-update()_7]] - `calls` [INFERRED]
+- [[dot-update()_28]] - `calls` [INFERRED]
+- [[dot-update()]] - `calls` [INFERRED]
+- [[dot-update()_13]] - `calls` [INFERRED]
+- [[dot-update()_21]] - `calls` [INFERRED]
+- [[dot-update()_10]] - `calls` [INFERRED]
 - [[applyQuality()]] - `calls` [EXTRACTED]
 - [[completeArrival()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]

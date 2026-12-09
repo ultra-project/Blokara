@@ -12,7 +12,7 @@ tags:
 # armorEnchantReduction()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]

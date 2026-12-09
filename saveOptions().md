@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Options.js"
+community: "Options"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Options
 ---
 
 # saveOptions()
 
 ## Connections
-- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[dot-constructor()_103]] - `calls` [EXTRACTED]
 - [[dot-set()_5]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Options

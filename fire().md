@@ -1,19 +1,20 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
-location: "L32"
+community: "BLOCK"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/BLOCK
 ---
 
 # fire()
 
 ## Connections
+- [[arrowPayload()]] - `calls` [EXTRACTED]
 - [[bowDamage()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

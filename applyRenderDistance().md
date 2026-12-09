@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "Quality.js"
-location: "L510"
+location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED

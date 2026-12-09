@@ -1,19 +1,19 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "water.js"
+community: "blockIndex"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/blockIndex
 ---
 
 # blockAt()
 
 ## Connections
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[chunk()_4]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

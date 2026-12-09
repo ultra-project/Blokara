@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "ParticleSystem"
-location: "L572"
+community: "items/icons.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/items/iconsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

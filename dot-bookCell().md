@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: ".renderBook"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/renderBook
 ---
 
 # .bookCell()
@@ -21,4 +21,4 @@ tags:
 - [[ingredientItems()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/renderBook

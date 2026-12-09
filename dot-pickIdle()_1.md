@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "LucineGoal"
+community: "HoverGoal"
 location: "L913"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/HoverGoal
 ---
 
 # .pickIdle()
 
 ## Connections
-- [[dot-tick()_33]] - `calls` [EXTRACTED]
+- [[dot-tick()_24]] - `calls` [EXTRACTED]
 - [[PaperGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 - [[floorBelow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/HoverGoal

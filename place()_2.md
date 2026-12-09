@@ -1,18 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/blocks.test.js"
 type: "code"
-community: "light.test.js"
-location: "L48"
+community: "behaviors.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lighttestjs
+  - community/behaviorsjs
 ---
 
 # place()
 
 ## Connections
-- [[dot-setBlock()]] - `calls` [INFERRED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[placementFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lighttestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

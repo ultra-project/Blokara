@@ -1,18 +1,23 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "BlockReader"
-location: "L76"
+community: "SleepController"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/SleepController
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/SleepController

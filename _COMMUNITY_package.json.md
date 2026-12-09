@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
 - [[package.json]] - degree 9, connects to 1 community

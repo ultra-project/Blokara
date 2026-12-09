@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "World"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/World
 ---
 
 # isSolid()
@@ -17,8 +17,8 @@ tags:
 - [[dot-isSolidAt()]] - `calls` [EXTRACTED]
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[standable()]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/World

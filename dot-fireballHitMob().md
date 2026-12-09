@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Mob"
-location: "L683"
+community: ".die"
+location: "L701"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/die
 ---
 
 # .fireballHitMob()
@@ -15,4 +15,4 @@ tags:
 - [[dot-hurt()]] - `calls` [INFERRED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/die

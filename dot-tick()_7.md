@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Mob.js"
-location: "L191"
+community: "ItemEntity"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ItemEntity
 ---
 
 # .tick()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

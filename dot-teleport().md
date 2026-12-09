@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
-location: "L360"
+community: ".die"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/die
 ---
 
 # .teleport()
@@ -15,4 +15,4 @@ tags:
 - [[dot-stopNav()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/die

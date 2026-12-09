@@ -1,19 +1,19 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # mobilier.js
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[AMETHYST_STAGES]] - code - src/gameplay/vegetation.js
 - [[BUD_CHANCE]] - code - src/gameplay/vegetation.js
-- [[OPPOSITE]] - code - src/world/mesher.js
+- [[OPPOSITE_1]] - code - src/world/mesher.js
 - [[SIGNS]] - code - src/gameplay/mobilier.js
-- [[box()]] - code - src/gameplay/mobilier.js
-- [[box()_1]] - code - src/gameplay/vegetation.js
+- [[box()_1]] - code - src/gameplay/mobilier.js
+- [[box()_2]] - code - src/gameplay/vegetation.js
 - [[boxes()]] - code - src/gameplay/mobilier.js
 - [[boxes()_1]] - code - src/gameplay/vegetation.js
 - [[consume()]] - code - src/gameplay/mobilier.js
@@ -30,7 +30,6 @@ members: 29
 - [[one()_2]] - code - src/gameplay/mobilier.js
 - [[one()_3]] - code - src/gameplay/vegetation.js
 - [[paintingMotif()]] - code - src/gameplay/mobilier.js
-- [[registerBreak()]] - code - src/world/behaviors.js
 - [[registerPlacement()]] - code - src/world/behaviors.js
 - [[resetShapeCache()]] - code - src/world/behaviors.js
 - [[showcase()]] - code - src/gameplay/mobilier.js
@@ -46,24 +45,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 10 edges to [[_COMMUNITY_behaviors.js]]
+- 14 edges to [[_COMMUNITY_behaviors.js]]
 - 8 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 7 edges to [[_COMMUNITY_voltite-machines.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_fonctionnels.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_fonctionnels.js]]
 - 4 edges to [[_COMMUNITY_voltite.js]]
-- 4 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_ai.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_blocs.js]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[mobilier.js]] - degree 36, connects to 9 communities
-- [[gameplayvegetation.js]] - degree 29, connects to 8 communities
+- [[mobilier.js]] - degree 36, connects to 11 communities
+- [[gameplayvegetation.js]] - degree 29, connects to 9 communities
 - [[registerPlacement()]] - degree 9, connects to 7 communities
 - [[resetShapeCache()]] - degree 9, connects to 7 communities
 - [[lookFacing()]] - degree 10, connects to 5 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
 community: "Options.js"
-location: "L151"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_82]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-constructor()_64]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

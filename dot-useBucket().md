@@ -12,10 +12,10 @@ tags:
 # .useBucket()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [INFERRED]
+- [[dot-add()_4]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_4]] - `calls` [INFERRED]
+- [[dot-set()_6]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]

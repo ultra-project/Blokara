@@ -2,7 +2,7 @@
 source_file: "src/items/iconMasks.js"
 type: "code"
 community: "items/icons.js"
-location: "L415"
+location: "L487"
 tags:
   - graphify/code
   - graphify/EXTRACTED

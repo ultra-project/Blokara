@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "NetherGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

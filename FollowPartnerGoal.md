@@ -12,13 +12,13 @@ tags:
 # FollowPartnerGoal
 
 ## Connections
-- [[dot-canContinue()_15]] - `method` [EXTRACTED]
-- [[dot-canStart()_20]] - `method` [EXTRACTED]
-- [[dot-constructor()_28]] - `method` [EXTRACTED]
+- [[dot-canContinue()_7]] - `method` [EXTRACTED]
+- [[dot-canStart()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_15]] - `method` [EXTRACTED]
 - [[dot-far()_1]] - `method` [EXTRACTED]
-- [[dot-start()_17]] - `method` [EXTRACTED]
-- [[dot-stop()_18]] - `method` [EXTRACTED]
-- [[dot-tick()_24]] - `method` [EXTRACTED]
+- [[dot-start()_6]] - `method` [EXTRACTED]
+- [[dot-stop()_7]] - `method` [EXTRACTED]
+- [[dot-tick()_10]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "audio.test.js"
+community: "Surroundings"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Surroundings
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Surroundings

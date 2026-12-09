@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Quality.js"
-location: "L68"
+community: "fishing.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/fishingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[levelIndex()]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "LucineGoal"
-location: "L105"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-findItem()]] - `calls` [EXTRACTED]
-- [[dot-wander()]] - `calls` [EXTRACTED]
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[run()_11]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

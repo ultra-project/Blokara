@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-blocksTree()_1]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_61]] - `calls` [EXTRACTED]
-- [[dot-constructor()_74]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_57]] - `calls` [EXTRACTED]
+- [[dot-constructor()_68]] - `method` [EXTRACTED]
 - [[dot-find()_1]] - `method` [EXTRACTED]
 - [[dot-namesAt()]] - `method` [EXTRACTED]
 - [[dot-overlapsKind()]] - `method` [EXTRACTED]
-- [[dot-place()_1]] - `method` [EXTRACTED]
+- [[dot-place()_3]] - `method` [EXTRACTED]
 - [[dot-plan()_1]] - `method` [EXTRACTED]
 - [[dot-plansIn()_1]] - `method` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]

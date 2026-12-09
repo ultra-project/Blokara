@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Experience"
-location: "L24"
+community: "Quality.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Qualityjs
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_96]] - `calls` [EXTRACTED]
-- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()_6]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[newSeed()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_87]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

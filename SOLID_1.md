@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "nether.test.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/nethertestjs
 ---
 
 # SOLID
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[NetherGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/nethertestjs

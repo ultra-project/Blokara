@@ -12,7 +12,7 @@ tags:
 # createHighlight()
 
 ## Connections
-- [[dot-constructor()_98]] - `calls` [EXTRACTED]
+- [[dot-constructor()_1]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 

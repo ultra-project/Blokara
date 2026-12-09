@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "main.js"
+community: "InventoryScreen.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/InventoryScreenjs
 ---
 
 # SurvivalHud
 
 ## Connections
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
-- [[dot-update()_13]] - `method` [EXTRACTED]
+- [[dot-constructor()_85]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[SurvivalHud.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

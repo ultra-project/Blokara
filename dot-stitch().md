@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "light.test.js"
+community: "LightEngine"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lighttestjs
+  - community/LightEngine
 ---
 
 # .stitch()
@@ -19,4 +19,4 @@ tags:
 - [[dot-stitchPending()]] - `calls` [INFERRED]
 - [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lighttestjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

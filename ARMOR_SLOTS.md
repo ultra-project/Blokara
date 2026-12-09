@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "PlayerView.js"
+community: "player.test.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/playertestjs
 ---
 
 # ARMOR_SLOTS
@@ -16,4 +16,4 @@ tags:
 - [[armor.js]] - `contains` [EXTRACTED]
 - [[armorModel.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/playertestjs

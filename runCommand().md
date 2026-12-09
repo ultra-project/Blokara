@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "crafting.js"
+community: "items.js"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/itemsjs
 ---
 
 # runCommand()
@@ -21,4 +21,4 @@ tags:
 - [[normalize()]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "crafting.js"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/craftingjs
 ---
 
 # campfireResult()
@@ -18,4 +18,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[stepCampfire()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".attackEntity"
+community: "Vitals"
 location: "L919"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attackEntity
+  - community/Vitals
 ---
 
 # .attackEntity()
@@ -19,4 +19,4 @@ tags:
 - [[bonusDamage()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attackEntity
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "ItemEntity"
-location: "L123"
+community: "EntityManager"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/EntityManager
 ---
 
 # .render()
 
 ## Connections
-- [[dot-applyLight()]] - `calls` [EXTRACTED]
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-update()]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,18 +1,21 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "ItemPreview"
-location: "L83"
+community: "ChunkWriter"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/ChunkWriter
 ---
 
 # .place()
 
 ## Connections
-- [[dot-show()_2]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
+- [[dot-touches()]] - `calls` [INFERRED]
+- [[ChunkWriter]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

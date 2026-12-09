@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Throwables"
-location: "L42"
+community: "Fireball.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

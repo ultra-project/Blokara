@@ -12,9 +12,9 @@ members: 9
 - [[dot-buildMeshes()]] - code - src/entity/ItemEntity.js
 - [[dot-disposeMeshes()]] - code - src/entity/ItemEntity.js
 - [[dot-position()]] - code - src/entity/ItemEntity.js
-- [[dot-render()]] - code - src/entity/ItemEntity.js
+- [[dot-render()_1]] - code - src/entity/ItemEntity.js
 - [[dot-serialize()]] - code - src/entity/ItemEntity.js
-- [[dot-tick()_21]] - code - src/entity/ItemEntity.js
+- [[dot-tick()_7]] - code - src/entity/ItemEntity.js
 - [[ItemEntity]] - code - src/entity/ItemEntity.js
 - [[round2()]] - code - src/entity/ItemEntity.js
 
@@ -29,7 +29,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_ItemPreview.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_dynamite.test.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
 
 ## Top bridge nodes

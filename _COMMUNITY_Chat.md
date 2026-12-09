@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-close()]] - code - src/ui/Chat.js
-- [[dot-constructor()_25]] - code - src/ui/Chat.js
+- [[dot-constructor()_11]] - code - src/ui/Chat.js
 - [[dot-isOpen()]] - code - src/ui/Chat.js
 - [[dot-onClose()]] - code - src/ui/Chat.js
 - [[dot-open()]] - code - src/ui/Chat.js
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
-location: "L58"
+community: "BLOCK"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/BLOCK
 ---
 
 # updateDrawing()
@@ -14,9 +14,10 @@ tags:
 ## Connections
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
+- [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[fire()]] - `calls` [EXTRACTED]
 - [[takeArrow()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

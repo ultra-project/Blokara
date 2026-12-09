@@ -1,17 +1,18 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
-location: "L15"
+community: "BLOCK"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/BLOCK
 ---
 
 # hasArrow()
 
 ## Connections
+- [[arrowSlot()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

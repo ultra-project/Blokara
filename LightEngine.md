@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "light.test.js"
+community: "LightEngine"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lighttestjs
+  - community/LightEngine
 ---
 
 # LightEngine
@@ -17,9 +17,9 @@ tags:
 - [[dot-_raw()]] - `method` [EXTRACTED]
 - [[dot-_touch()]] - `method` [EXTRACTED]
 - [[dot-_unflood()]] - `method` [EXTRACTED]
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
-- [[dot-constructor()_71]] - `calls` [EXTRACTED]
-- [[dot-constructor()_70]] - `method` [EXTRACTED]
+- [[dot-constructor()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_83]] - `calls` [EXTRACTED]
+- [[dot-constructor()_82]] - `method` [EXTRACTED]
 - [[dot-getBlockLight()]] - `method` [EXTRACTED]
 - [[dot-getSkyLight()]] - `method` [EXTRACTED]
 - [[dot-invalidateCache()_1]] - `method` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[light.js]] - `contains` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lighttestjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

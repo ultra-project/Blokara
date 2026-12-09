@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "three"
+community: "ai.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/aijs
 ---
 
 # three
@@ -31,6 +31,7 @@ tags:
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
+- [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports_from` [EXTRACTED]
 - [[blockDecor.js]] - `imports_from` [EXTRACTED]
@@ -44,7 +45,9 @@ tags:
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 - [[explosionFX.js]] - `imports_from` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
+- [[harness.js]] - `imports_from` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
+- [[leashes.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
@@ -59,4 +62,4 @@ tags:
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/aijs

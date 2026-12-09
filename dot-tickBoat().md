@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
-- [[dot-tick()_41]] - `calls` [EXTRACTED]
+- [[dot-tick()_37]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehicle

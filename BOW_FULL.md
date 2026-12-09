@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
-location: "L10"
+community: "PlayerView.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/PlayerViewjs
 ---
 
 # BOW_FULL
@@ -15,4 +15,4 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

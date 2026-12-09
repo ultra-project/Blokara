@@ -1,23 +1,21 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "World"
-location: "L262"
+community: "minimap.test.js"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_14]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

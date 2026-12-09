@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
-- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
 - [[dot-stationOptions()]] - `calls` [EXTRACTED]
 - [[dot-throwStack()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]

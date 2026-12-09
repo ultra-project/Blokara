@@ -36,20 +36,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
 - 2 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 
 ## Top bridge nodes
-- [[blocs.js]] - degree 41, connects to 10 communities
+- [[blocs.js]] - degree 41, connects to 13 communities
+- [[axeResult()]] - degree 5, connects to 2 communities
 - [[absorbWater()]] - degree 4, connects to 2 communities
-- [[axeResult()]] - degree 5, connects to 1 community
 - [[swapBase()]] - degree 5, connects to 1 community
 - [[phareActive()]] - degree 4, connects to 1 community

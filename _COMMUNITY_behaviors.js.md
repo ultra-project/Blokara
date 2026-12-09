@@ -1,52 +1,63 @@
 ---
 type: community
-members: 39
+members: 50
 ---
 
 # behaviors.js
 
-**Members:** 39 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[ETERNAL]] - code - src/gameplay/nether-behaviors.js
-- [[NONE_1]] - code - src/world/behaviors.js
-- [[WART_GROWTH_CHANCE]] - code - src/gameplay/nether-behaviors.js
+- [[dot-getBlock()]] - code - src/world/World.js
+- [[BLOCK_BY_KEY]] - code - src/world/blocks.js
+- [[NEW_2]] - code - tests/vegetation.test.js
+- [[NONE]] - code - src/world/behaviors.js
+- [[OTHERS]] - code - tests/mobilier.test.js
+- [[WOODS_2]] - code - tests/mobilier.test.js
 - [[YAW]] - code - tests/blocks.test.js
 - [[assertFinite()]] - code - tests/blocks.test.js
 - [[behaviors.js]] - code - src/world/behaviors.js
-- [[berryHarvest()]] - code - src/gameplay/nature.js
 - [[blockBroken()]] - code - src/world/behaviors.js
 - [[blocks.test.js]] - code - tests/blocks.test.js
 - [[breakAt()]] - code - tests/blocks.test.js
 - [[breaks]] - code - src/world/behaviors.js
+- [[collisionBoxes()]] - code - src/world/behaviors.js
 - [[collisionCache]] - code - src/world/behaviors.js
-- [[fakeWorld()_2]] - code - tests/portal.test.js
-- [[frame()_1]] - code - tests/portal.test.js
+- [[fakePlayer()_2]] - code - tests/mobilier.test.js
+- [[fakeWorld()_1]] - code - tests/portal.test.js
+- [[frame()]] - code - tests/portal.test.js
 - [[g()_2]] - code - tests/blocks.test.js
-- [[hasRandomTick()]] - code - src/world/behaviors.js
-- [[igniteAt()]] - code - src/gameplay/nether-behaviors.js
-- [[lightAt()_2]] - code - src/gameplay/nature.js
+- [[key()_3]] - code - tests/voltite.test.js
+- [[keyAt()]] - code - tests/simulation.test.js
 - [[lookup()]] - code - src/world/behaviors.js
-- [[makeWorld()_9]] - code - tests/blocks.test.js
+- [[makeWorld()_3]] - code - tests/blocks.test.js
 - [[maxY()]] - code - tests/blocks.test.js
-- [[nature.js]] - code - src/gameplay/nature.js
+- [[mobilier.test.js]] - code - tests/mobilier.test.js
+- [[modelBoxes()]] - code - src/world/mesher.js
 - [[neighborChanged()]] - code - src/world/behaviors.js
-- [[neighbors_1]] - code - src/world/behaviors.js
-- [[nether-behaviors.js]] - code - src/gameplay/nether-behaviors.js
-- [[place()]] - code - tests/blocks.test.js
+- [[neighbors]] - code - src/world/behaviors.js
+- [[place()_2]] - code - tests/blocks.test.js
+- [[placementFor()]] - code - src/world/behaviors.js
 - [[placements]] - code - src/world/behaviors.js
 - [[portal.test.js]] - code - tests/portal.test.js
 - [[randomTicks]] - code - src/world/behaviors.js
-- [[registerRandomTick()]] - code - src/world/behaviors.js
-- [[registerUse()]] - code - src/world/behaviors.js
+- [[run()_8]] - code - tests/voltite.test.js
 - [[scheduledTick()]] - code - src/world/behaviors.js
 - [[scheduledTicks]] - code - src/world/behaviors.js
 - [[selectionBoxes()]] - code - src/world/behaviors.js
 - [[selectionCache]] - code - src/world/behaviors.js
-- [[shapes_1]] - code - src/world/behaviors.js
-- [[useIgniter()]] - code - src/gameplay/nether-behaviors.js
+- [[shapes]] - code - src/world/behaviors.js
+- [[st()_1]] - code - tests/mobilier.test.js
+- [[st()_2]] - code - tests/voltite.test.js
+- [[tinyWorld()_2]] - code - tests/vegetation.test.js
+- [[use()]] - code - tests/fonctionnels.test.js
+- [[use()_1]] - code - tests/mobilier.test.js
+- [[use()_2]] - code - tests/voltite-machines.test.js
+- [[use()_3]] - code - tests/voltite.test.js
+- [[useBlock()]] - code - src/world/behaviors.js
 - [[uses]] - code - src/world/behaviors.js
-- [[wearIgniter()]] - code - src/gameplay/nether-behaviors.js
+- [[vegetation.test.js]] - code - tests/vegetation.test.js
+- [[voltite.test.js]] - code - tests/voltite.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,35 +67,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 18 edges to [[_COMMUNITY_blocks.js]]
-- 13 edges to [[_COMMUNITY_survie.test.js]]
-- 11 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 10 edges to [[_COMMUNITY_mobilier.js]]
-- 10 edges to [[_COMMUNITY_portal.js]]
-- 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 6 edges to [[_COMMUNITY_nature.test.js]]
-- 5 edges to [[_COMMUNITY_crafting.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
-- 4 edges to [[_COMMUNITY_portalOpening.js]]
-- 4 edges to [[_COMMUNITY_blockReader.js]]
-- 3 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_Simulation]]
-- 3 edges to [[_COMMUNITY_voltite.js]]
-- 3 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
-- 2 edges to [[_COMMUNITY_blocs.js]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 38 edges to [[_COMMUNITY_blockIndex]]
+- 33 edges to [[_COMMUNITY_crafting.js]]
+- 28 edges to [[_COMMUNITY_BLOCK]]
+- 25 edges to [[_COMMUNITY_items.js]]
+- 16 edges to [[_COMMUNITY_simulation.test.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_mobilier.js]]
+- 11 edges to [[_COMMUNITY_mesher.js]]
+- 9 edges to [[_COMMUNITY_voltite.js]]
+- 9 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 7 edges to [[_COMMUNITY_portal.js]]
+- 6 edges to [[_COMMUNITY_World]]
+- 6 edges to [[_COMMUNITY_Chunk]]
+- 6 edges to [[_COMMUNITY_ai.js]]
+- 5 edges to [[_COMMUNITY_isLiquid]]
+- 5 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_voltite-machines.js]]
+- 4 edges to [[_COMMUNITY_fonctionnels.js]]
+- 3 edges to [[_COMMUNITY_portalOpening.js]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 2 edges to [[_COMMUNITY_Simulation]]
+- 2 edges to [[_COMMUNITY_nether.test.js]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_dot-setBlock]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_Player]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_water.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_blocs.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_survival.js]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_WorldStorage.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
-- [[behaviors.js]] - degree 71, connects to 18 communities
+- [[behaviors.js]] - degree 73, connects to 20 communities
+- [[mobilier.test.js]] - degree 50, connects to 13 communities
+- [[voltite.test.js]] - degree 48, connects to 13 communities
 - [[blocks.test.js]] - degree 40, connects to 11 communities
-- [[registerUse()]] - degree 14, connects to 9 communities
-- [[nether-behaviors.js]] - degree 23, connects to 8 communities
-- [[portal.test.js]] - degree 14, connects to 5 communities
+- [[vegetation.test.js]] - degree 33, connects to 11 communities

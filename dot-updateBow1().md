@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView"
-location: "L667"
+location: "L669"
 tags:
   - graphify/code
   - graphify/EXTRACTED

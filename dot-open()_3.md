@@ -1,20 +1,17 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "world.test.js"
-location: "L35"
+community: "Options.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/Optionsjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-listWorlds()]] - `calls` [EXTRACTED]
-- [[WorldStorage]] - `method` [EXTRACTED]
-- [[deleteWorld()]] - `calls` [EXTRACTED]
-- [[req()]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

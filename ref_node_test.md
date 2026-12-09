@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "concept"
-community: "getItem"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # ref_node_test
 
 ## Connections
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
+- [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[biomes.test.js]] - `imports_from` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports_from` [EXTRACTED]
@@ -63,4 +64,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

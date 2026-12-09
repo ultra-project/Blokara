@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "spritePixels"
+community: "items/icons.js"
 location: "L860"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/items/iconsjs
 ---
 
 # cropSprite()
@@ -15,7 +15,7 @@ tags:
 - [[dot-disc()]] - `calls` [INFERRED]
 - [[dot-line()]] - `calls` [INFERRED]
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_2]] - `calls` [INFERRED]
 - [[blades()]] - `calls` [EXTRACTED]
 - [[hex()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[spritePixels()]] - `calls` [EXTRACTED]
 - [[toByte()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

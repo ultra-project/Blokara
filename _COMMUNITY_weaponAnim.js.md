@@ -8,10 +8,10 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_87]] - code - src/player/weaponAnim.js
+- [[dot-constructor()_88]] - code - src/player/weaponAnim.js
 - [[dot-kick()_1]] - code - src/player/weaponAnim.js
 - [[dot-sampleSwing()]] - code - src/player/PlayerView.js
-- [[dot-step()_2]] - code - src/player/weaponAnim.js
+- [[dot-step()_4]] - code - src/player/weaponAnim.js
 - [[CAM]] - code - src/player/weaponAnim.js
 - [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
 - [[FP]] - code - src/player/weaponAnim.js
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_PlayerView]]
 - 9 edges to [[_COMMUNITY_PlayerView.js]]
 - 6 edges to [[_COMMUNITY_bowModel.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[weaponAnim.js]] - degree 22, connects to 3 communities

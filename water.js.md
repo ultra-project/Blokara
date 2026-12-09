@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "water.js"
+community: "hash2D"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/hash2D
 ---
 
 # water.js
@@ -17,15 +17,15 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DX_1]] - `contains` [EXTRACTED]
-- [[DZ_1]] - `contains` [EXTRACTED]
+- [[DX]] - `contains` [EXTRACTED]
+- [[DZ]] - `contains` [EXTRACTED]
 - [[LAVA_FALLING]] - `contains` [EXTRACTED]
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[ROCK]] - `contains` [EXTRACTED]
-- [[SCRATCH_1]] - `contains` [EXTRACTED]
+- [[SCRATCH]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
-- [[SOFT_1]] - `contains` [EXTRACTED]
+- [[SOFT]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[WATERFALL_CHANCE]] - `contains` [EXTRACTED]
 - [[WATERFALL_MIN_DROP]] - `contains` [EXTRACTED]
@@ -43,8 +43,8 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[placeCaveFalls()]] - `contains` [EXTRACTED]
 - [[placeWaterfalls()]] - `contains` [EXTRACTED]
-- [[smooth()_1]] - `contains` [EXTRACTED]
+- [[smooth()]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -12,9 +12,9 @@ tags:
 # .fuseSparks()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
 - [[dot-fuseSparks()]] - `calls` [INFERRED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

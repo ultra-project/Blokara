@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: ".invalidateChunkCache"
+community: "World"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/invalidateChunkCache
+  - community/World
 ---
 
 # .invalidateCache()
@@ -15,4 +15,4 @@ tags:
 - [[dot-invalidateChunkCache()]] - `calls` [INFERRED]
 - [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/invalidateChunkCache
+#graphify/code #graphify/EXTRACTED #community/World

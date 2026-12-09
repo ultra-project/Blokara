@@ -1,19 +1,15 @@
 ---
 type: community
-members: 68
+members: 69
 ---
 
 # synth.js
 
-**Members:** 68 nodes
+**Members:** 69 nodes
 
 ## Members
-- [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_3]] - code - src/audio/ambience.js
-- [[dot-constructor()_100]] - code - src/audio/ambience.js
-- [[dot-update()_28]] - code - src/audio/ambience.js
+- [[dot-update()_25]] - code - src/audio/ambience.js
 - [[ACTIONS_1]] - code - src/audio/synth.js
-- [[Ambience]] - code - src/audio/ambience.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -49,8 +45,9 @@ members: 68
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[jumpSound()]] - code - src/audio/synth.js
 - [[lavaSound()]] - code - src/audio/ambience.js
+- [[mountSound()]] - code - src/audio/synth.js
+- [[nameSound()]] - code - src/audio/synth.js
 - [[noise()]] - code - src/audio/synth.js
-- [[noiseBuffer()]] - code - src/audio/synth.js
 - [[noteFrequency()]] - code - src/audio/synth.js
 - [[noteSound()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
@@ -65,8 +62,11 @@ members: 68
 - [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
+- [[ropeSound()]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
+- [[saddleSound()]] - code - src/audio/synth.js
 - [[smooth()_4]] - code - src/audio/ambience.js
+- [[snapSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
 - [[splashSound()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
@@ -74,6 +74,7 @@ members: 68
 - [[synth.js]] - code - src/audio/synth.js
 - [[talismanSound()]] - code - src/audio/synth.js
 - [[thwackSound()]] - code - src/audio/synth.js
+- [[tippedHitSound()]] - code - src/audio/synth.js
 - [[treasureSound()]] - code - src/audio/synth.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
 
@@ -87,14 +88,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 24 edges to [[_COMMUNITY_mobVoices.js]]
 - 18 edges to [[_COMMUNITY_portalOpening.js]]
-- 11 edges to [[_COMMUNITY_audio.test.js]]
-- 10 edges to [[_COMMUNITY_music.js]]
-- 7 edges to [[_COMMUNITY_initAudioAndParticles]]
-- 2 edges to [[_COMMUNITY_water.js]]
+- 16 edges to [[_COMMUNITY_audio.test.js]]
+- 9 edges to [[_COMMUNITY_Ambience]]
+- 8 edges to [[_COMMUNITY_music.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 55, connects to 4 communities
-- [[offline.js]] - degree 45, connects to 4 communities
-- [[bindSoundEvents()]] - degree 25, connects to 3 communities
-- [[ambience.js]] - degree 23, connects to 3 communities
-- [[sounds.js]] - degree 31, connects to 2 communities
+- [[synth.js]] - degree 61, connects to 5 communities
+- [[ambience.js]] - degree 23, connects to 4 communities
+- [[offline.js]] - degree 45, connects to 3 communities
+- [[noise()]] - degree 41, connects to 2 communities
+- [[rand()]] - degree 38, connects to 2 communities

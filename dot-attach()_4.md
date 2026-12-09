@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Vehicle"
-location: "L197"
+community: "Fireball.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/Fireballjs
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-spawnVehicle()]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-shootFireball()]] - `calls` [INFERRED]
+- [[Fireball]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

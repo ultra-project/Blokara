@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "getItem"
-location: "L25"
+community: "ai.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/aijs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/aijs

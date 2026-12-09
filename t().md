@@ -1,19 +1,21 @@
 ---
 source_file: "src/i18n.js"
 type: "code"
-community: "i18n.js"
+community: "Options.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/Optionsjs
 ---
 
 # t()
 
 ## Connections
-- [[dot-constructor()_97]] - `calls` [EXTRACTED]
+- [[dot-constructor()_64]] - `calls` [EXTRACTED]
+- [[dot-constructor()_65]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[NameTagEditor.js]] - `imports` [EXTRACTED]
 - [[SignEditor.js]] - `imports` [EXTRACTED]
 - [[blockName()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]
@@ -23,4 +25,4 @@ tags:
 - [[quitToTitle()]] - `calls` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

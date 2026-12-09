@@ -15,7 +15,7 @@ members: 17
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
 - [[lapin()]] - code - src/entity/models.js
-- [[mix()]] - code - src/entity/models.js
+- [[mix()_1]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
 - [[mul()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
@@ -43,7 +43,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[mul()]] - degree 40, connects to 6 communities
-- [[mix()]] - degree 17, connects to 5 communities
+- [[mix()_1]] - degree 17, connects to 5 communities
 - [[cerf()]] - degree 6, connects to 3 communities
 - [[lapin()]] - degree 5, connects to 3 communities
 - [[pile_de_dossiers()]] - degree 5, connects to 3 communities

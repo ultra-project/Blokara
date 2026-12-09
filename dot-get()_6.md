@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "isLiquid"
+community: ".damage"
 location: "L22"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/isLiquid
+  - community/damage
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
 - [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
 - [[dot-pickBlock()]] - `calls` [INFERRED]
 - [[dot-selectedStack()]] - `calls` [INFERRED]
@@ -20,4 +20,4 @@ tags:
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/isLiquid
+#graphify/code #graphify/INFERRED #community/damage

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # useItem()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
+- [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

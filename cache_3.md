@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "items/icons.js"
-location: "L1373"
+community: "items.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/itemsjs
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

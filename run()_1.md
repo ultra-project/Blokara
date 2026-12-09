@@ -1,18 +1,18 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "dynamite.test.js"
+community: "EntityManager"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_28]] - `calls` [INFERRED]
+- [[dot-tick()]] - `calls` [INFERRED]
 - [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

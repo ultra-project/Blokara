@@ -12,7 +12,7 @@ tags:
 # pointsToNext()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
 - [[dot-progress()_1]] - `calls` [EXTRACTED]
 - [[dot-restore()_6]] - `calls` [EXTRACTED]
 - [[dot-spend()]] - `calls` [EXTRACTED]

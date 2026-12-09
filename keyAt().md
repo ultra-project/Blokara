@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "World"
+community: "behaviors.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/behaviorsjs
 ---
 
 # keyAt()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()]] - `calls` [INFERRED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

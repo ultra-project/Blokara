@@ -32,25 +32,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_behaviors.js]]
 - 9 edges to [[_COMMUNITY_portalOpening.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
 - 6 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_voltite.js]]
 - 2 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_simulation.test.js]]
 - 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_blocs.js]]
 - 1 edge to [[_COMMUNITY_fonctionnels.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
+- [[portal.js]] - degree 32, connects to 8 communities
 - [[registerShape()]] - degree 10, connects to 8 communities
-- [[portal.js]] - degree 32, connects to 7 communities
 - [[registerNeighborUpdate()]] - degree 4, connects to 3 communities
 - [[buildPortal()]] - degree 5, connects to 2 communities
 - [[lightByPlayer()]] - degree 5, connects to 2 communities

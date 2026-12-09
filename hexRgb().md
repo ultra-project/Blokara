@@ -1,0 +1,20 @@
+---
+source_file: "src/render/particles.js"
+type: "code"
+community: "ParticleSystem"
+location: "L801"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ParticleSystem
+---
+
+# hexRgb()
+
+## Connections
+- [[dot-arrowEffect()_1]] - `calls` [EXTRACTED]
+- [[dot-arrowTrail()]] - `calls` [EXTRACTED]
+- [[dot-mobEffect()]] - `calls` [EXTRACTED]
+- [[particles.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

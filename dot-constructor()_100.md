@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "synth.js"
-location: "L131"
+community: "Arrow.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/Arrowjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

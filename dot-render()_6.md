@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Fireball"
-location: "L109"
+community: "Arrow.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Arrowjs
 ---
 
 # .render()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

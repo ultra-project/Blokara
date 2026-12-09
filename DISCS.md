@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "items.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/itemsjs
 ---
 
 # DISCS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[disques.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: ".step"
-location: "L274"
+community: "TerrainMaterial.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

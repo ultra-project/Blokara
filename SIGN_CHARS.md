@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "i18n.js"
+community: "Options.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/Optionsjs
 ---
 
 # SIGN_CHARS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SignEditor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

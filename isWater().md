@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "simulation.test.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/simulationtestjs
 ---
 
 # isWater()
@@ -19,4 +19,4 @@ tags:
 - [[simulation.test.js]] - `indirect_call` [INFERRED]
 - [[waterBeside()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/simulationtestjs

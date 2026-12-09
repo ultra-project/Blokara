@@ -8,13 +8,13 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_16]] - code - src/entity/ai.js
-- [[dot-canStart()_21]] - code - src/entity/ai.js
-- [[dot-constructor()_29]] - code - src/entity/ai.js
-- [[dot-near()]] - code - src/entity/ai.js
-- [[dot-start()_18]] - code - src/entity/ai.js
-- [[dot-stop()_19]] - code - src/entity/ai.js
-- [[dot-tick()_25]] - code - src/entity/ai.js
+- [[dot-canContinue()_9]] - code - src/entity/ai.js
+- [[dot-canStart()_9]] - code - src/entity/ai.js
+- [[dot-constructor()_17]] - code - src/entity/ai.js
+- [[dot-near()_1]] - code - src/entity/ai.js
+- [[dot-start()_8]] - code - src/entity/ai.js
+- [[dot-stop()_9]] - code - src/entity/ai.js
+- [[dot-tick()_12]] - code - src/entity/ai.js
 - [[LookAtPlayerGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -25,7 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_Goal]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
-- [[LookAtPlayerGoal]] - degree 11, connects to 1 community
+- [[LookAtPlayerGoal]] - degree 11, connects to 4 communities

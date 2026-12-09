@@ -1,0 +1,37 @@
+---
+source_file: "src/entity/harness.js"
+type: "code"
+community: "harness.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/harnessjs
+---
+
+# harness.js
+
+## Connections
+- [[BOX]] - `contains` [EXTRACTED]
+- [[IRON]] - `contains` [EXTRACTED]
+- [[LEATHER]] - `contains` [EXTRACTED]
+- [[LEATHER_DARK]] - `contains` [EXTRACTED]
+- [[Mob.js]] - `imports_from` [EXTRACTED]
+- [[RIDEABLE]] - `contains` [EXTRACTED]
+- [[attelage.js]] - `imports_from` [EXTRACTED]
+- [[attelage.test.js]] - `imports_from` [EXTRACTED]
+- [[box()_4]] - `contains` [EXTRACTED]
+- [[buildLabel()]] - `contains` [EXTRACTED]
+- [[buildSaddle()]] - `contains` [EXTRACTED]
+- [[canSaddle()]] - `contains` [EXTRACTED]
+- [[disposeGear()]] - `contains` [EXTRACTED]
+- [[ironTexture()]] - `contains` [EXTRACTED]
+- [[leatherTexture()]] - `contains` [EXTRACTED]
+- [[nameTexture()]] - `contains` [EXTRACTED]
+- [[popScale()]] - `contains` [EXTRACTED]
+- [[saddleDropOffset()]] - `contains` [EXTRACTED]
+- [[saddleTop()]] - `contains` [EXTRACTED]
+- [[syncGear()]] - `contains` [EXTRACTED]
+- [[three]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/harnessjs

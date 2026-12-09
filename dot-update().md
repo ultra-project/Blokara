@@ -1,25 +1,21 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "portalOpening.js"
-location: "L374"
+community: "EntityManager"
+location: "L166"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - graphify/INFERRED
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-render()]] - `calls` [INFERRED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/INFERRED #community/EntityManager

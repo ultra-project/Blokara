@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "light.test.js"
+community: "LightEngine"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lighttestjs
+  - community/LightEngine
 ---
 
 # tunnelWorld()
@@ -18,4 +18,4 @@ tags:
 - [[light.test.js]] - `contains` [EXTRACTED]
 - [[stone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lighttestjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

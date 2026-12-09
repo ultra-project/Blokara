@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "World"
+community: "behaviors.js"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/behaviorsjs
 ---
 
 # key()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

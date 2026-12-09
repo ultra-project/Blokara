@@ -1,14 +1,34 @@
 ---
 type: community
-members: 14
+members: 36
 ---
 
 # blockAnimations.test.js
 
-**Members:** 14 nodes
+**Members:** 36 nodes
 
 ## Members
+- [[dot-clear()_5]] - code - src/render/blockAnimations.js
+- [[dot-constructor()_51]] - code - src/render/blockAnimations.js
+- [[dot-count()_3]] - code - src/render/blockAnimations.js
+- [[dot-dropMesh()]] - code - src/render/blockAnimations.js
+- [[dot-finishPop()]] - code - src/render/blockAnimations.js
+- [[dot-land()]] - code - src/render/blockAnimations.js
+- [[dot-lightAt()_1]] - code - src/render/blockAnimations.js
+- [[dot-mesh()]] - code - src/render/blockAnimations.js
+- [[dot-meshed()]] - code - src/render/blockAnimations.js
+- [[dot-near()_2]] - code - src/render/blockAnimations.js
+- [[dot-onBreak()]] - code - src/render/blockAnimations.js
+- [[dot-onFall()]] - code - src/render/blockAnimations.js
+- [[dot-onPlace()]] - code - src/render/blockAnimations.js
+- [[dot-onSettle()]] - code - src/render/blockAnimations.js
+- [[dot-place()_1]] - code - src/render/blockAnimations.js
+- [[dot-pushPop()]] - code - src/render/blockAnimations.js
+- [[dot-update()_13]] - code - src/render/blockAnimations.js
+- [[dot-updateFalling()]] - code - src/render/blockAnimations.js
+- [[dot-updatePops()]] - code - src/render/blockAnimations.js
 - [[BREAK_TIME]] - code - src/render/blockAnimations.js
+- [[BlockAnimations]] - code - src/render/blockAnimations.js
 - [[FALL_STEP]] - code - src/render/blockAnimations.js
 - [[LAND_TIME]] - code - src/render/blockAnimations.js
 - [[MAX_FALLING]] - code - src/render/blockAnimations.js
@@ -16,12 +36,14 @@ members: 14
 - [[PLACE_TIME]] - code - src/render/blockAnimations.js
 - [[POP_DISTANCE]] - code - src/render/blockAnimations.js
 - [[TICK_SECONDS]] - code - src/world/simulation.js
+- [[animatable()]] - code - src/render/blockAnimations.js
 - [[bindBlockAnimations()]] - code - src/render/blockAnimations.js
 - [[blockAnimations.js]] - code - src/render/blockAnimations.js
 - [[blockAnimations.test.js]] - code - tests/blockAnimations.test.js
 - [[easeOutBack()_1]] - code - src/render/blockAnimations.js
+- [[key()_4]] - code - src/render/blockAnimations.js
 - [[meshAll()]] - code - tests/blockAnimations.test.js
-- [[setup()_2]] - code - tests/blockAnimations.test.js
+- [[setup()_1]] - code - tests/blockAnimations.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,22 +53,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 6 edges to [[_COMMUNITY_BlockAnimations]]
-- 5 edges to [[_COMMUNITY_blockIndex]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 8 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_simulation.test.js]]
+- 3 edges to [[_COMMUNITY_Chunk]]
+- 3 edges to [[_COMMUNITY_ai.js]]
 - 2 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[blockAnimations.test.js]] - degree 32, connects to 9 communities
-- [[blockAnimations.js]] - degree 23, connects to 7 communities
-- [[setup()_2]] - degree 4, connects to 2 communities
+- [[blockAnimations.js]] - degree 23, connects to 6 communities
+- [[BlockAnimations]] - degree 23, connects to 1 community
+- [[animatable()]] - degree 6, connects to 1 community
 - [[bindBlockAnimations()]] - degree 4, connects to 1 community
-- [[easeOutBack()_1]] - degree 3, connects to 1 community

@@ -1,36 +1,34 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # InventoryScreen.js
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-bookCell()]] - code - src/ui/InventoryScreen.js
-- [[dot-pickup()]] - code - src/ui/Hud.js
-- [[dot-recipeHtml()]] - code - src/ui/InventoryScreen.js
-- [[dot-renderBook()]] - code - src/ui/InventoryScreen.js
-- [[dot-renderBookList()]] - code - src/ui/InventoryScreen.js
+- [[dot-constructor()_85]] - code - src/ui/SurvivalHud.js
+- [[dot-tick()_31]] - code - src/gameplay/BlockEntities.js
+- [[dot-update()_23]] - code - src/ui/SurvivalHud.js
+- [[BREWING]] - code - src/gameplay/potions.js
+- [[BREW_SECONDS]] - code - src/gameplay/potions.js
 - [[CONTAINER_TITLES]] - code - src/ui/InventoryScreen.js
+- [[DRINK_TIME]] - code - src/gameplay/potions.js
+- [[EFFECT_INFO]] - code - src/gameplay/potions.js
+- [[FUEL_BREWS]] - code - src/gameplay/potions.js
+- [[INGREDIENTS]] - code - src/gameplay/potions.js
 - [[InventoryScreen.js]] - code - src/ui/InventoryScreen.js
-- [[LOOT_BLOCKS]] - code - src/gameplay/crafting.js
 - [[SCREEN_ICONS]] - code - src/ui/InventoryScreen.js
 - [[SLOT_LABELS]] - code - src/player/armor.js
-- [[bookItems()]] - code - src/gameplay/recipeBook.js
-- [[countBookshelves()]] - code - src/gameplay/enchanting.js
-- [[craftingSteps()]] - code - src/gameplay/recipeBook.js
-- [[droppedBy()]] - code - src/gameplay/recipeBook.js
-- [[dropsItself()]] - code - src/gameplay/recipeBook.js
-- [[escapeHtml()_1]] - code - src/ui/InventoryScreen.js
-- [[iconURL()]] - code - src/items/icons.js
-- [[ingredientItems()]] - code - src/gameplay/recipeBook.js
-- [[itemName()]] - code - src/ui/InventoryScreen.js
-- [[itemsInCategory()]] - code - src/items/categories.js
-- [[recipeBook.js]] - code - src/gameplay/recipeBook.js
-- [[recipeBook.test.js]] - code - tests/recipeBook.test.js
-- [[recipesFor()]] - code - src/gameplay/recipeBook.js
+- [[SurvivalHud]] - code - src/ui/SurvivalHud.js
+- [[SurvivalHud.js]] - code - src/ui/SurvivalHud.js
+- [[THROW_INGREDIENTS]] - code - src/gameplay/potions.js
+- [[brewResult()]] - code - src/gameplay/potions.js
+- [[canBrew()]] - code - src/gameplay/potions.js
+- [[isBottle()]] - code - src/gameplay/potions.js
+- [[potions.js]] - code - src/gameplay/potions.js
+- [[tickBrewingStand()]] - code - src/gameplay/potions.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,28 +38,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_InventoryScreen]]
-- 15 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 9 edges to [[_COMMUNITY_survie.test.js]]
-- 9 edges to [[_COMMUNITY_enchanting.js]]
-- 8 edges to [[_COMMUNITY_Hud.js]]
-- 5 edges to [[_COMMUNITY_commands.js]]
-- 5 edges to [[_COMMUNITY_crafting.js]]
+- 25 edges to [[_COMMUNITY_crafting.js]]
+- 9 edges to [[_COMMUNITY_InventoryScreen]]
+- 9 edges to [[_COMMUNITY_dot-renderBook]]
+- 8 edges to [[_COMMUNITY_items.js]]
+- 8 edges to [[_COMMUNITY_enchanting.js]]
 - 4 edges to [[_COMMUNITY_stations.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_i18n.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
+- 3 edges to [[_COMMUNITY_Options.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_Menus.js]]
+- 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_commands.js]]
+- 2 edges to [[_COMMUNITY_survival.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
+- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_ItemPreview]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_player.test.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_Hud.js]]
 - 1 edge to [[_COMMUNITY_ItemPreview.js]]
-- 1 edge to [[_COMMUNITY_Options.js]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 
 ## Top bridge nodes
-- [[InventoryScreen.js]] - degree 71, connects to 17 communities
-- [[itemName()]] - degree 15, connects to 5 communities
-- [[iconURL()]] - degree 11, connects to 5 communities
-- [[recipeBook.js]] - degree 14, connects to 3 communities
-- [[dot-renderBookList()]] - degree 7, connects to 3 communities
+- [[InventoryScreen.js]] - degree 71, connects to 18 communities
+- [[potions.js]] - degree 31, connects to 9 communities
+- [[brewResult()]] - degree 5, connects to 2 communities
+- [[INGREDIENTS]] - degree 4, connects to 2 communities
+- [[dot-tick()_31]] - degree 3, connects to 2 communities

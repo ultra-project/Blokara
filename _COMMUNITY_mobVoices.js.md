@@ -31,8 +31,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 24 edges to [[_COMMUNITY_synth.js]]
 - 4 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[mobVoices.js]] - degree 22, connects to 4 communities
