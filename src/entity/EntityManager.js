@@ -1835,6 +1835,8 @@ export class EntityManager {
       if (Array.isArray(m.a) && m.a.every(Number.isFinite)) mob.anchor = { x: m.a[0], z: m.a[1], radius: m.a[2] || VILLAGE_RADIUS };
       if (typeof m.nm === 'string' && m.nm.trim()) mob.name = m.nm.slice(0, 32);
       if (m.se === 1) mob.saddled = true;
+      if (typeof m.ba === 'string' && getItem(m.ba)?.barde) mob.barding = m.ba;
+      if (Number.isFinite(m.wa) && mob.type === 'loup' && mob.tamed) mob.wolfArmor = { damage: Math.max(0, m.wa) };
       if (m.tr === 1) mob.trusting = true;
       if (m.td && Number.isFinite(m.td.s)) {
         const uses = {};
