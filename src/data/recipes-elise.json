@@ -1,0 +1,205 @@
+{
+ "_comment": "Recettes de la dimension Élise : équitine, recueil du droit, glaive de la justice, barre du tribunal.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "XXX",
+    " | ",
+    " | "
+   ],
+   "key": {
+    "X": "eclat_equitine",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pioche_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "|",
+    "|"
+   ],
+   "key": {
+    "X": "eclat_equitine",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pelle_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "eclat_equitine",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " |",
+    " |"
+   ],
+   "key": {
+    "X": "eclat_equitine",
+    "|": "baton"
+   },
+   "result": {
+    "id": "houe_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "|"
+   ],
+   "key": {
+    "X": "eclat_equitine",
+    "|": "baton"
+   },
+   "result": {
+    "id": "epee_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "eclat_equitine"
+   },
+   "result": {
+    "id": "casque_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "eclat_equitine"
+   },
+   "result": {
+    "id": "plastron_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "eclat_equitine"
+   },
+   "result": {
+    "id": "jambieres_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "eclat_equitine"
+   },
+   "result": {
+    "id": "bottes_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "eclat_equitine"
+   },
+   "result": {
+    "id": "bloc_equitine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "B",
+    "S",
+    "|"
+   ],
+   "key": {
+    "B": "bloc_equitine",
+    "S": "sceau_justice",
+    "|": "baton"
+   },
+   "result": {
+    "id": "glaive_justice",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "P P",
+    "MMM"
+   ],
+   "key": {
+    "P": "planches_chene_noir",
+    "M": "marbre_vert"
+   },
+   "result": {
+    "id": "barre_tribunal",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "code_penal",
+    "resolution_1373",
+    "convention_1999",
+    "statut_rome",
+    "eclat_equitine"
+   ],
+   "result": {
+    "id": "recueil_droit",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_equitine"
+   ],
+   "result": {
+    "id": "eclat_equitine",
+    "count": 9
+   }
+  }
+ ],
+ "smelting": []
+}

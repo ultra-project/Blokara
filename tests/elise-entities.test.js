@@ -84,19 +84,22 @@ function listen(name, fn) {
 const LEGAL = new Set(['code_penal', 'resolution_1373', 'convention_1999', 'statut_rome', 'livre']);
 
 test('Élise : chaque créature s\'instancie, avec un modèle animable et un nom', () => {
-  const expected = ['juge', 'avocat', 'greffier', 'gendarme', 'agent_antiterroriste', 'citoyen', 'vice_de_procedure', 'pile_de_dossiers'];
+  const expected = ['juge', 'avocat', 'greffier', 'gendarme', 'agent_antiterroriste', 'citoyen', 'vice_de_procedure', 'pile_de_dossiers',
+    'prevenu_en_fuite', 'grand_contentieux'];
   assert.deepEqual([...ELISE_TYPES].sort(), [...expected].sort());
   assert.ok(ELISE_TYPES.length >= 7);
   assert.equal(SURFACE_TYPES.length, 58, 'la surface garde ses 58 créatures');
   assert.ok(ELISE_TYPES.every((t) => !NETHER_TYPES.includes(t) && !SURFACE_TYPES.includes(t)));
-  const hp = { juge: 20, avocat: 16, greffier: 14, gendarme: 26, agent_antiterroriste: 40, citoyen: 16, vice_de_procedure: 8, pile_de_dossiers: 30 };
+  const hp = { juge: 20, avocat: 16, greffier: 14, gendarme: 26, agent_antiterroriste: 40, citoyen: 16, vice_de_procedure: 8, pile_de_dossiers: 30,
+    prevenu_en_fuite: 24, grand_contentieux: 260 };
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of ELISE_TYPES) {
     const m = entities.spawnMob(type, 0.5, GROUND, 0.5);
     assert.equal(m.maxHp, hp[type], `PV de ${type}`);
-    assert.equal(m.hostile, ['vice_de_procedure', 'pile_de_dossiers'].includes(type), `${type} : hostile ?`);
-    assert.ok(MODEL_TYPES.includes(type), `modèle de ${type}`);
-    const model = buildModel(type, m.modelKey());
+    assert.equal(m.hostile, ['vice_de_procedure', 'pile_de_dossiers', 'grand_contentieux'].includes(type), `${type} : hostile ?`);
+    const modelType = SPECIES[type].model ?? type;
+    assert.ok(MODEL_TYPES.includes(modelType), `modèle de ${type}`);
+    const model = buildModel(modelType, m.modelKey());
     for (const s of [{}, { airborne: true, charge: 1, counsel: 1, vy: 4 }]) {
       animateModel(model, { walk: 1, amount: 1, headYaw: 0.2, headPitch: 0.1, time: 2, attack: 0.5, ...s });
     }

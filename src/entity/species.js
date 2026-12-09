@@ -44,6 +44,13 @@
 //   patrols                     agent : patrouille en binôme (le second suit le premier)
 //   paper                       vice de procédure : feuille volante qui tire des boulettes de papier
 //   shoves                      pile de dossiers : charge et repousse sa cible (recul surtout horizontal)
+//   judge                       juge : délivre des mandats d'arrêt (dossier) et récompense les pièces à conviction
+//   fugitive                    prévenu en fuite : détale devant le joueur, s'essouffle, les gardes le poursuivent
+//   boss                        Grand Contentieux : invoqué à la barre du tribunal, appelle des vices de procédure,
+//                               lance des volées de boulettes ; barre de vie à l'écran
+//   persists                    ne disparaît pas quand le joueur s'éloigne (prévenu, boss)
+//   model / modelScale          modèle d'une autre espèce, agrandi (boss)
+//   knockbackResist             part du recul ignorée (0 à 1)
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -237,7 +244,7 @@ export const SPECIES = {
   // --- Élise -----------------------------------------------------------------------------------
   juge: {
     hp: 20, width: 0.6, height: 1.95, speed: 0.9, runSpeed: 3.0, eye: 1.62, elise: true,
-    neutral: true, melee: 4, attackInterval: 1.2,
+    neutral: true, melee: 4, attackInterval: 1.2, judge: true,
   },
   avocat: { hp: 16, width: 0.6, height: 1.9, speed: 1.1, runSpeed: 3.2, eye: 1.6, elise: true, counsel: true },
   greffier: { hp: 14, width: 0.6, height: 1.85, speed: 1.0, runSpeed: 2.9, eye: 1.56, elise: true, carries: true },
@@ -257,6 +264,16 @@ export const SPECIES = {
   pile_de_dossiers: {
     hp: 30, width: 0.9, height: 1.9, hostile: true, speed: 0.9, runSpeed: 3.0, eye: 1.55, elise: true,
     melee: 5, attackInterval: 1.4, charges: true, shoves: true,
+  },
+  // Défis d'Élise : jamais d'apparition naturelle (mandat du juge, Recueil du droit à la barre du tribunal).
+  prevenu_en_fuite: {
+    hp: 24, width: 0.6, height: 1.85, speed: 1.2, runSpeed: 5.0, eye: 1.56, elise: true,
+    fugitive: true, shy: 18, persists: true, xp: 12,
+  },
+  grand_contentieux: {
+    hp: 260, width: 1.9, height: 4.1, hostile: true, speed: 1.0, runSpeed: 2.8, eye: 3.4, elise: true,
+    boss: true, persists: true, model: 'pile_de_dossiers', modelScale: 2.15, knockbackResist: 0.85,
+    melee: 9, attackInterval: 1.5, charges: true, shoves: true, followRange: 40, xp: 150, safeFall: 12,
   },
 };
 

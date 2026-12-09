@@ -87,7 +87,37 @@ export const LOOT = {
     { id: 'papier', min: 2, max: 5 }, { id: 'dossier', min: 1, max: 2 }, { id: 'livre', min: 1, max: 1, chance: 0.15 },
     { id: 'code_penal', min: 1, max: 1, chance: 0.03 },
   ],
+  prevenu_en_fuite: [
+    { id: 'piece_conviction', min: 1, max: 1 }, { id: 'papier', min: 0, max: 2 }, { id: 'emeraude', min: 1, max: 2, chance: 0.3 },
+  ],
+  grand_contentieux: [
+    { id: 'sceau_justice', min: 1, max: 1 }, { id: 'eclat_equitine', min: 4, max: 9 }, { id: 'emeraude', min: 3, max: 7 },
+    { id: 'dossier', min: 2, max: 5 }, { id: 'livre', min: 1, max: 3 }, { id: 'code_penal', min: 1, max: 1, chance: 0.5 },
+  ],
 };
+
+/**
+ * Récompense du juge pour une pièce à conviction rapportée (mandat exécuté) : toujours des émeraudes et de
+ * l'équitine, parfois un texte juridique, rarement un Sceau de la Justice.
+ * Entrées : { id, min, max, chance } comme LOOT.
+ */
+export const VERDICT = [
+  { id: 'emeraude', min: 2, max: 5 },
+  { id: 'eclat_equitine', min: 1, max: 3 },
+  { id: 'statut_rome', min: 1, max: 1, chance: 0.15 },
+  { id: 'convention_1999', min: 1, max: 1, chance: 0.15 },
+  { id: 'sceau_justice', min: 1, max: 1, chance: 0.06 },
+];
+
+/** Tire la récompense d'un mandat exécuté : [{ id, count }]. */
+export function rollVerdict(rng = Math.random) {
+  const out = [];
+  for (const e of VERDICT) {
+    if (e.chance !== undefined && rng() >= e.chance) continue;
+    out.push({ id: e.id, count: e.min + Math.floor(rng() * (e.max - e.min + 1)) });
+  }
+  return out;
+}
 
 /**
  * Conseil de l'avocat (clic droit avec un papier) : [objet, poids]. Un texte juridique par papier.

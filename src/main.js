@@ -35,11 +35,11 @@ import { t, blockName } from './i18n.js';
 import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js';
 import { NETHER_BIOME_NAMES_FR } from './world/NetherGenerator.js';
-import { ELISE_BIOME_NAMES_FR } from './world/EliseGenerator.js';
+import { ELISE_BIOME_NAMES_FR, ELISE_LOOT_TABLES } from './world/EliseGenerator.js';
 import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 // Noms des biomes (F3) et butin des coffres de structure, toutes dimensions confondues.
 const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR };
-const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
@@ -241,10 +241,18 @@ for (const m of [world.materials.solid, world.materials.water]) {
 const hud = new Hud(player);
 const stats = new Stats(worldName, events);
 events.on('item:pickup', (e) => hud.pickup(e.id, e.count ?? 1));
+events.on('elise:message', (e) => hud.toast(e.text, e.kind ?? 'info', e.kind === 'warn' ? 'sword' : undefined));
+events.on('elise:boss', (e) => { if (e.phase === 2) hud.toast('Le Grand Contentieux fait appel !', 'warn', 'sword'); });
 hud.setContext({
   cycle, dayLength: DAY_LENGTH,
   fixedTime: dimension.hasSky ? undefined : 0.5,
   getFps: () => fps,
+  // Élise : barre de vie du boss, piste du prévenu quand on tient le mandat d'arrêt.
+  getBoss: () => {
+    const b = entities.bossInfo?.();
+    return b ? { ...b, name: t(`mob.${b.type}`) } : null;
+  },
+  getTracker: () => (player.heldItem?.key === 'mandat_arret' ? entities.warrantInfo?.(player) : null),
   getPlace: () => {
     if (readyTime === null || title.isOpen) return null;
     const p = player.position;

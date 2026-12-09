@@ -953,3 +953,68 @@ export class PaperGoal extends Goal {
   }
   stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
 }
+
+/**
+ * Prévenu en fuite : il détale dès que le joueur approche (à moins de `shy` blocs), mais s'essouffle après
+ * 10 s de course et doit souffler 3 s : c'est le moment de le rattraper.
+ */
+export class FugitiveGoal extends Goal {
+  constructor(mob) { super(mob, 1, MOVE); this.runStart = 0; }
+  near(d) {
+    const m = this.mob, pl = m.ctx.player;
+    if (!pl || pl.dead) return false;
+    return m.position.distanceToSquared(pl.position) < d * d;
+  }
+  canStart() { return this.mob.age >= (this.mob.restUntil ?? 0) && this.near(this.mob.spec.shy); }
+  canContinue() { return this.mob.age - this.runStart < FUGITIVE_RUN && this.near(this.mob.spec.shy + 6); }
+  start() { this.runStart = this.mob.age; this.pick(); }
+  pick() {
+    const m = this.mob, pl = m.ctx.player;
+    this.away = fleeFrom(m, pl.position.x, pl.position.z, m.spec.runSpeed);
+  }
+  tick() {
+    const m = this.mob;
+    if (m.nav.done) this.pick();
+    if (!m.nav.path) m.steer(this.away.x, this.away.z, m.spec.runSpeed);
+  }
+  stop() {
+    const m = this.mob;
+    m.stopNav();
+    if (m.age - this.runStart >= FUGITIVE_RUN) {
+      m.restUntil = m.age + FUGITIVE_REST;
+      m.ctx.particles?.('smoke', m.position.x, m.position.y + m.spec.height, m.position.z, 4, { size: 0.18 });
+    }
+  }
+}
+export const FUGITIVE_RUN = 200;  // ticks de course avant de s'essouffler
+export const FUGITIVE_REST = 60;  // ticks pour reprendre son souffle
+
+/**
+ * Grand Contentieux (boss) : en plus de ses coups (MeleeGoal), il appelle des vices de procédure en renfort et
+ * lance des volées de trois boulettes de papier. Sous la moitié de ses PV, il s'emballe (plus vite, plus souvent).
+ * But sans canal : il tourne en même temps que la poursuite.
+ */
+export class BossGoal extends Goal {
+  constructor(mob) { super(mob, 0, 0); this.timer = 0; this.volley = 0; }
+  canStart() { return !!this.mob.target && this.mob.alive; }
+  tick() {
+    const m = this.mob, ctx = m.ctx, t = m.target;
+    this.timer++;
+    if (!m.enraged && m.hp <= m.maxHp / 2) {
+      m.enraged = true;
+      m.spec.attackInterval = m.base.attackInterval * 0.65;
+      m.spec.runSpeed = m.base.runSpeed * 1.3;
+      m.spec.speed = m.base.speed * 1.3;
+      events.emit('elise:boss', { mob: m, phase: 2 });
+    }
+    const summonEvery = m.enraged ? 160 : 240;
+    if (this.timer % summonEvery === 60) ctx.summonMinions?.(m, 'vice_de_procedure', m.enraged ? 3 : 2);
+    const dist = Math.hypot(t.position.x - m.position.x, t.position.z - m.position.z);
+    if (this.timer % (m.enraged ? 70 : 100) === 0 && m.canSeeTarget && dist > 3.5 && dist < 24) this.volley = 3;
+    if (this.volley > 0 && this.timer % 5 === 0) {
+      this.volley--;
+      ctx.shootFireball?.(m, t, 'boulette');
+      m.attackAnim = 1;
+    }
+  }
+}

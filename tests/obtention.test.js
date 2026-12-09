@@ -12,11 +12,14 @@ import { createGenerator } from '../src/world/dimensions.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT } from '../src/world/constants.js';
 import { RECIPES, LOOT_BLOCKS, isShearable } from '../src/gameplay/crafting.js';
 import { ENCHANTMENTS } from '../src/gameplay/enchanting.js';
-import { LOOT, BARTER, COUNSEL } from '../src/entity/loot.js';
+import { LOOT, BARTER, COUNSEL, VERDICT } from '../src/entity/loot.js';
 import { SEEDS } from '../src/entity/specials.js';
 import { readFileSync, readdirSync } from 'node:fs';
 import { SPECIES, SHEEP_COLORS, woolItem } from '../src/entity/species.js';
-import { LOOT_TABLES } from '../src/world/structures/index.js';
+import { LOOT_TABLES as SURFACE_LOOT_TABLES } from '../src/world/structures/index.js';
+import { ELISE_LOOT_TABLES } from '../src/world/EliseGenerator.js';
+
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
 import { BREWING } from '../src/gameplay/potions.js';
 import lootAgriculture from '../src/data/loot-agriculture.json' with { type: 'json' };
@@ -46,6 +49,7 @@ const SPECIAL = [
   ['verrue_ardente', []],            // nether-behaviors.js : récolter la verrue mûre
   ['boule_neige', ['pelle_bois']],   // blocks-behaviors.js : couches de neige
   ['oeuf', []],                      // Mob.js : les poules pondent
+  ['mandat_arret', ['dossier']],     // EntityManager.js : un juge délivre un mandat contre un dossier
   ...SEEDS.map((id) => [id, []]),    // specials.js : le fouisseur déterre des graines
   ['obsidienne', ['seau_lave', 'seau_eau']], // simulation.js : source de lave touchée par l'eau
   ...SHEEP_COLORS.map(([c]) => [woolItem(c), ['cisailles']]), // EntityManager.js : tondre un mouton
@@ -137,6 +141,7 @@ function obtainable(world) {
     if (have.has('canne_a_peche')) for (const [id] of [...FISH, ...JUNK, ...TREASURE]) changed = add(id) || changed;
     if (have.has('lingot_or')) for (const [id] of BARTER) changed = add(id) || changed;   // troc du groinard
     if (have.has('papier')) for (const [id] of COUNSEL) changed = add(id) || changed;     // conseil de l'avocat
+    if (have.has('piece_conviction')) for (const e of VERDICT) changed = add(e.id) || changed; // récompense du juge
     for (const [id, needs] of SPECIAL) if (needs.every((n) => have.has(n))) changed = add(id) || changed;
   }
   return have;

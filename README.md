@@ -288,6 +288,26 @@ l'inventaire pour tirer (sauf en Créatif). Les rails restent à plat (pas de pe
 
 Code : `src/entity/Vehicle.js`, `src/gameplay/vehicules.js`, `src/gameplay/tir.js` ; tests : `tests/transport.test.js`.
 
+## Élise : des raisons d'y aller
+
+La dimension du droit (portail de bibliothèques ouvert au marteau de juge) a maintenant ses ressources, ses lieux
+à explorer et ses défis, sans fin de jeu :
+
+| Ajout | Détail |
+| --- | --- |
+| **Équitine** | Minerai vert pâle et lumineux, seulement sous la ville d'Élise (pioche en fer). Éclats → outils (pioche, pelle, hache, houe, épée) et armure au niveau du diamant, bien plus endurants ; bloc d'équitine lumineux |
+| **Salles d'audience** | Chaque palais de justice s'ouvre par une grande porte : tapis rouge, bancs, estrade et pupitre du juge, **barre du tribunal**, rayonnages, coffre du greffe |
+| **Archives souterraines** | Un escalier descend sous chaque palais : rayonnages dans le noir (piles de dossiers et vices de procédure y rôdent), toiles, filons d'équitine dans les murs, trois coffres d'archives et, au centre, la **salle des scellés** (meilleur butin, parfois un Sceau de la Justice) |
+| **Mandats du juge** | Clic droit sur un juge avec un dossier : il délivre un **mandat d'arrêt** et un **prévenu en fuite** apparaît en ville (40 à 72 blocs). Mandat en main, sa distance et sa direction s'affichent. Il détale mais s'essouffle après 10 s ; les gendarmes le poursuivent aussi. Sa **pièce à conviction** rapportée à un juge : émeraudes, équitine, parfois un texte juridique ou un sceau. Répétable |
+| **Grand Contentieux** | Les quatre textes juridiques de l'avocat + un éclat d'équitine → **Recueil du droit**. Posé sur une barre du tribunal (salle d'audience, ou au pied de la grande balance du parc), il fait surgir une pile de dossiers géante (260 PV) : charges, volées de boulettes, renforts de vices de procédure, colère à mi-vie, barre de vie à l'écran. Toujours rappelable |
+| **Récompenses** | **Sceau de la Justice** (garanti sur le boss) → **Glaive de la Justice** (bloc d'équitine + sceau + bâton), l'épée la plus forte du jeu |
+
+La grande balance du parc retrouve aussi son fléau doré (les allées l'effaçaient).
+
+Code : `src/world/EliseGenerator.js` (minerai, palais, archives, coffres), `src/gameplay/elise.js` (mandat, recueil),
+`src/entity/EntityManager.js` (juge, prévenu, boss), `src/entity/ai.js` (`FugitiveGoal`, `BossGoal`) ; données :
+`src/data/recipes-elise.json`, `src/data/loot-elise.json` ; tests : `tests/elise-defis.test.js`.
+
 ## Architecture
 
 ```

@@ -79,6 +79,8 @@ export const EGG_COLORS = {
   citoyen: ['#4a7ab0', '#e8c8a0'],
   vice_de_procedure: ['#f4f0e0', '#b01818'],
   pile_de_dossiers: ['#d8a040', '#7a5a30'],
+  prevenu_en_fuite: ['#e86a1a', '#2a2a2a'],
+  grand_contentieux: ['#7a5a30', '#c8302a'],
 };
 
 export const EGG_PREFIX = 'oeuf_apparition_';
