@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "i18n.js"
-location: "L10"
+community: "buildModel"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/buildModel
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/buildModel

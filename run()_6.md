@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: ".tick"
-location: "L56"
+community: "EntityManager"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_29]] - `calls` [INFERRED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_17]] - `calls` [INFERRED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/EntityManager

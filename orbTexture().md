@@ -12,7 +12,7 @@ tags:
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-constructor()_32]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/survivaljs

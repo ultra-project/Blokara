@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "WorldMap"
-location: "L116"
+community: "Options.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/Optionsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_105]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

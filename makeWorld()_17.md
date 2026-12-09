@@ -1,17 +1,17 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "transport.test.js"
-location: "L27"
+community: "elise-entities.test.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/elise-entitiestestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

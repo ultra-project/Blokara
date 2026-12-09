@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "crafting.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/InventoryScreenjs
 ---
 
 # SurvivalHud.js
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

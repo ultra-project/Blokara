@@ -1,18 +1,20 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "StriderGoal"
-location: "L825"
+community: "FugitiveGoal"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StriderGoal
+  - community/FugitiveGoal
 ---
 
 # .pick()
 
 ## Connections
-- [[dot-tick()_16]] - `calls` [EXTRACTED]
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[dot-start()_21]] - `calls` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[fleeFrom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StriderGoal
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

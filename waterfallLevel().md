@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "synth.js"
+community: "offline.js"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/offlinejs
 ---
 
 # waterfallLevel()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

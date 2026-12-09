@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "NetherGenerator"
-location: "L25"
+community: "survival.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/survivaljs

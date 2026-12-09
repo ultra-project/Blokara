@@ -1,26 +1,25 @@
 ---
 type: community
-members: 53
+members: 50
 ---
 
 # blockIndex
 
-**Members:** 53 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[dot-applyMesh()]] - code - src/world/Chunk.js
 - [[dot-applyMeshes()]] - code - src/world/World.js
-- [[dot-constructor()_48]] - code - src/world/Chunk.js
-- [[dot-constructor()_49]] - code - src/world/World.js
+- [[dot-constructor()_37]] - code - src/world/Chunk.js
 - [[dot-dispatch()]] - code - src/world/World.js
-- [[dot-dispose()]] - code - src/world/Chunk.js
+- [[dot-dispose()_1]] - code - src/world/Chunk.js
 - [[dot-disposeMeshes()_1]] - code - src/world/Chunk.js
 - [[dot-flushLight()]] - code - src/world/World.js
 - [[dot-getChunk()]] - code - src/world/World.js
 - [[dot-getLocal()]] - code - src/world/Chunk.js
 - [[dot-invalidateChunkCache()]] - code - src/world/World.js
 - [[dot-isChunkReadyAt()]] - code - src/world/World.js
-- [[dot-key()_1]] - code - src/world/World.js
+- [[dot-key()]] - code - src/world/World.js
 - [[dot-kick()]] - code - src/world/World.js
 - [[dot-loadedChunkCount()]] - code - src/world/World.js
 - [[dot-markSaved()]] - code - src/world/World.js
@@ -45,10 +44,8 @@ members: 53
 - [[World]] - code - src/world/World.js
 - [[blockIndex()]] - code - src/world/constants.js
 - [[computeChunkLight()]] - code - src/world/light.js
-- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
 - [[equalBytes()]] - code - src/world/World.js
 - [[flatWorld()]] - code - tests/blocs.test.js
-- [[floodLocal()]] - code - src/world/light.js
 - [[makeField()]] - code - tests/simulation.test.js
 - [[makeMesh()]] - code - src/world/Chunk.js
 - [[makeWorld()_2]] - code - tests/blockAnimations.test.js
@@ -58,8 +55,8 @@ members: 53
 - [[makeWorld()_6]] - code - tests/survie.test.js
 - [[makeWorld()_7]] - code - tests/voltite-machines.test.js
 - [[makeWorld()_8]] - code - tests/voltite.test.js
-- [[place()_1]] - code - tests/voltite-machines.test.js
-- [[place()_2]] - code - tests/voltite.test.js
+- [[place()]] - code - tests/voltite-machines.test.js
+- [[place()_1]] - code - tests/voltite.test.js
 - [[setMachineBlockEntities()]] - code - src/gameplay/voltite-machines.js
 
 ## Live Query (requires Dataview plugin)
@@ -70,33 +67,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 12 edges to [[_COMMUNITY_behaviors.js]]
+- 35 edges to [[_COMMUNITY_BLOCK]]
+- 22 edges to [[_COMMUNITY_behaviors.js]]
 - 12 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 11 edges to [[_COMMUNITY_asie.test.js]]
-- 11 edges to [[_COMMUNITY_LightEngine]]
-- 10 edges to [[_COMMUNITY_NetherGenerator]]
-- 7 edges to [[_COMMUNITY_isSolid]]
-- 6 edges to [[_COMMUNITY_Simulation]]
-- 5 edges to [[_COMMUNITY_survie.test.js]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_BlockEntities]]
-- 2 edges to [[_COMMUNITY_EliseGenerator]]
-- 2 edges to [[_COMMUNITY_treePlacement.js]]
+- 10 edges to [[_COMMUNITY_LightEngine]]
+- 9 edges to [[_COMMUNITY_asie.test.js]]
+- 9 edges to [[_COMMUNITY_survie.test.js]]
+- 8 edges to [[_COMMUNITY_NetherGenerator]]
+- 6 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 5 edges to [[_COMMUNITY_blocs.test.js]]
+- 5 edges to [[_COMMUNITY_Simulation]]
+- 3 edges to [[_COMMUNITY_gameplayvegetation.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_ChunkWriter]]
 - 2 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 2 edges to [[_COMMUNITY_nether.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_WorkerPool]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_shaderLib.js]]
-- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_EliseGenerator]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_minimap.test.js]]
 
 ## Top bridge nodes
-- [[blockIndex()]] - degree 72, connects to 17 communities
-- [[World]] - degree 50, connects to 8 communities
-- [[computeChunkLight()]] - degree 22, connects to 5 communities
-- [[dot-constructor()_49]] - degree 9, connects to 5 communities
-- [[Chunk]] - degree 29, connects to 4 communities
+- [[blockIndex()]] - degree 72, connects to 18 communities
+- [[World]] - degree 50, connects to 9 communities
+- [[computeChunkLight()]] - degree 22, connects to 7 communities
+- [[Chunk]] - degree 29, connects to 6 communities
+- [[setMachineBlockEntities()]] - degree 7, connects to 3 communities

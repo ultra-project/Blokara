@@ -1,17 +1,18 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L25"
+community: "Inventory"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/Inventory
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/Inventory

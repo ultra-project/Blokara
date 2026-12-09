@@ -1,23 +1,23 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "ItemPreview.js"
+community: "buildModel"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/buildModel
 ---
 
 # .rebuildHeld()
 
 ## Connections
-- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

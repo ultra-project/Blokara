@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "BreedGoal"
+community: "Goal"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/Goal
 ---
 
 # BreedGoal
 
 ## Connections
-- [[dot-canContinue()_11]] - `method` [EXTRACTED]
-- [[dot-canStart()_11]] - `method` [EXTRACTED]
-- [[dot-constructor()_27]] - `method` [EXTRACTED]
-- [[dot-start()_12]] - `method` [EXTRACTED]
-- [[dot-stop()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_13]] - `method` [EXTRACTED]
+- [[dot-canContinue()]] - `method` [EXTRACTED]
+- [[dot-canStart()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-start()_1]] - `method` [EXTRACTED]
+- [[dot-stop()_1]] - `method` [EXTRACTED]
+- [[dot-tick()_1]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/Goal

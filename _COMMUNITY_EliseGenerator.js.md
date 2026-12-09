@@ -42,22 +42,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EliseCity.js]]
 - 6 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_crafting.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_EliseGenerator]]
-- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_dot-landmarkColumn]]
+- 2 edges to [[_COMMUNITY_dot-institutionTower]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 
 ## Top bridge nodes
-- [[EliseGenerator.js]] - degree 50, connects to 14 communities
-- [[ELISE_LOOT_TABLES]] - degree 4, connects to 3 communities
+- [[EliseGenerator.js]] - degree 50, connects to 12 communities
+- [[ELISE_LOOT_TABLES]] - degree 4, connects to 2 communities
 - [[distToLine()]] - degree 3, connects to 1 community
 - [[WALK]] - degree 2, connects to 1 community
 - [[ARCHIVE_FLOOR]] - degree 2, connects to 1 community

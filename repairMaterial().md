@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "survie.test.js"
+community: "enchanting.js"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/enchantingjs
 ---
 
 # repairMaterial()
 
 ## Connections
 - [[anvilResult()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

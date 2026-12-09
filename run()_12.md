@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-update()_27]] - `calls` [INFERRED]
+- [[dot-update()_28]] - `calls` [INFERRED]
 - [[throwables.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

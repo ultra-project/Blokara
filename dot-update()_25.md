@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "BlockAnimations"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/BlockAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-dispose()_3]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

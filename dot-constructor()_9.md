@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "FlyGoal"
-location: "L606"
+community: "Goal"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[LurkGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/Goal

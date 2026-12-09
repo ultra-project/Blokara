@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "ItemPreview.js"
+community: "buildModel"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/buildModel
 ---
 
 # buildHeldItem()
@@ -24,9 +24,9 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[buildBlockMesh()]] - `calls` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

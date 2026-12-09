@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()]] - `contains` [EXTRACTED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[boxesOf()]] - `indirect_call` [INFERRED]
+- [[boxesOf()_1]] - `indirect_call` [INFERRED]
 - [[breakWithDrops()]] - `contains` [EXTRACTED]
 - [[buttonTicks()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[dayTicks()]] - `imports` [EXTRACTED]
-- [[def()]] - `contains` [EXTRACTED]
+- [[def()_2]] - `contains` [EXTRACTED]
 - [[detonate()]] - `contains` [EXTRACTED]
 - [[doorTick()]] - `indirect_call` [INFERRED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]

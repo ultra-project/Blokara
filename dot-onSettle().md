@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[BlockAnimations]] - `method` [EXTRACTED]
-- [[key()_3]] - `calls` [EXTRACTED]
+- [[key()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockAnimations

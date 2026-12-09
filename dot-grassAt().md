@@ -12,8 +12,8 @@ tags:
 # .grassAt()
 
 ## Connections
-- [[dot-canStart()_5]] - `calls` [EXTRACTED]
-- [[dot-tick()_7]] - `calls` [EXTRACTED]
+- [[dot-canStart()_18]] - `calls` [EXTRACTED]
+- [[dot-tick()_21]] - `calls` [EXTRACTED]
 - [[EatGrassGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EatGrassGoal

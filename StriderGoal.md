@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "StriderGoal"
+community: "Goal"
 location: "L821"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StriderGoal
+  - community/Goal
 ---
 
 # StriderGoal
 
 ## Connections
-- [[dot-canContinue()_13]] - `method` [EXTRACTED]
-- [[dot-canStart()_14]] - `method` [EXTRACTED]
-- [[dot-constructor()_30]] - `method` [EXTRACTED]
-- [[dot-pick()_4]] - `method` [EXTRACTED]
-- [[dot-stop()_14]] - `method` [EXTRACTED]
-- [[dot-tick()_16]] - `method` [EXTRACTED]
+- [[dot-canContinue()_11]] - `method` [EXTRACTED]
+- [[dot-canStart()_13]] - `method` [EXTRACTED]
+- [[dot-constructor()_14]] - `method` [EXTRACTED]
+- [[dot-pick()_1]] - `method` [EXTRACTED]
+- [[dot-stop()_13]] - `method` [EXTRACTED]
+- [[dot-tick()_14]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StriderGoal
+#graphify/code #graphify/EXTRACTED #community/Goal

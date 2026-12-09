@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Sky.js"
 type: "code"
-community: "shaderLib.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shaderLibjs
+  - community/three
 ---
 
 # Sky.js
@@ -18,4 +18,4 @@ tags:
 - [[shaderLib.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shaderLibjs
+#graphify/code #graphify/EXTRACTED #community/three

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "NetherGenerator"
-location: "L19"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/Stats

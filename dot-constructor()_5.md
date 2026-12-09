@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "Goal"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Goal

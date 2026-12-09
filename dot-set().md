@@ -1,26 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "Player.js"
-location: "L26"
+community: "Atlas"
+location: "L57"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Playerjs
+  - graphify/EXTRACTED
+  - community/Atlas
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()]] - `calls` [INFERRED]
+- [[Atlas]] - `method` [EXTRACTED]
+- [[paintedBox()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Atlas

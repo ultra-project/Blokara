@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "behaviors.js"
+community: "heldItem.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/heldItemjs
 ---
 
 # BREAK_TIME
@@ -15,4 +15,4 @@ tags:
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

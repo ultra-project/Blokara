@@ -12,7 +12,7 @@ tags:
 # .init()
 
 ## Connections
-- [[dot-prepare()]] - `calls` [EXTRACTED]
+- [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-show()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[guardShaders()]] - `calls` [EXTRACTED]

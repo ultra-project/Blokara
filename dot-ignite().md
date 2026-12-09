@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ParticleSystem"
-location: "L402"
+community: "EntityManager"
+location: "L730"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/EntityManager
 ---
 
 # .ignite()
 
 ## Connections
-- [[dot-smoke()]] - `calls` [EXTRACTED]
-- [[dot-spark()]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/EntityManager

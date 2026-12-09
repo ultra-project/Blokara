@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Vehicle.js"
-location: "L21"
+community: "ChunkWriter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

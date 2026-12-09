@@ -1,22 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Vitals"
-location: "L94"
+community: "FugitiveGoal"
+location: "L975"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/FugitiveGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-pick()_5]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

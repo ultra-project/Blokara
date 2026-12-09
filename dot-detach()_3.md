@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: ".tick"
-location: "L94"
+community: "elise-entities.test.js"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/elise-entitiestestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

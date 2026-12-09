@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # mobilier.test.js
@@ -25,7 +25,7 @@ tags:
 - [[Chunk.js]] - `imports_from` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[OTHERS]] - `contains` [EXTRACTED]
-- [[WOODS]] - `contains` [EXTRACTED]
+- [[WOODS_2]] - `contains` [EXTRACTED]
 - [[World]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakePlayer()_2]] - `contains` [EXTRACTED]
+- [[fakePlayer()_1]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

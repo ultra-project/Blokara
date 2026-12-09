@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Stats"
-location: "L38"
+community: "Keybinds"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Keybinds
 ---
 
 # .save()
 
 ## Connections
-- [[dot-tick()_18]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-set()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -1,47 +1,40 @@
 ---
 type: community
-members: 34
+members: 27
 ---
 
 # buildModel
 
-**Members:** 34 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-attach()_1]] - code - src/entity/Arrow.js
-- [[dot-attach()_2]] - code - src/entity/Fireball.js
-- [[dot-constructor()_57]] - code - src/entity/Arrow.js
-- [[dot-constructor()_58]] - code - src/entity/Fireball.js
-- [[dot-deflect()]] - code - src/entity/Fireball.js
-- [[dot-detach()]] - code - src/entity/Arrow.js
-- [[dot-detach()_1]] - code - src/entity/Fireball.js
-- [[dot-detach()_2]] - code - src/entity/Mob.js
-- [[dot-dispenseArrow()]] - code - src/entity/EntityManager.js
-- [[dot-impact()]] - code - src/entity/Fireball.js
-- [[dot-radius()]] - code - src/entity/Fireball.js
-- [[dot-render()_4]] - code - src/entity/Arrow.js
-- [[dot-render()_5]] - code - src/entity/Fireball.js
-- [[dot-shootArrow()]] - code - src/entity/EntityManager.js
-- [[dot-shootFireball()]] - code - src/entity/EntityManager.js
-- [[dot-shootPlayerArrow()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_21]] - code - src/entity/Arrow.js
-- [[dot-tick()_22]] - code - src/entity/Fireball.js
-- [[ARROW_GRAVITY]] - code - src/entity/Arrow.js
-- [[ARROW_SPEED]] - code - src/entity/Arrow.js
-- [[Arrow]] - code - src/entity/Arrow.js
-- [[Arrow.js]] - code - src/entity/Arrow.js
-- [[FORWARD]] - code - src/entity/Arrow.js
-- [[Fireball]] - code - src/entity/Fireball.js
-- [[Fireball.js]] - code - src/entity/Fireball.js
-- [[LARGE_FIREBALL]] - code - src/entity/Fireball.js
-- [[PAPER_BALL]] - code - src/entity/Fireball.js
-- [[SMALL_FIREBALL]] - code - src/entity/Fireball.js
-- [[TIP_GEO]] - code - src/entity/Arrow.js
-- [[aimArrow()]] - code - src/entity/Arrow.js
-- [[aimFireball()]] - code - src/entity/Fireball.js
+- [[dot-constructor()_74]] - code - src/ui/AvatarPreview.js
+- [[dot-ensureRenderer()]] - code - src/ui/AvatarPreview.js
+- [[dot-prepare()]] - code - src/ui/AvatarPreview.js
+- [[dot-prepare()_1]] - code - src/ui/ItemPreview.js
+- [[dot-rebuildHeld()]] - code - src/player/PlayerView.js
+- [[dot-update()_18]] - code - src/ui/AvatarPreview.js
+- [[ALL_TYPES]] - code - src/entity/species.js
+- [[AvatarPreview]] - code - src/ui/AvatarPreview.js
+- [[AvatarPreview.js]] - code - src/ui/AvatarPreview.js
+- [[ItemPreview.js]] - code - src/ui/ItemPreview.js
+- [[animateModel()]] - code - src/entity/models.js
+- [[applyArmor()]] - code - src/player/armorModel.js
+- [[buildHeldItem()]] - code - src/player/heldItem.js
 - [[buildModel()]] - code - src/entity/models.js
-- [[disposeGear()]] - code - src/entity/harness.js
-- [[disposeModel()]] - code - src/entity/models.js
+- [[disposeHeldItem()]] - code - src/player/heldItem.js
+- [[grainTexture()]] - code - src/player/armorModel.js
+- [[guardShaders()]] - code - src/render/shaderGuard.js
+- [[keep]] - code - src/render/shaderGuard.js
+- [[lightStamp()]] - code - src/render/shaderGuard.js
+- [[pixelTexture()]] - code - src/render/warmObjects.js
+- [[placeInHand()]] - code - src/player/PlayerView.js
+- [[previewWarmObjects()]] - code - src/ui/AvatarPreview.js
+- [[ready()_1]] - code - src/render/shaderGuard.js
+- [[sceneWarmObjects()]] - code - src/render/warmObjects.js
+- [[shaderGuard.js]] - code - src/render/shaderGuard.js
+- [[warmObjects.js]] - code - src/render/warmObjects.js
+- [[warmUp()]] - code - src/render/shaderGuard.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,30 +44,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 9 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_EntityManager.js]]
-- 7 edges to [[_COMMUNITY_ItemPreview.js]]
-- 6 edges to [[_COMMUNITY_entity.test.js]]
-- 5 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_models.js]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_ItemPreview]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 2 edges to [[_COMMUNITY_dot-render]]
-- 2 edges to [[_COMMUNITY_player.test.js]]
+- 16 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 10 edges to [[_COMMUNITY_main.js]]
+- 8 edges to [[_COMMUNITY_ItemPreview]]
+- 7 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_PlayerView.js]]
+- 6 edges to [[_COMMUNITY_PlayerView]]
+- 6 edges to [[_COMMUNITY_portalOpening.js]]
+- 5 edges to [[_COMMUNITY_models.js]]
+- 5 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_player.test.js]]
+- 3 edges to [[_COMMUNITY_Arrow.js]]
+- 3 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_ItemEntity]]
+- 2 edges to [[_COMMUNITY_Mob]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_transport.test.js]]
-- 1 edge to [[_COMMUNITY_Mob]]
+- 1 edge to [[_COMMUNITY_bowModel.js]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_Vehicle]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
 - [[buildModel()]] - degree 30, connects to 14 communities
-- [[disposeModel()]] - degree 21, connects to 11 communities
-- [[Arrow.js]] - degree 19, connects to 6 communities
-- [[Fireball.js]] - degree 18, connects to 6 communities
-- [[dot-detach()_2]] - degree 5, connects to 3 communities
+- [[animateModel()]] - degree 20, connects to 11 communities
+- [[ItemPreview.js]] - degree 20, connects to 9 communities
+- [[buildHeldItem()]] - degree 16, connects to 9 communities
+- [[AvatarPreview.js]] - degree 19, connects to 6 communities

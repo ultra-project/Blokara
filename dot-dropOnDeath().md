@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
+community: "survival.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/survivaljs
 ---
 
 # .dropOnDeath()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/survivaljs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vehicle.js"
+community: "Vehicle"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Vehicle
 ---
 
 # .tickCart()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
 - [[dot-railAt()]] - `calls` [EXTRACTED]
-- [[dot-tick()_25]] - `calls` [EXTRACTED]
+- [[dot-tick()_43]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[railExits()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

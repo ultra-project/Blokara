@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "survie.test.js"
+community: "enchanting.js"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/enchantingjs
 ---
 
 # applyOffer()
@@ -18,4 +18,4 @@ tags:
 - [[isEnchantable()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

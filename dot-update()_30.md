@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "shaderLib.js"
-location: "L53"
+community: "explosionFX.js"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shaderLibjs
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shaderLibjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

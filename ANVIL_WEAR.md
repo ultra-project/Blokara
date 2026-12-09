@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "survie.test.js"
+community: "enchanting.js"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/enchantingjs
 ---
 
 # ANVIL_WEAR
@@ -16,4 +16,4 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.js"
+community: "blocs.test.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/blocstestjs
 ---
 
 # swapBase()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[axeResult()]] - `calls` [EXTRACTED]
 - [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[waxResult()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

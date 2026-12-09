@@ -16,6 +16,7 @@ tags:
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]
+- [[bundleSound()]] - `calls` [EXTRACTED]
 - [[clickSound()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
 - [[deathSound()]] - `calls` [EXTRACTED]

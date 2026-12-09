@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-applyMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_49]] - `method` [EXTRACTED]
+- [[dot-constructor()_57]] - `method` [EXTRACTED]
 - [[dot-dispatch()]] - `method` [EXTRACTED]
 - [[dot-findSafeGround()]] - `method` [EXTRACTED]
 - [[dot-flushLight()]] - `method` [EXTRACTED]
-- [[dot-getBlock()_1]] - `method` [EXTRACTED]
+- [[dot-getBlock()]] - `method` [EXTRACTED]
 - [[dot-getBlockLight()_1]] - `method` [EXTRACTED]
 - [[dot-getChunk()]] - `method` [EXTRACTED]
 - [[dot-getSkyLight()_1]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-invalidateChunkCache()]] - `method` [EXTRACTED]
 - [[dot-isChunkReadyAt()]] - `method` [EXTRACTED]
 - [[dot-isSolidAt()]] - `method` [EXTRACTED]
-- [[dot-key()_1]] - `method` [EXTRACTED]
+- [[dot-key()]] - `method` [EXTRACTED]
 - [[dot-kick()]] - `method` [EXTRACTED]
 - [[dot-loadedChunkCount()]] - `method` [EXTRACTED]
 - [[dot-markSaved()]] - `method` [EXTRACTED]

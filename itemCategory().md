@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "items.js"
+community: "behaviors.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/behaviorsjs
 ---
 
 # itemCategory()
@@ -24,10 +24,11 @@ tags:
 - [[itemsInCategory()]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

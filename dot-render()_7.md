@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: ".tick"
-location: "L208"
+community: "Arrow.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Arrowjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_17]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

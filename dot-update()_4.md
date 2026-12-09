@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "Surroundings"
-location: "L113"
+community: "Clouds"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surroundings
+  - community/Clouds
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surroundings
+#graphify/code #graphify/EXTRACTED #community/Clouds

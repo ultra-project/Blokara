@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "Player"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Player
 ---
 
 # Player
@@ -25,10 +25,10 @@ tags:
 - [[dot-breakTarget()]] - `method` [EXTRACTED]
 - [[dot-collides()]] - `method` [EXTRACTED]
 - [[dot-collidesAt()]] - `method` [EXTRACTED]
-- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_102]] - `method` [EXTRACTED]
 - [[dot-creative()]] - `method` [EXTRACTED]
-- [[dot-damage()]] - `method` [EXTRACTED]
-- [[dot-die()]] - `method` [EXTRACTED]
+- [[dot-damage()_1]] - `method` [EXTRACTED]
+- [[dot-die()_1]] - `method` [EXTRACTED]
 - [[dot-dismount()]] - `method` [EXTRACTED]
 - [[dot-dropSelected()]] - `method` [EXTRACTED]
 - [[dot-giveCreativeStarter()]] - `method` [EXTRACTED]
@@ -51,22 +51,22 @@ tags:
 - [[dot-reach()]] - `method` [EXTRACTED]
 - [[dot-respawn()]] - `method` [EXTRACTED]
 - [[dot-respawnPosition()]] - `method` [EXTRACTED]
-- [[dot-restore()_4]] - `method` [EXTRACTED]
+- [[dot-restore()_3]] - `method` [EXTRACTED]
 - [[dot-ride()]] - `method` [EXTRACTED]
 - [[dot-selectSlot()]] - `method` [EXTRACTED]
 - [[dot-selectedBlock()]] - `method` [EXTRACTED]
 - [[dot-selectedStack()]] - `method` [EXTRACTED]
-- [[dot-serialize()_8]] - `method` [EXTRACTED]
+- [[dot-serialize()_6]] - `method` [EXTRACTED]
 - [[dot-setMode()]] - `method` [EXTRACTED]
 - [[dot-spawnAt()]] - `method` [EXTRACTED]
 - [[dot-spawnDrop()]] - `method` [EXTRACTED]
-- [[dot-step()]] - `method` [EXTRACTED]
-- [[dot-sweep()]] - `method` [EXTRACTED]
-- [[dot-update()]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `method` [EXTRACTED]
+- [[dot-sweep()_1]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `method` [EXTRACTED]
 - [[dot-updateActions()]] - `method` [EXTRACTED]
 - [[dot-updateCamera()]] - `method` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `method` [EXTRACTED]
-- [[dot-updateTarget()]] - `method` [EXTRACTED]
+- [[dot-updateTarget()_1]] - `method` [EXTRACTED]
 - [[dot-updateVitals()]] - `method` [EXTRACTED]
 - [[dot-useBucket()]] - `method` [EXTRACTED]
 - [[dot-useDurability()]] - `method` [EXTRACTED]
@@ -74,4 +74,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Player

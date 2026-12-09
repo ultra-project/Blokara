@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "BLOCK"
+community: "minimap.test.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/minimaptestjs
 ---
 
 # screenToWorld()
 
 ## Connections
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 - [[minimap.test.js]] - `calls` [EXTRACTED]
 - [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: ".tick"
-location: "L166"
+community: "music.js"
+location: "L382"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/tick
+  - graphify/EXTRACTED
+  - community/musicjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-render()_7]] - `calls` [INFERRED]
-- [[dot-tick()_29]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/EXTRACTED #community/musicjs

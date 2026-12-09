@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-build()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_96]] - `method` [EXTRACTED]
+- [[dot-constructor()_93]] - `method` [EXTRACTED]
 - [[dot-dispose()_3]] - `method` [EXTRACTED]
-- [[dot-lightAt()_2]] - `method` [EXTRACTED]
-- [[dot-update()_25]] - `method` [EXTRACTED]
+- [[dot-lightAt()_1]] - `method` [EXTRACTED]
+- [[dot-update()_24]] - `method` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

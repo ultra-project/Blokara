@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "audio.test.js"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

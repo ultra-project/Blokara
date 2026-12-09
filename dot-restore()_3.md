@@ -1,20 +1,22 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
-location: "L87"
+community: "Player"
+location: "L1107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Player
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-restore()_1]] - `calls` [INFERRED]
 - [[dot-restore()_4]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Player

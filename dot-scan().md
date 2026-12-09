@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "Surroundings"
-location: "L59"
+community: "dynamite.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surroundings
+  - community/dynamitetestjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surroundings
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

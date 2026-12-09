@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "i18n.js"
-location: "L30"
+community: "Menus.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/Menusjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -1,25 +1,20 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "blockIndex"
-location: "L33"
+community: "Keybinds"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[Simulation]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `calls` [EXTRACTED]
-- [[World]] - `method` [EXTRACTED]
-- [[createGenerator()]] - `calls` [EXTRACTED]
-- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[createWaterMaterial()]] - `calls` [EXTRACTED]
-- [[getDimension()]] - `calls` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Keybinds

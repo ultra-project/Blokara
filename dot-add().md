@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Player.js"
+community: ".updateActions"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/updateActions
 ---
 
 # .add()
@@ -17,7 +17,7 @@ tags:
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[dot-useBucket()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/updateActions

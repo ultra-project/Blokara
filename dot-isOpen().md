@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "Chat"
-location: "L26"
+community: "SignEditor"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/SignEditor
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/SignEditor

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "heldItem.js"
+community: "blockDecor.js"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/blockDecorjs
 ---
 
 # drawMask()
@@ -16,4 +16,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[shade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "ItemPreview.js"
+community: "buildModel"
 location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/buildModel
 ---
 
 # disposeHeldItem()
 
 ## Connections
-- [[dot-clear()_1]] - `calls` [EXTRACTED]
+- [[dot-clear()]] - `calls` [EXTRACTED]
 - [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
 - [[dot-finish()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

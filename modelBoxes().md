@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "gameplay/vegetation.js"
 location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/gameplay/vegetationjs
 ---
 
 # modelBoxes()
 
 ## Connections
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
-- [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs

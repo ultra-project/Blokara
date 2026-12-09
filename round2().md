@@ -2,7 +2,7 @@
 source_file: "src/entity/ItemEntity.js"
 type: "code"
 community: "ItemEntity"
-location: "L142"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED

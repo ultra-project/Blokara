@@ -12,7 +12,7 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-key()]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[BlockEntities]] - `calls` [EXTRACTED]
 - [[Chunk]] - `calls` [EXTRACTED]

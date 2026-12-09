@@ -1,18 +1,17 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: ".tick"
-location: "L73"
+community: "behaviors.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/behaviorsjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_29]] - `calls` [INFERRED]
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -12,7 +12,7 @@ tags:
 # simulation-hooks.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
 - [[BAMBOO_SOILS]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]

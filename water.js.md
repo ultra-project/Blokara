@@ -23,7 +23,7 @@ tags:
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[ROCK]] - `contains` [EXTRACTED]
-- [[SCRATCH_1]] - `contains` [EXTRACTED]
+- [[SCRATCH_2]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[SOFT_2]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[placeCaveFalls()]] - `contains` [EXTRACTED]
 - [[placeWaterfalls()]] - `contains` [EXTRACTED]
-- [[smooth()_3]] - `contains` [EXTRACTED]
+- [[smooth()_4]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 

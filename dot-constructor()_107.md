@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "shaderLib.js"
-location: "L9"
+community: "Effects"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shaderLibjs
+  - community/Effects
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shaderLibjs
+#graphify/code #graphify/EXTRACTED #community/Effects

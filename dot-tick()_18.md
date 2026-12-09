@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "FlyGoal"
+location: "L647"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/FlyGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_1]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-pick()_3]] - `calls` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

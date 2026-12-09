@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "survie.test.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/InventoryScreenjs
 ---
 
 # InventoryScreen.js
@@ -16,8 +16,9 @@ tags:
 - [[ARMOR_SLOTS]] - `imports` [EXTRACTED]
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BREW_SECONDS]] - `imports` [EXTRACTED]
+- [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
-- [[CATEGORIES_1]] - `imports` [EXTRACTED]
+- [[CATEGORIES]] - `imports` [EXTRACTED]
 - [[CONTAINER_TITLES]] - `contains` [EXTRACTED]
 - [[EFFECT_INFO]] - `imports` [EXTRACTED]
 - [[FUEL_BREWS]] - `imports` [EXTRACTED]
@@ -36,6 +37,8 @@ tags:
 - [[armor.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[bookCost()]] - `imports` [EXTRACTED]
+- [[bundleFill()]] - `imports` [EXTRACTED]
+- [[bundleWeight()]] - `imports` [EXTRACTED]
 - [[canBrew()]] - `imports` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
@@ -54,11 +57,13 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fitsSlot()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[ingredientItems()]] - `imports` [EXTRACTED]
+- [[insertInto()]] - `imports` [EXTRACTED]
+- [[isBundle()]] - `imports` [EXTRACTED]
 - [[isEnchantable()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[itemName()]] - `contains` [EXTRACTED]
@@ -74,7 +79,8 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[recipeBook.js]] - `imports_from` [EXTRACTED]
 - [[recipesFor()]] - `imports` [EXTRACTED]
-- [[same()]] - `contains` [EXTRACTED]
+- [[sacs.js]] - `imports_from` [EXTRACTED]
+- [[same()_1]] - `contains` [EXTRACTED]
 - [[saveList()]] - `contains` [EXTRACTED]
 - [[slotInner()]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
@@ -82,6 +88,7 @@ tags:
 - [[stations.js]] - `imports_from` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 - [[takeFurnaceXp()]] - `imports` [EXTRACTED]
+- [[takeOut()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

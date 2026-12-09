@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[containerAt()]] - `calls` [EXTRACTED]
 - [[def()_3]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[neighbor()]] - `calls` [EXTRACTED]
 - [[spitItem()]] - `calls` [EXTRACTED]

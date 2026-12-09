@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # getDimension()
 
 ## Connections
-- [[dot-constructor()_49]] - `calls` [EXTRACTED]
+- [[dot-constructor()_57]] - `calls` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[travel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

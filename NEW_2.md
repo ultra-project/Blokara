@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets.test.js"
 type: "code"
-community: "crafting.js"
+community: "behaviors.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/behaviorsjs
 ---
 
 # NEW
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[objets.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

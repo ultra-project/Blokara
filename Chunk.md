@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-applyMesh()]] - `method` [EXTRACTED]
-- [[dot-constructor()_48]] - `method` [EXTRACTED]
-- [[dot-dispose()]] - `method` [EXTRACTED]
+- [[dot-constructor()_37]] - `method` [EXTRACTED]
+- [[dot-dispose()_1]] - `method` [EXTRACTED]
 - [[dot-disposeMeshes()_1]] - `method` [EXTRACTED]
 - [[dot-getLocal()]] - `method` [EXTRACTED]
 - [[dot-needsMesh()]] - `method` [EXTRACTED]

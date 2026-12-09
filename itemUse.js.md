@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "gameplay/index.js"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/indexjs
+  - community/survietestjs
 ---
 
 # itemUse.js
@@ -28,10 +28,13 @@ tags:
 - [[farming.js]] - `imports_from` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
+- [[livres.js]] - `imports_from` [EXTRACTED]
 - [[lookedAtLiquid()]] - `contains` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
 - [[registerItemUse()]] - `contains` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
+- [[sacs.js]] - `imports_from` [EXTRACTED]
 - [[throwables.js]] - `imports_from` [EXTRACTED]
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[tir.js]] - `imports_from` [EXTRACTED]
@@ -39,4 +42,4 @@ tags:
 - [[useItem()]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

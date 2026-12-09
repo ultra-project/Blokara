@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "crafting.js"
+community: "InventoryScreen.js"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/InventoryScreenjs
 ---
 
 # EFFECT_INFO
@@ -16,4 +16,4 @@ tags:
 - [[SurvivalHud.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

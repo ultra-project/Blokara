@@ -1,19 +1,24 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "i18n.js"
-location: "L7"
+community: "Mob.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

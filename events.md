@@ -1,18 +1,19 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "items.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/itemsjs
 ---
 
 # events
 
 ## Connections
 - [[Arrow.js]] - `imports` [EXTRACTED]
+- [[BookScreen.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
@@ -37,6 +38,7 @@ tags:
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[livres.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
@@ -45,6 +47,8 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports` [EXTRACTED]
+- [[sacs.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
@@ -59,4 +63,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

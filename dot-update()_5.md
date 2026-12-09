@@ -1,23 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "SleepController"
-location: "L112"
+community: "Sky"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/Sky
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/Sky

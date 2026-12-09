@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "portal.js"
+community: "gameplay/vegetation.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/gameplay/vegetationjs
 ---
 
 # registerShape()
@@ -23,4 +23,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs

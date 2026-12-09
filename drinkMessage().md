@@ -12,7 +12,7 @@ tags:
 # drinkMessage()
 
 ## Connections
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "gameplay/index.js"
+community: "behaviors.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gameplay/indexjs
+  - community/behaviorsjs
 ---
 
 # src_lang_fr
@@ -32,6 +32,7 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
@@ -40,4 +41,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gameplay/indexjs
+#graphify/concept #graphify/EXTRACTED #community/behaviorsjs

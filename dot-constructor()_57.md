@@ -1,17 +1,25 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "buildModel"
-location: "L32"
+community: "BLOCK"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/BLOCK
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/BLOCK

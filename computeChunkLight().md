@@ -12,7 +12,7 @@ tags:
 # computeChunkLight()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]

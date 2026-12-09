@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "blockIndex"
-location: "L11"
+community: "dynamite.test.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

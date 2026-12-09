@@ -1,21 +1,19 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # trees.js
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[DIRS4_1]] - code - src/world/features/trees.js
+- [[DIRS4]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
-- [[LEAVES]] - code - src/world/features/trees.js
-- [[LOGS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
-- [[WOOD]] - code - src/world/features/trees.js
+- [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
 - [[acajou()]] - code - src/world/features/trees.js
 - [[acajouGeant()]] - code - src/world/features/trees.js
@@ -35,7 +33,7 @@ members: 38
 - [[epicea()]] - code - src/world/features/trees.js
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
-- [[int()_1]] - code - src/world/features/trees.js
+- [[int()]] - code - src/world/features/trees.js
 - [[leaf()]] - code - src/world/features/trees.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
@@ -55,18 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_treePlacement.js]]
-- 5 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 8 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 
 ## Top bridge nodes
-- [[trees.js]] - degree 53, connects to 8 communities
-- [[LEAVES]] - degree 3, connects to 2 communities
-- [[LOGS]] - degree 3, connects to 2 communities
+- [[trees.js]] - degree 53, connects to 5 communities
 - [[chenePale()]] - degree 6, connects to 1 community
 - [[erable()]] - degree 5, connects to 1 community
+- [[beeNest()]] - degree 4, connects to 1 community
+- [[saule()]] - degree 4, connects to 1 community

@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "NetherGenerator"
-location: "L68"
+community: "survival.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/survivaljs

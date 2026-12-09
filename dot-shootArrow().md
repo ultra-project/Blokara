@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "buildModel"
-location: "L611"
+community: "Arrow.js"
+location: "L614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/Arrowjs
 ---
 
 # .shootArrow()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [INFERRED]
+- [[dot-attach()_2]] - `calls` [INFERRED]
 - [[dot-shootFireball()]] - `calls` [EXTRACTED]
 - [[Arrow]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[aimArrow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

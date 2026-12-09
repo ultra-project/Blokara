@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "NetherGenerator"
-location: "L33"
+community: "Options.js"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/Optionsjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

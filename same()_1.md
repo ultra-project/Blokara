@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L133"
+community: "getItem"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/getItem
 ---
 
 # same()
 
 ## Connections
-- [[insertOne()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[dot-addToArray()]] - `calls` [EXTRACTED]
+- [[dot-clickOutput()]] - `calls` [EXTRACTED]
+- [[dot-clickSlot()]] - `calls` [EXTRACTED]
+- [[dot-clickStation()]] - `calls` [EXTRACTED]
+- [[dot-quickMove()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

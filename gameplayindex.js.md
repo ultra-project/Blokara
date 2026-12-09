@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "gameplay/index.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/indexjs
+  - community/itemsjs
 ---
 
 # gameplay/index.js
@@ -29,6 +29,7 @@ tags:
 - [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
+- [[livres.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
@@ -41,6 +42,8 @@ tags:
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
 - [[registerThrowableItems()]] - `imports` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
+- [[sacs.js]] - `imports_from` [EXTRACTED]
 - [[saplings.js]] - `imports_from` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[throwables.js]] - `imports_from` [EXTRACTED]
@@ -54,4 +57,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

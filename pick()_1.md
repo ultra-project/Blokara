@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "offline.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/offlinejs
 ---
 
 # pick()
@@ -15,4 +15,4 @@ tags:
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

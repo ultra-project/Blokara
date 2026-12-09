@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "portalOpening.js"
 location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/portalOpeningjs
 ---
 
 # portalFlameSound()
 
 ## Connections
-- [[dot-start()_18]] - `indirect_call` [INFERRED]
+- [[dot-start()_20]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
@@ -20,4 +20,4 @@ tags:
 - [[rand()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

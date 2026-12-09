@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".sample"
-location: "L239"
+community: "EliseGenerator"
+location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sample
+  - community/EliseGenerator
 ---
 
 # .getHeight()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sample
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

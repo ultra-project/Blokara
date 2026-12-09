@@ -1,19 +1,16 @@
 ---
 type: community
-members: 72
+members: 69
 ---
 
 # TerrainGenerator.js
 
-**Members:** 72 nodes
+**Members:** 69 nodes
 
 ## Members
 - [[dot-fillChunk()_2]] - code - src/world/TerrainGenerator.js
-- [[dot-isCave()]] - code - src/world/TerrainGenerator.js
 - [[dot-isCaveAt()]] - code - src/world/TerrainGenerator.js
 - [[dot-placeOre()]] - code - src/world/TerrainGenerator.js
-- [[dot-prepareCaveColumn()]] - code - src/world/TerrainGenerator.js
-- [[dot-subSurfaceBlock()]] - code - src/world/TerrainGenerator.js
 - [[AMETHYST]] - code - src/world/features/vegetation.js
 - [[AQUIFER_CELL]] - code - src/world/features/water.js
 - [[B]] - code - src/world/features/biomes.js
@@ -40,7 +37,7 @@ members: 72
 - [[ORE_GOLD_BADLANDS]] - code - src/world/TerrainGenerator.js
 - [[ROCK]] - code - src/world/features/water.js
 - [[ROCK_BLOBS]] - code - src/world/TerrainGenerator.js
-- [[SCRATCH_1]] - code - src/world/features/water.js
+- [[SCRATCH_2]] - code - src/world/features/water.js
 - [[SCRATCH_AQ]] - code - src/world/TerrainGenerator.js
 - [[SEABED]] - code - src/world/features/vegetation.js
 - [[SOFT_2]] - code - src/world/features/water.js
@@ -74,7 +71,7 @@ members: 72
 - [[placeCaveFalls()]] - code - src/world/features/water.js
 - [[placeVegetation()]] - code - src/world/features/vegetation.js
 - [[placeWaterfalls()]] - code - src/world/features/water.js
-- [[smooth()_3]] - code - src/world/features/water.js
+- [[smooth()_4]] - code - src/world/features/water.js
 - [[touchesAir()]] - code - src/world/TerrainGenerator.js
 - [[triangular()]] - code - src/world/TerrainGenerator.js
 - [[upper()]] - code - src/world/features/vegetation.js
@@ -89,30 +86,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_asie.test.js]]
-- 19 edges to [[_COMMUNITY_structuresindex.js]]
-- 16 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 35 edges to [[_COMMUNITY_BLOCK]]
+- 17 edges to [[_COMMUNITY_withState]]
+- 12 edges to [[_COMMUNITY_TerrainGenerator]]
 - 12 edges to [[_COMMUNITY_blockIndex]]
-- 12 edges to [[_COMMUNITY_withState]]
-- 11 edges to [[_COMMUNITY_NetherGenerator]]
-- 9 edges to [[_COMMUNITY_mesher.js]]
+- 10 edges to [[_COMMUNITY_structuresindex.js]]
+- 9 edges to [[_COMMUNITY_NetherGenerator]]
+- 8 edges to [[_COMMUNITY_asie.test.js]]
 - 7 edges to [[_COMMUNITY_EliseCity.js]]
-- 7 edges to [[_COMMUNITY_treePlacement.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_NetherGenerator.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_dot-sample]]
+- 3 edges to [[_COMMUNITY_minimap.test.js]]
+- 2 edges to [[_COMMUNITY_ChunkWriter]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_citadelle.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_pyramid.js]]
-- 1 edge to [[_COMMUNITY_dot-landmarkColumn]]
+- 1 edge to [[_COMMUNITY_dot-institutionTower]]
 - 1 edge to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_nether.test.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[TerrainGenerator.js]] - degree 58, connects to 12 communities
 - [[hash2D()]] - degree 52, connects to 11 communities
-- [[water.js]] - degree 34, connects to 8 communities
-- [[featuresvegetation.js]] - degree 41, connects to 7 communities
-- [[dot-fillChunk()_2]] - degree 28, connects to 6 communities
+- [[dot-fillChunk()_2]] - degree 28, connects to 7 communities
+- [[featuresvegetation.js]] - degree 41, connects to 6 communities
+- [[water.js]] - degree 34, connects to 6 communities

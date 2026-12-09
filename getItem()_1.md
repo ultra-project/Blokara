@@ -1,100 +1,17 @@
 ---
-source_file: "src/items/items.js"
+source_file: "tests/audio.test.js"
 type: "code"
-community: "crafting.js"
-location: "L18"
+community: "audio.test.js"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/audiotestjs
 ---
 
 # getItem()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
-- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_64]] - `calls` [EXTRACTED]
-- [[dot-heldItem()]] - `calls` [EXTRACTED]
-- [[dot-interact()]] - `calls` [EXTRACTED]
-- [[dot-quickMove()]] - `calls` [EXTRACTED]
-- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-renderBook()]] - `calls` [EXTRACTED]
-- [[dot-renderBookList()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [EXTRACTED]
-- [[dot-show()]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[BlockEntities.js]] - `imports` [EXTRACTED]
-- [[EntityManager.js]] - `imports` [EXTRACTED]
-- [[Inventory.js]] - `imports` [EXTRACTED]
-- [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[ItemEntity.js]] - `imports` [EXTRACTED]
-- [[ItemPreview.js]] - `imports` [EXTRACTED]
-- [[Player.js]] - `imports` [EXTRACTED]
-- [[PlayerView.js]] - `imports` [EXTRACTED]
-- [[applicableEnchants()]] - `calls` [EXTRACTED]
-- [[applyArmor()]] - `calls` [EXTRACTED]
-- [[archer()]] - `calls` [EXTRACTED]
-- [[armor.js]] - `imports` [EXTRACTED]
-- [[armorModel.js]] - `imports` [EXTRACTED]
-- [[armorStats()]] - `calls` [EXTRACTED]
-- [[arrowPayload()]] - `calls` [EXTRACTED]
-- [[attelage.test.js]] - `imports` [EXTRACTED]
-- [[blockDrops()]] - `calls` [EXTRACTED]
-- [[blocs.test.js]] - `imports` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[campfireResult()]] - `calls` [EXTRACTED]
-- [[compostChance()]] - `calls` [EXTRACTED]
-- [[crafting.js]] - `imports` [EXTRACTED]
-- [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
-- [[deco.test.js]] - `imports` [EXTRACTED]
-- [[dispense()]] - `calls` [EXTRACTED]
-- [[dragons.test.js]] - `imports` [EXTRACTED]
-- [[drinkMessage()]] - `calls` [EXTRACTED]
-- [[drinkPotion()]] - `calls` [EXTRACTED]
-- [[dropsItself()]] - `calls` [EXTRACTED]
-- [[elise-defis.test.js]] - `imports` [EXTRACTED]
-- [[elise-entities.test.js]] - `imports` [EXTRACTED]
-- [[enchanting.js]] - `imports` [EXTRACTED]
-- [[entity.test.js]] - `imports` [EXTRACTED]
-- [[farming.js]] - `imports` [EXTRACTED]
-- [[faune-marine.test.js]] - `imports` [EXTRACTED]
-- [[faune.test.js]] - `imports` [EXTRACTED]
-- [[fitsSlot()]] - `calls` [EXTRACTED]
-- [[fonctionnels.js]] - `imports` [EXTRACTED]
-- [[gameplay.test.js]] - `imports` [EXTRACTED]
-- [[harvestDrops()]] - `calls` [EXTRACTED]
-- [[heldItem()]] - `calls` [EXTRACTED]
-- [[heldItem.js]] - `imports` [EXTRACTED]
-- [[iconCanvas()]] - `calls` [EXTRACTED]
-- [[iconMask()]] - `calls` [EXTRACTED]
-- [[insertSlots()]] - `calls` [EXTRACTED]
-- [[inventes.test.js]] - `imports` [EXTRACTED]
-- [[isArrow()]] - `calls` [EXTRACTED]
-- [[isBottle()]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
-- [[items.js]] - `contains` [EXTRACTED]
-- [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
-- [[nature.test.js]] - `imports` [EXTRACTED]
-- [[nether-entities.test.js]] - `imports` [EXTRACTED]
-- [[nether.test.js]] - `imports` [EXTRACTED]
-- [[objets.test.js]] - `imports` [EXTRACTED]
-- [[potions.js]] - `imports` [EXTRACTED]
-- [[recipeBook.js]] - `imports` [EXTRACTED]
-- [[repairMaterial()]] - `calls` [EXTRACTED]
-- [[rollEnchants()]] - `calls` [EXTRACTED]
-- [[slotInner()]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
-- [[stations.js]] - `imports` [EXTRACTED]
-- [[survie.test.js]] - `imports` [EXTRACTED]
-- [[throwables.js]] - `imports` [EXTRACTED]
-- [[tir.js]] - `imports` [EXTRACTED]
-- [[transport.test.js]] - `imports` [EXTRACTED]
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
+- [[audio.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

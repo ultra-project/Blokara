@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nether-behaviors.js"
 type: "code"
-community: "portal.js"
+community: "blocks-behaviors.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/blocks-behaviorsjs
 ---
 
 # WART_GROWTH_CHANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nether-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

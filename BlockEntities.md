@@ -1,25 +1,25 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BlockEntities"
+community: "gameplay/vegetation.js"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntities
+  - community/gameplay/vegetationjs
 ---
 
 # BlockEntities
 
 ## Connections
-- [[dot-constructor()_25]] - `method` [EXTRACTED]
+- [[dot-constructor()_96]] - `method` [EXTRACTED]
 - [[dot-ensure()]] - `method` [EXTRACTED]
-- [[dot-get()_2]] - `method` [EXTRACTED]
-- [[dot-key()]] - `method` [EXTRACTED]
-- [[dot-remove()]] - `method` [EXTRACTED]
-- [[dot-restore()]] - `method` [EXTRACTED]
-- [[dot-serialize()_1]] - `method` [EXTRACTED]
-- [[dot-tick()_20]] - `method` [EXTRACTED]
+- [[dot-get()_5]] - `method` [EXTRACTED]
+- [[dot-key()_1]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `method` [EXTRACTED]
+- [[dot-restore()_6]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `method` [EXTRACTED]
+- [[dot-tick()_38]] - `method` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntities
+#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs

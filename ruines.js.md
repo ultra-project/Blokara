@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/ruines.js"
 type: "code"
-community: "structures/index.js"
+community: "citadelle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/citadellejs
 ---
 
 # ruines.js
@@ -19,7 +19,7 @@ tags:
 - [[cellHash()]] - `imports` [EXTRACTED]
 - [[clear()]] - `imports` [EXTRACTED]
 - [[findTop()]] - `contains` [EXTRACTED]
-- [[int()]] - `imports` [EXTRACTED]
+- [[int()_1]] - `imports` [EXTRACTED]
 - [[isLoose()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nethercommon.js]] - `imports_from` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[put()]] - `imports` [EXTRACTED]
 - [[regionSeed()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

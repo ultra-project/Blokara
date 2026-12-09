@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "behaviors.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/simulation-hooksjs
 ---
 
 # simulation.js
@@ -19,12 +19,12 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[DEFAULT_SIM_DISTANCE]] - `contains` [EXTRACTED]
-- [[DX_1]] - `contains` [EXTRACTED]
-- [[DZ_1]] - `contains` [EXTRACTED]
+- [[DX]] - `contains` [EXTRACTED]
+- [[DZ]] - `contains` [EXTRACTED]
 - [[FLUID]] - `contains` [EXTRACTED]
 - [[GRAVITY_DELAY]] - `contains` [EXTRACTED]
 - [[HARDENS]] - `contains` [EXTRACTED]
-- [[KIND_1]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[LAVA_TICK_RATE]] - `contains` [EXTRACTED]
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

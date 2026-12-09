@@ -12,7 +12,7 @@ tags:
 # .rebuildWanted()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 

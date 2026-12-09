@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "mesher.js"
+community: "three"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/three
 ---
 
 # PATTERN_DEFINES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TerrainMaterial.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/three

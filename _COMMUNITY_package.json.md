@@ -1,26 +1,19 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # package.json
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[build_1]] - code - package.json
 - [[dependencies]] - code - package.json
-- [[dev]] - code - package.json
 - [[devDependencies]] - code - package.json
-- [[graph]] - code - package.json
 - [[manualChunks()]] - code - vite.config.js
-- [[name_5]] - code - package.json
-- [[obsidian_1]] - code - package.json
+- [[name_6]] - code - package.json
 - [[package.json]] - code - package.json
-- [[preview]] - code - package.json
 - [[private]] - code - package.json
-- [[scripts]] - code - package.json
-- [[test]] - code - package.json
 - [[three@0.170.0]] - code - package.json
 - [[type]] - code - package.json
 - [[version]] - code - package.json
@@ -36,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_scripts]]
 
 ## Top bridge nodes
-- [[package.json]] - degree 9, connects to 1 community
+- [[package.json]] - degree 9, connects to 2 communities
 - [[three@0.170.0]] - degree 2, connects to 1 community

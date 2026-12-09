@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Simulation"
-location: "L547"
+community: "gameplay/vegetation.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/gameplay/vegetationjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs

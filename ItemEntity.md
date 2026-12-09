@@ -14,14 +14,15 @@ tags:
 ## Connections
 - [[dot-applyLight()]] - `method` [EXTRACTED]
 - [[dot-buildMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_64]] - `method` [EXTRACTED]
+- [[dot-constructor()_46]] - `method` [EXTRACTED]
 - [[dot-disposeMeshes()]] - `method` [EXTRACTED]
 - [[dot-position()]] - `method` [EXTRACTED]
-- [[dot-render()]] - `method` [EXTRACTED]
+- [[dot-render()_1]] - `method` [EXTRACTED]
 - [[dot-serialize()]] - `method` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-tick()_6]] - `method` [EXTRACTED]
+- [[dot-tick()_20]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ItemEntity

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "entity.test.js"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/three
 ---
 
 # three
@@ -56,10 +56,11 @@ tags:
 - [[player.test.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[three@0.170.0]] - `declares` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/entitytestjs
+#graphify/concept #graphify/EXTRACTED #community/three

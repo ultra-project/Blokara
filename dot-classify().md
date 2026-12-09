@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: ".sample"
+community: "TerrainGenerator"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sample
+  - community/TerrainGenerator
 ---
 
 # .classify()
 
 ## Connections
-- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_2]] - `calls` [EXTRACTED]
 - [[dot-sample()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sample
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

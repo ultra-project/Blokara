@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "BlockReader"
-location: "L232"
+community: "Effects"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Effects
 ---
 
 # .fuseSparks()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
 - [[dot-fuseSparks()]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Effects

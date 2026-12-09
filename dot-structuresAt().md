@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "NetherGenerator"
-location: "L203"
+community: "EntityManager"
+location: "L1566"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/EntityManager
 ---
 
 # .structuresAt()
 
 ## Connections
-- [[dot-namesAt()]] - `calls` [INFERRED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[dot-spawnNether()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/EntityManager

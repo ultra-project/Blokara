@@ -12,9 +12,9 @@ tags:
 # cornerLight()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[lightAt()_1]] - `calls` [EXTRACTED]
+- [[lightAt()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushLiquid()]] - `calls` [EXTRACTED]

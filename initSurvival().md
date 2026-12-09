@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-cancel()]] - `calls` [INFERRED]
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[Fishing]] - `calls` [EXTRACTED]
 - [[SleepController]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `calls` [EXTRACTED]
