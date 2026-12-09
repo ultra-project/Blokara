@@ -20,8 +20,9 @@ const LOCATE = {
   carriere: 'carriere', carrieres: 'carriere', quarry: 'carriere',
   puits: 'puits', puits_de_mine: 'puits', shaft: 'puits', mineshaft: 'puits',
   mine: 'mine', village: 'village', donjon: 'donjon', dungeon: 'donjon',
+  pyramide: 'pyramide', pyramides: 'pyramide', pyramid: 'pyramide',
 };
-const LOCATE_NAMES = { carriere: 'Carrière', puits: 'Puits de mine', mine: 'Mine', village: 'Village', donjon: 'Donjon' };
+const LOCATE_NAMES = { carriere: 'Carrière', puits: 'Puits de mine', mine: 'Mine', village: 'Village', donjon: 'Donjon', pyramide: 'Pyramide' };
 const MASC = new Set(['puits', 'village', 'donjon']);
 
 /** Retrouve un objet par clé, par nom affiché ou par début de nom (sans accents). */
@@ -138,10 +139,10 @@ const COMMANDS = {
     },
   },
   localiser: {
-    help: '/localiser <carriere|puits|mine|village|donjon> — position de la plus proche',
+    help: '/localiser <carriere|puits|mine|village|donjon|pyramide> — position de la plus proche',
     run: ([what], { player, world }) => {
       const kind = LOCATE[normalize(what ?? '')];
-      if (!kind) throw new CommandError('Usage : /localiser carriere, puits, mine, village ou donjon');
+      if (!kind) throw new CommandError('Usage : /localiser carriere, puits, mine, village, donjon ou pyramide');
       const structures = world?.generator?.structures;
       if (!structures?.find) throw new CommandError('Rien de tel dans cette dimension');
       const p = player.position;

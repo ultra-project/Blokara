@@ -1,5 +1,5 @@
 // Structures déterministes posées sur une grille de régions (cahier des charges §3.5) :
-// villages, carrières et puits de mine (surface), mines abandonnées et donjons (souterrain). Chaque structure peut chevaucher
+// villages, carrières, puits de mine et pyramides du désert (surface), mines abandonnées et donjons (souterrain). Chaque structure peut chevaucher
 // plusieurs chunks : son plan est calculé une fois par région (fonction pure de la seed, mis en
 // cache), et chaque chunk n'en écrit que la partie qui le concerne.
 import { CHUNK_SIZE as S } from '../constants.js';
@@ -7,6 +7,7 @@ import { ChunkWriter } from './common.js';
 import { planVillage, VILLAGE_REGION } from './village.js';
 import { planMine, planDungeon, MINE_REGION, MINE_EXTENT, DUNGEON_REGION } from './underground.js';
 import { planQuarry, planShaft, QUARRY_REGION, QUARRY_EXTENT, SHAFT_REGION } from './quarries.js';
+import { planPyramid, PYRAMID_REGION, PYRAMID_EXTENT } from './pyramid.js';
 
 /**
  * Butin souhaité des coffres de structure, par type (`loot` de chaque coffre). Ce module ne remplit
@@ -45,6 +46,26 @@ export const LOOT_TABLES = {
       { item: 'pain', count: [1, 3], weight: 12 }, { item: 'echelle', count: [2, 8], weight: 6 },
     ],
   },
+  pyramide: {
+    rolls: [3, 6],
+    entries: [
+      { item: 'os', count: [2, 7], weight: 15 }, { item: 'chair_putrefiee', count: [2, 7], weight: 15 },
+      { item: 'pepite_or', count: [3, 12], weight: 14 }, { item: 'lingot_or', count: [1, 4], weight: 10 },
+      { item: 'lingot_fer', count: [1, 4], weight: 8 }, { item: 'emeraude', count: [1, 3], weight: 6 },
+      { item: 'ficelle', count: [1, 6], weight: 8 }, { item: 'pain', count: [1, 3], weight: 8 },
+      { item: 'livre', count: [1, 2], weight: 4 }, { item: 'diamant', count: [1, 2], weight: 3 },
+    ],
+  },
+  pyramide_crypte: {
+    rolls: [4, 7],
+    entries: [
+      { item: 'lingot_or', count: [2, 6], weight: 15 }, { item: 'bloc_or', count: [1, 1], weight: 3 },
+      { item: 'emeraude', count: [2, 5], weight: 10 }, { item: 'diamant', count: [1, 3], weight: 6 },
+      { item: 'pomme_doree', count: [1, 1], weight: 5 }, { item: 'casque_or', count: [1, 1], weight: 3 },
+      { item: 'plastron_or', count: [1, 1], weight: 2 }, { item: 'epee_or', count: [1, 1], weight: 3 },
+      { item: 'livre_enchante', count: [1, 1], weight: 2 }, { item: 'os', count: [2, 6], weight: 10 },
+    ],
+  },
   donjon: {
     rolls: [4, 8],
     entries: [
@@ -67,17 +88,18 @@ export const STRUCTURE_CHESTS = [];
 const recorded = new Set();
 
 const KINDS = [
-  // Ordre d'écriture : mines et puits de mine (creusés puis étayés), donjons, carrières, villages.
+  // Ordre d'écriture : mines et puits de mine (creusés puis étayés), donjons, carrières, pyramides, villages.
   { name: 'mine', region: MINE_REGION, extent: MINE_EXTENT, plan: planMine, twoPass: true },
   { name: 'puits', region: SHAFT_REGION, extent: MINE_EXTENT, plan: planShaft, twoPass: true },
   { name: 'donjon', region: DUNGEON_REGION, extent: 8, plan: planDungeon },
   { name: 'carriere', region: QUARRY_REGION, extent: QUARRY_EXTENT, plan: planQuarry },
+  { name: 'pyramide', region: PYRAMID_REGION, extent: PYRAMID_EXTENT, plan: planPyramid },
   { name: 'village', region: VILLAGE_REGION, extent: 64, plan: planVillage },
 ];
 
 // Structures de surface : leur zone `clear` (ou leur emprise) reste sans arbres. Leur emprise de
 // surface tient dans leur région, une seule région à consulter par point.
-const SURFACE_KINDS = KINDS.filter((k) => ['village', 'carriere', 'puits'].includes(k.name));
+const SURFACE_KINDS = KINDS.filter((k) => ['village', 'carriere', 'puits', 'pyramide'].includes(k.name));
 
 export class Structures {
   constructor(gen) {
