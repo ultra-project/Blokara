@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "isSolid"
-location: "L90"
+community: "three"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/three
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/three

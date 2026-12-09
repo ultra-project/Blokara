@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # gameplay/index.js
@@ -22,6 +22,7 @@ tags:
 - [[blocs.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
+- [[boite-clapet.test.js]] - `imports_from` [EXTRACTED]
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
@@ -75,4 +76,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

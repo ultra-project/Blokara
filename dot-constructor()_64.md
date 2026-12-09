@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "survie.test.js"
-location: "L62"
+community: "blockReader.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/blockReaderjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

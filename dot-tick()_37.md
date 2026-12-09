@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L171"
+community: "ai-merveilles.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/ai-merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

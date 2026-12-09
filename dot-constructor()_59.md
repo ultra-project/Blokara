@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ParticlePool"
-location: "L216"
+community: "ai-merveilles.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

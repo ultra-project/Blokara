@@ -1,11 +1,11 @@
 ---
 type: community
-members: 108
+members: 110
 ---
 
 # synth.js
 
-**Members:** 108 nodes
+**Members:** 110 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -84,6 +84,8 @@ members: 108
 - [[rocketSound()]] - code - src/audio/synth.js
 - [[ropeSound()]] - code - src/audio/synth.js
 - [[saddleSound()]] - code - src/audio/synth.js
+- [[shellCloseSound()]] - code - src/audio/synth.js
+- [[shellOpenSound()]] - code - src/audio/synth.js
 - [[shellPopSound()]] - code - src/audio/synth.js
 - [[shellShotSound()]] - code - src/audio/synth.js
 - [[shockSound()]] - code - src/audio/synth.js
@@ -131,8 +133,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 124, connects to 4 communities
-- [[noise()]] - degree 93, connects to 3 communities
-- [[envAD()]] - degree 86, connects to 3 communities
-- [[sweepOsc()]] - degree 81, connects to 3 communities
+- [[synth.js]] - degree 126, connects to 4 communities
+- [[noise()]] - degree 95, connects to 3 communities
+- [[envAD()]] - degree 88, connects to 3 communities
+- [[sweepOsc()]] - degree 83, connects to 3 communities
 - [[rand()_1]] - degree 73, connects to 3 communities

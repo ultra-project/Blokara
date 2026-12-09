@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "treeFall.js"
+community: "Player.js"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/Playerjs
 ---
 
 # harvestDrops()
@@ -24,4 +24,4 @@ tags:
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

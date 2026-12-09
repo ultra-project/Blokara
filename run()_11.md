@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [INFERRED]
+- [[dot-tick()_54]] - `calls` [INFERRED]
 - [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,23 +1,29 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "World"
-location: "L262"
+community: "offline.js"
+location: "L231"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/World
+  - graphify/INFERRED
+  - community/offlinejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-around3D()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[birdSong()]] - `indirect_call` [INFERRED]
+- [[bubblesSound()]] - `indirect_call` [INFERRED]
+- [[caveWhisper()]] - `indirect_call` [INFERRED]
+- [[cricketSound()]] - `indirect_call` [INFERRED]
+- [[dripSound()]] - `indirect_call` [INFERRED]
+- [[fireSound()]] - `indirect_call` [INFERRED]
+- [[lavaSound()]] - `indirect_call` [INFERRED]
+- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `indirect_call` [INFERRED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/INFERRED #community/offlinejs

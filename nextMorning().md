@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L367"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # nextMorning()
 
 ## Connections
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[useBed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,24 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "BookScreen"
-location: "L54"
+community: "simulation-hooks.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/simulation-hooksjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-showSign()]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[leatherTexture()_1]] - `calls` [EXTRACTED]
-- [[paperTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

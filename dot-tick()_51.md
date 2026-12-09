@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L209"
+community: "survie.test.js"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/survietestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-give()]] - `calls` [EXTRACTED]
-- [[dot-plan()]] - `calls` [EXTRACTED]
-- [[dot-speed()]] - `calls` [EXTRACTED]
-- [[dot-take()]] - `calls` [EXTRACTED]
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

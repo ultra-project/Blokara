@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L208"
+community: "TemptGoal"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/TemptGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-grassAt()]] - `calls` [EXTRACTED]
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[dot-tempted()]] - `calls` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

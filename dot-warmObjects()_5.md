@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "BeaconBeams"
-location: "L568"
+community: "shellBoxes.js"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/shellBoxesjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

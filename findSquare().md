@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # findSquare()
@@ -16,4 +16,4 @@ tags:
 - [[sameBase()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

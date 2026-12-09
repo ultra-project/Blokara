@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "BLOCK"
+community: "blocks.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # BLOCK_STYLE
@@ -18,4 +18,4 @@ tags:
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocksjs

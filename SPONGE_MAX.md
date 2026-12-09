@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocs.test.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocstestjs
 ---
 
 # SPONGE_MAX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

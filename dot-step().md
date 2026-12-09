@@ -1,26 +1,23 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: ".step"
-location: "L287"
+community: "WorkbenchAnimations"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/WorkbenchAnimations
 ---
 
 # .step()
 
 ## Connections
-- [[dot-applyInput()]] - `calls` [EXTRACTED]
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-ride()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
-- [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
-- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-hit()]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerAngle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

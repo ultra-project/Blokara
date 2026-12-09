@@ -20,6 +20,7 @@ tags:
 - [[drawDoor()]] - `calls` [EXTRACTED]
 - [[fillFace()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[shellPixel()]] - `calls` [EXTRACTED]
 - [[stylePixel()]] - `calls` [EXTRACTED]
 - [[workbenchPixel()]] - `calls` [EXTRACTED]
 

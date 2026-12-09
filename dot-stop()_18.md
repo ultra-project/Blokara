@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "FlyGoal"
-location: "L670"
+community: "Mob.js"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/Mobjs
 ---
 
 # .stop()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[StumpGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

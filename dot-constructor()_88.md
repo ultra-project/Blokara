@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "introWater.js"
-location: "L19"
+community: "NetherGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-start()_32]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "ChestAnimations"
-location: "L240"
+community: "Fireball"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/Fireball
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/Fireball

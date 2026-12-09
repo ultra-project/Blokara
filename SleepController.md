@@ -1,26 +1,26 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # SleepController
 
 ## Connections
 - [[dot-active()]] - `method` [EXTRACTED]
-- [[dot-constructor()_64]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `method` [EXTRACTED]
 - [[dot-monsterNear()]] - `method` [EXTRACTED]
 - [[dot-say()]] - `method` [EXTRACTED]
-- [[dot-start()_25]] - `method` [EXTRACTED]
-- [[dot-update()_10]] - `method` [EXTRACTED]
+- [[dot-start()_13]] - `method` [EXTRACTED]
+- [[dot-update()_1]] - `method` [EXTRACTED]
 - [[dot-wake()]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

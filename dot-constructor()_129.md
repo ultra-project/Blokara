@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L9"
+community: "spritePixels"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

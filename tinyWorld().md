@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets-lot5.test.js"
+source_file: "tests/vegetation.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L16"
+community: "fonctionnels.test.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/fonctionnelstestjs
 ---
 
 # tinyWorld()
 
 ## Connections
-- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
+- [[vegetation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

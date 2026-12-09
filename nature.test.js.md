@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # nature.test.js
@@ -18,8 +18,8 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[ESSENCES]] - `contains` [EXTRACTED]
-- [[FLOWERS]] - `contains` [EXTRACTED]
+- [[ESSENCES_1]] - `contains` [EXTRACTED]
+- [[FLOWERS_1]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
 - [[LOOT_1]] - `imports` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

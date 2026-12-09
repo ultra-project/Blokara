@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "introWater.js"
-location: "L14"
+community: "portalOpening.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/portalOpeningjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-setProgress()_1]] - `calls` [EXTRACTED]
-- [[Intro.js]] - `contains` [EXTRACTED]
-- [[easeInOut()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

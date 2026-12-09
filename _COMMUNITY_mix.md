@@ -38,7 +38,7 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_mul]]
 - 2 edges to [[_COMMUNITY_headPainter]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes

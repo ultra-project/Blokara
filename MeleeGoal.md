@@ -12,8 +12,8 @@ tags:
 # MeleeGoal
 
 ## Connections
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
-- [[dot-tick()_43]] - `method` [EXTRACTED]
+- [[dot-constructor()_32]] - `method` [EXTRACTED]
+- [[dot-tick()_14]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[GuetteurGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

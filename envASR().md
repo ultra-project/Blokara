@@ -46,6 +46,7 @@ tags:
 - [[roarSound()]] - `calls` [EXTRACTED]
 - [[rocketSound()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
+- [[shellOpenSound()]] - `calls` [EXTRACTED]
 - [[sonicChargeSound()]] - `calls` [EXTRACTED]
 - [[sporeSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]

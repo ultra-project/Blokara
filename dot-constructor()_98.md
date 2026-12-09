@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "survie.test.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/survietestjs

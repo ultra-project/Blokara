@@ -1,22 +1,19 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "minimap.test.js"
-location: "L42"
+community: "introWater.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[dot-local()]] - `calls` [EXTRACTED]
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[zoomAt()]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-start()_27]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

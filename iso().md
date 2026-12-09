@@ -15,6 +15,7 @@ tags:
 - [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawIsoBoxes()]] - `calls` [EXTRACTED]
+- [[drawShellIcon()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 

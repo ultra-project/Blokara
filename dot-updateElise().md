@@ -20,10 +20,10 @@ tags:
 - [[dot-update()_11]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
-- [[easeOutBack()]] - `calls` [EXTRACTED]
+- [[easeOutBack()_1]] - `calls` [EXTRACTED]
 - [[phase()]] - `calls` [EXTRACTED]
 - [[portalOpenSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

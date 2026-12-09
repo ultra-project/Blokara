@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "withState"
-location: "L21"
+community: "fonctionnels.test.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelstestjs
 ---
 
 # one()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

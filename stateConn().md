@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "withState"
+community: "blocks-behaviors.js"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocks-behaviorsjs
 ---
 
 # stateConn()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

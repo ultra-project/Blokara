@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "withState"
+community: "fonctionnels.test.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelstestjs
 ---
 
 # paintingMotif()
@@ -15,4 +15,4 @@ tags:
 - [[mobilier.js]] - `contains` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

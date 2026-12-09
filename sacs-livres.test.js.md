@@ -1,12 +1,12 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "sacs-livres.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/sacs-livrestestjs
 ---
 
 # sacs-livres.test.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BOOK_PAGES]] - `imports` [EXTRACTED]
 - [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
-- [[COLORS_1]] - `contains` [EXTRACTED]
+- [[COLORS_2]] - `contains` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
 - [[ItemEntity]] - `imports` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

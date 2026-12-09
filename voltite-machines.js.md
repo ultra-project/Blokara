@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "voltite-machines.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/withState
 ---
 
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
 - [[B()_3]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `contains` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
-- [[DIRS6_1]] - `imports` [EXTRACTED]
+- [[DIRS6]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[DISPENSE_ACTIONS]] - `contains` [EXTRACTED]
 - [[GROWABLE]] - `contains` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[containerAt()]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()_6]] - `contains` [EXTRACTED]
+- [[def()_5]] - `contains` [EXTRACTED]
 - [[dispense()]] - `contains` [EXTRACTED]
 - [[emitPower()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
@@ -103,4 +103,4 @@ tags:
 - [[wakeHooks()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/withState

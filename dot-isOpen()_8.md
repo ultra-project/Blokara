@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "InventoryScreen"
-location: "L142"
+community: "Menus.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Menusjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Menusjs

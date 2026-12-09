@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "BlockAnimations"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/BlockAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

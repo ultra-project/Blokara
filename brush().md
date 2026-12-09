@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[archeoPick()]] - `calls` [EXTRACTED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[objets.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]
 

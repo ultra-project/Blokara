@@ -38,18 +38,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_dot-simulate]]
-- 6 edges to [[_COMMUNITY_dot-hurt]]
-- 5 edges to [[_COMMUNITY_dot-think]]
-- 4 edges to [[_COMMUNITY_dot-render]]
+- 7 edges to [[_COMMUNITY_dot-think]]
+- 5 edges to [[_COMMUNITY_dot-render]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_dot-hurt]]
 - 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_ai.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
 - 1 edge to [[_COMMUNITY_harness.js]]
 
 ## Top bridge nodes
-- [[Mob]] - degree 46, connects to 9 communities
+- [[Mob]] - degree 46, connects to 8 communities
 - [[dot-applyShape()]] - degree 3, connects to 1 community
 - [[dot-canHop()]] - degree 3, connects to 1 community
 - [[dot-growUp()]] - degree 3, connects to 1 community

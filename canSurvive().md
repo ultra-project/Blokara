@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "withState"
+community: "blocks-behaviors.js"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocks-behaviorsjs
 ---
 
 # canSurvive()
@@ -15,7 +15,7 @@ tags:
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

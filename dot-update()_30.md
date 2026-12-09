@@ -1,29 +1,20 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "offline.js"
-location: "L231"
+community: "audio.test.js"
+location: "L382"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/offlinejs
+  - graphify/EXTRACTED
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

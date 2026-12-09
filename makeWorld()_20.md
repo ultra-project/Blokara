@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "three"
-location: "L25"
+community: "survie.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/survietestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/survietestjs

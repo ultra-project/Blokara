@@ -36,7 +36,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_survie.test.js]]
+- 4 edges to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes

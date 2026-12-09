@@ -12,7 +12,7 @@ tags:
 # reduceDamage()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[armor.js]] - `contains` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]

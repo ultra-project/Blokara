@@ -1,12 +1,12 @@
 ---
 source_file: "tests/attelage.test.js"
 type: "code"
-community: "getItem"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK
 ---
 
 # attelage.test.js
@@ -42,8 +42,8 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[leashes.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_1]] - `contains` [EXTRACTED]
-- [[makeWorld()_5]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `contains` [EXTRACTED]
+- [[makeWorld()_6]] - `contains` [EXTRACTED]
 - [[popScale()]] - `indirect_call` [INFERRED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BLOCK

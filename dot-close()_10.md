@@ -12,7 +12,7 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_125]] - `calls` [EXTRACTED]
+- [[dot-constructor()_122]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

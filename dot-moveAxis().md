@@ -1,20 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: ".aabb"
-location: "L612"
+community: "Vehicle.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aabb
+  - community/Vehiclejs
 ---
 
 # .moveAxis()
 
 ## Connections
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
-- [[dot-sweep()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aabb
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

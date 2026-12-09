@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/enchantFX.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "enchantFX.js"
-location: "L10"
+community: "t"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXjs
+  - community/t
 ---
 
 # rng()
 
 ## Connections
-- [[build()]] - `calls` [EXTRACTED]
-- [[enchantFX.js]] - `contains` [EXTRACTED]
+- [[BookScreen.js]] - `contains` [EXTRACTED]
+- [[leatherTexture()]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXjs
+#graphify/code #graphify/EXTRACTED #community/t

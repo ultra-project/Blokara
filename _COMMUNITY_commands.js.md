@@ -33,14 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_iconURL]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 2 edges to [[_COMMUNITY_t]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
 - 1 edge to [[_COMMUNITY_Chat]]
 
 ## Top bridge nodes

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "getItem"
-location: "L27"
+community: "BLOCK"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK
 ---
 
 # makeWorld()
 
 ## Connections
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BLOCK

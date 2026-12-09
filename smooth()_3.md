@@ -1,20 +1,22 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "introWater.js"
-location: "L22"
+community: "PlayerView"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/PlayerView
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[dot-gripPole()]] - `calls` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

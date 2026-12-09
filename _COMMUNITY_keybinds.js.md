@@ -8,17 +8,17 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-active()_4]] - code - src/ui/Tutorial.js
+- [[dot-active()_3]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
-- [[dot-constructor()_102]] - code - src/ui/Tutorial.js
+- [[dot-constructor()_95]] - code - src/ui/Tutorial.js
 - [[dot-finish()_4]] - code - src/ui/Tutorial.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
-- [[dot-render()_8]] - code - src/ui/Tutorial.js
+- [[dot-render()_7]] - code - src/ui/Tutorial.js
 - [[dot-restart()]] - code - src/ui/Tutorial.js
 - [[dot-skip()]] - code - src/ui/Tutorial.js
 - [[dot-start()_34]] - code - src/ui/Tutorial.js
-- [[dot-step()_6]] - code - src/ui/Tutorial.js
-- [[dot-update()_24]] - code - src/ui/Tutorial.js
+- [[dot-step()_4]] - code - src/ui/Tutorial.js
+- [[dot-update()_20]] - code - src/ui/Tutorial.js
 - [[dot-write()]] - code - src/ui/Tutorial.js
 - [[ACTIONS_1]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js

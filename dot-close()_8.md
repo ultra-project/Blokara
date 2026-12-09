@@ -1,23 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "InventoryScreen"
-location: "L207"
+community: "t"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-clickBeacon()]] - `calls` [EXTRACTED]
-- [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_5]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-renderCursor()]] - `calls` [EXTRACTED]
-- [[dot-throwStack()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_78]] - `calls` [EXTRACTED]
+- [[dot-onClose()_4]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/t

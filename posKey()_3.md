@@ -1,25 +1,20 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "def"
-location: "L184"
+community: "fire.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/firejs
 ---
 
 # posKey()
 
 ## Connections
-- [[forceSchedule()]] - `calls` [EXTRACTED]
-- [[moveBlocks()]] - `calls` [EXTRACTED]
-- [[plateTick()]] - `calls` [EXTRACTED]
-- [[pressPlate()]] - `calls` [EXTRACTED]
-- [[resolvePush()]] - `calls` [EXTRACTED]
-- [[updateNetwork()]] - `calls` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
-- [[voltiteFrame()]] - `calls` [EXTRACTED]
-- [[wakeAround()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireAge()]] - `calls` [EXTRACTED]
+- [[putOut()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/firejs

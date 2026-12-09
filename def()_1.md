@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "withState"
-location: "L21"
+community: "fonctionnels.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelstestjs
 ---
 
 # def()
 
 ## Connections
-- [[cauldronUse()]] - `calls` [EXTRACTED]
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[isCampfire()]] - `calls` [EXTRACTED]
-- [[solidBoxes()]] - `calls` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

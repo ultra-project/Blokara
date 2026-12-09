@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "buildChunkMesh"
-location: "L615"
+location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[lightAt()_1]] - `calls` [EXTRACTED]
+- [[lightAt()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushLiquid()]] - `calls` [EXTRACTED]

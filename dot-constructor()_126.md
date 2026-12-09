@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "isSolid"
-location: "L53"
+community: "three"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/three
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/three

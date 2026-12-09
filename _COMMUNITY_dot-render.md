@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # .render
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
 - [[dot-attach()]] - code - src/entity/Mob.js
+- [[dot-detach()]] - code - src/entity/Mob.js
 - [[dot-modelKey()]] - code - src/entity/Mob.js
-- [[dot-render()_3]] - code - src/entity/Mob.js
+- [[dot-render()_2]] - code - src/entity/Mob.js
 - [[dot-renderFlames()]] - code - src/entity/Mob.js
+- [[disposeGear()]] - code - src/entity/harness.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Mob]]
-- 2 edges to [[_COMMUNITY_three]]
+- 5 edges to [[_COMMUNITY_Mob]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_harness.js]]
+- 2 edges to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
 
 ## Top bridge nodes
-- [[dot-render()_3]] - degree 7, connects to 4 communities
+- [[dot-render()_2]] - degree 7, connects to 3 communities
 - [[dot-attach()]] - degree 5, connects to 3 communities
+- [[dot-detach()]] - degree 5, connects to 3 communities
+- [[disposeGear()]] - degree 3, connects to 2 communities
 - [[dot-modelKey()]] - degree 3, connects to 1 community
-- [[dot-renderFlames()]] - degree 2, connects to 1 community

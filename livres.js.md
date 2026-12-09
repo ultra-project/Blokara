@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "sacs-livres.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/sacs-livrestestjs
 ---
 
 # livres.js
@@ -26,4 +26,4 @@ tags:
 - [[saveDraft()]] - `contains` [EXTRACTED]
 - [[signBook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

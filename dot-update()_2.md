@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "surroundings.js"
-location: "L163"
+community: ".step"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/step
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/step

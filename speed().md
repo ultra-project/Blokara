@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "player.test.js"
+community: "BLOCK"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/playertestjs
+  - community/BLOCK
 ---
 
 # speed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/playertestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -12,7 +12,7 @@ tags:
 # .top()
 
 ## Connections
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 - [[blockTop()]] - `calls` [EXTRACTED]
 

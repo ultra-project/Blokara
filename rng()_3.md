@@ -1,18 +1,18 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "items/icons.js"
-location: "L239"
+community: "introWater.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/introWaterjs
 ---
 
 # rng()
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[spritePixels()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_81]] - `calls` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

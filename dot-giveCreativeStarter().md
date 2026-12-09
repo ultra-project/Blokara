@@ -12,7 +12,7 @@ tags:
 # .giveCreativeStarter()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-set()_1]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 

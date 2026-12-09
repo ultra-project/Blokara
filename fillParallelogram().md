@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
+- [[drawShellIcon()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[rgbArr()]] - `calls` [EXTRACTED]

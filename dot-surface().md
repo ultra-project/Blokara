@@ -16,6 +16,6 @@ tags:
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,5 +1,5 @@
 ---
-source_file: "tests/simulation.test.js"
+source_file: "tests/blockAnimations.test.js"
 type: "code"
 community: "blockIndex"
 location: "L22"
@@ -12,13 +12,13 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-key()]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
+- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[makeField()]] - `calls` [EXTRACTED]
-- [[simulation.test.js]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

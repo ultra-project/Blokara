@@ -1,17 +1,17 @@
 ---
-source_file: "tests/sacs-livres.test.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L19"
+community: "blocs.test.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocstestjs
 ---
 
 # COLORS
 
 ## Connections
-- [[sacs-livres.test.js]] - `contains` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

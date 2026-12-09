@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "minimap.test.js"
+community: "blocks.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/blocksjs
 ---
 
 # visible()
@@ -15,4 +15,4 @@ tags:
 - [[Minimap.js]] - `contains` [EXTRACTED]
 - [[scanColumns()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "Player.js"
-location: "L19"
+community: "BLOCK"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BLOCK
 ---
 
 # num()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
-- [[buildPyramid()]] - `calls` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

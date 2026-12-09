@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "getItem"
-location: "L52"
+community: "merveilles.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/merveillesjs
 ---
 
 # consume()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
 - [[creative()]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

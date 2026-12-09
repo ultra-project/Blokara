@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/WaterMaterial.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/three
 ---
 
 # WaterMaterial.js
@@ -20,4 +20,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/three

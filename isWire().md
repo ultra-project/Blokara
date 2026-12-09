@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "def"
+community: "withState"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/withState
 ---
 
 # isWire()
@@ -22,4 +22,4 @@ tags:
 - [[wireInput()]] - `calls` [EXTRACTED]
 - [[wireLinks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/withState

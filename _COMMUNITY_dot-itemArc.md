@@ -21,7 +21,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_ParticleSystem]]
 - 1 edge to [[_COMMUNITY_dot-lightAt]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[dot-itemArc()]] - degree 5, connects to 2 communities

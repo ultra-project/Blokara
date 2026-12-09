@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "enchantFX.js"
+community: "InventoryScreen.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXjs
+  - community/InventoryScreenjs
 ---
 
 # build()
@@ -16,7 +16,7 @@ tags:
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 - [[enchantFX.js]] - `contains` [EXTRACTED]
 - [[offerRunes()]] - `calls` [EXTRACTED]
-- [[rng()_2]] - `calls` [EXTRACTED]
+- [[rng()_4]] - `calls` [EXTRACTED]
 - [[runeSheetURL()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

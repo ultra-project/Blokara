@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "BLOCK"
+community: "at"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/at
 ---
 
 # at()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_5]] - `calls` [EXTRACTED]
-- [[key()_3]] - `calls` [EXTRACTED]
+- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[key()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/at

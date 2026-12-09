@@ -12,14 +12,14 @@ tags:
 # Options
 
 ## Connections
-- [[dot-build()_5]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `method` [EXTRACTED]
 - [[dot-close()_10]] - `method` [EXTRACTED]
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_122]] - `method` [EXTRACTED]
 - [[dot-isOpen()_9]] - `method` [EXTRACTED]
 - [[dot-keysHtml()]] - `method` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `method` [EXTRACTED]
 - [[dot-onInput()]] - `method` [EXTRACTED]
-- [[dot-open()_10]] - `method` [EXTRACTED]
+- [[dot-open()_9]] - `method` [EXTRACTED]
 - [[dot-set()_6]] - `method` [EXTRACTED]
 - [[dot-slider()]] - `method` [EXTRACTED]
 - [[dot-toggle()]] - `method` [EXTRACTED]

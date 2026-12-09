@@ -12,7 +12,7 @@ tags:
 # .play()
 
 ## Connections
-- [[dot-acquire()]] - `calls` [INFERRED]
+- [[dot-acquire()_1]] - `calls` [INFERRED]
 - [[dot-allow()]] - `calls` [INFERRED]
 - [[dot-bus()]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `method` [EXTRACTED]

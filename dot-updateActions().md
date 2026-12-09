@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: "isLiquid"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/isLiquid
 ---
 
 # .updateActions()
@@ -20,7 +20,7 @@ tags:
 - [[dot-removeFrom()]] - `calls` [INFERRED]
 - [[dot-set()_1]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[breakTime()]] - `calls` [EXTRACTED]
 - [[drinkPotion()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[miningMultiplier()]] - `calls` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/isLiquid

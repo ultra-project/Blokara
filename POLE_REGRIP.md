@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "withState"
+community: "Player.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Playerjs
 ---
 
 # POLE_REGRIP
@@ -15,4 +15,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Playerjs

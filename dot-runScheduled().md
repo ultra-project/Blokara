@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-areaReady()]] - `calls` [EXTRACTED]
-- [[dot-get()_4]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-gravityTick()]] - `calls` [EXTRACTED]
 - [[dot-liquidTick()]] - `calls` [EXTRACTED]
 - [[dot-park()]] - `calls` [EXTRACTED]
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[dot-tick()_46]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
-- [[posKey()_1]] - `calls` [EXTRACTED]
+- [[posKey()_2]] - `calls` [EXTRACTED]
 - [[scheduledTick()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Menus.js"
-location: "L24"
+community: "FugitiveGoal"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/FugitiveGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-pick()_6]] - `calls` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

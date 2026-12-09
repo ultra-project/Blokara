@@ -1,17 +1,25 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "t"
-location: "L32"
+community: "chestAnimations.js"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/chestAnimationsjs
 ---
 
 # .open()
 
 ## Connections
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-find()]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-layout()]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-refreshItems()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[animatedContainer()]] - `calls` [EXTRACTED]
+- [[chestStyle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

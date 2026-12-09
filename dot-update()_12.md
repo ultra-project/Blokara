@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "minimap.test.js"
-location: "L171"
+community: "blockReader.js"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/minimaptestjs
+  - graphify/INFERRED
+  - community/blockReaderjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_54]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/INFERRED #community/blockReaderjs

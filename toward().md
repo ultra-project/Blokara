@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "voltite.js"
+community: "fonctionnels.test.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/fonctionnelstestjs
 ---
 
 # toward()
@@ -15,4 +15,4 @@ tags:
 - [[lookFacing()]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

@@ -1,26 +1,26 @@
 ---
 type: community
-members: 93
+members: 91
 ---
 
 # audio.test.js
 
-**Members:** 93 nodes
+**Members:** 91 nodes
 
 ## Members
-- [[dot-acquire()]] - code - src/audio/pools.js
+- [[dot-acquire()_1]] - code - src/audio/pools.js
 - [[dot-active()_5]] - code - src/audio/pools.js
 - [[dot-activeVoices()]] - code - src/audio/AudioEngine.js
 - [[dot-allow()]] - code - src/audio/pools.js
 - [[dot-applyVolume()]] - code - src/audio/AudioEngine.js
 - [[dot-bus()]] - code - src/audio/AudioEngine.js
 - [[dot-categories()]] - code - src/audio/AudioEngine.js
-- [[dot-clear()_8]] - code - src/audio/pools.js
-- [[dot-constructor()_107]] - code - src/audio/AudioEngine.js
-- [[dot-constructor()_108]] - code - src/audio/music.js
-- [[dot-constructor()_109]] - code - src/audio/pools.js
-- [[dot-constructor()_110]] - code - src/audio/pools.js
-- [[dot-constructor()_111]] - code - src/audio/settings.js
+- [[dot-clear()_9]] - code - src/audio/pools.js
+- [[dot-constructor()_113]] - code - src/audio/AudioEngine.js
+- [[dot-constructor()_114]] - code - src/audio/music.js
+- [[dot-constructor()_115]] - code - src/audio/pools.js
+- [[dot-constructor()_116]] - code - src/audio/pools.js
+- [[dot-constructor()_117]] - code - src/audio/settings.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-free()]] - code - src/audio/pools.js
 - [[dot-get()_6]] - code - src/audio/settings.js
@@ -44,9 +44,9 @@ members: 93
 - [[dot-started()]] - code - src/audio/AudioEngine.js
 - [[dot-stop()_33]] - code - src/audio/music.js
 - [[dot-suspend()]] - code - src/audio/AudioEngine.js
-- [[dot-sweep()_1]] - code - src/audio/pools.js
-- [[dot-update()_26]] - code - src/audio/AudioEngine.js
-- [[dot-update()_27]] - code - src/audio/music.js
+- [[dot-sweep()]] - code - src/audio/pools.js
+- [[dot-update()_29]] - code - src/audio/AudioEngine.js
+- [[dot-update()_30]] - code - src/audio/music.js
 - [[ALIASES_1]] - code - src/audio/mobVoices.js
 - [[AudioEngine]] - code - src/audio/AudioEngine.js
 - [[AudioEngine.js]] - code - src/audio/AudioEngine.js
@@ -70,11 +70,10 @@ members: 93
 - [[VolumeSettings]] - code - src/audio/settings.js
 - [[audio.test.js]] - code - tests/audio.test.js
 - [[audioindex.js]] - code - src/audio/index.js
-- [[bindParticleEvents()]] - code - src/render/particles.js
 - [[buildMaterialTable()]] - code - src/audio/materials.js
 - [[buildOutputChain()]] - code - src/audio/AudioEngine.js
 - [[clack()]] - code - src/audio/mobVoices.js
-- [[clamp01()_3]] - code - src/audio/settings.js
+- [[clamp01()_5]] - code - src/audio/settings.js
 - [[clickSound()]] - code - src/audio/synth.js
 - [[createMusicBus()]] - code - src/audio/music.js
 - [[defaultVoice()]] - code - src/audio/mobVoices.js
@@ -86,7 +85,6 @@ members: 93
 - [[hiss()]] - code - src/audio/mobVoices.js
 - [[initAudioAndParticles()]] - code - src/audio/index.js
 - [[materials.js]] - code - src/audio/materials.js
-- [[mobMid()]] - code - src/render/particles.js
 - [[mobVoice()]] - code - src/audio/mobVoices.js
 - [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[on()]] - code - tests/audio.test.js
@@ -113,21 +111,19 @@ SORT file.name ASC
 - 28 edges to [[_COMMUNITY_synth.js]]
 - 18 edges to [[_COMMUNITY_offline.js]]
 - 13 edges to [[_COMMUNITY_music.js]]
-- 6 edges to [[_COMMUNITY_particles.js]]
+- 9 edges to [[_COMMUNITY_particles.js]]
+- 9 edges to [[_COMMUNITY_BLOCK]]
 - 5 edges to [[_COMMUNITY_surroundings.js]]
-- 4 edges to [[_COMMUNITY_ParticleSystem]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_WaterfallFX]]
+- 3 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_ParticlePool]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[audioindex.js]] - degree 30, connects to 13 communities
+- [[audioindex.js]] - degree 30, connects to 11 communities
 - [[audio.test.js]] - degree 44, connects to 10 communities
 - [[initAudioAndParticles()]] - degree 24, connects to 6 communities
-- [[mobVoices.js]] - degree 22, connects to 4 communities
+- [[mobVoices.js]] - degree 22, connects to 3 communities
 - [[VolumeSettings]] - degree 12, connects to 2 communities

@@ -12,7 +12,7 @@ members: 22
 - [[dot-ambient()]] - code - src/render/beaconBeams.js
 - [[dot-buildRig()_1]] - code - src/render/beaconBeams.js
 - [[dot-burst()_2]] - code - src/render/beaconBeams.js
-- [[dot-constructor()_119]] - code - src/render/beaconBeams.js
+- [[dot-constructor()_120]] - code - src/render/beaconBeams.js
 - [[dot-deactivate()]] - code - src/render/beaconBeams.js
 - [[dot-launchRing()]] - code - src/render/beaconBeams.js
 - [[dot-powerUp()]] - code - src/render/beaconBeams.js
@@ -21,10 +21,10 @@ members: 22
 - [[dot-shard()]] - code - src/render/beaconBeams.js
 - [[dot-suck()]] - code - src/render/beaconBeams.js
 - [[dot-tierSparks()]] - code - src/render/beaconBeams.js
-- [[dot-update()_32]] - code - src/render/beaconBeams.js
+- [[dot-update()_31]] - code - src/render/beaconBeams.js
 - [[dot-updateRig()_1]] - code - src/render/beaconBeams.js
 - [[dot-updateShards()]] - code - src/render/beaconBeams.js
-- [[dot-warmObjects()_5]] - code - src/render/beaconBeams.js
+- [[dot-warmObjects()_4]] - code - src/render/beaconBeams.js
 - [[BeaconBeams]] - code - src/render/beaconBeams.js
 - [[beamMaterial()]] - code - src/render/beaconBeams.js
 - [[easeIn()]] - code - src/render/beaconBeams.js
@@ -39,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_particles.js]]
+- 9 edges to [[_COMMUNITY_beaconBeams.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
@@ -47,4 +47,4 @@ SORT file.name ASC
 - [[dot-updateRig()_1]] - degree 12, connects to 1 community
 - [[rnd()_7]] - degree 7, connects to 1 community
 - [[dot-setColors()]] - degree 6, connects to 1 community
-- [[dot-update()_32]] - degree 6, connects to 1 community
+- [[dot-update()_31]] - degree 6, connects to 1 community

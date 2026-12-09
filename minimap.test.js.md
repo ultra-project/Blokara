@@ -1,12 +1,12 @@
 ---
 source_file: "tests/minimap.test.js"
 type: "code"
-community: "minimap.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/blocksjs
 ---
 
 # minimap.test.js
@@ -34,4 +34,4 @@ tags:
 - [[screenToWorld()]] - `calls` [EXTRACTED]
 - [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

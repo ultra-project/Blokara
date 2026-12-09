@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "isSolid"
+community: "XpOrbs"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/XpOrbs
 ---
 
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_126]] - `calls` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

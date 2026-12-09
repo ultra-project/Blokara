@@ -1,28 +1,21 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # isSolid
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-clear()_11]] - code - src/gameplay/xpOrbs.js
-- [[dot-constructor()_126]] - code - src/gameplay/xpOrbs.js
 - [[dot-findSafeGround()]] - code - src/world/World.js
-- [[dot-getBlock()_1]] - code - src/world/World.js
+- [[dot-getBlock()]] - code - src/world/World.js
 - [[dot-getSurfaceHeight()]] - code - src/world/World.js
 - [[dot-isSolidAt()]] - code - src/world/World.js
-- [[dot-pending()]] - code - src/gameplay/xpOrbs.js
-- [[dot-remove()_1]] - code - src/gameplay/xpOrbs.js
-- [[dot-update()_34]] - code - src/gameplay/xpOrbs.js
-- [[XpOrbs]] - code - src/gameplay/xpOrbs.js
 - [[isSolid()]] - code - src/world/blocks.js
-- [[key()_5]] - code - tests/voltite-machines.test.js
-- [[key()_6]] - code - tests/voltite.test.js
+- [[key()]] - code - tests/voltite-machines.test.js
+- [[key()_1]] - code - tests/voltite.test.js
 - [[keyAt()_1]] - code - tests/simulation.test.js
-- [[orbTexture()]] - code - src/gameplay/xpOrbs.js
 - [[st()]] - code - tests/fonctionnels.test.js
 - [[st()_1]] - code - tests/mobilier.test.js
 - [[st()_2]] - code - tests/voltite-machines.test.js
@@ -36,23 +29,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_BLOCK]]
-- 9 edges to [[_COMMUNITY_survie.test.js]]
-- 5 edges to [[_COMMUNITY_World]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_treeFall.js]]
+- 8 edges to [[_COMMUNITY_withState]]
+- 7 edges to [[_COMMUNITY_blockIndex]]
+- 6 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 3 edges to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_dot-step]]
+- 1 edge to [[_COMMUNITY_XpOrbs]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_TreeFalls]]
 - 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_World.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[isSolid()]] - degree 21, connects to 11 communities
-- [[dot-getBlock()_1]] - degree 18, connects to 4 communities
-- [[XpOrbs]] - degree 9, connects to 2 communities
+- [[isSolid()]] - degree 21, connects to 12 communities
+- [[dot-getBlock()]] - degree 18, connects to 3 communities
 - [[dot-findSafeGround()]] - degree 6, connects to 2 communities
 - [[dot-getSurfaceHeight()]] - degree 4, connects to 1 community
+- [[dot-isSolidAt()]] - degree 3, connects to 1 community

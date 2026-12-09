@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "emitPower"
+community: "withState"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/withState
 ---
 
 # conductorPower()
@@ -20,4 +20,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wireInput()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/withState

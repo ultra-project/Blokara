@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L197"
+community: "EliseGenerator"
+location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/EliseGenerator
 ---
 
 # .getHeight()
 
 ## Connections
-- [[dot-floorAt()]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

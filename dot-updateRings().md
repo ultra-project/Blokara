@@ -15,6 +15,6 @@ tags:
 - [[dot-placeRing()]] - `calls` [EXTRACTED]
 - [[dot-update()_11]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
+- [[clamp01()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

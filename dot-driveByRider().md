@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: ".hurt"
+community: ".think"
 location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hurt
+  - community/think
 ---
 
 # .driveByRider()
@@ -17,4 +17,4 @@ tags:
 - [[dot-think()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hurt
+#graphify/code #graphify/EXTRACTED #community/think

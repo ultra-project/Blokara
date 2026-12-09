@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "def"
+community: "withState"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/withState
 ---
 
 # reactDelay()
 
 ## Connections
-- [[def()_8]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wakeAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,31 +1,26 @@
 ---
 type: community
-members: 19
+members: 14
 ---
 
 # particles.js
 
-**Members:** 19 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[COLLAPSE_TIME]] - code - src/render/beaconBeams.js
-- [[COLUMN]] - code - src/render/beaconBeams.js
-- [[CORE_TINT]] - code - src/render/beaconBeams.js
-- [[CUBE]] - code - src/render/beaconBeams.js
+- [[dot-constructor()_26]] - code - src/render/waterfalls.js
+- [[dot-emitLava()]] - code - src/render/waterfalls.js
+- [[dot-emitWater()]] - code - src/render/waterfalls.js
+- [[dot-refresh()]] - code - src/render/waterfalls.js
+- [[dot-update()_4]] - code - src/render/waterfalls.js
 - [[DEFAULT_CAPACITY]] - code - src/render/particles.js
 - [[FLAG]] - code - src/render/particles.js
-- [[FRAME]] - code - src/render/beaconBeams.js
-- [[IGNITE_CHARGE]] - code - src/render/beaconBeams.js
-- [[IGNITE_RISE]] - code - src/render/beaconBeams.js
-- [[RING_EVERY]] - code - src/render/beaconBeams.js
 - [[SHAPE]] - code - src/render/particles.js
-- [[beaconBeams.js]] - code - src/render/beaconBeams.js
-- [[bindBeaconBeams()]] - code - src/render/beaconBeams.js
-- [[clamp01()_5]] - code - src/render/beaconBeams.js
-- [[easeOut()_2]] - code - src/render/beaconBeams.js
-- [[litBeacons()]] - code - src/gameplay/balise.js
+- [[WaterfallFX]] - code - src/render/waterfalls.js
+- [[bindParticleEvents()]] - code - src/render/particles.js
+- [[mobMid()]] - code - src/render/particles.js
 - [[particles.js]] - code - src/render/particles.js
-- [[vivid()]] - code - src/render/beaconBeams.js
+- [[rnd()]] - code - src/render/waterfalls.js
 - [[waterfalls.js]] - code - src/render/waterfalls.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,32 +31,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_BeaconBeams]]
-- 6 edges to [[_COMMUNITY_audio.test.js]]
+- 9 edges to [[_COMMUNITY_audio.test.js]]
 - 4 edges to [[_COMMUNITY_portalOpening.js]]
-- 3 edges to [[_COMMUNITY_treeFall.js]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 3 edges to [[_COMMUNITY_ParticleSystem]]
+- 3 edges to [[_COMMUNITY_beaconBeams.js]]
 - 3 edges to [[_COMMUNITY_chestAnimations.js]]
 - 3 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_ParticleSystem]]
-- 2 edges to [[_COMMUNITY_WaterfallFX]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_balise.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_shellBoxes.js]]
+- 3 edges to [[_COMMUNITY_treeFall.js]]
+- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 2 edges to [[_COMMUNITY_water.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_enchantFX.test.js]]
-- 2 edges to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_ParticlePool]]
 - 1 edge to [[_COMMUNITY_hexRgb]]
 - 1 edge to [[_COMMUNITY_EnchantTables]]
-- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[particles.js]] - degree 27, connects to 16 communities
-- [[FLAG]] - degree 9, connects to 6 communities
-- [[SHAPE]] - degree 9, connects to 6 communities
-- [[beaconBeams.js]] - degree 26, connects to 5 communities
-- [[waterfalls.js]] - degree 7, connects to 3 communities
+- [[particles.js]] - degree 28, connects to 18 communities
+- [[FLAG]] - degree 10, connects to 8 communities
+- [[SHAPE]] - degree 10, connects to 8 communities
+- [[WaterfallFX]] - degree 9, connects to 2 communities
+- [[waterfalls.js]] - degree 7, connects to 2 communities

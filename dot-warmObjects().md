@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "getTerrainMaterial"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/getTerrainMaterial
 ---
 
 # .warmObjects()
@@ -17,4 +17,4 @@ tags:
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[terrainGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/getTerrainMaterial

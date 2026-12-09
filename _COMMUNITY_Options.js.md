@@ -8,14 +8,14 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-build()_5]] - code - src/ui/Options.js
+- [[dot-build()_3]] - code - src/ui/Options.js
 - [[dot-close()_10]] - code - src/ui/Options.js
-- [[dot-constructor()_125]] - code - src/ui/Options.js
+- [[dot-constructor()_122]] - code - src/ui/Options.js
 - [[dot-isOpen()_9]] - code - src/ui/Options.js
 - [[dot-keysHtml()]] - code - src/ui/Options.js
 - [[dot-onCaptureKey()]] - code - src/ui/Options.js
 - [[dot-onInput()]] - code - src/ui/Options.js
-- [[dot-open()_10]] - code - src/ui/Options.js
+- [[dot-open()_9]] - code - src/ui/Options.js
 - [[dot-set()_6]] - code - src/ui/Options.js
 - [[dot-slider()]] - code - src/ui/Options.js
 - [[dot-toggle()]] - code - src/ui/Options.js
@@ -47,6 +47,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Options.js]] - degree 20, connects to 5 communities
 - [[Options]] - degree 13, connects to 1 community
-- [[dot-build()_5]] - degree 9, connects to 1 community
-- [[dot-constructor()_125]] - degree 8, connects to 1 community
+- [[dot-build()_3]] - degree 9, connects to 1 community
+- [[dot-constructor()_122]] - degree 8, connects to 1 community
 - [[dot-onCaptureKey()]] - degree 4, connects to 1 community

@@ -8,10 +8,10 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-close()_2]] - code - src/ui/Menus.js
+- [[dot-close()_4]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_60]] - code - src/ui/Menus.js
-- [[dot-isOpen()_2]] - code - src/ui/Menus.js
+- [[dot-constructor()_56]] - code - src/ui/Menus.js
+- [[dot-isOpen()_3]] - code - src/ui/Menus.js
 - [[dot-show()_1]] - code - src/ui/Menus.js
 - [[Sheet]] - code - src/ui/Menus.js
 

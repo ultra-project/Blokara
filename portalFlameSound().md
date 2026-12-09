@@ -12,7 +12,7 @@ tags:
 # portalFlameSound()
 
 ## Connections
-- [[dot-start()_26]] - `indirect_call` [INFERRED]
+- [[dot-start()_24]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]

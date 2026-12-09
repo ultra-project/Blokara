@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-findSafeGround()]] - `calls` [EXTRACTED]
-- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 

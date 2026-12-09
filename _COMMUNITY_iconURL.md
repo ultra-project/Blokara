@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # iconURL
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
 - [[dot-bookCell()]] - code - src/ui/InventoryScreen.js
@@ -13,7 +13,6 @@ members: 19
 - [[dot-recipeHtml()]] - code - src/ui/InventoryScreen.js
 - [[dot-renderBook()]] - code - src/ui/InventoryScreen.js
 - [[dot-renderBookList()]] - code - src/ui/InventoryScreen.js
-- [[LOOT_BLOCKS]] - code - src/gameplay/crafting.js
 - [[TalismanFlash.js]] - code - src/ui/TalismanFlash.js
 - [[bookItems()]] - code - src/gameplay/recipeBook.js
 - [[craftingSteps()]] - code - src/gameplay/recipeBook.js
@@ -37,23 +36,23 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_InventoryScreen]]
-- 10 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 7 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_t]]
-- 5 edges to [[_COMMUNITY_BLOCK]]
+- 12 edges to [[_COMMUNITY_BLOCK]]
+- 9 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 4 edges to [[_COMMUNITY_Hud.js]]
+- 4 edges to [[_COMMUNITY_TradeScreen.js]]
 - 3 edges to [[_COMMUNITY_commands.js]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_AchievementsView.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[iconURL()]] - degree 19, connects to 8 communities
-- [[itemName()]] - degree 17, connects to 6 communities
+- [[itemName()]] - degree 17, connects to 7 communities
 - [[recipeBook.js]] - degree 14, connects to 4 communities
-- [[dot-renderBookList()]] - degree 7, connects to 4 communities
 - [[dot-renderBook()]] - degree 15, connects to 3 communities
+- [[dot-renderBookList()]] - degree 7, connects to 3 communities

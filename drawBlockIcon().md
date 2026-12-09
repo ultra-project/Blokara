@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L1609"
+location: "L1652"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -21,6 +21,7 @@ tags:
 - [[drawLadder()]] - `calls` [EXTRACTED]
 - [[drawLantern()]] - `calls` [EXTRACTED]
 - [[drawPane()]] - `calls` [EXTRACTED]
+- [[drawShellIcon()]] - `calls` [EXTRACTED]
 - [[drawSprite()]] - `calls` [EXTRACTED]
 - [[drawTorch()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]

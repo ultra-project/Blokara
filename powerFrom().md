@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "emitPower"
+community: "withState"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/withState
 ---
 
 # powerFrom()
@@ -21,4 +21,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/withState

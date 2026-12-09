@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets.test.js"
+source_file: "tests/vegetation.test.js"
 type: "code"
-community: "Player.js"
-location: "L15"
+community: "fonctionnels.test.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/fonctionnelstestjs
 ---
 
 # NEW
 
 ## Connections
-- [[objets.test.js]] - `contains` [EXTRACTED]
+- [[vegetation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

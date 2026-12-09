@@ -41,10 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_rgb]]
-- 1 edge to [[_COMMUNITY_Goal]]
+- 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes
 - [[Blokara]] - degree 23, connects to 1 community

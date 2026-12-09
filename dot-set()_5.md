@@ -15,6 +15,6 @@ tags:
 - [[dot-save()_4]] - `calls` [EXTRACTED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
 - [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_3]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

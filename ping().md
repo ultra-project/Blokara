@@ -24,6 +24,7 @@ tags:
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
+- [[shellOpenSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[witherSound()]] - `calls` [EXTRACTED]
 - [[workbenchCraftSound()]] - `calls` [EXTRACTED]
