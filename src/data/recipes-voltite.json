@@ -1,0 +1,293 @@
+{
+ "_comment": "Recettes des mécanismes de voltite (src/gameplay/voltite.js).",
+ "tags": {
+  "#planches_bois": [
+   "planches_chene",
+   "planches_epicea",
+   "planches_bouleau",
+   "planches_acajou",
+   "planches_acacia",
+   "planches_chene_noir",
+   "planches_cerisier",
+   "planches_carmin",
+   "planches_biscornues",
+   "planches_erable",
+   "planches_saule",
+   "planches_sylvelune"
+  ],
+  "#dalles_bois": [
+   "dalle_chene",
+   "dalle_epicea",
+   "dalle_bouleau",
+   "dalle_acajou",
+   "dalle_acacia",
+   "dalle_chene_noir",
+   "dalle_cerisier",
+   "dalle_erable",
+   "dalle_saule",
+   "dalle_sylvelune"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "V",
+    "B"
+   ],
+   "key": {
+    "V": "poudre_voltite",
+    "B": "baton"
+   },
+   "result": {
+    "id": "torche_voltite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "B",
+    "T"
+   ],
+   "key": {
+    "B": "baton",
+    "T": "pierre_taillee"
+   },
+   "result": {
+    "id": "levier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "pierre"
+   },
+   "result": {
+    "id": "plaque_pression_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "#planches_bois"
+   },
+   "result": {
+    "id": "plaque_pression_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " V ",
+    "VGV",
+    " V "
+   ],
+   "key": {
+    "V": "poudre_voltite",
+    "G": "pierre_lumineuse"
+   },
+   "result": {
+    "id": "lampe_voltite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "TVT",
+    "PPP"
+   ],
+   "key": {
+    "T": "torche_voltite",
+    "V": "poudre_voltite",
+    "P": "pierre"
+   },
+   "result": {
+    "id": "repeteur_voltite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "TTT",
+    "VVQ",
+    "TTT"
+   ],
+   "key": {
+    "T": "pierre_taillee",
+    "V": "poudre_voltite",
+    "Q": "quartz_ardent"
+   },
+   "result": {
+    "id": "observateur",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "TFT",
+    "TVT"
+   ],
+   "key": {
+    "P": "#planches_bois",
+    "T": "pierre_taillee",
+    "F": "lingot_fer",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "piston",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "S",
+    "P"
+   ],
+   "key": {
+    "S": "boule_slime",
+    "P": "piston"
+   },
+   "result": {
+    "id": "piston_collant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "GGG",
+    "QQQ",
+    "DDD"
+   ],
+   "key": {
+    "G": "verre",
+    "Q": "quartz_ardent",
+    "D": "#dalles_bois"
+   },
+   "result": {
+    "id": "capteur_jour",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PSP",
+    "SPS",
+    "PSP"
+   ],
+   "key": {
+    "P": "poudre_a_canon",
+    "S": "sable"
+   },
+   "result": {
+    "id": "dynamite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PSP",
+    "SPS",
+    "PSP"
+   ],
+   "key": {
+    "P": "poudre_a_canon",
+    "S": "sable_rouge"
+   },
+   "result": {
+    "id": "dynamite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FF",
+    "FF",
+    "FF"
+   ],
+   "key": {
+    "F": "lingot_fer"
+   },
+   "result": {
+    "id": "porte_fer",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "FF",
+    "FF"
+   ],
+   "key": {
+    "F": "lingot_fer"
+   },
+   "result": {
+    "id": "trappe_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PVP",
+    "PPP"
+   ],
+   "key": {
+    "P": "#planches_bois",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "bloc_musique",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+   ],
+   "key": {
+    "S": "boule_slime"
+   },
+   "result": {
+    "id": "bloc_slime",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "pierre"
+   ],
+   "result": {
+    "id": "bouton_pierre",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#planches_bois"
+   ],
+   "result": {
+    "id": "bouton_bois",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_slime"
+   ],
+   "result": {
+    "id": "boule_slime",
+    "count": 9
+   }
+  }
+ ]
+}

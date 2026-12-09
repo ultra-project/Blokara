@@ -2,7 +2,7 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -72,6 +72,17 @@ export function bindSoundEvents(events, engine, materials) {
     // Mèche d'un rampeur (si l'événement est publié un jour) : { x, y, z, duration }.
     events.on('mob:fuse', (e) => engine.play('mob:fuse', fuseSound, { duration: e.duration ?? 1.5 }, {
       category: 'creatures', x: e.x, y: e.y + 0.8, z: e.z, priority: P.high,
+    })),
+
+    // Voltite : levier, bouton, plaque, répéteur ; pistons ; bloc musical.
+    events.on('voltite:click', (e) => engine.play('voltite:click', clickSound, null, {
+      category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal, burst: BLOCK_BURST,
+    })),
+    events.on('piston:move', (e) => engine.play('piston:move', pistonSound, { extended: e.extended }, {
+      category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal, burst: BLOCK_BURST,
+    })),
+    events.on('note:play', (e) => engine.play('note:play', noteSound, { note: e.note, instrument: e.instrument }, {
+      category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.high, maxDistance: 48, burst: [4, 0.02],
     })),
 
     // Explosion : s'entend de loin.

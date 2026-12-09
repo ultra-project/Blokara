@@ -31,7 +31,8 @@ test('recettes : position libre dans la grille et miroir horizontal', () => {
   // Hache et sa version miroir.
   assert.equal(findRecipe(g3(p, p, null, p, s, null, null, s, null), 3, 3).id, 'hache_bois');
   assert.equal(findRecipe(g3(null, p, p, null, s, p, null, s, null), 3, 3).id, 'hache_bois');
-  assert.equal(findRecipe(g3(p, null, null, null, null, null, null, null, null), 3, 3), null);
+  // Une planche seule donne un bouton en bois (voltite) ; un bâton seul, rien.
+  assert.equal(findRecipe(g3(s, null, null, null, null, null, null, null, null), 3, 3), null);
 });
 
 test('toutes les recettes produisent des objets connus', () => {

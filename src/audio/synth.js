@@ -551,3 +551,47 @@ export function demonRoarSound(ctx, out, t) {
   sweepOsc(ctx, t, 'sine', 60, 20, 1.6).connect(envAD(ctx, t, 0.004, 1.6, 1.4)).connect(out);
   return dur + 2;
 }
+
+// --- Voltite (src/gameplay/voltite.js) -------------------------------------------------------------
+
+/** Fréquence d'une note de bloc musical : 0 = fa dièse grave (185 Hz) à 24 = deux octaves plus haut. */
+export const noteFrequency = (note) => 185 * Math.pow(2, note / 12);
+
+/** Note d'un bloc musical. `instrument` : harpe, basse, cloche, tambour, caisse, clic, guitare. */
+export function noteSound(ctx, out, t, p = {}) {
+  const f = noteFrequency(p.note ?? 12);
+  switch (p.instrument) {
+    case 'basse':
+      sweepOsc(ctx, t, 'triangle', f / 4, f / 4, 0.5).connect(envAD(ctx, t, 0.004, 0.45, 0.5)).connect(out);
+      return 0.55;
+    case 'cloche':
+      sweepOsc(ctx, t, 'sine', f * 2, f * 2, 1.4).connect(envAD(ctx, t, 0.002, 1.3, 0.35)).connect(out);
+      sweepOsc(ctx, t, 'sine', f * 5.4, f * 5.4, 0.6).connect(envAD(ctx, t, 0.002, 0.5, 0.08)).connect(out);
+      return 1.45;
+    case 'tambour':
+      sweepOsc(ctx, t, 'sine', f * 0.6, f * 0.25, 0.18).connect(envAD(ctx, t, 0.002, 0.18, 0.6)).connect(out);
+      noise(ctx, t, 0.06).connect(filter(ctx, 'lowpass', 900, 0.7)).connect(envAD(ctx, t, 0.001, 0.05, 0.25)).connect(out);
+      return 0.22;
+    case 'caisse':
+      noise(ctx, t, 0.15).connect(filter(ctx, 'bandpass', f * 6, 0.9)).connect(envAD(ctx, t, 0.001, 0.13, 0.45)).connect(out);
+      return 0.17;
+    case 'clic':
+      sweepOsc(ctx, t, 'square', f * 4, f * 4, 0.03).connect(filter(ctx, 'highpass', 1500, 0.7)).connect(envAD(ctx, t, 0.001, 0.03, 0.18)).connect(out);
+      return 0.06;
+    case 'guitare':
+      sweepOsc(ctx, t, 'sawtooth', f, f, 0.6).connect(filter(ctx, 'lowpass', f * 4, 1.2)).connect(envAD(ctx, t, 0.003, 0.55, 0.3)).connect(out);
+      return 0.65;
+    default: // harpe : corde pincée
+      sweepOsc(ctx, t, 'triangle', f, f, 0.8).connect(envAD(ctx, t, 0.003, 0.75, 0.45)).connect(out);
+      sweepOsc(ctx, t, 'sine', f * 2, f * 2, 0.4).connect(envAD(ctx, t, 0.002, 0.35, 0.12)).connect(out);
+      return 0.85;
+  }
+}
+
+/** Piston : souffle mécanique et choc sourd. `extended` : sortie (plus aigu) ou retour. */
+export function pistonSound(ctx, out, t, p = {}) {
+  const k = p.extended ? 1 : 0.8;
+  noise(ctx, t, 0.16).connect(filter(ctx, 'bandpass', 900 * k, 0.8)).connect(envAD(ctx, t, 0.01, 0.14, 0.35)).connect(out);
+  sweepOsc(ctx, t, 'square', 160 * k, 90 * k, 0.1).connect(filter(ctx, 'lowpass', 600, 0.7)).connect(envAD(ctx, t, 0.002, 0.1, 0.25)).connect(out);
+  return 0.2;
+}

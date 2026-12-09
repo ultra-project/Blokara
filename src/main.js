@@ -27,6 +27,7 @@ import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
 import { setSimulationContext } from './gameplay/simulation-hooks.js';
+import { voltiteFrame } from './gameplay/voltite.js';
 import { initSurvival } from './gameplay/survival.js';
 import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
@@ -703,7 +704,7 @@ function frame() {
     cycle.ambient.color.setRGB(1.0, 0.55, 0.42);
     cycle.ambient.groundColor.setRGB(0.45, 0.12, 0.08);
   }
-  if (readyTime !== null) { entities.update(dt); survival.update(dt); }
+  if (readyTime !== null) { entities.update(dt); survival.update(dt); voltiteFrame({ world, player, entities }); }
   updateNightVision();
   if (player.difficulty === 'paisible') removeHostiles();
   sky.update(camera, cycle);

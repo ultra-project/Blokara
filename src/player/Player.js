@@ -442,6 +442,7 @@ export class Player {
 
     const before = this.position.clone();
     const wasOnGround = this.onGround;
+    const fallSpeed = this.velocity.y; // avant la collision (rebond sur le bloc de slime)
     this.onGround = false;
     // Ordre du cahier des charges : Y puis X puis Z.
     this.moveAxis('y', this.velocity.y * dt, wasOnGround);
@@ -461,6 +462,12 @@ export class Player {
     if (this.onGround && !wasOnGround) {
       events.emit('player:land', { x: this.position.x, y: this.position.y, z: this.position.z,
         num: this.blockUnderFeet(), fall: this.fallDistance });
+      // Bloc de slime : on rebondit (sauf accroupi), sans dégâts de chute.
+      if (!this.sneaking && fallSpeed < -1.5 && BLOCK_DEFS[this.blockUnderFeet()]?.bounce) {
+        this.velocity.y = -fallSpeed * 0.85;
+        this.onGround = false;
+        this.fallDistance = 0;
+      } else if (this.sneaking && BLOCK_DEFS[this.blockUnderFeet()]?.bounce) this.fallDistance = 0;
     }
     // Pas : un événement tous les ~1,7 bloc parcourus au sol.
     if (this.onGround && horiz > 0) {

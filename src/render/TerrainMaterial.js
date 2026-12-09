@@ -877,7 +877,8 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           if (bFace == 3.0) {
             // Flamme de torche, cœur de lanterne : dégradé jaune -> orange qui vacille, émissif.
             float flick = 0.85 + 0.15 * sin(uTime * 11.0 + cell.x * 3.1 + cell.y * 1.7) * sin(uTime * 6.3 + 1.3);
-            col = mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
+            // Variante 7 (voltite : fil, plots du répéteur, torche) : lueur de la couleur du sommet.
+            col = bVar == 7.0 ? col * (0.92 + 0.08 * flick) : mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
             detail = 1.0;
           }
           diffuseColor.rgb = col * detail * (bPat == P_LAVA || bPat == P_PORTAL ? 1.0 : bLight);

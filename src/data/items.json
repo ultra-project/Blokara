@@ -934,6 +934,7 @@
   {
    "key": "poudre_voltite",
    "kind": "material",
+   "plants": "fil_voltite",
    "stack": 64,
    "icon": {
     "shape": "powder",
