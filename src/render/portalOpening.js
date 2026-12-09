@@ -178,6 +178,27 @@ export class PortalOpening {
     Object.assign(this, { scene, camera, view, player, world, particles, audio });
     this.active = null;
     this.flashEl = null;
+    // Lumière du portail : posée une fois pour toutes, éteinte hors animation. Ajouter ou retirer une
+    // lumière de la scène obligerait Three.js à recompiler tous les shaders (gel du navigateur).
+    this.light = new THREE.PointLight(0xffffff, 0, 14, 1.6);
+    this.light.position.set(0, -10000, 0);
+    scene?.add(this.light);
+  }
+
+  /** Objets à préchauffer (shaders du voile et des anneaux), pour un premier portail sans gel. */
+  warmObjects() {
+    const s = { basis: { w: 2, h: 3 }, style: STYLES.fournaise, C: new THREE.Vector3(), n: new THREE.Vector3(0, 0, 1) };
+    const scene = this.scene;
+    const group = new THREE.Group();
+    this.scene = group;
+    try {
+      this.buildVisuals(s);
+      this.addRing(s, s.C, s.n, 0xffffff);
+    } finally {
+      this.scene = scene;
+    }
+    this.light.position.set(0, -10000, 0);
+    return group;
   }
 
   /** Branche l'animation sur l'allumage des portails. */
@@ -244,9 +265,11 @@ export class PortalOpening {
     s.uniforms = uniforms;
     this.scene.add(plane);
 
-    s.light = new THREE.PointLight(style.light, 0, 14, 1.6);
+    s.light = this.light ?? new THREE.PointLight(style.light, 0, 14, 1.6);
+    s.light.color.set(style.light);
+    s.light.intensity = 0;
     s.light.position.copy(C).addScaledVector(n, 0.8);
-    this.scene.add(s.light);
+    if (!s.light.parent) this.scene.add(s.light);
     s.rings = [];
   }
 
@@ -836,7 +859,7 @@ export class PortalOpening {
     }
     for (const r of s.rings) { this.scene.remove(r.mesh); r.mesh.geometry.dispose(); r.mesh.material.dispose(); r.mesh.dispose?.(); }
     this.scene.remove(s.plane); s.plane.geometry.dispose(); s.plane.material.dispose();
-    this.scene.remove(s.light); s.light.dispose?.();
+    s.light.intensity = 0; s.light.position.y = -10000; // la lumière reste dans la scène (pas de recompilation)
     if (s.fovApplied) { s.fovKick = 0; s.zoom = 0; s.tremor = 0; this.applyShake(s, 0); }
     this.dread(0);
   }

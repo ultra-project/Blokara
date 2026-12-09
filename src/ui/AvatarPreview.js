@@ -6,6 +6,21 @@ import { buildModel, animateModel } from '../entity/models.js';
 import { applyArmor } from '../player/armorModel.js';
 import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
 import { placeInHand } from '../player/PlayerView.js';
+import { guardShaders, warmUp } from '../render/shaderGuard.js';
+
+/** Objets représentatifs (bloc, objet plat, armure) dont les shaders sont préparés d'avance. */
+export function previewWarmObjects() {
+  const objs = [];
+  for (const key of ['pierre', 'verre', 'torche', 'epee_fer', 'arc']) {
+    const held = buildHeldItem(key);
+    held.setLight?.(1, 0);
+    if (held.kind !== 'none') objs.push(held.group);
+  }
+  const dummy = buildModel('joueur');
+  applyArmor(dummy, [{ id: 'casque_fer' }, { id: 'plastron_fer' }, null, null]);
+  objs.push(dummy.group);
+  return objs;
+}
 
 const W = 130, H = 200;
 
@@ -43,21 +58,41 @@ export class AvatarPreview {
     window.addEventListener('mouseup', () => { this.drag = null; });
   }
 
+  ensureRenderer() {
+    if (this.renderer) return true;
+    if (this.noWebGL) return false;
+    try {
+      this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, alpha: true });
+    } catch {
+      this.noWebGL = true;
+      return false;
+    }
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    this.renderer.setSize(W, H, false);
+    this.renderer.outputColorSpace = THREE.SRGBColorSpace;
+    guardShaders(this.renderer);
+    return true;
+  }
+
+  /**
+   * Préparation (tâche découpée, voir render/preparation.js) : contexte WebGL et shaders du personnage,
+   * de l'armure et des objets tenus, pour que la première ouverture de l'inventaire ne gèle pas.
+   */
+  *prepare() {
+    if (!this.ensureRenderer()) return;
+    yield;
+    const objs = previewWarmObjects();
+    yield;
+    yield warmUp(this.renderer, this.scene, this.camera, objs);
+    yield this.renderer.compileAsync?.(this.scene, this.camera);
+  }
+
   /** À chaque image, écran d'inventaire ouvert : place le canevas dans son cadre et dessine. */
   update(root) {
     const slot = root.querySelector('.avatar-figure');
     if (!slot) return;
     if (this.canvas.parentElement !== slot) slot.replaceChildren(this.canvas);
-    if (!this.renderer) {
-      try {
-        this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, alpha: true });
-      } catch {
-        return; // pas de WebGL : le cadre reste vide
-      }
-      this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-      this.renderer.setSize(W, H, false);
-      this.renderer.outputColorSpace = THREE.SRGBColorSpace;
-    }
+    if (!this.ensureRenderer()) return; // pas de WebGL : le cadre reste vide
     const p = this.player;
     applyArmor(this.model, p.armor.slots);
     const key = p.selectedStack?.id ?? null;
