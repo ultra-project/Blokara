@@ -316,7 +316,7 @@ export function lavaSurfaceY(reader, x, z, from, to) {
   return null;
 }
 
-// --- Élise ----------------------------------------------------------------------------------------
+// --- Ελίζ ----------------------------------------------------------------------------------------
 // Ville du droit : la foule (citoyens, juges, avocats, greffiers, gendarmes, agents) se promène de jour
 // comme de nuit (moins nombreuse la nuit) ; les hostiles (vices de procédure, piles de dossiers) ne sortent
 // que dans le noir : la nuit, ou au fond des ruelles sombres entre les tours. Tous apparaissent sur un bloc
@@ -363,18 +363,18 @@ export const ELISE_SPAWNS = {
   },
 };
 
-/** Table d'apparition d'un biome d'Élise (repli : les rues). */
+/** Table d'apparition d'un biome d'Ελίζ (repli : les rues). */
 export function eliseSpawns(biome) {
   return Object.hasOwn(ELISE_SPAWNS, biome) ? ELISE_SPAWNS[biome] : ELISE_SPAWNS.elise_ville;
 }
 
-/** Espèce d'Élise qui apparaît dans `biome` : `hostile` vrai pour un hostile, sinon une créature de la foule. */
+/** Espèce d'Ελίζ qui apparaît dans `biome` : `hostile` vrai pour un hostile, sinon une créature de la foule. */
 export function pickEliseType(biome, hostile = false, rng = Math.random) {
   const t = eliseSpawns(biome);
   return weighted(hostile ? t.hostile : t.civil, rng);
 }
 
-/** Taille d'un groupe d'Élise : [min, max]. Les agents vont toujours par deux. */
+/** Taille d'un groupe d'Ελίζ : [min, max]. Les agents vont toujours par deux. */
 export function eliseGroupSize(type) {
   switch (type) {
     case 'agent_antiterroriste': return [2, 2];
@@ -385,7 +385,7 @@ export function eliseGroupSize(type) {
 }
 
 /**
- * Une créature d'Élise peut-elle apparaître les pieds en (x, y, z) ? Sur un bloc solide et opaque (pas sur
+ * Une créature d'Ελίζ peut-elle apparaître les pieds en (x, y, z) ? Sur un bloc solide et opaque (pas sur
  * un feuillage ni dans l'eau), avec la place de se tenir debout ; les hostiles en plus dans le noir.
  */
 export function canSpawnEliseAt(reader, x, y, z, spec, daylight = 1) {

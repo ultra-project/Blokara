@@ -536,8 +536,8 @@
     " |"
    ],
    "key": {
-    "X": "#buches",
-    "|": "baton"
+    "X": "diamant",
+    "|": "baton_flambeur"
    },
    "result": {
     "id": "marteau_juge",

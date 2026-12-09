@@ -253,7 +253,7 @@ function completeArrival() {
   let spot;
   if (found) spot = found;
   else if (dimension.fixedArrival) {
-    // Arrivée fixe (Élise) : portail posé au sol, sur l'allée du parc.
+    // Arrivée fixe (Ελίζ) : portail posé au sol, sur l'allée du parc.
     const x = Math.floor(a.x), z = Math.floor(a.z);
     const y = world.generator.getHeight(x, z) + 1;
     buildPortal(world, x, y, z, 'x', T);
@@ -266,7 +266,7 @@ function completeArrival() {
     spot = { x, y, z };
   }
   player.spawnAt(spot.x + 0.5, spot.z + 0.5, spot.y);
-  player.yaw = dimension.fixedArrival ? Math.PI : 0; // Élise : face à la maison
+  player.yaw = dimension.fixedArrival ? Math.PI : 0; // Ελίζ : face à la maison
   player.portalCooldown = true; // il faut sortir du portail avant de pouvoir repartir
 }
 const blockEntities = new BlockEntities();
@@ -297,7 +297,7 @@ if (!dimension.hasSky) {
   sky.mesh.visible = false;
   scene.background = new THREE.Color(dimension.fogColor);
 }
-// Élise : plein jour permanent, soleil fixe (ombres des tours), pour les shaders et les créatures.
+// Ελίζ : plein jour permanent, soleil fixe (ombres des tours), pour les shaders et les créatures.
 const FIXED_SUN = new THREE.Vector3(0.45, 0.82, 0.35).normalize();
 const fixedDayCycle = {
   daylight: 1, sunDir: FIXED_SUN, sunColor: new THREE.Color(0xfffbe8),
@@ -317,7 +317,7 @@ hud.setContext({
   cycle, dayLength: DAY_LENGTH,
   fixedTime: dimension.hasSky ? undefined : 0.5,
   getFps: () => fps,
-  // Élise : barre de vie du boss, piste du prévenu quand on tient le mandat d'arrêt.
+  // Ελίζ : barre de vie du boss, piste du prévenu quand on tient le mandat d'arrêt.
   getBoss: () => {
     const b = entities.bossInfo?.();
     return b ? { ...b, name: t(`mob.${b.type}`) } : null;
@@ -348,7 +348,7 @@ const weatherFX = dimension.hasSky ? new Weather({
 }) : null;
 weatherFX?.restore(meta?.weather);
 // Animations de blocs : chute du sable et du gravier, casse et pose (render/blockAnimations.js).
-// Ouverture des portails en cinématique (flammes et souffle de la Fournaise, marteau de juge d'Élise).
+// Ouverture des portails en cinématique (flammes et souffle de la Fournaise, marteau de juge d'Ελίζ).
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
@@ -393,7 +393,7 @@ bindBannerCloth(events, bannerCloth);
 // Générateurs et coffres-forts : miniature dans la cage, flammes, comètes d'apparition, clé en voxels (render/trialFX.js).
 const trialFX = new TrialFX({ scene, world: () => player.world ?? world, blockEntities: () => player.blockEntities ?? blockEntities, particles: fx.particles });
 bindTrialFX(events, trialFX);
-// Perle d'évasion, œil de Thémis, lyrette, cristal d'Élise (render/passageFX.js).
+// Perle d'évasion, œil de Thémis, lyrette, cristal d'Ελίζ (render/passageFX.js).
 const passageFX = new PassageFX({ scene, world: () => player.world ?? world, blockEntities: () => player.blockEntities ?? blockEntities, entities: () => entities, particles: fx.particles });
 bindPassageFX(events, passageFX);
 // Potions du lot 10 : alambic renforcé, présage funeste, effets à la mort (render/potionFX.js).
@@ -415,7 +415,7 @@ events.on('map:open', () => { if (!worldMap.isOpen) worldMap.open(); });
 // Cartes d'exploration (gameplay/cartes.js) : chemin tracé et croix tamponnée sur la carte du monde.
 events.on('map:explore', (e) => { if (!worldMap.isOpen) worldMap.open(); worldMap.showTarget(e); });
 events.on('eye:nothing', () => hud.toast('L’œil de Thémis reste inerte : aucun prétoire à chercher par ici', 'warn'));
-events.on('crystal:refused', () => hud.toast('Le cristal d’Élise ne tient que sur de l’obsidienne', 'warn'));
+events.on('crystal:refused', () => hud.toast('Le cristal d’Ελίζ ne tient que sur de l’obsidienne', 'warn'));
 events.on('map:nothing', (e) => hud.toast(`Aucun lieu « ${e.name} » assez proche pour cette carte`, 'warn'));
 events.on('trial:omen', (e) => hud.toast(e.level > 1 ? `Le présage s’accomplit : l’épreuve sera funeste (niveau ${e.level})` : 'Le présage s’accomplit : l’épreuve sera funeste', 'warn'));
 // Étiquette (gameplay/attelage.js) : on écrit le nom de la créature ; laisses dessinées en cubes tressés.
@@ -851,7 +851,7 @@ async function travel(target, opts = {}) {
   const k = dimension.scale / to.scale;
   const p = player.position;
   // Points de retour : en quittant une dimension, on retient où l'on était (pour y revenir quand
-  // la dimension visée a une arrivée fixe, comme Élise).
+  // la dimension visée a une arrivée fixe, comme Ελίζ).
   const returnPoints = { ...(meta?.returnPoints ?? {}), [dimensionId]: { x: p.x, z: p.z } };
   meta = { ...(meta ?? {}), returnPoints };
   const back = target === 'surface' && to.scale === dimension.scale ? returnPoints.surface : null;
@@ -861,7 +861,7 @@ async function travel(target, opts = {}) {
     : back ? { x: back.x, z: back.z, portal: true, portalKey: opts.portalKey }
     : { x: Math.floor(p.x * k) + 0.5, z: Math.floor(p.z * k) + 0.5, portal: !!opts.portal, portalKey: opts.portalKey };
   pendingDimension = target;
-  hud.toast(target === 'fournaise' ? 'Voyage vers la Fournaise…' : 'Retour à la surface…');
+  hud.toast(target === 'surface' ? 'Retour à la surface…' : target === 'fournaise' ? 'Voyage vers la Fournaise…' : `Voyage vers ${to.name}…`);
   document.exitPointerLock();
   // Attendre une éventuelle sauvegarde en cours, puis sauvegarder avec la nouvelle dimension.
   while (saving) await new Promise((r) => setTimeout(r, 50));
@@ -967,7 +967,7 @@ function frame() {
   }
   cycle.update(dt, player.position);
   if (dimension.fixedDay) {
-    // Élise : soleil fixe, ciel vert clair, lumière douce.
+    // Ελίζ : soleil fixe, ciel vert clair, lumière douce.
     cycle.sun.intensity = 2.2;
     cycle.sun.color.copy(fixedDayCycle.sunColor);
     cycle.sun.position.copy(player.position).addScaledVector(FIXED_SUN, 160);

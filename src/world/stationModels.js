@@ -334,7 +334,7 @@ export const STATION_MODELS = {
       return out;
     },
   },
-  // Cristal d'Élise : socle d'obsidienne polie cerclé d'or ; le cristal qui flotte et tourne au-dessus
+  // Cristal d'Ελίζ : socle d'obsidienne polie cerclé d'or ; le cristal qui flotte et tourne au-dessus
   // (cages de verre et cœur) est dessiné par src/render/passageFX.js.
   cristal: {
     kind: 23,

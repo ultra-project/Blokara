@@ -861,7 +861,7 @@ export class StriderGoal extends Goal {
   stop() { this.dest = null; }
 }
 
-// --- Élise ----------------------------------------------------------------------------------------
+// --- Ελίζ ----------------------------------------------------------------------------------------
 
 /**
  * Avocat : il a reçu un papier ; immobile, la tête penchée sur la feuille, il rédige pendant

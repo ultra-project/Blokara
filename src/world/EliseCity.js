@@ -1,4 +1,4 @@
-// La ville d'Élise (hors du grand parc central et du quartier de la Justice) : une métropole vert clair
+// La ville d'Ελίζ (hors du grand parc central et du quartier de la Justice) : une métropole vert clair
 // découpée en quartiers, tout en fonctions pures de (x, z) et de la seed, colonne par colonne.
 //
 //   Quartier des Affaires   gratte-ciel sur socle : tour de verre à ailettes, tour en gradins, tour ronde,

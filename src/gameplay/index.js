@@ -11,7 +11,7 @@ import './nature.js';              // nature : buissons de baies sauvages (cueil
 import './tir.js';                 // arc et arbalète : flèches du joueur
 import './vehicules.js';           // pose des bateaux et wagonnets
 import './blocs.js';              // blocs génériques : écorçage, patine du cuivre, coraux, éponge
-import './elise.js';               // Élise : mandat d'arrêt, Recueil du droit à la barre du tribunal
+import './elise.js';               // Ελίζ : mandat d'arrêt, Recueil du droit à la barre du tribunal
 import './voltite.js';                     // voltite : fil, torche, levier, répéteur, pistons, lampes, portes au courant
 import './voltite-machines.js';            // comparateur, entonnoir, distributeur, lanceur, rails, cible, ampoules, crochet
 import './fonctionnels.js';                // pupitre, chaudron, tourne-disque, cloche, feu de camp, bougies, bibliothèque sculptée
@@ -31,7 +31,7 @@ import './profondeurs.js';           // guetteur, bourrasque, souche errante, mi
 import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
 import './bardes.js';                 // bardes du cheval, cuirasse du loup, brossage du tatou
 import './rampes.js';                 // rampes de fer : on glisse vers le bas (jamais vers le haut)
-import './passage.js';                 // perle d'évasion, œil de Thémis, lyrette, cristal d'Élise
+import './passage.js';                 // perle d'évasion, œil de Thémis, lyrette, cristal d'Ελίζ
 import './epreuves.js';                // générateurs de créatures et des épreuves, coffres-forts, clés des épreuves
 import './cartes.js';                  // cartes d'exploration : trésor enfoui, pyramides, sanctuaires, carrières
 import './livres.js';                 // livre et plume, livre écrit               // étiquette, laisse, selle et montures

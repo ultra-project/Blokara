@@ -106,7 +106,7 @@ polices Space Grotesk (titres) et Inter. Le code est dans `src/ui/` :
 | Statistiques (`Stats.js`) | Temps de jeu, distance, blocs cassés et posés, créatures, objets ramassés… par monde |
 | HUD (`Hud.js`) | Horloge jour / nuit, boussole, titre du biome traversé, messages empilés, objets ramassés, vignette de santé basse |
 | Créatif | Recherche toujours active, catégories en colonne (bois, fleurs, décoration…), récents, favoris, grille qui défile, fiche de l’objet (prendre ×1 / ×64), 1–9 en survol pour ranger dans la barre |
-| Œufs d’apparition | Catégorie « Créatures » du Créatif : un œuf par créature (surface, Fournaise, Élise). Clic droit sur un bloc : elle apparaît sur la face visée ; sur une créature de la même espèce : un petit |
+| Œufs d’apparition | Catégorie « Créatures » du Créatif : un œuf par créature (surface, Fournaise, Ελίζ). Clic droit sur un bloc : elle apparaît sur la face visée ; sur une créature de la même espèce : un petit |
 | Inventaire, établi, fourneau, coffre | Même logique qu’avant, nouvel habillage |
 | Mort | Cause, temps de survie, jour, position ; réapparaître ou revenir au menu |
 
@@ -145,7 +145,7 @@ génération et maillage dans des Web Workers.
 **Jalon 3 et au-delà** (déjà fusionné) : blocs non cubiques (escaliers, dalles, portes, barrières, fleurs), eau et
 lave qui coulent, gravité du sable, cultures, lit, armures, commandes (`/aide`), difficulté, 20 nouvelles créatures
 avec élevage et tonte, explosions, 25 biomes avec villages, mines, carrières, puits de mine et donjons, sons et musique synthétisés, particules,
-et deux autres dimensions reliées par des portails : la **Fournaise** et **Élise**.
+et deux autres dimensions reliées par des portails : la **Fournaise** et **Ελίζ**.
 
 **Pas encore fait** : multijoueur, expérience et enchantements, potions, pêche, mise en ligne publique.
 
@@ -165,7 +165,7 @@ Il y a à peu près une carrière et un puits de mine tous les 500 blocs (selon 
 
 ## Météo
 
-Le temps change tout seul en surface (jamais dans la Fournaise ni à Élise) : de longues périodes de beau temps, puis
+Le temps change tout seul en surface (jamais dans la Fournaise ni à Ελίζ) : de longues périodes de beau temps, puis
 des averses de 3 à 9 minutes, dont un tiers tournent à l'orage. Tout arrive progressivement : le ciel se couvre et
 la lumière baisse avant les premières gouttes, l'averse respire (rafales, accalmies), la pluie cesse avant que le
 ciel ne se dégage.
@@ -378,9 +378,9 @@ l'inventaire pour tirer (sauf en Créatif). Les rails restent à plat (pas de pe
 
 Code : `src/entity/Vehicle.js`, `src/gameplay/vehicules.js`, `src/gameplay/tir.js` ; tests : `tests/transport.test.js`.
 
-## Élise : la ville
+## Ελίζ : la ville
 
-Autour du grand parc (gardé tel quel) et du quartier de la Justice, Élise est une métropole vert clair en quatre
+Autour du grand parc (gardé tel quel) et du quartier de la Justice, Ελίζ est une métropole vert clair en quatre
 quartiers, qui s'annoncent à l'écran quand on y entre :
 
 | Quartier | Ce qu'on y voit |
@@ -396,19 +396,23 @@ par chunk en moyenne, contre 23 000), donc rien ne change pour les petits PC.
 
 Code : `src/world/EliseCity.js` ; tests : `tests/elise-ville.test.js`.
 
-## Élise : des raisons d'y aller
+## Ελίζ : des raisons d'y aller
 
-La dimension du droit (portail de bibliothèques ouvert au marteau de juge) a maintenant ses ressources, ses lieux
-à explorer et ses défis, sans fin de jeu :
+La dimension du droit (portail de bibliothèques ouvert au marteau de juge) a ses ressources, ses lieux à explorer
+et ses défis. Ce n'est pas la fin du jeu : on y vient après la Fournaise, et la dimension des dragons reste à venir.
+
+**Progression** : surface (fer, puis diamants) → Fournaise (bâton de flambeur, gabarit d'équitine des bastions) →
+marteau de juge (tête de diamant, manche en bâton de flambeur) → Ελίζ (équitine, mandats, Grand Contentieux).
+Le Flétrisseur (Fournaise) et le Grand Contentieux (Ελίζ) ont chacun leur succès.
 
 | Ajout | Détail |
 | --- | --- |
-| **Équitine** | Minerai vert pâle et lumineux, seulement sous la ville d'Élise (pioche en fer). Éclats → outils (pioche, pelle, hache, houe, épée) et armure au niveau du diamant, bien plus endurants ; bloc d'équitine lumineux |
+| **Équitine** | Le minerai le plus rare du jeu : vert pâle et lumineux, en petits filons sous Y = 0 seulement, sous la ville d'Ελίζ (2 à 3 blocs par chunk, pioche en diamant). À la table de forge, gabarit d'équitine (bastions de la Fournaise) + objet en diamant + éclat → le même objet en équitine, bien plus endurant ; bloc d'équitine lumineux |
 | **Salles d'audience** | Chaque palais de justice s'ouvre par une grande porte : tapis rouge, bancs, estrade et pupitre du juge, **barre du tribunal**, rayonnages, coffre du greffe |
-| **Archives souterraines** | Un escalier descend sous chaque palais : rayonnages dans le noir (piles de dossiers et vices de procédure y rôdent), toiles, filons d'équitine dans les murs, trois coffres d'archives et, au centre, la **salle des scellés** (meilleur butin, parfois un Sceau de la Justice) |
-| **Mandats du juge** | Clic droit sur un juge avec un dossier : il délivre un **mandat d'arrêt** et un **prévenu en fuite** apparaît en ville (40 à 72 blocs). Mandat en main, sa distance et sa direction s'affichent. Il détale mais s'essouffle après 10 s ; les gendarmes le poursuivent aussi. Sa **pièce à conviction** rapportée à un juge : émeraudes, équitine, parfois un texte juridique ou un sceau. Répétable |
+| **Archives souterraines** | Un escalier descend sous chaque palais : rayonnages dans le noir (piles de dossiers et vices de procédure y rôdent), toiles, un éclat d'équitine très rare dans les murs, trois coffres d'archives et, au centre, la **salle des scellés** (meilleur butin, parfois un gabarit d'équitine) |
+| **Mandats du juge** | Clic droit sur un juge avec un dossier : il délivre un **mandat d'arrêt** et un **prévenu en fuite** apparaît en ville (40 à 72 blocs). Mandat en main, sa distance et sa direction s'affichent. Il détale mais s'essouffle après 10 s ; les gendarmes le poursuivent aussi. Sa **pièce à conviction** rapportée à un juge : émeraudes, parfois un éclat d'équitine ou un texte juridique. Répétable |
 | **Grand Contentieux** | Les quatre textes juridiques de l'avocat + un éclat d'équitine → **Recueil du droit**. Posé sur une barre du tribunal (salle d'audience, ou au pied de la grande balance du parc), il fait surgir une pile de dossiers géante (260 PV) : charges, volées de boulettes, renforts de vices de procédure, colère à mi-vie, barre de vie à l'écran. Toujours rappelable |
-| **Récompenses** | **Sceau de la Justice** (garanti sur le boss) → **Glaive de la Justice** (bloc d'équitine + sceau + bâton), l'épée la plus forte du jeu |
+| **Récompenses** | **Sceau de la Justice** (seulement sur le boss) → **Glaive de la Justice** (bloc d'équitine + sceau + bâton), l'épée la plus forte du jeu |
 
 La grande balance du parc retrouve aussi son fléau doré (les allées l'effaçaient).
 
@@ -419,7 +423,7 @@ Code : `src/world/EliseGenerator.js` (minerai, palais, archives, coffres), `src/
 ## Dragons
 
 Cinq dragons hostiles, prévus pour une dimension à venir. **Ils n'apparaissent pas encore naturellement**
-(ni en surface, ni dans la Fournaise, ni dans Élise) : on les fait venir avec leur œuf d'apparition du Créatif.
+(ni en surface, ni dans la Fournaise, ni dans Ελίζ) : on les fait venir avec leur œuf d'apparition du Créatif.
 
 | Dragon | Comportement |
 | --- | --- |

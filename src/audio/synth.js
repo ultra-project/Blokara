@@ -1012,7 +1012,7 @@ export function inkSound(ctx, out, t) {
 }
 
 // --- Coffres -------------------------------------------------------------------------------------
-// style : 0 chêne, 1 piégé, 2 malle de cuir, 3 cuivre, 4 Élise ; -1 tonneau.
+// style : 0 chêne, 1 piégé, 2 malle de cuir, 3 cuivre, 4 Ελίζ ; -1 tonneau.
 
 function ping(ctx, out, t, f, decay, peak, type = 'sine') {
   const o = ctx.createOscillator(); o.type = type; o.frequency.value = f;
@@ -1038,7 +1038,7 @@ export function chestOpenSound(ctx, out, t, { style = 0 } = {}) {
   air.frequency.setValueAtTime(500, s);
   air.frequency.linearRampToValueAtTime(2200, s + 0.3);
   noise(ctx, s, 0.45, 'pink').connect(air).connect(envASR(ctx, s, 0.12, 0.08, 0.25, 0.16)).connect(out);
-  // Cuivre : la tôle sonne ; Élise : carillon cristallin.
+  // Cuivre : la tôle sonne ; Ελίζ : carillon cristallin.
   if (style === 3) { ping(ctx, out, s, rand(880, 940), 0.7, 0.06, 'triangle'); ping(ctx, out, s, rand(1310, 1380), 0.5, 0.04); }
   if (style === 4) [88, 92, 95, 100].forEach((m, i) => ping(ctx, out, s + i * 0.06, 440 * 2 ** ((m - 69) / 12), 0.6, 0.07, 'triangle'));
   return 0.8;

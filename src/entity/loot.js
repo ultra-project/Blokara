@@ -116,7 +116,7 @@ export const LOOT = {
   cube_magma: [{ id: 'creme_magma', min: 0, max: 1 }],
   spectre: [{ id: 'larme_spectre', min: 0, max: 1 }, { id: 'poudre_a_canon', min: 0, max: 2 }],
   arpenteur: [{ id: 'ficelle', min: 2, max: 5 }],
-  // Élise.
+  // Ελίζ.
   juge: [
     { id: 'papier', min: 0, max: 2 }, { id: 'code_penal', min: 1, max: 1, chance: 0.08 },
     { id: 'marteau_juge', min: 1, max: 1, chance: 0.025 },
@@ -136,22 +136,21 @@ export const LOOT = {
     { id: 'perle_evasion', min: 0, max: 2 },
   ],
   grand_contentieux: [
-    { id: 'sceau_justice', min: 1, max: 1 }, { id: 'eclat_equitine', min: 4, max: 9 }, { id: 'emeraude', min: 3, max: 7 },
+    { id: 'sceau_justice', min: 1, max: 1 }, { id: 'eclat_equitine', min: 3, max: 6 }, { id: 'emeraude', min: 3, max: 7 },
     { id: 'dossier', min: 2, max: 5 }, { id: 'livre', min: 1, max: 3 }, { id: 'code_penal', min: 1, max: 1, chance: 0.5 },
   ],
 };
 
 /**
- * Récompense du juge pour une pièce à conviction rapportée (mandat exécuté) : toujours des émeraudes et de
- * l'équitine, parfois un texte juridique, rarement un Sceau de la Justice.
+ * Récompense du juge pour une pièce à conviction rapportée (mandat exécuté) : toujours des émeraudes, parfois
+ * un éclat d'équitine ou un texte juridique. Le Sceau de la Justice ne vient que du Grand Contentieux.
  * Entrées : { id, min, max, chance } comme LOOT.
  */
 export const VERDICT = [
   { id: 'emeraude', min: 2, max: 5 },
-  { id: 'eclat_equitine', min: 1, max: 3 },
+  { id: 'eclat_equitine', min: 1, max: 1, chance: 0.25 },
   { id: 'statut_rome', min: 1, max: 1, chance: 0.15 },
   { id: 'convention_1999', min: 1, max: 1, chance: 0.15 },
-  { id: 'sceau_justice', min: 1, max: 1, chance: 0.06 },
 ];
 
 /** Tire la récompense d'un mandat exécuté : [{ id, count }]. */

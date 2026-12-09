@@ -1071,7 +1071,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
 // --- Coffres -------------------------------------------------------------------------------------
 // Variante envoyée au shader (motif P_CHEST) : 8 × style + rôle de la face.
 //   style : 0 coffre en chêne cerclé de fer, 1 coffre piégé, 2 malle de voyage (cuir et laiton),
-//           3 coffre en cuivre (tôles rivetées), 4 coffre d'Élise (pierre sombre, gravures lumineuses)
+//           3 coffre en cuivre (tôles rivetées), 4 coffre d'Ελίζ (pierre sombre, gravures lumineuses)
 //   rôle  : 0 côté de la caisse, 1 façade de la caisse, 2 côté du couvercle, 3 façade du couvercle,
 //           4 moraillon, 5 intérieur (planches dans l'ombre), 6 tranche des parois (coffre ouvert)
 // + 40 × jointure d'un double coffre (côté de la moitié jumelle) : 0 aucune, 1 +x, 2 −x, 3 +z, 4 −z.

@@ -89,22 +89,28 @@ function reader(gen) {
   };
 }
 
-test('équitine : minerai propre au sous-sol d’Élise, outils et armure au niveau du diamant, plus endurants', () => {
+test('équitine : minerai rare du sous-sol profond d’Ελίζ, outils et armure par la table de forge, plus endurants', () => {
   const gen = new EliseGenerator(12345);
   const get = reader(gen);
   let ores = 0;
+  let columns = 0;
   for (let cx = -3; cx < 3; cx++) for (let cz = 8; cz < 11; cz++) {
-    for (let x = 0; x < S; x++) for (let z = 0; z < S; z++) for (let y = -60; y < GROUND; y++) {
-      if (get(cx * S + x, y, cz * S + z) !== BLOCK.MINERAI_EQUITINE) continue;
-      ores++;
-      assert.ok(y < GROUND - 5, 'jamais en surface');
+    for (let x = 0; x < S; x++) for (let z = 0; z < S; z++) {
+      columns++;
+      for (let y = -60; y < 0; y++) if (get(cx * S + x, y, cz * S + z) === BLOCK.MINERAI_EQUITINE) ores++;
+      for (let y = 0; y < GROUND; y++) {
+        const b = get(cx * S + x, y, cz * S + z);
+        // Hors des archives des palais (un éclat très rare dans leurs murs), rien au-dessus de Y = 0.
+        if (b === BLOCK.MINERAI_EQUITINE) assert.ok(y >= ARCHIVE_FLOOR && y <= ARCHIVE_FLOOR + 6, `équitine à Y = ${y}`);
+      }
     }
   }
-  assert.ok(ores > 50, `des filons sous la ville (${ores})`);
+  // Rare : quelques filons, bien moins d'un bloc pour 100 colonnes de 60 blocs.
+  assert.ok(ores > 0 && ores < columns / 20, `des filons rares sous la ville (${ores} pour ${columns} colonnes)`);
   assert.ok(BLOCK_DEFS[BLOCK.MINERAI_EQUITINE].light > 0, 'le minerai luit');
-  // Il faut une pioche en fer ; il donne un éclat.
-  assert.equal(canHarvest(BLOCK.MINERAI_EQUITINE, getItem('pioche_pierre')), false);
-  assert.deepEqual(blockDrops(BLOCK.MINERAI_EQUITINE, getItem('pioche_fer')), [{ id: 'eclat_equitine', count: 1 }]);
+  // Il faut une pioche en diamant ; il donne un éclat.
+  assert.equal(canHarvest(BLOCK.MINERAI_EQUITINE, getItem('pioche_fer')), false);
+  assert.deepEqual(blockDrops(BLOCK.MINERAI_EQUITINE, getItem('pioche_diamant')), [{ id: 'eclat_equitine', count: 1 }]);
   for (const t of ['pioche', 'pelle', 'hache', 'houe', 'epee']) {
     const it = getItem(`${t}_equitine`), dia = getItem(`${t}_diamant`);
     assert.equal(it.tool.level, dia.tool.level, `${t} : même niveau que le diamant`);
@@ -116,8 +122,9 @@ test('équitine : minerai propre au sous-sol d’Élise, outils et armure au niv
     assert.ok(it.armor.defense >= dia.armor.defense && it.armor.toughness > dia.armor.toughness && it.armor.durability > dia.armor.durability);
   }
   const grid = (rows) => rows.flat();
-  assert.deepEqual(findRecipe(grid([['eclat_equitine', 'eclat_equitine', 'eclat_equitine'], [null, 'baton', null], [null, 'baton', null]]), 3, 3), { id: 'pioche_equitine', count: 1 });
-  assert.deepEqual(findRecipe(grid([['eclat_equitine', null, 'eclat_equitine'], ['eclat_equitine', 'eclat_equitine', 'eclat_equitine'], ['eclat_equitine', 'eclat_equitine', 'eclat_equitine']]), 3, 3), { id: 'plastron_equitine', count: 1 });
+  // Pas de recette directe : l'équitine améliore un objet en diamant à la table de forge (gabarit des bastions).
+  assert.equal(findRecipe(grid([['eclat_equitine', 'eclat_equitine', 'eclat_equitine'], [null, 'baton', null], [null, 'baton', null]]), 3, 3), null);
+  assert.equal(findRecipe(grid([['eclat_equitine', null, 'eclat_equitine'], ['eclat_equitine', 'eclat_equitine', 'eclat_equitine'], ['eclat_equitine', 'eclat_equitine', 'eclat_equitine']]), 3, 3), null);
 });
 
 test('palais de justice : salle d’audience avec barre et coffre, escalier vers les archives, coffres d’archives et des scellés', () => {
@@ -162,9 +169,9 @@ test('palais de justice : salle d’audience avec barre et coffre, escalier vers
   // Porte de la salle d'audience.
   assert.equal(get(ox + 26, GROUND + 4, oz + 41), AIR);
   assert.equal(get(ox + 26, GROUND + 5, oz + 41), AIR);
-  // Butin : de l'équitine et des textes, et la salle des scellés peut rendre un sceau.
+  // Butin : un peu d'équitine et des textes ; le sceau ne vient que du Grand Contentieux.
   assert.ok(ELISE_LOOT_TABLES.archives_elise.entries.some((e) => e.item === 'eclat_equitine'));
-  assert.ok(ELISE_LOOT_TABLES.scelles_elise.entries.some((e) => e.item === 'sceau_justice'));
+  for (const t of Object.values(ELISE_LOOT_TABLES)) assert.ok(!t.entries.some((e) => e.item === 'sceau_justice'));
   for (const t of Object.values(ELISE_LOOT_TABLES)) for (const e of t.entries) assert.ok(getItem(e.item), e.item);
   // Barre du tribunal au pied de la grande balance du parc.
   assert.equal(get(0, GROUND + 2, -57), BLOCK.BARRE_TRIBUNAL);
@@ -213,17 +220,22 @@ test('mandat du juge : un dossier contre un mandat, le prévenu fuit et s’esso
   assert.equal(entities.findThreat(guard, 14), f);
   // Il lâche toujours sa pièce à conviction.
   assert.ok(LOOT.prevenu_en_fuite.some((e) => e.id === 'piece_conviction' && e.chance === undefined));
-  // Rapportée à un juge : récompense (émeraudes et équitine au moins).
+  // Rapportée à un juge : récompense (des émeraudes au moins).
   const judge2 = entities.spawnMob('juge', 0.5, GROUND, 0.5);
   player.heldItem = { key: 'piece_conviction' };
   const before = entities.items.length;
   assert.equal(entities.interact(judge2, player), true);
   const given = entities.items.slice(before).map((it) => it.stack.id);
-  assert.ok(given.includes('emeraude') && given.includes('eclat_equitine'), given.join());
+  assert.ok(given.includes('emeraude'), given.join());
   const rng = seeded(9);
-  let seals = 0;
-  for (let i = 0; i < 2000; i++) if (rollVerdict(rng).some((s) => s.id === 'sceau_justice')) seals++;
-  assert.ok(seals > 50 && seals < 250, `sceau rare (${seals} / 2000)`);
+  let seals = 0, shards = 0;
+  for (let i = 0; i < 2000; i++) {
+    const r = rollVerdict(rng);
+    if (r.some((s) => s.id === 'sceau_justice')) seals++;
+    if (r.some((s) => s.id === 'eclat_equitine')) shards++;
+  }
+  assert.equal(seals, 0, 'le sceau ne vient que du Grand Contentieux');
+  assert.ok(shards > 300 && shards < 700, `équitine de temps en temps (${shards} / 2000)`);
   assert.ok(VERDICT.every((e) => getItem(e.id)));
   // Un juge en colère ne délivre rien.
   player.heldItem = { key: 'dossier' };

@@ -39,6 +39,8 @@ const CREATIVE_ONLY = new Set([
   'roche_mere', // incassable, comme dans tout jeu de ce genre
   // Gros explosifs (entity/explosives.js) : pas encore fabricables ni trouvables, demandé ainsi.
   ...CREATIVE_EXPLOSIVES,
+  // Lyrette : retirée du parc d'Ελίζ (demandé ainsi) ; elle poussera dans la dimension des dragons, à venir.
+  'plante_lyrette', 'fleur_lyrette', 'fruit_lyrette', 'fruit_lyrette_eclate',
 ]);
 const isCreativeOnly = (key) => CREATIVE_ONLY.has(key) || ITEMS[key]?.kind === 'spawn_egg';
 
@@ -68,6 +70,9 @@ const SPECIAL = [
   ['livre_ecrit', ['livre_plume']],            // livres.js : on signe un livre et plume
   ...Object.entries(ARCHEO).flatMap(([block, table]) => table.map(([id]) => [id, ['pinceau', block]])), // objets.js : brosser // simulation.js : source de lave touchée par l'eau
   ...SHEEP_COLORS.map(([c]) => [woolItem(c), ['cisailles']]), // EntityManager.js : tondre un mouton
+  // stations.js : table de forge, gabarit d'équitine + objet en diamant + éclat d'équitine.
+  ...['pioche', 'pelle', 'hache', 'houe', 'epee', 'casque', 'plastron', 'jambieres', 'bottes']
+    .map((t) => [`${t}_equitine`, ['table_forge', 'gabarit_equitine', `${t}_diamant`, 'eclat_equitine']]),
 ];
 
 /**

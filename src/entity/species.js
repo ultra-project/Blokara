@@ -45,11 +45,11 @@
 //   tameFirst / givesAir        nautiles : à apprivoiser avant la selle ; le cavalier respire sous l'eau
 //   swarms                      lépisme : blessé, il réveille les lépismes cachés dans la roche infestée voisine
 //
-// Créatures d'Élise (dimension du droit : ville moderne, palais de justice, cour internationale) :
-//   elise                       n'apparaît que dans Élise (et ni les créatures de surface ni celles de la Fournaise là-bas)
+// Créatures d'Ελίζ (dimension du droit : ville moderne, palais de justice, cour internationale) :
+//   elise                       n'apparaît que dans Ελίζ (et ni les créatures de surface ni celles de la Fournaise là-bas)
 //   counsel                     avocat : clic droit avec un papier, il rédige puis donne un texte juridique
 //   carries                     greffier : porte une pile de dossiers (bras tendus en avant)
-//   guard                       gendarme, agent : attaque les hostiles proches et qui frappe une créature paisible d'Élise ;
+//   guard                       gendarme, agent : attaque les hostiles proches et qui frappe une créature paisible d'Ελίζ ;
 //                               valeur = portée de surveillance (blocs)
 //   patrols                     agent : patrouille en binôme (le second suit le premier)
 //   paper                       vice de procédure : feuille volante qui tire des boulettes de papier
@@ -65,7 +65,7 @@
 // Dragons (réservés à une dimension à venir : aucune apparition naturelle pour l'instant, seulement l'œuf
 // d'apparition du Créatif) :
 //   dragon                      dragon : jamais tiré par les tables d'apparition de la surface, de la
-//                               Fournaise ni d'Élise
+//                               Fournaise ni d'Ελίζ
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -420,7 +420,7 @@ export const SPECIES = {
     hp: 20, width: 0.9, height: 1.7, speed: 1.3, runSpeed: 3.0, eye: 1.5, nether: true, fireImmune: true,
     lavaWalker: true, food: 'champignon_biscornu', babyChance: 0.15, safeFall: 6,
   },
-  // --- Élise -----------------------------------------------------------------------------------
+  // --- Ελίζ -----------------------------------------------------------------------------------
   juge: {
     hp: 20, width: 0.6, height: 1.95, speed: 0.9, runSpeed: 3.0, eye: 1.62, elise: true,
     neutral: true, melee: 4, attackInterval: 1.2, judge: true,
@@ -444,7 +444,7 @@ export const SPECIES = {
     hp: 30, width: 0.9, height: 1.9, hostile: true, speed: 0.9, runSpeed: 3.0, eye: 1.55, elise: true,
     melee: 5, attackInterval: 1.4, charges: true, shoves: true,
   },
-  // Défis d'Élise : jamais d'apparition naturelle (mandat du juge, Recueil du droit à la barre du tribunal).
+  // Défis d'Ελίζ : jamais d'apparition naturelle (mandat du juge, Recueil du droit à la barre du tribunal).
   prevenu_en_fuite: {
     hp: 24, width: 0.6, height: 1.85, speed: 1.2, runSpeed: 5.0, eye: 1.56, elise: true,
     fugitive: true, shy: 18, persists: true, xp: 12,
@@ -545,7 +545,7 @@ export const VARIANTS = {
   // Métiers des villageois (forgeron : armes ; érudit : bibliothécaire).
   villageois: [['fermier', 0.16], ['forgeron', 0.07], ['erudit', 0.07], ['armurier', 0.07], ['boucher', 0.07], ['cartographe', 0.06],
     ['pretre', 0.06], ['pecheur', 0.08], ['flechier', 0.07], ['tanneur', 0.07], ['macon', 0.07], ['berger', 0.08], ['outilleur', 0.07]],
-  // Foule d'Élise : huit tenues (et autant d'allures).
+  // Foule d'Ελίζ : huit tenues (et autant d'allures).
   citoyen: [
     ['promeneuse', 0.14], ['etudiant', 0.14], ['joggeuse', 0.12], ['touriste', 0.12],
     ['cadre', 0.14], ['artiste', 0.1], ['retraite', 0.12], ['cycliste', 0.12],
@@ -588,7 +588,7 @@ export const PASSIVE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].categ
 export const NEUTRAL_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].neutral);
 export const HOSTILE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].hostile);
 export const ALL_TYPES = Object.keys(SPECIES);
-/** Créatures de la Fournaise, d'Élise, les dragons (dimension à venir), et celles de la surface. */
+/** Créatures de la Fournaise, d'Ελίζ, les dragons (dimension à venir), et celles de la surface. */
 export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
 export const ELISE_TYPES = ALL_TYPES.filter((t) => SPECIES[t].elise);
 export const DRAGON_TYPES = ALL_TYPES.filter((t) => SPECIES[t].dragon);

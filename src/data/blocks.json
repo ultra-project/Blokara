@@ -15033,10 +15033,10 @@
    "key": "minerai_equitine",
    "pattern": "ore",
    "layer": "opaque",
-   "hardness": 4,
-   "resistance": 4,
+   "hardness": 6,
+   "resistance": 9,
    "tool": "pioche",
-   "toolLevel": "fer",
+   "toolLevel": "diamant",
    "light": 6,
    "gravity": false,
    "colors": {

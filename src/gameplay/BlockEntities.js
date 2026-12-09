@@ -25,7 +25,7 @@ const CONTAINER_KEYS = {
   haut_fourneau: 'fourneau', // deux fois plus vite, minerais et métaux seulement
   fumoir: 'fourneau', // deux fois plus vite, nourriture seulement
   tonneau: 'coffre',
-  coffre_elise: 'coffre', // contenu partagé entre tous les coffres d'Élise
+  coffre_elise: 'coffre', // contenu partagé entre tous les coffres d'Ελίζ
   feu_de_camp: 'coffre', feu_de_camp_ames: 'coffre', // quatre aliments qui cuisent (sans écran)
   tourne_disque: 'coffre', // le disque inséré (sans écran)
   balise: 'balise', // niveau de la pyramide et pouvoirs choisis (src/gameplay/balise.js)
@@ -33,7 +33,7 @@ const CONTAINER_KEYS = {
   generateur_creatures: 'generateur', // espèce et délai avant la prochaine apparition
   generateur_epreuves: 'epreuve', // phase de l'épreuve (veille, actif, récompense, repos)
   coffre_fort: 'coffre_fort',
-  cristal_elise: 'cristal', // cristal d'Élise (src/gameplay/passage.js) : position, pour le rendu et le soin // ouvert une fois avec une clé des épreuves, butin éjecté objet par objet
+  cristal_elise: 'cristal', // cristal d'Ελίζ (src/gameplay/passage.js) : position, pour le rendu et le soin // ouvert une fois avec une clé des épreuves, butin éjecté objet par objet
   mannequin: 'mannequin', // armure exposée (tête, torse, jambes, pieds), orientation et pose (src/gameplay/mannequin.js)
 };
 // Mobilier (src/gameplay/mobilier.js) : texte des pancartes, objet du cadre, trois objets de l'étagère,
@@ -112,7 +112,7 @@ export class BlockEntities {
 
   /** Supprime l'entité et retourne son contenu (à lâcher au sol quand le bloc est cassé). */
   remove(x, y, z, blockNum) {
-    // Coffre d'Élise : le contenu partagé reste (il n'est pas dans ce bloc).
+    // Coffre d'Ελίζ : le contenu partagé reste (il n'est pas dans ce bloc).
     if (blockNum !== undefined && SHARED[BLOCK_DEFS[blockNum]?.key]) return [];
     const k = this.key(x, y, z);
     // Coffre de structure jamais ouvert : on le remplit avant de le casser pour lâcher son butin.

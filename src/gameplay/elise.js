@@ -1,6 +1,6 @@
-// Défis de la dimension Élise (clic droit avec un objet) :
+// Défis de la dimension Ελίζ (clic droit avec un objet) :
 //   - mandat d'arrêt : rappelle la distance et la direction du prévenu en fuite poursuivi ;
-//   - Recueil du droit sur la barre du tribunal (dans Élise) : fait surgir le Grand Contentieux.
+//   - Recueil du droit sur la barre du tribunal (dans Ελίζ) : fait surgir le Grand Contentieux.
 // La délivrance du mandat et la récompense du juge sont dans EntityManager.interact.
 import { registerItemUse } from './itemUse.js';
 import { BLOCK } from '../world/blocks.js';
@@ -18,7 +18,7 @@ registerItemUse({ key: 'mandat_arret' }, ({ player }) => {
 registerItemUse({ key: 'recueil_droit' }, ({ player, target }) => {
   if (!target || target.id !== BLOCK.BARRE_TRIBUNAL) return false;
   if (player.world?.dimension?.id !== 'elise') {
-    say('La barre ne répond qu’à Élise : le Recueil du droit n’a de force que là-bas.', 'warn');
+    say('La barre ne répond qu’à Ελίζ : le Recueil du droit n’a de force que là-bas.', 'warn');
     return true;
   }
   const em = player.entities;
