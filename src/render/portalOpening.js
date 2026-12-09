@@ -105,16 +105,20 @@ float vnoise(vec2 p) {
   return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), f.x), f.y);
 }
 void main() {
-  vec2 p = (vUv - 0.5) * uSize;
-  float r = length((vUv - 0.5) * 2.0);           // 0 au centre, 1 au milieu des bords, 1,41 aux coins
+  // Pixels de 1/16 de bloc, comme les textures : tout l'effet est fait de carrés.
+  vec2 cells = uSize * 16.0;
+  vec2 uv = (floor(vUv * cells) + 0.5) / cells;
+  vec2 p = (uv - 0.5) * uSize;
+  float r = length((uv - 0.5) * 2.0);            // 0 au centre, 1 au milieu des bords, 1,41 aux coins
   float a = atan(p.y, p.x);
-  float swirl = sin(a * 3.0 + r * 9.0 - uTime * 5.0) * 0.5 + 0.5;
-  float n = vnoise(p * 1.8 + vec2(uTime * 0.8, -uTime * 1.3)) * 0.6 + vnoise(p * 4.0 - uTime * 2.0) * 0.4;
+  float tStep = floor(uTime * 12.0) / 12.0;      // animation par à-coups, comme les textures animées
+  float swirl = floor((sin(a * 3.0 + r * 9.0 - tStep * 5.0) * 0.5 + 0.5) * 5.0) / 4.0; // teintes en paliers
+  float n = vnoise(p * 1.8 + vec2(tStep * 0.8, -tStep * 1.3)) * 0.6 + vnoise(p * 4.0 - tStep * 2.0) * 0.4;
   vec3 col = mix(uA, uB, clamp(swirl * 0.55 + n * 0.6, 0.0, 1.0));
   col += uB * pow(max(0.0, 1.0 - r), 3.0) * 1.2;  // cœur lumineux
   float edge = uOpen * 1.5;
-  float mask = 1.0 - smoothstep(edge - 0.14, edge, r);
-  float rim = (1.0 - smoothstep(0.0, 0.16, abs(r - edge))) * step(0.001, uOpen) * (1.0 - smoothstep(1.3, 1.5, edge));
+  float mask = step(r, edge - 0.07);
+  float rim = step(abs(r - edge), 0.08) * step(0.001, uOpen) * (1.0 - smoothstep(1.3, 1.5, edge));
   col = col * mask + uRim * rim * 2.2 + vec3(uFlash);
   gl_FragColor = vec4(col, clamp(mask * 0.92 + rim, 0.0, 1.0) * uFade);
 }`;
@@ -203,28 +207,55 @@ export class PortalOpening {
     s.rings = [];
   }
 
-  /** Onde de choc : anneau qui s'élargit et s'efface. `normal` : axe de l'anneau. */
+  /**
+   * Onde de choc : anneau de petits cubes (pas de cercle lisse : on est dans un monde de blocs) qui
+   * s'élargit et s'efface. `normal` : axe de l'anneau.
+   */
   addRing(s, pos, normal, color, { from = 0.4, to = 7, life = 0.7, width = 0.18 } = {}) {
     const mat = new THREE.MeshBasicMaterial({
-      color, transparent: true, opacity: 1, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending,
+      color, transparent: true, opacity: 1, depthWrite: false, blending: THREE.AdditiveBlending,
     });
-    const mesh = new THREE.Mesh(new THREE.RingGeometry(1 - width, 1, 64), mat);
-    mesh.position.copy(pos);
-    mesh.lookAt(pos.clone().add(normal));
+    const count = Math.round(28 + to * 7);
+    const mesh = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), mat, count);
     mesh.renderOrder = 12;
     mesh.frustumCulled = false;
+    // Repère de l'anneau : deux axes dans son plan.
+    const nrm = normal.clone().normalize();
+    const u = Math.abs(nrm.y) > 0.9 ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(0, 1, 0);
+    const v = new THREE.Vector3().crossVectors(nrm, u).normalize();
+    u.crossVectors(v, nrm).normalize();
     this.scene.add(mesh);
-    s.rings.push({ mesh, from, to, life, age: 0 });
+    s.rings.push({ mesh, from, to, life, age: 0, pos: pos.clone(), u, v, count, width, jitter: Array.from({ length: count }, () => rnd(-1, 1)) });
+    this.placeRing(s.rings[s.rings.length - 1], 0);
+  }
+
+  placeRing(r, k) {
+    const e = 1 - (1 - k) ** 3;
+    const radius = r.from + (r.to - r.from) * e;
+    const m = new THREE.Matrix4(), p = new THREE.Vector3(), q = new THREE.Quaternion(), sc = new THREE.Vector3();
+    // Cubes alignés sur la grille du monde (sans rotation), taille qui diminue en fin de vie.
+    const size = Math.max(0.02, (0.16 + r.width * 0.9) * (1 - k * 0.6));
+    for (let i = 0; i < r.count; i++) {
+      const ang = (i / r.count) * Math.PI * 2;
+      const rr = radius * (1 + r.jitter[i] * r.width * 0.35);
+      p.copy(r.pos).addScaledVector(r.u, Math.cos(ang) * rr).addScaledVector(r.v, Math.sin(ang) * rr);
+      // Petit cran sur la grille de 1/16 de bloc, comme les pixels des textures.
+      p.set(Math.round(p.x * 16) / 16, Math.round(p.y * 16) / 16, Math.round(p.z * 16) / 16);
+      sc.setScalar(size);
+      m.compose(p, q, sc);
+      r.mesh.setMatrixAt(i, m);
+    }
+    r.mesh.instanceMatrix.needsUpdate = true;
   }
 
   updateRings(s, dt) {
     for (const r of s.rings) {
       r.age += dt;
       const k = clamp01(r.age / r.life);
-      const e = 1 - (1 - k) ** 3;
-      r.mesh.scale.setScalar(r.from + (r.to - r.from) * e);
-      r.mesh.material.opacity = (1 - k) ** 1.5;
       r.mesh.visible = k < 1;
+      if (!r.mesh.visible) continue;
+      this.placeRing(r, k);
+      r.mesh.material.opacity = (1 - k) ** 1.5;
     }
   }
 
@@ -314,7 +345,10 @@ export class PortalOpening {
       const cx = c.x + 0.5, cy = c.y + 0.5, cz = c.z + 0.5;
       if (!s.lit[i]) {
         s.lit[i] = 1;
-        for (let k = 0; k < 7; k++) this.particles.spark(cx, cy, cz, rnd(-2, 2), rnd(1, 4), rnd(-2, 2), rnd(0.3, 0.6), rnd(0.06, 0.12), 6);
+        for (let k = 0; k < 7; k++) {
+          pool.spawn(cx, cy, cz, rnd(-2, 2), rnd(1, 4), rnd(-2, 2), rnd(0.3, 0.6), rnd(0.07, 0.13),
+            1.6, rnd(0.8, 1.2), 0.25, 1, SHAPE.SQUARE, 6, 0.5, FLAG.FADE | FLAG.SHRINK);
+        }
       }
       const count = dt * 46 * power;
       for (let k = Math.floor(count + Math.random()); k > 0; k--) {
@@ -324,10 +358,13 @@ export class PortalOpening {
         // Langues de feu : grosses lueurs orange qui montent, cœur jaune plus petit.
         pool.spawn(
           cx + a.x * off + n.x * side, cy + up, cz + a.z * off + n.z * side,
-          rnd(-0.3, 0.3), rnd(1.4, 3), rnd(-0.3, 0.3), rnd(0.35, 0.75), hot < 0.6 ? rnd(0.3, 0.55) : rnd(0.15, 0.28),
-          1.0, 0.28 + hot * 0.5, 0.04 + hot * 0.14, 1, SHAPE.GLOW, -2.5, 1.2, FLAG.FADE | FLAG.SHRINK,
+          rnd(-0.3, 0.3), rnd(1.4, 3), rnd(-0.3, 0.3), rnd(0.35, 0.75), hot < 0.6 ? rnd(0.16, 0.3) : rnd(0.08, 0.16),
+          1.6, 0.45 + hot * 0.8, 0.06 + hot * 0.2, 1, SHAPE.SQUARE, -2.5, 1.2, FLAG.FADE | FLAG.SHRINK,
         );
-        if (Math.random() < 0.08) this.particles.smoke(cx + rnd(-0.4, 0.4), cy + 0.6, cz + rnd(-0.4, 0.4), 0.12, 0.3, 1.4, 0.2);
+        if (Math.random() < 0.08) {
+          pool.spawn(cx + rnd(-0.4, 0.4), cy + 0.6, cz + rnd(-0.4, 0.4), rnd(-0.2, 0.2), rnd(0.3, 0.6), rnd(-0.2, 0.2),
+            rnd(1.1, 1.7), rnd(0.2, 0.3), 0.14, 0.12, 0.12, 0.6, SHAPE.SQUARE, -0.3, 0.8, FLAG.FADE, 1.2);
+        }
       }
     }
   }
@@ -353,8 +390,8 @@ export class PortalOpening {
         const r = rnd(2.5, 4.5), life = Math.max(0.12, T.blast - s.t);
         const ember = Math.random() < 0.5;
         pool.spawn(C.x + dir.x * r, C.y + dir.y * r, C.z + dir.z * r, -dir.x * r / life, -dir.y * r / life, -dir.z * r / life,
-          life, ember ? rnd(0.06, 0.12) : rnd(0.2, 0.35), ember ? 1 : 0.35, ember ? 0.55 : 0.2, ember ? 0.15 : 0.18,
-          ember ? 1 : 0.5, ember ? SHAPE.GLOW : SHAPE.SOFT, 0, 0, FLAG.FADE);
+          life, ember ? rnd(0.06, 0.12) : rnd(0.12, 0.22), ember ? 1 : 0.35, ember ? 0.55 : 0.2, ember ? 0.15 : 0.18,
+          ember ? 1 : 0.5, SHAPE.SQUARE, 0, 0, FLAG.FADE);
       }
       s.uniforms.uOpen.value = 0.05 * phase(s.t, T.inhale, T.blast); // une étincelle au centre
     }
@@ -376,8 +413,8 @@ export class PortalOpening {
             .addScaledVector(a, rnd(-5, 5)).add(new THREE.Vector3(0, rnd(-2, 5), 0));
           const hot = Math.random();
           const x = C.x + a.x * rnd(-basis.w / 2, basis.w / 2), y = C.y + rnd(-basis.h / 2, basis.h / 2), z = C.z + a.z * rnd(-basis.w / 2, basis.w / 2);
-          if (i % 3 === 0) pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.6, 1.2), rnd(0.5, 0.9), 0.3, 0.12, 0.08, 0.7, SHAPE.SOFT, -1, 2.6, FLAG.FADE, 1.5);
-          else pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.4, 0.9), rnd(0.25, 0.5), 1, 0.4 + hot * 0.45, 0.08 + hot * 0.1, 1, SHAPE.GLOW, 2, 2.2, FLAG.FADE | FLAG.SHRINK);
+          if (i % 3 === 0) pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.6, 1.2), rnd(0.22, 0.4), 0.3, 0.12, 0.08, 0.7, SHAPE.SQUARE, -1, 2.6, FLAG.FADE, 0.6);
+          else pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.4, 0.9), rnd(0.12, 0.26), 1.5, 0.6 + hot * 0.45, 0.08 + hot * 0.1, 1, SHAPE.SQUARE, 2, 2.2, FLAG.FADE | FLAG.SHRINK);
         }
       }
       // Le souffle repousse le joueur s'il est proche.
@@ -398,7 +435,7 @@ export class PortalOpening {
         // Volutes violettes aspirées par le portail.
         for (let k = Math.floor(dt * 40); k > 0; k--) {
           const x = C.x + a.x * rnd(-basis.w / 2, basis.w / 2), y = C.y + rnd(-basis.h / 2, basis.h / 2), z = C.z + a.z * rnd(-basis.w / 2, basis.w / 2);
-          pool.spawn(x + n.x * 1.2, y, z + n.z * 1.2, -n.x * 1.2, rnd(-0.2, 0.2), -n.z * 1.2, 0.9, rnd(0.08, 0.14), 0.75, 0.3, 1, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+          pool.spawn(x + n.x * 1.2, y, z + n.z * 1.2, -n.x * 1.2, rnd(-0.2, 0.2), -n.z * 1.2, 0.9, rnd(0.08, 0.14), 0.75, 0.3, 1, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
         }
       }
     }
@@ -535,7 +572,7 @@ export class PortalOpening {
         const ang = rnd(0, Math.PI * 2), r = rnd(0.6, 1.4);
         pool.spawn(head.x + Math.cos(ang) * r, head.y + rnd(-0.5, 0.5), head.z + Math.sin(ang) * r,
           -Math.cos(ang) * r * 1.5, rnd(0.2, 0.8), -Math.sin(ang) * r * 1.5, rnd(0.4, 0.7), rnd(0.06, 0.12),
-          1, 0.85, 0.35, 1, SHAPE.GLOW, 0, 1.5, FLAG.FADE | FLAG.SHRINK);
+          1, 0.85, 0.35, 1, SHAPE.SQUARE, 0, 1.5, FLAG.FADE | FLAG.SHRINK);
       }
     }
 
@@ -549,7 +586,7 @@ export class PortalOpening {
       if (pool) {
         for (let k = Math.floor(dt * 30); k > 0; k--) {
           const x = C.x + a.x * rnd(-s.basis.w / 2, s.basis.w / 2), y = C.y + rnd(-s.basis.h / 2, s.basis.h / 2), z = C.z + a.z * rnd(-s.basis.w / 2, s.basis.w / 2);
-          pool.spawn(x, y, z, n.x * rnd(0.3, 1), rnd(0.3, 1.2), n.z * rnd(0.3, 1), rnd(0.8, 1.4), rnd(0.07, 0.13), 0.7, 1, 0.75, 1, SHAPE.GLOW, -0.3, 0.5, FLAG.FADE);
+          pool.spawn(x, y, z, n.x * rnd(0.3, 1), rnd(0.3, 1.2), n.z * rnd(0.3, 1), rnd(0.8, 1.4), rnd(0.07, 0.13), 0.7, 1, 0.75, 1, SHAPE.SQUARE, -0.3, 0.5, FLAG.FADE);
         }
       }
     }
@@ -569,7 +606,7 @@ export class PortalOpening {
       if (s.dist[i] > reach || Math.random() > dt * 10) continue;
       const c = s.ring[i];
       pool.spawn(c.x + 0.5 + rnd(-0.5, 0.5), c.y + 0.5 + rnd(-0.5, 0.5), c.z + 0.5 + rnd(-0.5, 0.5), rnd(-0.4, 0.4), rnd(0.5, 1.5), rnd(-0.4, 0.4),
-        rnd(0.5, 0.9), rnd(0.08, 0.14), 1, 0.85, 0.4, 1, SHAPE.GLOW, -0.5, 1, FLAG.FADE | FLAG.SHRINK);
+        rnd(0.5, 0.9), rnd(0.08, 0.14), 1, 0.85, 0.4, 1, SHAPE.SQUARE, -0.5, 1, FLAG.FADE | FLAG.SHRINK);
     }
   }
 
@@ -594,7 +631,7 @@ export class PortalOpening {
     for (let i = 0; i < 160; i++) {
       const u = Math.random() * 2 - 1, ang = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u), sp = rnd(4, 16);
       pool.spawn(hit.x, hit.y, hit.z, h * Math.cos(ang) * sp, Math.abs(u) * sp * 0.8 + 2, h * Math.sin(ang) * sp,
-        rnd(0.5, 1.2), rnd(0.08, 0.2), 1, rnd(0.75, 0.92), rnd(0.25, 0.5), 1, SHAPE.GLOW, 9, 1.4, FLAG.FADE | FLAG.SHRINK);
+        rnd(0.5, 1.2), rnd(0.08, 0.2), 1, rnd(0.75, 0.92), rnd(0.25, 0.5), 1, SHAPE.SQUARE, 9, 1.4, FLAG.FADE | FLAG.SHRINK);
     }
     // Pluie de feuillets (les bibliothèques du cadre).
     for (let i = 0; i < 130; i++) {
@@ -606,8 +643,8 @@ export class PortalOpening {
     // Souffle vert et poussière au sol.
     for (let i = 0; i < 50; i++) {
       const ang = Math.random() * Math.PI * 2, sp = rnd(3, 8);
-      pool.spawn(S.x, S.y + 0.2, S.z, Math.cos(ang) * sp, rnd(0.2, 1), Math.sin(ang) * sp, rnd(0.8, 1.4), rnd(0.5, 0.9),
-        0.55, 0.85, 0.6, 0.55, SHAPE.SOFT, -0.2, 2.4, FLAG.FADE, 1.4);
+      pool.spawn(S.x, S.y + 0.2, S.z, Math.cos(ang) * sp, rnd(0.2, 1), Math.sin(ang) * sp, rnd(0.8, 1.4), rnd(0.2, 0.4),
+        0.55, 0.85, 0.6, 0.55, SHAPE.SQUARE, -0.2, 2.4, FLAG.FADE, 0.6);
     }
     const below = this.world.getBlock(Math.floor(S.x), Math.floor(S.y) - 1, Math.floor(S.z));
     if (below) this.particles.dust?.(S.x, S.y, S.z, below, 24, 3);
@@ -670,7 +707,7 @@ export class PortalOpening {
       if (s.gavel) s.gavel.scale.setScalar(s.gavelScale);
       if (s.ownGavel) { s.ownGavel.group.removeFromParent(); disposeHeldItem(s.ownGavel); }
     }
-    for (const r of s.rings) { this.scene.remove(r.mesh); r.mesh.geometry.dispose(); r.mesh.material.dispose(); }
+    for (const r of s.rings) { this.scene.remove(r.mesh); r.mesh.geometry.dispose(); r.mesh.material.dispose(); r.mesh.dispose?.(); }
     this.scene.remove(s.plane); s.plane.geometry.dispose(); s.plane.material.dispose();
     this.scene.remove(s.light); s.light.dispose?.();
     if (s.fovApplied) { s.fovKick = 0; this.applyShake(s, 0); }
