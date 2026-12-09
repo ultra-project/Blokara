@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "citadelle.js"
+community: "mulberry32"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/mulberry32
 ---
 
 # boxOf()
@@ -15,8 +15,8 @@ tags:
 - [[balcony()]] - `calls` [EXTRACTED]
 - [[bridge()]] - `calls` [EXTRACTED]
 - [[citadelle.js]] - `contains` [EXTRACTED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[planCitadelle()]] - `calls` [EXTRACTED]
 - [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

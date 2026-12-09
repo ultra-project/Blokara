@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "findGround"
+community: "EntityManager"
 location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/EntityManager
 ---
 
 # .particles()
@@ -20,4 +20,4 @@ tags:
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/EntityManager

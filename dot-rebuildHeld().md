@@ -1,24 +1,24 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L406"
+community: "getItem"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/getItem
 ---
 
 # .rebuildHeld()
 
 ## Connections
-- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[addGlint()]] - `calls` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -16,8 +16,8 @@ tags:
 - [[dot-lightAt()_2]] - `calls` [EXTRACTED]
 - [[dot-meshed()]] - `calls` [EXTRACTED]
 - [[dot-place()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
-- [[easeOutBack()]] - `calls` [EXTRACTED]
+- [[easeOutBack()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # events.js
@@ -70,4 +70,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,25 +1,24 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: ".constructor"
-location: "L50"
+community: "Keybinds"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_1]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onInput()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
+- [[loadOptions()]] - `calls` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Keybinds

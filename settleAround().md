@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L336"
+community: "withState"
+location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/withState
 ---
 
 # settleAround()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `calls` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[isAir()]] - `calls` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[onBroken()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[removeBlock()]] - `calls` [EXTRACTED]
 - [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

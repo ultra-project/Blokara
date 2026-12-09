@@ -2,7 +2,7 @@
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
 community: "voltite.js"
-location: "L406"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # bulbTick()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[inputPower()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]

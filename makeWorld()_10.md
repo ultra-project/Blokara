@@ -1,23 +1,17 @@
 ---
-source_file: "tests/survie.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "World"
-location: "L32"
+community: "items.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/itemsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[survie.test.js]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/itemsjs

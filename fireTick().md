@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.test.js"
+community: "fire.js"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firetestjs
+  - community/firejs
 ---
 
 # fireTick()
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[canSurvive()]] - `calls` [EXTRACTED]
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[consume()_1]] - `calls` [EXTRACTED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[fire.js]] - `indirect_call` [INFERRED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fireAge()]] - `calls` [EXTRACTED]
-- [[isWater()]] - `calls` [EXTRACTED]
+- [[isWater()_1]] - `calls` [EXTRACTED]
 - [[neighbourCatch()]] - `calls` [EXTRACTED]
 - [[putOut()]] - `calls` [EXTRACTED]
 - [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firetestjs
+#graphify/code #graphify/EXTRACTED #community/firejs

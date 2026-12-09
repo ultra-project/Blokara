@@ -12,7 +12,7 @@ tags:
 # .showItemName()
 
 ## Connections
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[dot-constructor()_78]] - `calls` [EXTRACTED]
 - [[Hud]] - `method` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 

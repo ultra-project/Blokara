@@ -1,24 +1,24 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Mob.js"
-location: "L94"
+community: "BookScreen"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/BookScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyShape()]] - `calls` [EXTRACTED]
-- [[Body]] - `calls` [EXTRACTED]
-- [[GoalSelector]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[buildGoals()]] - `calls` [EXTRACTED]
-- [[pickVariant()]] - `calls` [EXTRACTED]
-- [[sizesOf()]] - `calls` [EXTRACTED]
-- [[validVariant()]] - `calls` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[leatherTexture()]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

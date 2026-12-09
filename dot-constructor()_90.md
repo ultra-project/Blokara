@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

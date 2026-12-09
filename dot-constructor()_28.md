@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "entity.test.js"
-location: "L43"
+community: "audio/index.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

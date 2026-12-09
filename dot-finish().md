@@ -1,24 +1,24 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "portal.js"
 location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/portaljs
 ---
 
 # .finish()
 
 ## Connections
 - [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_3]] - `calls` [EXTRACTED]
+- [[dot-dispose()]] - `calls` [EXTRACTED]
 - [[dot-dread()]] - `calls` [EXTRACTED]
 - [[dot-placePlayer()]] - `calls` [EXTRACTED]
-- [[dot-update()_6]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
 - [[openFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

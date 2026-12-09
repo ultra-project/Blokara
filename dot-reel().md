@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "survival.js"
+community: "fishing.js"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/fishingjs
 ---
 
 # .reel()
@@ -16,4 +16,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

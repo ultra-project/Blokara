@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L213"
+community: "fishing.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/fishingjs

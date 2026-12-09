@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "ref_node_assert"
+community: "items.js"
 location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/itemsjs
 ---
 
 # CLIMATE_TYPES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/itemsjs

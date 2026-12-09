@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L1001"
+location: "L1002"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,7 +17,7 @@ tags:
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[fitsSlot()]] - `calls` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[same()]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 

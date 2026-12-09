@@ -1,37 +1,39 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # obtention.test.js
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[BITE_WINDOW]] - code - src/gameplay/fishing.js
 - [[CREATIVE_ONLY]] - code - tests/obtention.test.js
-- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
-- [[FISH_1]] - code - src/gameplay/fishing.js
+- [[DIG_CHANCE]] - code - src/entity/specials.js
 - [[HAVE]] - code - tests/obtention.test.js
-- [[JUNK]] - code - src/gameplay/fishing.js
-- [[LOOT_TABLES_2]] - code - tests/obtention.test.js
-- [[MAX_LINE]] - code - src/gameplay/fishing.js
+- [[LOOT_TABLES_1]] - code - tests/obtention.test.js
+- [[MOVABLE]] - code - src/entity/specials.js
+- [[MOVABLE_KEYS]] - code - src/entity/specials.js
+- [[MOVE_CHANCE]] - code - src/entity/specials.js
+- [[SEEDS]] - code - src/entity/specials.js
+- [[SHEEP_COLORS]] - code - src/entity/species.js
 - [[SPECIAL]] - code - tests/obtention.test.js
-- [[TIER_LEVEL_1]] - code - tests/obtention.test.js
-- [[TREASURE]] - code - src/gameplay/fishing.js
-- [[WORLD_4]] - code - tests/obtention.test.js
-- [[catchCategory()]] - code - src/gameplay/fishing.js
-- [[fishing.js]] - code - src/gameplay/fishing.js
+- [[TIER_LEVEL]] - code - tests/obtention.test.js
+- [[VERDICT]] - code - src/entity/loot.js
+- [[WORLD_3]] - code - tests/obtention.test.js
 - [[generatedBlocks()]] - code - tests/obtention.test.js
+- [[harvestDrops()]] - code - src/gameplay/crafting.js
 - [[isCreativeOnly()]] - code - tests/obtention.test.js
+- [[isMovable()]] - code - src/entity/specials.js
 - [[isShearable()]] - code - src/gameplay/crafting.js
+- [[moveBlock()]] - code - src/entity/specials.js
 - [[obtainable()]] - code - tests/obtention.test.js
 - [[obtention.test.js]] - code - tests/obtention.test.js
-- [[pick()]] - code - src/gameplay/fishing.js
-- [[randomBook()]] - code - src/gameplay/enchanting.js
 - [[ref_node_fs]] - concept
-- [[rollCatch()]] - code - src/gameplay/fishing.js
+- [[specialTick()]] - code - src/entity/specials.js
+- [[specials.js]] - code - src/entity/specials.js
 - [[src_data_loot_agriculture]] - concept
+- [[teleportAway()]] - code - src/entity/specials.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,28 +43,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_ref_node_assert]]
-- 9 edges to [[_COMMUNITY_Player.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_survival.js]]
-- 6 edges to [[_COMMUNITY_constants.js]]
-- 5 edges to [[_COMMUNITY_enchanting.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
+- 14 edges to [[_COMMUNITY_items.js]]
+- 10 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_EntityManager.js]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
+- 5 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_fishing.js]]
+- 2 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_potions.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_specials.js]]
-- 1 edge to [[_COMMUNITY_entity.test.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
+- 1 edge to [[_COMMUNITY_Inventory]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
-- [[obtention.test.js]] - degree 54, connects to 14 communities
-- [[fishing.js]] - degree 26, connects to 7 communities
-- [[rollCatch()]] - degree 6, connects to 2 communities
-- [[isShearable()]] - degree 4, connects to 2 communities
-- [[ENCHANTMENTS]] - degree 3, connects to 2 communities
+- [[obtention.test.js]] - degree 54, connects to 12 communities
+- [[specials.js]] - degree 23, connects to 7 communities
+- [[harvestDrops()]] - degree 9, connects to 5 communities
+- [[specialTick()]] - degree 5, connects to 2 communities
+- [[teleportAway()]] - degree 5, connects to 2 communities

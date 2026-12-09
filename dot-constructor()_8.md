@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "blockIndex"
-location: "L68"
+community: "PostFX"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/PostFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/PostFX

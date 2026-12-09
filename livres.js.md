@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "blocks.js"
+community: "BookScreen"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BookScreen
 ---
 
 # livres.js
@@ -26,4 +26,4 @@ tags:
 - [[saveDraft()]] - `contains` [EXTRACTED]
 - [[signBook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

@@ -12,7 +12,7 @@ tags:
 # .applySize()
 
 ## Connections
-- [[dot-constructor()_18]] - `calls` [EXTRACTED]
+- [[dot-constructor()_10]] - `calls` [EXTRACTED]
 - [[dot-toggleSize()]] - `calls` [EXTRACTED]
 - [[Minimap]] - `method` [EXTRACTED]
 

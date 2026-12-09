@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "BlockAnimations"
-location: "L1618"
+community: "heldItem.js"
+location: "L1644"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/heldItemjs
 ---
 
 # isFlatBlockIcon()
@@ -18,4 +18,4 @@ tags:
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

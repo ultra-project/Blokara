@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[DEEP_ORE]] - `contains` [EXTRACTED]
-- [[DIRS_2]] - `contains` [EXTRACTED]
+- [[DIRS_3]] - `contains` [EXTRACTED]
 - [[DUNGEON_REGION]] - `contains` [EXTRACTED]
 - [[MINE_EXTENT]] - `contains` [EXTRACTED]
 - [[MINE_REGION]] - `contains` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[deepEnough()]] - `contains` [EXTRACTED]
 - [[growGalleries()]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
-- [[int()_1]] - `imports` [EXTRACTED]
+- [[int()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[oreAt()]] - `contains` [EXTRACTED]

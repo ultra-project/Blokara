@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "blockIndex"
-location: "L25"
+community: "Chat"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Chat
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Chat

@@ -1,17 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L73"
+community: "fishing.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/fishingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/fishingjs

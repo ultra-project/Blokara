@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "constants.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/constantsjs
 ---
 
 # g
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -16,7 +16,7 @@ tags:
 - [[dot-land()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_2]] - `calls` [EXTRACTED]
 - [[dot-place()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockAnimations

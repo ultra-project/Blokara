@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "computeBoxes"
-location: "L121"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED

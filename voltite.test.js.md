@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "items.js"
+community: "voltite-machines.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/voltite-machinestestjs
 ---
 
 # voltite.test.js
@@ -40,20 +40,20 @@ tags:
 - [[instrumentOf()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_1]] - `contains` [EXTRACTED]
+- [[key()_4]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_12]] - `contains` [EXTRACTED]
+- [[makeWorld()_9]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[place()_1]] - `contains` [EXTRACTED]
+- [[place()_2]] - `contains` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[resolvePush()]] - `imports` [EXTRACTED]
-- [[run()_12]] - `contains` [EXTRACTED]
+- [[run()_10]] - `contains` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[st()_3]] - `contains` [EXTRACTED]
+- [[st()_2]] - `contains` [EXTRACTED]
 - [[use()_3]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[wireMask()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinestestjs

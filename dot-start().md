@@ -1,18 +1,26 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L970"
+community: "portal.js"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/portaljs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-pick()]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[dot-install()]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-startElise()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[frameBasis()]] - `calls` [EXTRACTED]
+- [[frameRing()]] - `calls` [EXTRACTED]
+- [[ignitionDistances()]] - `calls` [EXTRACTED]
+- [[planeDistance()]] - `calls` [EXTRACTED]
+- [[portalFlameSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/portaljs

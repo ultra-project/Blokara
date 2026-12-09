@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L743"
+community: "buildChunkMesh"
+location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/buildChunkMesh
 ---
 
 # pushFire()
 
 ## Connections
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushQuad()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

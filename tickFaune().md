@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "faune.js"
+community: "commerce.js"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/commercejs
 ---
 
 # tickFaune()
@@ -17,4 +17,4 @@ tags:
 - [[metamorphose()]] - `calls` [EXTRACTED]
 - [[tickPuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/commercejs

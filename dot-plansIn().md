@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "blockIndex"
+community: "NetherStructures"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/NetherStructures
 ---
 
 # .plansIn()
@@ -19,4 +19,4 @@ tags:
 - [[dot-plan()]] - `calls` [EXTRACTED]
 - [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

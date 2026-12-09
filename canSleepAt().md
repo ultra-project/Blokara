@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "fishing.js"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/fishingjs
 ---
 
 # canSleepAt()
 
 ## Connections
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[useBed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

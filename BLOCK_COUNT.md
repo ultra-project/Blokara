@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "fire.test.js"
+community: "crafting.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firetestjs
+  - community/craftingjs
 ---
 
 # BLOCK_COUNT
@@ -24,4 +24,4 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firetestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L402"
+community: "withState"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/withState
 ---
 
 # one()
@@ -15,4 +15,4 @@ tags:
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[placed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

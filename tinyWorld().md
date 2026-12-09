@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "mobilier.js"
-location: "L27"
+community: "blocks.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/blocksjs
 ---
 
 # tinyWorld()
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

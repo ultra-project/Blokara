@@ -1,21 +1,23 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L978"
+community: "pushChest"
+location: "L1006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/pushChest
 ---
 
 # pushChest()
 
 ## Connections
+- [[JOIN_CODE()]] - `calls` [EXTRACTED]
+- [[chestPartner()]] - `calls` [EXTRACTED]
 - [[chestStyle()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/pushChest

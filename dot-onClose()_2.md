@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "asie.test.js"
-location: "L12"
+community: "InventoryScreen"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/InventoryScreen
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

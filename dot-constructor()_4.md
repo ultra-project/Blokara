@@ -1,21 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L66"
+community: "NetherStructures"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/NetherStructures
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

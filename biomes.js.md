@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "minimap.test.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/constantsjs
 ---
 
 # biomes.js
@@ -25,4 +25,4 @@ tags:
 - [[treePlacement.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

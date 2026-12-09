@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-addEffect()]] - `calls` [EXTRACTED]
-- [[dot-tick()_2]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
 - [[dot-updateVitals()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-addExhaustion()]] - `calls` [EXTRACTED]
 - [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-tick()_2]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vitals

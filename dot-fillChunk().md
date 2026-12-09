@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "hash2D"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/hash2D
 ---
 
 # .fillChunk()
@@ -25,10 +25,10 @@ tags:
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 - [[aquiferAt()]] - `calls` [EXTRACTED]
 - [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[chunk()_3]] - `calls` [INFERRED]
-- [[chunk()_4]] - `calls` [INFERRED]
 - [[chunk()_5]] - `calls` [INFERRED]
 - [[chunk()]] - `calls` [INFERRED]
+- [[chunk()_1]] - `calls` [INFERRED]
+- [[chunk()_2]] - `calls` [INFERRED]
 - [[decorateCaves()]] - `calls` [EXTRACTED]
 - [[decorateDeep()]] - `calls` [EXTRACTED]
 - [[decorateLakes()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[placeWaterfalls()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

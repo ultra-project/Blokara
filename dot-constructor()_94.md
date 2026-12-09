@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "LightEngine"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/LightEngine

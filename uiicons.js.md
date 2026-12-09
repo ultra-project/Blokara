@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/icons.js"
 type: "code"
-community: "Hud.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/InventoryScreenjs
 ---
 
 # ui/icons.js
@@ -23,4 +23,4 @@ tags:
 - [[icon()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocks.test.js"
 type: "code"
-community: "buildChunkMesh"
+community: "voltite-machines.test.js"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/voltite-machinestestjs
 ---
 
 # meshOf()
@@ -16,4 +16,4 @@ tags:
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/voltite-machinestestjs

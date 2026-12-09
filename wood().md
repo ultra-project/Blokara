@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "village.js"
+community: "asie.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/villagejs
+  - community/asiejs
 ---
 
 # wood()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[village.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/villagejs
+#graphify/code #graphify/EXTRACTED #community/asiejs

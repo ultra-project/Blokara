@@ -1,18 +1,24 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L40"
+community: "Player"
+location: "L22"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - graphify/INFERRED
+  - community/Player
 ---
 
 # .get()
 
 ## Connections
-- [[dot-getVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-selectedStack()]] - `calls` [INFERRED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[selectedStack()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/INFERRED #community/Player

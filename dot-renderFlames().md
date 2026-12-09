@@ -12,7 +12,7 @@ tags:
 # .renderFlames()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mobilier.js"
-location: "L261"
+community: "withState"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/withState
 ---
 
 # modelBoxes()
@@ -17,6 +17,7 @@ tags:
 - [[boxes()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
+- [[chestBox()]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
@@ -37,4 +38,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/withState

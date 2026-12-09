@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "simulation.test.js"
+community: "survie.test.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/survietestjs
 ---
 
 # RANDOM_TICKS_PER_SECTION
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

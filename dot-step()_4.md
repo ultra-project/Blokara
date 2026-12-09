@@ -1,17 +1,18 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "weaponAnim.js"
-location: "L185"
+community: "Vehicle.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/Vehiclejs
 ---
 
 # .step()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

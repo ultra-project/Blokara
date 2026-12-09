@@ -1,17 +1,21 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ref_node_assert"
-location: "L45"
+community: "enchantTable.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/enchantTablejs
 ---
 
 # seeded()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[sigilTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

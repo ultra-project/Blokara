@@ -1,20 +1,25 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "asie.test.js"
-location: "L22"
+community: "buildChunkMesh"
+location: "L541"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/buildChunkMesh
 ---
 
 # at()
 
 ## Connections
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_5]] - `calls` [EXTRACTED]
-- [[key()_4]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[liquidCorner()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushFire()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
+- [[pushModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

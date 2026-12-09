@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "icon"
+community: "InventoryScreen.js"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/InventoryScreenjs
 ---
 
 # itemsInCategory()
@@ -19,4 +19,4 @@ tags:
 - [[itemCategory()]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

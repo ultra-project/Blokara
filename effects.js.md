@@ -15,9 +15,9 @@ tags:
 - [[Effects]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[ExplosionFX]] - `imports` [EXTRACTED]
-- [[SHAPES_1]] - `contains` [EXTRACTED]
+- [[SHAPES]] - `contains` [EXTRACTED]
 - [[explosionFX.js]] - `imports_from` [EXTRACTED]
-- [[texture()_1]] - `contains` [EXTRACTED]
+- [[texture()]] - `contains` [EXTRACTED]
 - [[textures]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

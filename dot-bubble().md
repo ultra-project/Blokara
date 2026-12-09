@@ -12,10 +12,10 @@ tags:
 # .bubble()
 
 ## Connections
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[dot-splash()_1]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

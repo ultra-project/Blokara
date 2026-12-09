@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "crafting.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/craftingjs
 ---
 
 # gen
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/craftingjs

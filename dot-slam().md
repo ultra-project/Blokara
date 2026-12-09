@@ -2,7 +2,7 @@
 source_file: "src/render/chestAnimations.js"
 type: "code"
 community: "ChestAnimations"
-location: "L481"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -14,7 +14,7 @@ members: 23
 - [[FLOWERS_2]] - code - src/world/EliseCity.js
 - [[GLASS]] - code - src/world/EliseCity.js
 - [[HOUSES]] - code - src/world/EliseCity.js
-- [[STYLES_1]] - code - src/world/EliseCity.js
+- [[STYLES_2]] - code - src/world/EliseCity.js
 - [[blockColumn()]] - code - src/world/EliseCity.js
 - [[boxColumn()]] - code - src/world/EliseCity.js
 - [[courtyard()]] - code - src/world/EliseCity.js
@@ -40,12 +40,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 7 edges to [[_COMMUNITY_hash2D]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_asie.js]]
+- 1 edge to [[_COMMUNITY_mulberry32]]
 
 ## Top bridge nodes
 - [[EliseCity.js]] - degree 33, connects to 5 communities

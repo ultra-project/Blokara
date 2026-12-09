@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "entity.test.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Mobjs
 ---
 
 # blockReader.js
@@ -20,7 +20,7 @@ tags:
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DIRS4]] - `contains` [EXTRACTED]
+- [[DIRS4_1]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[OPAQUE]] - `contains` [EXTRACTED]
-- [[SOLID]] - `contains` [EXTRACTED]
+- [[SOLID_1]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
 - [[WATER_1]] - `contains` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[supports()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

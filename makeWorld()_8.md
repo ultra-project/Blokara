@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "World"
-location: "L26"
+community: "blockIndex"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # makeWorld()
@@ -19,7 +19,7 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

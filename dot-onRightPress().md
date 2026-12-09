@@ -1,26 +1,28 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
-location: "L675"
+community: ".onRightPress"
+location: "L676"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/onRightPress
 ---
 
 # .onRightPress()
 
 ## Connections
 - [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-doubleChestHalves()]] - `calls` [EXTRACTED]
 - [[dot-onOpenScreen()]] - `calls` [EXTRACTED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-useBucket()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[dot-useSpawnEgg()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
+- [[doubleChest()]] - `calls` [EXTRACTED]
 - [[stationOf()]] - `calls` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 - [[useItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/onRightPress

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "entity.test.js"
+community: "getItem"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/getItem
 ---
 
 # three
@@ -68,4 +68,4 @@ tags:
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/entitytestjs
+#graphify/concept #graphify/EXTRACTED #community/getItem

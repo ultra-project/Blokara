@@ -1,26 +1,19 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: ".damage"
-location: "L26"
+community: "ChunkWriter"
+location: "L33"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/damage
+  - graphify/EXTRACTED
+  - community/ChunkWriter
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()]] - `calls` [INFERRED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/damage
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -12,7 +12,7 @@ tags:
 # ChunkWriter
 
 ## Connections
-- [[dot-constructor()_110]] - `method` [EXTRACTED]
+- [[dot-constructor()_104]] - `method` [EXTRACTED]
 - [[dot-each()]] - `method` [EXTRACTED]
 - [[dot-foundation()]] - `method` [EXTRACTED]
 - [[dot-get()_6]] - `method` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[dot-inside()]] - `method` [EXTRACTED]
 - [[dot-place()_3]] - `calls` [EXTRACTED]
 - [[dot-place()]] - `calls` [EXTRACTED]
-- [[dot-set()_6]] - `method` [EXTRACTED]
+- [[dot-set()_5]] - `method` [EXTRACTED]
 - [[dot-touches()]] - `method` [EXTRACTED]
 - [[netherindex.js]] - `imports` [EXTRACTED]
 - [[structurescommon.js]] - `contains` [EXTRACTED]

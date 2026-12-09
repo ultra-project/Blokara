@@ -1,18 +1,25 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "LightEngine"
-location: "L16"
+community: "BLOCK_DEFS"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/BLOCK_DEFS
 ---
 
 # .constructor()
 
 ## Connections
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

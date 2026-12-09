@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.test.js"
+community: "fire.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firetestjs
+  - community/firejs
 ---
 
 # ETERNAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fire.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firetestjs
+#graphify/code #graphify/EXTRACTED #community/firejs

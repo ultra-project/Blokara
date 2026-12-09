@@ -1,21 +1,19 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Fireball"
-location: "L108"
+community: "Vehicle.js"
+location: "L197"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Fireball
+  - graphify/EXTRACTED
+  - community/Vehiclejs
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-dispenseArrow()]] - `calls` [INFERRED]
-- [[dot-shootArrow()]] - `calls` [INFERRED]
-- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

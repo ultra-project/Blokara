@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "computeBoxes"
-location: "L271"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # computeBoxes()
 
 ## Connections
-- [[B()_1]] - `calls` [EXTRACTED]
+- [[B()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[orientAll()]] - `calls` [EXTRACTED]

@@ -1,20 +1,20 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "constants.js"
+community: "WorldStorage.js"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/WorldStoragejs
 ---
 
 # encodeChunk()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
+- [[dot-save()_3]] - `calls` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 - [[rleEncode()]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

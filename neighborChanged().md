@@ -14,7 +14,8 @@ tags:
 ## Connections
 - [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
-- [[fakeWorld()_4]] - `calls` [EXTRACTED]
+- [[coffres.test.js]] - `imports` [EXTRACTED]
+- [[fakeWorld()]] - `calls` [EXTRACTED]
 - [[fakeWorld()_1]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]

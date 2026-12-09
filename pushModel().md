@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L774"
+community: "buildChunkMesh"
+location: "L793"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/buildChunkMesh
 ---
 
 # pushModel()
 
 ## Connections
 - [[SAME_MODEL()]] - `calls` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[boxStyleColor()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[connectionMask()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[wireColor()]] - `calls` [EXTRACTED]
 - [[wireMask()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

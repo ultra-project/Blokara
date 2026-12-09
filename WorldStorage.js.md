@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "constants.js"
+community: "WorldStorage.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/WorldStoragejs
 ---
 
 # WorldStorage.js
@@ -33,4 +33,4 @@ tags:
 - [[rleEncode()]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

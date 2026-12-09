@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
-location: "L378"
+community: "potions.js"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/potionsjs
 ---
 
 # .applyInput()
@@ -15,9 +15,9 @@ tags:
 - [[dot-addExhaustion()]] - `calls` [INFERRED]
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
 - [[dot-isAction()]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[jumpFactor()]] - `calls` [EXTRACTED]
 - [[speedFactor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/potionsjs

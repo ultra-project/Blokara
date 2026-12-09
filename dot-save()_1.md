@@ -1,19 +1,18 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "Keybinds"
-location: "L67"
+community: "audio/index.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/audio/indexjs
 ---
 
 # .save()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[dot-set()]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-set()_3]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

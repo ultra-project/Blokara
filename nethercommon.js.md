@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "citadelle.js"
+community: "mulberry32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/mulberry32
 ---
 
 # nether/common.js
 
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[LOOSE_1]] - `contains` [EXTRACTED]
+- [[LOOSE]] - `contains` [EXTRACTED]
 - [[Y_MAX]] - `contains` [EXTRACTED]
 - [[Y_MIN]] - `contains` [EXTRACTED]
 - [[bastion.js]] - `re_exports` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[citadelle.js]] - `imports_from` [EXTRACTED]
 - [[clear()]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
-- [[int()_1]] - `re_exports` [EXTRACTED]
+- [[int()]] - `re_exports` [EXTRACTED]
 - [[isLoose()]] - `contains` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[ruines.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

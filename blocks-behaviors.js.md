@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/withState
 ---
 
 # blocks-behaviors.js
@@ -22,10 +22,10 @@ tags:
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[HANGING]] - `contains` [EXTRACTED]
-- [[NEIGHBORS_2]] - `contains` [EXTRACTED]
+- [[NEIGHBORS]] - `contains` [EXTRACTED]
 - [[NETHER_SOIL]] - `contains` [EXTRACTED]
-- [[NONE_1]] - `contains` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[NONE]] - `contains` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SAND]] - `contains` [EXTRACTED]
 - [[SOIL]] - `contains` [EXTRACTED]
 - [[SOUL]] - `contains` [EXTRACTED]
@@ -37,12 +37,14 @@ tags:
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[boxesOf()_1]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `contains` [EXTRACTED]
+- [[chestBox()]] - `indirect_call` [INFERRED]
+- [[chestPartner()]] - `imports` [EXTRACTED]
 - [[connectedState()]] - `contains` [EXTRACTED]
 - [[connectionMask()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[currentWorld()]] - `contains` [EXTRACTED]
-- [[def()_1]] - `contains` [EXTRACTED]
+- [[def()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faceName()]] - `contains` [EXTRACTED]
@@ -69,6 +71,7 @@ tags:
 - [[placed()]] - `contains` [EXTRACTED]
 - [[railShape()]] - `contains` [EXTRACTED]
 - [[registerBreak()]] - `imports` [EXTRACTED]
+- [[registerNeighborUpdate()]] - `imports` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
@@ -91,4 +94,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

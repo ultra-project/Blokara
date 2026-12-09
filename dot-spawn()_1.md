@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Effects]] - `method` [EXTRACTED]
-- [[texture()_1]] - `calls` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

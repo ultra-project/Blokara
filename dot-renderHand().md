@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "main.js"
-location: "L782"
+location: "L807"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

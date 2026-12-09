@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "main.js"
-location: "L7"
+community: "PlayerView.js"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

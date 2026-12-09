@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai.js"
+community: "HoverGoal"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/HoverGoal
 ---
 
 # .ring()
 
 ## Connections
-- [[dot-tick()_18]] - `calls` [EXTRACTED]
+- [[dot-tick()_26]] - `calls` [EXTRACTED]
 - [[SwoopGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/HoverGoal

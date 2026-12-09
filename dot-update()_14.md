@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "BlockReader"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_20]] - `calls` [EXTRACTED]
-- [[dot-update()]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/BlockReader

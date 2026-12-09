@@ -1,17 +1,19 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "throwables.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/throwablestestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/throwablestestjs

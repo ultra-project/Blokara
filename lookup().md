@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "voltite-machines.test.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/voltite-machinestestjs
 ---
 
 # lookup()
@@ -24,4 +24,4 @@ tags:
 - [[tickOnSet()]] - `calls` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/voltite-machinestestjs

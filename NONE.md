@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/behaviors.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L14"
+community: "withState"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/withState
 ---
 
 # NONE
 
 ## Connections
-- [[behaviors.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/withState

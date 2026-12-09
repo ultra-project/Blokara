@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "items.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/craftingjs
 ---
 
 # fonctionnels.test.js
@@ -51,7 +51,7 @@ tags:
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_7]] - `contains` [EXTRACTED]
+- [[makeWorld()_4]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
@@ -62,7 +62,7 @@ tags:
 - [[smithingResult()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[st()]] - `contains` [EXTRACTED]
+- [[st()_3]] - `contains` [EXTRACTED]
 - [[stationOf()]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 - [[stepCampfire()]] - `imports` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -12,8 +12,8 @@ tags:
 # .emit()
 
 ## Connections
-- [[dot-constructor()_1]] - `calls` [EXTRACTED]
-- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_15]] - `calls` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
 - [[dot-set()]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 

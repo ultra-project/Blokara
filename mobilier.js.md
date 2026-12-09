@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SIGNS]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[boxes()]] - `indirect_call` [INFERRED]
 - [[consume()]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
-- [[def()_3]] - `contains` [EXTRACTED]
+- [[def()_4]] - `contains` [EXTRACTED]
 - [[drop()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]

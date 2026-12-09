@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "enchantTable.js"
+community: "audio/index.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/audio/indexjs
 ---
 
 # SHAPE
@@ -19,4 +19,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

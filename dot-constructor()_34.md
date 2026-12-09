@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "NameTagEditor"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/NameTagEditor
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

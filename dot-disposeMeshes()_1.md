@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ItemEntity"
+community: "sacs-livres.test.js"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/sacs-livrestestjs
 ---
 
 # .disposeMeshes()
@@ -16,4 +16,4 @@ tags:
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

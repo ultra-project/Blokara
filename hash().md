@@ -1,8 +1,8 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "tests/biomes.test.js"
 type: "code"
 community: "constants.js"
-location: "L20"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # hash()
 
 ## Connections
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[biomes.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/constantsjs

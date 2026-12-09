@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "icon"
-location: "L38"
+community: "Keybinds"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/Keybinds
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-bookCell()]] - `calls` [EXTRACTED]
-- [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-renderBook()]] - `calls` [EXTRACTED]
-- [[InventoryScreen.js]] - `contains` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/Keybinds

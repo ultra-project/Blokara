@@ -12,7 +12,7 @@ tags:
 # mobVoices.js
 
 ## Connections
-- [[ALIASES_1]] - `contains` [EXTRACTED]
+- [[ALIASES]] - `contains` [EXTRACTED]
 - [[KNOWN_VOICES]] - `contains` [EXTRACTED]
 - [[VOICES]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]

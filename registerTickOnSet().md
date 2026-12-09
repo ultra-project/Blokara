@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "behaviors.js"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # registerTickOnSet()
@@ -15,4 +15,4 @@ tags:
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

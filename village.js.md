@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "village.js"
+community: "asie.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/villagejs
+  - community/asiejs
 ---
 
 # village.js
@@ -15,7 +15,7 @@ tags:
 - [[B]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
-- [[STYLES_2]] - `contains` [EXTRACTED]
+- [[STYLES_1]] - `contains` [EXTRACTED]
 - [[STYLE_BY_BIOME]] - `contains` [EXTRACTED]
 - [[TILES]] - `imports` [EXTRACTED]
 - [[VILLAGE_REGION]] - `contains` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[farm()]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
 - [[house()]] - `contains` [EXTRACTED]
-- [[int()_1]] - `imports` [EXTRACTED]
+- [[int()]] - `imports` [EXTRACTED]
 - [[lamp()]] - `contains` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[wood()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/villagejs
+#graphify/code #graphify/EXTRACTED #community/asiejs

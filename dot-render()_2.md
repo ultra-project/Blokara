@@ -1,17 +1,32 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: "InventoryScreen"
+location: "L565"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/InventoryScreen
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
+- [[dot-renderCursor()]] - `calls` [EXTRACTED]
+- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
+- [[dot-stationOptions()]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
+- [[slotInner()]] - `calls` [EXTRACTED]
+- [[stackSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

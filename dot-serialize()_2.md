@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".serialize"
-location: "L71"
+community: "Vehicle.js"
+location: "L1801"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/serialize
+  - graphify/INFERRED
+  - community/Vehiclejs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/serialize
+#graphify/code #graphify/INFERRED #community/Vehiclejs

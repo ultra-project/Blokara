@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "constants.js"
+community: "WorldStorage.js"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/WorldStoragejs
 ---
 
 # decodeChunk()
@@ -19,4 +19,4 @@ tags:
 - [[rleDecode8()]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

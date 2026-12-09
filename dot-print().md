@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "asie.test.js"
+community: "Chat"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/Chat
 ---
 
 # .print()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/Chat

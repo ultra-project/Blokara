@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "voltite.js"
-location: "L162"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED

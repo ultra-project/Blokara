@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[shade()]] - `calls` [EXTRACTED]
+- [[shade()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

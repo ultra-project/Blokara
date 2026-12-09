@@ -1,31 +1,24 @@
 ---
 type: community
-members: 34
+members: 27
 ---
 
 # Menus.js
 
-**Members:** 34 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
-- [[dot-close()_6]] - code - src/ui/Menus.js
-- [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_54]] - code - src/ui/Menus.js
-- [[dot-constructor()_55]] - code - src/ui/Menus.js
+- [[dot-constructor()_73]] - code - src/ui/Menus.js
 - [[dot-hide()_1]] - code - src/ui/Menus.js
-- [[dot-isOpen()_6]] - code - src/ui/Menus.js
-- [[dot-isOpen()_7]] - code - src/ui/Menus.js
+- [[dot-isOpen()_8]] - code - src/ui/Menus.js
 - [[dot-nextTip()]] - code - src/ui/Menus.js
-- [[dot-setProgress()]] - code - src/ui/Menus.js
-- [[dot-show()_1]] - code - src/ui/Menus.js
 - [[dot-show()_2]] - code - src/ui/Menus.js
 - [[dot-showMain()]] - code - src/ui/Menus.js
 - [[dot-showWorlds()]] - code - src/ui/Menus.js
 - [[FIELDS]] - code - src/ui/Stats.js
 - [[Menus.js]] - code - src/ui/Menus.js
 - [[SPLASHES]] - code - src/ui/Menus.js
-- [[Sheet]] - code - src/ui/Menus.js
 - [[Stats.js]] - code - src/ui/Stats.js
 - [[TIPS]] - code - src/ui/Menus.js
 - [[TitleScreen]] - code - src/ui/Menus.js
@@ -51,15 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_icon]]
-- 5 edges to [[_COMMUNITY_Hud.js]]
+- 12 edges to [[_COMMUNITY_main.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 5 edges to [[_COMMUNITY_Keybinds]]
 - 3 edges to [[_COMMUNITY_SkyClock.js]]
-- 2 edges to [[_COMMUNITY_Options.js]]
-- 2 edges to [[_COMMUNITY_keybinds.js]]
-- 1 edge to [[_COMMUNITY_Keybinds]]
+- 3 edges to [[_COMMUNITY_Hud.js]]
+- 2 edges to [[_COMMUNITY_Sheet]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_WorldStorage]]
+- 1 edge to [[_COMMUNITY_WorldStorage.js]]
 
 ## Top bridge nodes
 - [[Menus.js]] - degree 26, connects to 6 communities

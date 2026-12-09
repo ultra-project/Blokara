@@ -1,26 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ParticleSystem"
-location: "L266"
+community: "enchantTable.js"
+location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/enchantTablejs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-blockBreak()]] - `calls` [EXTRACTED]
-- [[dot-blockHit()]] - `calls` [EXTRACTED]
-- [[dot-brushDust()]] - `calls` [EXTRACTED]
-- [[dot-dust()]] - `calls` [EXTRACTED]
-- [[dot-emerge()]] - `calls` [EXTRACTED]
-- [[dot-emerging()]] - `calls` [EXTRACTED]
-- [[dot-mobDeath()]] - `calls` [EXTRACTED]
-- [[dot-mobHurt()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

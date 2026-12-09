@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "survival.js"
+community: "fishing.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/fishingjs
 ---
 
 # biteDelay()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

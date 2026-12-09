@@ -1,42 +1,27 @@
 ---
 type: community
-members: 31
+members: 16
 ---
 
 # buildGoals
 
-**Members:** 31 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-canContinue()_16]] - code - src/entity/ai.js
-- [[dot-canContinue()_17]] - code - src/entity/ai.js
-- [[dot-canStart()_17]] - code - src/entity/ai.js
-- [[dot-canStart()_18]] - code - src/entity/ai.js
-- [[dot-canStart()_19]] - code - src/entity/ai.js
-- [[dot-canStart()_20]] - code - src/entity/ai.js
-- [[dot-constructor()_61]] - code - src/entity/ai.js
-- [[dot-constructor()_62]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_63]] - code - src/entity/ai.js
-- [[dot-constructor()_64]] - code - src/entity/ai.js
-- [[dot-constructor()_65]] - code - src/entity/ai.js
-- [[dot-pick()_4]] - code - src/entity/ai.js
-- [[dot-start()_17]] - code - src/entity/ai.js
-- [[dot-start()_18]] - code - src/entity/ai.js
-- [[dot-start()_19]] - code - src/entity/ai.js
-- [[dot-stop()_16]] - code - src/entity/ai.js
-- [[dot-stop()_17]] - code - src/entity/ai.js
-- [[dot-tick()_21]] - code - src/entity/ai.js
-- [[dot-tick()_22]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_23]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_24]] - code - src/entity/ai.js
-- [[dot-tick()_25]] - code - src/entity/ai.js
-- [[dot-tick()_26]] - code - src/entity/ai.js
-- [[BarterGoal]] - code - src/entity/ai.js
+- [[dot-canContinue()_21]] - code - src/entity/ai.js
+- [[dot-canStart()_26]] - code - src/entity/ai.js
+- [[dot-constructor()_106]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_107]] - code - src/entity/ai.js
+- [[dot-pick()_5]] - code - src/entity/ai.js
+- [[dot-tick()_39]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_40]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_41]] - code - src/entity/ai.js
+- [[LOOK]] - code - src/entity/ai.js
 - [[LurkGoal]] - code - src/entity/ai-inventees.js
-- [[SitGoal]] - code - src/entity/ai.js
+- [[MOVE]] - code - src/entity/ai.js
 - [[StingGoal]] - code - src/entity/ai-inventees.js
 - [[SwimGoal]] - code - src/entity/ai.js
-- [[WanderGoal]] - code - src/entity/ai.js
+- [[ai-inventees.js]] - code - src/entity/ai-inventees.js
 - [[buildGoals()]] - code - src/entity/Mob.js
 - [[offset()]] - code - src/entity/ai-inventees.js
 
@@ -48,13 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_ai.js]]
-- 8 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_Goal]]
-- 4 edges to [[_COMMUNITY_ChaseGoal]]
-- 2 edges to [[_COMMUNITY_FugitiveGoal]]
+- 9 edges to [[_COMMUNITY_ai.js]]
+- 7 edges to [[_COMMUNITY_HoverGoal]]
+- 5 edges to [[_COMMUNITY_Goal]]
+- 5 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_LucineGoal]]
 - 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
-- 1 edge to [[_COMMUNITY_LucineGoal]]
+- 2 edges to [[_COMMUNITY_FugitiveGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
@@ -66,12 +51,16 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_BreedGoal]]
 - 1 edge to [[_COMMUNITY_IdleLookGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
+- 1 edge to [[_COMMUNITY_CounselGoal]]
+- 1 edge to [[_COMMUNITY_SeekShadeGoal]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_findGround]]
+- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[buildGoals()]] - degree 34, connects to 18 communities
+- [[buildGoals()]] - degree 34, connects to 21 communities
+- [[ai-inventees.js]] - degree 15, connects to 7 communities
 - [[SwimGoal]] - degree 12, connects to 3 communities
-- [[WanderGoal]] - degree 10, connects to 3 communities
-- [[BarterGoal]] - degree 9, connects to 3 communities
-- [[SitGoal]] - degree 8, connects to 3 communities
+- [[StingGoal]] - degree 6, connects to 2 communities
+- [[LurkGoal]] - degree 6, connects to 1 community

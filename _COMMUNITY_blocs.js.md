@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # blocs.js
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[COPPER_AGE_CHANCE]] - code - src/gameplay/blocs.js
@@ -23,11 +23,9 @@ members: 23
 - [[def()_7]] - code - src/gameplay/blocs.js
 - [[isLiquid()]] - code - src/world/blocks.js
 - [[isWater()_2]] - code - src/gameplay/blocs.js
-- [[lookedAtLiquid()]] - code - src/gameplay/itemUse.js
 - [[phareActive()]] - code - src/gameplay/blocs.js
 - [[phareTick()]] - code - src/gameplay/blocs.js
 - [[registerScheduledTick()]] - code - src/world/behaviors.js
-- [[resetShapeCache()]] - code - src/world/behaviors.js
 - [[swapBase()]] - code - src/gameplay/blocs.js
 - [[touchesWater()]] - code - src/gameplay/blocs.js
 - [[waxResult()]] - code - src/gameplay/blocs.js
@@ -40,30 +38,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 6 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 5 edges to [[_COMMUNITY_voltite.js]]
-- 5 edges to [[_COMMUNITY_voltite-machines.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_Player.js]]
+- 19 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_survie.test.js]]
 - 3 edges to [[_COMMUNITY_mobilier.js]]
-- 3 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_dot-step]]
-- 1 edge to [[_COMMUNITY_fire.test.js]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
-- 1 edge to [[_COMMUNITY_entity.test.js]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
+- 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_voltite-machines.test.js]]
+- 1 edge to [[_COMMUNITY_Inventory]]
 
 ## Top bridge nodes
-- [[isLiquid()]] - degree 19, connects to 11 communities
-- [[blocs.js]] - degree 41, connects to 9 communities
-- [[resetShapeCache()]] - degree 9, connects to 7 communities
+- [[isLiquid()]] - degree 19, connects to 10 communities
+- [[blocs.js]] - degree 41, connects to 6 communities
 - [[registerScheduledTick()]] - degree 7, connects to 6 communities
 - [[currentWorld()]] - degree 5, connects to 4 communities
+- [[axeResult()]] - degree 5, connects to 1 community
