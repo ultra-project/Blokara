@@ -31,6 +31,7 @@ export const ENCHANTMENTS = {
   loyaute: { max: 3, weight: 5, tools: ['trident'], name: 'Loyauté', en: 'Loyalty' },
   empalement: { max: 5, weight: 2, tools: ['trident'], name: 'Empalement', en: 'Impaling' },
   impulsion: { max: 3, weight: 2, tools: ['trident'], name: 'Impulsion', en: 'Riptide' },
+  canalisation: { max: 1, weight: 1, tools: ['trident'], name: 'Canalisation', en: 'Channeling' },
   // Masse (src/gameplay/masse.js) : coup écrasant plus lourd, rebond dans les airs.
   densite: { max: 5, weight: 5, tools: ['masse'], name: 'Densité', en: 'Density' },
   souffle: { max: 3, weight: 2, tools: ['masse'], name: 'Souffle', en: 'Wind Burst' },
@@ -123,7 +124,7 @@ export function rollEnchants(key, cost, rand) {
 }
 
 /** Paires qui ne se cumulent pas sur le même objet. */
-const EXCLUSIVE = [['protection', 'chute_amortie'], ['fortune', 'toucher_soie'], ['loyaute', 'impulsion']];
+const EXCLUSIVE = [['protection', 'chute_amortie'], ['fortune', 'toucher_soie'], ['loyaute', 'impulsion'], ['canalisation', 'impulsion']];
 
 function compatible(current, id) {
   return !EXCLUSIVE.some(([a, b]) => (id === a && current[b]) || (id === b && current[a]));

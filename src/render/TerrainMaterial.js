@@ -77,6 +77,7 @@ const GLSL_DECODE_PARS = /* glsl */ `
   varying vec3 vWorldPos;   // position au repos (les motifs ne glissent pas quand le vent agite le bloc)
   varying vec3 vFaceNormal;
   uniform float uTime;
+  uniform float uStorm;     // vent de la météo (render/Weather.js) : feuillages et plantes s'agitent
 `;
 const GLSL_DECODE = /* glsl */ `
   float bVariantV = floor(blockInfo.x / 64.0 + 0.004);
@@ -92,8 +93,11 @@ const GLSL_DECODE = /* glsl */ `
   vWorldPos = wp;
   vFaceNormal = normal;
   if (abs(bPatV - P_LEAVES) < 0.5) {
-    float sway = sin(uTime * 1.6 + wp.x * 0.5 + wp.z * 0.3) * 0.05
-               + sin(uTime * 2.7 + wp.y * 0.8) * 0.025;
+    // Tempête : l'amplitude grandit et des rafales rapides s'ajoutent (la fréquence ne change pas,
+    // sinon la phase sauterait pendant que le vent forcit).
+    float sway = (sin(uTime * 1.6 + wp.x * 0.5 + wp.z * 0.3) * 0.05
+               + sin(uTime * 2.7 + wp.y * 0.8) * 0.025) * (1.0 + uStorm * 1.6)
+               + sin(uTime * 6.3 + wp.x * 1.1 + wp.y * 0.7) * 0.035 * uStorm;
     transformed.x += sway;
     transformed.z += sway * 0.6;
   }
@@ -101,7 +105,9 @@ const GLSL_DECODE = /* glsl */ `
     // Plantes : le haut se balance, le pied reste fixe (plantes hautes : continuité entre les moitiés).
     float amount = bTypeV < 5.5 ? vSprite.y : bTypeV < 6.5 ? vSprite.y * 0.5 : 0.5 + vSprite.y * 0.5;
     vec2 cellP = floor(wp.xz + 0.5);
-    float sway = sin(uTime * 1.9 + cellP.x * 0.9 + cellP.y * 0.6) * 0.06 + sin(uTime * 3.1 + cellP.y * 1.3) * 0.025;
+    float sway = (sin(uTime * 1.9 + cellP.x * 0.9 + cellP.y * 0.6) * 0.06
+               + sin(uTime * 3.1 + cellP.y * 1.3) * 0.025) * (1.0 + uStorm * 1.8)
+               + sin(uTime * 7.1 + cellP.x * 1.7 + cellP.y * 0.4) * 0.05 * uStorm;
     transformed.x += sway * amount;
     transformed.z += sway * 0.7 * amount;
   }
@@ -207,6 +213,101 @@ const GLSL_BOOKS = /* glsl */ `
   }
 `;
 
+// --- Météo (render/Weather.js) -----------------------------------------------------------------------
+// Sol mouillé, flaques, anneaux des gouttes, ruissellement sur les murs, neige déposée. Une petite
+// texture autour du joueur dit ce qui tombe où (pluie, neige, sable : selon le biome) ; seules les
+// faces qui voient le ciel (lumière du ciel au maximum) sont touchées : rien sous un toit.
+
+/** Uniforms de la météo, partagés par le terrain (valeurs neutres hors de la surface). */
+export function weatherUniforms() {
+  const empty = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1, THREE.RGBAFormat);
+  empty.needsUpdate = true;
+  return {
+    uStorm: { value: 0 }, uWet: { value: 0 }, uSnowCover: { value: 0 }, uRainAmt: { value: 0 },
+    uSkyTint: { value: new THREE.Color(0.6, 0.65, 0.7) },
+    uPrecipMap: { value: empty }, uPrecipOrigin: { value: new THREE.Vector2(0, 0) },
+    uPrecipSize: { value: 256 }, uPrecipEdge: { value: new THREE.Vector3(1, 0, 0) },
+  };
+}
+
+const GLSL_WEATHER_PARS = /* glsl */ `
+  uniform float uWet;        // sol mouillé 0..1 (monte sous la pluie, sèche ensuite)
+  uniform float uSnowCover;  // neige déposée 0..1
+  uniform float uRainAmt;    // pluie qui tombe en ce moment 0..1
+  uniform vec3 uSkyTint;     // couleur du ciel (reflets des flaques)
+  uniform sampler2D uPrecipMap;
+  uniform vec2 uPrecipOrigin;
+  uniform float uPrecipSize;
+  uniform vec3 uPrecipEdge;
+`;
+
+const GLSL_WEATHER = /* glsl */ `
+  float wPuddle = 0.0, wRipple = 0.0;
+  if ((uWet > 0.002 || uSnowCover > 0.002) && bFace != 3.0 && bPat != P_LAVA && bPat != P_FIRE && bPat != P_PORTAL) {
+    vec2 pUv = (vWorldPos.xz - uPrecipOrigin) / uPrecipSize;
+    vec3 pc = (pUv.x < 0.0 || pUv.y < 0.0 || pUv.x > 1.0 || pUv.y > 1.0) ? uPrecipEdge : texture2D(uPrecipMap, pUv).rgb;
+    float open = smoothstep(0.86, 0.985, vLight.x);
+    bool wTop = vFaceNormal.y > 0.5;
+    bool wSide = abs(vFaceNormal.y) < 0.5;
+    bool wSprite = bFace > 3.5;
+    vec2 wPx = floor(facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal) * 16.0); // pixel de la face, continu d'un bloc à l'autre
+    float wG = hash21(wPx * 0.37 + 3.1);
+
+    // Neige : elle se dépose pixel par pixel sur les dessus, ourle le haut des côtés, poudre les plantes.
+    float sn = uSnowCover * pc.g * open;
+    bool snowed = false;
+    if (sn > 0.002) {
+      if (wSprite) snowed = vSprite.y > 1.0 - sn * 0.35 - wG * 0.08;
+      else if (wTop) snowed = valueNoise(wPx * 0.19) * 0.75 + wG * 0.25 < sn * 1.3;
+      else if (wSide) {
+        float fromTop = floor((1.0 - fract(vWorldPos.y - 0.0005)) * 16.0); // 0 = rangée du haut
+        snowed = fromTop < floor(sn * 2.5 + hash21(vec2(wPx.x, floor(vWorldPos.y)) + 9.0) * sn * 2.2);
+      }
+      if (snowed) {
+        diffuseColor.rgb = vec3(0.9, 0.93, 0.98) * mix(0.9, 1.04, wG) * (wSprite ? 1.0 : bLight);
+        roughnessFactor = 0.85;
+      }
+    }
+
+    // Pluie : tout fonce et luit ; flaques sur les dessus, filets d'eau sur les murs.
+    float wet = uWet * pc.r * open;
+    if (!snowed && wet > 0.002) {
+      float porous = (bPat == P_GLASS || bPat == P_METAL || bPat == P_ICE) ? 0.25 : 1.0;
+      diffuseColor.rgb *= 1.0 - 0.44 * wet * porous * (wTop ? 1.0 : 0.8);
+      roughnessFactor = mix(roughnessFactor, 0.32, wet);
+      if (wTop && !wSprite && bPat != P_LEAVES) {
+        // Flaques : taches aux bords en marches de 2 pixels, qui s'étendent quand le sol est trempé.
+        // L'eau stagne sur la terre, les chemins, la pierre et le bois ; une pelouse la boit (rares flaques).
+        vec2 q = floor(wPx / 2.0);
+        float n = valueNoise(q * 0.07 + 13.7) * 0.85 + hash21(q) * 0.15;
+        float soak = bPat == P_GRASS ? 0.4 : (bPat == P_SAND || bPat == P_SNOW) ? 0.0 : 1.0;
+        float th = 1.0 - smoothstep(0.35, 1.0, wet) * 0.34 * soak;
+        wPuddle = step(th, n) * smoothstep(0.3, 0.6, wet) * step(0.01, soak);
+        // L'eau assombrit le fond et le teinte du ciel (le reflet s'ajoute avec l'éclairage).
+        diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 0.45 + uSkyTint * 0.06, wPuddle);
+        roughnessFactor = mix(roughnessFactor, 0.05, wPuddle);
+        // Gouttes : un pixel d'impact, puis un anneau carré qui s'élargit et s'efface (cases de 8 pixels).
+        vec2 cellR = floor(wPx / 8.0);
+        vec2 lp = wPx - cellR * 8.0 - 3.5;
+        float d = max(abs(lp.x), abs(lp.y));
+        float ph = uTime * 2.2 + hash21(cellR + 0.71) * 7.0;
+        float r = fract(ph);
+        float on = step(hash21(cellR + floor(ph) * 1.37), uRainAmt * (0.12 + 0.75 * wPuddle));
+        float ring = r < 0.18 ? step(d, 0.5) : step(abs(d - 0.5 - (r - 0.18) * 3.6), 0.5);
+        wRipple = on * ring * (1.0 - r) * mix(0.25, 1.0, wPuddle) * smoothstep(0.1, 0.45, wet);
+        diffuseColor.rgb += uSkyTint * wRipple * 0.1;
+      } else if (wSide && !wSprite) {
+        // Ruissellement : filets d'un pixel qui descendent le mur, chacun à sa vitesse.
+        float speed = 3.0 + hash21(vec2(wPx.x, 1.3)) * 4.0;
+        float v = floor((floor(vWorldPos.y * 16.0) + floor(uTime * speed * 16.0)) / 3.0);
+        float streak = step(0.91, hash21(vec2(wPx.x, v))) * uRainAmt * wet;
+        diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.3 + uSkyTint * 0.12, streak);
+        roughnessFactor = mix(roughnessFactor, 0.12, streak);
+      }
+    }
+  }
+`;
+
 /**
  * Matériau du terrain. Options (bloc tenu en main, blocs animés) :
  *   `local` : les motifs suivent la position locale du maillage (0..1) et non la position dans le monde,
@@ -215,7 +316,7 @@ const GLSL_BOOKS = /* glsl */ `
  */
 export function createTerrainMaterial({ local = false, shareWith = null } = {}) {
   const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() }, uBlockTex: { value: createBlockTexAtlas() },
-    uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 } };
+    uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 }, ...weatherUniforms() };
   const decode = local ? GLSL_DECODE.replace('vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;', 'vec3 wp = position;') : GLSL_DECODE;
   const key = local ? '-local' : '';
   const material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
@@ -246,7 +347,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         }
       `);
   };
-  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v3' + key;
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v4' + key;
   material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
     if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
   };
@@ -284,6 +385,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         ${GLSL_LIGHT}
         ${GLSL_FRAG_COMMON}
         ${GLSL_BOOKS}
+        ${GLSL_WEATHER_PARS}
 
         bool inRect(vec2 f, vec2 lo, vec2 hi) {
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
@@ -797,6 +899,164 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               vec3 c = vec3(0.17, 0.17, 0.19) * (0.8 + 0.5 * hash21(floor(p / 2.0) + cell * 3.0));
               if (top && hash21(p + cell * 7.0) > 0.8) c = vec3(0.55, 0.55, 0.6);
               return c;
+            }
+            return base;
+          }
+
+          if (kind == 4.0) {
+            // Enclume (ébréchée : rôle + 5, endommagée : + 10). Fer forgé sombre, table d'acier trempé.
+            float tier = floor(role / 5.0 + 0.01);
+            float r = role - 5.0 * tier;
+            vec3 iron = vec3(0.13, 0.13, 0.145);
+            vec3 c;
+            bool sideF = !top && !bottom;
+            if (r == 0.0) {
+              // Socle de fonte : grain grossier, arête chanfreinée claire, ombre au pied.
+              c = iron * (0.72 + 0.36 * valueNoise(p * 0.6 + cell * 3.1)) * mix(0.9, 1.1, g);
+              if (top) c *= 1.12;
+              if (sideF && y == 0.0) c *= 0.6;
+              if (sideF && (y == 1.0 || y == 3.0)) c = c * 1.35 + 0.02;
+            } else if (r == 1.0) {
+              // Taille : facettes de martelage (plaques de 2 × 2 plus ou moins claires), reflet vertical.
+              c = iron * (0.78 + 0.32 * hash21(floor(p / 2.0) + cell * 1.7)) * mix(0.94, 1.06, g);
+              if (sideF && mod(x, 16.0) == 7.0) c *= 1.25;
+            } else if (r == 2.0) {
+              // Corps : fer martelé, liseré poli sous la table, ombre portée sous le corps.
+              c = iron * (0.82 + 0.28 * hash21(floor(p / vec2(3.0, 2.0)) + cell * 2.3)) * mix(0.93, 1.07, g);
+              if (sideF && y == 13.0) c = vec3(0.3, 0.31, 0.34) * mix(0.9, 1.1, g);
+              if (sideF && y == 9.0) c *= 0.62;
+              if (bottom) c *= 0.7;
+            } else if (r == 3.0) {
+              // Table d'acier trempé : poli brossé, rayures en biais, reflet bleuté ; chants vifs.
+              if (!top) c = vec3(0.42, 0.44, 0.48) * mix(0.9, 1.1, g);
+              else {
+                c = vec3(0.34, 0.36, 0.4) * (0.9 + 0.14 * valueNoise(vec2(x * 0.15, y * 1.3) + cell));
+                if (hash21(vec2(floor(x + y), 3.0) + cell * 0.7) > 0.86 && hash21(p + cell) > 0.4) c *= 1.28;    // rayures
+                if (hash21(vec2(floor(x - y), 9.0) + cell * 0.3) > 0.9 && hash21(p + 2.0) > 0.5) c *= 0.8;
+                c = mix(c, vec3(0.4, 0.46, 0.6), 0.25 * valueNoise(p * 0.18 + cell * 5.0));                    // reflet
+              }
+            } else {
+              // Bigorne : acier effilé, dos poli, dessous sombre.
+              c = top ? vec3(0.36, 0.38, 0.42) : bottom ? iron * 0.6 : iron * (y >= 13.0 ? 1.7 : 1.0);
+              c *= mix(0.92, 1.08, g);
+            }
+            // Usure : fissures en zigzag (ébréchée), puis éclats de métal nu et rouille (endommagée).
+            if (tier >= 1.0) {
+              // Une fissure fine en zigzag par face, bordée d'un liseré de métal à vif.
+              float k = floor(hash21(cell + role) * 4.0);
+              float cr = abs(y - floor(7.0 + k + 2.0 * sin(x * 0.8 + k)));
+              bool seg = mod(x + k * 3.0, 11.0) < 6.0 && r != 0.0;
+              if (seg && cr < 0.5) c = vec3(0.02, 0.02, 0.025);
+              else if (seg && cr < 1.5 && y > floor(7.0 + k + 2.0 * sin(x * 0.8 + k))) c = c * 1.3 + 0.03;
+            }
+            if (tier >= 2.0) {
+              if (hash21(floor(p / 2.0) + cell * 4.1 + role) > 0.95) c = vec3(0.46, 0.46, 0.46) * mix(0.85, 1.1, g);  // éclats
+              float rust = smoothstep(0.64, 0.78, valueNoise(p * 0.3 + cell * 2.9 + role * 1.7));
+              c = mix(c, vec3(0.36, 0.17, 0.07) * mix(0.8, 1.2, g), rust * 0.65);
+              float cr3 = abs(x + y - floor(16.0 + 2.0 * sin(y * 0.7)));
+              if (cr3 < 0.5 && r != 0.0 && y > 3.0 && y < 12.0) c = vec3(0.02, 0.02, 0.025);
+            }
+            return c;
+          }
+
+          if (kind == 5.0) {
+            // Meule : bâti de chêne sombre, roue de grès sur axe de fer.
+            vec3 dark = vec3(0.26, 0.17, 0.1), sand = vec3(0.6, 0.55, 0.45), ironG = vec3(0.24, 0.24, 0.26);
+            if (role == 0.0) {
+              if (top || bottom) return benchEnd(dark, mod(p, 3.0) + 0.5, vec2(1.5), cell, 81.0);
+              vec3 c = benchWood(dark, y, x, cell, 82.0);
+              if (y == 10.0) c *= 1.25;
+              return c;
+            }
+            if (role == 1.0) return benchWood(dark * 0.9, x + y, y, cell, 83.0);
+            if (role == 2.0) {
+              // Auge : douelles de chêne cerclées de fer.
+              vec3 c = benchWood(dark * 1.25 * (mod(x, 3.0) == 0.0 ? 0.8 : 1.0), y, x, cell, 84.0);
+              if (y == 3.0) c = ironG * (1.2 + 0.2 * g);
+              return c;
+            }
+            if (role == 3.0) {
+              // Eau boueuse de l'auge : grès en suspension, reflets qui bougent.
+              float sh = 0.5 + 0.5 * sin(uTime * 1.7 + x * 1.1 - y * 0.6);
+              vec3 c = mix(vec3(0.2, 0.24, 0.24), vec3(0.42, 0.46, 0.44), sh * 0.5);
+              if (hash21(p + cell * 2.0) > 0.8) c = mix(c, sand * 0.8, 0.5);
+              return c;
+            }
+            if (role == 4.0) {
+              // Bande de roulement : grès strié par l'usure, une zone mouillée plus sombre en bas.
+              vec3 c = sand * (0.84 + 0.2 * hash21(vec2(floor(x / 3.0), y) + cell)) * mix(0.93, 1.06, g);
+              if (mod(x + floor(y * 0.5), 5.0) == 0.0) c *= 0.82;
+              if (y < 7.0) c *= 0.72;
+              if (hash21(p + cell * 6.0) > 0.94) c = vec3(0.92, 0.9, 0.82);   // grain de quartz
+              return c;
+            }
+            if (role == 5.0) {
+              // Flanc de la roue : cernes concentriques taillés, moyeu de fer, coups de ciseau.
+              float r = length(p + 0.5 - vec2(8.0, 10.0));
+              vec3 c = sand * (0.88 + 0.16 * hash21(vec2(floor(r * 1.4), 5.0) + cell)) * mix(0.93, 1.06, g);
+              if (mod(floor(r * 1.4), 3.0) == 0.0) c *= 0.88;
+              if (r > 5.4) c *= 0.8;
+              if (r < 2.2) c = ironG * (r < 1.2 ? 0.6 : 1.3) * mix(0.9, 1.1, g);
+              if (r >= 2.2 && r < 2.9 && mod(floor(atan(p.y + 0.5 - 10.0, p.x + 0.5 - 8.0) * 2.0), 2.0) == 0.0) c = ironG * 1.6; // boulons
+              return c;
+            }
+            if (role == 6.0) return ironG * (top ? 1.5 : 1.0) * mix(0.9, 1.1, g);
+            if (role == 7.0) return ironG * (mod(y, 3.0) == 0.0 ? 1.4 : 1.1) * mix(0.9, 1.1, g);
+            if (role == 8.0) return benchWood(vec3(0.42, 0.28, 0.16), y, x, cell, 86.0) * (top ? 1.2 : 1.0);
+            return base;
+          }
+
+          if (kind == 6.0) {
+            // Tailleur de pierre : socle de pierre de taille cerclé de fer, table d'acier, lame dentée.
+            vec3 stoneC = vec3(0.56, 0.55, 0.53), ironS = vec3(0.25, 0.25, 0.27);
+            if (role == 0.0 || role == 6.0) {
+              if (bottom) return stoneC * 0.6;
+              // Assises de pierre taillée (joints décalés), plinthe sombre, cornières de fer rivetées.
+              float row = floor(y / 3.5);
+              float bx = mod(x + mod(row, 2.0) * 4.0, 8.0);
+              vec3 c = stoneC * (0.86 + 0.18 * hash21(vec2(floor((x + mod(row, 2.0) * 4.0) / 8.0), row) + cell)) * mix(0.92, 1.08, g);
+              if (bx == 0.0 || mod(y, 3.5) < 1.0 && y > 0.5) c *= 0.7;
+              if (y < 1.0) c = stoneC * 0.5;
+              float ex = mod(x, 16.0);
+              if (ex < 1.5 || ex > 13.5) { c = ironS * (mod(y, 3.0) == 1.0 ? 1.8 : 1.0) * mix(0.9, 1.1, g); }
+              if (role == 6.0) {
+                // Façade : engrenage de fonte en applique.
+                float r = length(p + 0.5 - vec2(8.0, 3.5));
+                float a = atan(p.y + 0.5 - 3.5, p.x + 0.5 - 8.0);
+                bool tooth = r < 3.4 && r >= 2.4 && mod(floor(a * 8.0 / 3.14159 + 0.5), 2.0) == 0.0;
+                if ((r < 2.6 && r >= 1.4) || tooth) c = ironS * (y > 3.0 ? 1.5 : 1.0);
+                if (r < 0.8) c = brass;
+              }
+              return c;
+            }
+            if (role == 1.0) {
+              // Chant de la table : bande d'acier à rivets.
+              vec3 c = ironS * (y == 8.0 ? 1.45 : 1.05) * mix(0.9, 1.1, g);
+              if (y == 8.0 && mod(x, 3.0) == 1.0) c = vec3(0.6, 0.6, 0.62);
+              return c;
+            }
+            if (role == 2.0) {
+              // Table : acier brossé, poussière de pierre, réglet gradué sur le pourtour.
+              vec3 c = vec3(0.4, 0.41, 0.44) * (0.9 + 0.14 * valueNoise(vec2(x * 1.3, y * 0.12) + cell));
+              float e = min(min(x, 15.0 - x), min(y, 15.0 - y));
+              if (e < 1.0) c = mix(c, mod(x + y, 2.0) == 0.0 ? brass : vec3(0.12), 0.4);
+              if (hash21(p + cell * 3.0) > 0.84 && e >= 1.0) c = mix(c, vec3(0.78, 0.77, 0.74), 0.7);  // poussière
+              return c * mix(0.94, 1.06, g);
+            }
+            if (role == 3.0) {
+              // Tranche de la lame : dents affûtées, une claire, une sombre.
+              vec3 c = mod(x + y, 2.0) == 0.0 ? vec3(0.86, 0.88, 0.92) : vec3(0.32, 0.33, 0.36);
+              return c * mix(0.92, 1.08, g);
+            }
+            if (role == 4.0) {
+              // Disque : acier poli à reflet radial, couronne de dents, fentes de dilatation, moyeu.
+              vec2 d = p + 0.5 - vec2(8.0, 9.0);
+              float r = length(d), a = atan(d.y, d.x);
+              vec3 c = vec3(0.62, 0.64, 0.68) * (0.82 + 0.22 * abs(sin(a * 2.0 + 0.6)));
+              if (r > 5.0) c = mod(floor(a * 12.0 / 3.14159), 2.0) == 0.0 ? vec3(0.9, 0.92, 0.95) : vec3(0.36, 0.37, 0.4);
+              if (r > 3.0 && r <= 4.8 && mod(floor(a * 4.0 / 3.14159 + 0.25), 2.0) == 0.0 && abs(fract(a * 2.0 / 3.14159 + 0.125) - 0.5) < 0.08) c *= 0.35;
+              if (r < 1.6) c = r < 0.8 ? vec3(0.2) : brass * 0.9;
+              return c * mix(0.95, 1.05, g);
             }
             return base;
           }
@@ -1931,6 +2191,10 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           diffuseColor.rgb = col * detail * (bPat == P_LAVA ? 0.5 : bPat == P_PORTAL ? 1.0 : bLight);
         }
       `)
+      .replace('#include <roughnessmap_fragment>', /* glsl */ `
+        #include <roughnessmap_fragment>
+        ${local ? 'float wPuddle = 0.0, wRipple = 0.0;' : GLSL_WEATHER}
+      `)
       .replace('#include <emissivemap_fragment>', /* glsl */ `
         #include <emissivemap_fragment>
         if (bFace == 3.0) totalEmissiveRadiance += diffuseColor.rgb * 2.2;
@@ -1947,6 +2211,11 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           reflectedLight.indirectDiffuse *= skyC;
           reflectedLight.indirectSpecular *= skyC;
           reflectedLight.indirectDiffuse += diffuseColor.rgb * (blockGlow(vLight, uDaylight) + LIGHT_FLOOR + uAmbient);
+          // Flaques : reflet du ciel, fort en rasant ; les anneaux des gouttes accrochent la lumière.
+          if (wPuddle + wRipple > 0.0) {
+            float fres = pow(1.0 - clamp(dot(geometryNormal, geometryViewDir), 0.0, 1.0), 4.0);
+            reflectedLight.indirectSpecular += uSkyTint * (wPuddle * (0.04 + 0.4 * fres) + wRipple * 0.3) * skyC;
+          }
         }
       `)
       .replace('#include <fog_fragment>', /* glsl */ `
@@ -1962,7 +2231,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v8' + key;
+  material.customProgramCacheKey = () => 'blokara-terrain-v9' + key;
   material.userData.uniforms = uniforms;
   return material;
 }

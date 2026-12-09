@@ -22420,7 +22420,7 @@
   {
    "id": "blokara:tailleur_pierre",
    "key": "tailleur_pierre",
-   "pattern": "stone",
+   "pattern": "table",
    "layer": "cutout",
    "hardness": 3.5,
    "resistance": 3.5,
@@ -22446,7 +22446,7 @@
   {
    "id": "blokara:meule",
    "key": "meule",
-   "pattern": "stone",
+   "pattern": "table",
    "layer": "cutout",
    "hardness": 2,
    "resistance": 2,
@@ -22472,7 +22472,7 @@
   {
    "id": "blokara:enclume",
    "key": "enclume",
-   "pattern": "metal",
+   "pattern": "table",
    "layer": "cutout",
    "hardness": 5,
    "resistance": 1200,
@@ -22498,7 +22498,7 @@
   {
    "id": "blokara:enclume_ebrechee",
    "key": "enclume_ebrechee",
-   "pattern": "metal",
+   "pattern": "table",
    "layer": "cutout",
    "hardness": 5,
    "resistance": 1200,
@@ -22524,7 +22524,7 @@
   {
    "id": "blokara:enclume_endommagee",
    "key": "enclume_endommagee",
-   "pattern": "metal",
+   "pattern": "table",
    "layer": "cutout",
    "hardness": 5,
    "resistance": 1200,

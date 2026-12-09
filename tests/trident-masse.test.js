@@ -197,3 +197,32 @@ test('masse : en chute, le coup ajoute les dégâts, annule la chute, projette l
   p.onGround = true;
   assert.ok(!M.isSmash(p), 'au sol : coup normal');
 });
+
+test('canalisation : sous l\'orage, la créature touchée prend la foudre ; sous la pluie, l\'impulsion marche à sec', async () => {
+  const { weatherRef } = await import('../src/gameplay/weather.js');
+  T.thrown.length = 0;
+  const { p, manager } = setup();
+  p.world.getSkyLight = () => 15;
+  manager.world = p.world;
+  weatherRef.current = { raining: true, thunder: 1 };
+  try {
+    const target = mob(8, 64, 0);
+    manager.mobs.push(target);
+    p.inventory.set(p.selected, { id: 'trident', count: 1, ench: { canalisation: 1 } });
+    p.pitch = 0; p.yaw = -Math.PI / 2;
+    let struck = null;
+    const off = events.on('trident:channel', (e) => { struck = e; });
+    const t = T.throwTrident(p, manager);
+    target.position.y = t.position.y - 0.9;
+    tick(manager, 10);
+    off();
+    assert.deepEqual(target.hurts, [T.THROW_DAMAGE + T.CHANNEL_DAMAGE]);
+    assert.ok(struck);
+    p.inLiquid = false;
+    assert.ok(T.canRiptide(p), 'sous la pluie');
+    weatherRef.current = { raining: true, thunder: 0 };
+    assert.ok(!T.canChannel({ ench: { canalisation: 1 } }, p.world, 0, 70, 0), 'pas d\'orage');
+  } finally {
+    weatherRef.current = null;
+  }
+});

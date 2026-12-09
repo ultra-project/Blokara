@@ -102,3 +102,82 @@ test('icônes : les fils de chaîne du métier sont ajourés', () => {
   assert.ok(stationPixel(3, 3, 2, 4, 9));
   assert.ok(stationPixel(0, 1, 0, 1, 3));
 });
+
+// --- Lot 2 : enclumes, meule, tailleur de pierre ---------------------------------------------------------
+
+const KEYS2 = { enclume: 'anvil', enclume_ebrechee: 'anvil', enclume_endommagee: 'anvil', meule: 'grindstone', tailleur_pierre: 'stonecutter' };
+
+test('enclumes, meule, tailleur : modèles 3D orientés, l\'usure de l\'enclume change sa texture', () => {
+  const variants = {};
+  for (const [key, model] of Object.entries(KEYS2)) {
+    const def = BLOCK_DEFS[num(key)];
+    assert.equal(def.model, model, key);
+    for (const f of ['n', 'e', 's', 'w']) {
+      for (const b of modelBoxes(BLOCK_DEFS[num(key, f)])) for (let i = 0; i < 6; i++) assert.ok(b[i] >= -1e-9 && b[i] <= 1 + 1e-9, `${key} ${f} ${b[6]}`);
+      const m = mesh(num(key, f));
+      const kind = STATION_MODELS[model].kind;
+      const vs = new Set();
+      for (let i = 0; i < m.info.length; i += 3) {
+        const v = Math.floor(m.info[i] / 64);
+        assert.ok(v >= STATION_VARIANT + 16 * kind && v < STATION_VARIANT + 16 * (kind + 1), `${key} variante ${v}`);
+        vs.add(v);
+      }
+      if (f === 'n') variants[key] = [...vs].sort().join();
+    }
+  }
+  assert.notEqual(variants.enclume, variants.enclume_ebrechee);
+  assert.notEqual(variants.enclume_ebrechee, variants.enclume_endommagee);
+});
+
+test('enclume, meule, tailleur : l\'objet pris se joue à la fermeture et chaque animation va au bout', () => {
+  for (const [key, ev] of [['enclume', 'anvil:clang'], ['enclume_endommagee', 'anvil:clang'], ['meule', 'grind:runes'], ['tailleur_pierre', 'saw:cut']]) {
+    for (const f of ['n', 'e', 's', 'w']) {
+      const n = num(key, f);
+      const world = stationWorld(n);
+      const got = [];
+      const a = new StationAnimations({ world, events: { emit: (k) => got.push(k) } });
+      a.forge({ kind: key, id: 'epee_fer', x: 0, y: 0, z: 0 });
+      const r = a.closed({ x: 0, y: 0, z: 0 });
+      assert.ok(r, `${key} ${f}`);
+      assert.ok(world.hidden.has('0,0,0'));
+      for (let t = 0; t < 3.5; t += 1 / 30) a.update(1 / 30);
+      assert.ok(got.includes(ev), `${key} ${ev}`);
+      if (key.startsWith('enclume')) assert.equal(got.filter((k) => k === 'anvil:clang').length, 3);
+      assert.equal(a.count, 0, `${key} ${f}`);
+      assert.equal(world.hidden.size, 0);
+    }
+  }
+});
+
+test('repères : la roue et la lame tournent sur leur axe, seules leurs faces tournent', () => {
+  for (const f of ['n', 'e', 's', 'w']) {
+    const g = BLOCK_DEFS[num('meule', f)];
+    const G = stationFrame(g);
+    // Le bord avant de la roue descend (étincelles vers le bas et l'avant).
+    const a = G.axes.wheel, fr = G.front;
+    assert.ok(a[2] * fr[0] - a[0] * fr[2] < 0, `meule ${f}`);
+    const s = BLOCK_DEFS[num('tailleur_pierre', f)];
+    const S = stationFrame(s);
+    const parts = splitStation(mesh(s.num), s, { blade: ['sblade'] });
+    for (let i = 0; i < parts.blade.pos.length; i += 3) assert.ok(parts.blade.pos[i + 1] >= 3 / 16 - 1e-6, 'la table ne tourne pas avec la lame');
+    assert.ok(Math.abs(S.axes.blade[0]) + Math.abs(S.axes.blade[2]) === 1);
+    const anvil = BLOCK_DEFS[num('enclume', f)];
+    const A = stationFrame(anvil);
+    assert.ok(A.face[1] > 0.9 && A.hammerNum !== undefined);
+  }
+});
+
+test('enclume brisée : elle éclate en morceaux qui retombent, puis tout disparaît', () => {
+  const n = num('enclume_endommagee', 'w');
+  const got = [];
+  const a = new StationAnimations({ world: { getBlock: () => 0 }, events: { emit: (k) => got.push(k) } });
+  assert.ok(a.shatter({ x: 0, y: 0, z: 0, num: n }));
+  assert.equal(a.shatter({ x: 0, y: 0, z: 0, num: num('meule') }), null);
+  for (let t = 0; t < 2; t += 1 / 30) a.update(1 / 30);
+  assert.ok(got.includes('anvil:shatter'));
+  assert.equal(a.count, 0);
+});
+
+test('icônes : enclume, meule, tailleur', () => {
+  for (const k of [4, 5, 6]) for (let role = 0; role < 7; role++) assert.ok(stationPixel(k, role, 0, 7, 7), `${k}/${role}`);
+});

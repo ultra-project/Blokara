@@ -5,7 +5,8 @@
 //    plante dans le bloc. On le ramasse en passant dessus.
 //  - Loyauté : il revient seul à la main de qui l'a lancé, d'autant plus vite que le niveau est haut.
 //  - Empalement : +2,5 dégâts par niveau contre les créatures marines.
-//  - Impulsion : dans l'eau, il ne part pas ; il propulse son porteur en tournoyant vers où il regarde,
+//  - Canalisation : sous l'orage, la créature touchée à ciel ouvert est frappée par la foudre.
+//  - Impulsion : dans l'eau (ou sous la pluie), il ne part pas ; il propulse son porteur en tournoyant vers où il regarde,
 //    et blesse ce qu'il traverse. Incompatible avec Loyauté.
 // Les tridents lancés vivent ici (points d'extension du gestionnaire d'entités) ; ils ne sont pas sauvegardés :
 // à la fermeture du jeu, un trident encore en l'air ou planté revient dans l'inventaire.
@@ -17,6 +18,7 @@ import { SOLID } from '../entity/blockReader.js';
 import { TICK } from '../entity/Body.js';
 import { MIN_Y } from '../world/constants.js';
 import { events } from '../events.js';
+import { weatherRef, isRainingAt } from './weather.js';
 
 export const CHARGE_MIN = 0.5;            // s de lever avant de pouvoir lancer
 export const THROW_SPEED = 50;            // blocs/s
@@ -43,9 +45,16 @@ export function riptideSpeed(level) {
 /** Le porteur peut-il se propulser ? (dans l'eau, ou sous la pluie si le temps le permet) */
 export function canRiptide(player) {
   if (player.inLiquid) return true;
-  const w = globalThis.blokara?.weather;
-  return !!(w?.raining && w?.exposed?.(player.position));
+  const p = player.position;
+  return isRainingAt(player.world, Math.floor(p.x), Math.floor(p.y + 1), Math.floor(p.z));
 }
+
+/** Canalisation : sous l'orage, une créature touchée à ciel ouvert attire la foudre. */
+export function canChannel(stack, world, x, y, z) {
+  return enchantLevel(stack, 'canalisation') > 0 && (weatherRef.current?.thunder ?? 0) > 0.5
+    && isRainingAt(world, Math.floor(x), Math.floor(y), Math.floor(z));
+}
+export const CHANNEL_DAMAGE = 5;
 
 // --- Trident lancé ---------------------------------------------------------------------------------------
 
@@ -129,8 +138,11 @@ export class ThrownTrident {
         const q = m.position, hw = m.spec.width / 2 + 0.15;
         if (Math.abs(p.x - q.x) < hw && Math.abs(p.z - q.z) < hw && p.y > q.y - 0.1 && p.y < q.y + m.spec.height + 0.1) {
           this.hitMobs.add(m);
-          m.hurt(tridentDamage(this.stack, m), { x: v.x, z: v.z }, { attacker: pl, knockback: 0.6, projectile: true });
+          const channel = canChannel(this.stack, ctx.world ?? pl?.world, q.x, q.y + m.spec.height, q.z);
+          m.hurt(tridentDamage(this.stack, m) + (channel ? CHANNEL_DAMAGE : 0), { x: v.x, z: v.z }, { attacker: pl, knockback: 0.6, projectile: true });
           events.emit('trident:hit', { x: p.x, y: p.y, z: p.z, mob: m });
+          // La foudre tombe sur la créature (rendu : la météo dessine l'éclair, voir main.js).
+          if (channel) events.emit('trident:channel', { x: q.x, y: q.y, z: q.z, mob: m });
           // Il rebondit et retombe.
           v.set(-v.x * 0.05, 1.5, -v.z * 0.05);
           this.state = 'dropped';
