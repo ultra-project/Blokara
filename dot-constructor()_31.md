@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L516"
+community: "Keybinds"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

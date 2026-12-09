@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "survie.test.js"
+community: "constants.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/constantsjs
 ---
 
 # isCreativeOnly()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

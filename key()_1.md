@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "items.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/itemsjs
 ---
 
 # key()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()]] - `calls` [INFERRED]
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/itemsjs

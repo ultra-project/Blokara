@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L150"
+community: "LucineGoal"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/LucineGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

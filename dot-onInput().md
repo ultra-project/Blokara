@@ -12,7 +12,7 @@ tags:
 # .onInput()
 
 ## Connections
-- [[dot-constructor()_131]] - `calls` [EXTRACTED]
+- [[dot-constructor()_141]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

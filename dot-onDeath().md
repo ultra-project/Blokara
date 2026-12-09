@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".tick"
+community: "EntityManager"
 location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/EntityManager
 ---
 
 # .onDeath()
@@ -15,8 +15,8 @@ tags:
 - [[dot-dropLoot()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_52]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[rollLoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/EntityManager

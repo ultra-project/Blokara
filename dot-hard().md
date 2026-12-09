@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "TreeFalls"
+community: "treeFall.js"
 location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/treeFalljs
 ---
 
 # .hard()
 
 ## Connections
 - [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
 - [[dot-touching()]] - `calls` [EXTRACTED]
 - [[dot-updateFrags()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

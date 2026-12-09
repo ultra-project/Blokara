@@ -1,20 +1,17 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "Keybinds"
-location: "L52"
+community: "DayCycle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

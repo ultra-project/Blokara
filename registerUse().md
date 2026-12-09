@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "nature.test.js"
+community: "mannequin.test.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/mannequintestjs
 ---
 
 # registerUse()
@@ -30,4 +30,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

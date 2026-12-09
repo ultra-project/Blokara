@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-next()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[pick()_3]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L415"
+community: "ChunkWriter"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChaseGoal]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

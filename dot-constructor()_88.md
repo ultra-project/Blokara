@@ -1,17 +1,23 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "main.js"
-location: "L6"
+community: "Menus.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-nextTip()]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[creditsHtml()]] - `calls` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

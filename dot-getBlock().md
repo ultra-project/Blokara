@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "items.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/BLOCK_DEFS
+  - community/itemsjs
 ---
 
 # .getBlock()
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/BLOCK_DEFS
+#graphify/code #graphify/INFERRED #community/itemsjs

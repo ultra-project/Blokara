@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "gameplay/vegetation.js"
-location: "L9"
+community: "mannequin.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/vegetationjs
+  - community/mannequintestjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()_1]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "EntityManager.js"
-location: "L329"
+community: "blocks.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/blocksjs
 ---
 
 # seeded()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

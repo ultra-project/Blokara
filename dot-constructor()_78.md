@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L68"
+community: "withState"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/withState
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/withState

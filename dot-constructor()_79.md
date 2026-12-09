@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L25"
+community: "withState"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/withState
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/withState

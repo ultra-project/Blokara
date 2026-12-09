@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "survie.test.js"
+community: "withState"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/withState
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-clear()_9]] - `calls` [EXTRACTED]
-- [[dot-update()_42]] - `calls` [EXTRACTED]
+- [[dot-clear()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/withState

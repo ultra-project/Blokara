@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "audio.test.js"
+location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

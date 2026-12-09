@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "creatures-lot6e.test.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/getItem
 ---
 
 # species.js
@@ -65,4 +65,4 @@ tags:
 - [[wearsGold()]] - `contains` [EXTRACTED]
 - [[woolItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

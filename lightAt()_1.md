@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nature.js"
 type: "code"
-community: "nature.test.js"
+community: "mannequin.test.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/mannequintestjs
 ---
 
 # lightAt()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nature.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

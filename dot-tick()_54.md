@@ -1,20 +1,21 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "Vehicle"
-location: "L121"
+community: "trident.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/tridentjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_1]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-giveBack()]] - `calls` [EXTRACTED]
+- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[canChannel()]] - `calls` [EXTRACTED]
+- [[tridentDamage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/tridentjs

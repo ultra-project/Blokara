@@ -13,15 +13,15 @@ tags:
 
 ## Connections
 - [[dot-affectMob()]] - `method` [EXTRACTED]
-- [[dot-constructor()_40]] - `method` [EXTRACTED]
-- [[dot-dispose()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_37]] - `method` [EXTRACTED]
+- [[dot-dispose()]] - `method` [EXTRACTED]
 - [[dot-hitsMob()]] - `method` [EXTRACTED]
 - [[dot-launchRocket()]] - `method` [EXTRACTED]
 - [[dot-mesh()]] - `method` [EXTRACTED]
 - [[dot-removeMesh()]] - `method` [EXTRACTED]
 - [[dot-splash()_1]] - `method` [EXTRACTED]
 - [[dot-throwPotion()]] - `method` [EXTRACTED]
-- [[dot-update()_8]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]

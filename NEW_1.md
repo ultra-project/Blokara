@@ -1,17 +1,17 @@
 ---
-source_file: "tests/deco.test.js"
+source_file: "tests/objets.test.js"
 type: "code"
-community: "Player.js"
-location: "L19"
+community: "items.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/itemsjs
 ---
 
 # NEW
 
 ## Connections
-- [[deco.test.js]] - `contains` [EXTRACTED]
+- [[objets.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

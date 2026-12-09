@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "ItemEntity.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ItemEntityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_35]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

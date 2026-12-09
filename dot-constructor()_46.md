@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "Minimap"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/Minimap
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/Minimap

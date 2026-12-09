@@ -1,18 +1,17 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "LightEngine"
-location: "L16"
+community: "EnchantTables"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

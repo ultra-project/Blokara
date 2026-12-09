@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "events.js"
+community: "mannequin.test.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/mannequintestjs
 ---
 
 # slotAtHeight()
@@ -16,4 +16,4 @@ tags:
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[undressMannequin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

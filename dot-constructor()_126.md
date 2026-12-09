@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "weather.test.js"
-location: "L60"
+community: "trident.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/tridentjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "workbenchAnimations.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/workbenchAnimationsjs
 ---
 
 # PAD
@@ -29,4 +29,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -1,23 +1,26 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "spritePixels"
-location: "L256"
+community: "Player.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/spritePixels
+  - community/Playerjs
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[leaf()]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/INFERRED #community/Playerjs

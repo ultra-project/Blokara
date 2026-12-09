@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "stations.js"
+community: "bannerPatterns.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/bannerPatternsjs
 ---
 
 # bannerCloth.js
@@ -34,4 +34,4 @@ tags:
 - [[rowsAt()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

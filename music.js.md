@@ -20,6 +20,7 @@ tags:
 - [[PIANO_HARMONICS]] - `contains` [EXTRACTED]
 - [[SILENCE]] - `contains` [EXTRACTED]
 - [[STEPS_5]] - `contains` [EXTRACTED]
+- [[TRACK_HEARING]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[bell()]] - `contains` [EXTRACTED]
@@ -35,6 +36,7 @@ tags:
 - [[scaleLadder()]] - `contains` [EXTRACTED]
 - [[scheduleEvent()]] - `contains` [EXTRACTED]
 - [[seededRandom()]] - `contains` [EXTRACTED]
+- [[setPannerPosition()]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[wave()]] - `imports` [EXTRACTED]
 

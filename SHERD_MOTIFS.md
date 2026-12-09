@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconMasks.js"
 type: "code"
-community: "items/icons.js"
-location: "L755"
+community: "discFX.js"
+location: "L774"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/discFXjs
 ---
 
 # SHERD_MOTIFS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[iconMasks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

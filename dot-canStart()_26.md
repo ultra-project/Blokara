@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "StriderGoal"
-location: "L830"
+community: "ai-merveilles.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StriderGoal
+  - community/ai-merveillesjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StriderGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

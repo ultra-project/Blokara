@@ -10,18 +10,18 @@ members: 17
 ## Members
 - [[dot-blocksTree()]] - code - src/world/structures/index.js
 - [[dot-chestsInChunk()]] - code - src/world/structures/index.js
-- [[dot-constructor()_21]] - code - src/world/structures/common.js
-- [[dot-constructor()_22]] - code - src/world/structures/index.js
+- [[dot-constructor()_29]] - code - src/world/structures/common.js
+- [[dot-constructor()_30]] - code - src/world/structures/index.js
 - [[dot-each()]] - code - src/world/structures/common.js
 - [[dot-find()]] - code - src/world/structures/index.js
 - [[dot-foundation()]] - code - src/world/structures/common.js
-- [[dot-get()_2]] - code - src/world/structures/common.js
+- [[dot-get()_1]] - code - src/world/structures/common.js
 - [[dot-height()]] - code - src/world/structures/common.js
 - [[dot-inside()]] - code - src/world/structures/common.js
 - [[dot-place()]] - code - src/world/structures/index.js
 - [[dot-plan()]] - code - src/world/structures/index.js
 - [[dot-plansIn()]] - code - src/world/structures/index.js
-- [[dot-set()_1]] - code - src/world/structures/common.js
+- [[dot-set()_2]] - code - src/world/structures/common.js
 - [[dot-touches()]] - code - src/world/structures/common.js
 - [[ChunkWriter]] - code - src/world/structures/common.js
 - [[Structures]] - code - src/world/structures/index.js
@@ -44,5 +44,5 @@ SORT file.name ASC
 - [[ChunkWriter]] - degree 13, connects to 3 communities
 - [[Structures]] - degree 10, connects to 3 communities
 - [[dot-place()]] - degree 6, connects to 1 community
-- [[dot-get()_2]] - degree 4, connects to 1 community
-- [[dot-set()_1]] - degree 3, connects to 1 community
+- [[dot-get()_1]] - degree 4, connects to 1 community
+- [[dot-set()_2]] - degree 3, connects to 1 community

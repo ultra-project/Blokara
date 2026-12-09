@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "gameplay/vegetation.js"
-location: "L65"
+community: "Mob.js"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/vegetationjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

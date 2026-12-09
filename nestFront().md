@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "hex"
+community: "ramp"
 location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hex
+  - community/ramp
 ---
 
 # nestFront()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[bee()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[nestPaper()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hex
+#graphify/code #graphify/EXTRACTED #community/ramp

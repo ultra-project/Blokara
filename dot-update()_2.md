@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "ParticleSystem"
-location: "L2114"
+community: "surroundings.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/surroundingsjs
 ---
 
 # .update()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

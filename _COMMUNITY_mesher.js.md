@@ -1,25 +1,20 @@
 ---
 type: community
-members: 99
+members: 80
 ---
 
 # mesher.js
 
-**Members:** 99 nodes
+**Members:** 80 nodes
 
 ## Members
 - [[AO_LEVELS]] - code - src/world/mesher.js
 - [[AXIS]] - code - src/world/mesher.js
-- [[B()_4]] - code - src/world/mesher.js
+- [[B()_1]] - code - src/world/mesher.js
 - [[BARREL_AXIS]] - code - src/world/mesher.js
 - [[BEACON_CORE_VARIANT]] - code - src/world/mesher.js
 - [[BLOCK_BY_KEY_NUM]] - code - src/world/mesher.js
-- [[BLOCK_COUNT]] - code - src/world/blocks.js
-- [[BURN]] - code - src/world/flammability.js
-- [[CATCH]] - code - src/world/flammability.js
-- [[ESSENCES_1]] - code - src/world/mesher.js
-- [[EXTRA]] - code - src/world/flammability.js
-- [[FACES_1]] - code - src/world/mesher.js
+- [[FACES]] - code - src/world/mesher.js
 - [[FACE_BOTTOM]] - code - src/world/mesher.js
 - [[FACE_FLAME]] - code - src/world/mesher.js
 - [[FACE_SIDE]] - code - src/world/mesher.js
@@ -36,55 +31,38 @@ members: 99
 - [[INNER_FACE]] - code - src/world/mesher.js
 - [[IS_WIRE]] - code - src/world/mesher.js
 - [[JOIN_CODE()]] - code - src/world/mesher.js
-- [[LAVA_FALLING]] - code - src/world/features/water.js
 - [[LEAFY]] - code - src/world/mesher.js
 - [[LIQ]] - code - src/world/mesher.js
 - [[LIQ_H]] - code - src/world/mesher.js
 - [[NO_JITTER]] - code - src/world/mesher.js
 - [[PATTERN]] - code - src/world/blocks.js
 - [[PILLOW]] - code - src/world/mesher.js
-- [[POLE]] - code - src/world/mesher.js
 - [[POLE_PART]] - code - src/world/mesher.js
 - [[RIGID]] - code - src/world/mesher.js
 - [[SAME_MODEL()]] - code - src/world/mesher.js
-- [[SHEET_2]] - code - src/world/mesher.js
+- [[SHEET_1]] - code - src/world/mesher.js
 - [[SOLIDISH]] - code - src/world/mesher.js
 - [[SPRITE_MODELS]] - code - src/world/mesher.js
 - [[UV_FULL]] - code - src/world/mesher.js
-- [[WATER_FALLING]] - code - src/world/features/water.js
-- [[WATER_FALL_FLAG]] - code - src/world/mesher.js
-- [[WATER_FOAM_FLAG]] - code - src/world/mesher.js
 - [[WB_SKIP]] - code - src/world/mesher.js
 - [[WHITE]] - code - src/world/mesher.js
 - [[WIRE_LINKS]] - code - src/world/mesher.js
 - [[WIRE_LINK_MODELS]] - code - src/world/mesher.js
-- [[WOOD_2]] - code - src/world/mesher.js
+- [[WOOD]] - code - src/world/mesher.js
 - [[aoTmp]] - code - src/world/mesher.js
 - [[at()]] - code - src/world/mesher.js
-- [[blockAt()]] - code - tests/water.test.js
 - [[boxCache]] - code - src/world/mesher.js
-- [[buildChunkMesh()]] - code - src/world/mesher.js
-- [[cache_6]] - code - tests/water.test.js
-- [[chestPartner()]] - code - src/world/mesher.js
+- [[boxStyleColor()]] - code - src/world/mesher.js
 - [[chestStyle()]] - code - src/world/mesher.js
-- [[chunk()_1]] - code - tests/water.test.js
 - [[computeBoxes()]] - code - src/world/mesher.js
 - [[cornerLight()]] - code - src/world/mesher.js
+- [[drawStationIcon()]] - code - src/items/icons.js
 - [[essenceOf()]] - code - src/world/mesher.js
-- [[faceVariants()]] - code - tests/textures.test.js
-- [[flammability.js]] - code - src/world/flammability.js
-- [[flammabilityOf()]] - code - src/world/flammability.js
-- [[g]] - code - tests/water.test.js
-- [[isFlammable()]] - code - src/world/flammability.js
 - [[lightAt()]] - code - src/world/mesher.js
 - [[liquidCorner()]] - code - src/world/mesher.js
-- [[makeBuffer()]] - code - src/world/mesher.js
-- [[mesh()]] - code - tests/postes.test.js
-- [[meshOf()]] - code - tests/blocks.test.js
 - [[mesher.js]] - code - src/world/mesher.js
 - [[orientAll()]] - code - src/world/mesher.js
 - [[orientBox()]] - code - src/world/mesher.js
-- [[paddedIndex()]] - code - src/world/mesher.js
 - [[poleMask()]] - code - src/world/mesher.js
 - [[pushBox()]] - code - src/world/mesher.js
 - [[pushChest()]] - code - src/world/mesher.js
@@ -93,16 +71,19 @@ members: 99
 - [[pushModel()]] - code - src/world/mesher.js
 - [[pushPotPlant()]] - code - src/world/mesher.js
 - [[pushQuad()]] - code - src/world/mesher.js
+- [[pushStation()]] - code - src/world/mesher.js
+- [[pushStyledBox()]] - code - src/world/mesher.js
 - [[pushTorch()]] - code - src/world/mesher.js
 - [[pushWorkbench()]] - code - src/world/mesher.js
 - [[rot()]] - code - src/gameplay/blocks-behaviors.js
 - [[rotateAll()]] - code - src/world/mesher.js
 - [[rotateBox()]] - code - src/world/mesher.js
+- [[sawRole()]] - code - src/world/mesher.js
 - [[stationBoxes()]] - code - src/world/stationModels.js
+- [[stationEndsX()]] - code - src/world/stationModels.js
+- [[stationOffset()]] - code - src/world/stationModels.js
+- [[stationRole()]] - code - src/world/stationModels.js
 - [[texVariant()]] - code - src/world/blockTextures.js
-- [[toTyped()]] - code - src/world/mesher.js
-- [[transferList()]] - code - src/world/mesher.js
-- [[water.test.js]] - code - tests/water.test.js
 - [[wireColor()]] - code - src/world/mesher.js
 - [[wireLinksTo()]] - code - src/world/mesher.js
 - [[wireMask()]] - code - src/world/mesher.js
@@ -116,42 +97,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 23 edges to [[_COMMUNITY_stationAnimations.js]]
-- 16 edges to [[_COMMUNITY_chestAnimations.js]]
-- 12 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 11 edges to [[_COMMUNITY_drawStationIcon]]
-- 10 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 10 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 8 edges to [[_COMMUNITY_Player.js]]
-- 7 edges to [[_COMMUNITY_voltite.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_treeFall.js]]
-- 6 edges to [[_COMMUNITY_behaviors.js]]
-- 5 edges to [[_COMMUNITY_fire.js]]
-- 5 edges to [[_COMMUNITY_itemsicons.js]]
-- 5 edges to [[_COMMUNITY_voltite-machines.js]]
-- 4 edges to [[_COMMUNITY_blockTextures.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_WaterMaterial.js]]
-- 2 edges to [[_COMMUNITY_rand]]
-- 2 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 2 edges to [[_COMMUNITY_gameplayvegetation.js]]
-- 1 edge to [[_COMMUNITY_audio.test.js]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_mobilier.js]]
+- 21 edges to [[_COMMUNITY_items.js]]
+- 19 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 13 edges to [[_COMMUNITY_itemsicons.js]]
+- 10 edges to [[_COMMUNITY_stationAnimations.js]]
+- 9 edges to [[_COMMUNITY_constants.js]]
+- 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 6 edges to [[_COMMUNITY_blockTextures.js]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 5 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_emitPower]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_fire.js]]
+- 4 edges to [[_COMMUNITY_mannequin.test.js]]
+- 4 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_ChestAnimations]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_balise.test.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
-- [[mesher.js]] - degree 162, connects to 25 communities
-- [[water.test.js]] - degree 31, connects to 9 communities
-- [[BLOCK_COUNT]] - degree 12, connects to 9 communities
-- [[paddedIndex()]] - degree 29, connects to 8 communities
-- [[buildChunkMesh()]] - degree 35, connects to 7 communities
+- [[mesher.js]] - degree 162, connects to 23 communities
+- [[pushModel()]] - degree 20, connects to 4 communities
+- [[drawStationIcon()]] - degree 10, connects to 4 communities
+- [[wireMask()]] - degree 6, connects to 3 communities
+- [[chestStyle()]] - degree 5, connects to 3 communities

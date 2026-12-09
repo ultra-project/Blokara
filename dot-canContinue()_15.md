@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "SlimeGoal"
-location: "L538"
+community: "TemptGoal"
+location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlimeGoal
+  - community/TemptGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[dot-tempted()]] - `calls` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlimeGoal
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

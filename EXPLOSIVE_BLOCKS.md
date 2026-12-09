@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "explosifs.test.js"
+community: "PrimedDynamite.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/PrimedDynamitejs
 ---
 
 # EXPLOSIVE_BLOCKS
@@ -15,4 +15,4 @@ tags:
 - [[explosives.js]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

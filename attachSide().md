@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite-machines.js"
+community: "voltite.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/voltitejs
 ---
 
 # attachSide()
@@ -16,4 +16,4 @@ tags:
 - [[strongPower()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/voltitejs

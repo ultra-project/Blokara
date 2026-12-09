@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "StationAnimations"
-location: "L1346"
+community: "PrimedDynamite.js"
+location: "L1948"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/PrimedDynamitejs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [INFERRED]
+- [[dot-detach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_2]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

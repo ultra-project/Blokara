@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "withState"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/withState
 ---
 
 # .update()
@@ -20,4 +20,4 @@ tags:
 - [[dayTicks()]] - `calls` [EXTRACTED]
 - [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/withState

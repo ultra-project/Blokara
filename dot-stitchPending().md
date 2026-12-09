@@ -17,7 +17,7 @@ tags:
 - [[dot-key()_1]] - `calls` [EXTRACTED]
 - [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [INFERRED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "getItem"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # BLOCK
@@ -21,7 +21,7 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
-- [[Weather.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `imports` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
@@ -121,4 +121,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

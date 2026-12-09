@@ -1,18 +1,24 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "shellBoxes.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/shellBoxesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[easeIn()]] - `calls` [EXTRACTED]
+- [[easeOutBack()]] - `calls` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

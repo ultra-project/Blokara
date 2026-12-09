@@ -1,17 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L26"
+community: "getItem"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

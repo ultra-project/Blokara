@@ -1,17 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L21"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

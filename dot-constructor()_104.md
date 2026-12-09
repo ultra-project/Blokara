@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "introWater.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

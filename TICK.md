@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "EntityManager.js"
+community: "getItem"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # TICK
@@ -31,4 +31,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

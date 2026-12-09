@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
 - [[dot-restart()]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 

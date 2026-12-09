@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "drawStationIcon"
+community: "mesher.js"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawStationIcon
+  - community/mesherjs
 ---
 
 # stationOffset()
@@ -18,4 +18,4 @@ tags:
 - [[pushStation()]] - `calls` [EXTRACTED]
 - [[stationModels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawStationIcon
+#graphify/code #graphify/EXTRACTED #community/mesherjs

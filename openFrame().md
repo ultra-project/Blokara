@@ -12,8 +12,8 @@ tags:
 # openFrame()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-update()_12]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
 - [[fillFrame()]] - `calls` [EXTRACTED]
 - [[findFrame()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]

@@ -1,17 +1,25 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Weather"
-location: "L241"
+community: "chestAnimations.js"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/chestAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[geometryFrom()_2]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitBarrel()]] - `calls` [EXTRACTED]
+- [[splitChest()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

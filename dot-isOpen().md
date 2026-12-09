@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "SignEditor"
-location: "L35"
+community: "BookScreen"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SignEditor
+  - community/BookScreen
 ---
 
 # .isOpen()
 
 ## Connections
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SignEditor
+#graphify/code #graphify/EXTRACTED #community/BookScreen

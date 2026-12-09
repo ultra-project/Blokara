@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "concept"
-community: "survie.test.js"
+community: "discFX.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/discFXjs
 ---
 
 # ref_node_fs
 
 ## Connections
+- [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/survietestjs
+#graphify/concept #graphify/EXTRACTED #community/discFXjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L79"
+community: "leashes.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/leashesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/leashesjs

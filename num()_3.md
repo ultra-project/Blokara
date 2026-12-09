@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-lot6e.test.js"
+source_file: "tests/postes.test.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L27"
+community: "stationAnimations.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/stationAnimationsjs
 ---
 
 # num()
 
 ## Connections
-- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
+- [[postes.test.js]] - `contains` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

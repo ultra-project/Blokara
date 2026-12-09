@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L66"
+community: "LucineGoal"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/LucineGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[GuetteurGoal]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

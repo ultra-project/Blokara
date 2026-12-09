@@ -12,8 +12,8 @@ tags:
 # .tempted()
 
 ## Connections
-- [[dot-canContinue()_21]] - `calls` [EXTRACTED]
-- [[dot-canStart()_25]] - `calls` [EXTRACTED]
+- [[dot-canContinue()_15]] - `calls` [EXTRACTED]
+- [[dot-canStart()_17]] - `calls` [EXTRACTED]
 - [[TemptGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TemptGoal

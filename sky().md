@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elytres.test.js"
 type: "code"
-community: "Player.js"
+community: "items.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/itemsjs
 ---
 
 # sky()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elytres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

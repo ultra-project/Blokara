@@ -1,16 +1,15 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # blockAnimations.test.js
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[BREAK_TIME]] - code - src/render/blockAnimations.js
 - [[FALL_STEP]] - code - src/render/blockAnimations.js
-- [[GRAVITY_DELAY]] - code - src/world/simulation.js
 - [[LAND_TIME]] - code - src/render/blockAnimations.js
 - [[MAX_FALLING]] - code - src/render/blockAnimations.js
 - [[MAX_POPS]] - code - src/render/blockAnimations.js
@@ -21,7 +20,6 @@ members: 17
 - [[bindBlockAnimations()]] - code - src/render/blockAnimations.js
 - [[blockAnimations.js]] - code - src/render/blockAnimations.js
 - [[blockAnimations.test.js]] - code - tests/blockAnimations.test.js
-- [[cubeLight()]] - code - src/render/blockAnimations.js
 - [[easeOutBack()_1]] - code - src/render/blockAnimations.js
 - [[meshAll()]] - code - tests/blockAnimations.test.js
 - [[setup()]] - code - tests/blockAnimations.test.js
@@ -35,20 +33,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_BlockAnimations]]
-- 7 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 6 edges to [[_COMMUNITY_blockIndex]]
-- 4 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_simulation.js]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[blockAnimations.test.js]] - degree 32, connects to 8 communities
-- [[blockAnimations.js]] - degree 25, connects to 7 communities
+- [[blockAnimations.test.js]] - degree 32, connects to 9 communities
+- [[blockAnimations.js]] - degree 25, connects to 6 communities
 - [[setup()]] - degree 4, connects to 2 communities
 - [[bindBlockAnimations()]] - degree 4, connects to 1 community
 - [[easeOutBack()_1]] - degree 3, connects to 1 community

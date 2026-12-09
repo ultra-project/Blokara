@@ -21,8 +21,8 @@ tags:
 - [[heatColor()_1]] - `contains` [EXTRACTED]
 - [[lerp()_2]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_11]] - `contains` [EXTRACTED]
-- [[shadedCube()_1]] - `contains` [EXTRACTED]
+- [[rnd()_12]] - `contains` [EXTRACTED]
+- [[shadedCube()_2]] - `contains` [EXTRACTED]
 - [[sparkRate()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

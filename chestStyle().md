@@ -12,7 +12,7 @@ tags:
 # chestStyle()
 
 ## Connections
-- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]

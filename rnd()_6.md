@@ -1,27 +1,25 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "explosionFX.js"
-location: "L27"
+community: "portalOpening.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/portalOpeningjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-core()]] - `calls` [EXTRACTED]
-- [[dot-explode()]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[cubeDir()]] - `calls` [EXTRACTED]
-- [[dustRing()]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireball()]] - `calls` [EXTRACTED]
-- [[mushroom()_1]] - `calls` [EXTRACTED]
-- [[rubble()]] - `calls` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-burnFrame()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-geyser()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

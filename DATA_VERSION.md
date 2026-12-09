@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # DATA_VERSION
@@ -15,4 +15,4 @@ tags:
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

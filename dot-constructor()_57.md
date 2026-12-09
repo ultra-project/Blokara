@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,18 +1,17 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "balise.test.js"
-location: "L19"
+community: "getItem"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/getItem
 ---
 
 # num()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
-- [[buildPyramid()]] - `calls` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

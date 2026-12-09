@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L149"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

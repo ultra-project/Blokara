@@ -1,22 +1,21 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "keybinds.js"
-location: "L152"
+community: "ChestAnimations"
+location: "L503"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/ChestAnimations
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[dot-update()_36]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-clear()_12]] - `calls` [EXTRACTED]
+- [[dot-dispose()_13]] - `calls` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

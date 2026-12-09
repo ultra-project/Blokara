@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "WaterMaterial.js"
-location: "L6"
+community: "MobArmorFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/MobArmorFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[MobArmorFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

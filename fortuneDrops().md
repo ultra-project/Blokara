@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "abattage.js"
+community: "Player.js"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/Playerjs
 ---
 
 # fortuneDrops()
@@ -20,4 +20,4 @@ tags:
 - [[fellTree()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

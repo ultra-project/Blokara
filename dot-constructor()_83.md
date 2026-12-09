@@ -1,22 +1,24 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L95"
+community: "InventoryScreen"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/InventoryScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

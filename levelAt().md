@@ -1,20 +1,20 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # levelAt()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[isWater()]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -12,13 +12,13 @@ tags:
 # cloudModel()
 
 ## Connections
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
 - [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[nuageon()]] - `calls` [EXTRACTED]
 - [[nuageonnet()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mix

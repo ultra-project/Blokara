@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "Player"
-location: "L286"
+community: "main.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/mainjs

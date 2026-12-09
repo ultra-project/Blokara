@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "introWater.js"
-location: "L56"
+community: "FugitiveGoal"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/FugitiveGoal
 ---
 
 # .start()
 
 ## Connections
-- [[dot-constructor()_110]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
-- [[WaterSim]] - `calls` [EXTRACTED]
-- [[buildCells()]] - `calls` [EXTRACTED]
+- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

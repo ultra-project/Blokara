@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "creatures-lot6e.test.js"
+community: "EntityManager.js"
 location: "L573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/EntityManagerjs
 ---
 
 # canMate()
@@ -18,4 +18,4 @@ tags:
 - [[hybridOf()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

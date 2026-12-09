@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L73"
+community: "ai-merveilles.js"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/ai-merveillesjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[stateOf()]] - `calls` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

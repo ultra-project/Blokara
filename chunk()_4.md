@@ -1,19 +1,19 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "biomes.test.js"
-location: "L17"
+community: "constants.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/constantsjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
 - [[at()_2]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

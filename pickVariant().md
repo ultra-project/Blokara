@@ -12,7 +12,7 @@ tags:
 # pickVariant()
 
 ## Connections
-- [[dot-constructor()_121]] - `calls` [EXTRACTED]
+- [[dot-constructor()_22]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[climateOf()]] - `calls` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]

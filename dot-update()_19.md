@@ -1,17 +1,25 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "discFX.js"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/discFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()]] - `calls` [INFERRED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

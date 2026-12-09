@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L81"
+community: "discFX.js"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/discFXjs
 ---
 
 # .start()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

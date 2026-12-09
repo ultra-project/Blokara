@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fire.js"
-location: "L37"
+community: "crafting.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/craftingjs
 ---
 
 # def()
 
 ## Connections
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[isWater()]] - `calls` [EXTRACTED]
-- [[lavaTick()]] - `calls` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

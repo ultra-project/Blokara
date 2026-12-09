@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L199"
+community: "discFX.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/discFXjs
 ---
 
 # .confetti()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementToast]] - `method` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[dot-start()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

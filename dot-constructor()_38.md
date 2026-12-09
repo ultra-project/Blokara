@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L71"
+community: "Tile"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Tile
 ---
 
 # .constructor()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Tile

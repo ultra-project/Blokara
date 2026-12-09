@@ -1,17 +1,20 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "Player.js"
-location: "L19"
+community: "blocks.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/blocksjs
 ---
 
 # setup()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[EntityManager]] - `calls` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_3]] - `calls` [EXTRACTED]
+- [[seeded()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

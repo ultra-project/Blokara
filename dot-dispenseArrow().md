@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Arrow"
+community: "blockReader.js"
 location: "L655"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrow
+  - community/blockReaderjs
 ---
 
 # .dispenseArrow()
@@ -16,4 +16,4 @@ tags:
 - [[Arrow]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrow
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

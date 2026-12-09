@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "stationAnimations.js"
+community: "heldItem.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/heldItemjs
 ---
 
 # faceTexture()
@@ -16,4 +16,4 @@ tags:
 - [[buildBlockMesh()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

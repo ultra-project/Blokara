@@ -12,7 +12,7 @@ tags:
 # halo()
 
 ## Connections
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

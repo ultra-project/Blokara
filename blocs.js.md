@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocks.js"
+community: "blocs.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blocstestjs
 ---
 
 # blocs.js
@@ -38,7 +38,7 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
-- [[isWater()_3]] - `contains` [EXTRACTED]
+- [[isWater()_2]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[phareActive()]] - `contains` [EXTRACTED]
 - [[phareTick()]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[waxResult()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

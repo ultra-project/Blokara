@@ -1,21 +1,18 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Mob"
-location: "L942"
+community: "PrimedDynamite.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/PrimedDynamitejs
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [INFERRED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-primeDynamite()]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

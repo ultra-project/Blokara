@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-finishPop()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
 - [[dot-meshed()]] - `calls` [EXTRACTED]
 - [[dot-place()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_46]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[easeOutBack()_1]] - `calls` [EXTRACTED]
 

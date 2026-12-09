@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "rampes.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesjs
+  - community/Playerjs
 ---
 
 # rampes.js
@@ -33,4 +33,4 @@ tags:
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[slideVelocity()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

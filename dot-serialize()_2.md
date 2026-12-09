@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Experience"
+community: ".serialize"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/serialize
 ---
 
 # .serialize()
@@ -15,4 +15,4 @@ tags:
 - [[dot-serialize()_3]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/serialize

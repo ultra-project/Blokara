@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L265"
+community: "workbenchAnimations.js"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/workbenchAnimationsjs
 ---
 
 # haloMaterial()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
-- [[haloTexture()_1]] - `calls` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
+- [[halo()]] - `calls` [EXTRACTED]
+- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

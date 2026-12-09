@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "weather.test.js"
-location: "L102"
+community: "keybinds.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/keybindsjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
-- [[run()_13]] - `calls` [INFERRED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

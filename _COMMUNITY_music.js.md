@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # music.js
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[FIRST_DELAY]] - code - src/audio/music.js
@@ -15,6 +15,7 @@ members: 21
 - [[PIANO_HARMONICS]] - code - src/audio/music.js
 - [[SILENCE]] - code - src/audio/music.js
 - [[STEPS_5]] - code - src/audio/music.js
+- [[TRACK_HEARING]] - code - src/audio/music.js
 - [[bell()]] - code - src/audio/music.js
 - [[composePiece()]] - code - src/audio/music.js
 - [[drone()]] - code - src/audio/music.js
@@ -28,6 +29,7 @@ members: 21
 - [[scaleLadder()]] - code - src/audio/music.js
 - [[scheduleEvent()]] - code - src/audio/music.js
 - [[seededRandom()]] - code - src/audio/music.js
+- [[setPannerPosition()]] - code - src/audio/music.js
 - [[wave()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
@@ -38,14 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_audio.test.js]]
-- 5 edges to [[_COMMUNITY_rand]]
-- 3 edges to [[_COMMUNITY_Player.js]]
+- 14 edges to [[_COMMUNITY_audio.test.js]]
+- 6 edges to [[_COMMUNITY_offline.js]]
+- 3 edges to [[_COMMUNITY_discFX.js]]
 - 2 edges to [[_COMMUNITY_synth.js]]
-- 1 edge to [[_COMMUNITY_weatherSounds.js]]
 
 ## Top bridge nodes
-- [[music.js]] - degree 25, connects to 4 communities
+- [[music.js]] - degree 27, connects to 4 communities
 - [[composePiece()]] - degree 9, connects to 3 communities
 - [[scheduleEvent()]] - degree 8, connects to 2 communities
 - [[renderWav()]] - degree 7, connects to 2 communities

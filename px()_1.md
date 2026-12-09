@@ -1,20 +1,20 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "patternIcons.js"
-location: "L16"
+community: "enchantTable.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/enchantTablejs
 ---
 
 # px()
 
 ## Connections
-- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
-- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
-- [[patternIcons.js]] - `contains` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

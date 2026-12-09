@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "Weather"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Weather
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-set()_6]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[dot-restore()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[weather.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

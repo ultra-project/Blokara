@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "patternIcons.js"
+community: "bannerPatterns.js"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/bannerPatternsjs
 ---
 
 # hexRGB()
@@ -21,4 +21,4 @@ tags:
 - [[overlayTrimIcon()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

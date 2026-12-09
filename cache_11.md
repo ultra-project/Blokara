@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/stackIcons.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "patternIcons.js"
-location: "L9"
+community: "blockTextures.js"
+location: "L663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/blockTexturesjs
 ---
 
 # cache
 
 ## Connections
-- [[stackIcons.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

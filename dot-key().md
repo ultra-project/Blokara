@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "gameplay/vegetation.js"
+community: "crafting.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/gameplay/vegetationjs
+  - community/craftingjs
 ---
 
 # .key()
@@ -24,4 +24,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/gameplay/vegetationjs
+#graphify/code #graphify/INFERRED #community/craftingjs

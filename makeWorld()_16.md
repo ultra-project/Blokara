@@ -1,17 +1,17 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "events.js"
-location: "L22"
+community: "getItem"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

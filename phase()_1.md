@@ -12,7 +12,7 @@ tags:
 # phase()
 
 ## Connections
-- [[dot-level()_1]] - `calls` [EXTRACTED]
+- [[dot-level()]] - `calls` [EXTRACTED]
 - [[dot-paint()_1]] - `calls` [EXTRACTED]
 - [[clamp01()_5]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]

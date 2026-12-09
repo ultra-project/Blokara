@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/flammability.js"
 type: "code"
-community: "mesher.js"
+community: "fire.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/firejs
 ---
 
 # flammability.js
@@ -26,4 +26,4 @@ tags:
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/firejs

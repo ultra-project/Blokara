@@ -1,20 +1,25 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L104"
+community: "workbenchAnimations.js"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_45]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
-- [[patterBuffer()]] - `calls` [EXTRACTED]
+- [[dot-start()_25]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[geometryFrom()]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()_1]] - `calls` [EXTRACTED]
+- [[splitWorkbench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

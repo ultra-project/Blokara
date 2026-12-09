@@ -1,20 +1,18 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L47"
+community: "stations.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/stationsjs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_18]] - `calls` [EXTRACTED]
-- [[seeded()_6]] - `calls` [EXTRACTED]
+- [[solid()]] - `indirect_call` [INFERRED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

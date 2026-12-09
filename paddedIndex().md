@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "workbenchAnimations.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/workbenchAnimationsjs
 ---
 
 # paddedIndex()
@@ -29,9 +29,9 @@ tags:
 - [[lightAt()]] - `calls` [EXTRACTED]
 - [[mesh()]] - `calls` [EXTRACTED]
 - [[meshOf()]] - `calls` [EXTRACTED]
-- [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]
 - [[meshOne()_3]] - `calls` [EXTRACTED]
+- [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[meshOne()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

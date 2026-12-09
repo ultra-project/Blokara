@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "survie.test.js"
-location: "L163"
+community: "Quality.js"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Qualityjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_41]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

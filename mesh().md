@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "mesher.js"
+community: "workbenchAnimations.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/workbenchAnimationsjs
 ---
 
 # mesh()
@@ -16,4 +16,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

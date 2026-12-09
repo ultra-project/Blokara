@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "Weather"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_3]] - `calls` [EXTRACTED]
+- [[run()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Weather

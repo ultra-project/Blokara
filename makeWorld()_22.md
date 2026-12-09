@@ -1,17 +1,17 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "balise.test.js"
-location: "L21"
+community: "transport.test.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/transporttestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

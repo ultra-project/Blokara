@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "blockTextures.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/blockTexturesjs
 ---
 
 # TEX_VARIANT
@@ -16,4 +16,4 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -20,6 +20,6 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
-- [[say()_1]] - `contains` [EXTRACTED]
+- [[say()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

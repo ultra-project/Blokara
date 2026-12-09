@@ -2,7 +2,7 @@
 source_file: "src/audio/music.js"
 type: "code"
 community: "music.js"
-location: "L86"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # composePiece()
 
 ## Connections
-- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 - [[music.js]] - `contains` [EXTRACTED]

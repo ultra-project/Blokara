@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/tridentModel.js"
 type: "code"
-community: "tridentModel.js"
+community: "heldItem.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/heldItemjs
 ---
 
 # paintTexture()
 
 ## Connections
-- [[material()]] - `calls` [EXTRACTED]
+- [[material()_1]] - `calls` [EXTRACTED]
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

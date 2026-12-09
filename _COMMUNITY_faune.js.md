@@ -30,15 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_creatures-lot6e.test.js]]
-- 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_bardes.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[faune.js]] - degree 20, connects to 5 communities
+- [[faune.js]] - degree 20, connects to 4 communities
 - [[climateOf()]] - degree 5, connects to 2 communities
 - [[metamorphose()]] - degree 5, connects to 1 community
 - [[tickFaune()]] - degree 4, connects to 1 community

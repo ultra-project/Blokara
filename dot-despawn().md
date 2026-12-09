@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "findGround"
+community: "EntityManager.js"
 location: "L1858"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/EntityManagerjs
 ---
 
 # .despawn()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[shouldDespawnHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -2,7 +2,7 @@
 source_file: "src/audio/index.js"
 type: "code"
 community: "audio.test.js"
-location: "L38"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,15 +13,18 @@ tags:
 
 ## Connections
 - [[dot-getVolume()]] - `calls` [INFERRED]
+- [[dot-pauseTrack()]] - `calls` [INFERRED]
+- [[dot-play()_3]] - `calls` [INFERRED]
 - [[dot-play()_2]] - `calls` [INFERRED]
-- [[dot-play()_1]] - `calls` [INFERRED]
+- [[dot-playTrack()]] - `calls` [INFERRED]
 - [[dot-resume()]] - `calls` [INFERRED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
-- [[dot-start()_31]] - `calls` [INFERRED]
-- [[dot-stop()_31]] - `calls` [INFERRED]
+- [[dot-start()_36]] - `calls` [INFERRED]
+- [[dot-stop()_34]] - `calls` [INFERRED]
 - [[dot-suspend()]] - `calls` [INFERRED]
 - [[Ambience]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `calls` [EXTRACTED]
 - [[Surroundings]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "nature.test.js"
+community: "mannequin.test.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/mannequintestjs
 ---
 
 # SAPLINGS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

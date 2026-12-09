@@ -1,12 +1,12 @@
 ---
 source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "enchantTable.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/enchantTablejs
 ---
 
 # enchantFX.test.js
@@ -35,4 +35,4 @@ tags:
 - [[setup()_6]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

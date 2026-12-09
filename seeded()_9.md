@@ -1,17 +1,21 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L32"
+community: "enchantTable.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/enchantTablejs
 ---
 
 # seeded()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[sigilTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

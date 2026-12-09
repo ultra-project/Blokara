@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L970"
+community: "BlockAnimations"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/BlockAnimations
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_29]] - `calls` [EXTRACTED]
-- [[dot-canStart()_34]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onPlace()_2]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

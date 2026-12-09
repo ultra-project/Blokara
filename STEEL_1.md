@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "tridentModel.js"
-location: "L36"
+community: "particles.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/particlesjs
 ---
 
 # STEEL
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

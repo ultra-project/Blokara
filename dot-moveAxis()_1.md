@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Mob.js"
+community: "PrimedDynamite.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/PrimedDynamitejs
 ---
 
 # .moveAxis()
 
 ## Connections
 - [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

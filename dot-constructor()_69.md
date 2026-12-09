@@ -1,17 +1,19 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "Spring"
-location: "L181"
+community: "NetherGenerator.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spring
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spring
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

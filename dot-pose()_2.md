@@ -12,7 +12,7 @@ tags:
 # .pose()
 
 ## Connections
-- [[dot-light()_3]] - `calls` [EXTRACTED]
+- [[dot-light()_4]] - `calls` [EXTRACTED]
 - [[dot-poseItems()]] - `calls` [EXTRACTED]
 - [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]

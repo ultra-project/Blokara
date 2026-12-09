@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-animateStage()]] - `calls` [EXTRACTED]
 - [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-start()_32]] - `calls` [EXTRACTED]
+- [[dot-start()_28]] - `calls` [EXTRACTED]
 - [[Intro]] - `method` [EXTRACTED]
 - [[easeInOut()]] - `calls` [EXTRACTED]
 

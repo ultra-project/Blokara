@@ -1,12 +1,12 @@
 ---
 source_file: "tests/icones.test.js"
 type: "code"
-community: "Player.js"
+community: "items.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/itemsjs
 ---
 
 # objets
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[icones.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

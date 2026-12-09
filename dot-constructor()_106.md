@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "StationAnimations"
-location: "L329"
+community: "Blast.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/Blastjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/Blastjs

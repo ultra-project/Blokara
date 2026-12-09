@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "minimap.test.js"
-location: "L94"
+community: "PrimedDynamite.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/PrimedDynamitejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

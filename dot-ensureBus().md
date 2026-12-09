@@ -2,7 +2,7 @@
 source_file: "src/audio/music.js"
 type: "code"
 community: "audio.test.js"
-location: "L336"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # .ensureBus()
 
 ## Connections
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_132]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[createMusicBus()]] - `calls` [EXTRACTED]
 

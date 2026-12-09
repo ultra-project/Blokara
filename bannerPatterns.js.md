@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "stations.js"
+community: "bannerPatterns.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/bannerPatternsjs
 ---
 
 # bannerPatterns.js
@@ -28,7 +28,7 @@ tags:
 - [[bannerSig()]] - `contains` [EXTRACTED]
 - [[composeBanner()]] - `contains` [EXTRACTED]
 - [[diag()]] - `contains` [EXTRACTED]
-- [[hash()_5]] - `contains` [EXTRACTED]
+- [[hash()_1]] - `contains` [EXTRACTED]
 - [[hexRGB()_1]] - `contains` [EXTRACTED]
 - [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
 - [[patternAt()]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[stackIcons.js]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

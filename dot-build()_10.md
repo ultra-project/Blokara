@@ -12,10 +12,10 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-constructor()_131]] - `calls` [EXTRACTED]
+- [[dot-constructor()_141]] - `calls` [EXTRACTED]
 - [[dot-keysHtml()]] - `calls` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-open()_10]] - `calls` [EXTRACTED]
 - [[dot-slider()]] - `calls` [EXTRACTED]
 - [[dot-toggle()]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]

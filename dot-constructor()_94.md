@@ -1,19 +1,22 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "explosionFX.js"
-location: "L100"
+community: "Weather"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Weather
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-onStrike()]] - `calls` [INFERRED]
+- [[dot-strike()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
+- [[WeatherState]] - `calls` [EXTRACTED]
+- [[createPrecipLayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Weather

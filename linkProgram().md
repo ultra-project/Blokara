@@ -12,7 +12,7 @@ tags:
 # linkProgram()
 
 ## Connections
-- [[ready()]] - `calls` [EXTRACTED]
+- [[ready()_1]] - `calls` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 

@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L39"
+community: "Simulation"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/Simulation
 ---
 
 # posKey()
 
 ## Connections
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

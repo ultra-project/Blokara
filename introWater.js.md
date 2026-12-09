@@ -15,7 +15,7 @@ tags:
 - [[CELL_EMPTY]] - `contains` [EXTRACTED]
 - [[CELL_FILL]] - `contains` [EXTRACTED]
 - [[CELL_OUTLINE]] - `contains` [EXTRACTED]
-- [[FOAM_1]] - `contains` [EXTRACTED]
+- [[FOAM]] - `contains` [EXTRACTED]
 - [[GLASS]] - `contains` [EXTRACTED]
 - [[INTRO_DURATION]] - `contains` [EXTRACTED]
 - [[INTRO_TIMELINE]] - `contains` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[easeInOut()_1]] - `contains` [EXTRACTED]
 - [[intro.test.js]] - `imports_from` [EXTRACTED]
 - [[phase()_1]] - `contains` [EXTRACTED]
-- [[rng()_3]] - `contains` [EXTRACTED]
+- [[rng()_5]] - `contains` [EXTRACTED]
 - [[smooth()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

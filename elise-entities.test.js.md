@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # elise-entities.test.js
@@ -18,7 +18,7 @@ tags:
 - [[BRIGHT_1]] - `contains` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[COUNSEL]] - `imports` [EXTRACTED]
-- [[DARK]] - `contains` [EXTRACTED]
+- [[DARK_1]] - `contains` [EXTRACTED]
 - [[ELISE_BIOME_IDS]] - `imports` [EXTRACTED]
 - [[ELISE_CIVIL_CAP]] - `imports` [EXTRACTED]
 - [[ELISE_HOSTILE_CAP]] - `imports` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[MODEL_TYPES]] - `imports` [EXTRACTED]
 - [[NETHER_SPAWNS]] - `imports` [EXTRACTED]
 - [[NETHER_TYPES]] - `imports` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[STRUCTURE_SPAWNS]] - `imports` [EXTRACTED]
 - [[SURFACE_TYPES]] - `imports` [EXTRACTED]
@@ -48,10 +48,10 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_1]] - `contains` [EXTRACTED]
+- [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_5]] - `contains` [EXTRACTED]
-- [[makeWorld()_1]] - `contains` [EXTRACTED]
+- [[makeManager()_9]] - `contains` [EXTRACTED]
+- [[makeWorld()_18]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickEliseType()]] - `imports` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
@@ -61,12 +61,12 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollCounsel()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
-- [[seeded()_1]] - `contains` [EXTRACTED]
+- [[run()_9]] - `contains` [EXTRACTED]
+- [[seeded()_7]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

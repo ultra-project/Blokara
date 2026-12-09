@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "stationAnimations.js"
+community: "heldItem.js"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/heldItemjs
 ---
 
 # buildBlockMesh()
@@ -22,4 +22,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[isFlatBlockIcon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

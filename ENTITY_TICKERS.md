@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "attelage.js"
+community: "bardes.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/bardesjs
 ---
 
 # ENTITY_TICKERS
@@ -23,4 +23,4 @@ tags:
 - [[profondeurs.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

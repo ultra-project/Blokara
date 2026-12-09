@@ -1,15 +1,18 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # seeds
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
 - [[crystalline()]] - code - src/world/blockTextures.js
 - [[facets()]] - code - src/world/blockTextures.js
+- [[fbm()]] - code - src/world/blockTextures.js
+- [[fineRock()]] - code - src/world/blockTextures.js
+- [[mushroom()]] - code - src/world/blockTextures.js
 - [[nearest()]] - code - src/world/blockTextures.js
 - [[nuggets()]] - code - src/world/blockTextures.js
 - [[reefStone()]] - code - src/world/blockTextures.js
@@ -26,14 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_blockTextures.js]]
-- 7 edges to [[_COMMUNITY_ramp]]
-- 2 edges to [[_COMMUNITY_hex]]
+- 12 edges to [[_COMMUNITY_ramp]]
+- 12 edges to [[_COMMUNITY_blockTextures.js]]
 - 1 edge to [[_COMMUNITY_Tile]]
 
 ## Top bridge nodes
-- [[seeds()]] - degree 8, connects to 3 communities
-- [[reefStone()]] - degree 6, connects to 3 communities
+- [[seeds()]] - degree 8, connects to 2 communities
+- [[reefStone()]] - degree 6, connects to 2 communities
+- [[fbm()]] - degree 5, connects to 2 communities
+- [[mushroom()]] - degree 5, connects to 2 communities
 - [[nuggets()]] - degree 5, connects to 2 communities
-- [[crystalline()]] - degree 4, connects to 2 communities
-- [[facets()]] - degree 4, connects to 2 communities

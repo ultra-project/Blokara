@@ -12,9 +12,9 @@ tags:
 # PoleSlideFX
 
 ## Connections
-- [[dot-add()_4]] - `method` [EXTRACTED]
-- [[dot-clear()_11]] - `method` [EXTRACTED]
-- [[dot-constructor()_135]] - `method` [EXTRACTED]
+- [[dot-add()_5]] - `method` [EXTRACTED]
+- [[dot-clear()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_136]] - `method` [EXTRACTED]
 - [[dot-contact()]] - `method` [EXTRACTED]
 - [[dot-dispose()_11]] - `method` [EXTRACTED]
 - [[dot-frame()_2]] - `method` [EXTRACTED]

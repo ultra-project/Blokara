@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "blockReader.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/blockReaderjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

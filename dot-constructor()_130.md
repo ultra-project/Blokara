@@ -1,19 +1,22 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "commands.js"
-location: "L5"
+community: "Achievements"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/Achievements
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

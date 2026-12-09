@@ -1,14 +1,23 @@
 ---
 type: community
-members: 16
+members: 25
 ---
 
 # ItemPreview.js
 
-**Members:** 16 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-prepare()]] - code - src/ui/ItemPreview.js
+- [[dot-clear()_8]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_129]] - code - src/ui/ItemPreview.js
+- [[dot-hide()_1]] - code - src/ui/ItemPreview.js
+- [[dot-init()]] - code - src/ui/ItemPreview.js
+- [[dot-loop()]] - code - src/ui/ItemPreview.js
+- [[dot-place()_3]] - code - src/ui/ItemPreview.js
+- [[dot-prepare()_1]] - code - src/ui/ItemPreview.js
+- [[dot-setObject()]] - code - src/ui/ItemPreview.js
+- [[dot-show()_3]] - code - src/ui/ItemPreview.js
+- [[ItemPreview]] - code - src/ui/ItemPreview.js
 - [[ItemPreview.js]] - code - src/ui/ItemPreview.js
 - [[guardShaders()]] - code - src/render/shaderGuard.js
 - [[keep]] - code - src/render/shaderGuard.js
@@ -16,9 +25,9 @@ members: 16
 - [[linkProgram()]] - code - src/render/shaderGuard.js
 - [[linked]] - code - src/render/shaderGuard.js
 - [[nextFrame()]] - code - src/render/shaderGuard.js
-- [[pixelTexture()]] - code - src/render/warmObjects.js
+- [[pixelTexture()_1]] - code - src/render/warmObjects.js
 - [[previewWarmObjects()]] - code - src/ui/AvatarPreview.js
-- [[ready()]] - code - src/render/shaderGuard.js
+- [[ready()_1]] - code - src/render/shaderGuard.js
 - [[sceneWarmObjects()]] - code - src/render/warmObjects.js
 - [[shaderGuard.js]] - code - src/render/shaderGuard.js
 - [[warmModelTypes()]] - code - src/entity/models.js
@@ -33,20 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 7 edges to [[_COMMUNITY_main.js]]
-- 7 edges to [[_COMMUNITY_creatures-lot6e.test.js]]
-- 4 edges to [[_COMMUNITY_ItemPreview]]
-- 4 edges to [[_COMMUNITY_stationAnimations.js]]
+- 14 edges to [[_COMMUNITY_getItem]]
+- 10 edges to [[_COMMUNITY_ItemEntity.js]]
+- 8 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
 - 3 edges to [[_COMMUNITY_models.js]]
-- 3 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_ChestAnimations]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_armorModel.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[ItemPreview.js]] - degree 19, connects to 9 communities
+- [[ItemPreview.js]] - degree 19, connects to 8 communities
 - [[previewWarmObjects()]] - degree 11, connects to 5 communities
-- [[warmObjects.js]] - degree 9, connects to 5 communities
-- [[guardShaders()]] - degree 8, connects to 3 communities
+- [[warmObjects.js]] - degree 9, connects to 4 communities
+- [[ItemPreview]] - degree 13, connects to 3 communities
 - [[shaderGuard.js]] - degree 10, connects to 2 communities

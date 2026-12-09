@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Tile"
-location: "L92"
+community: "Keybinds"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tile
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tile
+#graphify/code #graphify/EXTRACTED #community/Keybinds

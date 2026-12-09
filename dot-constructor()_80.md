@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L63"
+community: "withState"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/withState
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/withState

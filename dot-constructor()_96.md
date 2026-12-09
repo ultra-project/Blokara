@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "mannequins.js"
-location: "L154"
+community: "PrimedDynamite.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/PrimedDynamitejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[woodMaterials()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

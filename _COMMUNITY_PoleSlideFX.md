@@ -8,9 +8,9 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[dot-add()_4]] - code - src/render/poleSlideFX.js
-- [[dot-clear()_11]] - code - src/render/poleSlideFX.js
-- [[dot-constructor()_135]] - code - src/render/poleSlideFX.js
+- [[dot-add()_5]] - code - src/render/poleSlideFX.js
+- [[dot-clear()_10]] - code - src/render/poleSlideFX.js
+- [[dot-constructor()_136]] - code - src/render/poleSlideFX.js
 - [[dot-contact()]] - code - src/render/poleSlideFX.js
 - [[dot-dispose()_11]] - code - src/render/poleSlideFX.js
 - [[dot-frame()_2]] - code - src/render/poleSlideFX.js
@@ -30,8 +30,8 @@ members: 25
 - [[heatColor()_1]] - code - src/render/poleSlideFX.js
 - [[lerp()_2]] - code - src/render/poleSlideFX.js
 - [[poleSlideFX.js]] - code - src/render/poleSlideFX.js
-- [[rnd()_11]] - code - src/render/poleSlideFX.js
-- [[shadedCube()_1]] - code - src/render/poleSlideFX.js
+- [[rnd()_12]] - code - src/render/poleSlideFX.js
+- [[shadedCube()_2]] - code - src/render/poleSlideFX.js
 - [[sparkRate()]] - code - src/render/poleSlideFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -43,11 +43,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[poleSlideFX.js]] - degree 13, connects to 4 communities
+- [[poleSlideFX.js]] - degree 13, connects to 3 communities
 - [[PoleSlideFX]] - degree 17, connects to 1 community
 - [[dot-update()_44]] - degree 6, connects to 1 community

@@ -1,17 +1,19 @@
 ---
-source_file: "tests/abattage.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "abattage.js"
-location: "L12"
+community: "portalOpening.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/portalOpeningjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[abattage.test.js]] - `contains` [EXTRACTED]
+- [[neighborChanged()]] - `calls` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[scene()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

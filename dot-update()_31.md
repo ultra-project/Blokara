@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "rand"
+community: "offline.js"
 location: "L231"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/rand
+  - community/offlinejs
 ---
 
 # .update()
@@ -21,9 +21,9 @@ tags:
 - [[dripSound()]] - `indirect_call` [INFERRED]
 - [[fireSound()]] - `indirect_call` [INFERRED]
 - [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 - [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/rand
+#graphify/code #graphify/INFERRED #community/offlinejs

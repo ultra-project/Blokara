@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Weather"
-location: "L416"
+community: "Achievements"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Achievements
 ---
 
 # .set()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Achievements

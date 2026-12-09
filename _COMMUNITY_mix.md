@@ -13,7 +13,7 @@ members: 15
 - [[fletrisseur()]] - code - src/entity/models.js
 - [[gelisoufre()]] - code - src/entity/models.js
 - [[golem_cuivre()]] - code - src/entity/models.js
-- [[grain()]] - code - src/entity/models.js
+- [[grain()_1]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
 - [[mix()_1]] - code - src/entity/models.js
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_mul]]
 - 2 edges to [[_COMMUNITY_headPainter]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_creatures-lot6e.test.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes

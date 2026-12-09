@@ -2,7 +2,7 @@
 source_file: "src/world/structures/index.js"
 type: "code"
 community: "ChunkWriter"
-location: "L232"
+location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED

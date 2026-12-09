@@ -1,17 +1,17 @@
 ---
-source_file: "tests/abattage.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "abattage.js"
-location: "L40"
+community: "items.js"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/itemsjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[abattage.test.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

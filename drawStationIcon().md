@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawStationIcon"
+community: "mesher.js"
 location: "L1360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawStationIcon
+  - community/mesherjs
 ---
 
 # drawStationIcon()
@@ -23,4 +23,4 @@ tags:
 - [[stationRole()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawStationIcon
+#graphify/code #graphify/EXTRACTED #community/mesherjs

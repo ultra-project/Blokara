@@ -12,7 +12,7 @@ tags:
 # plain()
 
 ## Connections
-- [[insertInto()_1]] - `calls` [EXTRACTED]
+- [[insertInto()]] - `calls` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

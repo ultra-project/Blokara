@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Stats.js"
 type: "code"
-community: "Stats"
+community: "Menus.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Menusjs
 ---
 
 # .save()
 
 ## Connections
-- [[dot-tick()_41]] - `calls` [EXTRACTED]
+- [[dot-tick()_42]] - `calls` [EXTRACTED]
 - [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Menusjs

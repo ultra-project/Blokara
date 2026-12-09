@@ -1,12 +1,12 @@
 ---
 source_file: "tests/portal.test.js"
 type: "code"
-community: "Player.js"
+community: "items.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/itemsjs
 ---
 
 # frame()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[portal.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

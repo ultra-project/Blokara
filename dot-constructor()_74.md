@@ -1,17 +1,25 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "blockIndex"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/blockIndex

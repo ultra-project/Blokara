@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_8]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[neighbourCatch()]] - `calls` [EXTRACTED]

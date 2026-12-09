@@ -15,6 +15,6 @@ tags:
 - [[agesOf()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
-- [[posKey()]] - `calls` [EXTRACTED]
+- [[posKey()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/firejs

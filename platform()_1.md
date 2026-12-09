@@ -1,18 +1,18 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "src/world/structures/asie.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L26"
+community: "structures/index.js"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/structures/indexjs
 ---
 
 # platform()
 
 ## Connections
-- [[makePlayer()_3]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[asie.js]] - `contains` [EXTRACTED]
+- [[planTemple()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

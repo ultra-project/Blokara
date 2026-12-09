@@ -8,10 +8,10 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-constructor()_43]] - code - src/world/blockTextures.js
+- [[dot-constructor()_38]] - code - src/world/blockTextures.js
 - [[dot-each()_1]] - code - src/world/blockTextures.js
 - [[dot-get()_4]] - code - src/world/blockTextures.js
-- [[dot-set()_3]] - code - src/world/blockTextures.js
+- [[dot-set()_4]] - code - src/world/blockTextures.js
 - [[dot-shade()]] - code - src/world/blockTextures.js
 - [[Tile]] - code - src/world/blockTextures.js
 - [[W()]] - code - src/world/blockTextures.js
@@ -30,14 +30,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_blockTextures.js]]
-- 6 edges to [[_COMMUNITY_ramp]]
-- 2 edges to [[_COMMUNITY_hex]]
+- 8 edges to [[_COMMUNITY_ramp]]
 - 1 edge to [[_COMMUNITY_seeds]]
-- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
 
 ## Top bridge nodes
-- [[kelpSide()]] - degree 6, connects to 3 communities
-- [[kelpEnd()]] - degree 5, connects to 3 communities
 - [[coral()]] - degree 4, connects to 3 communities
+- [[kelpSide()]] - degree 6, connects to 2 communities
 - [[W()]] - degree 6, connects to 2 communities
+- [[kelpEnd()]] - degree 5, connects to 2 communities
 - [[Tile]] - degree 7, connects to 1 community

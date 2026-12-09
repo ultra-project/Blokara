@@ -15,7 +15,7 @@ tags:
 - [[dot-measureOpen()]] - `calls` [EXTRACTED]
 - [[dot-splash()_2]] - `calls` [EXTRACTED]
 - [[dot-strike()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weather

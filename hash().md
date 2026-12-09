@@ -1,17 +1,17 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "src/items/armorTrims.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L20"
+community: "armorModel.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/armorModeljs
 ---
 
 # hash()
 
 ## Connections
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

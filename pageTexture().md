@@ -12,11 +12,11 @@ tags:
 # pageTexture()
 
 ## Connections
-- [[canvasTexture()]] - `calls` [EXTRACTED]
+- [[canvasTexture()_1]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[px()]] - `calls` [EXTRACTED]
-- [[seeded()_4]] - `calls` [EXTRACTED]
-- [[shade()]] - `calls` [EXTRACTED]
+- [[px()_1]] - `calls` [EXTRACTED]
+- [[seeded()_9]] - `calls` [EXTRACTED]
+- [[shade()_1]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

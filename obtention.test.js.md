@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "survie.test.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/constantsjs
 ---
 
 # obtention.test.js
@@ -26,7 +26,7 @@ tags:
 - [[ENCHANTMENTS]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports_from` [EXTRACTED]
 - [[FISH_1]] - `imports` [EXTRACTED]
-- [[HAVE_1]] - `contains` [EXTRACTED]
+- [[HAVE]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[JOB_TRADES]] - `imports` [EXTRACTED]
 - [[JUNK]] - `imports` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
 - [[NETHER_LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[SEEDS]] - `imports` [EXTRACTED]
 - [[SHEEP_COLORS]] - `imports` [EXTRACTED]
 - [[SPECIAL]] - `contains` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

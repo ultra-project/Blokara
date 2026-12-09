@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "weatherSounds.js"
+community: "offline.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/offlinejs
 ---
 
 # noiseBuffer()
 
 ## Connections
+- [[dot-build()_7]] - `calls` [EXTRACTED]
 - [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[shared()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[weatherSounds.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

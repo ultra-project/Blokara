@@ -2,7 +2,7 @@
 source_file: "src/world/structures/index.js"
 type: "code"
 community: "ChunkWriter"
-location: "L204"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .place()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
 - [[dot-inside()]] - `calls` [INFERRED]
 - [[dot-plansIn()]] - `calls` [EXTRACTED]
 - [[dot-touches()]] - `calls` [INFERRED]

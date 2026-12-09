@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/mobArmorModel.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "harness.js"
-location: "L158"
+community: "heldItem.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/heldItemjs
 ---
 
 # material()
 
 ## Connections
-- [[crackedScale()]] - `calls` [EXTRACTED]
-- [[mobArmorModel.js]] - `contains` [EXTRACTED]
-- [[syncArmor()]] - `calls` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
+- [[buildTrident()]] - `calls` [EXTRACTED]
+- [[mix()_5]] - `calls` [EXTRACTED]
+- [[paintTexture()]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: "Weather"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()_1]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

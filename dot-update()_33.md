@@ -17,7 +17,7 @@ tags:
 - [[dot-updateElise()_1]] - `calls` [EXTRACTED]
 - [[Hud]] - `method` [EXTRACTED]
 - [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()]] - `calls` [EXTRACTED]
+- [[headingOf()_1]] - `calls` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

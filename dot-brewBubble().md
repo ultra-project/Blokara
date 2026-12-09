@@ -12,7 +12,7 @@ tags:
 # .brewBubble()
 
 ## Connections
-- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]
 

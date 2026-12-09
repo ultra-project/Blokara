@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-ensureRenderer()]] - `indirect_call` [INFERRED]
 - [[dot-get()_4]] - `calls` [EXTRACTED]
-- [[dot-set()_3]] - `calls` [EXTRACTED]
+- [[dot-set()_4]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[kelpSide()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]

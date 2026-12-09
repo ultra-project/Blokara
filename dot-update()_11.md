@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: "bannerPatterns.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/bannerPatternsjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-dispose()_3]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

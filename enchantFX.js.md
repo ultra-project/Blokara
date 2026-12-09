@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "enchanting.js"
+community: "enchantFX.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/enchantFXjs
 ---
 
 # enchantFX.js
@@ -17,7 +17,7 @@ tags:
 - [[drawGlyph()]] - `contains` [EXTRACTED]
 - [[enchantBurstUI()]] - `contains` [EXTRACTED]
 - [[offerRunes()]] - `contains` [EXTRACTED]
-- [[rng()_6]] - `contains` [EXTRACTED]
+- [[rng()_1]] - `contains` [EXTRACTED]
 - [[runeSheetURL()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXjs

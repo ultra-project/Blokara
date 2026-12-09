@@ -18,7 +18,7 @@ tags:
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[person()]] - `calls` [EXTRACTED]
 - [[prevenu_en_fuite()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter
