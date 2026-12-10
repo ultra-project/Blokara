@@ -2278,7 +2278,7 @@ function blockPixel(def, fi, x, y, color, k, flat = false) {
     if (def.pattern === 'farmland') {
       if (fi === 0 && !flat) {
         const ly = py & 3;
-        kk = [0.56, 0.9, 1.12, 0.8][ly] * (0.95 + 0.1 * g);
+        kk = [0.68, 0.92, 1.06, 0.86][ly] * (0.9 + 0.2 * lump) * (0.94 + 0.11 * g);
         if (ly === 2 && hashPix(px >> 1, py, 35) > 0.7) kk *= (px & 1) ? 0.85 : 1.2;
       } else if (py >= 13) kk *= py === 15 ? 0.6 : 0.72;
     }
