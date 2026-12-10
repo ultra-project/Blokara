@@ -2,23 +2,83 @@
 // droit international, lutte contre le terrorisme). Au centre, dans un grand parc, la parcelle de
 // la maison reproduite depuis OpenStreetMap (src/data/elise-osm.json, © contributeurs OSM, ODbL).
 //
+// Sous la ville : l'équitine (minerai propre à Élise, vert pâle et lumineux) en filons dans la pierre.
+// Chaque palais de justice a une salle d'audience (estrade, barre du tribunal, bancs, coffre du greffe)
+// et, par un escalier, des archives souterraines : rayonnages de bibliothèques dans le noir, coffres
+// d'archives et, au centre, la salle des scellés. La barre du tribunal (dans les palais, et au pied de la
+// grande balance du parc) accueille le Recueil du droit qui fait surgir le Grand Contentieux.
+//
 // Tout est une fonction pure de (x, y, z) et de la seed : les bâtiments, arbres et inscriptions
 // chevauchent librement les frontières de chunks, chaque chunk n'écrit que sa partie.
 import osm from '../data/elise-osm.json' with { type: 'json' };
 import { hash2D } from './noise.js';
 import { BLOCK, withState } from './blocks.js';
 import { CHUNK_SIZE as S, MIN_Y, blockIndex } from './constants.js';
+import { CELL, ROAD, WALK, districtOf, DISTRICT_BIOME, streetColumn, sidewalkColumn, blockColumn } from './EliseCity.js';
 
 export const GROUND = 64;            // dessus du sol de la ville
-const CELL = 64;                     // pas de la grille des rues
-const ROAD = 10;                     // largeur des rues (asphalte + marquage)
-const WALK = 3;                      // trottoir
 const PARK = 120;                    // demi-côté du grand parc central
+/** Cristaux d'Élise sur leurs piliers d'obsidienne, aux quatre coins du bassin de la balance (src/gameplay/passage.js). */
+export const ELISE_CRYSTALS = [[-8, -8], [8, -8], [-8, 8], [8, 8]].map(([dx, dz]) => ({ x: dx, y: 64 + 5, z: -60 + dz }));
+export const ARCHIVE_FLOOR = GROUND - 12; // sol des archives souterraines des palais
+const ORE_CELL = 6;                  // grille des filons d'équitine
+
+/**
+ * Butin des coffres d'Élise (même format que LOOT_TABLES de la surface) : greffe des salles d'audience,
+ * archives souterraines, salle des scellés au cœur des archives.
+ */
+export const ELISE_LOOT_TABLES = {
+  greffe_elise: {
+    rolls: [3, 6],
+    entries: [
+      { item: 'ornement_justice', count: [1, 1], weight: 3 },
+      { item: 'papier', count: [3, 12], weight: 25 }, { item: 'dossier', count: [1, 3], weight: 15 },
+      { item: 'livre', count: [1, 3], weight: 10 }, { item: 'code_penal', count: [1, 1], weight: 6 },
+      { item: 'resolution_1373', count: [1, 1], weight: 5 }, { item: 'emeraude', count: [1, 3], weight: 6 },
+      { item: 'pain', count: [1, 3], weight: 8 }, { item: 'eclat_equitine', count: [1, 2], weight: 4 },
+      { item: 'perle_evasion', count: [1, 2], weight: 4 }, { item: 'fruit_lyrette', count: [1, 4], weight: 5 },
+    ],
+  },
+  archives_elise: {
+    rolls: [4, 8],
+    entries: [
+      { item: 'ornement_runes', count: [1, 1], weight: 3 },
+      { item: 'papier', count: [4, 16], weight: 20 }, { item: 'dossier', count: [1, 4], weight: 15 },
+      { item: 'livre', count: [1, 4], weight: 12 }, { item: 'eclat_equitine', count: [1, 4], weight: 10 },
+      { item: 'convention_1999', count: [1, 1], weight: 5 }, { item: 'statut_rome', count: [1, 1], weight: 5 },
+      { item: 'code_penal', count: [1, 1], weight: 4 }, { item: 'resolution_1373', count: [1, 1], weight: 4 },
+      { item: 'emeraude', count: [2, 5], weight: 8 }, { item: 'bibliotheque', count: [1, 2], weight: 3 },
+      { item: 'lanterne', count: [1, 3], weight: 6 }, { item: 'pomme_doree', count: [1, 1], weight: 2 },
+    ],
+  },
+  scelles_elise: {
+    rolls: [4, 7],
+    entries: [
+      { item: 'eclat_equitine', count: [3, 8], weight: 20 }, { item: 'emeraude', count: [3, 9], weight: 15 },
+      { item: 'diamant', count: [1, 3], weight: 8 }, { item: 'lingot_or', count: [2, 6], weight: 8 },
+      { item: 'statut_rome', count: [1, 1], weight: 6 }, { item: 'convention_1999', count: [1, 1], weight: 6 },
+      { item: 'pomme_doree', count: [1, 2], weight: 5 }, { item: 'bloc_equitine', count: [1, 1], weight: 3 },
+      { item: 'epee_equitine', count: [1, 1], weight: 2 }, { item: 'sceau_justice', count: [1, 1], weight: 1 },
+    ],
+  },
+};
+
+/** Hash entier déterministe de (x, y, z) -> [0, 1). */
+function hash3(x, y, z, seed) {
+  let h = (x * 374761393 + y * 1103515245 + z * 668265263 + seed * 1442695041) | 0;
+  h = Math.imul(h ^ (h >>> 13), 1274126177);
+  h ^= h >>> 16;
+  return (h >>> 0) / 4294967296;
+}
 
 export const ELISE_BIOME_NAMES_FR = {
   elise_ville: 'Ville d’Élise',
   elise_parc: 'Parc d’Élise',
   elise_justice: 'Quartier de la Justice',
+  elise_affaires: 'Quartier des Affaires',
+  elise_residences: 'Quartier des Résidences',
+  elise_ateliers: 'Quartier des Ateliers',
+  elise_jardins: 'Square d’Élise',
 };
 
 // --- La parcelle OpenStreetMap ---------------------------------------------------------------
@@ -149,10 +209,64 @@ const LANDMARKS = [
   { kind: 'palais', lines: ['ART 111-3', 'LEGALITE'] },
 ];
 
+// Plan d'un palais, en coordonnées locales de la parcelle (0 à 53) : escalier des archives (une marche par
+// case vers le sud, de la salle d'audience jusqu'au sol des archives), coffres, salle des scellés.
+const STAIR = { x0: 43, x1: 44, z0: 11, z1: 25 };
+const COURT_CHEST = { lx: 8, lz: 8 };
+const ARCHIVE_CHESTS = [{ lx: 9, lz: 12 }, { lx: 40, lz: 32 }, { lx: 12, lz: 36 }];
+const VAULT = { x0: 20, x1: 33, z0: 17, z1: 28, door: 26, chest: { lx: 26, lz: 19 } };
+
+/** Cases d'un massif de lyrette (dx, dy, dz depuis le pied ; `flower` : âge de la fleur), tiré de `r` (0..1). */
+export function lyretteBush(r) {
+  let s = Math.floor(r * 2147483647) || 1;
+  const rnd = () => ((s = (s * 48271) % 2147483647) / 2147483647);
+  const cells = [], taken = new Set();
+  const put = (dx, dy, dz, flower) => { const k = `${dx},${dy},${dz}`; if (taken.has(k)) return false; taken.add(k); cells.push({ dx, dy, dz, flower }); return true; };
+  const trunk = 2 + Math.floor(rnd() * 3);
+  for (let y = 0; y < trunk; y++) put(0, y, 0);
+  const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]].sort(() => rnd() - 0.5).slice(0, 2 + Math.floor(rnd() * 2));
+  for (const [dx, dz] of dirs) {
+    const at = 1 + Math.floor(rnd() * (trunk - 1));
+    const len = 1, up = 1 + Math.floor(rnd() * 3);
+    let x = 0, y = at, z = 0;
+    for (let i = 0; i < len; i++) { x += dx; z += dz; put(x, y, z); }
+    for (let i = 0; i < up; i++) { y++; put(x, y, z); }
+    put(x, y + 1, z, rnd() < 0.6 ? 5 : Math.floor(rnd() * 4));
+  }
+  put(0, trunk, 0, rnd() < 0.5 ? 5 : 1);
+  return cells;
+}
+
 export class EliseGenerator {
   constructor(seed = 1337) {
     this.seed = seed | 0;
     this.dimension = 'elise';
+    this.structures = { chestsInChunk: (cx, cz) => this.chestsInChunk(cx, cz) };
+  }
+
+  /** Coffres des palais de justice dans le chunk (cx, cz) : [{ x, y, z, loot, structure }] (calcul pur). */
+  chestsInChunk(cx, cz) {
+    const out = [];
+    const x0 = cx * S, z0 = cz * S, x1 = x0 + S - 1, z1 = z0 + S - 1;
+    for (let gx = Math.floor(x0 / CELL); gx <= Math.floor(x1 / CELL); gx++) {
+      for (let gz = Math.floor(z0 / CELL); gz <= Math.floor(z1 / CELL); gz++) {
+        for (const c of this.palaisChests(gx, gz)) if (c.x >= x0 && c.x <= x1 && c.z >= z0 && c.z <= z1) out.push(c);
+      }
+    }
+    return out;
+  }
+
+  /** Coffres du palais de l'îlot (gx, gz), ou [] si l'îlot n'est pas un palais. */
+  palaisChests(gx, gz) {
+    const ox = gx * CELL + ROAD, oz = gz * CELL + ROAD;
+    const plot = this.plotOf(ox, oz);
+    if (plot?.landmark?.kind !== 'palais') return [];
+    const at = (c, y, loot) => ({ x: ox + c.lx, y, z: oz + c.lz, loot, structure: 'palais' });
+    return [
+      at(COURT_CHEST, GROUND + 4, 'greffe_elise'),
+      ...ARCHIVE_CHESTS.map((c) => at(c, ARCHIVE_FLOOR + 1, 'archives_elise')),
+      at(VAULT.chest, ARCHIVE_FLOOR + 1, 'scelles_elise'),
+    ].filter((c) => Math.abs(c.x) >= PARK || Math.abs(c.z) >= PARK); // la parcelle mord parfois sur le parc
   }
 
   getHeight() {
@@ -162,7 +276,8 @@ export class EliseGenerator {
   getBiome(x, z) {
     if (Math.abs(x) < PARK && Math.abs(z) < PARK) return 'elise_parc';
     const plot = this.plotOf(x, z);
-    return plot && plot.landmark ? 'elise_justice' : 'elise_ville';
+    if (!plot) return 'elise_ville';
+    return plot.landmark ? 'elise_justice' : DISTRICT_BIOME[plot.district] ?? 'elise_ville';
   }
 
   getBiome3D(x, y, z) {
@@ -179,7 +294,8 @@ export class EliseGenerator {
     const ring = Math.max(Math.abs(gx * CELL + CELL / 2), Math.abs(gz * CELL + CELL / 2)) < PARK + CELL * 1.2;
     const landmark = ring || h < 0.12 ? LANDMARKS[Math.floor(hash2D(gx, gz, this.seed + 405) * LANDMARKS.length)] : null;
     const x0 = gx * CELL + ROAD, z0 = gz * CELL + ROAD, size = CELL - ROAD;
-    return { gx, gz, lx: lx - ROAD, lz: lz - ROAD, x0, z0, size, h, landmark };
+    const district = landmark ? 'justice' : districtOf(gx, gz, this.seed);
+    return { gx, gz, lx: lx - ROAD, lz: lz - ROAD, x0, z0, size, h, landmark, district };
   }
 
   fillChunk(cx, cz, data) {
@@ -189,12 +305,28 @@ export class EliseGenerator {
         const col = (y, id) => { data[blockIndex(lx, y, lz)] = id; };
         // Sous-sol commun.
         col(MIN_Y, BLOCK.ROCHE_MERE);
-        for (let y = MIN_Y + 1; y < GROUND - 3; y++) col(y, BLOCK.PIERRE);
+        for (let y = MIN_Y + 1; y < GROUND - 3; y++) col(y, y < GROUND - 5 && this.oreAt(x, y, z) ? BLOCK.MINERAI_EQUITINE : BLOCK.PIERRE);
         for (let y = GROUND - 3; y < GROUND; y++) col(y, BLOCK.TERRE);
         if (Math.abs(x) < PARK && Math.abs(z) < PARK) this.parkColumn(x, z, col);
         else this.cityColumn(x, z, col);
       }
     }
+  }
+
+  /**
+   * Filons d'équitine : au plus un petit amas (rayon 1 à 1,8) par case de 6×6×6, plus fréquents en
+   * profondeur. Fonction pure de (x, y, z).
+   */
+  oreAt(x, y, z) {
+    const cx = Math.floor(x / ORE_CELL), cy = Math.floor(y / ORE_CELL), cz = Math.floor(z / ORE_CELL);
+    const chance = y < 0 ? 0.03 : 0.015;
+    if (hash3(cx, cy, cz, this.seed + 500) >= chance) return false;
+    const ox = cx * ORE_CELL + 1.5 + hash3(cx, cy, cz, this.seed + 501) * 3;
+    const oy = cy * ORE_CELL + 1.5 + hash3(cx, cy, cz, this.seed + 502) * 3;
+    const oz = cz * ORE_CELL + 1.5 + hash3(cx, cy, cz, this.seed + 503) * 3;
+    const r = 1 + hash3(cx, cy, cz, this.seed + 504) * 0.8;
+    const dx = x + 0.5 - ox, dy = y + 0.5 - oy, dz = z + 0.5 - oz;
+    return dx * dx + dy * dy + dz * dz <= r * r;
   }
 
   // --- Le grand parc et la parcelle -------------------------------------------------------------
@@ -205,6 +337,8 @@ export class EliseGenerator {
     const ring = Math.max(Math.abs(x), Math.abs(z));
     if (ring >= PARK - 6) { col(GROUND, BLOCK.TROTTOIR); return; }
     const nearHouse = x >= HOUSE_BOX.x0 - 14 && x <= HOUSE_BOX.x1 + 14 && z >= HOUSE_BOX.z0 - 14 && z <= HOUSE_BOX.z1 + 14;
+    // Monument : la balance de la justice au nord de la maison, sur un bassin (avant les allées qui le traversent).
+    if (!nearHouse && this.monument(x, z, col)) return;
     if (!nearHouse && (Math.abs(x) <= 2 || Math.abs(z) <= 2)) { col(GROUND, BLOCK.MARBRE_BLANC); this.parkLamp(x, z, col); return; }
 
     // Route OpenStreetMap (rue de la parcelle), en asphalte.
@@ -214,9 +348,8 @@ export class EliseGenerator {
     }
     if (nearHouse) { this.houseColumn(x, z, col); return; }
 
-    // Monument : la balance de la justice au nord de la maison, sur un bassin.
-    if (this.monument(x, z, col)) return;
-    // Arbres (bouleaux au feuillage clair) sur une grille irrégulière.
+    // Arbres (bouleaux au feuillage clair) sur une grille irrégulière, massifs de lyrette entre eux.
+    this.parkLyrette(x, z, col);
     this.parkTree(x, z, col);
   }
 
@@ -224,6 +357,26 @@ export class EliseGenerator {
     if (Math.abs(x) === 2 && Math.abs(z) % 12 === 0 || Math.abs(z) === 2 && Math.abs(x) % 12 === 0) {
       for (let y = GROUND + 1; y <= GROUND + 3; y++) col(y, BLOCK.BARREAUX_FER);
       col(GROUND + 4, BLOCK.LAMPADAIRE);
+    }
+  }
+
+  /** Massifs de lyrette : une tige qui monte, des bras qui partent et remontent, fleurs (souvent fanées) au bout. */
+  parkLyrette(x, z, col) {
+    const G = 13;
+    const gx = Math.floor(x / G), gz = Math.floor(z / G);
+    for (let ax = gx - 1; ax <= gx + 1; ax++) for (let az = gz - 1; az <= gz + 1; az++) {
+      if (hash2D(ax, az, this.seed + 31) > 0.3) continue;
+      const tx = ax * G + 3 + Math.floor(hash2D(ax, az, this.seed + 32) * 7), tz = az * G + 3 + Math.floor(hash2D(ax, az, this.seed + 33) * 7);
+      if (Math.max(Math.abs(tx), Math.abs(tz)) > PARK - 10 || Math.abs(tx) <= 4 || Math.abs(tz) <= 4 || Math.hypot(tx, tz + 60) < 16) continue;
+      const key = `${ax},${az}`;
+      let cells = this.bushes?.get(key);
+      if (!cells) {
+        this.bushes ??= new Map();
+        if (this.bushes.size > 512) this.bushes.clear();
+        cells = lyretteBush(hash2D(ax, az, this.seed + 34));
+        this.bushes.set(key, cells);
+      }
+      for (const c of cells) if (tx + c.dx === x && tz + c.dz === z) col(GROUND + 1 + c.dy, c.flower === undefined ? BLOCK.PLANTE_LYRETTE : withState(BLOCK.FLEUR_LYRETTE, { age: c.flower }));
     }
   }
 
@@ -253,10 +406,18 @@ export class EliseGenerator {
     const dx = x - mx, dz = z - mz, d = Math.hypot(dx, dz);
     if (d > 12.5) return false;
     if (d > 11.5) { col(GROUND, BLOCK.MARBRE_BLANC); col(GROUND + 1, BLOCK.MARBRE_BLANC); return true; }
+    if (Math.abs(dx) === 8 && Math.abs(dz) === 8) {
+      // Piliers d'obsidienne sortant du bassin, coiffés d'un cristal d'Élise (il soigne le Grand Contentieux).
+      for (let y = GROUND; y <= GROUND + 4; y++) col(y, BLOCK.OBSIDIENNE);
+      col(GROUND + 5, BLOCK.CRISTAL_ELISE);
+      return true;
+    }
     if (d > 5.5) { col(GROUND, BLOCK.EAU); return true; }
     col(GROUND, BLOCK.MARBRE_BLANC);
     if (d <= 3.5) col(GROUND + 1, BLOCK.MARBRE_VERT);
     if (d <= 2.5) col(GROUND + 2, BLOCK.MARBRE_BLANC);
+    // Barre du tribunal au pied de la balance, côté sud (face à l'arrivée) : on y pose le Recueil du droit.
+    if (dz === 3 && Math.abs(dx) <= 1) col(GROUND + 2, BLOCK.BARRE_TRIBUNAL);
     // Fléau de la balance : poteau central, traverse en X, deux plateaux suspendus.
     if (dx === 0 && dz === 0) for (let y = GROUND + 3; y <= GROUND + 18; y++) col(y, BLOCK.BLOC_OR);
     if (dz === 0 && Math.abs(dx) <= 8) col(GROUND + 17, BLOCK.BLOC_OR);
@@ -355,60 +516,18 @@ export class EliseGenerator {
   cityColumn(x, z, col) {
     const plot = this.plotOf(x, z);
     if (!plot) {
-      // Rue : asphalte, ligne médiane pointillée, trottoirs le long des parcelles.
       const lx = ((x % CELL) + CELL) % CELL, lz = ((z % CELL) + CELL) % CELL;
-      const ix = lx < ROAD, iz = lz < ROAD;
-      const cross = ix && iz;
-      const mid = (ix && !iz && lx === ROAD >> 1 && lz % 6 < 3) || (iz && !ix && lz === ROAD >> 1 && lx % 6 < 3);
-      col(GROUND, cross || !mid ? BLOCK.ASPHALTE : BLOCK.MARQUAGE_ROUTE);
+      streetColumn(x, z, lx, lz, col, GROUND);
       return;
     }
     const { lx, lz, size } = plot;
-    // Trottoir autour de chaque îlot, avec lampadaires.
     if (lx < WALK || lz < WALK || lx >= size - WALK || lz >= size - WALK) {
-      col(GROUND, BLOCK.TROTTOIR);
-      if ((lx === 1 || lx === size - 2) && lz % 16 === 8 || (lz === 1 || lz === size - 2) && lx % 16 === 8) {
-        for (let y = GROUND + 1; y <= GROUND + 4; y++) col(y, BLOCK.BARREAUX_FER);
-        col(GROUND + 5, BLOCK.LAMPADAIRE);
-      }
+      sidewalkColumn(this, plot, x, z, col, GROUND);
       return;
     }
     col(GROUND, BLOCK.TROTTOIR);
     if (plot.landmark) this.landmarkColumn(plot, x, z, col);
-    else this.towerColumn(plot, x, z, col);
-  }
-
-  /** Tour de bureaux : façade de verre vert clair, poteaux et dalles en béton, toit technique. */
-  towerColumn(plot, x, z, col) {
-    const { lx, lz, size, h, gx, gz } = plot;
-    const inset = 6 + Math.floor(hash2D(gx, gz, this.seed + 406) * 6);
-    const a = inset, bnd = size - 1 - inset;
-    if (lx < a || lz < a || lx > bnd || lz > bnd) {
-      // Esplanade : pelouse et bancs d'arbustes.
-      col(GROUND, BLOCK.BLOC_HERBE);
-      if ((lx + lz) % 7 === 0 && hash2D(x, z, this.seed + 30) < 0.25) col(GROUND + 1, BLOCK.FEUILLES_BOULEAU);
-      return;
-    }
-    const height = 24 + Math.floor(h * h * 120);
-    const top = GROUND + height;
-    const edge = lx === a || lz === a || lx === bnd || lz === bnd;
-    const corner = (lx === a || lx === bnd) && (lz === a || lz === bnd);
-    const white = hash2D(gx, gz, this.seed + 407) < 0.35;
-    const frame = white ? BLOCK.BETON_BLANC : BLOCK.BETON_VERT_CLAIR;
-    for (let y = GROUND + 1; y <= top; y++) {
-      const floorLine = (y - GROUND) % 4 === 0;
-      if (edge) {
-        const pillar = corner || (lx - a) % 5 === 0 && (lz === a || lz === bnd) || (lz - a) % 5 === 0 && (lx === a || lx === bnd);
-        col(y, pillar || floorLine ? frame : BLOCK.VERRE_VERT_CLAIR);
-      } else if (floorLine) {
-        col(y, frame);
-      }
-    }
-    // Toit : rebord et petit édicule.
-    col(top + 1, edge ? frame : 0);
-    if (!edge && Math.abs(lx - (a + bnd) / 2) < 3 && Math.abs(lz - (a + bnd) / 2) < 3) {
-      for (let y = top + 1; y <= top + 3; y++) col(y, frame);
-    }
+    else blockColumn(this, plot, x, z, col, GROUND);
   }
 
   /** Palais de justice (colonnade, fronton, marches) ou tour institutionnelle, avec inscription. */
@@ -426,27 +545,116 @@ export class EliseGenerator {
       return;
     }
     const base = GROUND + 3;
+    if (lz <= front - 6) this.archiveColumn(plot, lx, lz, x, z, col);
     for (let y = GROUND + 1; y <= base; y++) col(y, BLOCK.MARBRE_BLANC);
     const colonnade = lz <= front - 3 && lz >= front - 5;
     const hallTop = base + 14;
+    const mid = (a + bnd) / 2, half = (bnd - a) / 2;
     if (colonnade) {
       if ((lx - a) % 3 === 1) for (let y = base + 1; y <= hallTop; y++) col(y, BLOCK.MARBRE_BLANC);
     } else {
       const edge = lx === a || lx === bnd || lz === a || lz === front - 6;
+      // Grande porte au milieu de la façade, sous la colonnade.
+      const door = lz === front - 6 && Math.abs(lx - mid) < 2.5;
       for (let y = base + 1; y <= hallTop; y++) {
+        if (door && y <= base + 5) continue;
         if (edge) col(y, (y - base) % 5 === 3 && (lx + lz) % 3 === 0 ? BLOCK.VERRE_VERT_CLAIR : BLOCK.MARBRE_BLANC);
-        else if (y === base + 1 && (lx + lz) % 4 === 0) col(y, BLOCK.BIBLIOTHEQUE);
       }
+      if (!edge) this.courtroom(lx, lz, mid, base, hallTop, col);
     }
     // Entablement et fronton triangulaire en marbre vert.
     // Entablement plein au-dessus des colonnes : il porte l'inscription, bien visible.
     const frieze = hallTop + 13;
     for (let y = hallTop + 1; y <= frieze; y++) col(y, y === hallTop + 1 || y === frieze ? BLOCK.MARBRE_VERT : BLOCK.MARBRE_BLANC);
-    const mid = (a + bnd) / 2, half = (bnd - a) / 2;
+    // Plafonniers de la salle d'audience, encastrés sous l'entablement.
+    if (lz > a && lz < front - 6 && lx > a && lx < bnd && (lx - a) % 6 === 3 && (lz - a) % 6 === 3) col(hallTop + 1, BLOCK.LAMPADAIRE);
     const roofH = Math.max(0, Math.round((half - Math.abs(lx - mid)) / 2));
     for (let y = frieze + 1; y <= frieze + roofH; y++) col(y, lz === front - 3 ? BLOCK.MARBRE_BLANC : BLOCK.MARBRE_VERT);
     // Inscription dorée sur l'entablement (face sud), centrée.
     if (lz === front - 3) this.inscription(L.lines, lx, mid, frieze - 1, col);
+  }
+
+  /**
+   * Salle d'audience (intérieur du palais, coordonnées locales de la parcelle) : allée de tapis rouge,
+   * estrade et pupitre du juge au nord, barre du tribunal, bancs du public, rayonnages le long des murs,
+   * coffre du greffe, et l'escalier qui descend aux archives le long du mur est.
+   */
+  courtroom(lx, lz, mid, base, hallTop, col) {
+    const y1 = base + 1;
+    if (this.stairColumn(lx, lz, base, col)) return;
+    // Garde-corps de la trémie de l'escalier.
+    if ((lx === STAIR.x0 - 1 && lz >= STAIR.z0 && lz <= STAIR.z1 + 1) || (lz === STAIR.z1 + 1 && lx >= STAIR.x0 && lx <= STAIR.x1)) {
+      col(y1, BLOCK.BARREAUX_FER);
+      return;
+    }
+    if (Math.abs(lx - mid) < 2.5 && lz >= 18) { col(y1, BLOCK.TAPIS_ROUGE); return; }
+    if (lz >= 8 && lz <= 12 && lx >= 14 && lx <= 39) {
+      col(y1, BLOCK.MARBRE_VERT);                                          // estrade
+      if (lz === 8 && Math.abs(lx - mid) < 1) for (let y = y1 + 1; y <= y1 + 3; y++) col(y, BLOCK.PLANCHES_CHENE_NOIR); // fauteuil
+      return;
+    }
+    if (lz === 13 && lx >= 16 && lx <= 37) { col(y1, BLOCK.PLANCHES_CHENE_NOIR); col(y1 + 1, BLOCK.PLANCHES_CHENE_NOIR); return; }
+    if (lz === 17 && Math.abs(lx - mid) < 1) { col(y1, BLOCK.BARRE_TRIBUNAL); return; }
+    if ((lz - 24) % 3 === 0 && lz >= 24 && lz <= 36 && ((lx >= 10 && lx <= 22) || (lx >= 31 && lx <= 39))) { col(y1, BLOCK.DALLE_CHENE_NOIR); return; }
+    if ((lx === 7 || lx === 46) && lz >= 14 && lz <= 38 && lz % 6 !== 2) { for (let y = y1; y <= y1 + 3; y++) col(y, BLOCK.BIBLIOTHEQUE); return; }
+    if (lx === COURT_CHEST.lx && lz === COURT_CHEST.lz) col(y1, BLOCK.COFFRE);
+  }
+
+  /** Marche de l'escalier des archives en (lx, lz) : pleine sous la marche, vide au-dessus. */
+  stairColumn(lx, lz, base, col) {
+    if (lx < STAIR.x0 || lx > STAIR.x1 || lz < STAIR.z0 || lz > STAIR.z1) return false;
+    const step = base - (lz - STAIR.z0 + 1);
+    for (let y = ARCHIVE_FLOOR; y <= base; y++) col(y, y <= step ? BLOCK.BRIQUES_ARDOISOMBRE : 0);
+    return true;
+  }
+
+  /**
+   * Archives souterraines sous le palais (sol à ARCHIVE_FLOOR, 5 blocs de haut) : murs de briques
+   * d'ardoisombre semés d'équitine, rangées de bibliothèques percées d'allées, toiles dans les coins,
+   * trois coffres d'archives et la salle des scellés (marbre vert et barreaux) au centre.
+   */
+  archiveColumn(plot, lx, lz, x, z, col) {
+    const F = ARCHIVE_FLOOR, top = F + 6;
+    const a = 6, b = 47;
+    const wall = lx === a || lx === b || lz === a || lz === b - 6;
+    const ore = (y, s) => hash3(x, y, z, this.seed + s) < 0.05;
+    if (wall) {
+      for (let y = F; y <= top; y++) col(y, y > F && y < top && ore(y, 510) ? BLOCK.MINERAI_EQUITINE : BLOCK.BRIQUES_ARDOISOMBRE);
+      return;
+    }
+    col(F, BLOCK.PLANCHES_EPICEA);
+    col(top, ore(top, 511) ? BLOCK.MINERAI_EQUITINE : BLOCK.BRIQUES_ARDOISOMBRE);
+    for (let y = F + 1; y < top; y++) col(y, 0);
+    // L'escalier et son palier restent dégagés.
+    if (lx >= STAIR.x0 - 1 && lx <= STAIR.x1 + 1 && lz >= STAIR.z0 && lz <= STAIR.z1 + 3) {
+      if (lx === STAIR.x0 && lz === STAIR.z1 + 3) col(F + 1, BLOCK.LANTERNE);
+      return;
+    }
+    const V = VAULT;
+    if (lx >= V.x0 && lx <= V.x1 && lz >= V.z0 && lz <= V.z1) {
+      const vEdge = lx === V.x0 || lx === V.x1 || lz === V.z0 || lz === V.z1;
+      if (!vEdge) {
+        col(F, BLOCK.MARBRE_BLANC);
+        if (lx === V.chest.lx && lz === V.chest.lz) col(F + 1, BLOCK.COFFRE);
+        return;
+      }
+      const door = lz === V.z1 && (lx === V.door || lx === V.door + 1);
+      for (let y = F + 1; y < top; y++) {
+        if (door && y <= F + 3) continue;
+        col(y, (y === F + 2 || y === F + 3) && (lx + lz) % 2 === 0 ? BLOCK.BARREAUX_FER : BLOCK.MARBRE_VERT);
+      }
+      return;
+    }
+    for (const c of ARCHIVE_CHESTS) if (lx === c.lx && lz === c.lz) { col(F + 1, BLOCK.COFFRE); return; }
+    // Rangées de rayonnages (une toutes les 4 cases), percées d'allées décalées d'une rangée à l'autre.
+    const shelf = (lz - a) % 4 === 0 && lx > a + 1 && lx < b - 1
+      && !(lx >= V.x0 - 1 && lx <= V.x1 + 1 && lz >= V.z0 - 1 && lz <= V.z1 + 1);
+    if (shelf) {
+      const off = Math.floor(hash2D(plot.gx * 31 + lz, plot.gz, this.seed + 512) * 9);
+      if ((lx + off) % 9 > 1) for (let y = F + 1; y <= F + 4; y++) col(y, BLOCK.BIBLIOTHEQUE);
+      return;
+    }
+    if (hash3(x, top - 1, z, this.seed + 513) < 0.035) col(top - 1, BLOCK.TOILE);
   }
 
   institutionTower(plot, L, x, z, col) {

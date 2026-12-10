@@ -18,7 +18,7 @@ export class Vitals {
     this.air = MAX_AIR;
     this.invulnerable = 0;    // s restantes d'invulnérabilité (0,5 s après un coup)
     this.fire = 0;            // s de combustion restantes
-    this.effects = [];        // [{ type: 'faim', seconds }]
+    this.effects = [];        // [{ type: 'faim', seconds }] : voir EFFECTS ci-dessous
     this.lastDamage = null;   // { source, amount, time }
     this.timers = { regen: 0, starve: 0, drown: 0, lava: 0, fire: 0, suffocate: 0, void: 0 };
     this.time = 0;
@@ -30,6 +30,34 @@ export class Vitals {
 
   get canSprint() {
     return this.hunger > 6;
+  }
+
+  /** Effet actif de ce type (le plus long), ou null. */
+  effect(type) {
+    let best = null;
+    for (const e of this.effects) if (e.type === type && e.seconds > 0 && (!best || e.seconds > best.seconds)) best = e;
+    return best;
+  }
+
+  hasEffect(type) {
+    return this.effect(type) !== null;
+  }
+
+  /** Niveau de l'effet actif (0 s'il est absent ; 1 par défaut, 2 pour une balise au pouvoir renforcé). */
+  effectLevel(type) {
+    let lvl = 0;
+    for (const e of this.effects) if (e.type === type && e.seconds > 0) lvl = Math.max(lvl, e.level ?? 1);
+    return lvl;
+  }
+
+  /** Ajoute (ou prolonge) un effet. Les effets instantanés (soin) s'appliquent tout de suite. */
+  addEffect(type, seconds, { amount = 0, level = 1 } = {}) {
+    if (type === 'soin') { this.heal(amount || 4); return; }
+    // Blessure (lot 10) : dégâts magiques immédiats, la résistance ne les arrête pas.
+    if (type === 'blessure') { this.damage(amount || 6, 'magie', { bypass: true }); return; }
+    const cur = this.effect(type);
+    if (cur) { cur.seconds = Math.max(cur.seconds, seconds); if (level > 1 || cur.level) cur.level = Math.max(cur.level ?? 1, level); }
+    else this.effects.push(level > 1 ? { type, seconds, level } : { type, seconds });
   }
 
   addExhaustion(x) {
@@ -48,6 +76,11 @@ export class Vitals {
   damage(amount, source = 'inconnu', { bypass = false } = {}) {
     if (this.dead || amount <= 0) return false;
     if (!bypass && this.invulnerable > 0) return false;
+    // Résistance (balise) : -20 % des coups par niveau, jamais moins d'un demi-cœur.
+    // Carapace : comme une résistance III (IV renforcée).
+    const shell = this.effectLevel('carapace');
+    const res = bypass ? 0 : Math.max(this.effectLevel('resistance'), shell ? 2 + shell : 0);
+    if (res) amount = Math.max(1, Math.round(amount * (1 - 0.2 * res)));
     this.health = Math.max(0, this.health - amount);
     if (!bypass) this.invulnerable = 0.5;
     this.addExhaustion(0.1);
@@ -64,7 +97,8 @@ export class Vitals {
   eat(food, rand = Math.random) {
     this.hunger = Math.min(MAX_HUNGER, this.hunger + food.hunger);
     this.saturation = Math.min(this.hunger, this.saturation + food.saturation);
-    if (food.effect && rand() < food.effect.chance) this.effects.push({ type: food.effect.type, seconds: food.effect.seconds });
+    // addEffect prolonge un effet déjà actif au lieu de l'empiler (deux poisons ne doublaient pas les dégâts, mais s'additionnaient en durée affichée).
+    if (food.effect && rand() < food.effect.chance) this.addEffect(food.effect.type, food.effect.seconds);
   }
 
   /**
@@ -76,18 +110,36 @@ export class Vitals {
     this.invulnerable = Math.max(0, this.invulnerable - dt);
     const t = this.timers;
     if (env.creative) {
+      // Créatif : ni dégâts ni faim, mais les effets des potions (rapidité, saut, vision nocturne…)
+      // durent comme en Survie ; seuls les effets néfastes disparaissent.
       this.air = MAX_AIR;
       this.fire = 0;
-      this.effects = [];
+      for (const e of this.effects) e.seconds -= dt;
+      this.effects = this.effects.filter((e) => e.seconds > 0 && e.type !== 'poison' && e.type !== 'faim' && e.type !== 'deperissement');
       return;
     }
 
-    // Effets (faim : épuisement supplémentaire).
+    // Effets (faim : épuisement supplémentaire ; poison : 1 PV / 1,25 s sans tuer ; régénération : 1 PV / 2,5 s).
     for (const e of this.effects) {
       if (e.type === 'faim') this.addExhaustion(0.1 * dt);
       e.seconds -= dt;
     }
     this.effects = this.effects.filter((e) => e.seconds > 0);
+    if (this.hasEffect('poison')) {
+      t.poison = (t.poison ?? 0) + dt;
+      if (t.poison >= 1.25 / this.effectLevel('poison')) { t.poison = 0; if (this.health > 1) this.damage(1, 'poison', { bypass: true }); }
+    } else t.poison = 0;
+    // Dépérissement : 1 PV toutes les 2 s (plus vite aux niveaux supérieurs), et il peut tuer.
+    if (this.hasEffect('deperissement')) {
+      t.wither = (t.wither ?? 0) + dt;
+      if (t.wither >= 2 / this.effectLevel('deperissement')) { t.wither = 0; this.damage(1, 'deperissement', { bypass: true }); }
+    } else t.wither = 0;
+    if (this.hasEffect('regeneration')) {
+      t.potionRegen = (t.potionRegen ?? 0) + dt;
+      if (t.potionRegen >= 2.5 / this.effectLevel('regeneration')) { t.potionRegen = 0; this.heal(1); }
+    } else t.potionRegen = 0;
+    const fireProof = this.hasEffect('resistance_feu');
+    const breathes = this.hasEffect('respiration');
 
     // Régénération et famine (§7.2).
     if (this.hunger >= 18 && this.health < MAX_HEALTH) {
@@ -111,8 +163,9 @@ export class Vitals {
     } else t.starve = 0;
 
     // Oxygène : 15 s, puis 2 PV par seconde.
-    if (env.headInWater) {
-      this.air = Math.max(0, this.air - dt);
+    if (env.headInWater && !breathes) {
+      // Apnée (casque enchanté) : l'oxygène baisse moins vite.
+      this.air = Math.max(0, this.air - dt / (1 + (env.apnea ?? 0)));
       if (this.air <= 0) {
         t.drown += dt;
         if (t.drown >= 1) { t.drown = 0; this.damage(2, 'noyade', { bypass: true }); }
@@ -127,13 +180,13 @@ export class Vitals {
     if (env.inLava) {
       this.fire = 8;
       t.lava += dt;
-      if (t.lava >= 0.5) { t.lava = 0; this.damage(4, 'lave', { bypass: true }); }
+      if (t.lava >= 0.5) { t.lava = 0; if (!fireProof) this.damage(4, 'lave', { bypass: true }); }
     } else t.lava = 0.5; // premier contact : dégâts immédiats
     if (env.headInWater || env.inWater) this.fire = 0;
     if (this.fire > 0 && !env.inLava) {
       this.fire -= dt;
       t.fire += dt;
-      if (t.fire >= 1) { t.fire = 0; this.damage(1, 'feu', { bypass: true }); }
+      if (t.fire >= 1) { t.fire = 0; if (!fireProof) this.damage(1, 'feu', { bypass: true }); }
     }
 
     // Suffocation (tête dans un bloc plein) : 1 PV / 0,5 s.
@@ -157,6 +210,6 @@ export class Vitals {
   restore(s) {
     if (!s) return;
     for (const k of ['health', 'hunger', 'saturation', 'exhaustion', 'air']) if (typeof s[k] === 'number') this[k] = s[k];
-    if (Array.isArray(s.effects)) this.effects = s.effects;
+    if (Array.isArray(s.effects)) this.effects = s.effects.filter((e) => e && typeof e.type === 'string' && e.seconds > 0);
   }
 }

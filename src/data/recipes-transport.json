@@ -1,0 +1,278 @@
+{
+ "_comment": "Recettes des rails, wagonnets, bateaux et de l'arbalète. Barque : 6 planches de l'essence et 2 bâtons (les avirons). Wagonnet : caisse de planches cerclée de fer, 6 lingots de fer et 2 planches.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "#",
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "bloc_fer"
+   },
+   "result": {
+    "id": "rampe_fer",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X#X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "#": "baton"
+   },
+   "result": {
+    "id": "rail",
+    "count": 16
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X#X",
+    "XAX"
+   ],
+   "key": {
+    "X": "lingot_or",
+    "#": "baton",
+    "A": "eclat_amethyste"
+   },
+   "result": {
+    "id": "rail_propulseur",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "I I",
+    "PIP",
+    "III"
+   ],
+   "key": {
+    "I": "lingot_fer",
+    "P": "#planches"
+   },
+   "result": {
+    "id": "wagonnet",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#X#",
+    "F F",
+    " # "
+   ],
+   "key": {
+    "#": "baton",
+    "X": "lingot_fer",
+    "F": "ficelle"
+   },
+   "result": {
+    "id": "arbalete",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_chene",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_chene",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_epicea",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_epicea",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_bouleau",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_bouleau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_acajou",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_acajou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_acacia",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_acacia",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_chene_noir",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_chene_noir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_cerisier",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_cerisier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_erable",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_erable",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_saule",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_saule",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_sylvelune",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_sylvelune",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_paletuvier",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_paletuvier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_chene_pale",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_chene_pale",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SPS",
+    "P P",
+    "PPP"
+   ],
+   "key": {
+    "P": "planches_peuplier",
+    "S": "baton"
+   },
+   "result": {
+    "id": "bateau_peuplier",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": []
+}

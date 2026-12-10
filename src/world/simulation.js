@@ -31,7 +31,7 @@
 // vide, liquide ou occupée par un bloc non solide (plante, torche), qu'il casse au passage.
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, withState } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y } from './constants.js';
-import { hasRandomTick, randomTick, scheduledTick, neighborChanged } from './behaviors.js';
+import { hasRandomTick, randomTick, scheduledTick, neighborChanged, tickOnSet } from './behaviors.js';
 import { events } from '../events.js';
 
 export const TICKS_PER_SECOND = 20;
@@ -61,7 +61,10 @@ const LEVEL = new Uint8Array(BLOCK_COUNT);    // 0..7 ; 8 = colonne qui tombe
 const SOURCE = new Uint8Array(BLOCK_COUNT);   // liquide source
 const BLOCKED = new Uint8Array(BLOCK_COUNT);  // arrête les liquides et le sable
 /** Plantes que l'eau contourne au lieu de les arracher. */
-const WATERPROOF = new Set(['canne_a_sucre', 'varech']);
+const WATERPROOF = new Set(['canne_a_sucre', 'varech', 'cornichon_mer', 'pointe_concretion', 'lichen_lumineux', 'pointe_soufre', 'amas_resine', 'racines_paletuvier',
+  'petit_cristal_amethyste', 'cristal_moyen_amethyste', 'grand_cristal_amethyste', 'cristal_amethyste']);
+// Coraux morts : ils restent posés au fond de l'eau.
+for (const d of BLOCK_DEFS) if (/^(corail|gorgone)_.*_morte?$/.test(d.key)) WATERPROOF.add(d.key);
 for (let n = 0; n < BLOCK_COUNT; n++) {
   const d = BLOCK_DEFS[n];
   if (d.key === 'eau' || d.key === 'lave') {
@@ -70,6 +73,12 @@ for (let n = 0; n < BLOCK_COUNT; n++) {
     SOURCE[n] = !d.state.falling && d.state.level === 0 ? 1 : 0;
   } else if (d.gravity) KIND[n] = KIND_GRAVITY;
   BLOCKED[n] = d.solid || d.waterlogged || WATERPROOF.has(d.key) ? 1 : 0;
+}
+/** Béton en poudre : numéro du béton qu'il devient au contact de l'eau (0 = aucun). */
+const HARDENS = new Uint16Array(BLOCK_COUNT);
+for (let n = 0; n < BLOCK_COUNT; n++) {
+  const to = BLOCK_DEFS[n].hardensTo;
+  if (to && BLOCK[to.toUpperCase()] !== undefined) HARDENS[n] = BLOCK[to.toUpperCase()];
 }
 /** Numéro du liquide `kind` au niveau 0..7, ou 8 pour la colonne qui tombe. */
 const FLUID = [null, new Uint16Array(9), new Uint16Array(9)];
@@ -363,6 +372,7 @@ export class Simulation {
     const kind = KIND[num];
     if (kind === KIND_LAVA) { if (this.mixLava(x, y, z, num)) return; }
     if (kind !== 0) this.scheduleTick(x, y, z, kind === KIND_GRAVITY ? GRAVITY_DELAY : kind === KIND_WATER ? WATER_TICK_RATE : this.lavaRate());
+    else if (num > 0) { const d = tickOnSet(num); if (d) this.scheduleTick(x, y, z, d); }
     const world = this.world;
     for (let i = 0; i < 6; i++) {
       const nx = x + N6[i][0], ny = y + N6[i][1], nz = z + N6[i][2];
@@ -514,13 +524,22 @@ export class Simulation {
   // --- Gravité ---------------------------------------------------------------------------------
 
   gravityTick(x, y, z, num) {
+    // Béton en poudre : durcit dès qu'il touche de l'eau (au repos comme en tombant dedans).
+    if (HARDENS[num]) {
+      for (let i = 0; i < 6; i++) {
+        if (KIND[this.get(x + N6[i][0], y + N6[i][1], z + N6[i][2])] !== KIND_WATER) continue;
+        this.world.setBlock(x, y, z, HARDENS[num]);
+        return;
+      }
+    }
     const b = this.get(x, y - 1, z);
-    if (blocked(b)) return;
+    // block:settle / block:fall : seulement pour l'affichage (chute animée, render/blockAnimations.js).
+    if (blocked(b)) { events.emit('block:settle', { x, y, z, num }); return; }
     // La case quittée devient de l'air (les liquides voisins la rempliront), puis le bloc prend
     // la place du dessous : son arrivée programme le tick suivant, et le départ réveille le bloc
     // du dessus (une colonne de sable descend d'un seul tenant).
     this.world.setBlock(x, y, z, AIR);
-    this.replace(x, y - 1, z, KIND[b] !== 0 ? AIR : b, num, 'gravity');
+    if (this.replace(x, y - 1, z, KIND[b] !== 0 ? AIR : b, num, 'gravity')) events.emit('block:fall', { x, y, z, num });
   }
 
   // --- Sauvegarde ------------------------------------------------------------------------------

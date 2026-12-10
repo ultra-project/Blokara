@@ -1,0 +1,340 @@
+{
+ "_comment": "Recettes du lot 6 : motifs de bannière, gabarits d'ornement et d'amélioration (copies).",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_bourgs",
+    "B": "briques"
+   },
+   "result": {
+    "id": "ornement_bourgs",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_galeries",
+    "B": "ardoisombre_taillee"
+   },
+   "result": {
+    "id": "ornement_galeries",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_carriers",
+    "B": "pierre_taillee"
+   },
+   "result": {
+    "id": "ornement_carriers",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_pagodes",
+    "B": "terre_cuite"
+   },
+   "result": {
+    "id": "ornement_pagodes",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_sables",
+    "B": "gres"
+   },
+   "result": {
+    "id": "ornement_sables",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_cryptes",
+    "B": "gres"
+   },
+   "result": {
+    "id": "ornement_cryptes",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_cachots",
+    "B": "pierre_taillee"
+   },
+   "result": {
+    "id": "ornement_cachots",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_citadelles",
+    "B": "briques_ardentes"
+   },
+   "result": {
+    "id": "ornement_citadelles",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_remparts",
+    "B": "briques_ardentes"
+   },
+   "result": {
+    "id": "ornement_remparts",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_braises",
+    "B": "roche_ardente"
+   },
+   "result": {
+    "id": "ornement_braises",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_justice",
+    "B": "bloc_quartz"
+   },
+   "result": {
+    "id": "ornement_justice",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_abimes",
+    "B": "ardoisombre_taillee"
+   },
+   "result": {
+    "id": "ornement_abimes",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_vents",
+    "B": "bloc_concretion"
+   },
+   "result": {
+    "id": "ornement_vents",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_marees",
+    "B": "recifite"
+   },
+   "result": {
+    "id": "ornement_marees",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_sylves",
+    "B": "bloc_mousse"
+   },
+   "result": {
+    "id": "ornement_sylves",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "ornement_runes",
+    "B": "bloc_amethyste"
+   },
+   "result": {
+    "id": "ornement_runes",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "DOD",
+    "DBD",
+    "DDD"
+   ],
+   "key": {
+    "D": "diamant",
+    "O": "gabarit_equitine",
+    "B": "roche_ardente"
+   },
+   "result": {
+    "id": "gabarit_equitine",
+    "count": 2
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "papier",
+    "crane_fletri"
+   ],
+   "result": {
+    "id": "motif_crane",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "coquelicot"
+   ],
+   "result": {
+    "id": "motif_fleur",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "pomme_doree"
+   ],
+   "result": {
+    "id": "motif_soleil",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "briques"
+   ],
+   "result": {
+    "id": "motif_maconnerie",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "lianes"
+   ],
+   "result": {
+    "id": "motif_dentelle",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "boussole"
+   ],
+   "result": {
+    "id": "motif_rose_vents",
+    "count": 1
+   }
+  }
+ ]
+}

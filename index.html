@@ -4,98 +4,165 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blokara</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/brand/icon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/brand/icon-64.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/brand/icon-192.png" />
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#171a24" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Nunito:wght@400;700;800;900&display=swap" />
+    <!-- Polices chargées sans bloquer l'affichage : le jeu démarre avec les polices système, puis bascule. -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
     <link rel="stylesheet" href="/src/ui/style.css" />
+    <link rel="stylesheet" href="/src/ui/intro.css" />
+    <link rel="stylesheet" href="/src/ui/loading.css" />
+    <link rel="stylesheet" href="/src/ui/achievements.css" />
   </head>
   <body>
-    <div id="crosshair"></div>
+    <!-- HUD ----------------------------------------------------------------------- -->
+    <div id="crosshair"><span></span></div>
     <div id="debug" class="hidden"></div>
-    <div id="toast"></div>
     <div id="attack-charge"><span></span></div>
     <div id="hurt"></div>
+    <div id="vignette"></div>
 
-    <!-- HUD : nom de l'objet, barres, barre des blocs -->
+    <div id="hud-top">
+      <div id="hud-info" class="hud-text">
+        <span id="hud-time"></span>
+        <span id="hud-coords" class="hidden"></span>
+        <span id="hud-fps" class="hidden"></span>
+      </div>
+      <div id="compass" aria-hidden="true"><div class="compass-strip"></div><span class="compass-needle"></span></div>
+    </div>
+    <div id="minimap" aria-hidden="true"><canvas></canvas><span class="minimap-n">N</span></div>
+    <div id="worldmap" class="hidden"></div>
+    <div id="place-title"><small></small><strong></strong></div>
+    <div id="toasts"></div>
+    <div id="pickups"></div>
+
     <div id="hud-bottom">
-      <div id="item-name" class="label-paper"></div>
+      <div id="item-name"></div>
       <section id="bars"></section>
       <nav id="hotbar"></nav>
-    </div>
-
-    <!-- Écran de mort -->
-    <div id="death" class="modal hidden">
-      <div class="death-card">
-        <div class="plank"><span class="nail"></span><h1>Tu es mort</h1><span class="nail"></span></div>
-        <div class="death-paper">
-          <div class="skull" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="44" height="44"><path fill="#f6e6cb" d="M12 2C7 2 4 5.6 4 10c0 2.7 1.3 4.6 3 5.6V19a1 1 0 0 0 1 1h1v-2h2v2h2v-2h2v2h1a1 1 0 0 0 1-1v-3.4c1.7-1 3-2.9 3-5.6 0-4.4-3-8-8-8Zm-3.5 11A2 2 0 1 1 8.5 9a2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
-          </div>
-          <h2 id="death-cause"></h2>
-          <p id="death-detail"></p>
-          <button id="respawn-btn" class="btn btn-paper">Réapparaître</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Menu pause -->
-    <div id="pause" class="modal hidden">
-      <div class="scroll">
-        <div class="scroll-rod"></div>
-        <div class="scroll-paper">
-          <h1>Pause</h1>
-          <button id="resume-btn" class="btn btn-teal">Reprendre</button>
-          <button id="options-btn" class="btn btn-gold">Options</button>
-          <button id="quit-btn" class="btn btn-red">Sauvegarder et quitter</button>
-        </div>
-        <div class="scroll-rod"></div>
-      </div>
-    </div>
-
-    <!-- Options -->
-    <div id="options" class="modal hidden">
-      <div class="frame options-frame">
-        <div class="plank gold"><span class="nail"></span><h1>Options</h1><span class="nail"></span></div>
-        <button class="close-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22"><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
-        <div class="wood"><section class="paper"><div class="box opt-body"></div></section></div>
-      </div>
     </div>
 
     <!-- Commandes -->
     <div id="chat"><div class="chat-log"></div><input type="text" maxlength="256" placeholder="Tape une commande (/aide)" autocomplete="off" spellcheck="false"></div>
 
-    <!-- Écran titre / chargement -->
-    <div id="overlay" class="modal">
-      <div class="frame title-frame">
-        <div class="plank"><span class="nail"></span><h1>Blokara</h1><span class="nail"></span></div>
-        <div class="wood"><section class="paper">
-          <p id="overlay-status"></p>
-          <div id="progress"><div id="progress-bar"></div></div>
-          <p id="overlay-world"></p>
-          <div class="box">
-            <span class="box-title">Contrôles</span>
-            <table class="controls">
-              <tr><td>ZQSD / WASD</td><td>Se déplacer</td></tr>
-              <tr><td>Espace</td><td>Sauter · double appui en Créatif : voler</td></tr>
-              <tr><td>Ctrl ou double avant</td><td>Sprinter</td></tr>
-              <tr><td>Maj</td><td>S'accroupir (ne tombe pas des bords) · descendre en vol</td></tr>
-              <tr><td>Clic gauche (maintenu)</td><td>Casser · frapper</td></tr>
-              <tr><td>Clic droit</td><td>Poser · ouvrir établi, fourneau, coffre · manger (maintenir)</td></tr>
-              <tr><td>Clic molette</td><td>Choisir le bloc visé</td></tr>
-              <tr><td>1–9, molette</td><td>Barre des blocs</td></tr>
-              <tr><td>E</td><td>Inventaire</td></tr>
-              <tr><td>A (AZERTY) / Q (QWERTY)</td><td>Jeter l'objet tenu (Ctrl : toute la pile)</td></tr>
-              <tr><td>G</td><td>Basculer Survie / Créatif</td></tr>
-              <tr><td>T ou /</td><td>Commandes (/aide, /give, /gamemode, /time, /tp…)</td></tr>
-              <tr><td>F1 · F3 · N</td><td>Masquer l'interface · Débogage · Accélérer le temps</td></tr>
-            </table>
-          </div>
-          <div class="new-world">
-            <input id="seed-input" type="text" />
-            <button id="new-world-btn" class="btn btn-small"></button>
-          </div>
-        </section></div>
+    <!-- Écran de mort --------------------------------------------------------------- -->
+    <div id="death" class="modal hidden">
+      <div class="death-card">
+        <div class="death-skull" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="56" height="56"><path fill="currentColor" d="M12 2C7 2 4 5.6 4 10c0 2.7 1.3 4.6 3 5.6V19a1 1 0 0 0 1 1h1v-2h2v2h2v-2h2v2h1a1 1 0 0 0 1-1v-3.4c1.7-1 3-2.9 3-5.6 0-4.4-3-8-8-8Zm-3.5 11A2 2 0 1 1 8.5 9a2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
+        </div>
+        <h1>Tu es mort</h1>
+        <h2 id="death-cause"></h2>
+        <p id="death-detail"></p>
+        <dl id="death-stats" class="stat-row"></dl>
+        <div class="death-actions">
+          <button id="respawn-btn" class="btn btn-primary btn-wide">Réapparaître</button>
+          <button id="death-menu-btn" class="btn btn-ghost">Menu principal</button>
+        </div>
       </div>
+    </div>
+
+    <!-- Menu pause ------------------------------------------------------------------ -->
+    <div id="pause" class="modal hidden">
+      <div class="pause-layout">
+        <div class="panel pause-panel">
+          <header class="panel-head"><span class="panel-icon" data-icon="pause"></span><h1>Pause</h1></header>
+          <div class="panel-body menu-list">
+            <button id="resume-btn" class="btn btn-primary btn-wide" data-icon="play">Reprendre</button>
+            <button id="options-btn" class="btn btn-wide" data-icon="gear">Options</button>
+            <button id="pause-controls-btn" class="btn btn-wide" data-icon="keys">Commandes</button>
+            <button id="pause-stats-btn" class="btn btn-wide" data-icon="chart">Statistiques</button>
+            <button id="quit-btn" class="btn btn-danger btn-wide" data-icon="door">Sauvegarder et quitter</button>
+          </div>
+        </div>
+        <aside class="panel pause-side">
+          <header class="panel-head small"><h2>Carnet de route</h2></header>
+          <div class="panel-body" id="pause-info"></div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Options --------------------------------------------------------------------- -->
+    <div id="options" class="modal hidden">
+      <div class="panel options-panel">
+        <header class="panel-head"><span class="panel-icon" data-icon="gear"></span><h1>Options</h1>
+          <button class="close-btn" data-close aria-label="Fermer"></button></header>
+        <nav class="seg-tabs opt-tabs"></nav>
+        <div class="panel-body opt-body"></div>
+        <footer class="panel-foot"><button class="btn btn-ghost btn-small" data-reset>Valeurs par défaut</button>
+          <button class="btn btn-primary btn-small" data-close>Terminé</button></footer>
+      </div>
+    </div>
+
+    <!-- Fenêtres génériques (commandes, statistiques, confirmation) ------------------ -->
+    <div id="sheet" class="modal hidden"></div>
+
+    <!-- Écran titre ----------------------------------------------------------------- -->
+    <div id="overlay" class="modal title-screen">
+      <div class="title-sky" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="title-layout">
+        <div class="title-left">
+          <div class="logo" aria-label="Blokara">
+            <img class="logo-img" src="/brand/logo.webp" alt="Blokara" width="960" height="420" draggable="false" />
+            <div id="splash" class="splash"></div>
+          </div>
+          <div class="title-view" data-view="main">
+            <div class="menu-list">
+              <button id="play-btn" class="btn btn-primary btn-wide btn-big" data-icon="play" disabled>
+                <span class="play-label">Chargement…</span><span class="btn-progress"><span id="progress-bar"></span></span>
+              </button>
+              <button id="worlds-btn" class="btn btn-wide" data-icon="globe">Mondes</button>
+              <button id="title-options-btn" class="btn btn-wide" data-icon="gear">Options</button>
+              <div class="btn-pair">
+                <button id="title-controls-btn" class="btn" data-icon="keys">Commandes</button>
+                <button id="credits-btn" class="btn" data-icon="heart">Crédits</button>
+              </div>
+            </div>
+          </div>
+          <div class="title-view hidden" data-view="worlds"></div>
+        </div>
+        <aside class="title-right">
+          <div class="panel world-card">
+            <header class="panel-head small"><h2>Monde actuel</h2><span id="world-badge" class="badge"></span></header>
+            <div class="panel-body">
+              <p id="overlay-world"></p>
+              <p id="overlay-status"></p>
+              <div id="progress" class="hidden"></div>
+              <div class="tip"><span class="tip-label">Astuce</span><p id="tip-text"></p></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <footer class="title-foot"><span>Blokara <b id="version"></b></span><span>Clique sur « Jouer » ou appuie sur Entrée</span></footer>
+    </div>
+
+    <!-- Chargement du monde (src/ui/LoadingScreen.js) : une île de cubes se construit pendant la génération. -->
+    <div id="loading" class="hidden" aria-live="polite">
+      <img class="loading-logo" src="/brand/logo.webp" alt="Blokara" width="960" height="420" draggable="false" />
+      <canvas class="loading-island" aria-hidden="true"></canvas>
+      <div class="loading-status">
+        <div class="loading-line"><span class="loading-label">Chargement du monde</span><span class="loading-percent">30 %</span></div>
+        <span class="loading-bar"></span>
+        <button class="btn btn-primary btn-big loading-enter" data-icon="play">Entrer dans le monde</button>
+        <span class="loading-hint">ou appuie sur Entrée</span>
+      </div>
+      <div class="loading-foot">
+        <div class="loading-world"><b></b><small></small></div>
+        <div class="loading-tip"><span>ASTUCE</span><p></p></div>
+      </div>
+    </div>
+
+    <!-- Animation d'ouverture (src/ui/Intro.js) : le logo se remplit d'eau, puis file sur l'écran titre. -->
+    <div id="intro" aria-hidden="true">
+      <div class="intro-backdrop"></div>
+      <div class="intro-stage"></div>
+      <div class="intro-caption"><span class="intro-label">Chargement…</span><span class="intro-bar"></span></div>
+      <div class="intro-skip">Clic ou touche pour passer</div>
     </div>
     <script type="module" src="/src/main.js"></script>
   </body>

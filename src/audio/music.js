@@ -9,6 +9,7 @@
 // La composition (composePiece) est une fonction pure : une liste de notes datées, tirée d'une
 // graine. Le rendu (scheduleEvent) fabrique chaque note avec des oscillateurs : aucun fichier
 // audio, aucune mélodie existante — seulement des marches aléatoires sur une gamme.
+// Exception : un disque enregistré (`disc.src` dans items.json) joue son fichier (playTrack).
 import { wave } from './synth.js';
 
 /** Générateur pseudo-aléatoire à graine (mulberry32). */
@@ -44,6 +45,17 @@ export const MOODS = {
     scale: [0, 3, 5, 7, 10], roots: [38, 40, 41, 43, 36], bpm: [38, 46],
     prog: [[0, 0, -2, 0], [0, 3, 0, -2], [0, -4, 0, 0]],
     register: [53, 77], density: 0.3, sparkle: 0.22, bass: 0.25, drone: true,
+  },
+  // Ambiances réservées aux disques de musique.
+  vif: {
+    scale: [0, 2, 4, 5, 7, 9, 11], roots: [50, 52, 55, 57], bpm: [84, 104],
+    prog: [[0, 5, 7, 0], [0, -3, 5, 7], [0, 7, -3, 5]],
+    register: [64, 88], density: 0.9, sparkle: 0.2, bass: 0.75, drone: false,
+  },
+  songe: {
+    scale: [0, 2, 4, 7, 9], roots: [44, 46, 49, 51], bpm: [50, 60],
+    prog: [[0, -3, 5, 0], [0, 5, -3, 7], [0, 7, 5, -3]],
+    register: [60, 84], density: 0.55, sparkle: 0.5, bass: 0.4, drone: true,
   },
 };
 
@@ -303,13 +315,20 @@ export function createMusicBus(ctx, { reverbSeconds = 2.6, wet = 0.55 } = {}) {
 export const SILENCE = [120, 360];
 const FIRST_DELAY = [15, 45];
 const LOOKAHEAD = 1.5; // s : les notes sont programmées un peu à l'avance
+/** Distance (en blocs) à laquelle un disque enregistré s'éteint tout à fait. */
+export const TRACK_HEARING = 48;
+
+function setPannerPosition(p, x, y, z) {
+  if (p.positionX) { p.positionX.value = x; p.positionY.value = y; p.positionZ.value = z; } else p.setPosition(x, y, z);
+}
 
 export class MusicDirector {
   /** @param engine AudioEngine */
   constructor(engine, { random = Math.random } = {}) {
     this.engine = engine;
     this.random = random;
-    this.state = 'silence'; // 'silence' | 'morceau'
+    this.state = 'silence'; // 'silence' | 'morceau' | 'disque' (fichier audio d'un disque)
+    this.track = null;
     this.wait = FIRST_DELAY[0] + random() * (FIRST_DELAY[1] - FIRST_DELAY[0]);
     this.piece = null;
     this.cursor = 0;      // prochain événement à programmer
@@ -351,8 +370,88 @@ export class MusicDirector {
     return this.piece;
   }
 
+  /**
+   * Joue un vrai fichier audio (disque enregistré) depuis le tourne-disque en (x, y, z).
+   * Le fichier est lu en flux par un <audio> : rien n'est téléchargé avant la première écoute, et
+   * rien n'est décodé d'un bloc (le jeu ne gèle pas). Le son passe par un analyseur (pour les effets
+   * visuels, voir spectrum()) puis par un panoramique : on l'entend depuis le tourne-disque.
+   */
+  playTrack(url, pos = null) {
+    if (!this.engine.running) return false;
+    const ctx = this.engine.ctx;
+    this.stop(0.5);
+    const t = this.ensureTrack();
+    if (!t) return false;
+    if (t.url !== url) { t.el.src = url; t.url = url; } else t.el.currentTime = 0;
+    if (pos) setPannerPosition(t.panner, pos.x + 0.5, pos.y + 0.5, pos.z + 0.5);
+    t.gain.gain.cancelScheduledValues(ctx.currentTime);
+    t.gain.gain.setValueAtTime(0, ctx.currentTime);
+    t.gain.gain.linearRampToValueAtTime(1, ctx.currentTime + 0.4);
+    clearTimeout(t.pauseTimer);
+    t.el.play().catch((err) => {
+      if (err?.name === 'AbortError') return; // un autre play()/pause() a pris la main
+      console.warn('Disque illisible', url, err);
+      if (this.track === t && this.state === 'disque') this.endTrack();
+    });
+    this.state = 'disque';
+    this.played++;
+    return true;
+  }
+
+  /** Lecteur du disque enregistré : <audio> → analyseur → panoramique → gain → bus de la musique. */
+  ensureTrack() {
+    if (this.track) return this.track;
+    const Audio = globalThis.Audio;
+    const ctx = this.engine.ctx;
+    if (!Audio || !ctx?.createMediaElementSource) return null;
+    const el = new Audio();
+    el.preload = 'auto';
+    const source = ctx.createMediaElementSource(el);
+    const analyser = ctx.createAnalyser();
+    analyser.fftSize = 512;
+    analyser.smoothingTimeConstant = 0.55;
+    const panner = ctx.createPanner();
+    panner.panningModel = 'equalpower';
+    panner.distanceModel = 'linear';
+    panner.refDistance = 4;
+    panner.maxDistance = TRACK_HEARING;
+    panner.rolloffFactor = 1;
+    const gain = ctx.createGain();
+    source.connect(analyser).connect(panner).connect(gain).connect(this.engine.bus('musique'));
+    this.track = { el, analyser, panner, gain, url: null, data: new Uint8Array(analyser.frequencyBinCount), pauseTimer: 0 };
+    return this.track;
+  }
+
+  /** Spectre du disque qui joue (octets 0..255, graves d'abord), ou null. */
+  spectrum() {
+    if (this.state !== 'disque' || !this.track) return null;
+    this.track.analyser.getByteFrequencyData(this.track.data);
+    return this.track.data;
+  }
+
+  /** Onglet caché : le contexte est suspendu, mais un <audio> continuerait d'avancer en silence. */
+  pauseTrack(paused) {
+    if (this.state !== 'disque' || !this.track) return;
+    if (paused) this.track.el.pause();
+    else this.track.el.play().catch(() => {});
+  }
+
+  endTrack() {
+    this.state = 'silence';
+    this.wait = SILENCE[0] + this.random() * (SILENCE[1] - SILENCE[0]);
+  }
+
   /** Arrête le morceau en cours par un fondu de `fade` secondes. */
   stop(fade = 2) {
+    if (this.state === 'disque') {
+      const t = this.track, ctx = this.engine.ctx;
+      t.gain.gain.cancelScheduledValues(ctx.currentTime);
+      t.gain.gain.setTargetAtTime(0, ctx.currentTime, fade / 4);
+      clearTimeout(t.pauseTimer);
+      t.pauseTimer = setTimeout(() => t.el.pause(), fade * 1000 + 200);
+      this.endTrack();
+      return;
+    }
     if (this.state !== 'morceau') return;
     const ctx = this.engine.ctx;
     const g = this.pieceGain;
@@ -371,6 +470,10 @@ export class MusicDirector {
   update(dt, env) {
     if (!this.engine.running) return;
     const now = this.engine.ctx.currentTime;
+    if (this.state === 'disque') {
+      if (this.track.el.ended || this.track.el.error) this.endTrack();
+      return;
+    }
     if (this.state === 'silence') {
       this.wait -= dt;
       // Volume de musique à zéro : on ne compose rien, on réessaiera plus tard.

@@ -189,13 +189,20 @@ test('butin : objets connus, quantités dans les bornes', () => {
   assert.deepEqual(rollLoot('vache', () => 0.999), [{ id: 'cuir', count: 2 }, { id: 'boeuf_cru', count: 3 }]);
 });
 
-test('points de vie des 20 créatures', () => {
-  const hp = Object.fromEntries(Object.entries(SPECIES).filter(([, s]) => !s.nether && !s.elise).map(([k, s]) => [k, s.hp]));
-  assert.deepEqual(hp, {
+test('points de vie des 58 premières créatures de surface', () => {
+  // Les créatures ajoutées ensuite (lot 6 : tests/creatures-lot6.test.js) ont leurs propres tests.
+  const expected = {
     vache: 10, cochon: 10, mouton: 8, poulet: 4, lapin: 3, chevre: 10, renard: 10, perroquet: 6, tortue: 30,
     villageois: 20, poisson: 3, calmar: 10, chauve_souris: 6, loup: 8, ours_polaire: 30,
+    cerf: 14, canard: 4, herisson: 6, papillon: 2, moussard: 12,
+    cheval: 22, ane: 18, chat: 10, panda: 20, tatou: 12, dromadaire: 32, lama: 20, grenouille: 8, abeille: 10,
+    dauphin: 10, axolotl: 14,
+    beluga: 14, orque: 30, baleine: 80, requin: 20, raie: 16, meduse: 4, pieuvre: 10, hippocampe: 3, crabe: 6, phoque: 12,
     zombie: 20, squelette: 20, araignee: 16, rampeur: 20, slime: 16,
-  });
+    sentinelle: 60, bonhomme_givre: 8, rodeur: 40, engoulevent: 20, herboriste: 26, baudroie: 24,
+    momie: 20, noye: 20, squelette_givre: 20, brigand: 24, lucine: 10, fouisseur: 28,
+  };
+  for (const [k, v] of Object.entries(expected)) assert.equal(SPECIES[k]?.hp, v, k);
 });
 
 test('objets au sol : fusion des piles', () => {
@@ -274,9 +281,12 @@ test('apparition : disparition des hostiles et biomes des passifs', () => {
   assert.ok(shouldDespawnHostile(129));
   assert.equal(shouldDespawnHostile(30, () => 0), false);
   assert.equal(shouldDespawnHostile(100, () => 0.5), false);
-  assert.equal(pickPassiveType('desert'), 'lapin');
+  assert.ok(['lapin', 'dromadaire'].includes(pickPassiveType('desert')));
   assert.equal(pickPassiveType('ocean'), null);
-  assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin'].includes(pickPassiveType('plaines')));
+  for (let i = 0; i < 200; i++) {
+    const t = pickPassiveType('plaines');
+    assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin', 'papillon', 'canard', 'herisson', 'cheval', 'ane', 'abeille', 'fouisseur'].includes(t), t);
+  }
 });
 
 test('physique : chute, appui au sol, distance de chute et mur', () => {
@@ -531,7 +541,7 @@ function listen(name, fn) {
 test('chaque espèce s\'instancie, a un modèle animable et un nom', async () => {
   const fr = (await import('../src/lang/fr.json', { with: { type: 'json' } })).default;
   const en = (await import('../src/lang/en.json', { with: { type: 'json' } })).default;
-  assert.equal(Object.keys(SPECIES).filter((t) => !SPECIES[t].nether && !SPECIES[t].elise).length, 20, '20 créatures de surface');
+  assert.equal(Object.keys(SPECIES).filter((t) => !SPECIES[t].nether && !SPECIES[t].elise && !SPECIES[t].dragon).length >= 58, true, 'au moins 58 créatures de surface');
   for (const t of NEW_TYPES) assert.ok(SPECIES[t], t);
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of Object.keys(SPECIES)) {
@@ -900,7 +910,7 @@ test('apparition par biome : 25 biomes, repli, villageois', () => {
   for (const t of ['lapin', 'chevre', 'renard', 'perroquet', 'tortue', 'loup', 'ours_polaire', 'poisson', 'calmar']) assert.ok(seen.has(t), `${t} apparaît quelque part`);
   assert.ok(['vache', 'mouton', 'cochon', 'poulet'].includes(pickPassiveType('biome_inconnu', rng)), 'repli : animaux de ferme');
   assert.ok(['poisson', 'calmar'].includes(pickWaterType('biome_inconnu', rng)));
-  assert.equal(pickPassiveType('champs_champignons', () => 0), 'vache');
+  assert.equal(pickPassiveType('champs_champignons', () => 0), 'vache_champignon');
 
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' }, { rng: seeded(22) });
   const v = entities.spawnVillagers(10.5, 1, 10.5, 3);

@@ -8,11 +8,12 @@
 // Orientation (`facing`, n = −Z, e = +X, s = +Z, w = −X), voir l'en-tête de mesher.js :
 //   escaliers, portes, portillons, lits : direction du regard du poseur ;
 //   torche murale, échelle, lianes, trappe posée sur un côté : direction opposée au support.
+import { neighbourCatch } from '../world/flammability.js';
 import {
-  registerShape, registerPlacement, registerUse, registerBreak, resetShapeCache, FULL,
+  registerShape, registerPlacement, registerUse, registerBreak, registerNeighborUpdate, resetShapeCache, FULL,
 } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, withState, isLiquid } from '../world/blocks.js';
-import { modelBoxes, connectionMask, rotateBox, DIRS, DIR_NAMES, OPPOSITE, CONN } from '../world/mesher.js';
+import { modelBoxes, connectionMask, rotateBox, DIRS, DIR_NAMES, OPPOSITE, CONN, chestPartner } from '../world/mesher.js';
 import { blockDrops } from './crafting.js';
 import { events } from '../events.js';
 
@@ -29,7 +30,7 @@ function remember(ctx) {
   if (ctx?.world) lastWorld = ctx.world;
   if (ctx?.player) lastPlayer = ctx.player;
 }
-const currentWorld = () => lastWorld ?? globalThis.blokara?.world ?? null;
+export const currentWorld = () => lastWorld ?? globalThis.blokara?.world ?? null;
 const currentPlayer = () => lastPlayer ?? globalThis.blokara?.player ?? null;
 
 // --- Outils -------------------------------------------------------------------------------------
@@ -53,14 +54,14 @@ function faceName(face) {
 
 const def = (num) => BLOCK_DEFS[num];
 const isAir = (num) => num === BLOCK.AIR;
-const freeAt = (world, x, y, z) => {
+export const freeAt = (world, x, y, z) => {
   const n = world.getBlock(x, y, z);
   return isAir(n) || isLiquid(n) || !!def(n)?.replaceable;
 };
 /** Cube plein et solide (support d'une échelle, d'une torche murale…). */
 const sturdy = (num) => { const d = def(num); return !!d && d.solid && (d.fullCube || (d.model === 'slab' && d.state.type === 'double')); };
 /** Le dessus du bloc porte-t-il une torche, une porte, un lit… ? */
-function topSupport(num) {
+export function topSupport(num) {
   const d = def(num);
   if (!d || !d.solid) return false;
   if (sturdy(num)) return true;
@@ -70,7 +71,7 @@ function topSupport(num) {
   return d.model === 'layer' && d.state.layers === 8;
 }
 
-const SOIL = new Set(['bloc_herbe', 'terre', 'podzol', 'terre_labouree', 'mycelium', 'herbe_seche', 'boue', 'terre_sterile']);
+const SOIL = new Set(['bloc_herbe', 'terre', 'podzol', 'terre_labouree', 'mycelium', 'herbe_seche', 'boue', 'terre_sterile', 'bloc_mousse', 'mousse_pale']);
 const SAND = new Set(['sable', 'sable_rouge']);
 // Fournaise : champylium et terre des âmes portent les champignons et les racines.
 const NETHER_SOIL = new Set(['champylium_carmin', 'champylium_biscornu', 'terre_ames']);
@@ -89,11 +90,24 @@ registerShape('stairs', { collision: (n) => boxesOf(n) });
 registerShape('door', { collision: (n) => boxesOf(n) });
 registerShape('trapdoor', { collision: (n) => boxesOf(n) });
 registerShape('path', { collision: (n) => boxesOf(n) });
+registerShape('carpet', { collision: (n) => boxesOf(n) });
 registerShape('bed', { collision: () => [B(0, 0, 0, 16, 9, 16)] });
+// Coffres : caisse de 14 × 14 (le moraillon ne gêne pas), posés façade vers le joueur.
+// Double coffre : la caisse va jusqu'à la jointure (mesher.js).
+const chestBox = (n) => { const b = modelBoxes(def(n))[0]; return [[b[0], 0, b[2], b[3], 14 / 16, b[5]]]; };
+registerShape('chest', { collision: chestBox, selection: chestBox });
+// Établi : on marche sur le plateau (15/16) ; le marteau posé dessus dépasse jusqu'en haut du bloc.
+registerShape('workbench', { collision: () => [B(0, 0, 0, 16, 15, 16)], selection: () => [B(0, 0, 0, 16, 16, 16)] });
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
+registerShape('bamboo', { collision: () => [B(5, 0, 5, 11, 16, 11)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
+// Lanterne : l'enveloppe de son modèle (fer forgé ou papier), chaîne comprise quand elle pend.
 registerShape('lantern', {
-  collision: (n) => (def(n).state.hanging ? [B(5, 1, 5, 11, 10, 11)] : [B(5, 0, 5, 11, 9, 11)]),
+  collision: (n) => {
+    const h = [1, 1, 1, 0, 0, 0];
+    for (const b of modelBoxes(def(n))) for (let i = 0; i < 3; i++) { h[i] = Math.min(h[i], b[i]); h[i + 3] = Math.max(h[i + 3], b[i + 3]); }
+    return [h];
+  },
 });
 registerShape('layer', {
   // Comme la neige du jeu de référence : on s'enfonce d'une couche (une seule couche : on la traverse).
@@ -156,7 +170,8 @@ registerShape('pane', { collision: (n) => boxesOf(n, stateConn(def(n).state)) })
 registerShape('fence_gate', {
   // Fermé : une barrière de 1,5 bloc ; ouvert : on passe.
   collision: (n) => (def(n).state.open ? NONE : rot([B(0, 0, 7, 16, 24, 9)], def(n).state.facing)),
-  selection: (n) => rot([B(0, 5, 7, 16, 16, 9)], def(n).state.facing),
+  // Ouvert : les battants sont rabattus contre les poteaux, on vise ce qu'on voit.
+  selection: (n) => (def(n).state.open ? boxesOf(n) : rot([B(0, 5, 7, 16, 16, 9)], def(n).state.facing)),
 });
 resetShapeCache();
 
@@ -174,6 +189,14 @@ export function connectedState(world, num, x, y, z) {
 
 /** Recalcule les connexions des 4 voisins horizontaux de (x, y, z). */
 export function updateConnectionsAround(world, x, y, z) {
+  // Rails : la case elle-même et ses quatre voisines reprennent la forme que dictent leurs voisins.
+  // Les rails un bloc plus haut ou plus bas aussi : ils peuvent devenir (ou cesser d'être) des pentes.
+  for (const dy of [0, -1, 1]) for (const [dx, dz] of [[0, 0], [0, -1], [1, 0], [0, 1], [-1, 0]]) {
+    const n = world.getBlock(x + dx, y + dy, z + dz);
+    if (!def(n)?.rail) continue;
+    const shape = railShape(world, x + dx, y + dy, z + dz, def(n).state.shape);
+    if (shape !== def(n).state.shape) world.setBlock(x + dx, y + dy, z + dz, withState(n, { shape }));
+  }
   for (const k of DIR_NAMES) {
     const [dx, , dz] = DIRS[k];
     const n = world.getBlock(x + dx, y, z + dz);
@@ -183,9 +206,30 @@ export function updateConnectionsAround(world, x, y, z) {
   }
 }
 
+/**
+ * Forme d'un rail selon les rails voisins : droit (ns, ew), virage (ne, nw, se, sw) quand il relie deux
+ * côtés perpendiculaires, ou pente (an, ae, as, aw : monte vers le nord, l'est, le sud, l'ouest) quand un
+ * rail l'attend un bloc plus haut d'un côté. Un rail un bloc plus bas compte comme un voisin (c'est lui qui
+ * monte). Sans voisin, `fallback` (une pente seule redevient droite).
+ */
+export function railShape(world, x, y, z, fallback = 'ns') {
+  const rail = (k, dy) => { const [dx, , dz] = DIRS[k]; return !!def(world.getBlock(x + dx, y + dy, z + dz))?.rail; };
+  const has = (k) => rail(k, 0) || rail(k, 1) || rail(k, -1);
+  for (const k of ['n', 's', 'e', 'w']) if (rail(k, 1) && !rail(OPPOSITE[k], 1)) return 'a' + k;
+  const n = has('n'), s = has('s'), e = has('e'), w = has('w');
+  if (n && s) return 'ns';
+  if (e && w) return 'ew';
+  if ((n || s) && (e || w)) return (n ? 'n' : 's') + (e ? 'e' : 'w');
+  if (n || s) return 'ns';
+  if (e || w) return 'ew';
+  if (fallback[0] === 'a') return fallback[1] === 'n' || fallback[1] === 's' ? 'ns' : 'ew';
+  return fallback;
+}
+
 // --- Supports -----------------------------------------------------------------------------------
 
 /** Le bloc `num` peut-il rester en (x, y, z) ? (plantes, torches, échelles, portes, neige…) */
+const HANGING = new Set(['lianes_pleureuses', 'racines_suspendues', 'fleur_sporifere', 'mousse_pale_suspendue']);
 export function canSurvive(world, num, x, y, z) {
   const d = def(num);
   if (!d) return true;
@@ -196,29 +240,56 @@ export function canSurvive(world, num, x, y, z) {
     case 'cross': {
       if (st.half === 'upper') return below === withState(num, { half: 'lower' });
       if (d.key === 'toile') return true;
+      if (d.key === 'cristal_amethyste' || d.key.includes('cristal_') || d.key.startsWith('corail_') || d.key.startsWith('gorgone_')) return sturdy(below);
+      // Végétation du lot 4a : plantes pendantes (sous un bloc plein ou une plante pareille), concrétions.
+      if (HANGING.has(d.key)) { const a = world.getBlock(x, y + 1, z); return sturdy(a) || def(a)?.key === d.key; }
+      if (d.key === 'pointe_concretion' || d.key === 'pointe_soufre') {
+        const n = world.getBlock(x, y + (st.sens === 'bas' ? 1 : -1), z);
+        return sturdy(n) || def(n)?.key === d.key;
+      }
+      if (d.key === 'lianes_tortueuses') return bd?.key === d.key || NETHER_SOIL.has(bd?.key) || sturdy(below);
+      if (d.key === 'pousses_biscornues') return NETHER_SOIL.has(bd?.key) || SOIL.has(bd?.key);
+      if (d.key === 'fleur_cactus') return bd?.key === 'cactus';
+      if (d.key === 'herbe_courte_seche' || d.key === 'hautes_herbes_seches') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'terre_cuite';
       if (d.key === 'canne_a_sucre') return bd?.key === 'canne_a_sucre' || SOIL.has(bd?.key) || SAND.has(bd?.key);
       if (d.waterlogged) return sturdy(below) || bd?.key === d.key; // algues, varech (empilable)
-      // Feu : sur un bloc plein ; feu des âmes : sur le sable ou la terre des âmes.
-      if (d.key === 'feu') return sturdy(below);
+      // Feu : sur un bloc plein, ou accroché à un bloc qui brûle (mur de planches, feuillage, plafond
+      // de bois) ; feu des âmes : sur le sable ou la terre des âmes.
+      if (d.key === 'feu') return sturdy(below) || neighbourCatch(world, x, y, z) > 0;
       if (d.key === 'feu_ames') return SOUL.has(bd?.key);
       // Champignons et racines de la Fournaise : sur champylium (ou terre des âmes, ou une terre).
       if (d.key === 'champignon_carmin' || d.key === 'champignon_biscornu' || d.key.startsWith('racines_')) {
         return NETHER_SOIL.has(bd?.key) || SOIL.has(bd?.key);
       }
       if (d.key.startsWith('champignon_')) return sturdy(below);
+      if (d.key === 'rose_des_sables') return SAND.has(bd?.key) || SOIL.has(bd?.key);
+      if (d.key === 'roseau') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'argile';
       if (d.key === 'buisson_mort') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'argile' || bd?.key === 'terre_cuite';
       return SOIL.has(bd?.key);
     }
     // La verrue ardente pousse sur le sable des âmes, les autres cultures sur la terre labourée.
     case 'crop': return d.key === 'culture_verrue_ardente' ? bd?.key === 'sable_ames' : bd?.key === 'terre_labouree';
     case 'cactus': return bd?.key === 'cactus' || SAND.has(bd?.key);
+    case 'bamboo': return bd?.key === 'bambou' || SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'gravier';
     case 'lily': return isLiquid(below) && bd?.key === 'eau';
+    case 'carpet': return !!bd && bd.key !== 'air' && !bd.liquid;
+    case 'rail': return sturdy(below);
+    // Voltite : fil, plaque et répéteur sur un dessus porteur ; levier et bouton comme la torche.
+    case 'wire': case 'plate': case 'repeater': case 'comparator': case 'tripwire': return topSupport(below);
+    case 'lever': case 'button': case 'hook': {
+      if (st.facing === 'floor') return topSupport(below);
+      const [dx, , dz] = DIRS[st.facing];
+      return sturdy(world.getBlock(x - dx, y, z - dz));
+    }
     case 'layer': return sturdy(below) || bd?.pattern === 'leaves' || (bd?.model === 'layer' && bd.state.layers === 8);
     case 'torch': {
       if (st.facing === 'floor') return topSupport(below);
       const [dx, , dz] = DIRS[st.facing];
       return sturdy(world.getBlock(x - dx, y, z - dz));
     }
+    // Rampe de fer : comme le bambou, elle tient sur une autre rampe ou sur un bloc qui la porte ;
+    // casser le bas fait tomber toute la colonne au-dessus (settleAround).
+    case 'pole': return bd?.model === 'pole' || topSupport(below);
     case 'ladder': {
       const [dx, , dz] = DIRS[st.facing];
       return sturdy(world.getBlock(x - dx, y, z - dz));
@@ -232,7 +303,7 @@ export function canSurvive(world, num, x, y, z) {
     }
     case 'lantern':
       return st.hanging ? (def(world.getBlock(x, y + 1, z))?.solid ?? false) : topSupport(below) || bd?.model === 'lantern';
-    case 'door':
+    case 'door': case 'mannequin':
       if (st.half === 'upper') return bd?.key === d.key && bd.state.half === 'lower';
       return topSupport(below);
     default:
@@ -245,7 +316,7 @@ function partnerOf(num, x, y, z) {
   const d = def(num);
   const st = d?.state;
   if (!st) return null;
-  if (d.model === 'door') return st.half === 'lower' ? [x, y + 1, z] : [x, y - 1, z];
+  if (d.model === 'door' || d.model === 'mannequin') return st.half === 'lower' ? [x, y + 1, z] : [x, y - 1, z];
   if (d.model === 'cross' && st.half) return st.half === 'lower' ? [x, y + 1, z] : [x, y - 1, z];
   if (d.model === 'bed') {
     const [dx, , dz] = DIRS[st.facing];
@@ -254,7 +325,7 @@ function partnerOf(num, x, y, z) {
   return null;
 }
 /** Partie « secondaire » d'un bloc double : ne lâche rien (l'objet vient de l'autre moitié). */
-const secondary = (d) => (d.model === 'door' && d.state.half === 'upper') || (d.model === 'bed' && d.state.part === 'head')
+const secondary = (d) => ((d.model === 'door' || d.model === 'mannequin') && d.state.half === 'upper') || (d.model === 'bed' && d.state.part === 'head')
   || (d.model === 'cross' && d.state.half === 'upper');
 
 /** Retire un bloc (sans support, ou moitié d'un bloc double) ; lâche son butin si besoin. */
@@ -369,6 +440,67 @@ registerPlacement('slab', (ctx) => {
   return one(ctx, withState(ctx.num, { type: upperHalf(ctx) ? 'top' : 'bottom' }));
 });
 
+// Postes de travail (table de forge, de cartographie, d'archerie, métier à tisser) : façade vers le joueur ;
+// on bute sur l'enveloppe du modèle.
+for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic', 'jukebox']) {
+  registerPlacement(model, (ctx) => {
+    remember(ctx);
+    return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));
+  });
+  const hull = (n) => {
+    const bs = modelBoxes(def(n));
+    const h = [1, 1, 1, 0, 0, 0];
+    for (const b of bs) for (let i = 0; i < 3; i++) { h[i] = Math.min(h[i], b[i]); h[i + 3] = Math.max(h[i + 3], b[i + 3]); }
+    return [h];
+  };
+  registerShape(model, { collision: hull, selection: hull });
+}
+// Composteur : un bac plein (on marche sur ses bords, on vise tout le bloc).
+registerShape('composter', { collision: () => [[0, 0, 0, 1, 1, 1]], selection: () => [[0, 0, 0, 1, 1, 1]] });
+// Cartographie, archerie : clic droit = le poste s'anime (render/stationAnimations.js). Le métier à tisser
+// a son écran (src/gameplay/stations.js) et s'anime à la fermeture, quand on y a tissé une bannière.
+for (const key of ['table_cartographie', 'table_archerie']) {
+  registerUse(key, ({ world, x, y, z, num }) => {
+    events.emit('station:play', { x, y, z, num, world });
+    return true;
+  });
+}
+
+// Établi : tiroir et presse du côté du joueur.
+registerPlacement('workbench', (ctx) => {
+  remember(ctx);
+  return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));
+});
+
+// Pose : façade vers le joueur. À côté d'un coffre seul de la même sorte, tourné pareil, les deux
+// s'assemblent en double coffre (pas accroupi ; jamais pour le coffre d'Élise, qui n'a pas d'état `type`).
+registerPlacement('chest', (ctx) => {
+  remember(ctx);
+  const facing = OPPOSITE[lookFacing(ctx.yaw)];
+  const num = withState(ctx.num, { facing });
+  if (!def(num).base.states?.type || ctx.player?.sneaking) return one(ctx, num);
+  const r = { n: [1, 0], e: [0, 1], s: [-1, 0], w: [0, -1] }[facing];
+  for (const [sign, mine, theirs] of [[1, 'left', 'right'], [-1, 'right', 'left']]) {
+    const x = ctx.x + r[0] * sign, z = ctx.z + r[1] * sign;
+    const other = ctx.world?.getBlock(x, ctx.y, z);
+    const od = def(other);
+    if (od?.key === def(num).key && od.state.facing === facing && od.state.type === 'single') {
+      return [{ x: ctx.x, y: ctx.y, z: ctx.z, num: withState(num, { type: mine }) }, { x, y: ctx.y, z, num: withState(other, { type: theirs }), restate: true }];
+    }
+  }
+  return one(ctx, num);
+});
+
+// Moitié d'un double coffre dont la jumelle a disparu (cassée, déplacée) : redevient un coffre seul.
+registerNeighborUpdate('chest', ({ world, x, y, z, num }) => {
+  const p = chestPartner(def(num));
+  if (!p) return;
+  const o = def(world.getBlock(x + p[0], y, z + p[1]));
+  const back = chestPartner(o);
+  if (o?.key === def(num).key && back && back[0] === -p[0] && back[1] === -p[1]) return;
+  world.setBlock(x, y, z, withState(num, { type: 'single' }));
+});
+
 registerPlacement('stairs', (ctx) => {
   remember(ctx);
   return one(ctx, withState(ctx.num, { facing: lookFacing(ctx.yaw), half: upperHalf(ctx) ? 'top' : 'bottom' }));
@@ -470,7 +602,7 @@ registerPlacement('cross', (ctx) => {
   if (d.waterlogged && !isLiquid(ctx.world.getBlock(ctx.x, ctx.y, ctx.z))) return null; // algues : sous l'eau
   return placed(ctx, ctx.num);
 });
-for (const model of ['crop', 'cactus']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
+for (const model of ['crop', 'cactus', 'bamboo', 'pole']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
 
 registerPlacement('lily', (ctx) => {
   remember(ctx);
@@ -482,6 +614,15 @@ registerPlacement('lily', (ctx) => {
   const pos = { ...ctx, y };
   return canSurvive(world, ctx.num, ctx.x, y, ctx.z) ? one(pos, ctx.num) : null;
 });
+
+registerPlacement('rail', (ctx) => {
+  remember(ctx);
+  const facing = lookFacing(ctx.yaw);
+  const fallback = facing === 'n' || facing === 's' ? 'ns' : 'ew';
+  const num = withState(ctx.num, { shape: railShape(ctx.world, ctx.x, ctx.y, ctx.z, fallback) });
+  return canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? one(ctx, num) : null;
+});
+registerShape('rail', { selection: (n) => [[0, 0, 0, 1, def(n)?.state.shape?.[0] === 'a' ? 0.5 : 0.125, 1]] });
 
 registerPlacement('lantern', (ctx) => {
   remember(ctx);

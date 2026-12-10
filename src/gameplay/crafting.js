@@ -4,14 +4,37 @@ import recipesConstruction from '../data/recipes-construction.json' with { type:
 import recipesAgriculture from '../data/recipes-agriculture.json' with { type: 'json' };
 import recipesEquipement from '../data/recipes-equipement.json' with { type: 'json' };
 import recipesCreatures from '../data/recipes-creatures.json' with { type: 'json' };
+import recipesNature from '../data/recipes-nature.json' with { type: 'json' };
+import recipesSurvie from '../data/recipes-survie.json' with { type: 'json' };
+import recipesBlocs from '../data/recipes-blocs.json' with { type: 'json' };
+import recipesObjets from '../data/recipes-objets.json' with { type: 'json' };
+import recipesInventes from '../data/recipes-inventes.json' with { type: 'json' };
+import recipesTransport from '../data/recipes-transport.json' with { type: 'json' };
+import recipesElise from '../data/recipes-elise.json' with { type: 'json' };
+import recipesVoltite from '../data/recipes-voltite.json' with { type: 'json' };
+import recipesDeco from '../data/recipes-deco.json' with { type: 'json' };
+import recipesVegetation from '../data/recipes-vegetation.json' with { type: 'json' };
+import recipesBois from '../data/recipes-bois.json' with { type: 'json' };
+import recipesObjetsLot5 from '../data/recipes-objets-lot5.json' with { type: 'json' };
+import recipesObjetsLot6 from '../data/recipes-objets-lot6.json' with { type: 'json' };
+import recipesObjetsLot9 from '../data/recipes-objets-lot9.json' with { type: 'json' };
+import recipesObjetsLot10 from '../data/recipes-objets-lot10.json' with { type: 'json' };
+import recipesMobilier from '../data/recipes-mobilier.json' with { type: 'json' };
+import recipesFonctionnels from '../data/recipes-fonctionnels.json' with { type: 'json' };
+import recipesAsie from '../data/recipes-asie.json' with { type: 'json' };
 import baseLoot from '../data/loot.json' with { type: 'json' };
 import lootConstruction from '../data/loot-construction.json' with { type: 'json' };
 import lootAgriculture from '../data/loot-agriculture.json' with { type: 'json' };
 import lootEquipement from '../data/loot-equipement.json' with { type: 'json' };
+import lootNature from '../data/loot-nature.json' with { type: 'json' };
+import lootSurvie from '../data/loot-survie.json' with { type: 'json' };
+import lootBlocs from '../data/loot-blocs.json' with { type: 'json' };
+import lootElise from '../data/loot-elise.json' with { type: 'json' };
+import lootVoltite from '../data/loot-voltite.json' with { type: 'json' };
 
 // Chaque chantier a ses fichiers de recettes et de butin ; on les fusionne ici.
 const recipes = { tags: {}, shaped: [], shapeless: [], smelting: [], fuels: {}, smeltSeconds: baseRecipes.smeltSeconds };
-for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures]) {
+for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9, recipesObjetsLot10]) {
   for (const [k, v] of Object.entries(r.tags ?? {})) recipes.tags[k] = [...new Set([...(recipes.tags[k] ?? []), ...v])];
   recipes.shaped.push(...(r.shaped ?? []));
   recipes.shapeless.push(...(r.shapeless ?? []));
@@ -19,8 +42,9 @@ for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEq
   Object.assign(recipes.fuels, r.fuels ?? {});
 }
 const loot = { blocks: {} };
-for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement]) Object.assign(loot.blocks, l.blocks ?? {});
+for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement, lootNature, lootSurvie, lootBlocs, lootElise, lootVoltite]) Object.assign(loot.blocks, l.blocks ?? {});
 export const RECIPES = recipes;
+export const LOOT_BLOCKS = loot.blocks;
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 
@@ -134,4 +158,24 @@ export function blockDrops(blockNum, toolItem, rand = Math.random) {
     }
   }
   return out;
+}
+
+/** Les cisailles récoltent ce bloc tel quel (feuilles, herbes, fougères, toiles…). */
+export function isShearable(blockNum) {
+  const def = BLOCK_DEFS[blockNum];
+  return !!def && (def.pattern === 'leaves' || !!def.shearable);
+}
+
+/**
+ * Butin d'un bloc cassé par le joueur avec `stack` en main (pile, pour ses enchantements) :
+ * Toucher de soie, ou des cisailles sur un bloc qui s'y prête, rendent le bloc lui-même
+ * (minerai, bloc d'herbe, verre, feuilles…) ; sinon, le butin habituel.
+ */
+export function harvestDrops(blockNum, toolItem, stack = null, rand = Math.random) {
+  const def = BLOCK_DEFS[blockNum];
+  if (!def || !canHarvest(blockNum, toolItem)) return [];
+  const silk = !!stack?.ench?.toucher_soie && !!toolItem?.tool;
+  const shears = toolItem?.tool?.type === 'cisailles' && isShearable(blockNum);
+  if ((silk || shears) && getItem(def.key)) return [{ id: def.key, count: 1 }];
+  return blockDrops(blockNum, toolItem, rand);
 }

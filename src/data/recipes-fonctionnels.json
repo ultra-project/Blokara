@@ -1,0 +1,679 @@
+{
+ "_comment": "Recettes des blocs fonctionnels (lot 3) : établis spécialisés, coffres, feux de camp, bougies, torches, chaudron, pupitre, tourne-disque, cloche, paratonnerres.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "F",
+    "M"
+   ],
+   "key": {
+    "F": "ficelle",
+    "M": "alveole_miel"
+   },
+   "result": {
+    "id": "bougie",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FUF",
+    "PPP"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "U": "fourneau",
+    "P": "pierre_lisse"
+   },
+   "result": {
+    "id": "haut_fourneau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " B ",
+    "BUB",
+    " B "
+   ],
+   "key": {
+    "B": "#buches",
+    "U": "fourneau"
+   },
+   "result": {
+    "id": "fumoir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " F ",
+    "PPP"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "P": "pierre"
+   },
+   "result": {
+    "id": "tailleur_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BDB",
+    "P P"
+   ],
+   "key": {
+    "B": "baton",
+    "D": "dalle_pierre",
+    "P": "#planches"
+   },
+   "result": {
+    "id": "meule",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    " F ",
+    "FFF"
+   ],
+   "key": {
+    "B": "bloc_fer",
+    "F": "lingot_fer"
+   },
+   "result": {
+    "id": "enclume",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FF",
+    "PP",
+    "PP"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "P": "#planches"
+   },
+   "result": {
+    "id": "table_forge",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "AA",
+    "PP",
+    "PP"
+   ],
+   "key": {
+    "A": "papier",
+    "P": "#planches"
+   },
+   "result": {
+    "id": "table_cartographie",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SS",
+    "PP",
+    "PP"
+   ],
+   "key": {
+    "S": "silex",
+    "P": "#planches"
+   },
+   "result": {
+    "id": "table_archerie",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FF",
+    "PP"
+   ],
+   "key": {
+    "F": "ficelle",
+    "P": "#planches"
+   },
+   "result": {
+    "id": "metier_a_tisser",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PDP",
+    "P P",
+    "PDP"
+   ],
+   "key": {
+    "P": "#planches",
+    "D": "#dalles_bois"
+   },
+   "result": {
+    "id": "tonneau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "LCL",
+    "LLL"
+   ],
+   "key": {
+    "L": "lingot_cuivre",
+    "C": "coffre"
+   },
+   "result": {
+    "id": "coffre_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "OOO",
+    "ODO",
+    "OOO"
+   ],
+   "key": {
+    "O": "obsidienne",
+    "D": "diamant"
+   },
+   "result": {
+    "id": "coffre_elise",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "DDD",
+    " B ",
+    " D "
+   ],
+   "key": {
+    "D": "#dalles_bois",
+    "B": "bibliotheque"
+   },
+   "result": {
+    "id": "pupitre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "F F",
+    "F F",
+    "FFF"
+   ],
+   "key": {
+    "F": "lingot_fer"
+   },
+   "result": {
+    "id": "chaudron",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PDP",
+    "PPP"
+   ],
+   "key": {
+    "P": "#planches",
+    "D": "diamant"
+   },
+   "result": {
+    "id": "tourne_disque",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " B ",
+    "OOO",
+    "O O"
+   ],
+   "key": {
+    "B": "baton",
+    "O": "lingot_or"
+   },
+   "result": {
+    "id": "cloche",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "DDD",
+    "###"
+   ],
+   "key": {
+    "#": "#planches",
+    "D": "#dalles_bois"
+   },
+   "result": {
+    "id": "bibliotheque_sculptee",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " B ",
+    "BCB",
+    "LLL"
+   ],
+   "key": {
+    "B": "baton",
+    "C": "#charbons",
+    "L": "#buches"
+   },
+   "result": {
+    "id": "feu_de_camp",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " B ",
+    "BCB",
+    "LLL"
+   ],
+   "key": {
+    "B": "baton",
+    "C": "sable_ames",
+    "L": "#buches"
+   },
+   "result": {
+    "id": "feu_de_camp_ames",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "P",
+    "C",
+    "B"
+   ],
+   "key": {
+    "P": "pepite_cuivre",
+    "C": "#charbons",
+    "B": "baton"
+   },
+   "result": {
+    "id": "torche_cuivre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "C",
+    "B",
+    "S"
+   ],
+   "key": {
+    "C": "#charbons",
+    "B": "baton",
+    "S": "sable_ames"
+   },
+   "result": {
+    "id": "torche_ames",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "P",
+    "B"
+   ],
+   "key": {
+    "P": "eclat_amethyste",
+    "B": "baton_flambeur"
+   },
+   "result": {
+    "id": "baguette_lumineuse",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "EEE",
+    "EDE",
+    "EEE"
+   ],
+   "key": {
+    "E": "eclat_recifite",
+    "D": "diamant"
+   },
+   "result": {
+    "id": "conduit",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PEP",
+    "PPP"
+   ],
+   "key": {
+    "P": "pierre_sculptee",
+    "E": "eclat_equitine"
+   },
+   "result": {
+    "id": "magnetite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "L",
+    "L",
+    "L"
+   ],
+   "key": {
+    "L": "lingot_cuivre"
+   },
+   "result": {
+    "id": "paratonnerre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "CCC",
+    "CDC",
+    "CCC"
+   ],
+   "key": {
+    "C": "coquille_nautile",
+    "D": "diamant"
+   },
+   "result": {
+    "id": "conduit",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "VVV",
+    "VEV",
+    "OOO"
+   ],
+   "key": {
+    "V": "verre",
+    "E": "etoile_fournaise",
+    "O": "obsidienne"
+   },
+   "result": {
+    "id": "balise",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "coffre_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "coffre_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "coffre_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "coffre_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "coffre_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "coffre_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "coffre_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "coffre_cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "bougie_blanche",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_orange"
+   ],
+   "result": {
+    "id": "bougie_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_magenta"
+   ],
+   "result": {
+    "id": "bougie_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_bleu_clair"
+   ],
+   "result": {
+    "id": "bougie_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "bougie_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "bougie_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "bougie_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_gris"
+   ],
+   "result": {
+    "id": "bougie_grise",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_gris_clair"
+   ],
+   "result": {
+    "id": "bougie_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_cyan"
+   ],
+   "result": {
+    "id": "bougie_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_violet"
+   ],
+   "result": {
+    "id": "bougie_violette",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_bleu"
+   ],
+   "result": {
+    "id": "bougie_bleue",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_marron"
+   ],
+   "result": {
+    "id": "bougie_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "bougie_verte",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "bougie_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bougie",
+    "colorant_noir"
+   ],
+   "result": {
+    "id": "bougie_noire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "paratonnerre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "paratonnerre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "paratonnerre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "paratonnerre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "paratonnerre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "paratonnerre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "paratonnerre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "paratonnerre_patine_cire",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [],
+ "fuels": {
+  "tonneau": 1.5,
+  "table_cartographie": 1.5,
+  "table_archerie": 1.5,
+  "metier_a_tisser": 1.5,
+  "table_forge": 1.5,
+  "pupitre": 1.5,
+  "bibliotheque_sculptee": 1.5,
+  "tourne_disque": 1.5
+ }
+}

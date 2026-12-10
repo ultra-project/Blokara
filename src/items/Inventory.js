@@ -30,16 +30,16 @@ export class Inventory {
 
   /**
    * Ajoute `count` objets ; complète d'abord les piles existantes (barre d'action en premier),
-   * puis les cases vides. Retourne le nombre d'objets qui n'ont pas trouvé de place.
+   * puis les cases vides. `extra` : champs de plus (contenu d'une malle de voyage). Retourne le nombre d'objets qui n'ont pas trouvé de place.
    */
-  add(id, count = 1, damage = 0) {
+  add(id, count = 1, damage = 0, ench = null, extra = null) {
     if (!getItem(id)) throw new Error(`Objet inconnu : ${id}`);
     const max = maxStack(id);
     let left = count;
-    if (max > 1) {
+    if (max > 1 && !ench && !extra) {
       for (let i = 0; i < this.slots.length && left > 0; i++) {
         const s = this.slots[i];
-        if (s && s.id === id && s.count < max) {
+        if (s && s.id === id && s.count < max && !s.damage && !s.ench) {
           const n = Math.min(left, max - s.count);
           s.count += n;
           left -= n;
@@ -49,7 +49,7 @@ export class Inventory {
     for (let i = 0; i < this.slots.length && left > 0; i++) {
       if (!this.slots[i]) {
         const n = Math.min(left, max);
-        this.slots[i] = { id, count: n, ...(damage ? { damage } : {}) };
+        this.slots[i] = { id, count: n, ...(damage ? { damage } : {}), ...(ench ? { ench: { ...ench } } : {}), ...(extra ?? {}) };
         left -= n;
       }
     }

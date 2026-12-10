@@ -140,7 +140,7 @@ test('sauvegarde v2 (palette) : aller-retour sans perte, états compris', () => 
   d[101] = withState(BLOCK.EAU, { level: 3 });
   const rec = encodeChunk(d);
   assert.equal(rec.v, 2);
-  assert.ok(rec.palette.includes('porte_chene[facing=n,half=lower,open=true,hinge=left]'));
+  assert.ok(rec.palette.includes('porte_chene[facing=n,half=lower,open=true,hinge=left,powered=false]'));
   assert.deepEqual(decodeChunk(rec), d);
 });
 

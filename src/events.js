@@ -5,6 +5,8 @@
 //   block:break  { x, y, z, num, by, world } bloc cassé (par 'player', 'explosion', 'physics'…)
 //   block:place  { x, y, z, num, by, world } bloc posé
 //   block:hit    { x, y, z, num, progress }  coup de pioche pendant le minage (~4 par seconde)
+//   block:fall   { x, y, z, num }            bloc soumis à la gravité descendu de (x, y, z) à (x, y − 1, z)
+//   block:settle { x, y, z, num }            bloc soumis à la gravité qui ne peut plus descendre
 //   block:use    { x, y, z, num, open }      porte, trappe ou portillon ouvert/fermé
 //   player:step  { x, y, z, num, sprint }    pas du joueur (num = bloc sous les pieds)
 //   player:jump  { x, y, z }
@@ -12,7 +14,7 @@
 //   player:hurt  { amount, source }
 //   player:death { cause }
 //   player:eat   { id }
-//   player:swing {}                           coup dans le vide ou sur une créature
+//   player:swing { hit? }                     coup dans le vide ou sur une créature (hit : touchée)
 //   player:splash { x, y, z }                 entrée dans l'eau
 //   item:pickup  { id, count }
 //   mob:hurt     { mob, x, y, z, type }
@@ -23,6 +25,7 @@
 //   mob:shoot    { mob, x, y, z, type, kind } tir d'une boule de feu
 //   ui:click     {}
 //   world:ready  {}
+//   achievement:unlock { id, tier }        succès débloqué (gameplay/achievements.js)
 const listeners = new Map();
 
 export const events = {

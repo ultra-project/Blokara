@@ -518,19 +518,6 @@
   },
   {
    "pattern": [
-    "##",
-    "##"
-   ],
-   "key": {
-    "#": "pierre"
-   },
-   "result": {
-    "id": "pierre_taillee",
-    "count": 4
-   }
-  },
-  {
-   "pattern": [
     "# #",
     " # "
    ],
@@ -633,10 +620,6 @@
   {
    "input": "poulet_cru",
    "result": "poulet_cuit"
-  },
-  {
-   "input": "argile",
-   "result": "briques"
   }
  ],
  "smeltSeconds": 10,

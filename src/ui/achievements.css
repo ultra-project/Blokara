@@ -1,0 +1,107 @@
+/* Succès : écran ouvert depuis l'inventaire (bouton à côté des Recettes) et notification
+   de déblocage. Style « Ardoise » : cartes creusées, puits carrés, jauges en briques. */
+
+/* Deux boutons d'en-tête côte à côte (Succès + Recettes) : seul le premier pousse à droite. */
+.head-btn + .head-btn { margin-left: 0; }
+
+#screen .frame.ach-panel { --accent: #f2c744; --accent-edge: #b08a1c; --accent-ink: #2a1f04; --accent-soft: color-mix(in srgb, #f2c744 16%, transparent);
+  width: 860px; height: min(640px, calc(100vh - 40px)); }
+.ach-panel .panel-sub b { color: var(--accent); font-weight: 700; }
+.ach-panel .panel-body { flex: 1; min-height: 0; gap: 10px; }
+.ach-summary { display: flex; align-items: center; gap: 12px; }
+.ach-summary .ach-bricks { flex: 1; height: 16px; }
+.ach-pct { font: 700 18px/1 var(--title); color: var(--accent); min-width: 56px; text-align: right; }
+.ach-tabs { margin: 0; align-self: stretch; }
+.ach-tabs .seg-tab small { margin-left: 4px; font: 600 11px var(--body); opacity: 0.7; }
+
+/* Jauge en briques : segments carrés séparés par un joint. */
+.ach-bricks { display: flex; gap: 2px; height: 10px; padding: 2px; box-sizing: border-box; background: var(--well); border: 2px solid var(--line); border-radius: 4px; }
+.ach-bricks i { flex: 1; background: #1c2030; border-radius: 1px; }
+.ach-bricks i.on { background: var(--accent); box-shadow: inset 0 -2px 0 var(--accent-edge), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
+
+.ach-list { flex: 1; min-height: 0; overflow-y: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-content: start;
+  padding: 2px 6px 6px 2px; scrollbar-width: thin; scrollbar-color: var(--edge) transparent; }
+.ach-card { position: relative; display: flex; gap: 12px; align-items: center; padding: 10px 12px; min-height: 66px;
+  background: var(--glass-soft); border: 2px solid var(--line); border-radius: var(--r-m); content-visibility: auto; contain-intrinsic-size: auto 70px; }
+.ach-card.got { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 10%, var(--glass-soft)), var(--glass-soft) 60%); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.ach-card.got.tier-defi { --accent: #b98cff; --accent-edge: #8657d9; }
+.ach-card.got.tier-normal { --accent: #9be15d; --accent-edge: #5c9a2c; }
+
+.ach-well { position: relative; width: 50px; height: 50px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+  background: var(--well); border: 2px solid var(--edge); border-radius: 10px; box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.45); }
+.ach-well img { width: 34px; height: 34px; image-rendering: pixelated; }
+.ach-card.locked .ach-well img { filter: grayscale(1) brightness(0.45); opacity: 0.8; }
+.ach-card.got .ach-well { border-color: var(--accent); box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.45), 0 0 0 2px var(--accent-soft), 0 0 16px var(--accent-soft); }
+.ach-q { font: 700 26px/1 var(--title); color: var(--ink-dim); }
+.ach-flag { position: absolute; right: -6px; bottom: -6px; width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;
+  border-radius: 5px; background: var(--raise); color: var(--ink-dim); box-shadow: inset 0 -2px 0 #151823, 0 2px 0 var(--drop); }
+.ach-card.got .ach-flag { background: var(--accent); color: var(--accent-ink); box-shadow: inset 0 -2px 0 var(--accent-edge), 0 2px 0 var(--drop); }
+
+.ach-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.ach-name { display: flex; align-items: center; gap: 8px; font: 700 15px/1.2 var(--title); letter-spacing: 0.3px; color: var(--ink); }
+.ach-card.locked .ach-name { color: var(--ink-soft); }
+.ach-tier { font: 700 9px/1 var(--body); font-style: normal; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 6px; border-radius: 4px;
+  background: color-mix(in srgb, #f2c744 18%, transparent); color: #f2c744; }
+.tier-defi .ach-tier { background: color-mix(in srgb, #b98cff 18%, transparent); color: #b98cff; }
+.ach-desc { font: 500 12.5px/1.35 var(--body); color: var(--ink-soft); }
+.ach-prog { display: flex; align-items: center; gap: 8px; margin-top: 2px; }
+.ach-prog .ach-bricks { flex: 1; }
+.ach-prog b { font: 600 11px var(--body); color: var(--ink-soft); white-space: nowrap; }
+.ach-date { display: inline-flex; align-items: center; gap: 5px; margin-top: 2px; font: 600 11px var(--body); color: var(--accent); }
+
+/* --- Notification de déblocage ------------------------------------------------------------- */
+#ach-fx { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 9; image-rendering: pixelated; }
+#ach-toast { --ach: #9be15d; --ach-edge: #5c9a2c; position: fixed; top: 22px; left: 50%; z-index: 8; display: flex; align-items: center; gap: 16px;
+  min-width: 360px; max-width: 480px; box-sizing: border-box; padding: 14px 22px 14px 14px; pointer-events: none; overflow: hidden;
+  background: var(--glass); border: 3px solid var(--ach); border-radius: 14px; color: var(--ink);
+  box-shadow: 0 6px 0 var(--drop), inset 0 -4px 0 rgba(0, 0, 0, 0.3), 0 0 0 4px rgba(7, 8, 12, 0.6), 0 0 40px color-mix(in srgb, var(--ach) 35%, transparent);
+  transform: translateX(-50%); visibility: hidden; zoom: var(--ui-scale); }
+#ach-toast.hidden { display: flex !important; visibility: hidden; }
+#ach-toast.measure { visibility: hidden; display: flex; }
+#ach-toast.show { visibility: visible; animation: ach-land 0.42s steps(7) both; }
+/* Le panneau se pose : un peu écrasé à l'arrivée, puis il se redresse. */
+@keyframes ach-land {
+  0% { transform: translateX(-50%) scale(1.08, 0.7); filter: brightness(2.2); }
+  40% { transform: translateX(-50%) scale(0.97, 1.06); filter: brightness(1.4); }
+  100% { transform: translateX(-50%); filter: none; }
+}
+.ach-t-well { position: relative; width: 64px; height: 64px; flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+  background: var(--well); border: 3px solid var(--ach); border-radius: 10px; box-shadow: inset 0 4px 0 rgba(0, 0, 0, 0.5), 0 0 22px color-mix(in srgb, var(--ach) 50%, transparent); }
+.ach-t-well img { width: 44px; height: 44px; image-rendering: pixelated; }
+#ach-toast.show .ach-t-well img { animation: ach-icon-drop 0.5s steps(8) both 0.18s, ach-icon-pulse 1.2s steps(6) infinite 1s; }
+@keyframes ach-icon-drop {
+  0% { transform: translateY(-70px) rotate(-180deg) scale(0.4); opacity: 0; }
+  60% { transform: translateY(4px) rotate(0) scale(1.25, 0.8); opacity: 1; }
+  80% { transform: translateY(-3px) scale(0.92, 1.1); }
+  100% { transform: none; }
+}
+@keyframes ach-icon-pulse { 50% { transform: scale(1.08); filter: brightness(1.25) drop-shadow(0 0 6px var(--ach)); } }
+#ach-toast.show .ach-t-well { animation: ach-shake 0.3s steps(4) 0.35s; }
+@keyframes ach-shake { 25% { transform: translate(-3px, 2px); } 50% { transform: translate(3px, -2px); } 75% { transform: translate(-2px, 0); } }
+
+.ach-t-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ach-t-text small { display: flex; font: 700 11px/1 var(--body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ach); }
+.ach-t-text small i { font-style: normal; display: inline-block; }
+#ach-toast.show .ach-t-text small i { animation: ach-letter 0.24s steps(3) both; animation-delay: calc(0.3s + var(--i) * 0.03s); }
+@keyframes ach-letter { 0% { transform: translateY(-8px); opacity: 0; } 60% { transform: translateY(2px); opacity: 1; } 100% { transform: none; } }
+.ach-t-text b { font: 700 22px/1.1 var(--title); letter-spacing: 0.5px; text-shadow: 0 3px 0 var(--drop); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#ach-toast.show .ach-t-text b { animation: ach-type 0.5s steps(12) both 0.45s; }
+@keyframes ach-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.ach-t-text span { font: 500 13px/1.3 var(--body); color: var(--ink-soft); }
+#ach-toast.show .ach-t-text span { animation: fade-in 0.3s steps(3) both 0.8s; }
+
+/* Reflet qui balaie le panneau en marches, deux fois. */
+.ach-t-shine { position: absolute; top: 0; bottom: 0; left: -30%; width: 18%; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent); transform: skewX(-18deg); }
+#ach-toast.show .ach-t-shine { animation: ach-shine 0.9s steps(10) 0.9s 2; }
+@keyframes ach-shine { from { left: -30%; } to { left: 120%; } }
+/* Coins : quatre petits blocs d'accent qui clignotent comme des pixels. */
+.ach-t-corner { position: absolute; width: 6px; height: 6px; background: var(--ach); }
+.ach-t-corner.tl { left: 4px; top: 4px; } .ach-t-corner.tr { right: 4px; top: 4px; }
+.ach-t-corner.bl { left: 4px; bottom: 4px; } .ach-t-corner.br { right: 4px; bottom: 4px; }
+#ach-toast.show .ach-t-corner { animation: ach-blink 0.6s steps(2) infinite; }
+#ach-toast.show .ach-t-corner.tr, #ach-toast.show .ach-t-corner.bl { animation-delay: 0.3s; }
+@keyframes ach-blink { 50% { opacity: 0.2; } }
+#ach-toast.tier-defi { border-image: none; }
+#ach-toast.tier-defi.show { animation: ach-land 0.42s steps(7) both, ach-defi-glow 1.6s steps(8) infinite 0.5s; }
+@keyframes ach-defi-glow { 50% { border-color: #f2c744; box-shadow: 0 6px 0 var(--drop), inset 0 -4px 0 rgba(0, 0, 0, 0.3), 0 0 0 4px rgba(7, 8, 12, 0.6), 0 0 60px rgba(242, 199, 68, 0.5); } }

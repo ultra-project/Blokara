@@ -1,0 +1,10 @@
+{
+ "_comment": "Butin des blocs de la dimension Élise (format de loot.json).",
+ "blocks": {
+  "minerai_equitine": [
+   {
+    "id": "eclat_equitine"
+   }
+  ]
+ }
+}

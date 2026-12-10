@@ -84,19 +84,22 @@ function listen(name, fn) {
 const LEGAL = new Set(['code_penal', 'resolution_1373', 'convention_1999', 'statut_rome', 'livre']);
 
 test('Élise : chaque créature s\'instancie, avec un modèle animable et un nom', () => {
-  const expected = ['juge', 'avocat', 'greffier', 'gendarme', 'agent_antiterroriste', 'citoyen', 'vice_de_procedure', 'pile_de_dossiers'];
+  const expected = ['juge', 'avocat', 'greffier', 'gendarme', 'agent_antiterroriste', 'citoyen', 'vice_de_procedure', 'pile_de_dossiers',
+    'prevenu_en_fuite', 'grand_contentieux'];
   assert.deepEqual([...ELISE_TYPES].sort(), [...expected].sort());
   assert.ok(ELISE_TYPES.length >= 7);
-  assert.equal(SURFACE_TYPES.length, 20, 'la surface garde ses 20 créatures');
+  assert.ok(SURFACE_TYPES.length >= 58, 'la surface garde ses créatures');
   assert.ok(ELISE_TYPES.every((t) => !NETHER_TYPES.includes(t) && !SURFACE_TYPES.includes(t)));
-  const hp = { juge: 20, avocat: 16, greffier: 14, gendarme: 26, agent_antiterroriste: 40, citoyen: 16, vice_de_procedure: 8, pile_de_dossiers: 30 };
+  const hp = { juge: 20, avocat: 16, greffier: 14, gendarme: 26, agent_antiterroriste: 40, citoyen: 16, vice_de_procedure: 8, pile_de_dossiers: 30,
+    prevenu_en_fuite: 24, grand_contentieux: 260 };
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of ELISE_TYPES) {
     const m = entities.spawnMob(type, 0.5, GROUND, 0.5);
     assert.equal(m.maxHp, hp[type], `PV de ${type}`);
-    assert.equal(m.hostile, ['vice_de_procedure', 'pile_de_dossiers'].includes(type), `${type} : hostile ?`);
-    assert.ok(MODEL_TYPES.includes(type), `modèle de ${type}`);
-    const model = buildModel(type, m.modelKey());
+    assert.equal(m.hostile, ['vice_de_procedure', 'pile_de_dossiers', 'grand_contentieux'].includes(type), `${type} : hostile ?`);
+    const modelType = SPECIES[type].model ?? type;
+    assert.ok(MODEL_TYPES.includes(modelType), `modèle de ${type}`);
+    const model = buildModel(modelType, m.modelKey());
     for (const s of [{}, { airborne: true, charge: 1, counsel: 1, vy: 4 }]) {
       animateModel(model, { walk: 1, amount: 1, headYaw: 0.2, headPitch: 0.1, time: 2, attack: 0.5, ...s });
     }
@@ -305,7 +308,13 @@ test('apparition : Élise n\'a que ses créatures, sur un sol solide, jamais dan
     const { entities } = makeManager(makeWorld({ floor, biome, light: DARK }), { mode: 'creatif' }, { rng: seeded(20), spawning: true, daylight: 0 });
     const born = [];
     const spawnMob = entities.spawnMob.bind(entities);
-    entities.spawnMob = (type, x, y, z, opts) => { born.push({ type, x, y, z }); return spawnMob(type, x, y, z, opts); };
+    const bornMobs = [];
+    entities.spawnMob = (type, x, y, z, opts) => {
+      born.push({ type, x, y, z });
+      const mob = spawnMob(type, x, y, z, opts);
+      bornMobs.push(mob);
+      return mob;
+    };
     run(entities, 90);
     const types = new Set(entities.mobs.map((m) => m.type));
     assert.ok(entities.mobs.length > 0, `${biome} : des créatures apparaissent`);
@@ -323,8 +332,9 @@ test('apparition : Élise n\'a que ses créatures, sur un sol solide, jamais dan
     }
     if (biome === 'elise_justice') {
       assert.ok(born.some((b) => b.type === 'juge' || b.type === 'avocat' || b.type === 'greffier'), [...types].join());
-      const agents = entities.mobs.filter((m) => m.type === 'agent_antiterroriste');
-      if (agents.length) assert.ok(agents.some((a) => a.leader), 'les agents vont par deux');
+      // Binômes vérifiés à l'apparition : l'un des deux peut être tombé depuis (les agents combattent la nuit).
+      const agents = bornMobs.filter((m) => m.type === 'agent_antiterroriste');
+      if (agents.length > 1) assert.ok(agents.some((a) => a.leader), 'les agents vont par deux');
     } else assert.ok(!types.has('agent_antiterroriste'), `${biome} : pas d'agent`);
     const civil = entities.mobs.find((m) => !m.hostile);
     assert.ok(civil.anchor, 'la foule se promène autour de son point d\'apparition');

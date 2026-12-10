@@ -1,6 +1,7 @@
 // Petits effets visuels des créatures : cœurs (élevage, apprivoisement), fumée, éclair d'explosion.
 // Des sprites en pixels dessinés par code ; rien n'est créé sans scène (tests).
 import * as THREE from 'three';
+import { ExplosionFX } from '../render/explosionFX.js';
 
 const SHAPES = {
   heart: { color: [232, 48, 72], light: [255, 150, 160], rows: ['.##.##.', '#+###+#', '#######', '#######', '.#####.', '..###..', '...#...'] },
@@ -35,15 +36,14 @@ function texture(kind) {
   return tex;
 }
 
-const FLASH_GEO = new THREE.SphereGeometry(1, 12, 8);
-
 export class Effects {
   constructor(parent) {
     this.group = new THREE.Group();
     this.group.name = 'effets-entites';
     parent.add(this.group);
     this.particles = [];
-    this.flashes = [];
+    this.blast = new ExplosionFX(this.group);
+    this.lastDt = 1 / 60;
   }
 
   /** Lance `n` particules d'un type ('heart', 'smoke', 'spark', 'note', 'paper') autour d'un point. */
@@ -63,18 +63,26 @@ export class Effects {
     }
   }
 
-  /** Éclair, fumée et étincelles d'une explosion de puissance `power`. */
-  explosion(x, y, z, power) {
-    const mat = new THREE.MeshBasicMaterial({ color: 0xfff2c0, transparent: true, opacity: 0.95, depthWrite: false, fog: false });
-    const mesh = new THREE.Mesh(FLASH_GEO, mat);
-    mesh.position.set(x, y, z);
-    this.group.add(mesh);
-    this.flashes.push({ mesh, age: 0, life: 0.4, radius: power * 1.25 });
-    this.spawn('smoke', x, y, z, 26, { spread: power * 0.7, speed: 2.2, life: 1.6, size: 0.9 });
-    this.spawn('spark', x, y, z, 14, { spread: power * 0.5, speed: 5, life: 0.6, size: 0.4 });
+  /**
+   * Explosion de puissance `power` en voxels (render/explosionFX.js) ; `ground` : hauteur du sol ;
+   * `style` : dessin propre à l'explosif (entity/explosives.js, champ fx).
+   */
+  explosion(x, y, z, power, ground, style) {
+    this.blast.explode(x, y, z, power, ground ?? y - 1, style);
+  }
+
+  /** Bip de la charge de plastic ou éclat du gyrophare de la bombe (petit éclair rouge). */
+  beep(x, y, z, siren = false) {
+    this.blast.beep(x, y, z, siren);
+  }
+
+  /** Étincelles de la mèche d'une dynamite allumée. */
+  fuseSparks(x, y, z, left) {
+    this.blast.fuseSparks(x, y, z, left, this.lastDt);
   }
 
   update(dt) {
+    this.lastDt = Math.min(0.1, dt);
     for (let i = this.particles.length - 1; i >= 0; i--) {
       const p = this.particles[i];
       p.age += dt;
@@ -93,25 +101,20 @@ export class Effects {
       p.sprite.scale.set(k, k, k);
       p.sprite.material.opacity = t > 0.6 ? (1 - t) / 0.4 : 1;
     }
-    for (let i = this.flashes.length - 1; i >= 0; i--) {
-      const f = this.flashes[i];
-      f.age += dt;
-      const t = f.age / f.life;
-      if (t >= 1) {
-        f.mesh.removeFromParent();
-        f.mesh.material.dispose();
-        this.flashes.splice(i, 1);
-        continue;
-      }
-      f.mesh.scale.setScalar(f.radius * (0.3 + 0.7 * Math.sqrt(t)));
-      f.mesh.material.opacity = 0.95 * (1 - t) * (1 - t);
+    this.blast.update(dt);
+    // Secousse des grosses explosions : la caméra (déjà placée pour l'image) tremble autour de sa place.
+    const k = this.blast.shake, cam = globalThis.blokara?.camera;
+    if (k > 0.01 && cam) {
+      const a = Math.min(1.2, k) * k;
+      cam.position.x += (Math.random() * 2 - 1) * 0.22 * a;
+      cam.position.y += (Math.random() * 2 - 1) * 0.22 * a;
+      cam.position.z += (Math.random() * 2 - 1) * 0.22 * a;
     }
   }
 
   clear() {
     for (const p of this.particles) { p.sprite.removeFromParent(); p.sprite.material.dispose(); }
-    for (const f of this.flashes) { f.mesh.removeFromParent(); f.mesh.material.dispose(); }
     this.particles.length = 0;
-    this.flashes.length = 0;
+    this.blast.clear();
   }
 }

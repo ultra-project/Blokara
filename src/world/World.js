@@ -4,7 +4,7 @@ import { WorkerPool } from './WorkerPool.js';
 import { PAD, paddedIndex } from './mesher.js';
 import { LightEngine, OPACITY, EMISSION, EDGE_XM, EDGE_XP, EDGE_ZM, EDGE_ZP } from './light.js';
 import { Simulation } from './simulation.js';
-import { isSolid, BLOCK } from './blocks.js';
+import { isSolid, isLiquid, BLOCK, BLOCK_DEFS } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, blockIndex } from './constants.js';
 import { createTerrainMaterial } from '../render/TerrainMaterial.js';
 import { createWaterMaterial } from '../render/WaterMaterial.js';
@@ -47,11 +47,21 @@ export class World {
     this.wanted = [];
     this.urgent = new Set(); // chunks à remailler en priorité (bloc posé/cassé)
     this.simDirty = new Set(); // chunks changés par la simulation : remaillage groupé
+    this.batchEdits = false;     // grosse explosion en cours : remaillage groupé (setBlock)
+    /** Cases masquées au maillage (bloc qui tombe, bloc qui apparaît) : animées à part, voir render/blockAnimations.js. */
+    this.hidden = new Map();
     this.simulation = new Simulation(this, { seed, simDistance: Math.min(renderDistance ?? 8, 8) });
     // Cache du dernier chunk lu par getBlock (les lectures sont très locales).
     this._gc = null; this._gcx = 0; this._gcz = 0;
     this.light = new LightEngine((cx, cz) => this.chunks.get(this.key(cx, cz)));
     this.meshJobs = 0; // nombre de maillages lancés (diagnostic)
+    /**
+     * Maillages reçus des workers, posés dans la scène au fil des images dans la limite de
+     * `meshBudgetMs` (envoi des géométries à la carte graphique) : sur une petite machine, une rafale
+     * de chunks arrivés ensemble ne fige plus l'image. Pendant un chargement, tout est posé aussitôt.
+     */
+    this.meshQueue = [];
+    this.meshBudgetMs = 4;
     this.toStitch = []; // chunks dont la lumière doit encore être raccordée à celle des voisins
     /** Mesures (ms cumulées et nombre) du raccord entre chunks et des mises à jour après modification. */
     this.lightStats = { stitchMs: 0, stitchCount: 0, editMs: 0, editCount: 0 };
@@ -103,8 +113,9 @@ export class World {
     if (old === id) return true;
     chunk.setLocal(lx, wy, lz, id);
     this.unsaved.set(chunk.cx + ',' + chunk.cz, chunk);
-    // Bloc changé par le joueur : remaillage immédiat. Par la simulation : groupé (voir update).
-    const remesh = this.simulation.ticking ? this.simDirty : this.urgent;
+    // Bloc changé par le joueur : remaillage immédiat. Par la simulation ou une grosse explosion
+    // (`batchEdits`, entity/Blast.js) : groupé, au plus un remaillage par SIM_REMESH_MS (voir update).
+    const remesh = this.simulation.ticking || this.batchEdits ? this.simDirty : this.urgent;
     remesh.add(chunk);
     // Lumière : retrait puis re-propagation autour du bloc, tout de suite (travail borné par la
     // portée de 15 blocs), pour que l'API et le prochain maillage soient à jour. Inutile si le
@@ -137,6 +148,28 @@ export class World {
    */
   getSkyLight(wx, wy, wz) {
     return this.light.getSkyLight(wx, wy, wz);
+  }
+
+  /**
+   * Masque (ou réaffiche) la case (x, y, z) dans le maillage du terrain, sans toucher aux données :
+   * collisions, lumière et sauvegarde voient toujours le bloc. Sert aux animations (un bloc de sable
+   * qui tombe est dessiné à part, en mouvement continu). Rend le chunk de la case (ou null), dont la
+   * `version` après l'appel indique quel maillage tiendra compte du changement.
+   */
+  setHidden(wx, wy, wz, on) {
+    const key = `${wx},${wy},${wz}`;
+    if (on ? this.hidden.has(key) : !this.hidden.has(key)) return this.getChunk(Math.floor(wx / S), Math.floor(wz / S));
+    if (on) this.hidden.set(key, [wx, wy, wz]); else this.hidden.delete(key);
+    const cx = Math.floor(wx / S), cz = Math.floor(wz / S);
+    const lx = wx - cx * S, lz = wz - cz * S;
+    const remesh = this.simulation.ticking ? this.simDirty : this.urgent;
+    const xs = [0, lx === 0 ? -1 : lx === S - 1 ? 1 : 0];
+    const zs = [0, lz === 0 ? -1 : lz === S - 1 ? 1 : 0];
+    for (const dx of xs) for (const dz of zs) {
+      const n = this.getChunk(cx + dx, cz + dz);
+      if (n?.ready) { n.version++; remesh.add(n); }
+    }
+    return this.getChunk(cx, cz);
   }
 
   /** Lumière de bloc (0–15 : torches, lave) en coordonnées monde entières ; 0 si chunk non chargé. */
@@ -193,6 +226,29 @@ export class World {
     this.lightStats.stitchCount += n;
   }
 
+  /**
+   * Point d'apparition sûr près de (wx, wz) : un sol « naturel » (ni feuillage ni tronc, pas sous
+   * l'eau), cherché en spirale dans les chunks déjà chargés. Évite d'apparaître sur la cime d'un
+   * arbre et de se blesser en descendant. Retourne { x, y, z } (y = premier bloc libre) ou null.
+   */
+  findSafeGround(wx, wz, radius = 12) {
+    for (let r = 0; r <= radius; r++) {
+      for (let dx = -r; dx <= r; dx++) {
+        for (let dz = -r; dz <= r; dz++) {
+          if (Math.max(Math.abs(dx), Math.abs(dz)) !== r) continue;
+          const x = wx + dx, z = wz + dz;
+          if (!this.isChunkReadyAt(x, z)) continue;
+          const y = this.getSurfaceHeight(x, z);
+          const ground = BLOCK_DEFS[this.getBlock(x, y - 1, z)];
+          if (!ground || ground.pattern === 'leaves' || ground.pattern === 'log') continue;
+          if (isLiquid(this.getBlock(x, y, z)) || isSolid(this.getBlock(x, y + 1, z))) continue;
+          return { x, y, z };
+        }
+      }
+    }
+    return null;
+  }
+
   isSolidAt(wx, wy, wz) {
     return isSolid(this.getBlock(Math.floor(wx), Math.floor(wy), Math.floor(wz)));
   }
@@ -213,6 +269,7 @@ export class World {
       this.unloadFar(cx, cz);
     }
 
+    this.applyMeshes();
     this.stitchPending();
     this.simulation.update();
 
@@ -226,15 +283,60 @@ export class World {
         this.urgent.add(chunk);
       }
     }
+    this.dispatch();
+  }
+
+  /**
+   * Mode « chargement » : tant qu'il est actif, chaque résultat de worker relance aussitôt la file
+   * (raccord de lumière + nouveaux travaux) sans attendre l'image suivante. Le remplissage du monde ne
+   * dépend alors plus du nombre d'images par seconde, souvent bas pendant le chargement.
+   */
+  setEager(on) {
+    this.eager = on;
+    // Au chargement, chaque worker garde plus de travaux d'avance : il continue de générer même
+    // quand le fil principal est pris (compilation des shaders, première image).
+    if (this.pool.depth !== undefined) this.pool.depth = on ? 4 : 2;
+    if (on) this.kick();
+  }
+
+  /**
+   * Lance la génération autour de `playerPos` dès l'ouverture de la page, avant la première image et
+   * avant la préparation des shaders : les workers travaillent pendant que la page finit de s'installer.
+   */
+  prefetch(playerPos) {
+    const cx = Math.floor(playerPos.x / S), cz = Math.floor(playerPos.z / S);
+    this.center = { cx, cz };
+    this.rebuildWanted(cx, cz);
+    this.setEager(true);
+    this.dispatch();
+  }
+
+  kick() {
+    if (!this.eager || this.kickQueued || !this.center) return;
+    this.kickQueued = true;
+    setTimeout(() => {
+      this.kickQueued = false;
+      if (!this.eager) return;
+      this.stitchPending();
+      this.dispatch();
+    }, 0);
+  }
+
+  /** Envoie aux workers les chunks à générer et à mailler, du plus urgent au plus lointain. */
+  dispatch() {
     // Priorité aux chunks modifiés par le joueur.
     for (const chunk of this.urgent) {
       if (!chunk.ready || this.tryMesh(chunk) || !this.chunks.has(this.key(chunk.cx, chunk.cz))) this.urgent.delete(chunk);
     }
     // Puis du plus proche au plus loin : données (un anneau de plus que la distance de rendu,
     // pour les voisins) et maillage dès que les 8 voisins sont prêts.
-    const maxInFlight = this.pool.size * 3;
+    const maxInFlight = this.pool.size * ((this.pool.depth ?? 2) + 1);
+    // Préparer un maillage (copie des voisins) prend un peu de temps sur le fil principal :
+    // hors chargement, on s'arrête quand le budget de l'image est dépassé.
+    const t0 = performance.now();
     for (const w of this.wanted) {
       if (this.pool.busy >= maxInFlight) break;
+      if (!this.eager && performance.now() - t0 > this.meshBudgetMs) break;
       const chunk = this.chunks.get(w.key);
       if (!chunk) this.requestData(w.cx, w.cz);
       else if (w.dist <= this.renderDistance && !this.simDirty.has(chunk)) this.tryMesh(chunk);
@@ -281,6 +383,7 @@ export class World {
     chunk.setData(data, light);
     this.invalidateChunkCache();
     this.toStitch.push(chunk);
+    this.kick();
     this.simulation.onChunkReady(chunk);
     if (pendingEdit) {
       chunk.modified = true;
@@ -313,17 +416,46 @@ export class World {
         paddedLight.set(src.light.subarray(from, from + H), to);
       }
     }
+    // Cases masquées (animations) : de l'air pour le maillage, éclairé comme la case du dessus.
+    if (this.hidden.size) {
+      const ox = chunk.cx * S, oz = chunk.cz * S;
+      for (const [x, y, z] of this.hidden.values()) {
+        const px = x - ox, pz = z - oz;
+        if (px < -1 || px > S || pz < -1 || pz > S || y < MIN_Y || y > MAX_Y) continue;
+        const i = paddedIndex(px, y, pz);
+        padded[i] = BLOCK.AIR;
+        if (y < MAX_Y) paddedLight[i] = paddedLight[i + 1];
+      }
+    }
     const version = chunk.version;
+    const urgent = this.urgent.has(chunk);
     chunk.meshing = true;
     this.meshJobs++;
     this.pool.run({ type: 'mesh', cx: chunk.cx, cz: chunk.cz, padded, paddedLight }, [padded.buffer, paddedLight.buffer]).then(({ mesh }) => {
-      chunk.meshing = false;
-      if (this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) return;
-      chunk.applyMesh(mesh, this.materials);
-      chunk.meshedVersion = version;
-      if (!chunk.group.parent) this.scene.add(chunk.group);
+      // Bloc posé ou cassé par le joueur, ou chargement : tout de suite. Sinon, à la file.
+      if (this.eager || urgent) this.placeMesh(chunk, mesh, version);
+      else this.meshQueue.push({ chunk, mesh, version });
+      this.kick();
     });
     return true;
+  }
+
+  placeMesh(chunk, mesh, version) {
+    chunk.meshing = false;
+    if (this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) return;
+    chunk.applyMesh(mesh, this.materials);
+    chunk.meshedVersion = version;
+    if (!chunk.group.parent) this.scene.add(chunk.group);
+  }
+
+  /** Pose les maillages en attente, au moins un par image, dans la limite du budget (plus large au chargement). */
+  applyMeshes() {
+    if (!this.meshQueue.length) return;
+    const t0 = performance.now();
+    do {
+      const { chunk, mesh, version } = this.meshQueue.shift();
+      this.placeMesh(chunk, mesh, version);
+    } while (this.meshQueue.length && performance.now() - t0 < (this.eager ? Math.max(10, this.meshBudgetMs) : this.meshBudgetMs));
   }
 
   unloadFar(cx, cz) {

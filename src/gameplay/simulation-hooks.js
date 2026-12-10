@@ -17,7 +17,7 @@ import lootAgriculture from '../data/loot-agriculture.json' with { type: 'json' 
 
 // --- Contexte --------------------------------------------------------------------------------
 
-const context = { world: null, cycle: null, hud: null, entities: null, player: null, t: null, onMessage: null };
+const context = { world: null, cycle: null, hud: null, entities: null, player: null, t: null, onMessage: null, sleep: null };
 
 /**
  * Branche la simulation sur le reste du jeu. Tous les champs sont facultatifs :
@@ -26,6 +26,7 @@ const context = { world: null, cycle: null, hud: null, entities: null, player: n
  *   hud       messages à l'écran (`hud.toast(texte)`), ou `onMessage(texte)` à la place
  *   entities  EntityManager (objets lâchés, monstres près du lit)
  *   t         fonction de traduction (clés `sleep.*` ; le texte français sert de repli)
+ *   sleep     contrôleur du sommeil (src/gameplay/sleep.js) : s'allonger, fondu au noir, réveil
  */
 export function setSimulationContext(ctx = {}) {
   Object.assign(context, ctx);
@@ -74,7 +75,12 @@ export const CROPS = {
   culture_carottes: { chance: 1 / 3 },
   culture_pommes_de_terre: { chance: 1 / 3 },
   culture_betteraves: { chance: 1 / 6 },
+  culture_riz: { chance: 1 / 4 },
+  // Pieds de citrouille et de pastèque : une fois mûrs, ils font pousser un fruit à côté d'eux.
+  pied_citrouille: { chance: 1 / 4, fruit: 'citrouille' },
+  pied_pasteque: { chance: 1 / 4, fruit: 'pasteque' },
 };
+for (const key of Object.keys(CROPS)) if (!BASES[key]) delete CROPS[key];
 for (const [key, crop] of Object.entries(CROPS)) crop.maxAge = Math.max(...BASES[key].states.age);
 
 /** Rayon (en blocs) dans lequel l'eau hydrate la terre labourée. */
@@ -132,9 +138,12 @@ for (const [key, crop] of Object.entries(CROPS)) {
 
   // Croissance : lumière ≥ 9, deux fois plus vite sur terre humide.
   registerRandomTick(key, ({ world, x, y, z, num, rng }) => {
-    if (stateOf(num).age >= crop.maxAge) return;
     if (world.getBlock(x, y - 1, z) !== BLOCK.TERRE_LABOUREE) return;
     if (plantLight(world, x, y, z) < 9) return;
+    if (stateOf(num).age >= crop.maxAge) {
+      if (crop.fruit && rng() < (isMoist(world, x, y - 1, z) ? 1 / 3 : 1 / 6)) growFruit(world, x, y, z, crop.fruit, rng);
+      return;
+    }
     const chance = isMoist(world, x, y - 1, z) ? crop.chance : crop.chance / 2;
     if (rng() < chance) growCrop(world, x, y, z, 1);
   });
@@ -155,6 +164,19 @@ for (const [key, crop] of Object.entries(CROPS)) {
     if (isMature(num)) return false;
     return growCrop(world, x, y, z, 2 + Math.floor(Math.random() * 4));
   }));
+}
+
+/** Sols sur lesquels un fruit (citrouille, pastèque) peut pousser. */
+const FRUIT_SOILS = new Set(['terre', 'bloc_herbe', 'terre_labouree', 'terre_sterile', 'podzol', 'terre_racines']);
+
+/** Fait pousser le fruit `fruit` à côté du pied mûr en (x, y, z), s'il n'en a pas déjà un. Rend true s'il a poussé. */
+export function growFruit(world, x, y, z, fruit, rng = Math.random) {
+  const sides = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+  if (sides.some(([dx, dz]) => keyAt(world, x + dx, y, z + dz) === fruit)) return false;
+  const [dx, dz] = sides[Math.floor(rng() * 4)];
+  if (world.getBlock(x + dx, y, z + dz) !== BLOCK.AIR) return false;
+  if (!FRUIT_SOILS.has(keyAt(world, x + dx, y - 1, z + dz))) return false;
+  return world.setBlock(x + dx, y, z + dz, BASES[fruit].first);
 }
 
 // --- Terre labourée ----------------------------------------------------------------------------
@@ -218,22 +240,31 @@ export function cactusCanStay(world, x, y, z) {
     && !isSolid(world.getBlock(x, y, z + 1)) && !isSolid(world.getBlock(x, y, z - 1));
 }
 
-for (const [key, canStay] of [['canne_a_sucre', caneCanStay], ['cactus', cactusCanStay]]) {
+/** Le bambou tient sur un autre bambou ou sur une terre (herbe, terre, podzol, mousse…). */
+export const MAX_BAMBOO_HEIGHT = 12;
+const BAMBOO_SOILS = new Set(['bloc_herbe', 'terre', 'terre_sterile', 'podzol', 'terre_racinee', 'bloc_mousse', 'boue', 'sable', 'gravier']);
+export function bambooCanStay(world, x, y, z) {
+  const below = keyAt(world, x, y - 1, z);
+  return below === 'bambou' || BAMBOO_SOILS.has(below);
+}
+
+for (const [key, canStay, maxHeight] of [['canne_a_sucre', caneCanStay, MAX_STALK_HEIGHT], ['cactus', cactusCanStay, MAX_STALK_HEIGHT], ['bambou', bambooCanStay, MAX_BAMBOO_HEIGHT]]) {
+  if (!BASES[key]) continue;
   const maxAge = Math.max(...BASES[key].states.age);
 
   registerPlacement(key, (ctx) => (canStay(ctx.world, ctx.x, ctx.y, ctx.z) ? [{ x: ctx.x, y: ctx.y, z: ctx.z, num: ctx.num }] : null));
 
   // Seul le bloc du haut pousse : son âge monte à chaque tick aléatoire, puis un nouveau bloc
-  // apparaît au-dessus, jusqu'à 3 de haut.
+  // apparaît au-dessus, jusqu'à 3 de haut (12 pour le bambou, qui pousse vite).
   // (L'eau retirée à côté du sol n'est pas voisine de la canne : c'est ce tick qui la fait tomber.)
   registerRandomTick(key, ({ world, x, y, z, num }) => {
     if (!canStay(world, x, y, z)) { destroy(world, x, y, z); return; }
     if (world.getBlock(x, y + 1, z) !== BLOCK.AIR) return;
     let height = 1;
-    while (height < MAX_STALK_HEIGHT && keyAt(world, x, y - height, z) === key) height++;
-    if (height >= MAX_STALK_HEIGHT) return;
+    while (height < maxHeight && keyAt(world, x, y - height, z) === key) height++;
+    if (height >= maxHeight) return;
     const age = stateOf(num).age;
-    if (age < maxAge) { world.setBlock(x, y, z, withState(num, { age: age + 1 })); return; }
+    if (age < maxAge) { world.setBlock(x, y, z, withState(num, { age: Math.min(maxAge, age + (key === 'bambou' ? 4 : 1)) })); return; }
     world.setBlock(x, y, z, withState(num, { age: 0 }));
     if (key !== 'cactus' || cactusCanStay(world, x, y + 1, z)) world.setBlock(x, y + 1, z, BASES[key].first);
   });
@@ -332,11 +363,18 @@ function monsterNear(entities, x, y, z) {
   return false;
 }
 
+/** Heure du matin suivant (tick 0 = lever du soleil = un quart de journée après minuit). */
+export function nextMorning(time) {
+  return (Math.floor(time / DAY_LENGTH - 0.25) + 1.25) * DAY_LENGTH;
+}
+
 /**
- * Clic droit sur un lit : définit le point de réapparition ; la nuit, sans monstre à moins de
- * 8 blocs, fait passer au matin. Rend 'slept', 'day' (pas la nuit), 'monsters' ou 'no-clock'.
+ * Clic droit sur un lit : en fait le point de réapparition du joueur (`player.bedSpawn`) ; la nuit,
+ * sans monstre à moins de 8 blocs, on s'y couche. Avec un contrôleur de sommeil (`context.sleep`,
+ * src/gameplay/sleep.js), le joueur s'allonge et l'écran s'assombrit avant le matin ; sinon le
+ * matin arrive tout de suite. Rend 'slept', 'sleeping', 'day' (pas la nuit), 'monsters' ou 'no-clock'.
  */
-export function useBed({ world, player, x, y, z }) {
+export function useBed({ world, player, x, y, z, num }) {
   const entities = player?.entities ?? context.entities;
   // Dans la Fournaise, les lits explosent (cahier des charges §3.6).
   if (world?.dimension?.bedsExplode) {
@@ -349,17 +387,32 @@ export function useBed({ world, player, x, y, z }) {
     say('sleep.monsters', 'Tu ne peux pas dormir : des monstres rôdent');
     return 'monsters';
   }
-  if (player) player.spawnPoint = { x: x + 0.5, y: y + 1, z: z + 0.5 };
+  if (player) player.bedSpawn = { x, y, z };
   if (!cycle) return 'no-clock';
   if (!canSleepAt(dayTicks(cycle))) {
     say('sleep.day', 'Point de réapparition défini · on ne dort que la nuit');
     return 'day';
   }
-  // Matin suivant : tick 0 = lever du soleil = un quart de journée après minuit.
-  cycle.time = (Math.floor(cycle.time / DAY_LENGTH - 0.25) + 1.25) * DAY_LENGTH;
+  if (context.sleep && player?.position) {
+    context.sleep.start({ player, x, y, z, num });
+    return 'sleeping';
+  }
+  cycle.time = nextMorning(cycle.time);
   events.emit('player:sleep', { x, y, z });
   say('sleep.morning', 'Tu as dormi jusqu\'au matin');
   return 'slept';
 }
 
-registerUse('lit', (ctx) => { useBed(ctx); return true; });
+registerUse('bed', (ctx) => { useBed(ctx); return true; }); // tous les lits, de toutes les couleurs
+// Ancre de retour : fixe le point de réapparition, de jour comme de nuit, dans toutes les dimensions.
+registerUse('ancre_retour', ({ player, x, y, z }) => {
+  if (!player) return false;
+  player.bedSpawn = { x, y, z };
+  say('block.ancre_retour.set', 'Point de réapparition fixé à l\'ancre');
+  return true;
+});
+
+/** Joueur courant (pour les blocs qui agissent autour d'eux : phare). */
+export function currentPlayer() {
+  return context.player ?? context.entities?.player ?? null;
+}

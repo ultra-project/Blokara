@@ -63,7 +63,9 @@
   "roche_mere": [],
   "argile": [
    {
-    "id": "argile"
+    "id": "boule_argile",
+    "min": 4,
+    "max": 4
    }
   ],
   "bloc_neige": [

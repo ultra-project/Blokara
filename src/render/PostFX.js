@@ -66,7 +66,9 @@ export class PostFX {
   constructor(renderer, scene, camera) {
     this.composer = new EffectComposer(renderer);
     this.composer.addPass(new RenderPass(scene, camera));
-    this.composer.addPass(new ShaderPass(SanitizeShader));
+    this.overlayIndex = 1; // les calques (main à la 1re personne) s'insèrent juste après le rendu du monde
+    this.sanitize = new ShaderPass(SanitizeShader);
+    this.composer.addPass(this.sanitize);
     const size = new THREE.Vector2();
     renderer.getSize(size);
     this.bloom = new UnrealBloomPass(size, 0.45, 0.7, 0.88);
@@ -76,8 +78,31 @@ export class PostFX {
     this.composer.addPass(new OutputPass());
   }
 
+  /**
+   * Ajoute une scène dessinée par-dessus le monde (profondeur effacée), avant le bloom et
+   * l'étalonnage : elle reçoit exactement le même traitement d'image que le monde.
+   */
+  addOverlay(scene, camera) {
+    const pass = new RenderPass(scene, camera);
+    pass.clear = false;
+    pass.clearDepth = true;
+    pass.enabled = false;
+    this.composer.insertPass(pass, this.overlayIndex++);
+    return pass;
+  }
+
   setSize(w, h) {
     this.composer.setSize(w, h);
+  }
+
+  /**
+   * Qualité (render/Quality.js) : halo coupé sur les petites machines (il coûte plusieurs passes
+   * plein écran), résolution des images intermédiaires alignée sur celle du rendu.
+   */
+  setQuality({ bloom, pixelRatio }) {
+    this.bloom.enabled = bloom;
+    this.sanitize.enabled = bloom; // le nettoyage ne sert qu'à protéger le halo
+    if (pixelRatio && this.composer._pixelRatio !== pixelRatio) this.composer.setPixelRatio(pixelRatio);
   }
 
   render(time, underwater) {

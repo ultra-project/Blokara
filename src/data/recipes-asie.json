@@ -1,0 +1,221 @@
+{
+ "_comment": "Mise à jour Asie : bambou, tuiles de toit, bois laqué, paroi de papier, tatami, lanterne de papier, riz.",
+ "tags": {
+  "#planches": [
+   "planches_bambou"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "bambou"
+   },
+   "result": {
+    "id": "planches_bambou",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BGB",
+    "BBB"
+   ],
+   "key": {
+    "B": "brique",
+    "G": "colorant_gris"
+   },
+   "result": {
+    "id": "tuiles_ardoise",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "BGB",
+    "BBB"
+   ],
+   "key": {
+    "B": "brique",
+    "G": "colorant_vert"
+   },
+   "result": {
+    "id": "tuiles_jade",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "#R#",
+    "###"
+   ],
+   "key": {
+    "#": "#planches",
+    "R": "colorant_rouge"
+   },
+   "result": {
+    "id": "bois_laque",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "L|L",
+    "L|L"
+   ],
+   "key": {
+    "L": "bois_laque",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_laquee",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|P|",
+    "P|P",
+    "|P|"
+   ],
+   "key": {
+    "|": "baton",
+    "P": "papier"
+   },
+   "result": {
+    "id": "paroi_papier",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "RR",
+    "RR"
+   ],
+   "key": {
+    "R": "riz"
+   },
+   "result": {
+    "id": "tatami",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PTP",
+    "PRP"
+   ],
+   "key": {
+    "P": "papier",
+    "T": "torche",
+    "R": "colorant_rouge"
+   },
+   "result": {
+    "id": "lanterne_papier",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_bambou"
+   },
+   "result": {
+    "id": "escaliers_bambou",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_bambou"
+   },
+   "result": {
+    "id": "dalle_bambou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "tuiles_ardoise"
+   },
+   "result": {
+    "id": "escaliers_tuiles_ardoise",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "tuiles_ardoise"
+   },
+   "result": {
+    "id": "dalle_tuiles_ardoise",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "tuiles_jade"
+   },
+   "result": {
+    "id": "escaliers_tuiles_jade",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "tuiles_jade"
+   },
+   "result": {
+    "id": "dalle_tuiles_jade",
+    "count": 6
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "riz",
+    "riz",
+    "riz",
+    "bol"
+   ],
+   "result": {
+    "id": "bol_riz",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [],
+ "fuels": {
+  "bambou": 0.25,
+  "planches_bambou": 1.5
+ }
+}

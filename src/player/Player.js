@@ -2,22 +2,46 @@ import * as THREE from 'three';
 import { BLOCK, BLOCK_DEFS, DEFAULT_HOTBAR, isLiquid, isSolid } from '../world/blocks.js';
 import { MIN_Y, MAX_Y } from '../world/constants.js';
 import { Inventory } from '../items/Inventory.js';
-import { getItem, itemKeyForBlock, maxDurability } from '../items/items.js';
+import { getItem, itemKeyForBlock, maxDurability, stackExtra } from '../items/items.js';
+/** Entités de bloc sans écran : le clic droit ne les ouvre pas. */
+const NO_SCREEN = new Set(['mannequin', 'banniere', 'generateur', 'epreuve', 'coffre_fort', 'cristal']);
 import { Vitals } from './Vitals.js';
 import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
-import { breakTime, blockDrops } from '../gameplay/crafting.js';
+import { canGlide, glideStep, fallFromSpeed, wallDamage, wearElytra } from '../gameplay/elytres.js';
+import { breakTime, harvestDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
+import { stationOf } from '../gameplay/stations.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
+import { chestPartner } from '../world/mesher.js';
+import { Experience } from '../gameplay/xp.js';
+import { bedRespawnSpot } from '../gameplay/sleep.js';
+import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
+import { updateDrawing } from '../gameplay/tir.js';
+import { updateTrident, thrown as thrownTridents } from '../gameplay/trident.js';
+import { isSmash, smash } from '../gameplay/masse.js';
+import { fellTree } from '../gameplay/abattage.js';
+import { drinkPotion, DRINK_TIME, speedFactor, hasteFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
+import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
+import { SPECIES } from '../entity/species.js';
+import { keybinds } from '../input/keybinds.js';
+import { poleGrip, slideVelocity, hugPoint, POLE_REGRIP } from '../gameplay/rampes.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
+const PLUME_FALL = 2.4;            // vitesse de chute sous l'effet plume (blocs/s)
 const GRAVITY = 32;               // 0,08 bloc/tick²
 const AIR_DRAG_PER_TICK = 0.98;
 const JUMP_SPEED = 10.2;          // ≈ 1,25 bloc de saut avec cette intégration (voir tests/player.test.js)
 const SPEED = { sneak: 1.3, walk: 4.3, sprint: 5.6, swim: 2.2, fly: 10.9, flySprint: 21.6 };
 const STEP_HEIGHT = 0.6;
+const WATER_CLIMB_SPEED = 5.5;   // sortie de l'eau : ~0,5 bloc au-dessus de la surface
 const REACH = { survie: 4.5, creatif: 5 };
 const ATTACK_REACH = 3;
+
+/** Le bouclier levé arrête-t-il ce coup ? (créatures et projectiles ; pas la chute, le feu, la faim…) */
+export function shieldBlocks(source, blocking) {
+  return !!blocking && (source === 'mob' || source === 'projectile');
+}
 const DOUBLE_TAP = 0.3;           // s
 const CREATIVE_REPEAT = 0.25;
 const PLACE_REPEAT_FIRST = 0.3;  // s avant que la pose se répète en maintenant le clic droit
@@ -42,6 +66,7 @@ export class Player {
     this.width = 0.6;
     this.height = 1.8;
     this.eyeHeight = 1.62;
+    this.eye = new THREE.Vector3(0, 101.62, 0); // position des yeux (la caméra peut être ailleurs en vue à la 3e personne)
     this.yaw = 0;
     this.pitch = 0;
 
@@ -63,6 +88,9 @@ export class Player {
     this.inventory = new Inventory(36);
     this.armor = new Inventory(4); // tête, torse, jambes, pieds (armor.js)
     this.vitals = new Vitals();
+    this.xp = new Experience();   // expérience et niveaux (src/gameplay/xp.js)
+    this.bedSpawn = null;         // { x, y, z } du lit où l'on réapparaît (src/gameplay/sleep.js)
+    this.sleeping = null;         // sommeil en cours (src/gameplay/sleep.js)
     this.selected = 0;
 
     // Branchements fournis par main.js
@@ -74,7 +102,7 @@ export class Player {
     this.onDeath = () => {};       // (cause)
 
     this.keys = new Set();
-    this.lastTap = { KeyW: -1, ArrowUp: -1, Space: -1 };
+    this.lastTap = { forward: -1, jump: -1 };
     this.clock = 0;
     this.locked = false;
     this.mouse = { left: false, right: false };
@@ -82,11 +110,17 @@ export class Player {
     this.actionCooldown = 0;
     this.mining = { key: null, progress: 0 };
     this.eating = 0;
+    this.drawing = 0;              // arc ou arbalète en train d'être bandé (s), src/gameplay/tir.js
+    this.vehicle = null;           // bateau ou wagonnet occupé
+    this.pole = null;              // rampe de fer enlacée (gameplay/rampes.js), voir updatePole
+    this.poleRegrip = 0;
     this.lastAttack = -10;
 
     this.target = null; // { pos, normal, id, distance }
     this.highlight = createHighlight();
     this.crack = createCrack();
+    this.crackCenter = new THREE.Vector3();
+    this.targetBounds = null;
     this.inventory.onChange(() => this.onHotbarChange());
     this.armor.onChange(() => this.onHotbarChange());
     this.bindEvents();
@@ -143,25 +177,26 @@ export class Player {
   selectSlot(i) {
     this.selected = (i + 9) % 9;
     this.eating = 0;
+    this.drawing = 0;
     this.onHotbarChange();
   }
 
   bindEvents() {
     document.addEventListener('keydown', (e) => {
-      if (!this.locked) return;
-      if (e.code === 'Space' || e.code.startsWith('Arrow') || e.ctrlKey) e.preventDefault();
+      if (!this.locked || this.cinematic) return;
+      if (e.code === 'Space' || e.code.startsWith('Arrow') || e.ctrlKey || /^F([1-9]|1[01])$/.test(e.code)) e.preventDefault();
       if (!e.repeat) this.onKeyPress(e.code, e);
       this.keys.add(e.code);
-      if ((e.code === 'ControlLeft' || e.code === 'ControlRight') && this.vitals.canSprint) this.sprinting = true;
+      if (keybinds.matches('sprint', e.code) && this.vitals.canSprint) this.sprinting = true;
     });
     document.addEventListener('keyup', (e) => this.keys.delete(e.code));
     window.addEventListener('blur', () => { this.keys.clear(); this.mouse.left = this.mouse.right = false; });
 
     document.addEventListener('mousemove', (e) => {
-      if (!this.locked) return;
+      if (!this.locked || this.cinematic) return;
       const k = 0.0022 * (this.sensitivity ?? 1);
       this.yaw -= e.movementX * k;
-      this.pitch -= e.movementY * k;
+      this.pitch -= e.movementY * k * (this.invertY ? -1 : 1);
       const limit = Math.PI / 2 - 0.01;
       this.pitch = Math.max(-limit, Math.min(limit, this.pitch));
     });
@@ -172,7 +207,7 @@ export class Player {
     });
 
     this.dom.addEventListener('mousedown', (e) => {
-      if (!this.locked || this.dead) return;
+      if (!this.locked || this.dead || this.cinematic) return;
       const now = performance.now();
       if (e.button === 0) {
         // Clic gauche parasite pendant (ou juste après) un clic droit — pavé tactile, souris
@@ -198,7 +233,7 @@ export class Player {
     this.dom.addEventListener('contextmenu', (e) => e.preventDefault());
 
     document.addEventListener('wheel', (e) => {
-      if (!this.locked || e.deltaY === 0) return;
+      if (!this.locked || this.cinematic || e.deltaY === 0) return;
       this.selectSlot(this.selected + Math.sign(e.deltaY));
     }, { passive: true });
   }
@@ -210,26 +245,29 @@ export class Player {
       if (n >= 1 && n <= 9) this.selectSlot(n - 1);
     }
     // Touche physique Q (A en AZERTY) : jeter l'objet tenu ; avec Ctrl, toute la pile.
-    if (code === 'KeyQ' && !this.dead) this.dropSelected(e?.ctrlKey);
+    if (keybinds.matches('drop', code) && !this.dead) this.dropSelected(e?.ctrlKey);
     // Double appui sur avancer = sprint.
-    if (code === 'KeyW' || code === 'ArrowUp') {
-      if (now - this.lastTap[code] < DOUBLE_TAP && this.vitals.canSprint) this.sprinting = true;
-      this.lastTap[code] = now;
+    if (keybinds.matches('forward', code)) {
+      if (now - this.lastTap.forward < DOUBLE_TAP && this.vitals.canSprint) this.sprinting = true;
+      this.lastTap.forward = now;
     }
-    // Double appui sur espace = activer / couper le vol (Créatif).
-    if (code === 'Space' && this.creative) {
-      if (now - this.lastTap.Space < DOUBLE_TAP) {
+    // Saut en l'air avec des élytres : elles se déploient (src/gameplay/elytres.js).
+    if (keybinds.matches('jump', code) && canGlide(this) && this.velocity.y < 2) this.startGliding();
+    // Double appui sur sauter = activer / couper le vol (Créatif).
+    if (keybinds.matches('jump', code) && this.creative) {
+      if (now - this.lastTap.jump < DOUBLE_TAP) {
         this.flying = !this.flying;
         this.velocity.y = 0;
-        this.lastTap.Space = -1;
+        this.lastTap.jump = -1;
       } else {
-        this.lastTap.Space = now;
+        this.lastTap.jump = now;
       }
     }
   }
 
   /** Place le joueur à (x, z) ; la hauteur exacte est fixée quand le chunk est chargé. */
   spawnAt(x, z, y = null) {
+    if (this.vehicle) this.dismount();
     this.position.set(x, y ?? 200, z);
     this.velocity.set(0, 0, 0);
     this.fallDistance = 0;
@@ -239,6 +277,11 @@ export class Player {
 
   isPressed(...codes) {
     return codes.some((c) => this.keys.has(c));
+  }
+
+  /** Action maintenue (touches de Options › Contrôles). */
+  isAction(id) {
+    return keybinds.isDown(id, this.keys);
   }
 
   update(frameDt) {
@@ -253,11 +296,18 @@ export class Player {
     this.clock += dt;
     this.stepDt = dt;
     if (this.dead) { this.updateCamera(); return; }
+    if (this.sleeping) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
+    // Cinématique (ouverture d'un portail d'Élise) : le joueur ne bouge plus, la caméra est ailleurs.
+    if (this.cinematic) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
 
     if (this.frozen) {
       if (!this.world.isChunkReadyAt(this.position.x, this.position.z)) { this.updateCamera(); return; }
       if (this.needsGroundSnap) {
-        this.position.y = this.world.getSurfaceHeight(Math.floor(this.position.x), Math.floor(this.position.z)) + 0.01;
+        // Sol sûr le plus proche (pas la cime d'un arbre ni le fond de l'eau), sinon le point le plus haut.
+        const bx = Math.floor(this.position.x), bz = Math.floor(this.position.z);
+        const safe = this.world.findSafeGround?.(bx, bz);
+        if (safe) this.position.set(safe.x + 0.5, safe.y + 0.01, safe.z + 0.5);
+        else this.position.y = this.world.getSurfaceHeight(bx, bz) + 0.01;
         this.needsGroundSnap = false;
         if (!this.spawnPoint) this.spawnPoint = { x: this.position.x, y: this.position.y, z: this.position.z };
       }
@@ -265,8 +315,12 @@ export class Player {
     }
 
     this.updateEnvironment();
-    this.applyInput(dt);
-    this.applyPhysics(dt);
+    if (this.gliding && (this.vehicle || this.dead)) this.stopGliding('other');
+    if (this.vehicle) this.ride();
+    if (!this.vehicle) {
+      this.applyInput(dt);
+      this.applyPhysics(dt);
+    }
     this.updateCamera();
     this.updateTarget();
     this.updateActions(dt);
@@ -298,24 +352,64 @@ export class Player {
     this.inLava = feet === BLOCK.LAVE || eyes === BLOCK.LAVE;
     this.headInWater = eyes === BLOCK.EAU;
     this.headInLava = eyes === BLOCK.LAVE;
-    this.headInSolid = isSolid(eyes) && BLOCK_DEFS[eyes].layer === 'opaque';
+    // Étouffement : seulement si l'œil est vraiment dans une boîte de collision du bloc (sous une
+    // dalle haute, dans l'encadrement d'une porte ouverte, contre une lanterne… on respire).
+    const ey = y + this.eyeHeight;
+    this.headInSolid = isSolid(eyes) && BLOCK_DEFS[eyes].layer === 'opaque'
+      && pointInBoxes(collisionBoxes(eyes), this.position.x - bx, ey - Math.floor(ey), this.position.z - bz);
     // Feu (et feu des âmes) : on prend feu en le traversant.
     this.inFire = !BLOCK_DEFS[feet]?.solid && BLOCK_DEFS[feet]?.damage > 0 && BLOCK_DEFS[feet].pattern === 'fire'
-      || BLOCK_DEFS[eyes]?.pattern === 'fire';
+      || BLOCK_DEFS[eyes]?.pattern === 'fire'
+      // Feu de camp allumé : il brûle qui marche dessus.
+      || (BLOCK_DEFS[feet]?.model === 'campfire' && BLOCK_DEFS[feet].state.lit !== false);
+  }
+
+  /** En véhicule : le joueur suit son siège ; s'accroupir le fait descendre. */
+  ride() {
+    const v = this.vehicle;
+    if (v.removed || this.isAction('sneak') || this.dead) { this.dismount(); return; }
+    const s = v.seat();
+    this.position.set(s.x, s.y, s.z);
+    this.velocity.set(0, 0, 0);
+    this.fallDistance = 0;
+    this.onGround = true;
+    this.sprinting = false;
+    this.sneaking = false;
+  }
+
+  /** Descend du véhicule : sur la berge ou à côté de la voie si possible, sinon juste au-dessus. */
+  dismount() {
+    const v = this.vehicle;
+    if (!v) return;
+    this.vehicle = null;
+    if (v.rider === this) v.rider = null;
+    const spot = v.exitSpot && this.world?.getBlock ? v.exitSpot((x, y, z) => this.world.getBlock(x, y, z)) : null;
+    if (spot) this.position.set(spot.x, spot.y, spot.z);
+    else this.position.set(v.position.x, v.position.y + v.spec.height + 0.05, v.position.z);
+    this.velocity.set(0, 0, 0);
+    this.fallDistance = 0;
+    events.emit('vehicle:dismount', { type: v.type });
   }
 
   applyInput(dt) {
     const forward = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
     const right = new THREE.Vector3(-forward.z, 0, forward.x);
     const move = new THREE.Vector3();
-    // Codes physiques : ZQSD en AZERTY = WASD en QWERTY.
-    const goingForward = this.isPressed('KeyW', 'ArrowUp');
+    // Touches réglables (src/input/keybinds.js) : ZQSD en AZERTY = WASD en QWERTY par défaut.
+    const goingForward = this.isAction('forward');
     if (goingForward) move.add(forward);
-    if (this.isPressed('KeyS', 'ArrowDown')) move.sub(forward);
-    if (this.isPressed('KeyA', 'ArrowLeft')) move.sub(right);
-    if (this.isPressed('KeyD', 'ArrowRight')) move.add(right);
+    if (this.isAction('back')) move.sub(forward);
+    if (this.isAction('left')) move.sub(right);
+    if (this.isAction('right')) move.add(right);
 
-    this.sneaking = this.isPressed('ShiftLeft', 'ShiftRight') && !this.flying;
+    if (this.gliding || this.riptide > 0) {
+      // En plané (ou en vrille du trident), on file selon l'élan : ni marche, ni sprint, ni accroupi.
+      this.sneaking = false; this.sprinting = false; this.climbing = false;
+      return;
+    }
+    this.sneaking = this.isAction('sneak') && !this.flying;
+    // Sprint : Ctrl maintenu en avançant (même si Ctrl a été pressé avant d'avancer), ou double appui sur avancer.
+    if (goingForward && !this.sneaking && keybinds.isDown('sprint', this.keys) && (this.creative || this.vitals.canSprint)) this.sprinting = true;
     if (!goingForward || this.sneaking || (!this.creative && !this.vitals.canSprint)) this.sprinting = false;
 
     let speed;
@@ -323,8 +417,8 @@ export class Player {
     else if (this.inLiquid) speed = this.sprinting ? SPEED.sprint : SPEED.swim;
     else if (this.sneaking) speed = SPEED.sneak;
     else speed = this.sprinting ? SPEED.sprint : SPEED.walk;
-    if (this.eating > 0) speed = Math.min(speed, SPEED.sneak);
-    if (move.lengthSq() > 0) move.normalize().multiplyScalar(speed);
+    if (this.eating > 0 || this.drawing > 0) speed = Math.min(speed, SPEED.sneak);
+    if (move.lengthSq() > 0) move.normalize().multiplyScalar(speed * speedFactor(this.vitals));
 
     const feetDef = BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 0.1), Math.floor(this.position.z))];
     if (feetDef?.slowdown) move.multiplyScalar(feetDef.slowdown);
@@ -338,23 +432,25 @@ export class Player {
     this.velocity.x += (move.x - this.velocity.x) * k;
     this.velocity.z += (move.z - this.velocity.z) * k;
 
+    // Rampes de fer (gameplay/rampes.js) : on enlace la barre et on glisse, sans jamais remonter.
+    this.updatePole(dt, move);
     // Échelles et lianes : on grimpe en avançant contre elles, on descend lentement sinon.
-    this.climbing = !this.flying && !!(feetDef?.climbable || BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 1), Math.floor(this.position.z))]?.climbable);
+    this.climbing = !this.pole && !this.flying && !!(feetDef?.climbable || BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 1), Math.floor(this.position.z))]?.climbable);
     if (this.climbing) {
       this.fallDistance = 0;
-      if (move.lengthSq() > 0 || this.isPressed('Space')) this.velocity.y = 2.35;
+      if (move.lengthSq() > 0 || this.isAction('jump')) this.velocity.y = 2.35;
       else if (this.sneaking) this.velocity.y = 0;
       else this.velocity.y = Math.max(this.velocity.y, -2.35);
     }
     if (this.flying) {
       let vy = 0;
-      if (this.isPressed('Space')) vy += speed * 0.75;
-      if (this.isPressed('ShiftLeft', 'ShiftRight')) vy -= speed * 0.75;
+      if (this.isAction('jump')) vy += speed * 0.75;
+      if (this.isAction('sneak')) vy -= speed * 0.75;
       this.velocity.y += (vy - this.velocity.y) * k;
-    } else if (this.isPressed('Space')) {
+    } else if (this.isAction('jump')) {
       if (this.inLiquid) this.velocity.y = Math.min(this.velocity.y + 16 * dt, 4);
       else if (this.onGround) {
-        this.velocity.y = JUMP_SPEED;
+        this.velocity.y = JUMP_SPEED * jumpFactor(this.vitals);
         this.onGround = false;
         events.emit('player:jump', { x: this.position.x, y: this.position.y, z: this.position.z });
         this.vitals.addExhaustion(this.sprinting ? 0.2 : 0.05);
@@ -366,24 +462,76 @@ export class Player {
     }
   }
 
+  /**
+   * Rampe de fer : s'agripper (en tombant ou en marchant dans la colonne), glisser, freiner accroupi,
+   * lâcher d'un saut. `this.pole` = { x, z, bottom, top, speed, time } pendant la glissade, sinon null.
+   */
+  updatePole(dt, move) {
+    this.poleRegrip = Math.max(0, (this.poleRegrip ?? 0) - dt);
+    const was = this.pole;
+    const grip = this.flying || this.vehicle || this.inLiquid || this.dead || this.poleRegrip > 0
+      ? null : poleGrip(this.world, this.position);
+    // On ne s'agrippe pas en montant (saut au pied de la barre) : on attend de retomber.
+    const sliding = grip && !(this.onGround && !was) && (was || this.velocity.y <= 0.5);
+    if (!sliding) {
+      if (was) {
+        this.pole = null;
+        if (!this.onGround) events.emit('pole:release', { x: was.x, y: this.position.y, z: was.z, speed: was.speed });
+      }
+      return;
+    }
+    if (was && this.isAction('jump')) {
+      // Lâcher : petite poussée vers l'arrière, on retombe librement.
+      this.pole = null;
+      this.poleRegrip = POLE_REGRIP;
+      this.velocity.x = Math.sin(this.yaw) * 3.2;
+      this.velocity.z = Math.cos(this.yaw) * 3.2;
+      this.velocity.y = Math.min(this.velocity.y, 0);
+      events.emit('pole:release', { x: was.x, y: this.position.y, z: was.z, speed: was.speed, jump: true });
+      return;
+    }
+    this.velocity.y = slideVelocity(this.velocity.y, dt, this.sneaking);
+    // Le corps se cale derrière la barre, face à elle : tourner la tête fait tourner autour.
+    const hug = hugPoint(grip, this.yaw);
+    const k = was ? 14 : 22;
+    this.velocity.x = (hug.x - this.position.x) * k + move.x * 0.15;
+    this.velocity.z = (hug.z - this.position.z) * k + move.z * 0.15;
+    this.sprinting = false;
+    this.fallDistance = 0;
+    this.climbing = false;
+    const speed = -this.velocity.y;
+    this.pole = { x: grip.x, z: grip.z, bottom: grip.bottom, top: grip.top, speed, time: (was?.time ?? 0) + dt, braking: this.sneaking };
+    if (!was) events.emit('pole:grab', { x: grip.x, y: this.position.y, z: grip.z, speed, bottom: grip.bottom });
+  }
+
   applyPhysics(dt) {
-    if (!this.flying) {
+    if (this.gliding) {
+      this.boostTime = Math.max(0, (this.boostTime ?? 0) - dt);
+      glideStep(this.velocity, this.yaw, this.pitch, dt, this.boostTime > 0);
+    } else if (!this.flying && !this.pole) {
       if (this.inLiquid) {
         this.velocity.y = Math.max(this.velocity.y - 6 * dt, -3.5);
       } else {
         this.velocity.y -= GRAVITY * dt;
         this.velocity.y *= Math.pow(AIR_DRAG_PER_TICK, dt * 20);
       }
+      // Lévitation (projectile du clapet) : on monte doucement, sans pouvoir redescendre.
+      if (this.vitals.hasEffect('levitation')) this.velocity.y += (1.8 - this.velocity.y) * Math.min(1, dt * 6);
+      // Plume (lot 10) : on descend en planant, sans jamais se faire mal en tombant.
+      else if (this.vitals.hasEffect('plume') && !this.inLiquid && this.velocity.y < -PLUME_FALL) this.velocity.y = -PLUME_FALL;
     }
 
     const before = this.position.clone();
     const wasOnGround = this.onGround;
+    const fallSpeed = this.velocity.y; // avant la collision (rebond sur le bloc de slime)
+    const hBefore = Math.hypot(this.velocity.x, this.velocity.z); // choc des élytres contre un mur
     this.onGround = false;
     // Ordre du cahier des charges : Y puis X puis Z.
     this.moveAxis('y', this.velocity.y * dt, wasOnGround);
     this.moveAxis('x', this.velocity.x * dt, wasOnGround);
     this.moveAxis('z', this.velocity.z * dt, wasOnGround);
     if (this.flying && this.onGround) this.flying = false;
+    if (this.gliding) this.updateGliding(dt, before, hBefore);
 
     // Épuisement (§7.2) : sprint 0,1 / m, nage 0,01 / m.
     const horiz = Math.hypot(this.position.x - before.x, this.position.z - before.z);
@@ -392,11 +540,28 @@ export class Player {
 
     // Dégâts de chute : 1 PV par bloc au-delà de 3 ; l'eau et le vol annulent.
     const dy = this.position.y - before.y;
-    if (this.flying || this.inLiquid || this.creative) this.fallDistance = 0;
+    if (this.flying || this.inLiquid || this.creative || this.pole || this.vitals.hasEffect('plume')) this.fallDistance = 0;
+    // Arrivée en bas de la rampe : le joueur lâche la barre et l'atterrissage a sa propre animation.
+    if (this.pole && this.onGround) {
+      const p = this.pole;
+      this.pole = null;
+      this.poleRegrip = 0.15;
+      events.emit('pole:land', { x: p.x, y: this.position.y, z: p.z, speed: p.speed, num: this.blockUnderFeet() });
+    }
+    else if (this.gliding || this.glideLanding) {
+      this.fallDistance = this.creative || this.inLiquid ? 0 : fallFromSpeed(fallSpeed);
+      this.glideLanding = false;
+    }
     else if (dy < 0) this.fallDistance -= dy;
     if (this.onGround && !wasOnGround) {
       events.emit('player:land', { x: this.position.x, y: this.position.y, z: this.position.z,
         num: this.blockUnderFeet(), fall: this.fallDistance });
+      // Bloc de slime : on rebondit (sauf accroupi), sans dégâts de chute.
+      if (!this.sneaking && fallSpeed < -1.5 && BLOCK_DEFS[this.blockUnderFeet()]?.bounce) {
+        this.velocity.y = -fallSpeed * 0.85;
+        this.onGround = false;
+        this.fallDistance = 0;
+      } else if (this.sneaking && BLOCK_DEFS[this.blockUnderFeet()]?.bounce) this.fallDistance = 0;
     }
     // Pas : un événement tous les ~1,7 bloc parcourus au sol.
     if (this.onGround && horiz > 0) {
@@ -420,6 +585,37 @@ export class Player {
       // Filet de sécurité (Créatif, ou mort ratée) : retour au point de réapparition.
       this.respawnPosition();
     }
+  }
+
+  /** Déploie les élytres. */
+  startGliding() {
+    this.gliding = true;
+    this.glideTime = 0;
+    this.sprinting = false;
+    events.emit('elytres:open', { x: this.position.x, y: this.position.y, z: this.position.z, player: this });
+  }
+
+  /** Replie les élytres (`reason` : 'ground', 'water', 'worn', 'vehicle'…). */
+  stopGliding(reason = 'ground') {
+    if (!this.gliding) return;
+    this.gliding = false;
+    this.boostTime = 0;
+    events.emit('elytres:close', { x: this.position.x, y: this.position.y, z: this.position.z, reason, speed: Math.hypot(this.velocity.x, this.velocity.y, this.velocity.z) });
+  }
+
+  /** Pendant le plané : usure, choc contre un mur, atterrissage. */
+  updateGliding(dt, before, wanted) {
+    this.glideTime = (this.glideTime ?? 0) + dt;
+    const moved = Math.hypot(this.position.x - before.x, this.position.z - before.z) / dt;
+    if (wanted - moved > 8) {
+      const dmg = wallDamage(wanted - moved);
+      if (dmg > 0 && !this.creative) this.damage(dmg, { source: 'chute' });
+      events.emit('elytres:crash', { x: this.position.x, y: this.position.y, z: this.position.z, speed: wanted });
+    }
+    if (this.onGround) { this.glideLanding = true; this.stopGliding('ground'); return; }
+    if (this.inLiquid) { this.stopGliding('water'); return; }
+    if (this.flying || this.vehicle || this.pole) { this.stopGliding('other'); return; }
+    if (!wearElytra(this, dt)) this.stopGliding('worn');
   }
 
   /** Boîte du joueur [minX, minY, minZ, maxX, maxY, maxZ] (à une position donnée). */
@@ -502,7 +698,12 @@ export class Player {
       this.velocity[axis] = 0;
       return;
     }
-    if (blocked) this.velocity[axis] = 0;
+    if (blocked) {
+      this.velocity[axis] = 0;
+      // Dans l'eau contre un bord : petite poussée vers le haut pour se hisser sur la berge
+      // (sinon on reste à flotter sous le niveau du bloc voisin sans jamais pouvoir monter dessus).
+      if (this.inLiquid && !this.flying) this.velocity.y = Math.max(this.velocity.y, WATER_CLIMB_SPEED);
+    }
   }
 
   /** Bloc sur lequel le joueur se tient (pour le son des pas). */
@@ -539,25 +740,33 @@ export class Player {
 
   updateCamera() {
     const eye = this.dead ? 0.3 : this.sneaking ? this.eyeHeight - 0.15 : this.eyeHeight;
-    this.camera.position.set(this.position.x, this.position.y + eye, this.position.z);
+    this.eye.set(this.position.x, this.position.y + eye, this.position.z);
+    this.camera.position.copy(this.eye);
     this.camera.rotation.set(0, 0, 0);
     this.camera.rotateY(this.yaw);
     this.camera.rotateX(this.pitch);
     if (this.dead) this.camera.rotateZ(0.6);
   }
 
+  /** Direction du regard (indépendante de la caméra, qui peut être derrière ou devant le joueur). */
   get lookDir() {
-    return new THREE.Vector3(0, 0, -1).applyQuaternion(this.camera.quaternion);
+    const c = Math.cos(this.pitch);
+    return new THREE.Vector3(-Math.sin(this.yaw) * c, Math.sin(this.pitch), -Math.cos(this.yaw) * c);
   }
 
   updateTarget() {
-    this.target = raycastVoxels(this.world, this.camera.position, this.lookDir, this.reach);
+    this.target = raycastVoxels(this.world, this.eye, this.lookDir, this.reach);
     if (this.target) {
+      // Contour de toute la forme visée (escalier entier, barrière et ses traverses, enclume…), pas
+      // seulement de la boîte touchée par le rayon.
       const p = this.target.pos;
-      const b = this.target.box ?? [0, 0, 0, 1, 1, 1];
+      const boxes = this.target.boxes?.length ? this.target.boxes : [this.target.box ?? [0, 0, 0, 1, 1, 1]];
+      this.highlight.geometry = outlineGeometry(this.target.id, boxes);
       this.highlight.visible = true;
-      this.highlight.position.set(p.x + (b[0] + b[3]) / 2, p.y + (b[1] + b[4]) / 2, p.z + (b[2] + b[5]) / 2);
-      this.highlight.scale.set(b[3] - b[0], b[4] - b[1], b[5] - b[2]);
+      this.highlight.position.set(p.x, p.y, p.z);
+      const u = unionBox(boxes);
+      this.targetBounds = u;
+      this.crackCenter.set(p.x + (u[0] + u[3]) / 2, p.y + (u[1] + u[4]) / 2, p.z + (u[2] + u[5]) / 2);
     } else {
       this.highlight.visible = false;
     }
@@ -569,36 +778,51 @@ export class Player {
     this.mouse.left = true;
     this.actionCooldown = 0;
     // Une créature plus proche que le bloc visé : on frappe.
-    const hit = this.entities?.pickEntity(this.camera.position, this.lookDir, ATTACK_REACH);
+    const hit = this.entities?.pickEntity(this.eye, this.lookDir, ATTACK_REACH + (this.heldItem?.tool?.reach ?? 0));
     if (hit && (!this.target || hit.distance < this.target.distance)) {
       this.attackEntity(hit.entity);
       this.mouse.left = false;
       return;
     }
+    if (!this.target) events.emit('player:swing', {}); // coup dans le vide : le bras bouge quand même
     if (this.creative) this.breakTarget();
   }
 
   onRightPress() {
     // Créature visée plus proche que le bloc : nourrir, tondre, apprivoiser…
-    const hit = this.entities?.pickEntity(this.camera.position, this.lookDir, ATTACK_REACH);
+    const hit = this.entities?.pickEntity(this.eye, this.lookDir, ATTACK_REACH);
     if (hit && (!this.target || hit.distance < this.target.distance)
       && this.entities.interact?.(hit.entity, this)) return;
     const tg = this.target;
     // Blocs utilisables (sauf accroupi, pour pouvoir poser contre).
     if (tg && !this.sneaking) {
       if (useBlock({ world: this.world, player: this, x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id })) return;
-      if (tg.id === BLOCK.ETABLI) { this.onOpenScreen('etabli'); return; }
-      if (CONTAINER_TYPES[tg.id] && this.blockEntities) {
-        const be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
+      if (BLOCK_DEFS[tg.id].key === 'etabli') {
+        this.onOpenScreen('etabli');
+        events.emit('workbench:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, world: this.world });
+        return;
+      }
+      // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
+      const station = stationOf(tg.id);
+      if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
+      if (CONTAINER_TYPES[tg.id] && !NO_SCREEN.has(CONTAINER_TYPES[tg.id]) && this.blockEntities) {
+        let be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
+        const halves = this.doubleChestHalves(tg.pos, tg.id, be);
+        if (halves) be = doubleChest(halves, BLOCK_DEFS[tg.id].key);
         this.onOpenScreen(be.type, be);
+        events.emit('container:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, be, halves, world: this.world });
         return;
       }
     }
     const item = this.heldItem;
     if (!item) return;
+    // Canne à pêche, arrosoir, fiole… (src/gameplay/itemUse.js)
+    if (useItem({ player: this, item, target: tg })) return;
     if (item.kind === 'bucket') { this.useBucket(item); return; }
+    if (item.spawns) { this.useSpawnEgg(item); return; }
+    if (item.kind === 'potion') { this.eating = 0.0001; return; }
     if (item.kind === 'food') {
-      if (this.creative || this.vitals.hunger < 20) this.eating = 0.0001;
+      if (this.creative || this.vitals.hunger < 20 || item.food?.alwaysEdible) this.eating = 0.0001;
       return;
     }
     if (item.tool?.type === 'houe' && tg && (tg.id === BLOCK.TERRE || tg.id === BLOCK.BLOC_HERBE)
@@ -614,17 +838,31 @@ export class Player {
   updateActions(dt) {
     this.actionCooldown -= dt;
     this.crack.visible = false;
+    updateDrawing(this, dt);
+    updateTrident(this, dt);
 
-    // Manger : maintenir le clic droit 1,6 s.
+    // Manger ou boire : maintenir le clic droit 1,6 s.
     if (this.eating > 0) {
       const item = this.heldItem;
-      if (!this.mouse.right || item?.kind !== 'food') this.eating = 0;
+      if (!this.mouse.right || (item?.kind !== 'food' && item?.kind !== 'potion')) this.eating = 0;
       else {
         this.eating += dt;
-        if (this.eating >= EAT_TIME) {
-          this.vitals.eat(item.food);
-          events.emit('player:eat', { id: item.key });
-          if (!this.creative) this.inventory.removeFrom(this.selected, 1);
+        if (this.eating >= (item.kind === 'potion' ? DRINK_TIME : EAT_TIME)) {
+          if (item.kind === 'potion') {
+            const empty = drinkPotion(this.vitals, item.key);
+            events.emit('player:drink', { id: item.key });
+            if (!this.creative) this.inventory.set(this.selected, empty);
+          } else {
+            this.vitals.eat(item.food);
+            events.emit('player:eat', { id: item.key });
+            if (!this.creative) {
+              this.inventory.removeFrom(this.selected, 1);
+              // Soupes : le bol revient.
+              if (item.food.returns && this.inventory.add(item.food.returns, 1) > 0) {
+                this.spawnDrop(this.position.x, this.position.y + 1, this.position.z, { id: item.food.returns, count: 1 });
+              }
+            }
+          }
           this.eating = 0;
         }
       }
@@ -651,7 +889,11 @@ export class Player {
     }
 
     // Survie : temps de minage selon dureté et outil (§4.3).
-    const time = breakTime(this.target.id, this.heldItem);
+    const held = this.heldItem;
+    const rightTool = !!held?.tool && held.tool.type === BLOCK_DEFS[this.target.id]?.tool;
+    const time = breakTime(this.target.id, held) / miningMultiplier(this.selectedStack, rightTool)
+      * (this.vitals.hasEffect('fatigue') ? 3.3 : 1) // malédiction du grand veilleur
+      / hasteFactor(this.vitals); // célérité de la balise
     if (!Number.isFinite(time)) return;
     const key = this.target.pos.toArray().join(',');
     if (this.mining.key !== key) this.mining = { key, progress: 0 };
@@ -663,9 +905,11 @@ export class Player {
       events.emit('block:hit', { x: tp.x, y: tp.y, z: tp.z, num: this.target.id, progress: this.mining.progress });
     }
     this.crack.visible = true;
-    this.crack.position.copy(this.highlight.position);
+    // Le voile de casse épouse la forme visée (une dalle, un bambou…), pas un cube plein décalé.
+    const u = this.targetBounds ?? [0, 0, 0, 1, 1, 1];
+    this.crack.position.copy(this.crackCenter);
     this.crack.material.opacity = 0.15 + 0.5 * Math.min(1, this.mining.progress);
-    this.crack.scale.setScalar(1.004);
+    this.crack.scale.set((u[3] - u[0]) * 1.004, (u[4] - u[1]) * 1.004, (u[5] - u[2]) * 1.004);
     if (this.mining.progress >= 1) {
       this.breakTarget();
       this.mining = { key: null, progress: 0 };
@@ -684,7 +928,19 @@ export class Player {
     this.actionCooldown = CREATIVE_REPEAT;
     events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
+    // Bûche d'un tronc cassée à la hache : tout ce qui est au-dessus tombe (gameplay/abattage.js, render/treeFall.js).
+    fellTree(this, p.x, p.y, p.z, id);
 
+    // Malle de voyage : elle part avec tout son contenu, dans un seul objet.
+    if (BLOCK_DEFS[id]?.keepsContents) {
+      const contents = this.blockEntities?.remove(p.x, p.y, p.z, id) ?? [];
+      if (!this.creative || contents.length) {
+        this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, { id: BLOCK_DEFS[id].key, count: 1, ...(contents.length ? { contents } : {}) });
+      }
+      return;
+    }
+    // Bannière à motifs : ses couches suivent l'objet lâché.
+    const layers = CONTAINER_TYPES[id] === 'banniere' ? this.blockEntities?.get(p.x, p.y, p.z)?.banner : null;
     // Contenu des coffres et fourneaux.
     if (this.blockEntities && CONTAINER_TYPES[id]) {
       for (const stack of this.blockEntities.remove(p.x, p.y, p.z, id)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
@@ -692,12 +948,32 @@ export class Player {
     if (this.creative) return;
 
     const held = this.heldItem;
-    for (const stack of blockDrops(id, held)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
+    const drops = fortuneDrops(harvestDrops(id, held, this.selectedStack), BLOCK_DEFS[id].key, this.selectedStack);
+    if (layers?.length) for (const st of drops) if (st.id === BLOCK_DEFS[id].key) st.banner = layers.map((l) => ({ ...l }));
+    for (const stack of drops) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
+    if (drops.length) events.emit('block:harvested', { x: p.x, y: p.y, z: p.z, num: id, key: BLOCK_DEFS[id].key });
     this.vitals.addExhaustion(0.005);
     if (held?.tool && BLOCK_DEFS[id].hardness > 0) this.useDurability(this.selected, held.tool.type === 'epee' ? 2 : 1);
   }
 
   /** Pose le bloc tenu (ou `block`) contre la face visée, selon les règles de pose du bloc. */
+  /**
+   * Œuf d'apparition : la créature apparaît sur la face visée (posée dessus, à côté, ou suspendue dessous).
+   * Viser une plante ou une couche de neige la fait apparaître à sa place.
+   */
+  useSpawnEgg(item) {
+    const tg = this.target;
+    if (!tg || !this.entities?.spawnFromEgg) return null;
+    const box = tg.box ?? [0, 0, 0, 1, 1, 1];
+    const n = BLOCK_DEFS[tg.id]?.replaceable ? { x: 0, y: 1, z: 0 } : tg.normal;
+    let y = tg.pos.y + (BLOCK_DEFS[tg.id]?.replaceable ? 0 : box[4]);
+    if (n.y < 0) y = tg.pos.y + box[1] - (SPECIES[item.spawns]?.height ?? 1);
+    else if (n.y === 0) y = tg.pos.y;
+    const x = tg.pos.x + 0.5 + (n.y === 0 ? n.x : 0);
+    const z = tg.pos.z + 0.5 + (n.y === 0 ? n.z : 0);
+    return this.entities.spawnFromEgg(item.spawns, x, y, z, this);
+  }
+
   placeBlock(block = this.selectedBlock) {
     const tg = this.target;
     if (!tg || block === null || block === undefined) return;
@@ -716,6 +992,8 @@ export class Player {
     const a = this.aabb();
     for (const w of writes) {
       if (w.y < MIN_Y || w.y > MAX_Y) return;
+      // Changement d'état d'un bloc déjà là (moitié d'un grand coffre) : rien à remplacer.
+      if (w.restate) continue;
       const existing = this.world.getBlock(w.x, w.y, w.z);
       if (existing !== BLOCK.AIR && !isLiquid(existing) && !BLOCK_DEFS[existing].replaceable) return;
       for (const b of collisionBoxes(w.num)) {
@@ -723,8 +1001,16 @@ export class Player {
       }
     }
     for (const w of writes) if (!this.world.setBlock(w.x, w.y, w.z, w.num)) return;
-    for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
-    if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
+    for (const w of writes) if (!w.restate) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
+    if (this.blockEntities && CONTAINER_TYPES[block]) {
+      const be = this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
+      const packed = this.selectedStack?.contents;
+      if (packed && be?.slots) packed.forEach((st, i) => { if (i < be.slots.length) be.slots[i] = st ? { ...st } : null; });
+      if (be?.type === 'banniere') {
+        be.banner = (this.selectedStack?.banner ?? []).map((l) => ({ ...l }));
+        if (be.banner.length) events.emit('banner:place', { x: p.x, y: p.y, z: p.z, layers: be.banner });
+      }
+    }
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
   }
 
@@ -751,7 +1037,7 @@ export class Player {
       if (!this.creative) this.inventory.set(this.selected, { id: 'seau', count: 1 });
       return;
     }
-    const hit = raycastVoxels(this.world, this.camera.position, this.lookDir, this.reach, true);
+    const hit = raycastVoxels(this.world, this.eye, this.lookDir, this.reach, true);
     if (!hit || !isLiquid(hit.id)) return;
     this.world.setBlock(hit.pos.x, hit.pos.y, hit.pos.z, BLOCK.AIR);
     const full = hit.id === BLOCK.LAVE ? 'seau_lave' : 'seau_eau';
@@ -767,19 +1053,21 @@ export class Player {
 
   /** Coup porté à une créature : dégâts selon l'arme et la recharge, critique en chute (§5.3). */
   attackEntity(entity) {
-    events.emit('player:swing', {});
+    events.emit('player:swing', { hit: true }); // l'arme marque l'impact (vues du joueur)
     const held = this.heldItem;
     const charge = this.attackCharge;
-    const base = held?.tool?.damage ?? HAND.damage;
+    const base = Math.max(0.5, (held?.tool?.damage ?? HAND.damage) + bonusDamage(this.selectedStack) + strengthBonus(this.vitals));
     let damage = base * (0.2 + 0.8 * charge * charge);
     const critical = charge > 0.9 && this.velocity.y < 0 && !this.onGround && !this.inLiquid && !this.flying;
     if (critical) damage *= 1.5;
+    // Masse : coup écrasant après une chute (src/gameplay/masse.js).
+    if (isSmash(this) && entity.alive !== false && entity.position) damage += smash(this, entity, this.entities?.mobs ?? []);
     const dir = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
     if (this.sprinting && charge > 0.9) dir.multiplyScalar(1.6);
     this.entities.attack(entity, damage, dir, { critical });
     this.lastAttack = this.clock;
     this.vitals.addExhaustion(0.1);
-    if (held?.tool && !this.creative) this.useDurability(this.selected, held.tool.type === 'epee' ? 1 : 2);
+    if (held?.tool && !this.creative) this.useDurability(this.selected, ['epee', 'trident', 'masse'].includes(held.tool.type) ? 1 : 2);
   }
 
   /** Use l'outil de la case i ; il se brise à 0 de durabilité (§5.7). */
@@ -788,6 +1076,7 @@ export class Player {
     const s = this.inventory.get(i);
     const max = s ? maxDurability(s.id) : 0;
     if (!max) return;
+    if (ignoresWear(s)) return; // Solidité
     s.damage = (s.damage ?? 0) + amount;
     if (s.damage >= max) this.inventory.set(i, null);
     else this.inventory.changed();
@@ -806,9 +1095,9 @@ export class Player {
     const s = this.selectedStack;
     if (!s) return;
     const n = all ? s.count : 1;
-    const stack = { id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}) };
+    const stack = { ...(stackExtra(s) ?? {}), id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}), ...(s.ench ? { ench: s.ench } : {}) };
     this.inventory.removeFrom(this.selected, n);
-    const eye = this.camera.position;
+    const eye = this.eye;
     const dir = this.lookDir;
     this.spawnDrop(eye.x + dir.x * 0.4, eye.y - 0.3, eye.z + dir.z * 0.4, stack, {
       velocity: new THREE.Vector3(dir.x * 6, dir.y * 6 + 2, dir.z * 6), pickupDelay: 2,
@@ -818,12 +1107,17 @@ export class Player {
   /** Fait apparaître un objet au sol (ou directement dans l'inventaire sans gestionnaire d'entités). */
   spawnDrop(x, y, z, stack, opts) {
     if (this.entities) this.entities.spawnItem(x, y, z, stack, opts);
-    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0);
+    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench, stackExtra(stack));
   }
 
   // --- Vie ---------------------------------------------------------------------
 
   /** API pour les créatures et l'environnement (§7.3). Retourne true si les dégâts sont appliqués. */
+  /** Bouclier tenu et levé (clic droit maintenu). */
+  get blocking() {
+    return !!this.mouse?.right && this.heldItem?.kind === 'shield';
+  }
+
   /** Points d'armure et robustesse portés. */
   get armorStats() {
     return armorStats(this.armor.slots);
@@ -837,6 +1131,12 @@ export class Player {
       if (this.difficulty === 'facile') amount = Math.min(amount / 2 + 1, amount);
       else if (this.difficulty === 'difficile') amount *= 1.5;
     }
+    // Bouclier levé (clic droit maintenu) : il encaisse les coups des créatures et les projectiles.
+    if (shieldBlocks(source, this.blocking)) {
+      this.useDurability(this.selected, Math.max(1, Math.floor(amount)));
+      events.emit('player:block', { amount, source });
+      return false;
+    }
     // Armure : réduction, puis usure des pièces portées.
     if (ARMORED_SOURCES.has(source)) {
       const { defense, toughness } = this.armorStats;
@@ -845,13 +1145,15 @@ export class Player {
         const wear = Math.max(1, Math.floor(amount / 4));
         for (let i = 0; i < 4; i++) {
           const st = this.armor.get(i);
-          if (!st) continue;
+          if (!st || ignoresWear(st) || getItem(st.id)?.elytra) continue;
           st.damage = (st.damage ?? 0) + wear;
           if (st.damage >= maxDurability(st.id)) this.armor.set(i, null);
         }
         this.armor.changed();
       }
     }
+    // Armures enchantées : Protection, Chute amortie.
+    amount *= 1 - armorEnchantReduction(this.armor.slots, source);
     if (!this.vitals.damage(amount, source)) return false;
     if (knockback) {
       this.velocity.x += knockback.x * 6;
@@ -882,6 +1184,7 @@ export class Player {
       inFire: this.inFire,
       inSolid: this.headInSolid,
       belowVoid: this.position.y < MIN_Y - 2,
+      apnea: enchantLevel(this.armor.get(0), 'apnee'),
     });
     if (this.vitals.health < hpBefore) {
       this.onHurt(hpBefore - this.vitals.health, this.vitals.lastDamage?.source);
@@ -893,7 +1196,11 @@ export class Player {
   }
 
   die() {
+    if (DEATH_SAVERS.some((save) => save(this))) return; // talisman de survie
+    if (this.vehicle) this.dismount();
+    this.stopGliding('death');
     this.dead = true;
+    this.sleeping = null;
     this.eating = 0;
     this.mouse.left = this.mouse.right = false;
     const p = this.position;
@@ -908,6 +1215,13 @@ export class Player {
   }
 
   respawnPosition() {
+    // Dernier lit utilisé (s'il existe encore et qu'il y a de la place autour), sinon point de départ.
+    if (this.bedSpawn) {
+      const spot = bedRespawnSpot(this.world, this.bedSpawn);
+      if (spot) { this.spawnAt(spot.x, spot.z, spot.y); return; }
+      this.bedSpawn = null;
+      events.emit('player:bed-missing', {});
+    }
     const sp = this.spawnPoint;
     if (sp) this.spawnAt(sp.x, sp.z, null);
     else this.spawnAt(this.position.x, this.position.z, null);
@@ -925,7 +1239,9 @@ export class Player {
       x: this.position.x, y: this.position.y, z: this.position.z, yaw: this.yaw, pitch: this.pitch,
       mode: this.mode, flying: this.flying, selected: this.selected, dead: this.dead,
       spawnPoint: this.spawnPoint, inventory: this.inventory.serialize(), vitals: this.vitals.serialize(),
-      armor: this.armor.serialize(), difficulty: this.difficulty,
+      armor: this.armor.serialize(), difficulty: this.difficulty, xp: this.xp.serialize(), bedSpawn: this.bedSpawn,
+      // Tridents lancés pas encore revenus : ils seront rendus au chargement.
+      tridents: thrownTridents.filter((t) => !t.removed && t.owner === this && !t.creative).map((t) => t.stack),
     };
   }
 
@@ -940,16 +1256,63 @@ export class Player {
     this.inventory.restore(s.inventory);
     this.armor.restore(s.armor);
     this.difficulty = s.difficulty ?? 'normal';
+    this.xp.restore(s.xp);
+    this.bedSpawn = s.bedSpawn ?? null;
     this.vitals.restore(s.vitals);
+    for (const st of s.tridents ?? []) {
+      const { id, count: _c, damage = 0, ench = null, ...extra } = st;
+      this.inventory.add(id, 1, damage, ench, Object.keys(extra).length ? extra : null);
+    }
     if (s.dead || this.vitals.dead) this.respawn();
   }
 }
 
 function createHighlight() {
-  const edges = new THREE.EdgesGeometry(new THREE.BoxGeometry(1.004, 1.004, 1.004));
-  const lines = new THREE.LineSegments(edges, new THREE.LineBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.6 }));
+  const lines = new THREE.LineSegments(outlineGeometry(-1, FULL_BOX), new THREE.LineBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.6 }));
   lines.visible = false;
   return lines;
+}
+
+const FULL_BOX = [[0, 0, 0, 1, 1, 1]];
+
+/** Le point (coordonnées locales du bloc, 0..1) est-il dans l'une des boîtes ? */
+export function pointInBoxes(boxes, x, y, z) {
+  for (const b of boxes) if (x > b[0] && x < b[3] && y > b[1] && y < b[4] && z > b[2] && z < b[5]) return true;
+  return false;
+}
+
+/** Boîte englobante [minX, minY, minZ, maxX, maxY, maxZ] d'une liste de boîtes. */
+export function unionBox(boxes) {
+  const u = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+  for (const b of boxes) for (let k = 0; k < 3; k++) { u[k] = Math.min(u[k], b[k]); u[k + 3] = Math.max(u[k + 3], b[k + 3]); }
+  return u;
+}
+
+/**
+ * Boîtes à dessiner pour le contour d'un bloc : chaque boîte pour une forme simple (dalle, escalier :
+ * on voit la marche), la boîte englobante pour une forme faite de nombreuses petites pièces (enclume,
+ * lanterne, barrière et ses traverses), sinon le contour serait un fouillis de traits.
+ */
+export function outlineBoxes(boxes) {
+  return boxes.length <= 2 ? boxes : [unionBox(boxes)];
+}
+
+const outlineCache = new Map();
+/** Arêtes (LineSegments) du contour, en coordonnées locales du bloc, un peu gonflées pour ne pas scintiller. */
+function outlineGeometry(id, boxes) {
+  let geo = outlineCache.get(id);
+  if (geo && id >= 0) return geo;
+  const pos = [];
+  const e = 0.002;
+  for (const b of outlineBoxes(boxes)) {
+    const x0 = b[0] - e, y0 = b[1] - e, z0 = b[2] - e, x1 = b[3] + e, y1 = b[4] + e, z1 = b[5] + e;
+    const c = [[x0, y0, z0], [x1, y0, z0], [x1, y0, z1], [x0, y0, z1], [x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]];
+    for (const [a, d] of [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]]) pos.push(...c[a], ...c[d]);
+  }
+  geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  outlineCache.set(id, geo);
+  return geo;
 }
 
 function createCrack() {
@@ -1009,7 +1372,7 @@ function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
       }
       if (best) {
         const hp = origin.clone().addScaledVector(dir, best.t);
-        return { pos: new THREE.Vector3(x, y, z), normal: best.normal, id, distance: best.t, box: best.box,
+        return { pos: new THREE.Vector3(x, y, z), normal: best.normal, id, distance: best.t, box: best.box, boxes,
           hit: { x: hp.x - x, y: hp.y - y, z: hp.z - z } };
       }
     }
@@ -1019,3 +1382,49 @@ function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
   }
   return null;
 }
+
+/**
+ * Grand coffre : les 54 cases des deux moitiés vues comme un seul tableau.
+ * La moitié « right » (à gauche vue de face) vient en premier, comme à l'écran.
+ */
+export function doubleChest(halves, key) {
+  const parts = halves.map((h) => h.be);
+  const at = (i) => (i < 27 ? [parts[0].slots, i] : [parts[1].slots, i - 27]);
+  const slots = new Proxy([], {
+    get(_t, p) {
+      if (p === 'length') return 54;
+      if (typeof p === 'string' && /^\d+$/.test(p)) { const [a, i] = at(+p); return a[i] ?? null; }
+      if (p === Symbol.iterator) return function* () { for (let i = 0; i < 54; i++) { const [a, j] = at(i); yield a[j] ?? null; } };
+      const arr = Array.from({ length: 54 }, (_, i) => { const [a, j] = at(i); return a[j] ?? null; });
+      const v = arr[p];
+      return typeof v === 'function' ? v.bind(arr) : v;
+    },
+    set(_t, p, v) {
+      if (typeof p === 'string' && /^\d+$/.test(p)) { const [a, i] = at(+p); a[i] = v; return true; }
+      return true;
+    },
+    has(_t, p) { return p === 'length' || (typeof p === 'string' && /^\d+$/.test(p) && +p < 54); },
+    ownKeys() { return [...Array.from({ length: 54 }, (_, i) => String(i)), 'length']; },
+    getOwnPropertyDescriptor(_t, p) {
+      if (p === 'length') return { value: 54, writable: true, enumerable: false, configurable: false };
+      if (typeof p === 'string' && /^\d+$/.test(p) && +p < 54) { const [a, i] = at(+p); return { value: a[i] ?? null, writable: true, enumerable: true, configurable: true }; }
+      return undefined;
+    },
+  });
+  return { type: 'coffre', block: key, slots, double: true, parts };
+}
+
+/** Les deux moitiés d'un double coffre ([right, left]) ou null pour un coffre seul. */
+Player.prototype.doubleChestHalves = function (pos, num, be) {
+  const d = BLOCK_DEFS[num];
+  const p = chestPartner(d);
+  if (!p) return null;
+  const ox = pos.x + p[0], oz = pos.z + p[1];
+  const on = this.world.getBlock(ox, pos.y, oz);
+  const od = BLOCK_DEFS[on];
+  const back = chestPartner(od);
+  if (od?.key !== d.key || !back || back[0] !== -p[0] || back[1] !== -p[1]) return null;
+  const other = { x: ox, y: pos.y, z: oz, num: on, be: this.blockEntities.ensure(ox, pos.y, oz, on) };
+  const mine = { x: pos.x, y: pos.y, z: pos.z, num, be };
+  return d.state.type === 'right' ? [mine, other] : [other, mine];
+};

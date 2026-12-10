@@ -1,0 +1,11 @@
+{
+ "_comment": "Butin des mécanismes de voltite (absent = le bloc lui-même).",
+ "blocks": {
+  "fil_voltite": [
+   {
+    "id": "poudre_voltite"
+   }
+  ],
+  "tete_piston": []
+ }
+}

@@ -26,11 +26,23 @@ export function planMine(gen, rx, rz) {
   const surface = gen.getHeight(cx, cz);
   if (cy > surface - 24) cy = surface - 24;
   if (cy < -50) return null;
+  const { pieces, chests } = growGalleries(gen, rng, cx, cy, cz);
+  for (const ch of chests) ch.structure = 'mine';
+  return { kind: 'mine', cx, cy, cz, x0: cx - MINE_EXTENT, z0: cz - MINE_EXTENT, x1: cx + MINE_EXTENT, z1: cz + MINE_EXTENT, pieces, chests };
+}
+
+/**
+ * Salle centrale en (cx, cy, cz) et réseau de galeries qui en partent dans les quatre directions,
+ * se ramifient (jusqu'à `max` galeries) et restent dans l'étendue MINE_EXTENT autour du centre.
+ * opts.rails : rails au milieu des galeries ; opts.ores : filons visibles dans les parois.
+ */
+export function growGalleries(gen, rng, cx, cy, cz, opts = {}) {
+  const max = opts.max ?? 26;
   const pieces = [room(cx, cy, cz)];
   const chests = [];
   const queue = DIRS.map(([dx, dz]) => ({ x: cx + dx * 4, z: cz + dz * 4, y: cy, dx, dz, depth: 0 }));
   let count = 0;
-  while (queue.length && count < 26) {
+  while (queue.length && count < max) {
     const s = queue.shift();
     count++;
     let len = 8 + 4 * int(rng, 5);
@@ -40,7 +52,7 @@ export function planMine(gen, rx, rz) {
       len = Math.min(len, MINE_EXTENT - 2 - Math.max(Math.abs(s.x - cx), Math.abs(s.z - cz)));
       if (len < 4) continue;
     }
-    const c = corridor(gen, s.x, s.y, s.z, s.dx, s.dz, len, mulberry32(Math.floor(rng() * 4294967296)));
+    const c = corridor(gen, s.x, s.y, s.z, s.dx, s.dz, len, mulberry32(Math.floor(rng() * 4294967296)), opts);
     pieces.push(c);
     if (c.chest) chests.push(c.chest);
     if (s.depth >= 4) continue;
@@ -50,9 +62,33 @@ export function planMine(gen, rx, rz) {
       if (rng() < p) queue.push({ x: x + dx, z: z + dz, y: s.y, dx, dz, depth: s.depth + 1 });
     }
   }
-  for (const ch of chests) ch.structure = 'mine';
-  return { kind: 'mine', cx, cy, cz, x0: cx - MINE_EXTENT, z0: cz - MINE_EXTENT, x1: cx + MINE_EXTENT, z1: cz + MINE_EXTENT, pieces, chests };
+  return { pieces, chests };
 }
+
+/**
+ * Filons visibles : par amas de 2×2×2, une petite part de la pierre (ou de l'ardoisombre) d'une paroi
+ * devient du minerai, choisi selon la profondeur. Fonction pure de la position : déterministe.
+ */
+export function oreAt(x, y, z, old, seed, chance) {
+  if (old !== K.PIERRE && old !== K.ARDOISOMBRE) return old;
+  const cell = hash2D((x >> 1) * 31 + (y >> 1), z >> 1, seed);
+  if (cell >= chance || hash2D(x * 31 + y, z, seed + 1) > 0.7) return old;
+  const pick = hash2D((x >> 1) + 977, (z >> 1) * 13 + (y >> 1), seed + 2);
+  const table = y >= 48 ? VEIN_HIGH : y >= 0 ? VEIN_MID : VEIN_DEEP;
+  let ore = table[table.length - 1][0];
+  for (const [id, acc] of table) if (pick < acc) { ore = id; break; }
+  return old === K.ARDOISOMBRE ? DEEP_ORE[ore] ?? ore : ore;
+}
+// [minerai, probabilité cumulée]
+const VEIN_HIGH = [[K.MINERAI_CHARBON, 0.55], [K.MINERAI_FER, 0.8], [K.MINERAI_CUIVRE, 1]];
+const VEIN_MID = [[K.MINERAI_CHARBON, 0.3], [K.MINERAI_FER, 0.62], [K.MINERAI_CUIVRE, 0.8], [K.MINERAI_OR, 0.9], [K.MINERAI_LAPIS, 0.96], [K.MINERAI_VOLTITE, 1]];
+const VEIN_DEEP = [[K.MINERAI_FER, 0.3], [K.MINERAI_OR, 0.48], [K.MINERAI_LAPIS, 0.6], [K.MINERAI_VOLTITE, 0.85], [K.MINERAI_DIAMANT, 1]];
+const DEEP_ORE = {
+  [K.MINERAI_CHARBON]: K.MINERAI_CHARBON_ARDOISOMBRE, [K.MINERAI_FER]: K.MINERAI_FER_ARDOISOMBRE,
+  [K.MINERAI_CUIVRE]: K.MINERAI_CUIVRE_ARDOISOMBRE, [K.MINERAI_OR]: K.MINERAI_OR_ARDOISOMBRE,
+  [K.MINERAI_LAPIS]: K.MINERAI_LAPIS_ARDOISOMBRE, [K.MINERAI_VOLTITE]: K.MINERAI_VOLTITE_ARDOISOMBRE,
+  [K.MINERAI_DIAMANT]: K.MINERAI_DIAMANT_ARDOISOMBRE,
+};
 
 /** Une colonne est-elle assez profonde pour une galerie dont le plafond est en `top` ? */
 const deepEnough = (h, top) => top < h - SURFACE_GAP;
@@ -63,7 +99,7 @@ function carveCell(w, x, y, z) {
   w.set(x, y, z, 0);
 }
 
-function room(cx, cy, cz) {
+export function room(cx, cy, cz) {
   return {
     x0: cx - 3, z0: cz - 3, x1: cx + 3, z1: cz + 3,
     carve(w) {
@@ -78,7 +114,7 @@ function room(cx, cy, cz) {
 }
 
 /** Galerie de `len` blocs depuis (x, y, z) dans la direction (dx, dz), 3 de large et 3 de haut. */
-function corridor(gen, x, y, z, dx, dz, len, rng) {
+function corridor(gen, x, y, z, dx, dz, len, rng, opts = {}) {
   // Coordonnées : u le long, v en travers (−1..1).
   const at = (u, v) => [x + dx * u - dz * v, z + dz * u + dx * v];
   const [ax, az] = at(0, -1), [bx, bz] = at(len - 1, 1);
@@ -108,6 +144,14 @@ function corridor(gen, x, y, z, dx, dz, len, rng) {
           const below = w.get(wx, y - 1, wz);
           if (below === 0 || below === K.LAVE || below === K.EAU) w.set(wx, y - 1, wz, K.PLANCHES_CHENE);
           const r = hash2D(wx * 7 + y, wz, seed);
+          if (opts.ores && v !== 0) {
+            // Parois de la galerie (de part et d'autre) : filons visibles.
+            const [px, pz] = at(u, v * 2);
+            for (let yy = y; yy <= y + 2; yy++) w.set(px, yy, pz, oreAt(px, yy, pz, w.get(px, yy, pz), seed, opts.ores));
+          }
+          if (opts.rails && v === 0 && u > 0 && u < len - 1 && w.get(wx, y, wz) === 0) {
+            w.set(wx, y, wz, withState(K.RAIL, { shape: dx !== 0 ? 'ew' : 'ns' }));
+          }
           if (u % 4 === 2) {
             // Étai : deux poteaux et une poutre.
             if (v !== 0) { w.set(wx, y, wz, K.BARRIERE_CHENE); w.set(wx, y + 1, wz, K.BARRIERE_CHENE); }
@@ -135,6 +179,9 @@ export const DUNGEON_REGION = 96;   // 6 chunks
 const DUNGEON_CHANCE = 0.45;
 
 /** Donjon de la région (rx, rz), ou null : salle en pierre taillée moussue, 1 ou 2 coffres. */
+/** Espèces des générateurs de créatures des donjons. */
+export const DUNGEON_SPAWNS = ['zombie', 'zombie', 'squelette', 'araignee'];
+
 export function planDungeon(gen, rx, rz) {
   const rng = mulberry32(regionSeed(gen.seed, 3, rx, rz));
   if (rng() >= DUNGEON_CHANCE) return null;
@@ -174,7 +221,10 @@ export function planDungeon(gen, rx, rz) {
         }
       });
       for (const c of chests) if (w.inside(c.x, c.z)) w.set(c.x, c.y, c.z, K.COFFRE);
+      // Le générateur de créatures, au milieu de la salle (src/gameplay/epreuves.js).
+      if (w.inside(cx, cz)) w.set(cx, y, cz, K.GENERATEUR_CREATURES);
     },
   };
-  return { kind: 'donjon', cx, cy: y, cz, x0: piece.x0, z0: piece.z0, x1: piece.x1, z1: piece.z1, pieces: [piece], chests };
+  const spawners = [{ x: cx, y, z: cz, block: 'generateur_creatures', mob: DUNGEON_SPAWNS[seed % DUNGEON_SPAWNS.length] }];
+  return { kind: 'donjon', cx, cy: y, cz, x0: piece.x0, z0: piece.z0, x1: piece.x1, z1: piece.z1, pieces: [piece], chests, spawners };
 }

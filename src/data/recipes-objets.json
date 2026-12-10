@@ -1,0 +1,614 @@
+{
+ "_comment": "Recettes des objets génériques (cuivre, mailles, lances, minerais bruts, nourriture, objets du quotidien).",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "XXX",
+    " # ",
+    " # "
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "#": "baton"
+   },
+   "result": {
+    "id": "pioche_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "#",
+    "#"
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "#": "baton"
+   },
+   "result": {
+    "id": "pelle_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X#",
+    " #"
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "#": "baton"
+   },
+   "result": {
+    "id": "hache_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " #",
+    " #"
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "#": "baton"
+   },
+   "result": {
+    "id": "houe_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "#"
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "#": "baton"
+   },
+   "result": {
+    "id": "epee_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  X",
+    " # ",
+    "#  "
+   ],
+   "key": {
+    "X": "#planches",
+    "#": "baton"
+   },
+   "result": {
+    "id": "lance_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  X",
+    " # ",
+    "#  "
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "#": "baton"
+   },
+   "result": {
+    "id": "lance_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  X",
+    " # ",
+    "#  "
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "#": "baton"
+   },
+   "result": {
+    "id": "lance_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  X",
+    " # ",
+    "#  "
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "#": "baton"
+   },
+   "result": {
+    "id": "lance_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  X",
+    " # ",
+    "#  "
+   ],
+   "key": {
+    "X": "lingot_or",
+    "#": "baton"
+   },
+   "result": {
+    "id": "lance_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  X",
+    " # ",
+    "#  "
+   ],
+   "key": {
+    "X": "diamant",
+    "#": "baton"
+   },
+   "result": {
+    "id": "lance_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_cuivre"
+   },
+   "result": {
+    "id": "casque_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "lingot_cuivre"
+   },
+   "result": {
+    "id": "plastron_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_cuivre"
+   },
+   "result": {
+    "id": "jambieres_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_cuivre"
+   },
+   "result": {
+    "id": "bottes_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "anneaux_fer"
+   },
+   "result": {
+    "id": "casque_mailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "anneaux_fer"
+   },
+   "result": {
+    "id": "plastron_mailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "anneaux_fer"
+   },
+   "result": {
+    "id": "jambieres_mailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "anneaux_fer"
+   },
+   "result": {
+    "id": "bottes_mailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "NNN",
+    "N N",
+    "NNN"
+   ],
+   "key": {
+    "N": "pepite_fer"
+   },
+   "result": {
+    "id": "anneaux_fer",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "fer_brut"
+   },
+   "result": {
+    "id": "bloc_fer_brut",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "or_brut"
+   },
+   "result": {
+    "id": "bloc_or_brut",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "cuivre_brut"
+   },
+   "result": {
+    "id": "bloc_cuivre_brut",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+   ],
+   "key": {
+    "N": "pepite_fer"
+   },
+   "result": {
+    "id": "lingot_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+   ],
+   "key": {
+    "N": "pepite_cuivre"
+   },
+   "result": {
+    "id": "lingot_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "XX"
+   ],
+   "key": {
+    "X": "eclat_amethyste"
+   },
+   "result": {
+    "id": "bloc_amethyste",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "XX"
+   ],
+   "key": {
+    "X": "alveole_miel"
+   },
+   "result": {
+    "id": "rayon_miel",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BCB"
+   ],
+   "key": {
+    "B": "ble",
+    "C": "feves_cacao"
+   },
+   "result": {
+    "id": "cookie",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "SOS",
+    "BBB"
+   ],
+   "key": {
+    "L": "seau_lait",
+    "S": "sucre",
+    "O": "oeuf",
+    "B": "ble"
+   },
+   "result": {
+    "id": "gateau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "GGG",
+    "GPG",
+    "GGG"
+   ],
+   "key": {
+    "G": "lingot_or",
+    "P": "pomme"
+   },
+   "result": {
+    "id": "pomme_doree",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FF",
+    "FF"
+   ],
+   "key": {
+    "F": "fiole_miel"
+   },
+   "result": {
+    "id": "bloc_miel",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " F ",
+    "FVF",
+    " F "
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "boussole",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " G ",
+    "GVG",
+    " G "
+   ],
+   "key": {
+    "G": "lingot_or",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "montre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "A",
+    "C",
+    "C"
+   ],
+   "key": {
+    "A": "eclat_amethyste",
+    "C": "lingot_cuivre"
+   },
+   "result": {
+    "id": "longue_vue",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "P#P",
+    "PPP",
+    " P "
+   ],
+   "key": {
+    "P": "#planches",
+    "#": "lingot_fer"
+   },
+   "result": {
+    "id": "bouclier",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "bloc_fer_brut"
+   ],
+   "result": {
+    "id": "fer_brut",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_or_brut"
+   ],
+   "result": {
+    "id": "or_brut",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_cuivre_brut"
+   ],
+   "result": {
+    "id": "cuivre_brut",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "lingot_fer"
+   ],
+   "result": {
+    "id": "pepite_fer",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "lingot_cuivre"
+   ],
+   "result": {
+    "id": "pepite_cuivre",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "feves_cacao"
+   ],
+   "result": {
+    "id": "colorant_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "lapin_cuit",
+    "carotte",
+    "pomme_de_terre_cuite",
+    "champignon_brun",
+    "bol"
+   ],
+   "result": {
+    "id": "ragout_lapin",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_miel"
+   ],
+   "result": {
+    "id": "fiole_miel",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "fiole",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "fiole_miel",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "fer_brut",
+   "result": "lingot_fer"
+  },
+  {
+   "input": "or_brut",
+   "result": "lingot_or"
+  },
+  {
+   "input": "cuivre_brut",
+   "result": "lingot_cuivre"
+  },
+  {
+   "input": "varech",
+   "result": "algue_sechee"
+  }
+ ],
+ "fuels": {}
+}

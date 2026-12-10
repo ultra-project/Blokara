@@ -104,6 +104,21 @@ export function lavaSound(ctx, out, t) {
   return time - t + 0.05;
 }
 
+const BIG_FIRE = { big: true };
+/** Feu : crépitements secs (bois qui éclate) sur un souffle sourd ; `big` : incendie, plus de souffle. */
+export function fireSound(ctx, out, t, p = null) {
+  const big = !!p?.big;
+  noise(ctx, t, 0.5).connect(filter(ctx, 'lowpass', big ? 520 : 380, 0.7)).connect(envAD(ctx, t, 0.12, 0.38, big ? 0.55 : 0.28)).connect(out);
+  const n = 3 + Math.floor(Math.random() * (big ? 9 : 5));
+  let time = t + rand(0, 0.05);
+  for (let i = 0; i < n; i++) {
+    noise(ctx, time, 0.025).connect(filter(ctx, 'bandpass', rand(1800, 5200), 3)).connect(envAD(ctx, time, 0.0008, rand(0.006, 0.018), rand(0.25, 0.75))).connect(out);
+    if (Math.random() < 0.18) noise(ctx, time, 0.05).connect(filter(ctx, 'bandpass', rand(500, 900), 2)).connect(envAD(ctx, time, 0.002, 0.04, 0.5)).connect(out);
+    time += rand(0.015, 0.09);
+  }
+  return Math.max(0.5, time - t + 0.05);
+}
+
 /** Quelques bulles (sous l'eau). */
 export function bubblesSound(ctx, out, t) {
   const n = 2 + Math.floor(Math.random() * 4);
@@ -116,6 +131,13 @@ export function bubblesSound(ctx, out, t) {
 
 const smooth = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
 
+/** Volume du grondement d'une cascade : fort tout près, éteint à 40 blocs, plus fort pour une haute chute. */
+export function waterfallLevel(fall) {
+  if (!fall || !(fall.distance < 40)) return 0;
+  const near = 1 - smooth(2, 40, fall.distance);
+  return 0.55 * near * near * (0.45 + 0.55 * Math.min(1, fall.height / 20));
+}
+
 export class Ambience {
   /**
    * @param engine AudioEngine
@@ -125,12 +147,12 @@ export class Ambience {
     this.engine = engine;
     this.around = around;
     this.nodes = null;
-    this.levels = { wind: 0, cave: 0, water: 0 }; // volumes visés des nappes (lisibles pour le débogage)
+    this.levels = { wind: 0, cave: 0, water: 0, fall: 0 }; // volumes visés des nappes (lisibles pour le débogage)
     this.timer = 0;
     this.gust = 0.5;
     this.gustTimer = 0;
     // Délais avant le prochain événement de chaque famille (secondes).
-    this.next = { drip: rand(2, 6), deep: rand(25, 60), bird: rand(2, 6), cricket: rand(1, 3), lava: 1, bubbles: 1 };
+    this.next = { drip: rand(2, 6), deep: rand(25, 60), bird: rand(2, 6), cricket: rand(1, 3), lava: 1, bubbles: 1, fire: 0.5 };
     engine.onStart(() => this.build());
   }
 
@@ -179,7 +201,16 @@ export class Ambience {
     brown.connect(waterBand).connect(waterMid).connect(water);
     water.connect(bus);
 
-    this.nodes = { wind, windBand, whistle, whistleBand, pan, cave, water, waterBand };
+    // Cascade : souffle blanc adouci (le rideau d'eau) et grondement grave (l'impact), dont le volume
+    // suit la distance de la chute la plus proche et sa hauteur.
+    const fall = gain();
+    const fallHiss = ctx.createGain();
+    fallHiss.gain.value = 0.55;
+    white.connect(filter(ctx, 'highpass', 300, 0.5)).connect(filter(ctx, 'lowpass', 2200, 0.6)).connect(fallHiss).connect(fall);
+    brown.connect(filter(ctx, 'lowpass', 260, 0.8)).connect(fall);
+    fall.connect(bus);
+
+    this.nodes = { wind, windBand, whistle, whistleBand, pan, cave, water, waterBand, fall };
   }
 
   /** Un événement placé au hasard autour de l'écouteur, entre `near` et `far` blocs. */
@@ -214,9 +245,11 @@ export class Ambience {
       this.timer = 0.25;
       const altitude = Math.min(1, Math.max(0, (env.y - 70) / 90));
       const L = this.levels;
-      L.wind = underwater ? 0 : surface * (0.05 + 0.1 * this.gust) * (1 + 1.5 * altitude);
+      // windBoost : vent de la météo (neige, sable, orage), voir render/Weather.js.
+      L.wind = underwater ? 0 : surface * (0.05 + 0.1 * this.gust) * (1 + 1.5 * altitude) + surface * (this.windBoost ?? 0);
       L.cave = underwater ? 0 : (around.underground ? 0.5 : 0) * (1 - around.exposure);
       L.water = underwater ? 0.55 : 0;
+      L.fall = waterfallLevel(around.fall) * (underwater ? 0.3 : 1);
       nodes.wind.gain.setTargetAtTime(L.wind, now, 1.2);
       nodes.windBand.frequency.setTargetAtTime(300 + 420 * this.gust + 300 * altitude, now, 1.5);
       nodes.whistle.gain.setTargetAtTime(0.5 * this.gust * this.gust * (0.3 + altitude), now, 1.5);
@@ -224,6 +257,7 @@ export class Ambience {
       nodes.pan?.pan.setTargetAtTime((this.gust - 0.6) * 0.8, now, 3);
       nodes.cave.gain.setTargetAtTime(L.cave, now, 1.5);
       nodes.water.gain.setTargetAtTime(L.water, now, 0.15);
+      nodes.fall.gain.setTargetAtTime(L.fall, now, 0.6);
       nodes.waterBand.frequency.setTargetAtTime(300 + 250 * this.gust, now, 2);
     }
 
@@ -257,6 +291,16 @@ export class Ambience {
           next.cricket = rand(1.2, 4.5);
           this.around3D('ambiance:grillon', cricketSound, 5, 16, 0.5, -1);
         }
+      }
+    }
+    if ((around.fireCount ?? 0) > 0 && around.fire.distance < 14) {
+      if ((next.fire -= dt) <= 0) {
+        const f = around.fire, big = around.fireCount > 6;
+        next.fire = rand(0.18, 0.6) * (1 + f.distance / 8) / (big ? 1.8 : 1);
+        engine.play('ambiance:feu', fireSound, big ? BIG_FIRE : null, {
+          category: 'ambiance', priority: 0, gain: big ? 0.8 : 0.6,
+          x: f.x + rand(-1, 1), y: f.y, z: f.z + rand(-1, 1),
+        });
       }
     }
     if (around.lavaCount > 0 && around.lava.distance < 12) {

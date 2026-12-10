@@ -6,15 +6,25 @@ import { SOLID, IS_WATER, IS_LAVA, blockTop } from './blockReader.js';
 import { effectiveSkyLight } from './spawning.js';
 import { findPath } from './pathfinding.js';
 import { buildModel, animateModel, disposeModel } from './models.js';
+import { RIDEABLE, saddleTop, syncGear, disposeGear } from './harness.js';
+import { disposeArmor } from './mobArmorModel.js';
 import {
   GoalSelector, PanicGoal, WanderGoal, LookAtPlayerGoal, IdleLookGoal, SeekShadeGoal, MeleeGoal, RangedGoal,
   AvoidPlayerGoal, EatGrassGoal, TemptGoal, BreedGoal, FollowParentGoal, GoHomeGoal, SitGoal, FollowOwnerGoal,
   ExplodeGoal, SlimeGoal, SwimGoal, FlyGoal, BarterGoal, HoverGoal, GhastGoal, StriderGoal,
-  CounselGoal, FollowPartnerGoal, PaperGoal,
+  CounselGoal, FollowPartnerGoal, PaperGoal, FugitiveGoal, BossGoal,
 } from './ai.js';
+import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
+import { ConjureGoal, VexGoal, LaserGoal } from './ai-illageois.js';
+import { GuetteurGoal, SniffGoal, GustGoal, StumpGoal, ShellGoal, SONIC_CHARGE } from './ai-profondeurs.js';
+import {
+  CloudGoal, CopperGolemGoal, SulfurGoal, FletriGoal, sulfurPhysics, sulfurAfterStep, SULFUR_KINDS, OX_STAGES, FLETRI_SPAWN,
+} from './ai-merveilles.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
+import { weatherRef } from '../gameplay/weather.js';
+import { absorbMobArmor } from '../gameplay/bardes.js';
 
 const JUMP_SPEED = 9.6;         // un peu plus d'un bloc
 const INVULNERABLE = 0.5;       // s après un coup (§7.3)
@@ -30,10 +40,19 @@ const COLD_TINT = new THREE.Color(0.78, 0.72, 1.0); // arpenteur transi, hors de
 const NETHER_MIN_LIGHT = 0.72; // la Fournaise baigne dans une lueur rouge : pas de créature noire
 const NETHER_GLOW = 2.3;       // ni soleil ni lune : la lueur propre des créatures y est renforcée
 const FIRE_TINT = new THREE.Color(1, 0.62, 0.35);
+const CURE_TINT = new THREE.Color(0xffc860);
+const ROT_TINT = new THREE.Color(0x9ad070);
+const WITHER_TINT = new THREE.Color(0x6a9cff);
+const SEAT = new THREE.Vector3();
 
 function buildGoals(m) {
   const s = m.base;
   const look = () => [new LookAtPlayerGoal(m), new IdleLookGoal(m)];
+  // Lot 6e : nuageons, golem de cuivre, gélisoufre, flétrisseur.
+  if (s.cloud) return [new CloudGoal(m)];
+  if (s.copperGolem) return [new PanicGoal(m), new CopperGolemGoal(m), ...look()];
+  if (s.sulfur) return [new PanicGoal(m), new SulfurGoal(m), ...look()];
+  if (s.wither) return [new FletriGoal(m)];
   // Fournaise.
   if (s.hovers) return [new HoverGoal(m)];
   if (s.ghast) return [new GhastGoal(m)];
@@ -43,9 +62,25 @@ function buildGoals(m) {
   if (s.piglin) return [new BarterGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   // Élise.
   if (s.paper) return [new PaperGoal(m)];
+  if (s.boss) return [new BossGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
+  if (s.fugitive) return [new FugitiveGoal(m), new WanderGoal(m), ...look()];
   if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
+  // Lot 6c : conjureur, tourmentin, veilleurs des abysses.
+  if (s.conjures) return [new ConjureGoal(m), new WanderGoal(m), ...look()];
+  if (s.vex) return [new VexGoal(m)];
+  if (s.laser) return [new LaserGoal(m)];
+  // Lot 6d : guetteur des abîmes, bourrasque, souche errante, clapet.
+  if (s.blind) return [new GuetteurGoal(m), new SniffGoal(m)];
+  if (s.gusts) return [new GustGoal(m), new WanderGoal(m), ...look()];
+  if (s.stump) return [new StumpGoal(m)];
+  if (s.shellMob) return [new ShellGoal(m)];
+  // Créatures inventées.
+  if (s.swoops) return [new SwoopGoal(m)];
+  if (s.collects) return [new LucineGoal(m)];
+  if (s.lurks) return [new LurkGoal(m)];
+  if (s.stings) return [new StingGoal(m)];
   if (s.guard) {
-    const goals = [new MeleeGoal(m), new WanderGoal(m), ...look()];
+    const goals = [s.ranged ? new RangedGoal(m) : new MeleeGoal(m), new WanderGoal(m), ...look()];
     if (s.patrols) goals.push(new FollowPartnerGoal(m));
     return goals;
   }
@@ -91,7 +126,7 @@ export class Mob {
     this.category = base.category;
 
     this.variant = validVariant(type, opts.variant) ? opts.variant : pickVariant(type, opts.rng ?? Math.random, opts.biome);
-    this.baby = !!opts.baby && (!base.hostile || !!base.food) && !base.swims && !base.flies && type !== 'villageois';
+    this.baby = !!opts.baby && (!base.hostile || !!base.food || !!base.young) && !base.swims && !base.flies && type !== 'villageois';
     this.growTicks = this.baby ? opts.growTicks ?? GROW_TICKS : 0;
     this.sizes = sizesOf(type);   // slime, cube de magma : tailles 4, 2, 1
     this.size = this.sizes ? (this.sizes[opts.size] ? opts.size : 4) : 1;
@@ -120,6 +155,50 @@ export class Mob {
     this.cold = false;            // arpenteur hors de la lave
     this.counselTicks = 0;        // avocat : temps restant à rédiger
     this.leader = null;           // agent : équipier de tête du binôme (null pour celui de tête)
+    this.name = null;             // nom donné avec une étiquette (affiché au-dessus, jamais de disparition)
+    this.saddled = false;         // sellé : le joueur peut monter dessus
+    this.barding = null;          // barde du cheval (clé de l’objet), src/gameplay/bardes.js
+    this.wolfArmor = null;        // cuirasse du loup : { damage }
+    this.rider = null;            // joueur en selle
+    this.leash = null;            // { player: true } ou { x, y, z } (piquet de clôture)
+    this.status = null;           // effet d'une flèche : { type, ticks, color }
+    this.puffed = false;          // poisson-globe gonflé
+    this.pop = 0;                 // rebond d'apparition ou de gonflement (1 → 0)
+    this.dimTicks = 0;            // calmar luisant éteint après un coup
+    this.trusting = false;        // ocelot apprivoisé par le poisson : ne fuit plus
+    this.metaTicks = base.metamorph ? GROW_TICKS : 0; // têtard : temps avant la métamorphose
+    this.emerge = 0;              // mort-vivant qui sort de terre (1 → 0, src/gameplay/morts-vivants.js)
+    this.shudder = 0;             // tremblement (guérison, zombification) : 0 à 1
+    this.cureTicks = 0;           // villageois zombie : temps restant avant la guérison
+    this.zombTicks = 0;           // groinard, sanglier ardent hors de la Fournaise : temps avant la zombification
+    this.castTicks = 0;           // conjureur : incantation en cours ; saccageur : rugissement
+    this.castSpell = null;        // sort en préparation ('line', 'circle', 'summon')
+    this.owner = null;            // tourmentin : son invocateur
+    this.laserTarget = null;      // veilleur : cible du rayon
+    this.roarTicks = 0;           // saccageur : rugissement en cours
+    this.roarCooldown = 0;        // saccageur : attente avant le prochain rugissement
+    this.dashTicks = 0;           // nautile monté : ruée en cours
+    this.dashCooldown = 0;        // nautile monté : attente avant la prochaine ruée
+    this.sniffTicks = 0;          // guetteur : il renifle l'air
+    this.anger = 0;               // guetteur : colère accumulée par les vibrations (0 à 100)
+    this.frozen = false;          // souche errante : figée sous le regard du joueur
+    this.heart = null;            // souche errante : position de son cœur sylvestre
+    this.open = 0;                // clapet : ouverture du couvercle (0 à 1)
+    this.closedTicks = 0;         // clapet : reste fermé après un coup
+    this.growth = 0;              // nuageonnet : ticks de croissance (nuageon à CLOUD_GROW_TICKS)
+    this.friend = false;          // nuageonnet nourri : il suit le joueur
+    this.happy = 0;               // nuageon : joie (boule de neige tendue)
+    this.ox = 0;                  // golem de cuivre : stade d'oxydation (0 neuf → 3 patiné)
+    this.waxed = false;           // golem de cuivre ciré : il ne s'oxyde plus
+    this.statue = false;          // golem de cuivre figé en statue
+    this.carry = null;            // golem de cuivre : pile portée
+    this.busy = 0;                // golem de cuivre : prend ou pose (ticks)
+    this.actTicks = 0;
+    this.absorbed = null;         // gélisoufre : clé du bloc avalé
+    this.absorbKind = 'neutre';   // gélisoufre : famille de propriétés (SULFUR_KINDS)
+    this.spawnTicks = base.wither ? FLETRI_SPAWN : 0; // flétrisseur : charge de naissance
+    this.dashSpeed = 0;           // flétrisseur : vitesse de ruée
+    this.riderFlySpeed = 0;       // nuageon monté : vitesse de vol imposée par le cavalier
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -200,6 +279,7 @@ export class Mob {
   /** Échelle du modèle (1 = adulte). */
   get scale() {
     if (this.base.slime) return this.size / 4;
+    if (this.base.modelScale) return this.base.modelScale;
     return this.baby ? 0.5 : 1;
   }
 
@@ -217,10 +297,95 @@ export class Mob {
     const ctx = this.ctx;
     this.move.speed = 0;
     this.wantJump = false;
+    if (this.rider) { this.driveByRider(); return; }
     if (this.age % 10 === 0) this.sense();
     else if (this.target && this.age % 5 === 0) this.canSeeTarget = ctx.lineOfSight(this, this.target);
     this.goals.tick(this.age);
     this.followPath();
+  }
+
+  /**
+   * Monture : elle va où regarde son cavalier (avancer, reculer au pas), saute quand il saute ; un cheval
+   * saute bien plus haut qu'à l'ordinaire.
+   */
+  driveByRider() {
+    const r = this.rider, s = this.base, m = this.move;
+    this.goals.stopAll?.();
+    this.stopNav();
+    this.target = null;
+    if (typeof r.isAction !== 'function') return;
+    const fwd = (r.isAction('forward') ? 1 : 0) - (r.isAction('back') ? 0.4 : 0);
+    const side = (r.isAction('left') ? 1 : 0) - (r.isAction('right') ? 1 : 0);
+    const yaw = r.yaw ?? 0;
+    const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
+    let mx = fx * fwd - fz * side * 0.5, mz = fz * fwd + fx * side * 0.5;
+    const n = Math.hypot(mx, mz);
+    if (n > 0.01) {
+      m.x = mx / n; m.z = mz / n;
+      m.speed = (RIDEABLE[this.type]?.speed ?? s.runSpeed ?? s.speed * 2) * Math.min(1, n) * (fwd < 0 ? 0.45 : 1);
+      m.turn = false;
+    }
+    this.faceYaw = Math.atan2(fx, fz); // la monture se tourne avec le regard du cavalier
+    this.lookAt = null;
+    if (s.cloud) {
+      // Nuageon harnaché : il vole où regarde son cavalier (montée en sautant), et plane sur place sinon.
+      const pitch = r.pitch ?? 0, k = Math.cos(pitch), p = this.position, up = r.isAction('jump') ? 2.2 : 0;
+      this.flying = true;
+      this.riderFlySpeed = RIDEABLE[this.type]?.speed ?? 6;
+      if (fwd > 0) this.flyTarget = { x: p.x + fx * k * 4, y: p.y + Math.sin(pitch) * 4 + up, z: p.z + fz * k * 4 };
+      else if (fwd < 0) this.flyTarget = { x: p.x - fx * 1.5, y: p.y + up, z: p.z - fz * 1.5 };
+      else this.flyTarget = up ? { x: p.x, y: p.y + up, z: p.z } : null;
+      if (this.age % 3 === 0 && this.flyTarget) events.emit('nuageon:fly', { mob: this, x: p.x, y: p.y, z: p.z, w: this.spec.width });
+      return;
+    }
+    if (s.swims) {
+      // Monture nageuse (nautile) : elle file où regarde le cavalier, en montant ou en plongeant ; course : ruée.
+      const pitch = r.pitch ?? 0, k = Math.cos(pitch);
+      const sp = (RIDEABLE[this.type]?.speed ?? s.runSpeed) * (this.dashTicks > 0 ? 2.4 : 1);
+      if (fwd > 0 || this.dashTicks > 0) {
+        const p = this.position;
+        this.swimTarget = { x: p.x + fx * k * 3, y: p.y + Math.sin(pitch) * 3 + (r.isAction('jump') ? 1.5 : 0), z: p.z + fz * k * 3 };
+      } else this.swimTarget = r.isAction('jump') ? { x: this.position.x, y: this.position.y + 2, z: this.position.z } : null;
+      this.swimSpeed = sp;
+      if (this.dashTicks > 0) this.dashTicks--;
+      if (this.dashCooldown > 0) this.dashCooldown--;
+      if (r.isAction('sprint') && this.dashCooldown <= 0 && this.body.inWater) {
+        this.dashTicks = 14; this.dashCooldown = 60;
+        const p = this.position;
+        events.emit('mount:dash', { mob: this, x: p.x, y: p.y + this.spec.height / 2, z: p.z, yaw: Math.atan2(fx, fz), pitch });
+      }
+      return;
+    }
+    if (r.isAction('jump') && this.body.onGround) {
+      this.body.velocity.y = RIDEABLE[this.type]?.jump ?? JUMP_SPEED;
+      this.body.onGround = false;
+      events.emit('mount:jump', { mob: this, x: this.position.x, y: this.position.y, z: this.position.z });
+    }
+  }
+
+  /** Pieds du cavalier : sur la selle, à la position affichée (lissée) de la monture. */
+  seat() {
+    const g = this.model?.group;
+    const p = g ? g.position : this.position;
+    // Selle affichée : on s'assied dessus (le dos n'est pas toujours au centre de la créature).
+    if (RIDEABLE[this.type]?.harness) return { x: p.x, y: p.y + saddleTop(this) * this.scale + 0.02, z: p.z }; // debout sur le nuage, dans le harnais
+    const sd = this.model?.saddle;
+    if (sd) { sd.getWorldPosition(SEAT); return { x: SEAT.x, y: SEAT.y - 0.55, z: SEAT.z }; }
+    return { x: p.x, y: p.y + saddleTop(this) * this.scale - 0.62, z: p.z };
+  }
+
+  /** Effet d'une flèche (ou d'une fiole) sur la créature : soin immédiat, poison, régénération, rapidité, saut… */
+  applyEffect(e, color = 0xffffff) {
+    if (!e || this.dead) return;
+    // Soin et blessure : les morts-vivants les vivent à l'envers (le soin les ronge, la blessure les répare).
+    const undead = !!(this.base.burns || this.base.undead);
+    let t = e.type;
+    if (undead && (t === 'soin' || t === 'blessure')) t = t === 'soin' ? 'blessure' : 'soin';
+    const amt = Math.max(1, Math.round((e.amount ?? (t === 'blessure' ? 6 : 4)) / 2));
+    if (t === 'soin') this.hp = Math.min(this.maxHp, this.hp + amt);
+    else if (t === 'blessure') { this.damage(amt * 2); events.emit('mob:blessure', { mob: this, x: this.position.x, y: this.position.y, z: this.position.z, h: this.spec.height }); }
+    if (t === 'soin' || t === 'blessure') { if (!this.status || this.status.ticks < 20) this.status = { type: t, ticks: 20, color, level: 1 }; return; }
+    this.status = { type: e.type, ticks: Math.max(60, Math.round((e.seconds ?? 3) * 20 / 8)), color, level: e.level ?? 1 };
   }
 
   /** Perception (toutes les 10 ticks) : lumière, soleil, cible. */
@@ -232,7 +397,9 @@ export class Mob {
     this.light = Math.max(sky, block) / 15;
     this.brightness = Math.max(effectiveSkyLight(sky, ctx.daylight), block) / 15;
     if (ctx.inNether) this.light = Math.max(this.light, NETHER_MIN_LIGHT);
-    this.sunExposed = !!this.spec.burns && ctx.daylight > 0.75 && sky >= 15 && !this.body.inWater && !ctx.inNether;
+    // Ciel couvert (météo) : pas de soleil, les morts-vivants ne brûlent pas.
+    this.sunExposed = !!this.spec.burns && ctx.daylight > 0.75 && sky >= 15 && !this.body.inWater && !ctx.inNether
+      && !((weatherRef.current?.clouds ?? 0) > 0.6);
     if (this.sunExposed) this.fireTime = FIRE_TIME;
     const s = this.base;
     if (s.lavaWalker) this.cold = !this.body.inLava && !IS_LAVA[reader.get(x, Math.floor(p.y - 0.05), z)];
@@ -276,7 +443,8 @@ export class Mob {
     const valid = wants && pl && !pl.dead && pl.mode === 'survie';
     const dist = valid ? this.position.distanceTo(pl.position) : Infinity;
     const range = s.followRange ?? ctx.followRange;
-    if (!valid || dist > (t ? range + 5 : range)) {
+    const hidden = valid && !!pl.vitals?.hasEffect?.('invisibilite') && this.angryTicks <= 0;
+    if (!valid || dist > (t ? range + 5 : range) || (hidden && dist > 6)) {
       this.target = null;
       this.canSeeTarget = false;
       return;
@@ -290,7 +458,8 @@ export class Mob {
     if (s.neutral) { this.target = pl; return; }
     // L'araignée laisse le joueur tranquille en pleine lumière, sauf si on l'a frappée.
     if (s.dayNeutral && this.angryTicks <= 0 && this.brightness > 0.6) return;
-    if (dist < 12 || this.canSeeTarget) this.target = pl; // vu, ou flairé de près
+    // Joueur invisible (potion) : il faut presque le toucher pour le remarquer.
+    if (pl.vitals?.hasEffect?.('invisibilite') ? dist < 2.5 : (dist < 12 || this.canSeeTarget)) this.target = pl; // vu, ou flairé de près
   }
 
   /** La créature est provoquée : elle s'en prend à `attacker` pendant 30 s. */
@@ -327,6 +496,12 @@ export class Mob {
 
   faceToward(dx, dz) {
     this.faceYaw = Math.atan2(dx, dz);
+  }
+
+  /** Le corps est-il tourné vers (dx, dz), à `tolerance` radians près ? */
+  facing(dx, dz, tolerance = 0.2) {
+    const d = Math.atan2(dx, dz) - this.yaw;
+    return Math.abs(Math.atan2(Math.sin(d), Math.cos(d))) <= tolerance;
   }
 
   /** Charge du sanglier ardent : élan horizontal, à peine décollé du sol. */
@@ -448,6 +623,7 @@ export class Mob {
 
     if (s.swims) this.simulateSwim();
     else if (this.flying) this.simulateFly();
+    else if (s.sulfur) sulfurPhysics(this);
     else this.simulateWalk();
 
     if (this.faceYaw !== undefined) {
@@ -458,9 +634,14 @@ export class Mob {
     }
 
     b.step(ctx.reader);
+    if (s.sulfur) sulfurAfterStep(this);
+    if (!this.rider) this.riderFlySpeed = 0;
 
     if (b.landedFrom > (s.safeFall ?? 3) && !s.slowFall && !s.flies) this.damage(Math.floor(b.landedFrom - (s.safeFall ?? 3)));
-    if (b.landedFrom > 0.4 && s.slime) this.squash = 1;
+    if (b.landedFrom > 0.4 && (s.slime || s.sulfur)) {
+      this.squash = 1;
+      if (s.sulfur && b.landedFrom > 1.2) events.emit('gelisoufre:land', { mob: this, x: this.position.x, y: this.position.y, z: this.position.z, kind: this.absorbKind, fall: b.landedFrom });
+    }
     if (s.lavaWalker) this.walkOnLava();
     if (s.fireImmune) this.fireTime = 0;
     else if (b.inLava && this.age % 10 === 0) { this.damage(4); this.fireTime = FIRE_TIME; }
@@ -495,6 +676,15 @@ export class Mob {
   lifeCycle() {
     const ctx = this.ctx, s = this.base, p = this.position;
     if (this.baby && --this.growTicks <= 0) this.growUp();
+    const st = this.status;
+    if (st) {
+      st.ticks--;
+      if (st.type === 'poison' && st.ticks % Math.round(25 / (st.level ?? 1)) === 0 && this.hp > 1) this.damage(1);
+      if (st.type === 'deperissement' && st.ticks % 40 === 0) this.damage(1); // le dépérissement peut tuer
+      if (st.type === 'regeneration' && st.ticks % 40 === 0) this.hp = Math.min(this.maxHp, this.hp + 1);
+      if (st.ticks % 3 === 0) events.emit('mob:effect', { x: p.x, y: p.y, z: p.z, h: this.spec.height, w: this.spec.width, color: st.color, age: this.age });
+      if (st.ticks <= 0) this.status = null;
+    }
     if (this.breedCooldown > 0) this.breedCooldown--;
     if (this.loveTicks > 0) {
       this.loveTicks--;
@@ -513,7 +703,7 @@ export class Mob {
       this.fusing = false;
     }
     // Cri spontané, rare, et seulement à portée d'oreille du joueur.
-    if (this.age % 20 === 0 && !s.swims && ctx.rng() < 0.012) {
+    if (this.age % 20 === 0 && !s.swims && !s.silent && ctx.rng() < 0.012) {
       const pl = ctx.player;
       if (pl && pl.position.distanceToSquared(p) < AMBIENT_RANGE2) {
         events.emit('mob:ambient', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type });
@@ -526,6 +716,10 @@ export class Mob {
     b.gravityScale = 1;
     const stunned = this.hurtTime > INVULNERABLE - 0.25; // le recul prime juste après un coup
     let speed = m.speed;
+    const st = this.status;
+    if (st?.type === 'rapidite') speed *= 1 + 0.5 * (st.level ?? 1);
+    else if (st?.type === 'lenteur') speed *= Math.max(0.1, 1 - 0.15 * (st.level ?? 1));
+    else if (st?.type === 'carapace') speed *= 0.4;
     if (b.inLava && s.fireImmune && !s.lavaWalker) speed *= 0.5;
     else if (b.inWater) speed = s.amphibious ? Math.max(speed, speed > 0 ? s.swimSpeed : 0) : speed * 0.6;
 
@@ -568,7 +762,7 @@ export class Mob {
       }
     }
     if (this.wantJump) {
-      if (b.onGround) v.y = JUMP_SPEED;
+      if (b.onGround) v.y = JUMP_SPEED * (this.status?.type === 'saut' ? 1.35 : 1);
       else if (b.inWater) v.y = Math.max(v.y, 4.5);
     }
   }
@@ -616,14 +810,15 @@ export class Mob {
     const dx = t.x - p.x, dy = t.y - p.y, dz = t.z - p.z;
     const len = Math.hypot(dx, dy, dz) || 1;
     // Flambeur et spectre ralentissent à l'approche du point visé (pas d'oscillation autour).
-    const glide = this.base.hovers || this.base.ghast || this.base.paper;
-    const sp = (this.base.flySpeed ?? 2.5) * (glide ? Math.min(1, len / 1.5) : 1);
+    const glide = this.base.hovers || this.base.ghast || this.base.paper || this.base.cloud || this.base.wither;
+    const sp = (this.dashSpeed || this.riderFlySpeed || (this.base.flySpeed ?? 2.5)) * (glide && !this.dashSpeed ? Math.min(1, len / 1.5) : 1);
     const bob = this.base.flies ? Math.sin(this.age * 0.9 + this.id) * 1.2 // vol heurté de la chauve-souris
       : glide ? Math.sin(this.age * 0.12 + this.id) * 0.35 : 0;      // lente respiration en vol stationnaire
     v.x += (dx / len * sp - v.x) * 0.2;
     v.y += (dy / len * sp + bob - v.y) * 0.2;
     v.z += (dz / len * sp - v.z) * 0.2;
-    if (Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
+    // En combat, le flambeur et le spectre restent tournés vers leur cible, quelle que soit leur dérive.
+    if (!this.aiming && Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
   }
 
   /** Y a-t-il devant un obstacle d'un seul bloc de haut, franchissable en sautant ? */
@@ -643,7 +838,7 @@ export class Mob {
 
   /** Dégâts d'environnement (chute, feu, lave, asphyxie) : pas d'invulnérabilité ni de recul. */
   damage(amount) {
-    if (this.dead || amount <= 0) return;
+    if (this.dead || amount <= 0 || this.base.invulnerable) return;
     this.hp -= amount;
     this.flash = 0.25;
     const p = this.position;
@@ -655,8 +850,46 @@ export class Mob {
    * Coup porté par un attaquant (joueur ou créature). `dir` : direction horizontale du recul { x, z }.
    * Retourne false si la créature est morte ou encore invulnérable.
    */
-  hurt(amount, dir, { critical = false, attacker = null, knockback = 1 } = {}) {
+  hurt(amount, dir, { critical = false, attacker = null, knockback = 1, projectile = false } = {}) {
     if (this.dead || this.removed || this.hurtTime > 0) return false;
+    if (this.base.wither && (this.spawnTicks > 0 || (this.enraged && projectile))) {
+      // Flétrisseur : invulnérable pendant sa charge ; à mi-vie, son armure renvoie les flèches.
+      this.hurtTime = INVULNERABLE;
+      const p = this.position;
+      events.emit('fletri:deflect', { mob: this, x: p.x, y: p.y + this.spec.height * 0.55, z: p.z, charging: this.spawnTicks > 0 });
+      return false;
+    }
+    if (this.base.sulfur && SULFUR_KINDS[this.absorbKind]?.kick && attacker) {
+      // Gélisoufre « ballon » : le coup ne le blesse pas, il l'envoie valser.
+      const len = Math.hypot(dir?.x ?? 0, dir?.z ?? 0) || 1, v = this.body.velocity;
+      const power = critical ? 15 : 11;
+      v.x = (dir?.x ?? 0) / len * power; v.z = (dir?.z ?? 0) / len * power; v.y = critical ? 8 : 6;
+      this.body.onGround = false;
+      this.hurtTime = 0.25;
+      this.squash = -1;
+      const p = this.position;
+      events.emit('gelisoufre:kick', { mob: this, x: p.x, y: p.y + 0.5, z: p.z, power });
+      return true;
+    }
+    if (this.base.sulfur && SULFUR_KINDS[this.absorbKind]?.heavy) knockback = 0;
+    if (this.base.invulnerable) {
+      // Souche errante : les coups ne lui font rien (seul son cœur peut l'abattre).
+      this.hurtTime = INVULNERABLE;
+      const p = this.position;
+      events.emit('souche:shrug', { mob: this, x: p.x, y: p.y + this.spec.height * 0.6, z: p.z });
+      if (attacker === this.ctx?.player) this.provoke?.(attacker);
+      return false;
+    }
+    if (this.base.shellMob) {
+      // Clapet : fermé, sa coquille encaisse presque tout ; touché, il se referme un instant.
+      if (this.open < 0.3) amount *= 0.2;
+      this.closedTicks = 30;
+      if (this.hp - amount < this.maxHp / 2 && this.hp - amount > 0) events.emit('clapet:hurt', { mob: this });
+    }
+    // Barde du cheval, cuirasse du loup (src/gameplay/bardes.js).
+    if (this.barding || this.wolfArmor) amount = absorbMobArmor(this, amount);
+    // Carapace (potion du lot 10) : les coups ne portent plus qu'à 40 % (20 % renforcée).
+    if (this.status?.type === 'carapace') amount *= this.status.level > 1 ? 0.2 : 0.4;
     this.hp -= amount;
     this.hurtTime = INVULNERABLE;
     this.flash = critical ? 0.45 : 0.3;
@@ -665,7 +898,7 @@ export class Mob {
     const v = this.body.velocity;
     if (dir && knockback > 0) {
       const len = Math.hypot(dir.x, dir.z) || 1;
-      const kb = (critical ? 9.5 : 8) * knockback * (this.base.slime && this.size > 1 ? 0.5 : this.base.ghast ? 0.4 : 1);
+      const kb = (critical ? 9.5 : 8) * knockback * (1 - (this.base.knockbackResist ?? 0)) * (this.base.slime && this.size > 1 ? 0.5 : this.base.ghast ? 0.4 : 1);
       v.x = (dir.x / len) * kb;
       v.z = (dir.z / len) * kb;
       if (this.body.onGround || this.body.inWater) v.y = this.base.swims ? 2 : 6.4;
@@ -676,6 +909,7 @@ export class Mob {
 
     const s = this.base;
     const byPlayer = attacker && attacker === this.ctx?.player;
+    if (byPlayer) this.hitByPlayer = true; // expérience à sa mort (src/gameplay/survival.js)
     const canFight = attacker && !attacker.dead && (byPlayer ? attacker.mode === 'survie' : attacker.alive !== false);
     const fights = (s.hostile || s.neutral) && !this.baby && !(this.tamed && byPlayer);
     if (fights) {
@@ -689,6 +923,7 @@ export class Mob {
         : dir ? { x: this.position.x - dir.x, z: this.position.z - dir.z } : null;
     }
     if (this.hp <= 0) this.die();
+    else if (s.teleports) this.ctx?.teleportAway?.(this); // rôdeur d'ombre : il disparaît et reparaît plus loin
     return true;
   }
 
@@ -712,20 +947,25 @@ export class Mob {
   modelKey() {
     if (this.type === 'mouton') return `${this.variant}${this.sheared ? '+tondu' : ''}`;
     if (this.type === 'loup') return this.tamed ? 'apprivoise' : this.angryTicks > 0 ? 'colere' : '';
+    if (this.base.puffs) return this.puffed ? 'gonfle' : '';
+    if (this.type === 'nuageon') return this.saddled ? 'harnais' : '';
+    if (this.base.copperGolem) return `${OX_STAGES[this.ox] ?? 'neuf'}${this.statue ? '+statue' : ''}`;
+    if (this.base.sulfur) return this.absorbed ?? '';
     return this.variant ?? '';
   }
 
   attach(parent) {
     this.parent = parent;
     const key = this.modelKey();
-    this.model = buildModel(this.type, key);
+    this.model = buildModel(this.base.model ?? this.type, key);
     this.model.key = key;
     this.model.group.rotation.order = 'YXZ';
     parent.add(this.model.group);
   }
 
   detach() {
-    if (this.model) disposeModel(this.model);
+    disposeGear(this);
+    if (this.model) { disposeArmor(this.model); disposeModel(this.model); }
     this.model = null;
     this.flames = null;
   }
@@ -740,7 +980,8 @@ export class Mob {
       model = this.model;
     }
     const g = model.group, b = this.body, s = this.base;
-    g.visible = !this.frozen;
+    // Invisibilité (potion) : seul le scintillement carré de l'effet trahit la créature.
+    g.visible = !this.frozen && this.status?.type !== 'invisibilite';
     if (this.frozen) return;
     g.position.lerpVectors(b.previous, b.position, alpha);
     g.rotation.set(0, this.yaw, 0);
@@ -774,13 +1015,20 @@ export class Mob {
       aiming: this.aim, graze: this.graze, sit: this.shownSit, flying: this.flying && !this.hanging,
       hanging: this.hanging, inWater: b.inWater, vy: b.velocity.y, speed,
       fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
-      charge: this.chargeTicks / 20, barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
+      cast: this.castTicks > 0 ? 1 : 0, roar: this.roarTicks > 0 ? Math.min(1, this.roarTicks / 6) : 0,
+      charge: this.chargeTicks / (s.laser ? 60 : s.sonic ? SONIC_CHARGE : 20), barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
       counsel: this.counselTicks > 0 ? 1 : 0,
+      open: this.open, sniff: this.sniffTicks > 0 ? 1 : 0, frozen: this.frozen ? 1 : 0, anger: this.anger / 100,
+      holding: this.heldBlock != null ? 1 : 0,
+      statue: this.statue ? 1 : 0, act: this.actTicks > 0 ? this.actTicks / 14 : 0, carrying: this.carry ? 1 : 0,
+      happy: Math.min(1, this.happy / 20), riding: this.rider ? 1 : 0,
+      spawn: s.wither && this.spawnTicks > 0 ? 1 - this.spawnTicks / FLETRI_SPAWN : 1, enraged: this.enraged ? 1 : 0,
+      recoil: this.headRecoil, dash: this.dashTicks > 0 && s.wither ? 1 : 0,
     });
 
     // Échelle : petit, slime selon sa taille (qui s'écrase à l'atterrissage et s'étire au saut), rampeur qui gonfle.
     let sx = this.scale, sy = sx;
-    if (s.slime) {
+    if (s.slime || s.sulfur) {
       this.squash += (0 - this.squash) * Math.min(1, dt * 6);
       const stretch = airborne ? Math.max(-0.2, Math.min(0.3, b.velocity.y * 0.03)) : 0;
       const k = 1 + stretch - this.squash * 0.3 + Math.sin(time * 3 + this.id) * 0.03;
@@ -790,6 +1038,41 @@ export class Mob {
       const f = this.fuse / (s.fuse * 20);
       const k = 1 + f * f * 0.35 + Math.sin(f * f * 40) * 0.04 * f;
       sx *= k; sy *= 1 + (k - 1) * 0.6;
+    }
+    if (s.wither && this.spawnTicks > 0) {
+      // Flétrisseur qui se charge : il grossit par à-coups en tremblant.
+      const k = 1 - this.spawnTicks / FLETRI_SPAWN;
+      sx *= 0.55 + 0.45 * k; sy *= 0.55 + 0.45 * k;
+      g.position.x += Math.sin(time * 61) * 0.04 * k;
+      g.position.z += Math.cos(time * 53) * 0.04 * k;
+    }
+    if (this.pop > 0) {
+      // Rebond élastique : la créature (grenouille qui sort du têtard, poisson-globe qui gonfle) jaillit, dépasse, se stabilise.
+      this.pop = Math.max(0, this.pop - dt * 1.8);
+      const t = 1 - this.pop;
+      const k = 1 + Math.sin(t * Math.PI * 3.5) * 0.32 * this.pop;
+      sx *= k; sy *= 2 - k;
+    }
+    if (this.vanishTicks > 0) {
+      // Marchand qui s'évapore : il s'étire en une colonne de plus en plus fine.
+      const k = this.vanishTicks / 24;
+      sx *= k * k; sy *= 1 + (1 - k) * 0.7;
+    }
+    if (this.emerge > 0) {
+      // Mort-vivant qui sort de terre : il monte par à-coups, en se secouant, puis se redresse d'un coup.
+      const k = this.emerge, steps = Math.floor((1 - k) * 6) / 6;
+      const rise = 1 - (steps * 0.6 + (1 - k) * 0.4);
+      g.position.y -= this.spec.height * 1.05 * rise;
+      g.rotation.z += Math.sin(time * 31 + this.id) * 0.09 * k;
+      g.rotation.x += Math.sin(time * 23 + this.id) * 0.06 * k - 0.25 * k;
+    }
+    if (this.shudder > 0 && !this.dead) {
+      // Tremblement de plus en plus violent (guérison du villageois zombie, zombification).
+      const a = this.shudder;
+      g.position.x += Math.sin(time * 57 + this.id) * 0.06 * a;
+      g.position.z += Math.cos(time * 49 + this.id * 3) * 0.06 * a;
+      g.rotation.z += Math.sin(time * 41) * 0.08 * a;
+      sy *= 1 + Math.sin(time * 18) * 0.04 * a;
     }
     g.scale.set(sx, sy, sx);
 
@@ -812,6 +1095,12 @@ export class Mob {
     c.setScalar(0.22 + 0.9 * this.shownLight);
     if (this.flash > 0 || this.dead) c.multiply(HURT_TINT).multiplyScalar(1.25);
     else if (this.fireTime > 0) c.lerp(FIRE_TINT, 0.5 + Math.sin(time * 20 + this.id) * 0.15);
+    else if (this.cureTicks > 0) c.lerp(CURE_TINT, 0.4 + Math.sin(time * (6 + this.shudder * 10)) * 0.25);
+    else if (this.zombTicks > 0) c.lerp(ROT_TINT, Math.min(0.6, this.zombTicks / 500) * (0.7 + Math.sin(time * 9) * 0.3));
+    if (s.wither && (this.spawnTicks > 0 || this.enraged)) {
+      // Flétrisseur : les os bleuissent pendant la charge, et sous l'armure.
+      c.lerp(WITHER_TINT, this.spawnTicks > 0 ? 0.25 + 0.45 * (1 - this.spawnTicks / FLETRI_SPAWN) : 0.3 + Math.sin(time * 4) * 0.1);
+    }
     let glow = this.ctx?.inNether ? NETHER_GLOW : 1;
     if (s.explodes) {
       const f = this.fuse / (s.fuse * 20);
@@ -823,11 +1112,31 @@ export class Mob {
       const k = Math.min(1, this.chargeTicks / 20);
       glow *= 1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0);
     }
+    if (s.blind) {
+      // Guetteur : les âmes de sa poitrine battent comme un cœur, plus vite quand il est en colère.
+      const bpm = 0.9 + this.anger / 40 + (this.target ? 1.2 : 0), ph = (time * bpm) % 1;
+      glow *= 0.6 + (ph < 0.12 ? 1.6 : ph > 0.22 && ph < 0.32 ? 1.0 : 0) + Math.min(1, this.chargeTicks / SONIC_CHARGE) * 2;
+    }
+    if (s.stump) glow *= this.frozen ? 0.25 : 1.5;
+    if (s.wither) {
+      // Flétrisseur : lueur bleue qui enfle pendant sa charge ; enragé, son armure miroite.
+      if (this.spawnTicks > 0) glow *= 1 + (1 - this.spawnTicks / FLETRI_SPAWN) * 3 * (0.75 + 0.25 * Math.sin(time * 18));
+      else if (this.enraged) glow *= 1.4 + Math.sin(time * 5) * 0.3;
+    } // les yeux de résine s'éteignent quand on la regarde
+    if (s.vex) glow *= 1 + Math.min(1, this.chargeTicks / 20) * 1.6; // le tourmentin rougeoie quand il fonce
+    if (s.laser && this.chargeTicks > 0) glow *= 1 + Math.min(1, this.chargeTicks / 60) * 1.2; // l'œil s'allume avant le rayon
+    if (this.cureTicks > 0) glow *= 1.6 + Math.sin(time * (6 + this.shudder * 10)) * 0.6; // lueur dorée qui bat
+    if (s.glows) {
+      // Calmar luisant : lueur qui respire lentement ; touché, il s'éteint puis se rallume peu à peu.
+      const dim = Math.min(1, this.dimTicks / 40);
+      glow *= (1 + Math.sin(time * 1.6 + this.id) * 0.25) * (1 - dim * 0.85);
+    }
     model.material.emissiveIntensity = model.emissiveBase * glow;
     if (model.shell) model.shell.emissiveIntensity = model.emissiveBase * glow;
     if (this.cold && !this.dead && this.flash <= 0) c.multiply(COLD_TINT);
     if (model.shell) model.shell.color.copy(c);
     this.renderFlames(time);
+    syncGear(this, dt);
   }
 
   renderFlames(time) {
@@ -870,6 +1179,21 @@ export class Mob {
     if (this.base.slime) out.s = this.size;
     if (this.breedCooldown > 0) out.cd = this.breedCooldown;
     if (this.anchor) out.a = [Math.round(this.anchor.x), Math.round(this.anchor.z), this.anchor.radius];
+    if (this.name) out.nm = this.name;
+    if (this.saddled) out.se = 1;
+    if (this.barding) out.ba = this.barding;
+    if (this.wolfArmor) out.wa = this.wolfArmor.damage;
+    if (this.trusting) out.tr = 1;
+    if (this.base.metamorph) out.mt = this.metaTicks;
+    if (this.cureTicks > 0) out.cu = this.cureTicks;
+    if (this.trade) out.td = { s: this.trade.seed, x: this.trade.xp, u: this.trade.uses };
+    if (this.traderLife !== undefined) out.tl = this.traderLife;
+    if (this.leash?.player) out.lp = 1;
+    if (this.base.cloud && (this.growth || this.friend)) out.cl = [this.growth, this.friend ? 1 : 0];
+    if (this.base.copperGolem) out.cg = [this.ox, this.waxed ? 1 : 0, this.statue ? 1 : 0];
+    if (this.base.sulfur && this.absorbed) out.ab = this.absorbed;
+    if (this.base.wither && this.spawnTicks > 0) out.sp = this.spawnTicks;
+    else if (this.leash && !this.leash.mob) out.lf = [this.leash.x, this.leash.y, this.leash.z];
     return out;
   }
 }

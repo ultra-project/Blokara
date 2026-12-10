@@ -1,0 +1,130 @@
+{
+ "_comment": "Recettes du lot 4b : résine, racines de palétuvier, soufre concentré.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+   ],
+   "key": {
+    "A": "amas_resine"
+   },
+   "result": {
+    "id": "bloc_resine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BB",
+    "BB"
+   ],
+   "key": {
+    "B": "brique_resine"
+   },
+   "result": {
+    "id": "briques_resine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "B  ",
+    "BB ",
+    "BBB"
+   ],
+   "key": {
+    "B": "briques_resine"
+   },
+   "result": {
+    "id": "escaliers_briques_resine",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "BBB"
+   ],
+   "key": {
+    "B": "briques_resine"
+   },
+   "result": {
+    "id": "dalle_briques_resine",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "BBB"
+   ],
+   "key": {
+    "B": "briques_resine"
+   },
+   "result": {
+    "id": "muret_briques_resine",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "D",
+    "D"
+   ],
+   "key": {
+    "D": "dalle_briques_resine"
+   },
+   "result": {
+    "id": "briques_resine_sculptees",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+   ],
+   "key": {
+    "S": "soufre"
+   },
+   "result": {
+    "id": "soufre_concentre",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "bloc_resine"
+   ],
+   "result": {
+    "id": "amas_resine",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "racines_paletuvier",
+    "boue"
+   ],
+   "result": {
+    "id": "racines_paletuvier_boueuses",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "amas_resine",
+   "result": "brique_resine",
+   "xp": 0.1
+  }
+ ],
+ "fuels": {
+  "racines_paletuvier": 1.5
+ }
+}

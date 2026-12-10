@@ -17,6 +17,25 @@ export const PATTERNS = [...BASE_PATTERNS];
 for (const b of data.blocks) if (b.pattern && !PATTERNS.includes(b.pattern)) PATTERNS.push(b.pattern);
 export const PATTERN = Object.fromEntries(PATTERNS.map((p, i) => [p, i]));
 
+/**
+ * Variante de motif propre à certains blocs (shader de terrain et icônes) : un même motif dessine
+ * alors un objet reconnaissable au lieu de la texture générique. Pour 'hay', la variante est
+ * 2 × style + axe tourné (0 foin, 1 pilier, 2 composteur).
+ */
+export const BLOCK_STYLE = {
+  lampadaire: 1, phare: 1, // pierre lumineuse : lanterne à croisillons
+  marquage_route: 1, // pierre polie : peinture au sol sur enrobé
+  ancre_retour: 1, // obsidienne : cœur lumineux
+  bloc_os: 2, pilier_opaline: 2, // foin : pilier cannelé
+  // Mise à jour Asie.
+  bambou: 1, // cactus : tige fine à nœuds
+  tuiles_ardoise: 1, escaliers_tuiles_ardoise: 1, dalle_tuiles_ardoise: 1, // briques : tuiles rondes en rangs
+  tuiles_jade: 1, escaliers_tuiles_jade: 1, dalle_tuiles_jade: 1,
+  paroi_papier: 2, // pierre polie : papier tendu sur un quadrillage de bois
+  bois_laque: 3, // pierre polie : laque brillante
+  tatami: 1, // laine : paille tressée bordée de tissu
+};
+
 function hexToRgb(hex) {
   const n = parseInt(hex.slice(1), 16);
   return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
@@ -40,7 +59,7 @@ export function stateKeyOf(key, state) {
 }
 
 /** Modèles qui remplissent entièrement le cube (pour le masquage des faces et l'occlusion). */
-const CUBE_MODELS = new Set([undefined, null, 'cube']);
+const CUBE_MODELS = new Set([undefined, null, 'cube', 'carved']); // carved : cube dont une face porte un visage
 
 export const BLOCK = {};        // BLOCK.PIERRE -> numéro de l'état par défaut
 export const BLOCK_DEFS = [];   // indexé par numéro d'état
@@ -56,6 +75,11 @@ for (const b of data.blocks) {
   BASES[b.key] = { ...b, first, count: combos.length, stateNames: Object.keys(b.states ?? {}) };
   for (const state of combos) {
     const num = BLOCK_DEFS.length;
+    // Blocs allumés ou alimentés (lampe, dynamite…) : autres couleurs (`colorsOn`),
+    // autre motif (`patternOn`, un motif existant) et lumière (`lightWhenLit`).
+    // `onState` : seul cet état allume le bloc (ampoule en cuivre : alimentée mais éteinte).
+    const on = b.onState ? state[b.onState] === true : state.lit === true || state.powered === true;
+    const colors = on && b.colorsOn ? b.colorsOn : b.colors;
     const def = {
       ...b,
       num,
@@ -71,14 +95,19 @@ for (const b of data.blocks) {
       // Laisse voir les faces des voisins : tout sauf un cube opaque plein.
       transparent: !(fullCube && layer === 'opaque') && layer !== 'lava',
       liquid: layer === 'liquid' || layer === 'lava',
-      patternId: PATTERN[b.pattern] ?? 0,
-      top: b.colors ? hexToRgb(b.colors.top) : [0, 0, 0],
-      side: b.colors ? hexToRgb(b.colors.side) : [0, 0, 0],
-      bottom: b.colors ? hexToRgb(b.colors.bottom) : [0, 0, 0],
+      patternId: PATTERN[on && b.patternOn ? b.patternOn : b.pattern] ?? 0,
+      top: colors ? hexToRgb(colors.top) : [0, 0, 0],
+      side: colors ? hexToRgb(colors.side) : [0, 0, 0],
+      bottom: colors ? hexToRgb(colors.bottom) : [0, 0, 0],
     };
+    if (b.lightWhenLit !== undefined) def.light = (b.onState ? state[b.onState] : state.lit) === false ? 0 : b.lightWhenLit;
+    // Bougies : 3 de lumière par bougie allumée.
+    if (b.lightPerCandle !== undefined) def.light = state.lit ? b.lightPerCandle * (state.count ?? 1) : 0;
+    if (b.lightPerCount !== undefined) def.light = 3 + b.lightPerCount * ((state.count ?? 1) - 1) + 3;
     // Atténuation de la lumière (0 = transparente, 15 = bloque tout).
     def.lightOpacity = layer === 'air' ? 0
       : layer === 'lava' ? 15
+      : b.blocksLight ? 15 // verre teinté : laisse voir mais pas passer la lumière
       : layer === 'liquid' || b.pattern === 'leaves' || layer === 'translucent' ? 1
       : fullCube && layer === 'opaque' ? 15 : 0;
     BLOCK_DEFS.push(def);
@@ -86,6 +115,9 @@ for (const b of data.blocks) {
   }
   BLOCK[b.key.toUpperCase()] = first;
 }
+
+// Variante de motif déclarée dans blocks.json (`style`) : pierres sculptées, terre cuite émaillée…
+for (const b of data.blocks) if (b.style !== undefined && BLOCK_STYLE[b.key] === undefined) BLOCK_STYLE[b.key] = b.style;
 
 export const BLOCK_COUNT = BLOCK_DEFS.length;
 export const DATA_VERSION = data.dataVersion;

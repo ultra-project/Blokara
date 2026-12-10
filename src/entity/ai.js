@@ -48,7 +48,7 @@ export class GoalSelector {
   }
 }
 
-class Goal {
+export class Goal {
   constructor(mob, priority, flags) {
     this.mob = mob;
     this.priority = priority;
@@ -111,7 +111,7 @@ export class AvoidPlayerGoal extends Goal {
   constructor(mob, priority = 3) { super(mob, priority, MOVE); }
   near(d) {
     const m = this.mob, pl = m.ctx.player;
-    if (!pl || pl.dead || pl.sneaking || m.tamed) return false;
+    if (!pl || pl.dead || pl.sneaking || m.tamed || m.trusting) return false;
     if (m.spec.food && m.ctx.playerHolds === m.spec.food) return false;
     return m.position.distanceToSquared(pl.position) < d * d;
   }
@@ -411,7 +411,7 @@ export class FollowOwnerGoal extends Goal {
 }
 
 /** Base des buts d'attaque : poursuite de la cible par A*, recalculé toutes les 10 à 40 ticks. */
-class ChaseGoal extends Goal {
+export class ChaseGoal extends Goal {
   constructor(mob, priority) { super(mob, priority, MOVE | LOOK); this.repathAt = 0; }
   canStart() { return this.mob.target !== null; }
   start() { this.repathAt = 0; }
@@ -607,7 +607,7 @@ export class FlyGoal extends Goal {
   canStart() {
     const m = this.mob;
     if (m.spec.flies) return true;
-    return m.panicTime > 0 || (m.body.onGround && m.ctx.rng() < 0.004);
+    return m.panicTime > 0 || (m.body.onGround && m.ctx.rng() < (m.spec.flutterChance ?? 0.004));
   }
   canContinue() {
     const m = this.mob;
@@ -678,7 +678,7 @@ export class FlyGoal extends Goal {
 // --- Fournaise ----------------------------------------------------------------------------------
 
 /** Le volume (largeur `w`, hauteur `h`) centré en (x, y, z) est-il libre ? (quelques points sondés) */
-function airBox(reader, x, y, z, w, h) {
+export function airBox(reader, x, y, z, w, h) {
   const r = w / 2;
   for (const [ox, oz] of [[0, 0], [-r, -r], [r, -r], [-r, r], [r, r]]) {
     for (const oy of [0, h * 0.5, h]) {
@@ -690,7 +690,7 @@ function airBox(reader, x, y, z, w, h) {
 }
 
 /** Hauteur du sol sous (x, y, z) dans la limite de `depth` blocs (haut du premier bloc solide), ou null. */
-function floorBelow(reader, x, y, z, depth) {
+export function floorBelow(reader, x, y, z, depth) {
   const bx = Math.floor(x), bz = Math.floor(z);
   for (let yy = Math.floor(y); yy >= Math.floor(y) - depth; yy--) {
     const id = reader.get(bx, yy, bz);
@@ -743,6 +743,7 @@ export class HoverGoal extends Goal {
     const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
     m.flying = true;
     if (!t) {
+      m.aiming = false;
       m.chargeTicks = 0;
       this.burst = 0;
       if (--this.timer <= 0 || !m.flyTarget) this.pickIdle();
@@ -750,8 +751,10 @@ export class HoverGoal extends Goal {
     }
     const dx = t.position.x - p.x, dz = t.position.z - p.z;
     const dist = Math.hypot(dx, dz) || 1;
+    m.aiming = true;
     m.lookAtTarget();
     m.faceToward(dx, dz);
+    const facing = m.facing(dx, dz);
     if (m.age % 10 === 0 || !m.flyTarget) {
       let k = 0;
       if (dist > 10) k = 3; else if (dist < 5) k = -3;
@@ -760,7 +763,8 @@ export class HoverGoal extends Goal {
       m.flyTarget = airBox(ctx.reader, x, y, z, m.spec.width, m.spec.height) ? { x, y, z } : { x: p.x, y: p.y, z: p.z };
     }
     if (this.burst > 0) {
-      if (--this.gap <= 0) {
+      // Il ne tire que de face : tant qu'il se retourne, la rafale attend.
+      if (--this.gap <= 0 && facing) {
         ctx.shootFireball(m, t, 'petite');
         this.gap = 6;
         if (--this.burst === 0) { m.chargeTicks = 0; m.attackCooldown = m.spec.attackInterval; }
@@ -769,7 +773,7 @@ export class HoverGoal extends Goal {
       if (++m.chargeTicks >= 20) { this.burst = 3; this.gap = 0; }
     } else if (m.chargeTicks > 0) m.chargeTicks--;
   }
-  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; m.aiming = false; }
 }
 
 /**
@@ -797,21 +801,24 @@ export class GhastGoal extends Goal {
     const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
     m.flying = true;
     if (--this.timer <= 0 || !m.flyTarget || m.body.hitWall || p.distanceToSquared(m.flyTarget) < 1) this.pick();
-    if (!t) { if (m.chargeTicks > 0) m.chargeTicks--; return; }
+    if (!t) { m.aiming = false; if (m.chargeTicks > 0) m.chargeTicks--; return; }
     const dx = t.position.x - p.x, dz = t.position.z - p.z;
+    m.aiming = true; // il dérive, mais son visage reste tourné vers la cible
     m.lookAtTarget();
     m.faceToward(dx, dz);
     const dist = Math.hypot(dx, t.position.y - p.y, dz);
     if (m.attackCooldown <= 0 && m.canSeeTarget && dist < 48) {
       if (m.chargeTicks === 0) events.emit('mob:ambient', { mob: m, x: p.x, y: p.y, z: p.z, type: m.type, scream: true });
-      if (++m.chargeTicks >= 20) {
+      // La bouche s'ouvre, mais la boule ne part que face à la cible, jamais du dos ou du flanc.
+      if (m.chargeTicks < 20) m.chargeTicks++;
+      if (m.chargeTicks >= 20 && m.facing(dx, dz)) {
         ctx.shootFireball(m, t, 'grosse');
         m.chargeTicks = 0;
         m.attackCooldown = m.spec.attackInterval * (0.8 + ctx.rng() * 0.5);
       }
     } else if (m.chargeTicks > 0) m.chargeTicks--;
   }
-  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; m.aiming = false; }
 }
 
 /**
@@ -951,5 +958,70 @@ export class PaperGoal extends Goal {
       }
     } else if (m.chargeTicks > 0) m.chargeTicks--;
   }
-  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; m.aiming = false; }
+}
+
+/**
+ * Prévenu en fuite : il détale dès que le joueur approche (à moins de `shy` blocs), mais s'essouffle après
+ * 10 s de course et doit souffler 3 s : c'est le moment de le rattraper.
+ */
+export class FugitiveGoal extends Goal {
+  constructor(mob) { super(mob, 1, MOVE); this.runStart = 0; }
+  near(d) {
+    const m = this.mob, pl = m.ctx.player;
+    if (!pl || pl.dead) return false;
+    return m.position.distanceToSquared(pl.position) < d * d;
+  }
+  canStart() { return this.mob.age >= (this.mob.restUntil ?? 0) && this.near(this.mob.spec.shy); }
+  canContinue() { return this.mob.age - this.runStart < FUGITIVE_RUN && this.near(this.mob.spec.shy + 6); }
+  start() { this.runStart = this.mob.age; this.pick(); }
+  pick() {
+    const m = this.mob, pl = m.ctx.player;
+    this.away = fleeFrom(m, pl.position.x, pl.position.z, m.spec.runSpeed);
+  }
+  tick() {
+    const m = this.mob;
+    if (m.nav.done) this.pick();
+    if (!m.nav.path) m.steer(this.away.x, this.away.z, m.spec.runSpeed);
+  }
+  stop() {
+    const m = this.mob;
+    m.stopNav();
+    if (m.age - this.runStart >= FUGITIVE_RUN) {
+      m.restUntil = m.age + FUGITIVE_REST;
+      m.ctx.particles?.('smoke', m.position.x, m.position.y + m.spec.height, m.position.z, 4, { size: 0.18 });
+    }
+  }
+}
+export const FUGITIVE_RUN = 200;  // ticks de course avant de s'essouffler
+export const FUGITIVE_REST = 60;  // ticks pour reprendre son souffle
+
+/**
+ * Grand Contentieux (boss) : en plus de ses coups (MeleeGoal), il appelle des vices de procédure en renfort et
+ * lance des volées de trois boulettes de papier. Sous la moitié de ses PV, il s'emballe (plus vite, plus souvent).
+ * But sans canal : il tourne en même temps que la poursuite.
+ */
+export class BossGoal extends Goal {
+  constructor(mob) { super(mob, 0, 0); this.timer = 0; this.volley = 0; }
+  canStart() { return !!this.mob.target && this.mob.alive; }
+  tick() {
+    const m = this.mob, ctx = m.ctx, t = m.target;
+    this.timer++;
+    if (!m.enraged && m.hp <= m.maxHp / 2) {
+      m.enraged = true;
+      m.spec.attackInterval = m.base.attackInterval * 0.65;
+      m.spec.runSpeed = m.base.runSpeed * 1.3;
+      m.spec.speed = m.base.speed * 1.3;
+      events.emit('elise:boss', { mob: m, phase: 2 });
+    }
+    const summonEvery = m.enraged ? 160 : 240;
+    if (this.timer % summonEvery === 60) ctx.summonMinions?.(m, 'vice_de_procedure', m.enraged ? 3 : 2);
+    const dist = Math.hypot(t.position.x - m.position.x, t.position.z - m.position.z);
+    if (this.timer % (m.enraged ? 70 : 100) === 0 && m.canSeeTarget && dist > 3.5 && dist < 24) this.volley = 3;
+    if (this.volley > 0 && this.timer % 5 === 0) {
+      this.volley--;
+      ctx.shootFireball?.(m, t, 'boulette');
+      m.attackAnim = 1;
+    }
+  }
 }

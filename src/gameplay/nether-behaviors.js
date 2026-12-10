@@ -1,11 +1,11 @@
 // Comportements des blocs de la Fournaise : pousse de la verrue ardente, récolte de la verrue mûre,
-// feu (allumage au briquet, extinction hors de la roche ardente), briquet sur l'obsidienne (portail,
+// feu (allumage au briquet), briquet sur l'obsidienne (portail,
 // sinon du feu). Les conditions de support (verrue sur sable des âmes, champignons sur champylium,
 // feu sur bloc plein) sont dans canSurvive (blocks-behaviors.js).
 import { registerRandomTick, registerBreak, registerUse } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS, stateOf, withState } from '../world/blocks.js';
 import { canSurvive, settleAround } from './blocks-behaviors.js';
-import { tryLight } from './portal.js';
+import { lightByPlayer, PORTAL_TYPES } from './portal.js';
 import { events } from '../events.js';
 
 const WART = 'culture_verrue_ardente';
@@ -30,12 +30,7 @@ registerBreak(WART, (ctx) => {
   p.spawnDrop(ctx.x + 0.5, ctx.y + 0.5, ctx.z + 0.5, { id: 'verrue_ardente', count: 1 + Math.floor(Math.random() * 3) });
 });
 
-// Le feu brûle sans fin sur la roche ardente et le magma ; ailleurs il finit par s'éteindre.
-const ETERNAL = new Set([BLOCK.ROCHE_ARDENTE, BLOCK.MAGMA]);
-registerRandomTick('feu', ({ world, x, y, z, rng }) => {
-  if (ETERNAL.has(world.getBlock(x, y - 1, z))) return;
-  if ((rng ?? Math.random)() < 0.35) world.setBlock(x, y, z, BLOCK.AIR);
-});
+// La vie du feu (propagation, extinction, feu éternel sur la roche ardente) est dans fire.js.
 
 /** Pose du feu dans la case devant la face visée (briquet). Rend true si le feu est posé. */
 export function igniteAt(world, x, y, z) {
@@ -49,13 +44,20 @@ export function igniteAt(world, x, y, z) {
   return true;
 }
 
+/** Briquet : il s'use ; charge ardente : elle se consomme. */
+function wearIgniter(player) {
+  if (player.heldItem?.tool) player.useDurability?.(player.selected, 1);
+  else if (!player.creative) player.inventory.removeFrom(player.selected, 1);
+  events.emit('fire:charge', { x: player.target?.pos?.x, y: player.target?.pos?.y, z: player.target?.pos?.z });
+}
+
 /** Clic droit au briquet sur un bloc : du feu dans la case devant la face visée. */
 function useIgniter({ world, player }) {
   const item = player?.heldItem;
   if (item?.kind !== 'igniter' || !player.target?.normal) return false;
   const p = player.target.pos.clone().add(player.target.normal);
   if (!igniteAt(world, p.x, p.y, p.z)) return false;
-  player.useDurability?.(player.selected, 1);
+  wearIgniter(player);
   return true;
 }
 
@@ -71,8 +73,8 @@ registerUse('obsidienne', (ctx) => {
   const item = player?.heldItem;
   if (item?.kind !== 'igniter' || !player.target) return false;
   const p = player.target.pos.clone().add(player.target.normal);
-  if (tryLight(world, p.x, p.y, p.z)) {
-    player.useDurability?.(player.selected, 1);
+  if (lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.fournaise, player)) {
+    wearIgniter(player);
     return true;
   }
   return useIgniter(ctx);

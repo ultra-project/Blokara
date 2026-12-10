@@ -1,0 +1,42 @@
+/* Écran de chargement du monde (voir LoadingScreen.js) : même ardoise quadrillée que l'ouverture,
+   logo en haut, île de cubes au centre, barre en carrés et étape en cours dessous. */
+#loading { position: fixed; inset: 0; z-index: 55; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; user-select: none; transition: opacity 0.45s cubic-bezier(0.6, 0, 0.4, 1);
+  background:
+    radial-gradient(ellipse at 50% 46%, rgba(40, 120, 200, 0.2) 0%, rgba(13, 15, 22, 0) 58%),
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 24px 24px,
+    #0d0f16; }
+#loading.hidden { display: none; }
+#loading.leaving { opacity: 0; pointer-events: none; }
+.loading-logo { width: min(380px, 60vw); height: auto; image-rendering: auto; margin-bottom: -4px;
+  filter: drop-shadow(0 6px 0 rgba(0, 0, 0, 0.35)) drop-shadow(0 14px 24px rgba(0, 0, 0, 0.4)); }
+.loading-island { display: block; image-rendering: pixelated; }
+.loading-status { display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 92px; }
+.loading-line { display: flex; gap: 12px; align-items: baseline; font: 600 15px var(--title); letter-spacing: 0.05em; color: var(--ink-soft); text-shadow: 0 2px 0 var(--drop); }
+.loading-percent { color: #7fdcff; min-width: 3.5em; }
+.loading-bar { display: flex; gap: 4px; padding: 5px; background: var(--well); border: 2px solid var(--edge); border-radius: 4px; box-shadow: 0 3px 0 var(--drop); }
+.loading-bar i { width: 12px; height: 12px; background: #1c2233; transition: background-color 0.2s, box-shadow 0.2s; }
+.loading-bar i.on { background: #2fc4ff; box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.35), inset 0 -3px 0 rgba(0, 40, 120, 0.35); }
+.loading-enter { display: none; min-width: 280px; }
+#loading.ready .loading-enter { display: inline-flex; animation: loading-pulse 1.4s ease-in-out infinite; }
+#loading.ready .loading-bar { display: none; }
+.loading-hint { font: 500 12px var(--body); color: var(--ink-dim); display: none; }
+#loading.ready .loading-hint { display: block; }
+.loading-foot { position: absolute; left: 0; right: 0; bottom: 18px; display: flex; justify-content: space-between; align-items: flex-end; padding: 0 28px; gap: 24px; }
+.loading-world { display: flex; flex-direction: column; gap: 2px; }
+.loading-world b { font: 700 18px var(--title); color: var(--ink); text-shadow: 0 2px 0 var(--drop); }
+.loading-world small { font: 500 12px var(--body); color: var(--ink-dim); }
+.loading-tip { max-width: 360px; padding: 10px 14px; border: 2px dashed rgba(160, 220, 100, 0.35); border-radius: 6px; background: rgba(20, 28, 20, 0.5); }
+.loading-tip span { font: 700 11px var(--body); letter-spacing: 0.12em; color: #a8e070; }
+.loading-tip p { margin: 4px 0 0; font: 500 13px var(--body); color: var(--ink-soft); transition: opacity 0.25s; }
+@keyframes loading-pulse { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+/* Écran titre avant le chargement d'un monde : pas encore de panorama derrière, l'ardoise à la place. */
+body.no-world .title-screen {
+  background:
+    linear-gradient(90deg, rgba(10, 12, 18, 0.6) 0%, rgba(10, 12, 18, 0) 70%),
+    radial-gradient(ellipse at 70% 45%, rgba(40, 120, 200, 0.18) 0%, rgba(13, 15, 22, 0) 60%),
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 24px 24px,
+    #0d0f16; }
+body.loading-on #hud-top, body.loading-on #hud-bottom, body.loading-on #crosshair, body.loading-on #minimap { visibility: hidden; }

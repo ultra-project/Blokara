@@ -1,0 +1,891 @@
+{
+ "_comment": "Recettes du lot 5 : objets.",
+ "tags": {
+  "#tessons": [
+   "tesson_soleil",
+   "tesson_lune",
+   "tesson_vague",
+   "tesson_epi",
+   "tesson_poisson",
+   "tesson_oiseau",
+   "tesson_cerf",
+   "tesson_flamme",
+   "tesson_etoile",
+   "tesson_spirale",
+   "tesson_montagne",
+   "tesson_arbre",
+   "tesson_oeil",
+   "tesson_couronne",
+   "tesson_clef",
+   "tesson_cloche",
+   "tesson_serpent",
+   "tesson_fleur",
+   "tesson_main",
+   "tesson_pluie"
+  ],
+  "#colorants": [
+   "colorant_blanc",
+   "colorant_orange",
+   "colorant_magenta",
+   "colorant_bleu_clair",
+   "colorant_jaune",
+   "colorant_vert_clair",
+   "colorant_rose",
+   "colorant_gris",
+   "colorant_gris_clair",
+   "colorant_cyan",
+   "colorant_violet",
+   "colorant_bleu",
+   "colorant_marron",
+   "colorant_vert",
+   "colorant_rouge",
+   "colorant_noir"
+  ],
+  "#sacs": [
+   "sac",
+   "sac_blanc",
+   "sac_gris_clair",
+   "sac_gris",
+   "sac_noir",
+   "sac_marron",
+   "sac_rouge",
+   "sac_orange",
+   "sac_jaune",
+   "sac_vert_clair",
+   "sac_vert",
+   "sac_cyan",
+   "sac_bleu_clair",
+   "sac_bleu",
+   "sac_violet",
+   "sac_magenta",
+   "sac_rose"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "FFF",
+    "FFF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fragment_disque"
+   },
+   "result": {
+    "id": "disque_eclats",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "P",
+    "C",
+    "B"
+   ],
+   "key": {
+    "P": "plume",
+    "C": "lingot_cuivre",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pinceau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " T ",
+    "T T",
+    " T "
+   ],
+   "key": {
+    "T": "#tessons"
+   },
+   "result": {
+    "id": "vase_decore",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+   ],
+   "key": {
+    "P": "papier",
+    "B": "boussole"
+   },
+   "result": {
+    "id": "carte_vierge",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_soin_persistante"
+   },
+   "result": {
+    "id": "fleche_soin",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_regeneration_persistante"
+   },
+   "result": {
+    "id": "fleche_regeneration",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_rapidite_persistante"
+   },
+   "result": {
+    "id": "fleche_rapidite",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_force_persistante"
+   },
+   "result": {
+    "id": "fleche_force",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_resistance_feu_persistante"
+   },
+   "result": {
+    "id": "fleche_resistance_feu",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_respiration_persistante"
+   },
+   "result": {
+    "id": "fleche_respiration",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_vision_nocturne_persistante"
+   },
+   "result": {
+    "id": "fleche_vision_nocturne",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_saut_persistante"
+   },
+   "result": {
+    "id": "fleche_saut",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_poison_persistante"
+   },
+   "result": {
+    "id": "fleche_poison",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "FF ",
+    "FB ",
+    "  F"
+   ],
+   "key": {
+    "F": "ficelle",
+    "B": "boule_slime"
+   },
+   "result": {
+    "id": "laisse",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "CCC",
+    "CFC",
+    "I I"
+   ],
+   "key": {
+    "C": "cuir",
+    "F": "ficelle",
+    "I": "pepite_fer"
+   },
+   "result": {
+    "id": "selle",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "F",
+    "C"
+   ],
+   "key": {
+    "F": "ficelle",
+    "C": "cuir"
+   },
+   "result": {
+    "id": "sac",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_faiblesse_persistante"
+   },
+   "result": {
+    "id": "fleche_faiblesse",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "GWG"
+   ],
+   "key": {
+    "L": "cuir",
+    "G": "verre",
+    "W": "laine_blanche"
+   },
+   "result": {
+    "id": "harnais",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "TTT",
+    "TST",
+    "TTT"
+   ],
+   "key": {
+    "T": "larme_spectre",
+    "S": "sable_ames"
+   },
+   "result": {
+    "id": "spectre_desseche",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "C",
+    "K",
+    "C"
+   ],
+   "key": {
+    "C": "coquille_clapet",
+    "K": "coffre"
+   },
+   "result": {
+    "id": "boite_clapet",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    " B ",
+    "BDB"
+   ],
+   "key": {
+    "B": "baton",
+    "D": "dalle_pierre_lisse"
+   },
+   "result": {
+    "id": "mannequin",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "C",
+    "T"
+   ],
+   "key": {
+    "C": "coeur_pesant",
+    "T": "tige_bourrasque"
+   },
+   "result": {
+    "id": "masse",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "CCC",
+    "C C"
+   ],
+   "key": {
+    "C": "cuir"
+   },
+   "result": {
+    "id": "barde_cuir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "E  ",
+    "EEE",
+    "E E"
+   ],
+   "key": {
+    "E": "ecaille_tatou"
+   },
+   "result": {
+    "id": "armure_loup",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "poudre_flambeur",
+    "charbon",
+    "poudre_a_canon"
+   ],
+   "result": {
+    "id": "charge_ardente",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_flambeur",
+    "charbon_de_bois",
+    "poudre_a_canon"
+   ],
+   "result": {
+    "id": "charge_ardente",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_a_canon",
+    "#colorants"
+   ],
+   "result": {
+    "id": "etoile_artifice",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "poudre_a_canon",
+    "etoile_artifice"
+   ],
+   "result": {
+    "id": "fusee_artifice",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "ficelle",
+    "pepite_fer"
+   ],
+   "result": {
+    "id": "etiquette",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "sac_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_gris_clair"
+   ],
+   "result": {
+    "id": "sac_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_gris"
+   ],
+   "result": {
+    "id": "sac_gris",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_noir"
+   ],
+   "result": {
+    "id": "sac_noir",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_marron"
+   ],
+   "result": {
+    "id": "sac_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "sac_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_orange"
+   ],
+   "result": {
+    "id": "sac_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "sac_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "sac_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "sac_vert",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_cyan"
+   ],
+   "result": {
+    "id": "sac_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_bleu_clair"
+   ],
+   "result": {
+    "id": "sac_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_bleu"
+   ],
+   "result": {
+    "id": "sac_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_violet"
+   ],
+   "result": {
+    "id": "sac_violet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_magenta"
+   ],
+   "result": {
+    "id": "sac_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "#sacs",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "sac_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "livre",
+    "poche_encre",
+    "plume"
+   ],
+   "result": {
+    "id": "livre_plume",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cadre",
+    "poche_encre_luisante"
+   ],
+   "result": {
+    "id": "cadre_luisant",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "oeil_araignee",
+    "champignon_brun",
+    "sucre"
+   ],
+   "result": {
+    "id": "oeil_araignee_fermente",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "pierre_taillee"
+   ],
+   "result": {
+    "id": "pierre_taillee_infestee",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "briques_pierre"
+   ],
+   "result": {
+    "id": "briques_pierre_infestees",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "briques_pierre_moussues"
+   ],
+   "result": {
+    "id": "briques_pierre_moussues_infestees",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "briques_pierre_fissurees"
+   ],
+   "result": {
+    "id": "briques_pierre_fissurees_infestees",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "pierre_sculptee"
+   ],
+   "result": {
+    "id": "pierre_sculptee_infestee",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tige_bourrasque"
+   ],
+   "result": {
+    "id": "charge_vent",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "boite_clapet_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_orange"
+   ],
+   "result": {
+    "id": "boite_clapet_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_magenta"
+   ],
+   "result": {
+    "id": "boite_clapet_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_bleu_clair"
+   ],
+   "result": {
+    "id": "boite_clapet_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "boite_clapet_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "boite_clapet_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "boite_clapet_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_gris"
+   ],
+   "result": {
+    "id": "boite_clapet_gris",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_gris_clair"
+   ],
+   "result": {
+    "id": "boite_clapet_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_cyan"
+   ],
+   "result": {
+    "id": "boite_clapet_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_violet"
+   ],
+   "result": {
+    "id": "boite_clapet_violet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_bleu"
+   ],
+   "result": {
+    "id": "boite_clapet_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_marron"
+   ],
+   "result": {
+    "id": "boite_clapet_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "boite_clapet_vert",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "boite_clapet_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_noir"
+   ],
+   "result": {
+    "id": "boite_clapet_noir",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [],
+ "fuels": {}
+}

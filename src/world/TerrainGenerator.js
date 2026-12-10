@@ -3,7 +3,8 @@ import { BLOCK } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, SEA_LEVEL, blockIndex } from './constants.js';
 import { BIOMES, B, BIOME_NAMES_FR } from './features/biomes.js';
 import { placeTrees } from './features/treePlacement.js';
-import { placeVegetation, decorateCaves } from './features/vegetation.js';
+import { placeVegetation, decorateCaves, decorateDeep, decorateSulfur } from './features/vegetation.js';
+import { aquiferAt, cavernBoost, decorateLakes, floodStructures, placeCaveFalls, placeWaterfalls } from './features/water.js';
 import { Structures } from './structures/index.js';
 
 /**
@@ -47,6 +48,8 @@ const T_WARM = 0.22;    // savane, jungle
 const T_HOT = 0.38;     // désert, badlands
 const DEEP_OCEAN = 44;  // fond sous cette hauteur : océan profond
 const MOUNTAIN_Y = 122; // au-dessus : famille des montagnes
+const GORGE_WIDTH = 0.026; // demi-largeur du fond des gorges (en unités du bruit, environ 5 blocs)
+const GORGE_WALL = 0.006;  // épaisseur des parois (environ 1 à 2 blocs : presque verticales)
 
 // Minerais (§3.4) : plage Y, pic, tentatives par chunk, taille de veine.
 const ORES = [
@@ -61,6 +64,8 @@ const ORES = [
 ];
 // Bonus par biome (§3.4) : charbon et émeraude en montagne, or en badlands, cuivre dans les concrétions.
 const ORE_COAL_MOUNTAIN = { id: BLOCK.MINERAI_CHARBON, deep: BLOCK.MINERAI_CHARBON_ARDOISOMBRE, min: 90, max: 320, peak: 150, tries: 12, size: 10 };
+// Roche infestée : des lépismes cachés dans la pierre des montagnes.
+const ORE_INFESTED = { id: BLOCK.PIERRE_INFESTEE, deep: BLOCK.ARDOISOMBRE_INFESTEE, min: -64, max: 160, peak: 40, tries: 7, size: 9 };
 const ORE_EMERALD = { id: BLOCK.MINERAI_EMERAUDE, deep: BLOCK.MINERAI_EMERAUDE_ARDOISOMBRE, min: -16, max: 320, peak: 236, tries: 26, size: 2 };
 const ORE_GOLD_BADLANDS = { id: BLOCK.MINERAI_OR, deep: BLOCK.MINERAI_OR_ARDOISOMBRE, min: 32, max: 256, peak: 80, tries: 14, size: 6 };
 const ORE_COPPER_DRIPSTONE = { id: BLOCK.MINERAI_CUIVRE, deep: BLOCK.MINERAI_CUIVRE_ARDOISOMBRE, min: -16, max: 112, peak: 30, tries: 16, size: 12 };
@@ -91,6 +96,7 @@ const GX = S / CAVE_STEP_XZ + 1;          // 5
 const GY = H / CAVE_STEP_Y + 1;           // 49
 
 export { BIOMES, B, BIOME_NAMES_FR };
+const SCRATCH_AQ = { level: -999, barrier: -999 };
 
 export class TerrainGenerator {
   constructor(seed = 1337) {
@@ -109,11 +115,16 @@ export class TerrainGenerator {
     this.weird = new SimplexNoise(s + 12);
     this.river = new SimplexNoise(s + 13);
     this.caveBiome = new SimplexNoise(s + 14);
+    this.cavern = new SimplexNoise(s + 16);
+    this.gorge = new SimplexNoise(s + 17);
     this.structures = new Structures(this);
     this._o = {};
     this.colA = new Float64Array(GY);
     this.colB = new Float64Array(GY);
     this.colC = new Float64Array(GY);
+    // Colonne en cours (fillChunk) : nappe souterraine et grandes salles (features/water.js).
+    this.aq = { level: -999, barrier: -999 };
+    this.colBoost = 0;
   }
 
   /**
@@ -163,7 +174,25 @@ export class TerrainGenerator {
       }
     }
 
+    // Gorges : de longues entailles aux parois verticales, noyées quand leur fond passe sous la mer.
+    // Les cascades des falaises (features/water.js) y tombent de haut.
+    let gorge = 0;
+    const ga = Math.abs(this.gorge.noise2D(x * 0.0016, z * 0.0016) + 0.15 * this.gorge.noise2D(x * 0.009 + 40, z * 0.009));
+    if (ga < GORGE_WIDTH + GORGE_WALL) {
+      const mask = smooth(0.05, 0.25, this.gorge.noise2D(x * 0.0009 + 500, z * 0.0009 - 500))
+        * smooth(-0.02, 0.08, c) * (1 - mu) * (1 - riv);
+      if (mask > 0) {
+        gorge = (1 - smooth(GORGE_WIDTH, GORGE_WIDTH + GORGE_WALL, ga)) * mask;
+        // Fond irrégulier ; parois en deux gradins (une corniche à mi-hauteur par endroits).
+        const depth = 20 + 12 * this.surface.noise2D(x * 0.02 + 70, z * 0.02);
+        const floor = Math.max(SEA_LEVEL - 5, h - depth);
+        const step = gorge < 0.5 ? gorge * 2 * 0.45 : 0.45 + (gorge - 0.5) * 2 * 0.55;
+        if (floor < h) h += (floor - h) * step;
+      }
+    }
+
     const hi = Math.max(MIN_Y + 8, Math.min(MAX_Y - 24, Math.floor(h)));
+    o.gorge = gorge;
     o.h = hi; o.c = c; o.hu = hu; o.w = w; o.t0 = t0;
     o.bad = bad; o.sw = sw; o.mu = mu; o.riv = riv;
     o.t = t0 - Math.max(0, hi - SEA_LEVEL) / 400;
@@ -179,13 +208,13 @@ export class TerrainGenerator {
     const t = o.t0 - Math.max(0, h - SEA_LEVEL) / 400;
     if (o.mu > 0.5 && h >= SEA_LEVEL - 1) return B.CHAMPS_CHAMPIGNONS;
     if (h < SEA_LEVEL - 3) {
-      if (o.riv > 0.4 && o.c > -0.1) return B.RIVIERE;
+      if ((o.riv > 0.4 || o.gorge > 0.5) && o.c > -0.1) return B.RIVIERE;
       if (o.sw > 0.5) return B.MARAIS;
       if (t < T_SNOW) return B.OCEAN_GELE;
       return h < DEEP_OCEAN ? B.OCEAN_PROFOND : B.OCEAN;
     }
     if (o.sw > 0.5 && h <= SEA_LEVEL + 3) return B.MARAIS;
-    if (o.riv > 0.4 && h < SEA_LEVEL) return B.RIVIERE;
+    if ((o.riv > 0.4 || o.gorge > 0.5) && h < SEA_LEVEL) return B.RIVIERE;
     if (h <= SEA_LEVEL + 1) return B.PLAGE;
     if (h > MOUNTAIN_Y) {
       const snowline = Math.max(150, Math.min(200, 176 + o.t0 * 60));
@@ -237,6 +266,8 @@ export class TerrainGenerator {
     const biomes = new Uint8Array(S * S);
     const temps = new Float32Array(S * S);
     const caveBiomes = new Uint8Array(S * S);
+    const lakeLevels = new Int16Array(S * S);
+    const lakeBarriers = new Int16Array(S * S);
     const o = this._o;
     let anyCaveBiome = false;
     for (let lx = 0; lx < S; lx++) {
@@ -269,6 +300,12 @@ export class TerrainGenerator {
         const strata = biome === B.BADLANDS
           ? 240 + Math.floor(this.surface.noise2D(wx * 0.012, wz * 0.012) * 2.5) : -1;
         this.prepareCaveColumn(caves, lx, lz);
+        // Nappes souterraines : sous leur niveau, les grottes sont noyées ; une paroi les sépare
+        // des nappes voisines d'un autre niveau. Grandes salles là où le bruit des cavernes monte.
+        const aq = aquiferAt(this, wx, wz, this.aq);
+        this.colBoost = cavernBoost(this, wx, wz);
+        lakeLevels[ci] = aq.level;
+        lakeBarriers[ci] = aq.barrier;
         const frozen = temps[ci] < T_SNOW
           && (biome !== B.OCEAN_GELE || this.surface.noise2D(wx * 0.02 + 9, wz * 0.02) > -0.4);
 
@@ -290,8 +327,8 @@ export class TerrainGenerator {
             else if (y < 0 || (y < 8 && hash2D(wx, wz * 17 + y, this.seed + 3) < (8 - y) / 8)) id = BLOCK.ARDOISOMBRE;
             else id = BLOCK.PIERRE;
 
-            if (y <= carveTop && this.isCave(y, height - y)) {
-              id = y < -54 ? BLOCK.LAVE : 0;
+            if (y <= carveTop && y > aq.barrier && this.isCave(y, height - y)) {
+              id = y < -54 ? BLOCK.LAVE : y <= aq.level ? BLOCK.EAU : 0;
             }
           }
           data[i] = id;
@@ -306,14 +343,21 @@ export class TerrainGenerator {
     if (center === B.PRAIRIE_ALPINE || center === B.MONTAGNES || center === B.PICS_ENNEIGES) {
       this.placeOre(data, rng, ORE_COAL_MOUNTAIN);
       this.placeOre(data, rng, ORE_EMERALD);
+      this.placeOre(data, rng, ORE_INFESTED);
     }
     if (center === B.BADLANDS) this.placeOre(data, rng, ORE_GOLD_BADLANDS);
     if (caveBiomes[8 * S + 8] === B.GROTTES_CONCRETIONS) this.placeOre(data, rng, ORE_COPPER_DRIPSTONE);
 
-    const ctx = { gen: this, cx, cz, ox, oz, data, heights, biomes, temps, caveBiomes };
+    const ctx = { gen: this, cx, cz, ox, oz, data, heights, biomes, temps, caveBiomes, lakeLevels, lakeBarriers };
+    decorateLakes(ctx);
     if (anyCaveBiome) decorateCaves(ctx);
+    decorateDeep(ctx);
+    decorateSulfur(ctx);
+    placeCaveFalls(ctx);
     this.structures.place(ctx);
+    floodStructures(ctx);
     placeTrees(ctx);
+    placeWaterfalls(ctx);
     placeVegetation(ctx);
   }
 
@@ -422,7 +466,7 @@ export class TerrainGenerator {
     // Grottes "fromage" : grandes cavités, seulement en profondeur.
     if (depthBelowSurface > 12 && y < 40) {
       const c = this.colC[y0] * (1 - ty) + this.colC[y0 + 1] * ty;
-      const threshold = 0.5 + Math.max(0, (y - 0) / 40) * 0.2;
+      const threshold = 0.5 + Math.max(0, (y - 0) / 40) * 0.2 - this.colBoost;
       if (c > threshold) return true;
     }
     return false;
@@ -434,6 +478,7 @@ export class TerrainGenerator {
    * Sert aux arbres des chunks voisins et au choix de l'emplacement des donjons.
    */
   isCaveAt(x, y, z, depthBelowSurface) {
+    if (y <= aquiferAt(this, x, z, SCRATCH_AQ).barrier) return false;
     const bx = Math.floor(x / CAVE_STEP_XZ) * CAVE_STEP_XZ, bz = Math.floor(z / CAVE_STEP_XZ) * CAVE_STEP_XZ;
     const gy = Math.min(GY - 2, Math.floor((y - MIN_Y) / CAVE_STEP_Y));
     const by = MIN_Y + gy * CAVE_STEP_Y;
@@ -451,7 +496,7 @@ export class TerrainGenerator {
     if (sa * sa + sb * sb < 0.0045) return true;
     if (depthBelowSurface > 12 && y < 40) {
       const c = lerp3(this.cheese, 0.018, 0.03);
-      if (c > 0.5 + Math.max(0, y / 40) * 0.2) return true;
+      if (c > 0.5 + Math.max(0, y / 40) * 0.2 - cavernBoost(this, x, z)) return true;
     }
     return false;
   }

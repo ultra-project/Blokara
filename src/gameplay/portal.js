@@ -76,6 +76,33 @@ export function fillFrame(world, f, T = FOURNAISE) {
   }
 }
 
+// Animation d'ouverture (render/portalOpening.js) : quand elle est branchée, l'allumage par le joueur
+// lui confie le cadre ; elle joue la cinématique puis remplit le portail elle-même (openFrame).
+let opener = null;
+/** Branche (ou débranche avec null) l'animation d'ouverture : fn({ world, frame, type, player, at }) → bool. */
+export function setPortalOpener(fn) { opener = fn; }
+
+/** Remplit un cadre après son animation, s'il est encore entier (le joueur a pu le casser entre-temps). */
+export function openFrame(world, f, T = FOURNAISE) {
+  const dx = f.axis === 'x' ? 1 : 0, dz = f.axis === 'z' ? 1 : 0;
+  const cx = f.x0 + dx * Math.floor(f.w / 2), cz = f.z0 + dz * Math.floor(f.w / 2);
+  const now = findFrame(world, cx, f.y0, cz, f.axis, T);
+  if (!now) return null;
+  fillFrame(world, now, T);
+  return now;
+}
+
+/**
+ * Allumage par le joueur : cherche le cadre comme tryLight, puis laisse l'animation d'ouverture s'en
+ * charger si elle est branchée (sinon remplissage immédiat). Rend le cadre ou null.
+ */
+export function lightByPlayer(world, x, y, z, T, player) {
+  const f = findFrame(world, x, y, z, 'x', T) ?? findFrame(world, x, y, z, 'z', T);
+  if (!f) return null;
+  if (!opener?.({ world, frame: f, type: T, player, at: { x, y, z } })) fillFrame(world, f, T);
+  return f;
+}
+
 /** Allume un portail dont l'intérieur contient (x, y, z). Rend le cadre allumé ou null. */
 export function tryLight(world, x, y, z, T = FOURNAISE) {
   const f = findFrame(world, x, y, z, 'x', T) ?? findFrame(world, x, y, z, 'z', T);
@@ -192,7 +219,7 @@ registerUse('bibliotheque', ({ world, player }) => {
   const item = player?.heldItem;
   if (item?.kind !== 'gavel' || !player.target) return false;
   const p = player.target.pos.clone().add(player.target.normal);
-  if (!tryLight(world, p.x, p.y, p.z, PORTAL_TYPES.elise)) return false;
+  if (!lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.elise, player)) return false;
   player.useDurability?.(player.selected, 1);
   return true;
 });
@@ -202,7 +229,7 @@ registerUse('obsidienne', ({ world, player }) => {
   const item = player?.heldItem;
   if (item?.kind !== 'igniter' || !player.target) return false;
   const p = player.target.pos.clone().add(player.target.normal);
-  if (!tryLight(world, p.x, p.y, p.z)) return false;
+  if (!lightByPlayer(world, p.x, p.y, p.z, FOURNAISE, player)) return false;
   player.useDurability?.(player.selected, 1);
   return true;
 });
