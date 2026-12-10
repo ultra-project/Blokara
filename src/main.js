@@ -697,7 +697,7 @@ function setDifficulty(d) {
   hud.toast(`Difficulté : ${d}`, 'info', 'sword');
 }
 function removeHostiles() {
-  for (const m of entities.mobs ?? []) if (m.hostile && !m.dead) m.removed = true; // disparaissent sans butin
+  for (const m of entities.mobs ?? []) if (m.hostile && !m.dead && !m.persistent) m.removed = true; // disparaissent sans butin (pas ceux posés à l'œuf)
 }
 let wantedRenderDistance = renderDistance;
 /** Distance de rendu : celle des options, plafonnée par la qualité ; celle de l'URL (?rd=) prime. */

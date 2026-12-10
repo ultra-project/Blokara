@@ -70,11 +70,11 @@ import { CHUNK_SIZE, MIN_Y, MAX_Y } from '../world/constants.js';
 const AI_BUDGET_MS = 1.0;        // temps de calcul de chemins autorisé par tick
 const MAX_TICKS_PER_FRAME = 5;   // à très bas FPS le monde ralentit plutôt que de saccader
 const MAX_ITEMS = 256;
-const HERD_CHANCE = 0.14;        // part des chunks qui reçoivent un troupeau à leur création
-const SHOAL_CHANCE = 0.2;        // part des chunks d'eau qui reçoivent un banc de poissons
+const HERD_CHANCE = 0.5;         // part des chunks qui reçoivent un troupeau à leur création
+const SHOAL_CHANCE = 0.45;       // part des chunks d'eau qui reçoivent un banc de poissons
 const POPULATE_RADIUS = 6;       // chunks autour du joueur
 const SAVE_RADIUS = 96;          // blocs : créatures passives sauvegardées
-const SAVE_MAX_MOBS = 40;
+const SAVE_MAX_MOBS = 160;
 const SAVE_MAX_ITEMS = 64;
 const SAVE_MAX_CHUNKS = 1024;
 const VILLAGE_RADIUS = 16;       // rayon de promenade des villageois autour de leur village
@@ -153,7 +153,8 @@ export class EntityManager {
 
   countCategory(category) {
     let n = 0;
-    for (const m of this.mobs) if (m.category === category) n++;
+    // Les créatures posées à l'œuf ne prennent pas la place des apparitions naturelles.
+    for (const m of this.mobs) if (m.category === category && !m.persistent) n++;
     return n;
   }
 
@@ -382,6 +383,7 @@ export class EntityManager {
       for (let i = 0; i < n; i++) {
         const a = (i / n) * Math.PI * 2 + this.rng();
         const child = this.spawnMob(mob.type, p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size, variant: mob.variant });
+        if (mob.persistent) child.persistent = true;
         if (child.body.collides(this.reader)) child.body.position.set(p.x, p.y + 0.1, p.z);
         child.body.velocity.set(Math.cos(a) * 2.5, 4, Math.sin(a) * 2.5);
         child.target = mob.target;
@@ -1090,6 +1092,7 @@ export class EntityManager {
   spawnFromEgg(type, x, y, z, player = this.player, opts = {}) {
     if (!SPECIES[type]) return null;
     const mob = this.spawnMob(type, x, y, z, opts);
+    mob.persistent = true; // posée par le joueur : ne disparaît ni au loin, ni en Paisible, et se sauvegarde
     if (player?.position) mob.faceToward(player.position.x - x, player.position.z - z);
     if (player) this.consumeHeld(player);
     events.emit('mob:ambient', { mob, x, y, z, type });
@@ -1519,10 +1522,10 @@ export class EntityManager {
       this.populateChunks();
       this.despawn();
     }
-    if (t % 400 === 200 && this.rng() < 0.35) this.respawnPassives();
-    if (t % 40 === 10) this.spawnHostiles();
-    if (t % 100 === 50) this.spawnWater();
-    if (t % 80 === 30) this.spawnBats();
+    if (t % 100 === 60) this.respawnPassives();
+    if (t % 20 === 10) this.spawnHostiles();
+    if (t % 40 === 25) this.spawnWater();
+    if (t % 40 === 30) this.spawnBats();
   }
 
   biomeAt(x, z) {
@@ -1618,10 +1621,11 @@ export class EntityManager {
     if (!type) return 0;
     const spec = SPECIES[type];
     const [min, max] = herdSize(type);
-    const size = min + Math.floor(this.rng() * (max - min + 1));
+    // Troupeaux un peu plus fournis : jusqu'à un animal de plus que la taille de base de l'espèce.
+    const size = min + Math.floor(this.rng() * (max - min + 2));
     let spawned = 0;
     for (let i = 0; i < size * 3 && spawned < size; i++) {
-      const mx = x + Math.floor((this.rng() - 0.5) * 7), mz = z + Math.floor((this.rng() - 0.5) * 7);
+      const mx = x + Math.floor((this.rng() - 0.5) * 9), mz = z + Math.floor((this.rng() - 0.5) * 7);
       const y = this.groundY(mx, mz);
       if (y === null || !canSpawnPassiveAt(this.reader, mx, y, mz, daylight, spec.height, type)) continue;
       if (this.occupied(mx + 0.5, y, mz + 0.5)) continue;
@@ -1860,7 +1864,7 @@ export class EntityManager {
     const p = this.player.position;
     const chunks = this.world.chunks;
     for (const m of this.mobs) {
-      if (m.dead || m.tamed || m.name || m.saddled || m.leash) continue;
+      if (m.dead || m.persistent || m.tamed || m.name || m.saddled || m.leash) continue;
       const dist = m.position.distanceTo(p);
       if (m.base.persists) { if (dist > 256) m.removed = true; continue; } // prévenu, boss : seulement très loin
       if (m.category === 'hostile') {
@@ -1882,8 +1886,8 @@ export class EntityManager {
   serialize() {
     const p = this.player?.position;
     const near = (e) => !p || e.position.distanceToSquared(p) < SAVE_RADIUS * SAVE_RADIUS;
-    const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed || e.name || e.saddled ? 1e9 : 0);
-    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph || m.saddled || m.cureTicks > 0 || !!m.base.wither;
+    const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed || e.name || e.saddled || e.persistent ? 1e9 : 0);
+    const kept = (m) => m.persistent || m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph || m.saddled || m.cureTicks > 0 || !!m.base.wither;
     const mobs = this.mobs.filter((m) => m.alive && kept(m) && near(m))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_MOBS).map((m) => m.serialize());
     const items = this.items.filter((it) => !it.removed && near(it))
@@ -1911,6 +1915,7 @@ export class EntityManager {
       if (Array.isArray(m.a) && m.a.every(Number.isFinite)) mob.anchor = { x: m.a[0], z: m.a[1], radius: m.a[2] || VILLAGE_RADIUS };
       if (typeof m.nm === 'string' && m.nm.trim()) mob.name = m.nm.slice(0, 32);
       if (m.se === 1) mob.saddled = true;
+      if (m.pe === 1) mob.persistent = true;
       if (typeof m.ba === 'string' && getItem(m.ba)?.barde) mob.barding = m.ba;
       if (Number.isFinite(m.wa) && mob.type === 'loup' && mob.tamed) mob.wolfArmor = { damage: Math.max(0, m.wa) };
       if (m.tr === 1) mob.trusting = true;

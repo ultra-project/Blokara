@@ -499,13 +499,13 @@ test('persistance : les passifs proches et les objets survivent, taille plafonn�
   cow.hp = 7;
   entities.spawnMob('zombie', 12.5, 1, 2.5);
   entities.spawnMob('mouton', 300.5, 1, 2.5); // trop loin
-  for (let i = 0; i < 60; i++) entities.spawnMob('poulet', 10.5 + (i % 10), 1, -10.5 - Math.floor(i / 10));
+  for (let i = 0; i < 200; i++) entities.spawnMob('poulet', 10.5 + (i % 20), 1, -10.5 - Math.floor(i / 20));
   entities.spawnItem(3.5, 1, 3.5, { id: 'cuir', count: 2 });
   entities.populated.add('0,0');
   const data = JSON.parse(JSON.stringify(entities.serialize()));
-  assert.ok(data.mobs.length <= 40);
+  assert.ok(data.mobs.length <= 160);
   assert.ok(data.mobs.every((m) => m.t !== 'zombie' && m.x < 100));
-  assert.ok(JSON.stringify(data).length < 8000);
+  assert.ok(JSON.stringify(data).length < 16000);
 
   const again = makeManager(makeWorld(), { mode: 'creatif' }).entities;
   again.restore(data);
@@ -934,4 +934,24 @@ test('coût de l\'IA : 60 créatures en moins de 2 ms par tick', () => {
   const avg = total / n;
   assert.ok(avg < 2, `IA : ${avg.toFixed(3)} ms par tick en moyenne`);
   console.log(`# coût de l'IA (60 créatures) : ${avg.toFixed(3)} ms/tick, ${entities.stats.paths} chemins`);
+});
+
+test('œuf d\'apparition : la créature posée reste (loin, en Paisible) et se sauvegarde', () => {
+  const { entities, player } = makeManager(makeWorld(), { mode: 'creatif' });
+  player.inventory = null;
+  const slime = entities.spawnFromEgg('slime', 3.5, 1, 0.5, player, { size: 4 });
+  assert.ok(slime.persistent);
+  assert.equal(entities.hostileCount, 0, 'ne compte pas dans le plafond des apparitions naturelles');
+  slime.body.position.set(200.5, 1, 0.5); // au-delà de la distance de disparition des hostiles
+  entities.despawn();
+  assert.ok(!slime.removed, 'pas de disparition au loin');
+  slime.body.position.set(3.5, 1, 0.5);
+  const data = JSON.parse(JSON.stringify(entities.serialize()));
+  const again = makeManager(makeWorld(), { mode: 'creatif' }).entities;
+  again.restore(data);
+  const back = again.mobs.find((m) => m.type === 'slime');
+  assert.ok(back && back.persistent && back.size === 4, 'slime restauré, toujours persistant');
+  // En se divisant, ses petits restent eux aussi.
+  entities.onDeath(slime);
+  assert.ok(entities.mobs.filter((m) => m !== slime && m.type === 'slime').every((m) => m.persistent));
 });

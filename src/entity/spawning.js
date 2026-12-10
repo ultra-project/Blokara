@@ -2,12 +2,13 @@
 import { BLOCK_BY_KEY } from '../world/blocks.js';
 import { SOLID, LIQUID, OPAQUE, IS_WATER, IS_LAVA, supports } from './blockReader.js';
 
-// Plafonds par catégorie (§8.5) : 64 créatures au plus autour du joueur, villageois compris.
-export const PASSIVE_CAP = 20;
-export const HOSTILE_CAP = 24;
-export const WATER_CAP = 8;
-export const AMBIENT_CAP = 6;
-export const VILLAGER_CAP = 6;
+// Plafonds par catégorie : un monde bien peuplé, environ 170 créatures autour du joueur, villageois compris
+// (les créatures posées à l'œuf ne comptent pas).
+export const PASSIVE_CAP = 80;
+export const HOSTILE_CAP = 40;
+export const WATER_CAP = 28;
+export const AMBIENT_CAP = 12;
+export const VILLAGER_CAP = 10;
 export const HOSTILE_MIN_DIST = 24;
 export const HOSTILE_MAX_DIST = 64;
 export const HOSTILE_DESPAWN_DIST = 128;
