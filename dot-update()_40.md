@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L312"
+community: "audio.test.js"
+location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

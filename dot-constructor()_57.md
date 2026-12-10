@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "buildGoals"
-location: "L96"
+community: "sampleFace"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[GustGoal]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/sampleFace

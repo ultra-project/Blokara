@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L97"
+community: "TemptGoal"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/TemptGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[GustGoal]] - `method` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

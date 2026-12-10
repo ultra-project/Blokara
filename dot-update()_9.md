@@ -1,23 +1,22 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Hud"
-location: "L114"
+community: "bannerPatterns.js"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hud
+  - community/bannerPatternsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-setBar()]] - `calls` [EXTRACTED]
-- [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-fibers()]] - `calls` [EXTRACTED]
+- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[rowsAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hud
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

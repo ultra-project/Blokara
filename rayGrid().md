@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "explosifs.test.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/explosifstestjs
 ---
 
 # rayGrid()
 
 ## Connections
-- [[dot-constructor()_103]] - `calls` [EXTRACTED]
+- [[dot-constructor()_22]] - `calls` [EXTRACTED]
 - [[Blast.js]] - `imports` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[explosives.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

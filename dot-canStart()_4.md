@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L1006"
+community: "FlyGoal"
+location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/FlyGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[BossGoal]] - `method` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

@@ -1,27 +1,23 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "PotionFX"
-location: "L22"
+community: "beaconBeams.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/beaconBeamsjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[dot-brewLonger()]] - `calls` [EXTRACTED]
-- [[dot-brewStronger()]] - `calls` [EXTRACTED]
-- [[dot-omen()]] - `calls` [EXTRACTED]
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[dot-show()_5]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-deactivate()]] - `calls` [EXTRACTED]
+- [[dot-suck()]] - `calls` [EXTRACTED]
+- [[dot-tierSparks()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[beaconBeams.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

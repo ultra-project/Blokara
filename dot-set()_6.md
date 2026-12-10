@@ -1,20 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "VolumeSettings"
-location: "L45"
+community: "sampleFace"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VolumeSettings
+  - community/sampleFace
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
+- [[paintedBox()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/VolumeSettings
+#graphify/code #graphify/EXTRACTED #community/sampleFace

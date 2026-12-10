@@ -1,23 +1,28 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "PlayerView"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/PlayerView
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
+- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[dot-updatePose()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[ease()_2]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[impactTime()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/PlayerView

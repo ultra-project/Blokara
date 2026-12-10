@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L200"
+community: "ItemPreview"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

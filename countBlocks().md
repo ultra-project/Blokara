@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "events.js"
+community: "simulation.test.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/simulationtestjs
 ---
 
 # countBlocks()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/simulationtestjs

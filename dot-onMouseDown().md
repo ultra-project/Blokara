@@ -12,7 +12,7 @@ tags:
 # .onMouseDown()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[dot-clickBeacon()]] - `calls` [EXTRACTED]
 - [[dot-clickBook()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
@@ -20,10 +20,10 @@ tags:
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[dot-constructor()_65]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[dot-throwStack()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[loadList()]] - `calls` [EXTRACTED]

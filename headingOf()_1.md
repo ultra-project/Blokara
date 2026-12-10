@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "Hud"
+community: "Hud.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hud
+  - community/Hudjs
 ---
 
 # headingOf()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hud
+#graphify/code #graphify/EXTRACTED #community/Hudjs

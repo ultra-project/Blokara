@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "events.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/simulation-hooksjs
 ---
 
 # simulation-hooks.js
@@ -43,7 +43,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentPlayer()_1]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
-- [[destroy()]] - `contains` [EXTRACTED]
+- [[destroy()_1]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
@@ -56,8 +56,8 @@ tags:
 - [[isMature()]] - `contains` [EXTRACTED]
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
-- [[isWater()_1]] - `imports` [EXTRACTED]
-- [[keyAt()]] - `contains` [EXTRACTED]
+- [[isWater()]] - `imports` [EXTRACTED]
+- [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[matureBonus()]] - `contains` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[waterBeside()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

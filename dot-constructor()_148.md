@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "passageFX.js"
-location: "L70"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passageFXjs
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passageFXjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

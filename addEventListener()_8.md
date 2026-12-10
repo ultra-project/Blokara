@@ -1,17 +1,17 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/motifs-ornements.test.js"
 type: "code"
-community: "armorModel.js"
-location: "L6"
+community: "crafting.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/craftingjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

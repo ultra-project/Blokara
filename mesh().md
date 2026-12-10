@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "Player.js"
+community: "chestAnimations.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/chestAnimationsjs
 ---
 
 # mesh()
@@ -16,4 +16,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

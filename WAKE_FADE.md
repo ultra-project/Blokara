@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "events.js"
+community: "sleep.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/sleepjs
 ---
 
 # WAKE_FADE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sleep.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

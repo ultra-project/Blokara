@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "noise"
+community: "synth.js"
 location: "L1508"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/synthjs
 ---
 
 # crumbleSound()
@@ -16,8 +16,8 @@ tags:
 - [[creakSound()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/synthjs

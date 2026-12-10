@@ -1,17 +1,18 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L22"
+community: "explosifs.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/explosifstestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

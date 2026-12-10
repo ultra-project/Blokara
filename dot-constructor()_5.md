@@ -1,24 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Options.js"
-location: "L51"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onInput()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
-- [[loadOptions()]] - `calls` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

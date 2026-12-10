@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "three"
+community: "AvatarPreview.js"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/AvatarPreviewjs
 ---
 
 # warmUp()
@@ -21,4 +21,4 @@ tags:
 - [[nextFrame()]] - `calls` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "three"
+community: "ref_node_assert"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # three
@@ -94,4 +94,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/ref_node_assert

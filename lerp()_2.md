@@ -12,7 +12,7 @@ tags:
 # lerp()
 
 ## Connections
-- [[dot-update()_48]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
 - [[heatColor()_1]] - `calls` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 

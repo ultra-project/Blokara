@@ -12,7 +12,7 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-constructor()_5]] - `calls` [EXTRACTED]
+- [[dot-constructor()_10]] - `calls` [EXTRACTED]
 - [[dot-keysHtml()]] - `calls` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
 - [[dot-open()]] - `calls` [EXTRACTED]

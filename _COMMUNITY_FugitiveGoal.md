@@ -8,17 +8,17 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-canContinue()_3]] - code - src/entity/ai.js
-- [[dot-canStart()_4]] - code - src/entity/ai.js
-- [[dot-canStart()_5]] - code - src/entity/ai.js
-- [[dot-constructor()_33]] - code - src/entity/ai.js
-- [[dot-constructor()_34]] - code - src/entity/ai.js
-- [[dot-near()_1]] - code - src/entity/ai.js
+- [[dot-canContinue()_1]] - code - src/entity/ai.js
+- [[dot-canStart()_2]] - code - src/entity/ai.js
+- [[dot-canStart()_3]] - code - src/entity/ai.js
+- [[dot-constructor()_29]] - code - src/entity/ai.js
+- [[dot-constructor()_30]] - code - src/entity/ai.js
+- [[dot-near()_2]] - code - src/entity/ai.js
 - [[dot-pick()_2]] - code - src/entity/ai.js
-- [[dot-start()_6]] - code - src/entity/ai.js
-- [[dot-stop()_6]] - code - src/entity/ai.js
-- [[dot-tick()_9]] - code - src/entity/ai.js
-- [[dot-tick()_10]] - code - src/entity/ai.js
+- [[dot-start()_3]] - code - src/entity/ai.js
+- [[dot-stop()_2]] - code - src/entity/ai.js
+- [[dot-tick()_6]] - code - src/entity/ai.js
+- [[dot-tick()_7]] - code - src/entity/ai.js
 - [[BossGoal]] - code - src/entity/ai.js
 - [[FugitiveGoal]] - code - src/entity/ai.js
 - [[Ελίζ  des raisons d'y aller]] - document - README.md

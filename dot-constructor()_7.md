@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "TrialFX"
-location: "L56"
+community: "WeatherState"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/WeatherState

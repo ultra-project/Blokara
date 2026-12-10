@@ -1,22 +1,18 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "attelage.js"
-location: "L55"
+community: "fishing.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[LeashRenderer]] - `method` [EXTRACTED]
-- [[collarPoint()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
-- [[holderPoint()]] - `calls` [EXTRACTED]
-- [[ropePoints()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

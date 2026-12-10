@@ -12,7 +12,7 @@ tags:
 # .centerOf()
 
 ## Connections
-- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[dot-worldPos()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "FLAG"
+community: "MobArmorFX"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/MobArmorFX
 ---
 
 # rnd()
@@ -20,4 +20,4 @@ tags:
 - [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
 - [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

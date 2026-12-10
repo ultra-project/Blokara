@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "TemptGoal"
-location: "L228"
+community: "ParticlePool"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

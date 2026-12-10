@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "particles.js"
-location: "L90"
+community: "ExplosionFX"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/ExplosionFX
 ---
 
 # .clear()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-clear()_1]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

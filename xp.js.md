@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "events.js"
+community: "survival.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/survivaljs
 ---
 
 # xp.js
@@ -26,4 +26,4 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[totalForLevel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

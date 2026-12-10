@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L20"
+community: "StationAnimations"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -16,8 +16,8 @@ tags:
 - [[dot-get()_2]] - `calls` [INFERRED]
 - [[dot-heal()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[dot-tick()_6]] - `calls` [INFERRED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-tick()_5]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 

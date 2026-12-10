@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L165"
+community: "EntityManager"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/EntityManager
 ---
 
 # .count()
 
 ## Connections
-- [[Achievements]] - `method` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L195"
+community: "minimap.test.js"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/minimaptestjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-start()_27]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-constructor()_117]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

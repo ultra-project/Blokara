@@ -12,13 +12,13 @@ tags:
 # EatGrassGoal
 
 ## Connections
-- [[dot-canContinue()_8]] - `method` [EXTRACTED]
-- [[dot-canStart()_10]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `method` [EXTRACTED]
+- [[dot-canContinue()_6]] - `method` [EXTRACTED]
+- [[dot-canStart()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_52]] - `method` [EXTRACTED]
 - [[dot-grassAt()]] - `method` [EXTRACTED]
-- [[dot-start()_12]] - `method` [EXTRACTED]
-- [[dot-stop()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_15]] - `method` [EXTRACTED]
+- [[dot-start()_7]] - `method` [EXTRACTED]
+- [[dot-stop()_7]] - `method` [EXTRACTED]
+- [[dot-tick()_16]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

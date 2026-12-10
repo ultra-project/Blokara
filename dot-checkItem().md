@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "AchievementsView.js"
+community: "Achievements"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Achievements
 ---
 
 # .checkItem()
 
 ## Connections
-- [[dot-constructor()_88]] - `calls` [EXTRACTED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[dot-constructor()_24]] - `calls` [EXTRACTED]
+- [[dot-tick()_4]] - `calls` [EXTRACTED]
 - [[dot-unlock()]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

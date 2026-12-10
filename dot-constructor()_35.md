@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "cloudModel"
-location: "L42"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cloudModel
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cloudModel
+#graphify/code #graphify/EXTRACTED #community/Experience

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "explosifs.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/explosifstestjs
 ---
 
 # Blast.js
@@ -37,4 +37,4 @@ tags:
 - [[ringColumns()]] - `contains` [EXTRACTED]
 - [[vitrified()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

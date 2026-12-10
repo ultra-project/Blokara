@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/craftingjs
 ---
 
 # obtention.test.js
@@ -30,12 +30,12 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[JOB_TRADES]] - `imports` [EXTRACTED]
 - [[JUNK]] - `imports` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[LOOT_BLOCKS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
 - [[NETHER_LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[RECIPES]] - `imports` [EXTRACTED]
+- [[RECIPES_1]] - `imports` [EXTRACTED]
 - [[SEEDS]] - `imports` [EXTRACTED]
 - [[SHEEP_COLORS]] - `imports` [EXTRACTED]
 - [[SPECIAL]] - `contains` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[VAULT_LOOT]] - `imports` [EXTRACTED]
 - [[VAULT_LOOT_FUNESTE]] - `imports` [EXTRACTED]
 - [[VERDICT]] - `imports` [EXTRACTED]
-- [[WORLD_3]] - `contains` [EXTRACTED]
+- [[WORLD_4]] - `contains` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[commerce.js]] - `imports_from` [EXTRACTED]
@@ -78,4 +78,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

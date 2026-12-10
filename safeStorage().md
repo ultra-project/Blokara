@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "keybinds.js"
+community: "Keybinds"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/Keybinds
 ---
 
 # safeStorage()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Tutorial.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

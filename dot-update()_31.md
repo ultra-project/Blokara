@@ -1,21 +1,23 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "mannequins.js"
-location: "L421"
+community: "blockIndex"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/blockIndex
 ---
 
 # .update()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

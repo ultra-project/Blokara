@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: ".constructor"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/constructor
 ---
 
 # .onKeyPress()
@@ -19,4 +19,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[canGlide()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/constructor

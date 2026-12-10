@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "chestAnimations.js"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # tintHeldItem()
@@ -25,4 +25,4 @@ tags:
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

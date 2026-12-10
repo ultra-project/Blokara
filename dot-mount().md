@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ParticleSystem"
-location: "L1882"
+community: ".interact"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/interact
 ---
 
 # .mount()
 
 ## Connections
-- [[dot-spawn()]] - `calls` [INFERRED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[dot-interact()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/interact

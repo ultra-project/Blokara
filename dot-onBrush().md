@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "FLAG"
+community: "MobArmorFX"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/MobArmorFX
 ---
 
 # .onBrush()
@@ -16,4 +16,4 @@ tags:
 - [[MobArmorFX]] - `method` [EXTRACTED]
 - [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

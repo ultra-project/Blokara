@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "potions-lot10.test.js"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/potions-lot10testjs
 ---
 
 # chooseBeaconPowers()
@@ -20,4 +20,4 @@ tags:
 - [[refreshBeacon()]] - `calls` [EXTRACTED]
 - [[validChoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "stationModels.js"
-location: "L1127"
+community: "stationAnimations.js"
+location: "L1575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationModelsjs
+  - community/stationAnimationsjs
 ---
 
 # stationPixel()
@@ -17,4 +17,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationModelsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

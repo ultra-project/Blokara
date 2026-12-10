@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L499"
+location: "L508"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,7 +16,7 @@ tags:
 - [[dot-has()_1]] - `calls` [INFERRED]
 - [[dot-line()]] - `calls` [INFERRED]
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_10]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[Px]] - `calls` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]

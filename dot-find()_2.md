@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "ChunkWriter"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/ChunkWriter
 ---
 
 # .find()
@@ -15,4 +15,4 @@ tags:
 - [[dot-plansIn()_1]] - `calls` [EXTRACTED]
 - [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

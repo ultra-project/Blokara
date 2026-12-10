@@ -35,14 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_ref_node_assert]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[morts-vivants.js]] - degree 27, connects to 6 communities
+- [[morts-vivants.js]] - degree 27, connects to 3 communities
 - [[tickMortsVivants()]] - degree 5, connects to 1 community
 - [[isInfested()]] - degree 3, connects to 1 community

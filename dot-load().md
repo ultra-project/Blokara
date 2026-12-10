@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "VolumeSettings"
+community: "audio.test.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VolumeSettings
+  - community/audiotestjs
 ---
 
 # .load()
 
 ## Connections
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[dot-constructor()_107]] - `calls` [EXTRACTED]
 - [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[clamp01()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VolumeSettings
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

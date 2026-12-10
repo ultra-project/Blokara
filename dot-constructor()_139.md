@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "airBox"
-location: "L725"
+community: "ChunkWriter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

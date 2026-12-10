@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "three"
-location: "L69"
+community: "ai.js"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-pickIdle()]] - `calls` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/items/stackIcons.js"
 type: "code"
-community: "blocks.js"
-location: "L16"
+community: "bannerPatterns.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/bannerPatternsjs
 ---
 
 # cache
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[stackIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

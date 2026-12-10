@@ -1,23 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "introWater.js"
-location: "L40"
+community: "WeatherState"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/WeatherState
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[easeInOut()_1]] - `calls` [EXTRACTED]
-- [[introGate()]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[dot-restore()]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[weather.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

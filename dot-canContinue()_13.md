@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L169"
+community: "Mob.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-near()_2]] - `calls` [EXTRACTED]
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: ".invalidateChunkCache"
-location: "L82"
+community: "chestAnimations.js"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/invalidateChunkCache
+  - community/chestAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/invalidateChunkCache
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

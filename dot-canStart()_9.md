@@ -1,19 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "GoHomeGoal"
-location: "L333"
+community: "FollowOwnerGoal"
+location: "L388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/FollowOwnerGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-sheltered()]] - `calls` [EXTRACTED]
-- [[GoHomeGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[dot-far()]] - `calls` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

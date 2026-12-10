@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "getItem"
+community: "InventoryScreen.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # armorStats()
@@ -15,6 +15,6 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[armor.js]] - `contains` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

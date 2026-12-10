@@ -12,14 +12,14 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-start()_27]] - `calls` [EXTRACTED]
+- [[dot-start()_30]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
 - [[geometryFrom()_2]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[haloMaterial()_1]] - `calls` [EXTRACTED]
-- [[meshOne()_2]] - `calls` [EXTRACTED]
+- [[meshOne()_3]] - `calls` [EXTRACTED]
 - [[splitWorkbench()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

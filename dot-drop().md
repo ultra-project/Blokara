@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "TrialFX"
-location: "L178"
+community: "shellBoxes.js"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/shellBoxesjs
 ---
 
 # .drop()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

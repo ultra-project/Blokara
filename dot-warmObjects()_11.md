@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "passageFX.js"
-location: "L299"
+community: "TrialFX"
+location: "L547"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passageFXjs
+  - community/TrialFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passageFXjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-pose()_2]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]

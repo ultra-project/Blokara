@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/passage.js"
 type: "code"
-community: "events.js"
-location: "L65"
+community: "passage.js"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/passagejs
 ---
 
 # destroy()
 
 ## Connections
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
+- [[passage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

@@ -40,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 7 edges to [[_COMMUNITY_hash2D]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "blocks.js"
+community: "blockIndex"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockIndex
 ---
 
 # computeChunkLight()
@@ -23,6 +23,7 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
+- [[makeWorld()_3]] - `calls` [EXTRACTED]
 - [[makeWorld()_4]] - `calls` [EXTRACTED]
 - [[makeWorld()_5]] - `calls` [EXTRACTED]
 - [[makeWorld()_6]] - `calls` [EXTRACTED]
@@ -30,11 +31,10 @@ tags:
 - [[makeWorld()_8]] - `calls` [EXTRACTED]
 - [[makeWorld()_9]] - `calls` [EXTRACTED]
 - [[makeWorld()_10]] - `calls` [EXTRACTED]
-- [[makeWorld()_11]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

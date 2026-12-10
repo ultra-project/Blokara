@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/index.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio.test.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audiotestjs
 ---
 
 # safeLocalStorage()
@@ -15,4 +15,4 @@ tags:
 - [[audioindex.js]] - `contains` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "Player.js"
+community: "treeFall.js"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/treeFalljs
 ---
 
 # buildTreeMesh()
@@ -17,4 +17,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

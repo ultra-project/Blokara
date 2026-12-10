@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Weather.js"
-location: "L294"
+community: "blockAnimations.test.js"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

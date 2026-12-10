@@ -1,28 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "TrialFX"
-location: "L32"
+community: "shellBoxes.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/shellBoxesjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burstCage()]] - `calls` [EXTRACTED]
-- [[dot-onLocked()]] - `calls` [EXTRACTED]
-- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
-- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
-- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
-- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
-- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[dot-summon()]] - `calls` [EXTRACTED]
-- [[trialFX.js]] - `contains` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

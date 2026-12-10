@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "events.js"
+community: "blocks.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/blocksjs
 ---
 
 # canWater()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[farming.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

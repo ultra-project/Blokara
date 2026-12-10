@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/world/features/trees.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L64"
+community: "trees.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/treesjs
 ---
 
 # SOFT
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[saplings.js]] - `imports` [EXTRACTED]
+- [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

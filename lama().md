@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "rgb"
 location: "L2231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/rgb
 ---
 
 # lama()
@@ -18,4 +18,4 @@ tags:
 - [[quadAnimal()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/rgb

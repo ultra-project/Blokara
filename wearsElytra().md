@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[canGlide()]] - `calls` [EXTRACTED]
 - [[elytres.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

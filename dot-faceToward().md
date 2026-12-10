@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "EntityManager"
+community: ".interact"
 location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/interact
 ---
 
 # .faceToward()
@@ -15,4 +15,4 @@ tags:
 - [[dot-spawnFromEgg()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/interact

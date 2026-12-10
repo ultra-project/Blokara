@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "DayCycle.js"
-location: "L21"
+community: "bannerPatterns.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/bannerPatternsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

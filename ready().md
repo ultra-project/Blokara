@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/shaderGuard.js"
+source_file: "src/main.js"
 type: "code"
-community: "three"
-location: "L55"
+community: "main.js"
+location: "L1086"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/mainjs
 ---
 
 # ready()
 
 ## Connections
-- [[guardShaders()]] - `contains` [EXTRACTED]
-- [[linkProgram()]] - `calls` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/mainjs

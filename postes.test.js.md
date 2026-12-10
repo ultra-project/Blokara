@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "Player.js"
+community: "stationAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/stationAnimationsjs
 ---
 
 # postes.test.js
@@ -18,7 +18,7 @@ tags:
 - [[FORGE]] - `imports` [EXTRACTED]
 - [[KEYS]] - `contains` [EXTRACTED]
 - [[KEYS2]] - `contains` [EXTRACTED]
-- [[PAD]] - `imports` [EXTRACTED]
+- [[PAD_1]] - `imports` [EXTRACTED]
 - [[STATION_MODELS]] - `imports` [EXTRACTED]
 - [[STATION_VARIANT]] - `imports` [EXTRACTED]
 - [[StationAnimations]] - `imports` [EXTRACTED]
@@ -39,14 +39,14 @@ tags:
 - [[mesh()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_2]] - `contains` [EXTRACTED]
+- [[num()]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[pixelDisc()]] - `calls` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[removeFrom()]] - `contains` [EXTRACTED]
-- [[set()_1]] - `contains` [EXTRACTED]
+- [[set()]] - `contains` [EXTRACTED]
 - [[splitStation()]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[stationFrame()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

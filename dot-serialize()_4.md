@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "three"
-location: "L134"
+community: ".serialize"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/serialize
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_6]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/serialize

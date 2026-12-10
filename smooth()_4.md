@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "portalOpening.js"
-location: "L40"
+community: "frissons.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/frissonsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-burnGold()]] - `calls` [EXTRACTED]
-- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

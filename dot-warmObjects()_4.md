@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "portalOpening.js"
-location: "L189"
+community: "stationAnimations.js"
+location: "L1443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/stationAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

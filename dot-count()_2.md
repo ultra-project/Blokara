@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "BannerCloth"
-location: "L226"
+community: "Achievements"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/Achievements
 ---
 
 # .count()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/Achievements

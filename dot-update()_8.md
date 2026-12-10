@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: ".tick"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-dispose()_1]] - `calls` [EXTRACTED]
-- [[dot-lightAt()]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [INFERRED]
+- [[dot-render()_10]] - `calls` [INFERRED]
+- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/tick

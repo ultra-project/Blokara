@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "SHAPE"
-location: "L17"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

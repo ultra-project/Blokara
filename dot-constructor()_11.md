@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "SlimeGoal"
-location: "L473"
+community: "EliseGenerator"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlimeGoal
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlimeGoal
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

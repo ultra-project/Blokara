@@ -1,23 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "Chunk"
-location: "L24"
+community: "EntityManager"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/EntityManager
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/EntityManager

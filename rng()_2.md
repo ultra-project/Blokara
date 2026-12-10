@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "introWater.js"
-location: "L46"
+community: "bannerPatterns.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/bannerPatternsjs
 ---
 
 # rng()
 
 ## Connections
-- [[dot-constructor()_26]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
+- [[paintingCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

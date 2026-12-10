@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "ExplosionFX"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L429"
+community: "workbenchAnimations.js"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/workbenchAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dispose()_12]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

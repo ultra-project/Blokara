@@ -1,19 +1,23 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "SlimeGoal"
-location: "L539"
+community: "Vitals"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlimeGoal
+  - community/Vitals
 ---
 
 # .tick()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
-- [[heightOf()]] - `calls` [EXTRACTED]
-- [[widthOf()]] - `calls` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-hasEffect()]] - `calls` [EXTRACTED]
+- [[dot-heal()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlimeGoal
+#graphify/code #graphify/EXTRACTED #community/Vitals

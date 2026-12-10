@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: ".invalidateChunkCache"
+community: "blockIndex"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/invalidateChunkCache
+  - community/blockIndex
 ---
 
 # .unloadFar()
 
 ## Connections
-- [[dot-dispose()_5]] - `calls` [INFERRED]
+- [[dot-dispose()_6]] - `calls` [INFERRED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
-- [[dot-update()_50]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/invalidateChunkCache
+#graphify/code #graphify/EXTRACTED #community/blockIndex

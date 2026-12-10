@@ -16,7 +16,7 @@ tags:
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[drawBannerIcon()]] - `calls` [EXTRACTED]
-- [[hexRGB()_1]] - `calls` [EXTRACTED]
+- [[hexRGB()]] - `calls` [EXTRACTED]
 - [[patternAt()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 

@@ -5,15 +5,16 @@ community: "spritePixels"
 location: "L262"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/spritePixels
 ---
 
 # .has()
 
 ## Connections
+- [[dot-outline()]] - `calls` [EXTRACTED]
 - [[Px]] - `method` [EXTRACTED]
 - [[drawVegetation()]] - `calls` [INFERRED]
 - [[spritePixels()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/spritePixels

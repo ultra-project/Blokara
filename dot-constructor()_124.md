@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "Goal"
-location: "L52"
+community: "hash2D"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/hash2D

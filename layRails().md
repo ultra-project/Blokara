@@ -1,12 +1,12 @@
 ---
 source_file: "tests/transport.test.js"
 type: "code"
-community: "getItem"
+community: "blocks-behaviors.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocks-behaviorsjs
 ---
 
 # layRails()
@@ -15,4 +15,4 @@ tags:
 - [[transport.test.js]] - `contains` [EXTRACTED]
 - [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

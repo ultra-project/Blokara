@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "stationModels.js"
+community: "mesher.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationModelsjs
+  - community/mesherjs
 ---
 
 # LYRETTE_CONN
@@ -16,4 +16,4 @@ tags:
 - [[passage.test.js]] - `imports` [EXTRACTED]
 - [[stationModels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationModelsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -12,7 +12,7 @@ tags:
 # .cityColumn()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-landmarkColumn()]] - `calls` [EXTRACTED]
 - [[dot-plotOf()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]

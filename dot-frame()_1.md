@@ -12,12 +12,12 @@ tags:
 # .frame()
 
 ## Connections
-- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
 - [[dot-show()]] - `calls` [EXTRACTED]
 - [[dot-sprite()]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 - [[dropOffset()]] - `calls` [EXTRACTED]
 - [[project()]] - `calls` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[rng()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L301"
+location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # drawRail()
 
 ## Connections
-- [[dot-set()_10]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]

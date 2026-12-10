@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "blocks.js"
+community: "biomes.test.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/biomestestjs
 ---
 
 # TABLE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

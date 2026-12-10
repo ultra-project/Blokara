@@ -35,7 +35,7 @@ members: 41
 - [[crossing()]] - code - src/world/structures/nether/citadelle.js
 - [[fenceAlong()]] - code - src/world/structures/nether/citadelle.js
 - [[findTop()]] - code - src/world/structures/nether/ruines.js
-- [[frame()_1]] - code - src/world/structures/nether/citadelle.js
+- [[frame()_2]] - code - src/world/structures/nether/citadelle.js
 - [[isLoose()]] - code - src/world/structures/nether/common.js
 - [[nethercommon.js]] - code - src/world/structures/nether/common.js
 - [[netherindex.js]] - code - src/world/structures/nether/index.js
@@ -58,27 +58,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_structuresindex.js]]
-- 12 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 4 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 3 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_asie.js]]
+- 28 edges to [[_COMMUNITY_structuresindex.js]]
+- 9 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_hash2D]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_ChunkWriter]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator]]
-- 1 edge to [[_COMMUNITY_ChunkWriter]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_biomes.test.js]]
+- 1 edge to [[_COMMUNITY_asie.js]]
+- 1 edge to [[_COMMUNITY_pyramid.js]]
+- 1 edge to [[_COMMUNITY_trees.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_EliseCity.js]]
 - 1 edge to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_gameplayepreuves.js]]
 
 ## Top bridge nodes
-- [[noise.js]] - degree 28, connects to 14 communities
+- [[noise.js]] - degree 28, connects to 16 communities
 - [[netherindex.js]] - degree 26, connects to 6 communities
-- [[nethercommon.js]] - degree 20, connects to 4 communities
 - [[citadelle.js]] - degree 28, connects to 3 communities
-- [[NETHER_LOOT_TABLES]] - degree 4, connects to 3 communities
+- [[nethercommon.js]] - degree 20, connects to 3 communities
+- [[bastion.js]] - degree 18, connects to 2 communities

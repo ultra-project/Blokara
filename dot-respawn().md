@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".applyPhysics"
+community: ".restore"
 location: "L1230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/applyPhysics
+  - community/restore
 ---
 
 # .respawn()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [INFERRED]
+- [[dot-reset()_2]] - `calls` [INFERRED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-restore()_1]] - `calls` [EXTRACTED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/applyPhysics
+#graphify/code #graphify/EXTRACTED #community/restore

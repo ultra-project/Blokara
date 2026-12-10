@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mul"
+community: "hex"
 location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/hex
 ---
 
 # nestBottom()
@@ -17,4 +17,4 @@ tags:
 - [[comb()]] - `calls` [EXTRACTED]
 - [[hex()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/hex

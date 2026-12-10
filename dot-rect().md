@@ -13,8 +13,11 @@ tags:
 
 ## Connections
 - [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
+- [[carrotSprite()]] - `calls` [INFERRED]
 - [[drawVegetation()]] - `calls` [INFERRED]
+- [[gourdSprite()]] - `calls` [INFERRED]
+- [[itemSprite()]] - `calls` [INFERRED]
+- [[sownSeeds()]] - `calls` [INFERRED]
 - [[spritePixels()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/spritePixels

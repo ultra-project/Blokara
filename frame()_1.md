@@ -1,21 +1,46 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "src/main.js"
 type: "code"
-community: "noise.js"
-location: "L29"
+community: "main.js"
+location: "L922"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/mainjs
 ---
 
 # frame()
 
 ## Connections
-- [[balcony()]] - `calls` [EXTRACTED]
-- [[boxOf()]] - `calls` [EXTRACTED]
-- [[bridge()]] - `calls` [EXTRACTED]
-- [[citadelle.js]] - `contains` [EXTRACTED]
-- [[wartRoom()]] - `calls` [EXTRACTED]
+- [[dot-pump()_1]] - `calls` [INFERRED]
+- [[dot-renderHand()]] - `calls` [INFERRED]
+- [[dot-setProgress()_2]] - `calls` [INFERRED]
+- [[dot-setReady()_1]] - `calls` [INFERRED]
+- [[dot-tick()]] - `calls` [INFERRED]
+- [[dot-update()_23]] - `calls` [INFERRED]
+- [[dot-update()_52]] - `calls` [INFERRED]
+- [[dot-update()_42]] - `calls` [INFERRED]
+- [[dot-update()_34]] - `calls` [INFERRED]
+- [[dot-update()_1]] - `calls` [INFERRED]
+- [[dot-update()_27]] - `calls` [INFERRED]
+- [[dot-update()_50]] - `calls` [INFERRED]
+- [[dot-update()_12]] - `calls` [INFERRED]
+- [[dot-update()_8]] - `calls` [INFERRED]
+- [[dot-update()_37]] - `calls` [INFERRED]
+- [[applyQuality()]] - `calls` [EXTRACTED]
+- [[completeArrival()]] - `calls` [EXTRACTED]
+- [[debugLines()]] - `calls` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
+- [[removeHostiles()]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
+- [[startWorld()]] - `calls` [EXTRACTED]
+- [[tickBeacons()]] - `calls` [EXTRACTED]
+- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[tickTrials()]] - `calls` [EXTRACTED]
+- [[tickVaults()]] - `calls` [EXTRACTED]
+- [[updateFog()]] - `calls` [EXTRACTED]
+- [[updateGlint()]] - `calls` [EXTRACTED]
+- [[updateNightVision()]] - `calls` [EXTRACTED]
+- [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/mainjs

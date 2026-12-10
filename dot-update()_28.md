@@ -1,22 +1,35 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L174"
+community: "frissons.js"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/frissonsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-tick()_36]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-drawVignette()]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[breathSound()]] - `indirect_call` [INFERRED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
+- [[creepStepsSound()]] - `indirect_call` [INFERRED]
+- [[distantScreamSound()]] - `indirect_call` [INFERRED]
+- [[fearHeartSound()]] - `indirect_call` [INFERRED]
+- [[isScary()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
+- [[scratchSound()]] - `indirect_call` [INFERRED]
+- [[screamerAllowed()]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[stingerSound()]] - `indirect_call` [INFERRED]
+- [[threatLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

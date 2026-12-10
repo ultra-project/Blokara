@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: ".setBlock"
+community: "blockIndex"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setBlock
+  - community/blockIndex
 ---
 
 # place()
@@ -15,4 +15,4 @@ tags:
 - [[dot-setBlock()]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setBlock
+#graphify/code #graphify/EXTRACTED #community/blockIndex

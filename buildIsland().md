@@ -12,10 +12,10 @@ tags:
 # buildIsland()
 
 ## Connections
-- [[dot-constructor()_27]] - `calls` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `calls` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[rng()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L375"
+community: ".restore"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/restore
 ---
 
 # .detach()
 
 ## Connections
 - [[dot-clear()_6]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/restore

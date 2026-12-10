@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # useExplorationMap()
@@ -15,4 +15,4 @@ tags:
 - [[cartes.js]] - `contains` [EXTRACTED]
 - [[nearestPlace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

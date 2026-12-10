@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mul"
+community: "hex"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/hex
 ---
 
 # hiveBody()
@@ -19,4 +19,4 @@ tags:
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/hex

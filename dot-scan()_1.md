@@ -12,7 +12,7 @@ tags:
 # .scan()
 
 ## Connections
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[Surroundings]] - `method` [EXTRACTED]
 - [[furnaceInfo()]] - `calls` [EXTRACTED]
 

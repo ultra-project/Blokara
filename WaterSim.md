@@ -12,11 +12,11 @@ tags:
 # WaterSim
 
 ## Connections
-- [[dot-constructor()_26]] - `method` [EXTRACTED]
-- [[dot-level()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-level()]] - `method` [EXTRACTED]
 - [[dot-paint()]] - `method` [EXTRACTED]
-- [[dot-start()_5]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `method` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
 - [[Intro.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `imports` [EXTRACTED]

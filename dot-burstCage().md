@@ -15,8 +15,8 @@ tags:
 - [[dot-onEgg()]] - `calls` [EXTRACTED]
 - [[dot-onSpawn()]] - `calls` [EXTRACTED]
 - [[dot-onTrialStart()]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

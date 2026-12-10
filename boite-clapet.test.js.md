@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boite-clapet.test.js"
 type: "code"
-community: "getItem"
+community: "potions-lot10.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/potions-lot10testjs
 ---
 
 # boite-clapet.test.js
@@ -18,7 +18,7 @@ tags:
 - [[BlockEntities]] - `imports` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
-- [[RECIPES]] - `imports` [EXTRACTED]
+- [[RECIPES_1]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

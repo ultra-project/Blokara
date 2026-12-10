@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "hash2D"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

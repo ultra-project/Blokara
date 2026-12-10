@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "three"
-location: "L30"
+community: "ai.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/aijs

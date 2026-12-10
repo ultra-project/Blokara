@@ -1,20 +1,17 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Hud"
-location: "L39"
+community: "AvoidPlayerGoal"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hud
+  - community/AvoidPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
-- [[dot-showItemName()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[bar()]] - `calls` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hud
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

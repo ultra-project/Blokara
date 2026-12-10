@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Menus.js"
-location: "L5"
+community: "explosionFX.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/explosionFXjs
 ---
 
 # lerp()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

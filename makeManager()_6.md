@@ -1,12 +1,12 @@
 ---
 source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "Vitals"
+community: "EntityManager"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/EntityManager
 ---
 
 # makeManager()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Vitals]] - `calls` [EXTRACTED]
-- [[makeWorld()_12]] - `calls` [EXTRACTED]
+- [[makeWorld()_11]] - `calls` [EXTRACTED]
 - [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[jobs]] - `contains` [EXTRACTED]
 - [[runs-on]] - `contains` [EXTRACTED]
-- [[steps_1]] - `contains` [EXTRACTED]
+- [[steps]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

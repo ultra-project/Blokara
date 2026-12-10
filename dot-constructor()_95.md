@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L141"
+community: "t"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/t

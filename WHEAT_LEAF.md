@@ -1,0 +1,17 @@
+---
+source_file: "src/items/icons.js"
+type: "code"
+community: "items/icons.js"
+location: "L780"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/items/iconsjs
+---
+
+# WHEAT_LEAF
+
+## Connections
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

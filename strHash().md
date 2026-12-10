@@ -12,6 +12,7 @@ tags:
 # strHash()
 
 ## Connections
+- [[itemSprite()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 

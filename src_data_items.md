@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "getItem"
+community: "InventoryScreen.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # src_data_items
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[items.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/InventoryScreenjs

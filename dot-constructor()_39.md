@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "FLAG"
-location: "L21"
+community: "trialFX.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/trialFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
+- [[keyVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

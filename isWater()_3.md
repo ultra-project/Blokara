@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "merveilles.js"
-location: "L56"
+community: "blocs.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/blocsjs
 ---
 
 # isWater()
 
 ## Connections
-- [[hydrateTick()]] - `calls` [EXTRACTED]
-- [[keyOf()_1]] - `calls` [EXTRACTED]
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[blocs.js]] - `contains` [EXTRACTED]
+- [[def()_9]] - `calls` [EXTRACTED]
+- [[touchesWater()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/blocsjs

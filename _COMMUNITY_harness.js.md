@@ -8,7 +8,7 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-seat()_1]] - code - src/entity/Mob.js
+- [[dot-seat()]] - code - src/entity/Mob.js
 - [[BOX]] - code - src/entity/harness.js
 - [[HORSE_PIECES]] - code - src/entity/mobArmorModel.js
 - [[IRON_1]] - code - src/entity/harness.js
@@ -18,11 +18,11 @@ members: 36
 - [[PAINTERS]] - code - src/entity/mobArmorModel.js
 - [[RIDEABLE]] - code - src/entity/harness.js
 - [[WOLF_PIECES]] - code - src/entity/mobArmorModel.js
-- [[box()_1]] - code - src/entity/harness.js
+- [[box()_2]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildPieces()]] - code - src/entity/mobArmorModel.js
 - [[buildSaddle()]] - code - src/entity/harness.js
-- [[clamp()_4]] - code - src/entity/mobArmorModel.js
+- [[clamp()_3]] - code - src/entity/mobArmorModel.js
 - [[crackedScale()]] - code - src/entity/mobArmorModel.js
 - [[disposeArmor()]] - code - src/entity/mobArmorModel.js
 - [[disposePieces()]] - code - src/entity/mobArmorModel.js
@@ -53,16 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 6 edges to [[_COMMUNITY_ref_node_assert]]
 - 6 edges to [[_COMMUNITY_Mob.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_Mob]]
-- 2 edges to [[_COMMUNITY_creatures-lot6c.test.js]]
-- 2 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[harness.js]] - degree 26, connects to 7 communities
+- [[harness.js]] - degree 26, connects to 5 communities
 - [[mobArmorModel.js]] - degree 22, connects to 3 communities
 - [[syncGear()]] - degree 8, connects to 2 communities
 - [[disposeArmor()]] - degree 4, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "PotionFX"
-location: "L68"
+community: "Goal"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/Goal

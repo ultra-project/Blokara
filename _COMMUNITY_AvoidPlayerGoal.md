@@ -8,20 +8,20 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-canContinue()_2]] - code - src/entity/ai.js
-- [[dot-canStart()_2]] - code - src/entity/ai.js
-- [[dot-canStart()_3]] - code - src/entity/ai.js
-- [[dot-constructor()_17]] - code - src/entity/ai.js
-- [[dot-constructor()_18]] - code - src/entity/ai.js
+- [[dot-canContinue()]] - code - src/entity/ai.js
+- [[dot-canStart()]] - code - src/entity/ai.js
+- [[dot-canStart()_1]] - code - src/entity/ai.js
+- [[dot-constructor()_20]] - code - src/entity/ai.js
+- [[dot-constructor()_21]] - code - src/entity/ai.js
 - [[dot-near()]] - code - src/entity/ai.js
 - [[dot-pick()]] - code - src/entity/ai.js
 - [[dot-pick()_1]] - code - src/entity/ai.js
-- [[dot-start()_3]] - code - src/entity/ai.js
-- [[dot-start()_4]] - code - src/entity/ai.js
-- [[dot-stop()_4]] - code - src/entity/ai.js
-- [[dot-stop()_5]] - code - src/entity/ai.js
-- [[dot-tick()_7]] - code - src/entity/ai.js
-- [[dot-tick()_8]] - code - src/entity/ai.js
+- [[dot-start()_1]] - code - src/entity/ai.js
+- [[dot-start()_2]] - code - src/entity/ai.js
+- [[dot-stop()]] - code - src/entity/ai.js
+- [[dot-stop()_1]] - code - src/entity/ai.js
+- [[dot-tick()_2]] - code - src/entity/ai.js
+- [[dot-tick()_3]] - code - src/entity/ai.js
 - [[AvoidPlayerGoal]] - code - src/entity/ai.js
 - [[PanicGoal]] - code - src/entity/ai.js
 - [[fleeFrom()]] - code - src/entity/ai.js
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_buildGoals]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes

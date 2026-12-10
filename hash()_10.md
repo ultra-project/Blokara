@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "frissons.js"
-location: "L12"
+community: "mannequins.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/mannequinsjs
 ---
 
 # hash()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -15,12 +15,12 @@ tags:
 - [[dot-faceTo()]] - `calls` [EXTRACTED]
 - [[dot-later()]] - `calls` [EXTRACTED]
 - [[dot-onBrew()]] - `calls` [EXTRACTED]
-- [[dot-show()_5]] - `calls` [EXTRACTED]
+- [[dot-show()_4]] - `calls` [EXTRACTED]
 - [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[dot-squareRing()_1]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 - [[glyphCubes()]] - `calls` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 - [[romanRows()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

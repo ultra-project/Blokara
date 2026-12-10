@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "potions-lot10.test.js"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/potions-lot10testjs
 ---
 
 # powersFor()
@@ -18,4 +18,4 @@ tags:
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[validChoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "FugitiveGoal"
+location: "L1005"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[BossGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Menus.js"
+community: "Hud.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Hudjs
 ---
 
 # MAX_HUNGER
@@ -15,4 +15,4 @@ tags:
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

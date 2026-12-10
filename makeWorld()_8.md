@@ -1,24 +1,23 @@
 ---
-source_file: "tests/simulation.test.js"
+source_file: "tests/survie.test.js"
 type: "code"
-community: "Chunk"
-location: "L22"
+community: "blockIndex"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/blockIndex
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-key()_1]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[makeField()]] - `calls` [EXTRACTED]
-- [[simulation.test.js]] - `contains` [EXTRACTED]
+- [[survie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/blockIndex

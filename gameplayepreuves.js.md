@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "obtention.test.js"
+community: "gameplay/epreuves.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/gameplay/epreuvesjs
 ---
 
 # gameplay/epreuves.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[DUNGEON_MOBS]] - `contains` [EXTRACTED]
-- [[FULL()]] - `indirect_call` [INFERRED]
+- [[FULL()_1]] - `indirect_call` [INFERRED]
 - [[LIVE]] - `contains` [EXTRACTED]
 - [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SPAWNER]] - `contains` [EXTRACTED]
@@ -34,10 +34,10 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[freeSpot()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[h()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_4]] - `contains` [EXTRACTED]
+- [[key()_7]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[vaultLoot()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

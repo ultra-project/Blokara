@@ -1,0 +1,20 @@
+---
+source_file: "src/items/icons.js"
+type: "code"
+community: "spritePixels"
+location: "L1168"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/spritePixels
+---
+
+# blob()
+
+## Connections
+- [[dot-set()_8]] - `calls` [INFERRED]
+- [[itemSprite()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/spritePixels

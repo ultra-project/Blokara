@@ -1,22 +1,17 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "AudioEngine"
-location: "L65"
+community: "EnchantTables"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AudioEngine
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyVolume()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_2]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AudioEngine
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "frissons.js"
-location: "L149"
+community: "PotionFX"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/PotionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

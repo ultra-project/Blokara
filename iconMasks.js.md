@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconMasks.js"
 type: "code"
-community: "TrialFX"
+community: "trialFX.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/trialFXjs
 ---
 
 # iconMasks.js
@@ -19,4 +19,4 @@ tags:
 - [[passageFX.js]] - `imports_from` [EXTRACTED]
 - [[trialFX.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

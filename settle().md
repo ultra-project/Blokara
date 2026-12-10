@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocs.test.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # settle()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "withState"
+community: "blocs.js"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocsjs
 ---
 
 # PHARE_PERIOD
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocsjs

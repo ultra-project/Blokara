@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-hide()_2]] - `calls` [INFERRED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[showLoading()]] - `calls` [EXTRACTED]
 - [[title]] - `calls` [EXTRACTED]

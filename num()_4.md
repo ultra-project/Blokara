@@ -1,18 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L52"
+community: "potions-lot10.test.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/potions-lot10testjs
 ---
 
 # num()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[buildPyramid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

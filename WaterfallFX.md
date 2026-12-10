@@ -1,25 +1,25 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "WaterfallFX"
+community: "particles.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/particlesjs
 ---
 
 # WaterfallFX
 
 ## Connections
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
+- [[dot-constructor()_144]] - `method` [EXTRACTED]
 - [[dot-emitLava()]] - `method` [EXTRACTED]
 - [[dot-emitWater()]] - `method` [EXTRACTED]
 - [[dot-refresh()]] - `method` [EXTRACTED]
-- [[dot-update()_17]] - `method` [EXTRACTED]
+- [[dot-update()_51]] - `method` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/particlesjs

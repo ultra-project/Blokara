@@ -1,18 +1,17 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "Weather.js"
-location: "L18"
+community: "behaviors.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/behaviorsjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_36]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

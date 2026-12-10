@@ -12,7 +12,7 @@ tags:
 # woodCanvas()
 
 ## Connections
-- [[clamp01()_6]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
 - [[mannequins.js]] - `contains` [EXTRACTED]
 - [[mix()_4]] - `calls` [EXTRACTED]
 - [[woodMaterials()]] - `calls` [EXTRACTED]

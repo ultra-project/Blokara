@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "cloudModel"
-location: "L58"
+community: "texTile"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cloudModel
+  - community/texTile
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/cloudModel
+#graphify/code #graphify/EXTRACTED #community/texTile

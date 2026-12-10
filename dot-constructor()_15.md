@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "bannerPatterns.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/bannerPatternsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

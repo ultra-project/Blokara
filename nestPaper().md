@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mul"
+community: "hex"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/hex
 ---
 
 # nestPaper()
@@ -19,4 +19,4 @@ tags:
 - [[nestSide()]] - `calls` [EXTRACTED]
 - [[nestTop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/hex

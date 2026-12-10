@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "Body"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Body

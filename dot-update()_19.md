@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "events.js"
-location: "L135"
+community: "WaterMaterial.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/WaterMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

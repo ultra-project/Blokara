@@ -1,17 +1,22 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L102"
+community: "PotionFX"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/PotionFX
 ---
 
 # .show()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
+- [[dot-brewLonger()]] - `calls` [EXTRACTED]
+- [[dot-brewStronger()]] - `calls` [EXTRACTED]
+- [[dot-omen()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

@@ -12,7 +12,7 @@ tags:
 # .turn()
 
 ## Connections
-- [[dot-constructor()_19]] - `calls` [EXTRACTED]
+- [[dot-constructor()_28]] - `calls` [EXTRACTED]
 - [[dot-render()]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 

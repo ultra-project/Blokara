@@ -1,17 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/abattage.test.js"
 type: "code"
-community: "getItem"
-location: "L23"
+community: "treeFall.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/treeFalljs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

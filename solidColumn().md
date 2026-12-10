@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "asie.js"
+community: "pyramid.js"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/pyramidjs
 ---
 
 # solidColumn()
@@ -15,4 +15,4 @@ tags:
 - [[facingBlock()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/pyramidjs

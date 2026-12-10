@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Sheet"
-location: "L137"
+community: "chestAnimations.js"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/chestAnimationsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_71]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

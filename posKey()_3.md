@@ -1,17 +1,20 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L39"
+community: "fire.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/firejs
 ---
 
 # posKey()
 
 ## Connections
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireAge()]] - `calls` [EXTRACTED]
+- [[putOut()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/firejs

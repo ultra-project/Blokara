@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "models.js"
 location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/modelsjs
 ---
 
 # cochon()
@@ -17,4 +17,4 @@ tags:
 - [[cochonTempere()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/modelsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "elise-ville.test.js"
+community: "ref_node_assert"
 location: "L335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/ref_node_assert
 ---
 
 # ELISE_SPAWNS
@@ -16,4 +16,4 @@ tags:
 - [[elise-ville.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

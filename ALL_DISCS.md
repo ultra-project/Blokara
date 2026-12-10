@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "getItem"
+community: "discFX.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/discFXjs
 ---
 
 # ALL_DISCS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[disques.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/discFXjs

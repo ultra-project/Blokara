@@ -1,18 +1,20 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L46"
+community: "gameplay/epreuves.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/gameplay/epreuvesjs
 ---
 
 # key()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
+- [[setTrialState()]] - `calls` [EXTRACTED]
+- [[tickTrials()]] - `calls` [EXTRACTED]
+- [[tickVaults()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

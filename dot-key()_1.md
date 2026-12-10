@@ -1,21 +1,35 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L74"
+community: "blockIndex"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/blockIndex
 ---
 
 # .key()
 
 ## Connections
-- [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [EXTRACTED]
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[voltite-machines.js]] - `indirect_call` [INFERRED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getChunk()]] - `calls` [EXTRACTED]
+- [[dot-placeMesh()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-requestData()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-tryMesh()]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[flatWorld()]] - `calls` [INFERRED]
+- [[makeWorld()_3]] - `calls` [INFERRED]
+- [[makeWorld()_4]] - `calls` [INFERRED]
+- [[makeWorld()_5]] - `calls` [INFERRED]
+- [[makeWorld()_6]] - `calls` [INFERRED]
+- [[makeWorld()_7]] - `calls` [INFERRED]
+- [[makeWorld()_8]] - `calls` [INFERRED]
+- [[makeWorld()_9]] - `calls` [INFERRED]
+- [[makeWorld()_10]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

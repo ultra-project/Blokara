@@ -1,25 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Simulation"
-location: "L155"
+community: "ChunkWriter"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ChunkWriter
 ---
 
 # .get()
 
 ## Connections
-- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
-- [[dot-flowCosts()]] - `calls` [EXTRACTED]
-- [[dot-gravityTick()]] - `calls` [EXTRACTED]
-- [[dot-liquidTick()]] - `calls` [EXTRACTED]
-- [[dot-mixLava()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-slope()]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-foundation()]] - `calls` [EXTRACTED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

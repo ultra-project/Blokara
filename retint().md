@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "momie"
+community: "retintAll"
 location: "L2583"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/momie
+  - community/retintAll
 ---
 
 # retint()
@@ -17,4 +17,4 @@ tags:
 - [[noye()]] - `calls` [EXTRACTED]
 - [[squelette_givre()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/momie
+#graphify/code #graphify/EXTRACTED #community/retintAll

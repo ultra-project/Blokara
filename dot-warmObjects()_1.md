@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "shellBoxes.js"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/shellBoxesjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

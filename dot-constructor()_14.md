@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Chunk"
-location: "L11"
+community: "ExplosionFX"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

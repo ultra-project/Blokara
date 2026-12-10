@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "portalOpening.js"
+community: "offline.js"
 location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/offlinejs
 ---
 
 # demonRoarSound()
 
 ## Connections
 - [[dot-updateFournaise()]] - `indirect_call` [INFERRED]
-- [[echo()]] - `calls` [EXTRACTED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

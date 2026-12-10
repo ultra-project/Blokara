@@ -1,28 +1,35 @@
 ---
 type: community
-members: 15
+members: 22
 ---
 
 # mul
 
-**Members:** 15 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[bee()]] - code - src/world/blockTextures.js
-- [[comb()]] - code - src/world/blockTextures.js
-- [[deadCoral()]] - code - src/world/blockTextures.js
-- [[hashI()]] - code - src/world/blockTextures.js
-- [[hex()_1]] - code - src/world/blockTextures.js
-- [[hiveBody()]] - code - src/world/blockTextures.js
-- [[hiveBottom()]] - code - src/world/blockTextures.js
-- [[kelpEnd()]] - code - src/world/blockTextures.js
-- [[kelpSide()]] - code - src/world/blockTextures.js
-- [[mul()]] - code - src/world/blockTextures.js
-- [[nestBottom()]] - code - src/world/blockTextures.js
-- [[nestFront()]] - code - src/world/blockTextures.js
-- [[nestPaper()]] - code - src/world/blockTextures.js
-- [[nestSide()]] - code - src/world/blockTextures.js
-- [[nestTop()]] - code - src/world/blockTextures.js
+- [[bateau()]] - code - src/entity/models.js
+- [[boulette_papier()]] - code - src/entity/models.js
+- [[canard()]] - code - src/entity/models.js
+- [[clapet()]] - code - src/entity/models.js
+- [[crane_fletrisseur()]] - code - src/entity/models.js
+- [[earOf()]] - code - src/entity/models.js
+- [[guetteur()]] - code - src/entity/models.js
+- [[mouton()]] - code - src/entity/models.js
+- [[mul()_3]] - code - src/entity/models.js
+- [[noseOf()]] - code - src/entity/models.js
+- [[poisson()]] - code - src/entity/models.js
+- [[saccageur()]] - code - src/entity/models.js
+- [[skinOf()]] - code - src/entity/models.js
+- [[tortue()]] - code - src/entity/models.js
+- [[tourmentin()]] - code - src/entity/models.js
+- [[vache()]] - code - src/entity/models.js
+- [[vacheChaude()]] - code - src/entity/models.js
+- [[vacheFroide()]] - code - src/entity/models.js
+- [[vacheTemperee()]] - code - src/entity/models.js
+- [[vache_champignon()]] - code - src/entity/models.js
+- [[villageois()]] - code - src/entity/models.js
+- [[villageois_zombie()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_ramp]]
-- 19 edges to [[_COMMUNITY_blockTextures.js]]
-- 2 edges to [[_COMMUNITY_texTile]]
+- 31 edges to [[_COMMUNITY_rgb]]
+- 26 edges to [[_COMMUNITY_models.js]]
+- 17 edges to [[_COMMUNITY_vnoise]]
+- 12 edges to [[_COMMUNITY_headPainter]]
+- 11 edges to [[_COMMUNITY_mix]]
+- 9 edges to [[_COMMUNITY_retintAll]]
+- 2 edges to [[_COMMUNITY_sampleFace]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 19, connects to 3 communities
-- [[kelpSide()]] - degree 7, connects to 3 communities
-- [[hex()_1]] - degree 13, connects to 2 communities
-- [[comb()]] - degree 7, connects to 2 communities
-- [[hiveBody()]] - degree 6, connects to 2 communities
+- [[mul()_3]] - degree 68, connects to 7 communities
+- [[villageois_zombie()]] - degree 7, connects to 5 communities
+- [[vacheFroide()]] - degree 6, connects to 4 communities
+- [[vacheTemperee()]] - degree 6, connects to 4 communities
+- [[vache_champignon()]] - degree 5, connects to 3 communities

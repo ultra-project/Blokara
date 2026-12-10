@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "blocks.js"
+community: "blockIndex"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockIndex
 ---
 
 # blockIndex()
@@ -15,9 +15,9 @@ tags:
 - [[dot-basaltPillars()]] - `calls` [EXTRACTED]
 - [[dot-blob()]] - `calls` [EXTRACTED]
 - [[dot-decorateColumn()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [EXTRACTED]
 - [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-getLocal()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[dot-lavaFall()]] - `calls` [EXTRACTED]
 - [[dot-lavaPools()]] - `calls` [EXTRACTED]
 - [[dot-placeOre()]] - `calls` [EXTRACTED]
-- [[dot-set()_1]] - `calls` [EXTRACTED]
+- [[dot-set()_10]] - `calls` [EXTRACTED]
 - [[dot-setBlock()]] - `calls` [EXTRACTED]
 - [[dot-setBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-setLocal()]] - `calls` [EXTRACTED]
@@ -37,9 +37,9 @@ tags:
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[at()]] - `calls` [EXTRACTED]
 - [[at()_1]] - `calls` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blockAt()]] - `calls` [EXTRACTED]
@@ -58,6 +58,7 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[get()]] - `calls` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
+- [[makeWorld()_3]] - `calls` [EXTRACTED]
 - [[makeWorld()_4]] - `calls` [EXTRACTED]
 - [[makeWorld()_5]] - `calls` [EXTRACTED]
 - [[makeWorld()_6]] - `calls` [EXTRACTED]
@@ -65,7 +66,6 @@ tags:
 - [[makeWorld()_8]] - `calls` [EXTRACTED]
 - [[makeWorld()_9]] - `calls` [EXTRACTED]
 - [[makeWorld()_10]] - `calls` [EXTRACTED]
-- [[makeWorld()_11]] - `calls` [EXTRACTED]
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
@@ -87,4 +87,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

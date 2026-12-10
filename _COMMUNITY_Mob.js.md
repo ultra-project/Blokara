@@ -1,33 +1,64 @@
 ---
 type: community
-members: 20
+members: 51
 ---
 
 # Mob.js
 
-**Members:** 20 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[dot-canContinue()]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_2]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_1]] - code - src/entity/ai-merveilles.js
-- [[Body.js]] - code - src/entity/Body.js
+- [[dot-canContinue()_13]] - code - src/entity/ai-profondeurs.js
+- [[dot-canContinue()_14]] - code - src/entity/ai-profondeurs.js
+- [[dot-canStart()_16]] - code - src/entity/ai-profondeurs.js
+- [[dot-canStart()_17]] - code - src/entity/ai-profondeurs.js
+- [[dot-computePath()]] - code - src/entity/Mob.js
+- [[dot-constructor()_70]] - code - src/entity/ai.js
+- [[dot-constructor()_71]] - code - src/entity/ai-profondeurs.js
+- [[dot-constructor()_72]] - code - src/entity/ai-profondeurs.js
+- [[dot-constructor()_73]] - code - src/entity/ai-profondeurs.js
+- [[dot-constructor()_74]] - code - src/entity/ai-profondeurs.js
+- [[dot-start()_15]] - code - src/entity/ai-profondeurs.js
+- [[dot-stop()_15]] - code - src/entity/ai-profondeurs.js
+- [[dot-stop()_16]] - code - src/entity/ai-profondeurs.js
+- [[dot-tick()_26]] - code - src/entity/ai-profondeurs.js
+- [[dot-tick()_27]] - code - src/entity/ai-profondeurs.js
+- [[dot-tick()_28]] - code - src/entity/ai-profondeurs.js
+- [[dot-tick()_29]] - code - src/entity/ai-profondeurs.js
+- [[dot-tick()_30]] - code - src/entity/ai-profondeurs.js
 - [[COLD_TINT]] - code - src/entity/Mob.js
 - [[CURE_TINT]] - code - src/entity/Mob.js
+- [[DIRS_1]] - code - src/entity/pathfinding.js
 - [[FIRE_TINT]] - code - src/entity/Mob.js
 - [[FLAME_GEO]] - code - src/entity/Mob.js
 - [[FLAME_MAT_A]] - code - src/entity/Mob.js
 - [[FLAME_MAT_B]] - code - src/entity/Mob.js
+- [[GUST_COOLDOWN]] - code - src/entity/ai-profondeurs.js
+- [[GuetteurGoal]] - code - src/entity/ai-profondeurs.js
+- [[GustGoal]] - code - src/entity/ai-profondeurs.js
+- [[HOP_COOLDOWN]] - code - src/entity/ai-profondeurs.js
 - [[HURT_TINT]] - code - src/entity/Mob.js
 - [[IS_LAVA]] - code - src/entity/blockReader.js
+- [[MeleeGoal]] - code - src/entity/ai.js
 - [[Mob.js]] - code - src/entity/Mob.js
 - [[ROT_TINT]] - code - src/entity/Mob.js
 - [[SEAT]] - code - src/entity/Mob.js
-- [[SOLID]] - code - src/entity/blockReader.js
-- [[SulfurGoal]] - code - src/entity/ai-merveilles.js
+- [[SONIC_CHARGE]] - code - src/entity/ai-profondeurs.js
+- [[SONIC_COOLDOWN]] - code - src/entity/ai-profondeurs.js
+- [[SONIC_RANGE]] - code - src/entity/ai-profondeurs.js
+- [[ShellGoal]] - code - src/entity/ai-profondeurs.js
+- [[SniffGoal]] - code - src/entity/ai-profondeurs.js
+- [[StumpGoal]] - code - src/entity/ai-profondeurs.js
+- [[WATCH_COS]] - code - src/entity/ai-profondeurs.js
 - [[WITHER_TINT]] - code - src/entity/Mob.js
-- [[hit]] - code - src/entity/Body.js
+- [[ai-profondeurs.js]] - code - src/entity/ai-profondeurs.js
+- [[blockTop()]] - code - src/entity/blockReader.js
+- [[classify()]] - code - src/entity/pathfinding.js
+- [[findPath()]] - code - src/entity/pathfinding.js
+- [[floorOffset()]] - code - src/entity/pathfinding.js
+- [[isWatched()]] - code - src/entity/ai-profondeurs.js
+- [[lookDir()]] - code - src/entity/ai-profondeurs.js
+- [[pathfinding.js]] - code - src/entity/pathfinding.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,49 +68,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 15 edges to [[_COMMUNITY_buildGoals]]
-- 10 edges to [[_COMMUNITY_ai.js]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_EntityManager.js]]
-- 7 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 6 edges to [[_COMMUNITY_Mob]]
-- 6 edges to [[_COMMUNITY_BlockReader]]
+- 19 edges to [[_COMMUNITY_EntityManager.js]]
+- 13 edges to [[_COMMUNITY_buildGoals]]
+- 12 edges to [[_COMMUNITY_ai.js]]
+- 11 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_ChaseGoal]]
+- 9 edges to [[_COMMUNITY_ref_node_assert]]
+- 8 edges to [[_COMMUNITY_Mob]]
+- 6 edges to [[_COMMUNITY_ai-merveilles.js]]
 - 6 edges to [[_COMMUNITY_harness.js]]
 - 5 edges to [[_COMMUNITY_Goal]]
-- 5 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_SlimeGoal]]
-- 3 edges to [[_COMMUNITY_airBox]]
-- 3 edges to [[_COMMUNITY_three]]
 - 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
 - 2 edges to [[_COMMUNITY_FugitiveGoal]]
+- 2 edges to [[_COMMUNITY_SlimeGoal]]
 - 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_Arrow.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_dynamite.test.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_Weather.js]]
-- 1 edge to [[_COMMUNITY_LucineGoal]]
-- 1 edge to [[_COMMUNITY_FletriGoal]]
+- 2 edges to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
+- 1 edge to [[_COMMUNITY_CloudGoal]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
+- 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
+- 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
 - 1 edge to [[_COMMUNITY_BreedGoal]]
-- 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
-- 1 edge to [[_COMMUNITY_IdleLookGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 1 edge to [[_COMMUNITY_potions-lot10.test.js]]
+- 1 edge to [[_COMMUNITY_BarterGoal]]
+- 1 edge to [[_COMMUNITY_Body]]
+- 1 edge to [[_COMMUNITY_BlockReader]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[Mob.js]] - degree 110, connects to 31 communities
-- [[Body.js]] - degree 29, connects to 12 communities
-- [[SOLID]] - degree 13, connects to 10 communities
-- [[IS_LAVA]] - degree 6, connects to 4 communities
-- [[SulfurGoal]] - degree 8, connects to 3 communities
+- [[Mob.js]] - degree 110, connects to 29 communities
+- [[MeleeGoal]] - degree 9, connects to 4 communities
+- [[blockTop()]] - degree 9, connects to 4 communities
+- [[ai-profondeurs.js]] - degree 22, connects to 3 communities
+- [[ShellGoal]] - degree 9, connects to 2 communities

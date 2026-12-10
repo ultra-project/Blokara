@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "noise"
+community: "mobVoices.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/mobVoicesjs
 ---
 
 # shape()
@@ -15,4 +15,4 @@ tags:
 - [[defaultVoice()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

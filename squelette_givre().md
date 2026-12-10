@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "momie"
+community: "retintAll"
 location: "L2614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/momie
+  - community/retintAll
 ---
 
 # squelette_givre()
 
 ## Connections
-- [[mix()_6]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[retint()]] - `calls` [EXTRACTED]
 - [[squelette()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/momie
+#graphify/code #graphify/EXTRACTED #community/retintAll

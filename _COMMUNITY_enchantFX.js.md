@@ -25,8 +25,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[enchantBurstUI()]] - degree 4, connects to 2 communities

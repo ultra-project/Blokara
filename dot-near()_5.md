@@ -18,7 +18,7 @@ tags:
 - [[dot-emptied()]] - `calls` [EXTRACTED]
 - [[dot-lecternFx()]] - `calls` [EXTRACTED]
 - [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 

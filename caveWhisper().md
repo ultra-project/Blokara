@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "noise"
+community: "offline.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/offlinejs
 ---
 
 # caveWhisper()
 
 ## Connections
-- [[dot-update()_42]] - `indirect_call` [INFERRED]
+- [[dot-update()_46]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/offlinejs

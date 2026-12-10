@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "three"
+community: "ItemEntity"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ItemEntity
 ---
 
 # round2()
 
 ## Connections
-- [[dot-serialize()_4]] - `calls` [EXTRACTED]
+- [[dot-serialize()_2]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

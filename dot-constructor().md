@@ -1,17 +1,19 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "main.js"
+community: "constants.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/constantsjs
 ---
 
 # DEFAULT_RENDER_DISTANCE
@@ -15,4 +15,4 @@ tags:
 - [[constants.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

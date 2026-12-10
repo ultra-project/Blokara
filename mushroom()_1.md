@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "frissons.js"
-location: "L11"
+community: "harness.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/harnessjs
 ---
 
 # clamp()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
-- [[buildScreamerFace()]] - `calls` [EXTRACTED]
-- [[composeScreamer()]] - `calls` [EXTRACTED]
-- [[showScreamer()]] - `calls` [EXTRACTED]
+- [[mobArmorModel.js]] - `contains` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/harnessjs

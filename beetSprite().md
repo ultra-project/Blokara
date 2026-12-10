@@ -1,0 +1,25 @@
+---
+source_file: "src/items/icons.js"
+type: "code"
+community: "spritePixels"
+location: "L995"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/spritePixels
+---
+
+# beetSprite()
+
+## Connections
+- [[dot-disc()]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
+- [[cropSprite()]] - `calls` [EXTRACTED]
+- [[curve()]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[leafBlade()_1]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
+- [[sownSeeds()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/spritePixels

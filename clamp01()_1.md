@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/ui/introWater.js"
 type: "code"
 community: "introWater.js"
-location: "L15"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,12 @@ tags:
 # clamp01()
 
 ## Connections
-- [[dot-setProgress()]] - `calls` [EXTRACTED]
-- [[Intro.js]] - `contains` [EXTRACTED]
-- [[easeInOut()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[easeInOut()_1]] - `calls` [EXTRACTED]
+- [[introGate()]] - `calls` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
+- [[smooth()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

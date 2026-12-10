@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6d.test.js"
 type: "code"
-community: "creatures-lot6d.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/blocksjs
 ---
 
 # creatures-lot6d.test.js
@@ -20,7 +20,7 @@ tags:
 - [[GuetteurGoal]] - `imports` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[LOT6D]] - `contains` [EXTRACTED]
 - [[SONIC_CHARGE]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[heartTick()]] - `imports` [EXTRACTED]
 - [[isWatched()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[vibrate()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

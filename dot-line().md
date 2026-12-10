@@ -16,6 +16,9 @@ tags:
 - [[blades()]] - `calls` [INFERRED]
 - [[cropSprite()]] - `calls` [INFERRED]
 - [[drawVegetation()]] - `calls` [INFERRED]
+- [[gourdSprite()]] - `calls` [INFERRED]
+- [[itemSprite()]] - `calls` [INFERRED]
 - [[spritePixels()]] - `calls` [INFERRED]
+- [[wheatSprite()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/spritePixels

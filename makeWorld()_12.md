@@ -1,18 +1,17 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "Vitals"
-location: "L28"
+community: "ref_node_assert"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/ref_node_assert
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_6]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

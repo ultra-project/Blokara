@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "cloudModel"
+community: "sampleFace"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cloudModel
+  - community/sampleFace
 ---
 
 # paintedBox()
 
 ## Connections
 - [[dot-alloc()]] - `calls` [INFERRED]
-- [[dot-set()_4]] - `calls` [INFERRED]
-- [[grain()_1]] - `calls` [EXTRACTED]
+- [[dot-set()_6]] - `calls` [INFERRED]
+- [[grain()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cloudModel
+#graphify/code #graphify/EXTRACTED #community/sampleFace

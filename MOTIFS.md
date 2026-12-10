@@ -1,17 +1,17 @@
 ---
-source_file: "tests/motifs-ornements.test.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "blocks.js"
-location: "L20"
+community: "bannerPatterns.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/bannerPatternsjs
 ---
 
 # MOTIFS
 
 ## Connections
-- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "voltite-machines.js"
+community: "behaviors.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/behaviorsjs
 ---
 
 # useBlock()
@@ -31,13 +31,13 @@ tags:
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
-- [[use()]] - `calls` [EXTRACTED]
-- [[use()_1]] - `calls` [EXTRACTED]
-- [[use()_2]] - `calls` [EXTRACTED]
 - [[use()_3]] - `calls` [EXTRACTED]
+- [[use()]] - `calls` [EXTRACTED]
+- [[use()_2]] - `calls` [EXTRACTED]
+- [[use()_1]] - `calls` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

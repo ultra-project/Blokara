@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/armorTrims.js"
 type: "code"
-community: "armorModel.js"
+community: "bannerPatterns.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/bannerPatternsjs
 ---
 
 # trimAt()
@@ -18,4 +18,4 @@ tags:
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 - [[trimPixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

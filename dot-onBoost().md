@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/elytraFX.js"
 type: "code"
-community: "SHAPE"
+community: "ElytraFX"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/ElytraFX
 ---
 
 # .onBoost()
@@ -16,4 +16,4 @@ tags:
 - [[ElytraFX]] - `method` [EXTRACTED]
 - [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

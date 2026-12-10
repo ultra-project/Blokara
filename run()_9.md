@@ -1,18 +1,18 @@
 ---
 source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "dynamite.test.js"
+community: ".tick"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_36]] - `calls` [INFERRED]
+- [[dot-tick()_1]] - `calls` [INFERRED]
 - [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/tick

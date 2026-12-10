@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "fire.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/firejs
 ---
 
 # ETERNAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fire.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/firejs

@@ -43,13 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_obtention.test.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_gameplayepreuves.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_ref_node_assert]]
 
 ## Top bridge nodes
 - [[commerce.js]] - degree 37, connects to 6 communities
-- [[JOB_TRADES]] - degree 3, connects to 1 community
+- [[JOB_TRADES]] - degree 3, connects to 2 communities

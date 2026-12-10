@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L494"
+location: "L503"
 tags:
   - graphify/code
   - graphify/EXTRACTED
