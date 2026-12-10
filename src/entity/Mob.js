@@ -1181,6 +1181,7 @@ export class Mob {
     if (this.anchor) out.a = [Math.round(this.anchor.x), Math.round(this.anchor.z), this.anchor.radius];
     if (this.name) out.nm = this.name;
     if (this.saddled) out.se = 1;
+    if (this.persistent) out.pe = 1;
     if (this.barding) out.ba = this.barding;
     if (this.wolfArmor) out.wa = this.wolfArmor.damage;
     if (this.trusting) out.tr = 1;
