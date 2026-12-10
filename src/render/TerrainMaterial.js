@@ -1769,8 +1769,10 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         // Planches selon l'essence : nombre de lattes, joints, veinage.
         // Terre : mottes de 2-3 pixels, grains d'humus sombres, grains de sable clairs,
         // petits cailloux gris éclairés par le haut (p.y vers le haut sur les côtés).
+        // Les coordonnées de bloc sont ramenées à une petite période avant le hachage : loin de
+        // l'origine, hash21 perd sa précision (float 32 bits) et dessinerait des rayures.
         vec3 dirtColor(vec3 base, vec2 p, vec2 cell) {
-          vec2 sc = cell * 17.31;
+          vec2 sc = mod(cell, 97.0) * 1.731;
           float g = hash21(p + sc);
           float lump = hash21(floor(p / 3.0) + sc * 0.37);
           float lump2 = hash21(floor((p + 1.0) / 2.0) + sc * 0.71);
@@ -1796,39 +1798,25 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           }
           return c;
         }
-        // Terre labourée, dessus : billons et sillons dans l'axe x, 4 par bloc, un peu sinueux ;
-        // mottes éclairées sur les crêtes, fond des sillons humide et brillant, brins de paille.
+        // Terre labourée, dessus : la même terre grumeleuse que le bloc de terre, creusée de 4 sillons
+        // dans l'axe x. Les bords des billons sont irréguliers (décalés par tronçons de 2-3 pixels),
+        // des mottes retombent dans les sillons, le fond est plus sombre et humide ; rares brins de paille.
         vec3 farmlandTop(vec3 base, vec2 p, vec2 cell) {
-          vec2 sc = cell * 13.17;
-          float g = hash21(p + sc);
-          float seg = floor((p.x + cell.x * 16.0) / 5.0);
-          float wob = floor(hash21(vec2(seg, floor(p.y / 4.0) + cell.y * 4.0)) * 3.0) - 1.0;
-          float wob2 = step(0.8, hash21(vec2(p.x + cell.x * 16.0, cell.y * 4.0 + floor(p.y / 4.0)) + 0.7));
-          float yy = p.y + (abs(wob) > 0.5 && wob2 > 0.5 ? wob : 0.0);
-          float ly = mod(yy, 4.0);
-          float row = floor(yy / 4.0) + cell.y * 4.0;
-          // Profil d'un billon : sillon, versant éclairé, crête, versant à l'ombre.
-          float prof = ly == 0.0 ? 0.56 : ly == 1.0 ? 0.9 : ly == 2.0 ? 1.12 : 0.8;
-          vec3 c = base * prof * mix(0.95, 1.05, g);
-          if (ly == 0.0) {
-            c = base * vec3(0.5, 0.48, 0.5) * mix(0.9, 1.1, g);                   // sillon humide
-            if (g > 0.95) c = base * vec3(0.42, 0.37, 0.34);                       // flaque, terre gorgée d'eau
-          } else {
-            // Mottes 2×2 sur les crêtes et versants : coin clair en haut à gauche, coin sombre en bas à droite.
-            vec2 cq = floor(vec2(p.x + cell.x * 16.0 + row * 1.7, yy) / 2.0);
-            float ch = hash21(cq + 3.3);
-            if (ch > 0.7 && ly >= 1.0) {
-              vec2 lp = mod(vec2(p.x + floor(row * 1.7), yy), 2.0);
-              float k = (lp.x == 0.0 && lp.y == 1.0) ? 1.24 : (lp.x == 1.0 && lp.y == 0.0) ? 0.78 : 1.06;
-              c = base * prof * k * mix(0.96, 1.06, g);
-            }
-            if (g < 0.05) c = base * vec3(0.5, 0.46, 0.44);                       // humus
-            if (ly == 2.0 && g > 0.985) c = mix(base, vec3(0.62, 0.58, 0.54), 0.7);   // gravillon
-          }
-          // Brins de paille et de chaume dans les sillons et sur les versants.
-          float straw = hash21(vec2(floor((p.x + cell.x * 16.0) / 3.0), row) + 9.1);
-          if (straw > 0.965 && (ly == 0.0 || ly == 1.0) && mod(p.x + row, 3.0) != 2.0 && hash21(vec2(row, cell.x) + 2.0) > 0.35)
-            c = mix(vec3(0.72, 0.62, 0.36), vec3(0.58, 0.48, 0.26), step(0.5, g));
+          vec2 wc = mod(cell, 64.0);
+          vec2 sc = wc * 1.317;
+          float g = hash21(p + sc + 0.37);
+          vec3 soil = dirtColor(base, p, cell);
+          float gx = p.x + wc.x * 16.0;
+          float band = floor(p.y / 4.0) + wc.y * 4.0;
+          float off = floor(hash21(vec2(floor(gx / 3.0), band) + 1.7) * 2.0);
+          float ly = mod(p.y + off, 4.0);
+          float prof = ly == 0.0 ? 0.66 : ly == 1.0 ? 0.9 : ly == 2.0 ? 1.06 : 0.86;
+          if (ly == 0.0 && g > 0.72) prof = 0.84;                       // motte tombée dans le sillon
+          if (ly == 2.0 && g < 0.2) prof = 0.94;                        // crête émiettée
+          vec3 c = soil * prof;
+          if (ly == 0.0) c *= vec3(0.92, 0.9, 0.9);                     // fond humide
+          // Brin de paille isolé, posé en biais sur un versant.
+          if (ly <= 1.0 && hash21(p + sc + 9.1) > 0.988) c = vec3(0.74, 0.62, 0.36) * mix(0.85, 1.05, g);
           return c;
         }
         float planks(vec2 plane, vec2 p, vec2 cell, float ess, float grain) {
@@ -1973,7 +1961,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             else {
               // Côtés : terre ordinaire, couche arable plus sombre et humide en haut, au bord irrégulier.
               col = dirtColor(col, p, cell);
-              float topsoil = 13.0 - floor(hash21(vec2(p.x + cell.x * 16.0, cell.y) + 5.0) * 2.0);
+              float topsoil = 13.0 - floor(hash21(vec2(p.x + mod(cell.x, 64.0) * 16.0, mod(cell.y, 64.0)) + 5.0) * 2.0);
               if (bFace == 2.0 && p.y >= topsoil) col *= p.y == 15.0 ? 0.6 : 0.72;
             }
           } else if (bPat == P_SAND) {
