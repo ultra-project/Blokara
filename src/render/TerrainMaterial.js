@@ -1767,6 +1767,70 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           return smoothstep(0.52, 0.6, n);
         }
         // Planches selon l'essence : nombre de lattes, joints, veinage.
+        // Terre : mottes de 2-3 pixels, grains d'humus sombres, grains de sable clairs,
+        // petits cailloux gris éclairés par le haut (p.y vers le haut sur les côtés).
+        vec3 dirtColor(vec3 base, vec2 p, vec2 cell) {
+          vec2 sc = cell * 17.31;
+          float g = hash21(p + sc);
+          float lump = hash21(floor(p / 3.0) + sc * 0.37);
+          float lump2 = hash21(floor((p + 1.0) / 2.0) + sc * 0.71);
+          vec3 c = base * mix(0.82, 1.1, lump) * mix(0.9, 1.07, lump2) * mix(0.94, 1.05, g);
+          if (g > 0.9) c = base * vec3(0.52, 0.47, 0.45);                        // humus
+          else if (g > 0.86) c = base * vec3(0.68, 0.62, 0.58);
+          else if (g < 0.045) c = mix(base, vec3(0.8, 0.68, 0.5), 0.5);          // sable, argile
+          // Cailloux : au plus un par carré de 4×4, 2×1 ou 2×2 pixels.
+          vec2 q = floor(p / 4.0);
+          vec2 lp = p - q * 4.0;
+          float h = hash21(q + sc + 0.5);
+          if (h > 0.9) {
+            vec2 o = floor(vec2(hash21(q + sc + 1.3), hash21(q + sc + 2.9)) * 2.0);
+            vec2 d = lp - o;
+            float tall = step(0.96, h);
+            if (d.x >= 0.0 && d.x <= 1.0 && d.y >= 0.0 && d.y <= tall) {
+              vec3 stone = mix(vec3(0.5, 0.46, 0.4), vec3(0.63, 0.56, 0.46), hash21(q + sc + 4.1));
+              float lit = (d.y == tall && d.x == 0.0) ? 1.28 : (d.y == 0.0 && d.x == 1.0) ? 0.72 : 1.0;
+              c = stone * lit * mix(0.94, 1.06, g);
+            } else if (d.x >= 0.0 && d.x <= 1.0 && d.y == -1.0) {
+              c *= 0.7;                                                           // ombre sous le caillou
+            }
+          }
+          return c;
+        }
+        // Terre labourée, dessus : billons et sillons dans l'axe x, 4 par bloc, un peu sinueux ;
+        // mottes éclairées sur les crêtes, fond des sillons humide et brillant, brins de paille.
+        vec3 farmlandTop(vec3 base, vec2 p, vec2 cell) {
+          vec2 sc = cell * 13.17;
+          float g = hash21(p + sc);
+          float seg = floor((p.x + cell.x * 16.0) / 5.0);
+          float wob = floor(hash21(vec2(seg, floor(p.y / 4.0) + cell.y * 4.0)) * 3.0) - 1.0;
+          float wob2 = step(0.8, hash21(vec2(p.x + cell.x * 16.0, cell.y * 4.0 + floor(p.y / 4.0)) + 0.7));
+          float yy = p.y + (abs(wob) > 0.5 && wob2 > 0.5 ? wob : 0.0);
+          float ly = mod(yy, 4.0);
+          float row = floor(yy / 4.0) + cell.y * 4.0;
+          // Profil d'un billon : sillon, versant éclairé, crête, versant à l'ombre.
+          float prof = ly == 0.0 ? 0.56 : ly == 1.0 ? 0.9 : ly == 2.0 ? 1.12 : 0.8;
+          vec3 c = base * prof * mix(0.95, 1.05, g);
+          if (ly == 0.0) {
+            c = base * vec3(0.5, 0.48, 0.5) * mix(0.9, 1.1, g);                   // sillon humide
+            if (g > 0.95) c = base * vec3(0.42, 0.37, 0.34);                       // flaque, terre gorgée d'eau
+          } else {
+            // Mottes 2×2 sur les crêtes et versants : coin clair en haut à gauche, coin sombre en bas à droite.
+            vec2 cq = floor(vec2(p.x + cell.x * 16.0 + row * 1.7, yy) / 2.0);
+            float ch = hash21(cq + 3.3);
+            if (ch > 0.7 && ly >= 1.0) {
+              vec2 lp = mod(vec2(p.x + floor(row * 1.7), yy), 2.0);
+              float k = (lp.x == 0.0 && lp.y == 1.0) ? 1.24 : (lp.x == 1.0 && lp.y == 0.0) ? 0.78 : 1.06;
+              c = base * prof * k * mix(0.96, 1.06, g);
+            }
+            if (g < 0.05) c = base * vec3(0.5, 0.46, 0.44);                       // humus
+            if (ly == 2.0 && g > 0.985) c = mix(base, vec3(0.62, 0.58, 0.54), 0.7);   // gravillon
+          }
+          // Brins de paille et de chaume dans les sillons et sur les versants.
+          float straw = hash21(vec2(floor((p.x + cell.x * 16.0) / 3.0), row) + 9.1);
+          if (straw > 0.965 && (ly == 0.0 || ly == 1.0) && mod(p.x + row, 3.0) != 2.0 && hash21(vec2(row, cell.x) + 2.0) > 0.35)
+            c = mix(vec3(0.72, 0.62, 0.36), vec3(0.58, 0.48, 0.26), step(0.5, g));
+          return c;
+        }
         float planks(vec2 plane, vec2 p, vec2 cell, float ess, float grain) {
           float board = floor(p.y / 4.0);
           float ly = mod(p.y, 4.0);
@@ -1890,18 +1954,28 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           } else if (bPat == P_SPECKLE) {
             detail = mix(0.72, 1.22, grain) * (0.9 + 0.2 * coarse);
           } else if (bPat == P_DIRT) {
-            detail = mix(0.84, 1.12, grain) * (0.95 + 0.1 * coarse);
+            col = dirtColor(col, p, cell);
+            detail = 1.0;
           } else if (bPat == P_GRASS) {
             float tuft = valueNoise(plane * 1.5);
-            col *= mix(vec3(0.92, 1.0, 0.88), vec3(1.05, 1.0, 0.95), tuft);
-            if (bFace == 2.0) {
-              float edge = 1.0 - (2.0 + floor(hash21(vec2(texel.x, cell.y)) * 3.0)) / 16.0;
-              if (f.y > edge) col = vec3(0.37, 0.68, 0.23);
-            }
             detail = mix(0.93, 1.07, grain);
+            if (bFace == 2.0) {
+              // Côté : la même terre que le bloc de terre, sous une frange d'herbe irrégulière.
+              float edge = 1.0 - (2.0 + floor(hash21(vec2(texel.x, cell.y)) * 3.0)) / 16.0;
+              if (f.y > edge) col = vec3(0.37, 0.68, 0.23) * mix(vec3(0.92, 1.0, 0.88), vec3(1.05, 1.0, 0.95), tuft);
+              else { col = dirtColor(col, p, cell); detail = 1.0; if (f.y > edge - 1.0 / 16.0) col *= 0.78; }
+            } else {
+              col *= mix(vec3(0.92, 1.0, 0.88), vec3(1.05, 1.0, 0.95), tuft);
+            }
           } else if (bPat == P_FARMLAND) {
-            detail = mix(0.88, 1.1, grain);
-            if (bFace == 0.0 && fract(plane.y * 4.0) < 0.25) detail *= 0.7;
+            detail = 1.0;
+            if (bFace == 0.0) col = farmlandTop(col, p, cell);
+            else {
+              // Côtés : terre ordinaire, couche arable plus sombre et humide en haut, au bord irrégulier.
+              col = dirtColor(col, p, cell);
+              float topsoil = 13.0 - floor(hash21(vec2(p.x + cell.x * 16.0, cell.y) + 5.0) * 2.0);
+              if (bFace == 2.0 && p.y >= topsoil) col *= p.y == 15.0 ? 0.6 : 0.72;
+            }
           } else if (bPat == P_SAND) {
             detail = mix(0.94, 1.06, grain) * (0.96 + 0.08 * valueNoise(plane * 3.0));
           } else if (bPat == P_SANDSTONE) {
