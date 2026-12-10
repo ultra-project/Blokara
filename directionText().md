@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "ref_node_assert"
-location: "L1987"
+location: "L1992"
 tags:
   - graphify/code
   - graphify/EXTRACTED

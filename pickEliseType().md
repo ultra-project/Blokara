@@ -2,7 +2,7 @@
 source_file: "src/entity/spawning.js"
 type: "code"
 community: "EntityManager.js"
-location: "L372"
+location: "L373"
 tags:
   - graphify/code
   - graphify/EXTRACTED

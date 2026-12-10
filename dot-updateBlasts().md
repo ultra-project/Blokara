@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: ".tick"
-location: "L1412"
+location: "L1415"
 tags:
   - graphify/code
   - graphify/EXTRACTED

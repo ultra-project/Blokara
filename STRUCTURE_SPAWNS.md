@@ -2,7 +2,7 @@
 source_file: "src/entity/spawning.js"
 type: "code"
 community: "ref_node_assert"
-location: "L256"
+location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED

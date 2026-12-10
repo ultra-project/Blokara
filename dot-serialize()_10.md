@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "Vehicle"
-location: "L1882"
+location: "L1886"
 tags:
   - graphify/code
   - graphify/INFERRED
