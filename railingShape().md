@@ -2,7 +2,7 @@
 source_file: "src/world/railing.js"
 type: "code"
 community: "railing.js"
-location: "L123"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
