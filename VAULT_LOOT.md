@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "gameplay/epreuves.js"
+community: "withState"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/withState
 ---
 
 # VAULT_LOOT
@@ -15,4 +15,4 @@ tags:
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/withState

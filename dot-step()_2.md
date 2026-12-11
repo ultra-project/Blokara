@@ -1,19 +1,27 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Quality.js"
-location: "L117"
+community: ".applyPhysics"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/applyPhysics
 ---
 
 # .step()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[dot-tick()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[dot-applyInput()]] - `calls` [EXTRACTED]
+- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
+- [[dot-ride()]] - `calls` [EXTRACTED]
+- [[dot-stopGliding()]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-updateActions()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/applyPhysics

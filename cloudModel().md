@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "mix"
-location: "L4427"
+location: "L4428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[grain()_2]] - `calls` [EXTRACTED]
 - [[mix()_3]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[nuageon()]] - `calls` [EXTRACTED]
 - [[nuageonnet()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]

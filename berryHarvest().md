@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nature.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # berryHarvest()
@@ -15,4 +15,4 @@ tags:
 - [[nature.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

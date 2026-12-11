@@ -1,20 +1,18 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # mobVoices.js
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[ALIASES]] - code - src/audio/mobVoices.js
-- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[VOICES]] - code - src/audio/mobVoices.js
 - [[clack()]] - code - src/audio/mobVoices.js
 - [[defaultVoice()]] - code - src/audio/mobVoices.js
 - [[hash01()]] - code - src/audio/mobVoices.js
-- [[hiss()]] - code - src/audio/mobVoices.js
 - [[mobVoice()]] - code - src/audio/mobVoices.js
 - [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[shape()]] - code - src/audio/mobVoices.js
@@ -29,10 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_synth.js]]
-- 4 edges to [[_COMMUNITY_frissons.js]]
+- 15 edges to [[_COMMUNITY_synth.js]]
 - 4 edges to [[_COMMUNITY_audio.test.js]]
-- 4 edges to [[_COMMUNITY_ref_node_assert]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_frissons.js]]
 - 2 edges to [[_COMMUNITY_offline.js]]
 
 ## Top bridge nodes

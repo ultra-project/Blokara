@@ -1,12 +1,12 @@
 ---
 source_file: "tests/passage.test.js"
 type: "code"
-community: "blocks.js"
+community: "passage.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/passagetestjs
 ---
 
 # passage.test.js
@@ -24,7 +24,7 @@ tags:
 - [[LYRETTE_CONN]] - `imports` [EXTRACTED]
 - [[PASSAGE]] - `imports` [EXTRACTED]
 - [[PEARL]] - `imports` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockBroken()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -32,11 +32,11 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[eyeTarget()]] - `imports` [EXTRACTED]
-- [[fakePlayer()_3]] - `contains` [EXTRACTED]
-- [[fakeWorld()_3]] - `contains` [EXTRACTED]
+- [[fakePlayer()_5]] - `contains` [EXTRACTED]
+- [[fakeWorld()_4]] - `contains` [EXTRACTED]
 - [[fruitTeleport()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[growLyrette()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_13]] - `contains` [EXTRACTED]
+- [[run()_5]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[stationModels.js]] - `imports_from` [EXTRACTED]
 - [[tickPassage()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[vec()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

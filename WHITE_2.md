@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/balise.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L36"
+community: "mesher.js"
+location: "L814"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/mesherjs
 ---
 
 # WHITE
 
 ## Connections
-- [[balise.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

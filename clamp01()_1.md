@@ -1,23 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "introWater.js"
-location: "L40"
+community: "TrialFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/TrialFX
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[easeInOut()_1]] - `calls` [EXTRACTED]
-- [[introGate()]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

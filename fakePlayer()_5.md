@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "Player.js"
-location: "L56"
+community: "passage.test.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/passagetestjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

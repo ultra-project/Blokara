@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L49"
+community: "BLOCK"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

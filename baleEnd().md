@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
-location: "L153"
+community: "blockTextures.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # baleEnd()
@@ -17,4 +17,4 @@ tags:
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "PotionFX"
-location: "L356"
+community: "explosionFX.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

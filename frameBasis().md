@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PortalOpening"
-location: "L54"
+community: "portalOpening.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portalOpeningjs
 ---
 
 # frameBasis()
 
 ## Connections
-- [[dot-start()_21]] - `calls` [EXTRACTED]
+- [[dot-start()_25]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

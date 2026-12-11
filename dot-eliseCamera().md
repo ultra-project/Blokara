@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PortalOpening"
-location: "L804"
+community: "portalOpening.js"
+location: "L811"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portalOpeningjs
 ---
 
 # .eliseCamera()
@@ -19,4 +19,4 @@ tags:
 - [[phase()_1]] - `calls` [EXTRACTED]
 - [[smooth()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

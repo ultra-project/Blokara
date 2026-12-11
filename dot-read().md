@@ -12,7 +12,7 @@ tags:
 # .read()
 
 ## Connections
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
+- [[dot-constructor()_52]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1219"
+community: "mesher.js"
+location: "L1240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/mesherjs
 ---
 
 # pushStation()
@@ -21,4 +21,4 @@ tags:
 - [[stationOffset()]] - `calls` [EXTRACTED]
 - [[stationRole()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

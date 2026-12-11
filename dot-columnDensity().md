@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "hash2D"
+community: "blockIndex"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/blockIndex
 ---
 
 # .columnDensity()
@@ -19,4 +19,4 @@ tags:
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[bilerp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/blockIndex

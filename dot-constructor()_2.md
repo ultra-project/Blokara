@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "TrialFX"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "Fireball.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

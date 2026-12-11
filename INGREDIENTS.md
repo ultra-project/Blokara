@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "events.js"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/eventsjs
 ---
 
 # INGREDIENTS
@@ -18,4 +18,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

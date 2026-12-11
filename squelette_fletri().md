@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "vnoise"
-location: "L1240"
+location: "L1241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[biped()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 

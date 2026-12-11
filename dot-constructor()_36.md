@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "WaterMaterial.js"
-location: "L6"
+community: "GoHomeGoal"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/GoHomeGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/GoHomeGoal

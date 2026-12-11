@@ -9,13 +9,13 @@ members: 9
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-constructor()_51]] - code - src/ui/Minimap.js
+- [[dot-constructor()_39]] - code - src/ui/Minimap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-setEnabled()]] - code - src/ui/Minimap.js
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_24]] - code - src/ui/Minimap.js
+- [[dot-update()_21]] - code - src/ui/Minimap.js
 - [[Minimap]] - code - src/ui/Minimap.js
 
 ## Live Query (requires Dataview plugin)

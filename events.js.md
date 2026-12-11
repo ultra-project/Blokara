@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "blocks.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/eventsjs
 ---
 
 # events.js
@@ -26,6 +26,7 @@ tags:
 - [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[abattage.test.js]] - `imports_from` [EXTRACTED]
 - [[ai-illageois.js]] - `imports_from` [EXTRACTED]
+- [[ai-ioanna.js]] - `imports_from` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
 - [[ai-profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
@@ -66,6 +67,8 @@ tags:
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[listeners]] - `contains` [EXTRACTED]
 - [[livres.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -106,4 +109,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

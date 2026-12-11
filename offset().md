@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "buildGoals"
+community: "Mob.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # offset()
 
 ## Connections
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
-- [[dot-tick()_34]] - `calls` [EXTRACTED]
+- [[dot-tick()_36]] - `calls` [EXTRACTED]
+- [[dot-tick()_37]] - `calls` [EXTRACTED]
+- [[dot-tick()_21]] - `calls` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

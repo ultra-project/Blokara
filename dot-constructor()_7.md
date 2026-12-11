@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/Weather.js"
 type: "code"
 community: "WeatherState"
-location: "L60"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

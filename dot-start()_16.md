@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "LucineGoal"
 location: "L787"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/LucineGoal
 ---
 
 # .start()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

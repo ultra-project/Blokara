@@ -1,25 +1,20 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "PortalOpening"
-location: "L374"
+community: "passage.js"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/passagejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/passagejs

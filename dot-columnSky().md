@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "BlockReader"
+community: "Blast.js"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Blastjs
 ---
 
 # .columnSky()
 
 ## Connections
 - [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Blastjs

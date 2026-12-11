@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "buildGoals"
-location: "L306"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Hudjs

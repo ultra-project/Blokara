@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/stackIcons.js"
+source_file: "tests/elise-ville.test.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L9"
+community: "elise-ville.test.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/elise-villetestjs
 ---
 
 # cache
 
 ## Connections
-- [[stackIcons.js]] - `contains` [EXTRACTED]
+- [[elise-ville.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/elise-villetestjs

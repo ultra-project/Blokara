@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "survie.test.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/survietestjs

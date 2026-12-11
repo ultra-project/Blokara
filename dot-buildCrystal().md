@@ -12,7 +12,7 @@ tags:
 # .buildCrystal()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
 - [[PassageFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/passagejs

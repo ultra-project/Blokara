@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "ChunkWriter"
-location: "L63"
+community: "Fireball.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

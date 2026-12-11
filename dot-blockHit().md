@@ -15,6 +15,6 @@ tags:
 - [[dot-chip()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_6]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lightAt

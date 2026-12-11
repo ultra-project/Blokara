@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "introWater.js"
-location: "L155"
+community: "Quality.js"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Qualityjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

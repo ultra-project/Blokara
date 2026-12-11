@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ChaseGoal"
-location: "L83"
+community: "ai.js"
+location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[MeleeGoal]] - `method` [EXTRACTED]
+- [[heightOf()]] - `calls` [EXTRACTED]
+- [[widthOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

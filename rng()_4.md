@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "texTile"
-location: "L32"
+community: "t"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/t
 ---
 
 # rng()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[texTile()]] - `calls` [EXTRACTED]
+- [[BookScreen.js]] - `contains` [EXTRACTED]
+- [[leatherTexture()_1]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/t

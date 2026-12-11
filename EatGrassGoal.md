@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "EatGrassGoal"
+community: "Goal"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/Goal
 ---
 
 # EatGrassGoal
 
 ## Connections
-- [[dot-canContinue()_6]] - `method` [EXTRACTED]
+- [[dot-canContinue()_7]] - `method` [EXTRACTED]
 - [[dot-canStart()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_52]] - `method` [EXTRACTED]
+- [[dot-constructor()_60]] - `method` [EXTRACTED]
 - [[dot-grassAt()]] - `method` [EXTRACTED]
-- [[dot-start()_7]] - `method` [EXTRACTED]
-- [[dot-stop()_7]] - `method` [EXTRACTED]
-- [[dot-tick()_16]] - `method` [EXTRACTED]
+- [[dot-start()_11]] - `method` [EXTRACTED]
+- [[dot-stop()_10]] - `method` [EXTRACTED]
+- [[dot-tick()_11]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/Goal

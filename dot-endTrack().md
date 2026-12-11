@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio.test.js"
+community: "MusicDirector"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/MusicDirector
 ---
 
 # .endTrack()
 
 ## Connections
 - [[dot-playTrack()]] - `calls` [EXTRACTED]
-- [[dot-stop()_25]] - `calls` [EXTRACTED]
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-stop()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/MusicDirector

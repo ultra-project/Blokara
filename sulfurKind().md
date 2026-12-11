@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: ".restore"
+community: "ai-merveilles.js"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/ai-merveillesjs
 ---
 
 # sulfurKind()
@@ -15,4 +15,4 @@ tags:
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/Experience

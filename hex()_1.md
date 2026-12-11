@@ -1,29 +1,20 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "hex"
-location: "L26"
+community: "flowerSprites.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hex
+  - community/flowerSpritesjs
 ---
 
 # hex()
 
 ## Connections
-- [[bee()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[hiveBody()]] - `calls` [EXTRACTED]
-- [[hiveBottom()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[kelpEnd()]] - `calls` [EXTRACTED]
-- [[kelpSide()]] - `calls` [EXTRACTED]
-- [[nestBottom()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[nestPaper()]] - `calls` [EXTRACTED]
-- [[nestTop()]] - `calls` [EXTRACTED]
-- [[reefStone()]] - `calls` [EXTRACTED]
+- [[drawBlackRose()]] - `calls` [EXTRACTED]
+- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
+- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hex
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

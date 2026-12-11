@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "mul"
-location: "L833"
+location: "L834"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[eyes()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[villageois_zombie()]] - `calls` [EXTRACTED]
 

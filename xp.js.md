@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "survival.js"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/survietestjs
 ---
 
 # xp.js
@@ -17,6 +17,7 @@ tags:
 - [[ORE_XP]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[SMELT_XP]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[mobXp()]] - `contains` [EXTRACTED]
 - [[newSeed()]] - `contains` [EXTRACTED]
 - [[oreXp()]] - `contains` [EXTRACTED]
@@ -26,4 +27,4 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[totalForLevel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

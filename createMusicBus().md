@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio.test.js"
+community: "MusicDirector"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/MusicDirector
 ---
 
 # createMusicBus()
@@ -17,4 +17,4 @@ tags:
 - [[offline.js]] - `imports` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/MusicDirector

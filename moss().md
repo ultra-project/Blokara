@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
-location: "L480"
+community: "blockTextures.js"
+location: "L481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # moss()
@@ -17,4 +17,4 @@ tags:
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

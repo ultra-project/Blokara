@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "ExplosionFX"
-location: "L132"
+community: "Experience"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/Experience
 ---
 
 # .add()
 
 ## Connections
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-explode()]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[dot-drain()]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/Experience

@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager.js"
-location: "L1462"
+location: "L1478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .updateItems()
 
 ## Connections
-- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_48]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canMergeStacks()]] - `calls` [EXTRACTED]
 - [[mergeStacks()]] - `calls` [EXTRACTED]

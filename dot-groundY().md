@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
-location: "L1547"
+community: "EntityManager"
+location: "L1570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/EntityManager
 ---
 
 # .groundY()
@@ -17,4 +17,4 @@ tags:
 - [[dot-surfaceY()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

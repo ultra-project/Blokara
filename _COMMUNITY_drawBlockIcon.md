@@ -1,21 +1,19 @@
 ---
 type: community
-members: 35
+members: 37
 ---
 
 # drawBlockIcon
 
-**Members:** 35 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[CHEST_KINDS()]] - code - src/items/icons.js
-- [[badgeRows()]] - code - src/items/icons.js
 - [[beaconCorePixel()]] - code - src/items/icons.js
 - [[blockFacePixels()]] - code - src/items/icons.js
 - [[blockPixel()]] - code - src/items/icons.js
 - [[chestPixel()]] - code - src/items/icons.js
 - [[doorWindow()]] - code - src/items/icons.js
-- [[drawBadge()]] - code - src/items/icons.js
 - [[drawBeaconIcon()]] - code - src/items/icons.js
 - [[drawBlock()]] - code - src/items/icons.js
 - [[drawBlockIcon()]] - code - src/items/icons.js
@@ -26,6 +24,7 @@ members: 35
 - [[drawIsoBoxes()]] - code - src/items/icons.js
 - [[drawLadder()]] - code - src/items/icons.js
 - [[drawLantern()]] - code - src/items/icons.js
+- [[drawMask()]] - code - src/items/icons.js
 - [[drawPaintedTile()]] - code - src/items/icons.js
 - [[drawPane()]] - code - src/items/icons.js
 - [[drawShellIcon()]] - code - src/items/icons.js
@@ -39,8 +38,11 @@ members: 35
 - [[hashPix()]] - code - src/items/icons.js
 - [[iso()]] - code - src/items/icons.js
 - [[rgbArr()]] - code - src/items/icons.js
+- [[shade()_1]] - code - src/items/icons.js
 - [[shellPixel()]] - code - src/items/icons.js
+- [[stationPixel()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
+- [[texPixel()]] - code - src/world/blockTextures.js
 - [[texPixelA()]] - code - src/world/blockTextures.js
 - [[workbenchPixel()]] - code - src/items/icons.js
 
@@ -52,26 +54,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_itemsicons.js]]
-- 4 edges to [[_COMMUNITY_stationAnimations.js]]
+- 40 edges to [[_COMMUNITY_itemsicons.js]]
+- 5 edges to [[_COMMUNITY_mesher.js]]
+- 4 edges to [[_COMMUNITY_blockTextures.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_spritePixels]]
 - 3 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 3 edges to [[_COMMUNITY_potions-lot10.test.js]]
 - 3 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_shellBoxes.js]]
-- 2 edges to [[_COMMUNITY_texTile]]
 - 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_textures.test.js]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_explosiveTexture.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
+- 1 edge to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
 
 ## Top bridge nodes
 - [[drawBlockIcon()]] - degree 18, connects to 5 communities
-- [[drawIcon()]] - degree 12, connects to 5 communities
+- [[drawIcon()]] - degree 12, connects to 4 communities
 - [[drawWorkbenchIcon()]] - degree 8, connects to 4 communities
-- [[hashPix()]] - degree 14, connects to 3 communities
-- [[blockPixel()]] - degree 9, connects to 3 communities
+- [[blockFacePixels()]] - degree 7, connects to 3 communities
+- [[shellPixel()]] - degree 6, connects to 3 communities

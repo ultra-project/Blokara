@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "gameplay/epreuves.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/withState
 ---
 
 # gameplay/epreuves.js
@@ -34,7 +34,7 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[freeSpot()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[h()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[key()_7]] - `contains` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[vaultLoot()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/withState

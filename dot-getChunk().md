@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # .getChunk()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-isChunkReadyAt()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[dot-setBlock()]] - `calls` [EXTRACTED]
 - [[dot-setHidden()]] - `calls` [EXTRACTED]
 - [[dot-spawnProgress()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

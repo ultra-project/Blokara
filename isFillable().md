@@ -2,7 +2,7 @@
 source_file: "src/gameplay/portal.js"
 type: "code"
 community: "portal.js"
-location: "L19"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[findFrame()]] - `calls` [EXTRACTED]
+- [[floorFrameAt()]] - `calls` [EXTRACTED]
 - [[isAnyPortal()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
-location: "L591"
+community: "Player"
+location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Player
 ---
 
 # .startGliding()
@@ -15,4 +15,4 @@ tags:
 - [[dot-onKeyPress()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Player

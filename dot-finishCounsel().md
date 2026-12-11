@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".interact"
-location: "L956"
+community: "EntityManager"
+location: "L972"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/interact
+  - community/EntityManager
 ---
 
 # .finishCounsel()
@@ -17,4 +17,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[rollCounsel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/interact
+#graphify/code #graphify/EXTRACTED #community/EntityManager

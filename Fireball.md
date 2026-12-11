@@ -1,29 +1,29 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Fireball"
-location: "L17"
+community: "Fireball.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Fireballjs
 ---
 
 # Fireball
 
 ## Connections
-- [[dot-attach()]] - `method` [EXTRACTED]
-- [[dot-constructor()_40]] - `method` [EXTRACTED]
+- [[dot-attach()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_142]] - `method` [EXTRACTED]
 - [[dot-deflect()]] - `method` [EXTRACTED]
-- [[dot-detach()]] - `method` [EXTRACTED]
+- [[dot-detach()_4]] - `method` [EXTRACTED]
 - [[dot-impact()_2]] - `method` [EXTRACTED]
 - [[dot-radius()]] - `method` [EXTRACTED]
-- [[dot-render()_1]] - `method` [EXTRACTED]
+- [[dot-render()_10]] - `method` [EXTRACTED]
 - [[dot-shootFireball()]] - `calls` [EXTRACTED]
-- [[dot-tick()_8]] - `method` [EXTRACTED]
+- [[dot-tick()_55]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `contains` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

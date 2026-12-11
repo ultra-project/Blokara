@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L73"
+community: "EntityManager.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/EntityManagerjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

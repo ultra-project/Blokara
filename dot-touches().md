@@ -12,7 +12,7 @@ tags:
 # .touches()
 
 ## Connections
-- [[dot-place()_3]] - `calls` [INFERRED]
+- [[dot-place()_2]] - `calls` [INFERRED]
 - [[dot-place()_4]] - `calls` [INFERRED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 

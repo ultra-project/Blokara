@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L2122"
+location: "L2123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -22,7 +22,7 @@ tags:
 - [[fouisseur()]] - `calls` [EXTRACTED]
 - [[grenouille()]] - `calls` [EXTRACTED]
 - [[lama()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 - [[mule()]] - `calls` [EXTRACTED]
 - [[ocelot()]] - `calls` [EXTRACTED]
 - [[panda()]] - `calls` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

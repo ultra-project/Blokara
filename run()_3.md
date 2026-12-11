@@ -1,18 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: ".tick"
-location: "L68"
+community: "blocks.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/blocksjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_1]] - `calls` [INFERRED]
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/blocksjs

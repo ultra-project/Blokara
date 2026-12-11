@@ -1,27 +1,27 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "PotionFX"
-location: "L22"
+community: "explosionFX.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/explosionFXjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[dot-brewLonger()]] - `calls` [EXTRACTED]
-- [[dot-brewStronger()]] - `calls` [EXTRACTED]
-- [[dot-omen()]] - `calls` [EXTRACTED]
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[dot-show()_4]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-core()]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[dustRing()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[fireball()]] - `calls` [EXTRACTED]
+- [[mushroom()_1]] - `calls` [EXTRACTED]
+- [[rubble()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

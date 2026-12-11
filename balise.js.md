@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "balise.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/balisejs
 ---
 
 # balise.js
@@ -23,7 +23,7 @@ tags:
 - [[SCAN_SECONDS]] - `contains` [EXTRACTED]
 - [[SECONDARY]] - `contains` [EXTRACTED]
 - [[TRACK_DISTANCE]] - `contains` [EXTRACTED]
-- [[WHITE_2]] - `contains` [EXTRACTED]
+- [[WHITE_1]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports_from` [EXTRACTED]
 - [[beaconBeams.js]] - `imports_from` [EXTRACTED]
 - [[beaconEffects()]] - `contains` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[tracked]] - `contains` [EXTRACTED]
 - [[validChoice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

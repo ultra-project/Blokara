@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "buildGoals"
+community: "Mob.js"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # LaserGoal
 
 ## Connections
-- [[dot-constructor()_132]] - `method` [EXTRACTED]
-- [[dot-tick()_50]] - `method` [EXTRACTED]
+- [[dot-constructor()_113]] - `method` [EXTRACTED]
+- [[dot-tick()_34]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]
 - [[ai-illageois.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

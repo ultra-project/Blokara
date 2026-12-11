@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "EnchantTables"
-location: "L419"
+community: "beaconBeams.js"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/beaconBeamsjs
 ---
 
 # .buildRig()
 
 ## Connections
-- [[dot-acquire()_1]] - `calls` [EXTRACTED]
+- [[dot-activate()]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_12]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
-- [[buildEnchantBook()]] - `calls` [EXTRACTED]
-- [[sharedResources()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[frameMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

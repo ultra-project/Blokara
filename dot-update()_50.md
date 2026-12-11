@@ -21,7 +21,7 @@ tags:
 - [[dot-updatePose()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()_2]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()]] - `calls` [INFERRED]
 - [[impactTime()]] - `calls` [EXTRACTED]
 - [[isEnchanted()]] - `calls` [EXTRACTED]
 

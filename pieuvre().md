@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "vnoise"
-location: "L2479"
+location: "L2480"
 tags:
   - graphify/code
   - graphify/EXTRACTED

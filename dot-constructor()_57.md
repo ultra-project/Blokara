@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "sampleFace"
-location: "L42"
+community: "getItem"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/getItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/getItem

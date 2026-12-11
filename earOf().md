@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "mul"
-location: "L1519"
+location: "L1520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[person()]] - `calls` [EXTRACTED]
 - [[skinOf()]] - `calls` [EXTRACTED]
 

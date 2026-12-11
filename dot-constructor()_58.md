@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "BlockEntities"
-location: "L70"
+community: "Goal"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntities
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntities
+#graphify/code #graphify/EXTRACTED #community/Goal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "textures.test.js"
-location: "L735"
+community: "blockTextures.js"
+location: "L738"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/blockTexturesjs
 ---
 
 # texAlpha()
@@ -17,4 +17,4 @@ tags:
 - [[texPixelA()]] - `calls` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "TemptGoal"
-location: "L228"
+community: "main.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/mainjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/mainjs

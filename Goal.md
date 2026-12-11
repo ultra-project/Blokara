@@ -12,12 +12,12 @@ tags:
 # Goal
 
 ## Connections
-- [[dot-canContinue()_23]] - `method` [EXTRACTED]
-- [[dot-canStart()_27]] - `method` [EXTRACTED]
-- [[dot-constructor()_110]] - `method` [EXTRACTED]
-- [[dot-start()_27]] - `method` [EXTRACTED]
-- [[dot-stop()_28]] - `method` [EXTRACTED]
-- [[dot-tick()_40]] - `method` [EXTRACTED]
+- [[dot-canContinue()_9]] - `method` [EXTRACTED]
+- [[dot-canStart()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_62]] - `method` [EXTRACTED]
+- [[dot-start()_12]] - `method` [EXTRACTED]
+- [[dot-stop()_12]] - `method` [EXTRACTED]
+- [[dot-tick()_13]] - `method` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `inherits` [EXTRACTED]
 - [[BarterGoal]] - `inherits` [EXTRACTED]
 - [[BossGoal]] - `inherits` [EXTRACTED]
@@ -26,6 +26,7 @@ tags:
 - [[CloudGoal]] - `inherits` [EXTRACTED]
 - [[CopperGolemGoal]] - `inherits` [EXTRACTED]
 - [[CounselGoal]] - `inherits` [EXTRACTED]
+- [[DivaGoal]] - `inherits` [EXTRACTED]
 - [[EatGrassGoal]] - `inherits` [EXTRACTED]
 - [[FletriGoal]] - `inherits` [EXTRACTED]
 - [[FlyGoal]] - `inherits` [EXTRACTED]
@@ -51,6 +52,7 @@ tags:
 - [[TemptGoal]] - `inherits` [EXTRACTED]
 - [[WanderGoal]] - `inherits` [EXTRACTED]
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
+- [[ai-ioanna.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 

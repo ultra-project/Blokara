@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "vnoise"
-location: "L19"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -64,7 +64,7 @@ tags:
 - [[lepisme()]] - `calls` [EXTRACTED]
 - [[loup()]] - `calls` [EXTRACTED]
 - [[mite_ombre()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 - [[momie()]] - `calls` [EXTRACTED]
 - [[moussard()]] - `calls` [EXTRACTED]
 - [[mouton()]] - `calls` [EXTRACTED]

@@ -12,9 +12,9 @@ tags:
 # waterfallLevel()
 
 ## Connections
-- [[dot-update()_46]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
-- [[smooth()_6]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offlinejs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-scream()]] - `indirect_call` [INFERRED]
-- [[echo()]] - `calls` [EXTRACTED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]

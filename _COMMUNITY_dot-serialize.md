@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[dot-serialize()_4]] - code - src/gameplay/xp.js
-- [[dot-serialize()_5]] - code - src/items/Inventory.js
-- [[dot-serialize()_6]] - code - src/player/Player.js
-- [[dot-serialize()_7]] - code - src/player/Vitals.js
+- [[dot-serialize()_3]] - code - src/gameplay/xp.js
+- [[dot-serialize()_4]] - code - src/items/Inventory.js
+- [[dot-serialize()_5]] - code - src/player/Player.js
+- [[dot-serialize()_6]] - code - src/player/Vitals.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Experience]]
 
 ## Top bridge nodes
-- [[dot-serialize()_6]] - degree 4, connects to 1 community
+- [[dot-serialize()_5]] - degree 4, connects to 1 community
+- [[dot-serialize()_3]] - degree 2, connects to 1 community
 - [[dot-serialize()_4]] - degree 2, connects to 1 community
-- [[dot-serialize()_5]] - degree 2, connects to 1 community
-- [[dot-serialize()_7]] - degree 2, connects to 1 community
+- [[dot-serialize()_6]] - degree 2, connects to 1 community

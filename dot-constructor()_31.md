@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "VolumeSettings"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/VolumeSettings
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

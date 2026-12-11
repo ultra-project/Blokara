@@ -24,7 +24,7 @@ tags:
 - [[buildEnchantBook()]] - `imports` [EXTRACTED]
 - [[enchantGlint.js]] - `imports_from` [EXTRACTED]
 - [[enchantTable.js]] - `imports_from` [EXTRACTED]
-- [[fakeWorld()_6]] - `contains` [EXTRACTED]
+- [[fakeWorld()_5]] - `contains` [EXTRACTED]
 - [[isEnchanted()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[poseEnchantBook()]] - `imports` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[removeGlint()]] - `imports` [EXTRACTED]
 - [[rune()]] - `imports` [EXTRACTED]
-- [[setup()_6]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

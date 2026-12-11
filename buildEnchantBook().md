@@ -12,7 +12,7 @@ tags:
 # buildEnchantBook()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[buildFlipPage()]] - `calls` [EXTRACTED]
 - [[buildLeaf()]] - `calls` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]

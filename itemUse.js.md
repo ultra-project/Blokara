@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "blocks.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/eventsjs
 ---
 
 # itemUse.js
@@ -32,6 +32,8 @@ tags:
 - [[elytres.test.js]] - `dynamic_import` [EXTRACTED]
 - [[farming.js]] - `imports_from` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
 - [[livres.js]] - `imports_from` [EXTRACTED]
 - [[lookedAtLiquid()]] - `contains` [EXTRACTED]
@@ -52,4 +54,4 @@ tags:
 - [[useItem()]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "textures.test.js"
-location: "L22"
+community: "constants.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/constantsjs
 ---
 
 # TEX_DRAWS
@@ -16,4 +16,4 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "texTile"
-location: "L102"
+community: "blockTextures.js"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/blockTexturesjs
 ---
 
 # .getA()
@@ -15,4 +15,4 @@ tags:
 - [[Tile]] - `method` [EXTRACTED]
 - [[W()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

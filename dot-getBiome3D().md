@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L282"
+community: "IoannaGenerator"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/IoannaGenerator
 ---
 
 # .getBiome3D()
 
 ## Connections
 - [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

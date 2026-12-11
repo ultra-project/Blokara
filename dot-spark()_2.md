@@ -15,9 +15,9 @@ tags:
 - [[dot-add()_5]] - `calls` [EXTRACTED]
 - [[dot-grab()]] - `calls` [EXTRACTED]
 - [[dot-land()_1]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_2]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

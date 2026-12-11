@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L8"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -84,7 +84,7 @@ tags:
 - [[loup()]] - `calls` [EXTRACTED]
 - [[lucine()]] - `calls` [EXTRACTED]
 - [[meduse()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 - [[momie()]] - `calls` [EXTRACTED]
 - [[moussard()]] - `calls` [EXTRACTED]
 - [[mouton()]] - `calls` [EXTRACTED]

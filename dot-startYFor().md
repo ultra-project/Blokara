@@ -12,7 +12,7 @@ tags:
 # .startYFor()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[Minimap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Minimap

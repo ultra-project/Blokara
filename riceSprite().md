@@ -12,7 +12,7 @@ tags:
 # riceSprite()
 
 ## Connections
-- [[dot-set()_8]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[WORKBENCH_ROLE]] - `calls` [EXTRACTED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]

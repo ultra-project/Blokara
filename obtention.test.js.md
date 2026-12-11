@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "crafting.js"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/survietestjs
 ---
 
 # obtention.test.js
@@ -25,29 +25,31 @@ tags:
 - [[ELISE_LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[ENCHANTMENTS]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports_from` [EXTRACTED]
-- [[FISH_1]] - `imports` [EXTRACTED]
-- [[HAVE_1]] - `contains` [EXTRACTED]
+- [[FISH]] - `imports` [EXTRACTED]
+- [[HAVE]] - `contains` [EXTRACTED]
+- [[IOANNA_LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
+- [[IoannaGenerator.js]] - `imports_from` [EXTRACTED]
 - [[JOB_TRADES]] - `imports` [EXTRACTED]
 - [[JUNK]] - `imports` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
 - [[LOOT_BLOCKS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `contains` [EXTRACTED]
 - [[NETHER_LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[SEEDS]] - `imports` [EXTRACTED]
 - [[SHEEP_COLORS]] - `imports` [EXTRACTED]
 - [[SPECIAL]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
-- [[TIER_LEVEL_1]] - `contains` [EXTRACTED]
+- [[TIER_LEVEL]] - `contains` [EXTRACTED]
 - [[TREASURE]] - `imports` [EXTRACTED]
 - [[TRIAL_REWARDS]] - `imports` [EXTRACTED]
 - [[TRIAL_REWARDS_FUNESTE]] - `imports` [EXTRACTED]
 - [[VAULT_LOOT]] - `imports` [EXTRACTED]
 - [[VAULT_LOOT_FUNESTE]] - `imports` [EXTRACTED]
 - [[VERDICT]] - `imports` [EXTRACTED]
-- [[WORLD_4]] - `contains` [EXTRACTED]
+- [[WORLD_1]] - `contains` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[commerce.js]] - `imports_from` [EXTRACTED]
@@ -78,4 +80,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

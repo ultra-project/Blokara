@@ -1,17 +1,18 @@
 ---
-source_file: "tests/gameplay.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "crafting.js"
-location: "L156"
+community: "EntityManager"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/EntityManager
 ---
 
 # ticks()
 
 ## Connections
-- [[gameplay.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_48]] - `calls` [INFERRED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

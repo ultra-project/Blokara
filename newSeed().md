@@ -2,7 +2,7 @@
 source_file: "src/gameplay/xp.js"
 type: "code"
 community: "Experience"
-location: "L84"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-reseed()]] - `calls` [EXTRACTED]
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Experience

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "Goal"
-location: "L871"
+community: "Menus.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Menusjs

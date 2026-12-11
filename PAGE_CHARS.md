@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "events.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/eventsjs
 ---
 
 # PAGE_CHARS
@@ -16,4 +16,4 @@ tags:
 - [[livres.js]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

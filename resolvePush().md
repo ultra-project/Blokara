@@ -12,7 +12,7 @@ tags:
 # resolvePush()
 
 ## Connections
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[extend()]] - `calls` [EXTRACTED]
 - [[movability()]] - `calls` [EXTRACTED]
 - [[neighbor()]] - `calls` [EXTRACTED]

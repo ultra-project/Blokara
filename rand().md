@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_118]] - `calls` [EXTRACTED]
-- [[dot-update()_46]] - `calls` [EXTRACTED]
+- [[dot-constructor()_153]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]

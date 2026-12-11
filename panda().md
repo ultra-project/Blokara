@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L2195"
+location: "L2196"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "fishing.js"
-location: "L62"
+community: "TrialFX"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
+- [[keyVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

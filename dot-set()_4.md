@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "texTile"
-location: "L105"
+community: "VolumeSettings"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/VolumeSettings
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[dot-setVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

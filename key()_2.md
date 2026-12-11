@@ -1,19 +1,18 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L33"
+community: "constants.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/constantsjs
 ---
 
 # key()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[census()]] - `calls` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

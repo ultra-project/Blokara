@@ -1,18 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: ".tick"
-location: "L77"
+community: "portal.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/portaljs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_1]] - `calls` [INFERRED]
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/portaljs

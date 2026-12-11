@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Blast"
-location: "L111"
+community: "weatherSounds.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/weatherSoundsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

@@ -12,7 +12,7 @@ tags:
 # dayTicks()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
 - [[plantLight()]] - `calls` [EXTRACTED]
 - [[sensorPower()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]

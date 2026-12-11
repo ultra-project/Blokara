@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "introWater.js"
-location: "L41"
+community: "IoannaGenerator.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/IoannaGeneratorjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

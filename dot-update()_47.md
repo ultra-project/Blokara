@@ -1,18 +1,23 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "Player"
-location: "L287"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()_1]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Hudjs

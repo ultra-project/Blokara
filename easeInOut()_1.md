@@ -12,8 +12,8 @@ tags:
 # easeInOut()
 
 ## Connections
-- [[dot-level()]] - `calls` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[dot-level()_1]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bois.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blocksjs
 ---
 
 # bois.test.js
@@ -20,7 +20,7 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[PARTS]] - `contains` [EXTRACTED]
 - [[TREES]] - `imports` [EXTRACTED]
-- [[WOODS_2]] - `contains` [EXTRACTED]
+- [[WOODS_1]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[trees.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,19 +1,19 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "Player.js"
-location: "L72"
+community: "blocks.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/blocksjs
 ---
 
 # use()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

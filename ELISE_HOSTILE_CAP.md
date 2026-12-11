@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "ref_node_assert"
+community: "EntityManager.js"
 location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/EntityManagerjs
 ---
 
 # ELISE_HOSTILE_CAP
@@ -16,4 +16,4 @@ tags:
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

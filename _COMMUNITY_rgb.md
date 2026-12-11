@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 34
 ---
 
 # rgb
 
-**Members:** 36 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[abeille()]] - code - src/entity/models.js
@@ -14,11 +14,8 @@ members: 36
 - [[cerf()]] - code - src/entity/models.js
 - [[chat()]] - code - src/entity/models.js
 - [[chauve_souris()]] - code - src/entity/models.js
-- [[cheval()]] - code - src/entity/models.js
-- [[cheval_squelette()]] - code - src/entity/models.js
 - [[chevre()]] - code - src/entity/models.js
 - [[dauphin()]] - code - src/entity/models.js
-- [[dromadaire()]] - code - src/entity/models.js
 - [[eyes()]] - code - src/entity/models.js
 - [[fleche()]] - code - src/entity/models.js
 - [[fouisseur()]] - code - src/entity/models.js
@@ -28,7 +25,6 @@ members: 36
 - [[lama_marchand()]] - code - src/entity/models.js
 - [[lapin()]] - code - src/entity/models.js
 - [[loup()]] - code - src/entity/models.js
-- [[lucine()]] - code - src/entity/models.js
 - [[mule()]] - code - src/entity/models.js
 - [[nautile()]] - code - src/entity/models.js
 - [[nautileModel()]] - code - src/entity/models.js
@@ -40,10 +36,12 @@ members: 36
 - [[papillon()]] - code - src/entity/models.js
 - [[perroquet()]] - code - src/entity/models.js
 - [[quadAnimal()]] - code - src/entity/models.js
+- [[raie()]] - code - src/entity/models.js
 - [[renard()]] - code - src/entity/models.js
 - [[requin()]] - code - src/entity/models.js
 - [[rgb()_1]] - code - src/entity/models.js
 - [[tatou()]] - code - src/entity/models.js
+- [[tetard()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,17 +51,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_models.js]]
-- 40 edges to [[_COMMUNITY_vnoise]]
-- 31 edges to [[_COMMUNITY_mul]]
+- 42 edges to [[_COMMUNITY_models.js]]
+- 39 edges to [[_COMMUNITY_vnoise]]
+- 28 edges to [[_COMMUNITY_mul]]
+- 20 edges to [[_COMMUNITY_mix]]
 - 17 edges to [[_COMMUNITY_headPainter]]
-- 17 edges to [[_COMMUNITY_retintAll]]
-- 17 edges to [[_COMMUNITY_mix]]
-- 1 edge to [[_COMMUNITY_Blokara]]
+- 15 edges to [[_COMMUNITY_retintAll]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
 - [[rgb()_1]] - degree 129, connects to 6 communities
-- [[cheval()]] - degree 7, connects to 4 communities
 - [[cerf()]] - degree 6, connects to 4 communities
 - [[chevre()]] - degree 6, connects to 4 communities
-- [[dromadaire()]] - degree 6, connects to 4 communities
+- [[mule()]] - degree 6, connects to 4 communities
+- [[quadAnimal()]] - degree 16, connects to 3 communities

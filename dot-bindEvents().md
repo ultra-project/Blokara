@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
+community: "Player"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Player
 ---
 
 # .bindEvents()
 
 ## Connections
-- [[dot-constructor()_33]] - `calls` [EXTRACTED]
+- [[dot-constructor()_45]] - `calls` [EXTRACTED]
 - [[dot-onKeyPress()]] - `calls` [EXTRACTED]
 - [[dot-onLeftPress()]] - `calls` [EXTRACTED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[dot-selectSlot()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Player

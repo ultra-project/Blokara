@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-light()_3]] - `calls` [EXTRACTED]
 - [[dot-poseItems()]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]
 - [[heatColor()]] - `calls` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "getItem"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/getItem

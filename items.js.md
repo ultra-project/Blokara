@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blocksjs
 ---
 
 # items.js
@@ -63,10 +63,13 @@ tags:
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `contains` [EXTRACTED]
+- [[getItem()]] - `contains` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[icones.test.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.test.js]] - `imports_from` [EXTRACTED]
+- [[ioannaFX.js]] - `imports_from` [EXTRACTED]
+- [[ioannaVoxels.js]] - `imports_from` [EXTRACTED]
 - [[itemKeyForBlock()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -113,4 +116,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

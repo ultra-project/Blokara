@@ -1,12 +1,12 @@
 ---
 source_file: "tests/entity.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/BLOCK
 ---
 
 # entity.test.js
@@ -18,7 +18,7 @@ tags:
 - [[BlockReader]] - `imports` [EXTRACTED]
 - [[Body]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
-- [[DARK]] - `contains` [EXTRACTED]
+- [[DARK_1]] - `contains` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[GROW_TICKS]] - `imports` [EXTRACTED]
@@ -45,12 +45,12 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findPath()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()]] - `contains` [EXTRACTED]
+- [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_4]] - `contains` [EXTRACTED]
-- [[makeWorld()]] - `contains` [EXTRACTED]
+- [[makeManager()_12]] - `contains` [EXTRACTED]
+- [[makeWorld()_4]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `imports` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pathfinding.js]] - `imports_from` [EXTRACTED]
@@ -62,8 +62,8 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
-- [[seeded()]] - `contains` [EXTRACTED]
+- [[run()_12]] - `contains` [EXTRACTED]
+- [[seeded()_4]] - `contains` [EXTRACTED]
 - [[shouldDespawnHostile()]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useDurability()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

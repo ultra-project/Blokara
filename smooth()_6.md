@@ -1,19 +1,23 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "offline.js"
-location: "L132"
+community: "PlayerView"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/PlayerView
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_46]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-glideTilt()]] - `calls` [EXTRACTED]
+- [[dot-gripPole()]] - `calls` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

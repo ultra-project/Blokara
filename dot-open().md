@@ -1,18 +1,21 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Options.js"
-location: "L145"
+community: "shellBoxes.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/shellBoxesjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

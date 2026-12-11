@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L595"
+location: "L596"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -21,7 +21,7 @@ tags:
 - [[lapin()]] - `calls` [EXTRACTED]
 - [[loup()]] - `calls` [EXTRACTED]
 - [[lucine()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 - [[ours_polaire()]] - `calls` [EXTRACTED]
 - [[quadAnimal()]] - `calls` [EXTRACTED]
 - [[renard()]] - `calls` [EXTRACTED]

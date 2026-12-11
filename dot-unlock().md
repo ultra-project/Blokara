@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_24]] - `calls` [EXTRACTED]
+- [[dot-constructor()_148]] - `calls` [EXTRACTED]
 - [[dot-onUnlock()_1]] - `calls` [EXTRACTED]
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[dot-set()_3]] - `calls` [EXTRACTED]
-- [[dot-tick()_4]] - `calls` [EXTRACTED]
+- [[dot-save()_4]] - `calls` [EXTRACTED]
+- [[dot-set()_10]] - `calls` [EXTRACTED]
+- [[dot-tick()_58]] - `calls` [EXTRACTED]
 - [[dot-unlock()]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]
 

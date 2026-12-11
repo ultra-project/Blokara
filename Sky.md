@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/Sky.js"
 type: "code"
-community: "WaterMaterial.js"
+community: "main.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/mainjs
 ---
 
 # Sky
 
 ## Connections
-- [[dot-constructor()_37]] - `method` [EXTRACTED]
-- [[dot-update()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_55]] - `method` [EXTRACTED]
+- [[dot-update()_26]] - `method` [EXTRACTED]
 - [[Sky.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

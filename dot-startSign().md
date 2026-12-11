@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "BookScreen"
+community: "t"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/t
 ---
 
 # .startSign()
 
 ## Connections
 - [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/t

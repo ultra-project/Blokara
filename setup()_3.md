@@ -1,18 +1,20 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "Player.js"
-location: "L24"
+community: "enchantTable.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/enchantTablejs
 ---
 
 # setup()
 
 ## Connections
-- [[solid()]] - `indirect_call` [INFERRED]
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

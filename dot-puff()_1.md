@@ -12,8 +12,8 @@ tags:
 # .puff()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 

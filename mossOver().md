@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/buildingTextures.js"
 type: "code"
-community: "buildingTextures"
+community: "blockTextures.js"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildingTextures
+  - community/blockTexturesjs
 ---
 
 # mossOver()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[buildingTextures()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildingTextures
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

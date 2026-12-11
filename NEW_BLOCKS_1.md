@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L26"
+community: "constants.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/constantsjs
 ---
 
 # NEW_BLOCKS
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/constantsjs

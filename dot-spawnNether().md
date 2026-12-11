@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager.js"
-location: "L1742"
+location: "L1765"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-biomeAt()]] - `calls` [EXTRACTED]
 - [[dot-countCategory()]] - `calls` [EXTRACTED]
 - [[dot-occupied()]] - `calls` [EXTRACTED]
-- [[dot-structuresAt()]] - `calls` [EXTRACTED]
+- [[dot-structuresAt()_1]] - `calls` [EXTRACTED]
 - [[dot-trySpawn()]] - `calls` [EXTRACTED]
 - [[dot-updateSpawning()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

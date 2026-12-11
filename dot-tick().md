@@ -12,9 +12,9 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()]] - `calls` [INFERRED]
 - [[run()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -38,23 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 11 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_mobilier.js]]
 - 4 edges to [[_COMMUNITY_voltite-machines.js]]
-- 4 edges to [[_COMMUNITY_mobilier.js]]
+- 3 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
-- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_blocs.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_passage.test.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[fonctionnels.js]] - degree 50, connects to 14 communities
+- [[fonctionnels.js]] - degree 50, connects to 13 communities
 - [[cauldronUse()]] - degree 4, connects to 2 communities
 - [[heldItem()]] - degree 3, connects to 1 community
 - [[solidBoxes()]] - degree 3, connects to 1 community

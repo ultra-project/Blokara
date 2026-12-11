@@ -1,17 +1,20 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "blocks.js"
-location: "L19"
+community: "explosifs.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/explosifstestjs
 ---
 
 # setup()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[EntityManager]] - `calls` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_8]] - `calls` [EXTRACTED]
+- [[seeded()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

@@ -12,7 +12,7 @@ tags:
 # isSmithingTemplate()
 
 ## Connections
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

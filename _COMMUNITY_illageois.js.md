@@ -29,7 +29,7 @@ members: 22
 - [[tickIllageois()]] - code - src/gameplay/illageois.js
 - [[tickLifespan()]] - code - src/gameplay/illageois.js
 - [[tickRoar()]] - code - src/gameplay/illageois.js
-- [[trample()_1]] - code - src/gameplay/illageois.js
+- [[trample()]] - code - src/gameplay/illageois.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ref_node_assert]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_faune.js]]
 
 ## Top bridge nodes
-- [[illageois.js]] - degree 30, connects to 3 communities
+- [[illageois.js]] - degree 30, connects to 4 communities
 - [[tickIllageois()]] - degree 7, connects to 1 community
-- [[trample()_1]] - degree 3, connects to 1 community
+- [[trample()]] - degree 3, connects to 1 community
 - [[clearFangs()]] - degree 2, connects to 1 community
 - [[pendingFangs()]] - degree 2, connects to 1 community

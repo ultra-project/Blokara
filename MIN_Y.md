@@ -18,6 +18,7 @@ tags:
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
+- [[IoannaGenerator.js]] - `imports` [EXTRACTED]
 - [[Minimap.js]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]

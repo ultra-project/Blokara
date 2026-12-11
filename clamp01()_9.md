@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "EnchantTables"
-location: "L36"
+community: "mannequins.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/mannequinsjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-enchant()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

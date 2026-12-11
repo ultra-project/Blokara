@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "textures.test.js"
+community: "constants.js"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/constantsjs
 ---
 
 # weatherUniforms()
@@ -15,4 +15,4 @@ tags:
 - [[TerrainMaterial.js]] - `contains` [EXTRACTED]
 - [[createTerrainMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

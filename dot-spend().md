@@ -2,7 +2,7 @@
 source_file: "src/gameplay/xp.js"
 type: "code"
 community: "Experience"
-location: "L57"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED

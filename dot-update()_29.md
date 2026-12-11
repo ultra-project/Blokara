@@ -1,20 +1,23 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "passage.js"
-location: "L227"
+community: "World"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/World
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_7]] - `calls` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/World

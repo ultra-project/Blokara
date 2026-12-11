@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PotionFX"
-location: "L430"
+community: "mannequins.js"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/mannequinsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

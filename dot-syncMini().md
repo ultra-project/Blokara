@@ -12,7 +12,7 @@ tags:
 # .syncMini()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/portal.js"
 type: "code"
 community: "portal.js"
-location: "L18"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,27 +1,29 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "passage.js"
-location: "L90"
+community: "TrialFX"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/TrialFX
 ---
 
 # .sq()
 
 ## Connections
-- [[dot-onExplode()]] - `calls` [EXTRACTED]
-- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
-- [[dot-onEyeHover()]] - `calls` [EXTRACTED]
-- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
-- [[dot-onGrow()]] - `calls` [EXTRACTED]
-- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
-- [[dot-onRefused()]] - `calls` [EXTRACTED]
-- [[dot-onTeleport()]] - `calls` [EXTRACTED]
-- [[dot-onWilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-burstCage()]] - `calls` [EXTRACTED]
+- [[dot-onLocked()]] - `calls` [EXTRACTED]
+- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
+- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
+- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
+- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
+- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
+- [[dot-squareWave()]] - `calls` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[dot-summon()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

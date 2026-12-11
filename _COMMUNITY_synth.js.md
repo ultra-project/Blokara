@@ -1,11 +1,11 @@
 ---
 type: community
-members: 142
+members: 149
 ---
 
 # synth.js
 
-**Members:** 142 nodes
+**Members:** 149 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -45,13 +45,15 @@ members: 142
 - [[craftTakeSound()]] - code - src/audio/synth.js
 - [[creakSound()]] - code - src/audio/synth.js
 - [[crumbleSound()]] - code - src/audio/synth.js
-- [[cureBeatSound()]] - code - src/audio/synth.js
 - [[curedSound()]] - code - src/audio/synth.js
 - [[curseSound()]] - code - src/audio/synth.js
 - [[dashSound()]] - code - src/audio/synth.js
 - [[deathSound()]] - code - src/audio/synth.js
+- [[demonGrowlSound()]] - code - src/audio/synth.js
+- [[demonRoarSound()]] - code - src/audio/synth.js
 - [[disenchantSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
+- [[echo()]] - code - src/audio/synth.js
 - [[elytraSound()]] - code - src/audio/synth.js
 - [[emergeSound()]] - code - src/audio/synth.js
 - [[enchantSound()]] - code - src/audio/synth.js
@@ -66,7 +68,6 @@ members: 142
 - [[forgeDunkSound()]] - code - src/audio/synth.js
 - [[forgeHitSound()]] - code - src/audio/synth.js
 - [[forgeQuenchSound()]] - code - src/audio/synth.js
-- [[fuseSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
@@ -75,9 +76,11 @@ members: 142
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
+- [[hiss()]] - code - src/audio/mobVoices.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[inkSound()]] - code - src/audio/synth.js
+- [[ioannaImpactSound()]] - code - src/audio/synth.js
 - [[jellySound()]] - code - src/audio/synth.js
 - [[jumpSound()]] - code - src/audio/synth.js
 - [[laserChargeSound()]] - code - src/audio/synth.js
@@ -103,6 +106,9 @@ members: 142
 - [[poleGrabSound()]] - code - src/audio/synth.js
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
+- [[portalBlastSound()]] - code - src/audio/synth.js
+- [[portalDroneSound()]] - code - src/audio/synth.js
+- [[portalOpenSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
 - [[quillSound()]] - code - src/audio/synth.js
 - [[rand()]] - code - src/audio/synth.js
@@ -145,6 +151,7 @@ members: 142
 - [[vanishSound()]] - code - src/audio/synth.js
 - [[vexSound()]] - code - src/audio/synth.js
 - [[vibrationSound()]] - code - src/audio/synth.js
+- [[whistleNoteSound()]] - code - src/audio/synth.js
 - [[windSound()]] - code - src/audio/synth.js
 - [[witherSound()]] - code - src/audio/synth.js
 - [[workbenchCraftSound()]] - code - src/audio/synth.js
@@ -159,15 +166,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 85 edges to [[_COMMUNITY_offline.js]]
-- 34 edges to [[_COMMUNITY_frissons.js]]
-- 16 edges to [[_COMMUNITY_mobVoices.js]]
-- 14 edges to [[_COMMUNITY_audio.test.js]]
+- 65 edges to [[_COMMUNITY_offline.js]]
+- 35 edges to [[_COMMUNITY_frissons.js]]
+- 30 edges to [[_COMMUNITY_portalOpening.js]]
+- 15 edges to [[_COMMUNITY_mobVoices.js]]
 - 12 edges to [[_COMMUNITY_weatherSounds.js]]
+- 10 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 5 edges to [[_COMMUNITY_IoannaFX]]
+- 3 edges to [[_COMMUNITY_ioannaFX.js]]
+- 2 edges to [[_COMMUNITY_music.js]]
+- 2 edges to [[_COMMUNITY_audio.test.js]]
+- 1 edge to [[_COMMUNITY_initAudioAndParticles]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 160, connects to 5 communities
-- [[noise()]] - degree 128, connects to 5 communities
-- [[envAD()]] - degree 115, connects to 5 communities
-- [[sweepOsc()]] - degree 109, connects to 4 communities
-- [[rand()]] - degree 99, connects to 4 communities
+- [[synth.js]] - degree 165, connects to 9 communities
+- [[noise()]] - degree 131, connects to 6 communities
+- [[envAD()]] - degree 117, connects to 6 communities
+- [[sweepOsc()]] - degree 112, connects to 5 communities
+- [[rand()]] - degree 99, connects to 5 communities

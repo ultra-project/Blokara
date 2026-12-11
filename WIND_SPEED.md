@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "blocks.js"
+community: "profondeurs.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/profondeursjs
 ---
 
 # WIND_SPEED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

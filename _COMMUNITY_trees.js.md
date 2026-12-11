@@ -1,14 +1,14 @@
 ---
 type: community
-members: 48
+members: 47
 ---
 
 # trees.js
 
-**Members:** 48 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[DIRS4_1]] - code - src/world/features/trees.js
+- [[DIRS4]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
@@ -38,11 +38,10 @@ members: 48
 - [[facingOf()]] - code - src/world/features/trees.js
 - [[findSquare()]] - code - src/gameplay/saplings.js
 - [[growSapling()]] - code - src/gameplay/saplings.js
-- [[growTree()]] - code - src/world/features/trees.js
 - [[hasRoom()]] - code - src/gameplay/saplings.js
-- [[int()_1]] - code - src/world/features/trees.js
+- [[int()]] - code - src/world/features/trees.js
 - [[leaf()]] - code - src/world/features/trees.js
-- [[lightAt()_1]] - code - src/gameplay/saplings.js
+- [[lightAt()_2]] - code - src/gameplay/saplings.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
@@ -65,27 +64,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_blocks.js]]
-- 10 edges to [[_COMMUNITY_biomes.test.js]]
+- 11 edges to [[_COMMUNITY_biomes.test.js]]
+- 10 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
 - 6 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_ref_node_assert]]
 - 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_blocs.js]]
 - 1 edge to [[_COMMUNITY_fire.js]]
 - 1 edge to [[_COMMUNITY_merveilles.js]]
 - 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_passage.js]]
+- 1 edge to [[_COMMUNITY_profondeurs.js]]
 - 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_mobilier.js]]
 - 1 edge to [[_COMMUNITY_voltite.js]]
 - 1 edge to [[_COMMUNITY_simulation.test.js]]
-- 1 edge to [[_COMMUNITY_noise.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
-- [[registerRandomTick()]] - degree 13, connects to 11 communities
-- [[trees.js]] - degree 53, connects to 7 communities
+- [[registerRandomTick()]] - degree 13, connects to 12 communities
 - [[saplings.js]] - degree 23, connects to 6 communities
-- [[growTree()]] - degree 8, connects to 4 communities
-- [[growSapling()]] - degree 7, connects to 2 communities
+- [[trees.js]] - degree 53, connects to 5 communities
+- [[growSapling()]] - degree 7, connects to 3 communities
+- [[chenePale()]] - degree 6, connects to 1 community

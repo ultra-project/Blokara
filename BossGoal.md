@@ -12,9 +12,9 @@ tags:
 # BossGoal
 
 ## Connections
-- [[dot-canStart()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_29]] - `method` [EXTRACTED]
-- [[dot-tick()_6]] - `method` [EXTRACTED]
+- [[dot-canStart()_34]] - `method` [EXTRACTED]
+- [[dot-constructor()_138]] - `method` [EXTRACTED]
+- [[dot-tick()_51]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

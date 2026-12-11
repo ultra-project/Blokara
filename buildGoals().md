@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "buildGoals"
-location: "L48"
+community: "Mob.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # buildGoals()
 
 ## Connections
-- [[dot-constructor()_68]] - `calls` [EXTRACTED]
+- [[dot-constructor()_123]] - `calls` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `calls` [EXTRACTED]
 - [[BarterGoal]] - `calls` [EXTRACTED]
 - [[BossGoal]] - `calls` [EXTRACTED]
@@ -21,6 +21,7 @@ tags:
 - [[ConjureGoal]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `calls` [EXTRACTED]
 - [[CounselGoal]] - `calls` [EXTRACTED]
+- [[DivaGoal]] - `calls` [EXTRACTED]
 - [[EatGrassGoal]] - `calls` [EXTRACTED]
 - [[ExplodeGoal]] - `calls` [EXTRACTED]
 - [[FletriGoal]] - `calls` [EXTRACTED]
@@ -59,4 +60,4 @@ tags:
 - [[VexGoal]] - `calls` [EXTRACTED]
 - [[WanderGoal]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

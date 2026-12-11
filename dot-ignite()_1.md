@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Body"
-location: "L745"
+community: "EntityManager"
+location: "L761"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/EntityManager
 ---
 
 # .ignite()
@@ -15,4 +15,4 @@ tags:
 - [[dot-explode()_1]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/EntityManager

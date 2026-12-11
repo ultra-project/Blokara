@@ -12,13 +12,13 @@ tags:
 # ItemPreview
 
 ## Connections
-- [[dot-clear()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
-- [[dot-constructor()_50]] - `method` [EXTRACTED]
+- [[dot-clear()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_90]] - `calls` [EXTRACTED]
+- [[dot-constructor()_38]] - `method` [EXTRACTED]
 - [[dot-hide()_1]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]
-- [[dot-place()_1]] - `method` [EXTRACTED]
+- [[dot-place()_3]] - `method` [EXTRACTED]
 - [[dot-prepare()_1]] - `method` [EXTRACTED]
 - [[dot-setObject()]] - `method` [EXTRACTED]
 - [[dot-show()_1]] - `method` [EXTRACTED]

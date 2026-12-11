@@ -8,7 +8,7 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_42]] - code - src/render/mobArmorFX.js
+- [[dot-constructor()_34]] - code - src/render/mobArmorFX.js
 - [[dot-light()_2]] - code - src/render/mobArmorFX.js
 - [[dot-onBrush()]] - code - src/render/mobArmorFX.js
 - [[dot-onEquip()]] - code - src/render/mobArmorFX.js

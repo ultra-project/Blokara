@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "ai.js"
-location: "L78"
+community: "t"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/t

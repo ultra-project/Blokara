@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "treeFall.js"
-location: "L243"
+community: "LookAtPlayerGoal"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/LookAtPlayerGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-canContinue()_4]] - `calls` [EXTRACTED]
+- [[dot-canStart()_4]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

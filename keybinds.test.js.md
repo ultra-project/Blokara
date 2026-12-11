@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ACTIONS_1]] - `imports` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
-- [[STEPS_1]] - `imports` [EXTRACTED]
+- [[STEPS_2]] - `imports` [EXTRACTED]
 - [[Tutorial]] - `imports` [EXTRACTED]
 - [[Tutorial.js]] - `imports_from` [EXTRACTED]
 - [[defaultBindings()]] - `imports` [EXTRACTED]

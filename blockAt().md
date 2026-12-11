@@ -1,19 +1,19 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "constants.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/constantsjs
 ---
 
 # blockAt()
 
 ## Connections
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[chunk()_1]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -15,7 +15,7 @@ tags:
 - [[dot-dot()]] - `calls` [EXTRACTED]
 - [[dot-once()_1]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[hammerAngle()]] - `calls` [EXTRACTED]
 

@@ -1,21 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "trident.js"
-location: "L85"
+community: "Fireball.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Fireballjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-giveBack()]] - `calls` [EXTRACTED]
-- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[canChannel()]] - `calls` [EXTRACTED]
-- [[tridentDamage()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

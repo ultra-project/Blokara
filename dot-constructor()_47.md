@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Arrow"
-location: "L32"
+community: ".restore"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrow
+  - community/restore
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrow
+#graphify/code #graphify/EXTRACTED #community/restore

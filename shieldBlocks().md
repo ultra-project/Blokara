@@ -12,7 +12,7 @@ tags:
 # shieldBlocks()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 

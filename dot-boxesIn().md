@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
-location: "L628"
+community: ".aabb"
+location: "L631"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/aabb
 ---
 
 # .boxesIn()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-collides()]] - `calls` [EXTRACTED]
 - [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
-- [[dot-sweep()_2]] - `calls` [EXTRACTED]
+- [[dot-sweep()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/aabb

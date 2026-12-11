@@ -1,17 +1,17 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L32"
+community: "BLOCK"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # seeded()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

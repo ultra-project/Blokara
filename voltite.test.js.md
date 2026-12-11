@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "behaviors.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/blocksjs
 ---
 
 # voltite.test.js
@@ -42,7 +42,7 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[key()_4]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_10]] - `contains` [EXTRACTED]
+- [[makeWorld()_21]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
@@ -50,15 +50,15 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[resolvePush()]] - `imports` [EXTRACTED]
-- [[run()_11]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[st()_3]] - `contains` [EXTRACTED]
-- [[use()_1]] - `contains` [EXTRACTED]
+- [[use()_3]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltiteFrame()]] - `imports` [EXTRACTED]
 - [[wireMask()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

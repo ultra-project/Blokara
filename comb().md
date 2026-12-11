@@ -1,23 +1,23 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "hex"
-location: "L216"
+community: "blockTextures.js"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hex
+  - community/blockTexturesjs
 ---
 
 # comb()
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[nestBottom()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[wrapV()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hex
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

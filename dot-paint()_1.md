@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-onPlace()]] - `calls` [EXTRACTED]
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-onPlace()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 - [[composeBanner()]] - `calls` [EXTRACTED]
 

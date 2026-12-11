@@ -1,18 +1,18 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "src/world/structures/asie.js"
 type: "code"
-community: "ref_node_assert"
-location: "L26"
+community: "structures/index.js"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/structures/indexjs
 ---
 
 # platform()
 
 ## Connections
-- [[makePlayer()_2]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[asie.js]] - `contains` [EXTRACTED]
+- [[planTemple()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

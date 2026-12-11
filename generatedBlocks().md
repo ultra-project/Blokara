@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "crafting.js"
-location: "L83"
+community: "survie.test.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/survietestjs
 ---
 
 # generatedBlocks()
@@ -15,4 +15,4 @@ tags:
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

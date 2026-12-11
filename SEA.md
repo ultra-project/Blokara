@@ -1,12 +1,12 @@
 ---
 source_file: "tests/faune-marine.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # SEA
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune-marine.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

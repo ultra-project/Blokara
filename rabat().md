@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "headPainter"
-location: "L1570"
+location: "L1571"
 tags:
   - graphify/code
   - graphify/EXTRACTED

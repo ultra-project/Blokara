@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-build()]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `calls` [EXTRACTED]
-- [[dot-constructor()_8]] - `method` [EXTRACTED]
-- [[dot-update()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `calls` [EXTRACTED]
+- [[dot-constructor()_7]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `method` [EXTRACTED]
 - [[Weather.js_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

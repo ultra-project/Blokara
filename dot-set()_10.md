@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "ChunkWriter"
-location: "L33"
+community: "Achievements"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/Achievements
 ---
 
 # .set()
 
 ## Connections
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/Achievements

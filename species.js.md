@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # species.js
@@ -24,6 +24,7 @@ tags:
 - [[GROW_TICKS]] - `contains` [EXTRACTED]
 - [[HOSTILE_TYPES]] - `contains` [EXTRACTED]
 - [[HYBRIDS]] - `contains` [EXTRACTED]
+- [[IOANNA_TYPES]] - `contains` [EXTRACTED]
 - [[LOVE_TICKS]] - `contains` [EXTRACTED]
 - [[MAGMA_SIZES]] - `contains` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
@@ -54,6 +55,7 @@ tags:
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[hybridOf()]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
@@ -67,4 +69,4 @@ tags:
 - [[wearsGold()]] - `contains` [EXTRACTED]
 - [[woolItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

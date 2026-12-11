@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "PotionFX"
-location: "L68"
+community: "explosionFX.js"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

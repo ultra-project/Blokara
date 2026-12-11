@@ -16,7 +16,7 @@ members: 22
 - [[earOf()]] - code - src/entity/models.js
 - [[guetteur()]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
-- [[mul()_3]] - code - src/entity/models.js
+- [[mul()_1]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
 - [[poisson()]] - code - src/entity/models.js
 - [[saccageur()]] - code - src/entity/models.js
@@ -39,16 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_rgb]]
+- 28 edges to [[_COMMUNITY_rgb]]
 - 26 edges to [[_COMMUNITY_models.js]]
-- 17 edges to [[_COMMUNITY_vnoise]]
+- 19 edges to [[_COMMUNITY_vnoise]]
 - 12 edges to [[_COMMUNITY_headPainter]]
-- 11 edges to [[_COMMUNITY_mix]]
+- 12 edges to [[_COMMUNITY_mix]]
 - 9 edges to [[_COMMUNITY_retintAll]]
 - 2 edges to [[_COMMUNITY_sampleFace]]
 
 ## Top bridge nodes
-- [[mul()_3]] - degree 68, connects to 7 communities
+- [[mul()_1]] - degree 68, connects to 7 communities
 - [[villageois_zombie()]] - degree 7, connects to 5 communities
 - [[vacheFroide()]] - degree 6, connects to 4 communities
 - [[vacheTemperee()]] - degree 6, connects to 4 communities

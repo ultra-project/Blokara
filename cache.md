@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "pyramides.test.js"
-location: "L15"
+community: "blockTextures.js"
+location: "L686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidestestjs
+  - community/blockTexturesjs
 ---
 
 # cache
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidestestjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

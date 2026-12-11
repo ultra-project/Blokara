@@ -11,19 +11,19 @@ members: 73
 - [[dot-build()_2]] - code - src/render/bannerCloth.js
 - [[dot-build()_3]] - code - src/render/blockDecor.js
 - [[dot-burst()]] - code - src/render/bannerCloth.js
-- [[dot-constructor()_15]] - code - src/render/bannerCloth.js
-- [[dot-constructor()_16]] - code - src/render/blockDecor.js
-- [[dot-count()_1]] - code - src/render/bannerCloth.js
-- [[dot-dispose()_2]] - code - src/render/bannerCloth.js
-- [[dot-dispose()_3]] - code - src/render/blockDecor.js
+- [[dot-constructor()_29]] - code - src/render/bannerCloth.js
+- [[dot-constructor()_30]] - code - src/render/blockDecor.js
+- [[dot-count()_2]] - code - src/render/bannerCloth.js
+- [[dot-dispose()_4]] - code - src/render/bannerCloth.js
+- [[dot-dispose()_5]] - code - src/render/blockDecor.js
 - [[dot-fibers()]] - code - src/render/bannerCloth.js
-- [[dot-lightAt()]] - code - src/render/bannerCloth.js
-- [[dot-lightAt()_1]] - code - src/render/blockDecor.js
-- [[dot-onPlace()]] - code - src/render/bannerCloth.js
+- [[dot-lightAt()_1]] - code - src/render/bannerCloth.js
+- [[dot-lightAt()_2]] - code - src/render/blockDecor.js
+- [[dot-onPlace()_1]] - code - src/render/bannerCloth.js
 - [[dot-paint()_1]] - code - src/render/bannerCloth.js
-- [[dot-scan()]] - code - src/render/bannerCloth.js
-- [[dot-update()_9]] - code - src/render/bannerCloth.js
-- [[dot-update()_10]] - code - src/render/blockDecor.js
+- [[dot-scan()_3]] - code - src/render/bannerCloth.js
+- [[dot-update()_18]] - code - src/render/bannerCloth.js
+- [[dot-update()_19]] - code - src/render/blockDecor.js
 - [[dot-worldDir()]] - code - src/render/bannerCloth.js
 - [[dot-worldPoint()]] - code - src/render/bannerCloth.js
 - [[BANNER_H]] - code - src/items/bannerPatterns.js
@@ -49,7 +49,7 @@ members: 73
 - [[bannerSig()]] - code - src/items/bannerPatterns.js
 - [[bindBannerCloth()]] - code - src/render/bannerCloth.js
 - [[blockDecor.js]] - code - src/render/blockDecor.js
-- [[cache_2]] - code - src/items/stackIcons.js
+- [[cache_3]] - code - src/items/stackIcons.js
 - [[canvas32()]] - code - src/items/stackIcons.js
 - [[clothRect()]] - code - src/render/bannerCloth.js
 - [[composeBanner()]] - code - src/items/bannerPatterns.js
@@ -58,12 +58,12 @@ members: 73
 - [[drawBannerPatternIcon()]] - code - src/items/patternIcons.js
 - [[drawTemplateIcon()]] - code - src/items/patternIcons.js
 - [[frontOf()]] - code - src/render/blockDecor.js
-- [[hash()_2]] - code - src/items/bannerPatterns.js
-- [[hash()_3]] - code - src/items/patternIcons.js
-- [[hexRGB()]] - code - src/items/bannerPatterns.js
+- [[hash()_1]] - code - src/items/bannerPatterns.js
+- [[hash()_2]] - code - src/items/patternIcons.js
+- [[hexRGB()_1]] - code - src/items/bannerPatterns.js
 - [[iconCanvas()]] - code - src/items/icons.js
-- [[mix()_2]] - code - src/items/patternIcons.js
-- [[mul()_1]] - code - src/items/patternIcons.js
+- [[mix()_4]] - code - src/items/patternIcons.js
+- [[mul()_3]] - code - src/items/patternIcons.js
 - [[overlayTrimIcon()]] - code - src/items/patternIcons.js
 - [[paintingCanvas()]] - code - src/render/blockDecor.js
 - [[patternAt()]] - code - src/items/bannerPatterns.js
@@ -71,7 +71,7 @@ members: 73
 - [[plane()]] - code - src/render/blockDecor.js
 - [[px()]] - code - src/items/patternIcons.js
 - [[rgb()]] - code - src/items/patternIcons.js
-- [[rng()_2]] - code - src/render/blockDecor.js
+- [[rng()_3]] - code - src/render/blockDecor.js
 - [[rowsAt()]] - code - src/render/bannerCloth.js
 - [[signCanvas()]] - code - src/render/blockDecor.js
 - [[stackIconCanvas()]] - code - src/items/stackIcons.js
@@ -90,23 +90,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 8 edges to [[_COMMUNITY_Player.js]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_itemsicons.js]]
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 5 edges to [[_COMMUNITY_main.js]]
 - 4 edges to [[_COMMUNITY_armorModel.js]]
 - 3 edges to [[_COMMUNITY_drawBlockIcon]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_AchievementsView.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_ref_node_assert]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[bannerCloth.js]] - degree 21, connects to 5 communities
 - [[stackIcons.js]] - degree 18, connects to 5 communities
 - [[blockDecor.js]] - degree 17, connects to 4 communities
 - [[iconCanvas()]] - degree 9, connects to 4 communities
-- [[bannerPatterns.js]] - degree 23, connects to 3 communities
+- [[bannerPatterns.js]] - degree 23, connects to 2 communities

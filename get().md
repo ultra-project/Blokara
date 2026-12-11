@@ -12,7 +12,7 @@ tags:
 # get()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[dot-fillChunk()_3]] - `calls` [INFERRED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[elise-ville.test.js]] - `contains` [EXTRACTED]
 - [[topY()]] - `calls` [EXTRACTED]

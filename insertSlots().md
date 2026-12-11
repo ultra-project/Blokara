@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "crafting.js"
+community: "passage.test.js"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/passagetestjs
 ---
 
 # insertSlots()
 
 ## Connections
 - [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

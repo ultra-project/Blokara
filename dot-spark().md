@@ -20,6 +20,6 @@ tags:
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[dot-wheelSparks()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

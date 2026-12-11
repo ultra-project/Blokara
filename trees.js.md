@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[DIRS4_1]] - `contains` [EXTRACTED]
+- [[DIRS4]] - `contains` [EXTRACTED]
 - [[DIRS8]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `contains` [EXTRACTED]
 - [[LOGS]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[erable()]] - `indirect_call` [INFERRED]
 - [[facingOf()]] - `contains` [EXTRACTED]
 - [[growTree()]] - `contains` [EXTRACTED]
-- [[int()_1]] - `contains` [EXTRACTED]
+- [[int()]] - `contains` [EXTRACTED]
 - [[leaf()]] - `contains` [EXTRACTED]
 - [[log()]] - `contains` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]

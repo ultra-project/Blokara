@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[pickEliseType()]] - `calls` [EXTRACTED]
 - [[pickHostileType()]] - `calls` [EXTRACTED]
+- [[pickIoannaType()]] - `calls` [EXTRACTED]
 - [[pickNetherType()]] - `calls` [EXTRACTED]
 - [[pickPassiveType()]] - `calls` [EXTRACTED]
 - [[pickWaterType()]] - `calls` [EXTRACTED]

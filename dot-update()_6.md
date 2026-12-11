@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "explosionFX.js"
-location: "L84"
+community: "DayCycle.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_7]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

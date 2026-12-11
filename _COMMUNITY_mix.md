@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # mix
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[calmar_luisant()]] - code - src/entity/models.js
@@ -17,12 +17,17 @@ members: 15
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
 - [[mix()_3]] - code - src/entity/models.js
+- [[momie()]] - code - src/entity/models.js
+- [[noye()]] - code - src/entity/models.js
 - [[nuageon()]] - code - src/entity/models.js
 - [[nuageonnet()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
+- [[retint()]] - code - src/entity/models.js
 - [[slime()]] - code - src/entity/models.js
+- [[squelette_givre()]] - code - src/entity/models.js
 - [[vice_de_procedure()]] - code - src/entity/models.js
 - [[wagonnet()]] - code - src/entity/models.js
+- [[zombie()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_models.js]]
-- 17 edges to [[_COMMUNITY_rgb]]
-- 11 edges to [[_COMMUNITY_mul]]
-- 10 edges to [[_COMMUNITY_vnoise]]
+- 23 edges to [[_COMMUNITY_models.js]]
+- 20 edges to [[_COMMUNITY_rgb]]
+- 14 edges to [[_COMMUNITY_vnoise]]
+- 12 edges to [[_COMMUNITY_mul]]
 - 7 edges to [[_COMMUNITY_retintAll]]
-- 2 edges to [[_COMMUNITY_headPainter]]
 - 2 edges to [[_COMMUNITY_sampleFace]]
-- 1 edge to [[_COMMUNITY_ref_node_assert]]
+- 2 edges to [[_COMMUNITY_headPainter]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[mix()_3]] - degree 34, connects to 7 communities
+- [[momie()]] - degree 7, connects to 5 communities
 - [[cloudModel()]] - degree 8, connects to 4 communities
 - [[gelisoufre()]] - degree 6, connects to 4 communities
 - [[golem_cuivre()]] - degree 6, connects to 4 communities
-- [[pile_de_dossiers()]] - degree 5, connects to 4 communities

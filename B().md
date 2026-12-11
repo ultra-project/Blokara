@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "voltite.js"
-location: "L37"
+community: "IoannaGenerator.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/IoannaGeneratorjs
 ---
 
 # B()
 
 ## Connections
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_9]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

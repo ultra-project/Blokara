@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[drawIcon()]] - `calls` [EXTRACTED]
-- [[hexRGB()]] - `calls` [EXTRACTED]
+- [[hexRGB()_1]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
 - [[px()]] - `calls` [EXTRACTED]
 - [[trimAt()]] - `calls` [EXTRACTED]

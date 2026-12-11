@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
-location: "L853"
+community: ".hurt"
+location: "L857"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/hurt
 ---
 
 # .hurt()
@@ -19,4 +19,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[absorbMobArmor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/hurt

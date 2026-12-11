@@ -21,6 +21,7 @@ tags:
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.js]] - `imports_from` [EXTRACTED]
 - [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[morts-vivants.js]] - `imports_from` [EXTRACTED]
 - [[potionEffects.js]] - `imports_from` [EXTRACTED]

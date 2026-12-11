@@ -1,22 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L175"
+community: "ParticleSystem"
+location: "L2135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-fibers()]] - `calls` [EXTRACTED]
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[rowsAt()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

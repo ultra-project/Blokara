@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "tests/inventes.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L33"
+community: "crafting.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/craftingjs
 ---
 
 # memoryWorld()
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[inventes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/craftingjs

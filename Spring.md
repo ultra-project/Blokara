@@ -12,10 +12,10 @@ tags:
 # Spring
 
 ## Connections
-- [[dot-constructor()_137]] - `calls` [EXTRACTED]
-- [[dot-constructor()_81]] - `method` [EXTRACTED]
-- [[dot-kick()]] - `method` [EXTRACTED]
-- [[dot-step()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_144]] - `calls` [EXTRACTED]
+- [[dot-constructor()_74]] - `method` [EXTRACTED]
+- [[dot-kick()_1]] - `method` [EXTRACTED]
+- [[dot-step()_5]] - `method` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports` [EXTRACTED]

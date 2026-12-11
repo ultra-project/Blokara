@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "pyramid.js"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidjs
+  - community/structures/indexjs
 ---
 
 # pyramid.js
@@ -15,7 +15,7 @@ tags:
 - [[B]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[CRYPT]] - `contains` [EXTRACTED]
-- [[LOOSE]] - `imports` [EXTRACTED]
+- [[LOOSE_1]] - `imports` [EXTRACTED]
 - [[PYRAMID_EXTENT]] - `contains` [EXTRACTED]
 - [[PYRAMID_REGION]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[desertCandidates()]] - `contains` [EXTRACTED]
 - [[desertSite()]] - `contains` [EXTRACTED]
 - [[facingBlock()]] - `contains` [EXTRACTED]
-- [[int()]] - `imports` [EXTRACTED]
+- [[int()_1]] - `imports` [EXTRACTED]
 - [[mainPiece()]] - `contains` [EXTRACTED]
 - [[miniPiece()]] - `contains` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

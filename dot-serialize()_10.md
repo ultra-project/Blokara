@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Vehicle"
-location: "L1886"
+community: "Simulation"
+location: "L548"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehicle
+  - graphify/EXTRACTED
+  - community/Simulation
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_11]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/Simulation

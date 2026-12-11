@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "AvatarPreview.js"
-location: "L4827"
+location: "L4830"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,22 +1,19 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "introWater.js"
-location: "L57"
+community: "TrialFX"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/TrialFX
 ---
 
 # .start()
 
 ## Connections
-- [[dot-constructor()]] - `calls` [EXTRACTED]
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
-- [[WaterSim]] - `calls` [EXTRACTED]
-- [[buildCells()]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

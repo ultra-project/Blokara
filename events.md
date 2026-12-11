@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "blocks.js"
+community: "events.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/eventsjs
 ---
 
 # events
@@ -26,6 +26,7 @@ tags:
 - [[abattage.js]] - `imports` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
 - [[ai-illageois.js]] - `imports` [EXTRACTED]
+- [[ai-ioanna.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports` [EXTRACTED]
@@ -64,6 +65,8 @@ tags:
 - [[gameplayepreuves.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[illageois.js]] - `imports` [EXTRACTED]
+- [[ioanna.js]] - `imports` [EXTRACTED]
+- [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[livres.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
@@ -101,4 +104,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

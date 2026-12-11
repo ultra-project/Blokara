@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "stationAnimations.js"
+community: "blocks-behaviors.js"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/blocks-behaviorsjs
 ---
 
 # chestBox()
@@ -16,4 +16,4 @@ tags:
 - [[def()_5]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

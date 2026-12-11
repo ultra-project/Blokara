@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[Chunk.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[IoannaGenerator.js]] - `imports` [EXTRACTED]
 - [[Minimap.js]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]

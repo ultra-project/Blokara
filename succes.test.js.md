@@ -1,12 +1,12 @@
 ---
 source_file: "tests/succes.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "Achievements"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/Achievements
 ---
 
 # succes.test.js
@@ -25,4 +25,4 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[store]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "frissons.js"
-location: "L32"
+community: "mobArmorModel.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/mobArmorModeljs
 ---
 
 # clamp()
 
 ## Connections
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[mobArmorModel.js]] - `contains` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs

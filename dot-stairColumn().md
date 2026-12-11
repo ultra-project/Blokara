@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".landmarkColumn"
+community: "EliseGenerator"
 location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/landmarkColumn
+  - community/EliseGenerator
 ---
 
 # .stairColumn()
@@ -15,4 +15,4 @@ tags:
 - [[dot-courtroom()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/landmarkColumn
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

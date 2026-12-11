@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "blockTextures.js"
-location: "L683"
+community: "heldItem.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/heldItemjs
 ---
 
 # cache
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

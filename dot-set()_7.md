@@ -1,8 +1,8 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/ui/Options.js"
 type: "code"
 community: "Keybinds"
-location: "L103"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,7 @@ tags:
 # .set()
 
 ## Connections
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

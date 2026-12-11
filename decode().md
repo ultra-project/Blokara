@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/rle.js"
 type: "code"
-community: "world.test.js"
+community: "TerrainGenerator"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/TerrainGenerator
 ---
 
 # decode()
@@ -16,4 +16,4 @@ tags:
 - [[rleDecode()]] - `calls` [EXTRACTED]
 - [[rleDecode8()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

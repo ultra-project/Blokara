@@ -1,24 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "mannequins.js"
-location: "L31"
+community: "enchantTable.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/enchantTablejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-clank()]] - `calls` [EXTRACTED]
-- [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onUndress()]] - `calls` [EXTRACTED]
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

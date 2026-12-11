@@ -12,7 +12,7 @@ tags:
 # bubblesSound()
 
 ## Connections
-- [[dot-update()_46]] - `indirect_call` [INFERRED]
+- [[dot-update()_55]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]

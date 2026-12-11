@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "main.js"
-location: "L600"
+location: "L628"
 tags:
   - graphify/code
   - graphify/EXTRACTED

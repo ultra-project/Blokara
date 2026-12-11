@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "TrialFX"
-location: "L113"
+community: "passage.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/passagejs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-drop()_2]] - `calls` [EXTRACTED]
-- [[dot-syncGlow()]] - `calls` [EXTRACTED]
-- [[dot-syncMini()]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-buildCrystal()]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/passagejs

@@ -12,12 +12,12 @@ tags:
 # .grab()
 
 ## Connections
-- [[dot-constructor()_145]] - `calls` [EXTRACTED]
+- [[dot-constructor()_150]] - `calls` [EXTRACTED]
 - [[dot-frame()_3]] - `calls` [EXTRACTED]
 - [[dot-groundBelow()]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
 - [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

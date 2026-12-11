@@ -12,7 +12,7 @@ tags:
 # .burst()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[dot-worldDir()]] - `calls` [EXTRACTED]
 - [[dot-worldPoint()]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "texTile"
-location: "L101"
+community: "VolumeSettings"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/VolumeSettings
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

@@ -1,20 +1,17 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Keybinds"
-location: "L71"
+community: "explosionFX.js"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/explosionFXjs
 ---
 
 # .emit()
 
 ## Connections
-- [[dot-constructor()_86]] - `calls` [EXTRACTED]
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[dot-set()_7]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

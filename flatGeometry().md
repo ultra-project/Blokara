@@ -2,7 +2,7 @@
 source_file: "src/player/heldItem.js"
 type: "code"
 community: "heldItem.js"
-location: "L133"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/elise.js"
+source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "blocks.js"
-location: "L9"
+community: "ioanna.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/ioannajs
 ---
 
 # say()
 
 ## Connections
-- [[elise.js]] - `contains` [EXTRACTED]
+- [[ioanna.js]] - `contains` [EXTRACTED]
+- [[tickIoanna()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/ioannajs

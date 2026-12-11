@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyAtmosphere()]] - `method` [EXTRACTED]
 - [[dot-columnTop()]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `method` [EXTRACTED]
 - [[dot-debugLine()]] - `method` [EXTRACTED]
 - [[dot-dispose()_1]] - `method` [EXTRACTED]
 - [[dot-heightAt()]] - `method` [EXTRACTED]
@@ -30,10 +30,10 @@ tags:
 - [[dot-strike()]] - `method` [EXTRACTED]
 - [[dot-strikeAt()]] - `method` [EXTRACTED]
 - [[dot-topBlock()]] - `method` [EXTRACTED]
-- [[dot-update()_5]] - `method` [EXTRACTED]
+- [[dot-update()_3]] - `method` [EXTRACTED]
 - [[dot-updateHeights()]] - `method` [EXTRACTED]
 - [[dot-updatePrecip()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_1]] - `method` [EXTRACTED]
 - [[Weather.js_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/weaponAnim.test.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "PlayerView.js"
-location: "L9"
+community: "citadelle.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/citadellejs
 ---
 
 # KINDS
 
 ## Connections
-- [[weaponAnim.test.js]] - `contains` [EXTRACTED]
+- [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

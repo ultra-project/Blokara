@@ -9,7 +9,7 @@ members: 26
 
 ## Members
 - [[dot-close()_11]] - code - src/ui/Chat.js
-- [[dot-constructor()_143]] - code - src/ui/Chat.js
+- [[dot-constructor()_146]] - code - src/ui/Chat.js
 - [[dot-isOpen()_9]] - code - src/ui/Chat.js
 - [[dot-onClose()_6]] - code - src/ui/Chat.js
 - [[dot-open()_11]] - code - src/ui/Chat.js
@@ -43,18 +43,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_pyramides.test.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_biomes.test.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_asie.test.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_constants.js]]
 - 2 edges to [[_COMMUNITY_Weather.js]]
 - 2 edges to [[_COMMUNITY_t]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 30, connects to 7 communities
+- [[commands.js]] - degree 30, connects to 8 communities
 - [[runCommand()]] - degree 9, connects to 4 communities
-- [[normalize()]] - degree 7, connects to 2 communities
+- [[normalize()]] - degree 7, connects to 3 communities
 - [[findItem()]] - degree 5, connects to 2 communities
 - [[Chat]] - degree 9, connects to 1 community

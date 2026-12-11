@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Options.js"
-location: "L151"
+community: "shellBoxes.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/shellBoxesjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_10]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

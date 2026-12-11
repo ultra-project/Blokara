@@ -1,11 +1,11 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/player/Vitals.js"
 type: "code"
 community: ".serialize"
-location: "L1237"
+location: "L205"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/serialize
 ---
 
@@ -13,8 +13,6 @@ tags:
 
 ## Connections
 - [[dot-serialize()_5]] - `calls` [INFERRED]
-- [[dot-serialize()_7]] - `calls` [INFERRED]
-- [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/serialize
+#graphify/code #graphify/EXTRACTED #community/serialize

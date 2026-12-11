@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "PotionFX"
-location: "L23"
+community: "ioannaVoxels.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/ioannaVoxelsjs
 ---
 
 # hexRgb()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

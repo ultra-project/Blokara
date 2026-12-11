@@ -23,10 +23,10 @@ members: 20
 - [[dot-strike()]] - code - src/render/Weather.js
 - [[dot-strikeAt()]] - code - src/render/Weather.js
 - [[dot-topBlock()]] - code - src/render/Weather.js
-- [[dot-update()_5]] - code - src/render/Weather.js
+- [[dot-update()_3]] - code - src/render/Weather.js
 - [[dot-updateHeights()]] - code - src/render/Weather.js
 - [[dot-updatePrecip()]] - code - src/render/Weather.js
-- [[dot-warmObjects()]] - code - src/render/Weather.js
+- [[dot-warmObjects()_1]] - code - src/render/Weather.js
 - [[Weather]] - code - src/render/Weather.js
 
 ## Live Query (requires Dataview plugin)

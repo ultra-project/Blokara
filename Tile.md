@@ -1,25 +1,25 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "texTile"
-location: "L100"
+community: "blockTextures.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/blockTexturesjs
 ---
 
 # Tile
 
 ## Connections
-- [[dot-constructor()_32]] - `method` [EXTRACTED]
+- [[dot-constructor()]] - `method` [EXTRACTED]
 - [[dot-each()]] - `method` [EXTRACTED]
-- [[dot-get()_1]] - `method` [EXTRACTED]
+- [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-getA()]] - `method` [EXTRACTED]
-- [[dot-set()_4]] - `method` [EXTRACTED]
+- [[dot-set()]] - `method` [EXTRACTED]
 - [[dot-setA()]] - `method` [EXTRACTED]
 - [[dot-shade()]] - `method` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

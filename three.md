@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # three
@@ -31,6 +31,7 @@ tags:
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
 - [[Weather.js_1]] - `imports_from` [EXTRACTED]
+- [[ai-ioanna.js]] - `imports_from` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
@@ -63,6 +64,10 @@ tags:
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
+- [[ioanna.test.js]] - `imports_from` [EXTRACTED]
+- [[ioannaFX.js]] - `imports_from` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `imports_from` [EXTRACTED]
+- [[ioannaVoxels.js]] - `imports_from` [EXTRACTED]
 - [[leashes.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mannequins.js]] - `imports_from` [EXTRACTED]
@@ -94,4 +99,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ref_node_assert
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

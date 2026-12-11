@@ -18,6 +18,6 @@ tags:
 - [[tickFangs()]] - `calls` [EXTRACTED]
 - [[tickLifespan()]] - `calls` [EXTRACTED]
 - [[tickRoar()]] - `calls` [EXTRACTED]
-- [[trample()_1]] - `calls` [EXTRACTED]
+- [[trample()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/illageoisjs

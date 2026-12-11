@@ -1,21 +1,17 @@
 ---
-source_file: "src/player/bowModel.js"
+source_file: "src/audio/index.js"
 type: "code"
-community: "bowModel.js"
-location: "L134"
+community: "initAudioAndParticles"
+location: "L100"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/bowModeljs
+  - graphify/INFERRED
+  - community/initAudioAndParticles
 ---
 
 # update()
 
 ## Connections
-- [[buildBow()]] - `contains` [EXTRACTED]
-- [[limbBend()]] - `calls` [EXTRACTED]
-- [[limbPoints()]] - `calls` [EXTRACTED]
-- [[lookQuat()]] - `calls` [EXTRACTED]
-- [[placeStrand()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/bowModeljs
+#graphify/code #graphify/INFERRED #community/initAudioAndParticles

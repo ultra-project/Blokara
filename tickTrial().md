@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "gameplay/epreuves.js"
+community: "withState"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/withState
 ---
 
 # tickTrial()
@@ -19,4 +19,4 @@ tags:
 - [[tickTrials()]] - `calls` [EXTRACTED]
 - [[trialReward()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/withState

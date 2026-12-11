@@ -18,6 +18,7 @@ tags:
 - [[faune.js]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `contains` [EXTRACTED]
 - [[illageois.js]] - `imports` [EXTRACTED]
+- [[ioanna.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
 - [[potionEffects.js]] - `imports` [EXTRACTED]

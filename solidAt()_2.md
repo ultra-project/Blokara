@@ -12,7 +12,7 @@ tags:
 # solidAt()
 
 ## Connections
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[fruitTeleport()]] - `calls` [EXTRACTED]
 - [[landingSpot()]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]

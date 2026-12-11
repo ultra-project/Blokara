@@ -15,6 +15,7 @@ tags:
 - [[ai.js]] - `imports` [EXTRACTED]
 - [[canSpawnEliseAt()]] - `calls` [EXTRACTED]
 - [[canSpawnHostileAt()]] - `calls` [EXTRACTED]
+- [[canSpawnIoannaAt()]] - `calls` [EXTRACTED]
 - [[canSpawnNetherAt()]] - `calls` [EXTRACTED]
 - [[canSpawnPassiveAt()]] - `calls` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
+community: "blockIndex"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/hash2D
+  - community/blockIndex
 ---
 
 # .noise2D()
@@ -16,10 +16,12 @@ tags:
 - [[dot-decorateColumn()]] - `calls` [INFERRED]
 - [[dot-fbm2D()]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-getHeight()]] - `calls` [INFERRED]
 - [[dot-gridColumn()]] - `calls` [INFERRED]
 - [[dot-lavaPools()]] - `calls` [INFERRED]
 - [[dot-sample()]] - `calls` [INFERRED]
+- [[dot-sectorAt()]] - `calls` [INFERRED]
 - [[dot-surfaceBlock()]] - `calls` [INFERRED]
 - [[SimplexNoise]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/hash2D
+#graphify/code #graphify/INFERRED #community/blockIndex

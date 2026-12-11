@@ -18,6 +18,7 @@ tags:
 - [[commerce.js]] - `imports` [EXTRACTED]
 - [[faune.js]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `contains` [EXTRACTED]
+- [[ioanna.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
 

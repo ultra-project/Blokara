@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blockDrops()]] - `calls` [EXTRACTED]
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[currentPlayer()]] - `calls` [EXTRACTED]
+- [[currentPlayer()_1]] - `calls` [EXTRACTED]
 - [[def()_5]] - `calls` [EXTRACTED]
 - [[secondary()]] - `calls` [EXTRACTED]
 - [[settleAround()]] - `calls` [EXTRACTED]

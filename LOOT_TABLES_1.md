@@ -1,25 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/main.js"
 type: "code"
-community: "gameplay/epreuves.js"
-location: "L20"
+community: "main.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/mainjs
 ---
 
 # LOOT_TABLES
 
 ## Connections
-- [[asie.test.js]] - `imports` [EXTRACTED]
-- [[biomes.test.js]] - `imports` [EXTRACTED]
-- [[carrieres.test.js]] - `imports` [EXTRACTED]
-- [[disques.test.js]] - `imports` [EXTRACTED]
-- [[epreuves.test.js]] - `imports` [EXTRACTED]
-- [[main.js]] - `imports` [EXTRACTED]
-- [[obtention.test.js]] - `imports` [EXTRACTED]
-- [[pyramides.test.js]] - `imports` [EXTRACTED]
-- [[structuresindex.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

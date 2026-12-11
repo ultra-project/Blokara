@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-hard()]] - `calls` [EXTRACTED]
 - [[dot-killFrag()]] - `calls` [EXTRACTED]
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[octant()]] - `calls` [EXTRACTED]
 

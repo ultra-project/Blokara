@@ -12,7 +12,7 @@ tags:
 # poseEnchantBook()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 

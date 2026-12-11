@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # vnoise
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[arpenteur()]] - code - src/entity/models.js
@@ -23,7 +23,9 @@ members: 28
 - [[flambeur()]] - code - src/entity/models.js
 - [[glow()]] - code - src/entity/models.js
 - [[groinard()]] - code - src/entity/models.js
+- [[groinard_barbare()]] - code - src/entity/models.js
 - [[groinard_zombifie()]] - code - src/entity/models.js
+- [[lucine()]] - code - src/entity/models.js
 - [[meduse()]] - code - src/entity/models.js
 - [[moussard()]] - code - src/entity/models.js
 - [[phoque()]] - code - src/entity/models.js
@@ -45,16 +47,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_rgb]]
-- 37 edges to [[_COMMUNITY_models.js]]
-- 17 edges to [[_COMMUNITY_mul]]
-- 15 edges to [[_COMMUNITY_retintAll]]
+- 39 edges to [[_COMMUNITY_models.js]]
+- 39 edges to [[_COMMUNITY_rgb]]
+- 19 edges to [[_COMMUNITY_mul]]
+- 14 edges to [[_COMMUNITY_mix]]
+- 14 edges to [[_COMMUNITY_retintAll]]
 - 11 edges to [[_COMMUNITY_headPainter]]
-- 10 edges to [[_COMMUNITY_mix]]
 
 ## Top bridge nodes
 - [[vnoise()]] - degree 93, connects to 6 communities
 - [[glow()]] - degree 14, connects to 4 communities
+- [[groinard_barbare()]] - degree 7, connects to 4 communities
 - [[rodeur()]] - degree 6, connects to 3 communities
 - [[sentinelle()]] - degree 6, connects to 3 communities
-- [[groinard()]] - degree 5, connects to 3 communities

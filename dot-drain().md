@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Blast"
-location: "L178"
+community: "Experience"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/Experience
 ---
 
 # .drain()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[now()]] - `calls` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/Experience

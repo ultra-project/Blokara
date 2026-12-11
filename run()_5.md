@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: ".tick"
-location: "L73"
+community: "passage.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/passagejs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_1]] - `calls` [INFERRED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[tickPassage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/passagejs

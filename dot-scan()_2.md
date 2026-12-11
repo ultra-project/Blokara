@@ -1,19 +1,21 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "passage.js"
-location: "L209"
+community: "ioannaFX.js"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/ioannaFXjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-buildCrystal()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-buildKey()]] - `calls` [EXTRACTED]
+- [[dot-inIoanna()]] - `calls` [EXTRACTED]
+- [[dot-setFilled()]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

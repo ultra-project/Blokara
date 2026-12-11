@@ -1,26 +1,18 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "retintAll"
-location: "L2591"
+community: "blockTextures.js"
+location: "L671"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/blockTexturesjs
 ---
 
 # lum()
 
 ## Connections
-- [[araignee_venimeuse()]] - `calls` [EXTRACTED]
-- [[cheval_zombie()]] - `calls` [EXTRACTED]
-- [[dromadaire_momie()]] - `calls` [EXTRACTED]
-- [[groinard_barbare()]] - `calls` [EXTRACTED]
-- [[mite_ombre()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
-- [[momie()]] - `calls` [EXTRACTED]
-- [[sanglier_zombifie()]] - `calls` [EXTRACTED]
-- [[squelette_marais()]] - `calls` [EXTRACTED]
-- [[squelette_sables()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

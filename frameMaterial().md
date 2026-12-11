@@ -12,7 +12,7 @@ tags:
 # frameMaterial()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

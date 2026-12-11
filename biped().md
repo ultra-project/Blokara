@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "vnoise"
-location: "L1125"
+location: "L1126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,7 +17,7 @@ tags:
 - [[groinard()]] - `calls` [EXTRACTED]
 - [[groinard_zombifie()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[rodeur()]] - `calls` [EXTRACTED]
 - [[sentinelle()]] - `calls` [EXTRACTED]
 - [[squelette_fletri()]] - `calls` [EXTRACTED]

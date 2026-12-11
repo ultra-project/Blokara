@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "passage.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/passagetestjs
 ---
 
 # balise.test.js
@@ -18,7 +18,7 @@ tags:
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
 - [[PULSE_SECONDS]] - `imports` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[Vitals]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `imports_from` [EXTRACTED]
 - [[balise.js]] - `imports_from` [EXTRACTED]
@@ -36,11 +36,11 @@ tags:
 - [[hasteFactor()]] - `imports` [EXTRACTED]
 - [[jumpFactor()]] - `imports` [EXTRACTED]
 - [[litBeacons()]] - `imports` [EXTRACTED]
-- [[makePlayer()]] - `contains` [EXTRACTED]
+- [[makePlayer()_2]] - `contains` [EXTRACTED]
 - [[makeWorld()_23]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_4]] - `contains` [EXTRACTED]
+- [[num()_1]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[powersFor()]] - `imports` [EXTRACTED]
 - [[pyramidLevel()]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[validChoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "noise.js"
+community: "citadelle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/citadellejs
 ---
 
 # nether/index.js
@@ -19,7 +19,7 @@ tags:
 - [[CITADELLE_EXTENT]] - `imports` [EXTRACTED]
 - [[CITADELLE_REGION]] - `imports` [EXTRACTED]
 - [[ChunkWriter]] - `imports` [EXTRACTED]
-- [[KINDS_2]] - `contains` [EXTRACTED]
+- [[KINDS_1]] - `contains` [EXTRACTED]
 - [[NETHER_LOOT_TABLES]] - `contains` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports_from` [EXTRACTED]
 - [[NetherStructures]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[ruines.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

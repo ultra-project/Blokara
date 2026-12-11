@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "mix"
-location: "L9"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -27,7 +27,7 @@ tags:
 - [[joueur()]] - `calls` [EXTRACTED]
 - [[lapin()]] - `calls` [EXTRACTED]
 - [[mite_ombre()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 - [[mule()]] - `calls` [EXTRACTED]
 - [[noye()]] - `calls` [EXTRACTED]
 - [[ocelot()]] - `calls` [EXTRACTED]

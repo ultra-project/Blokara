@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-close()_8]] - `method` [EXTRACTED]
 - [[dot-confirm()]] - `method` [EXTRACTED]
-- [[dot-constructor()_100]] - `method` [EXTRACTED]
+- [[dot-constructor()_106]] - `method` [EXTRACTED]
 - [[dot-isOpen()_6]] - `method` [EXTRACTED]
 - [[dot-show()_2]] - `method` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]

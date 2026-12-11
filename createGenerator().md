@@ -1,19 +1,20 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "constants.js"
-location: "L32"
+community: "survie.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/survietestjs
 ---
 
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-constructor()_69]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `calls` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
@@ -21,7 +22,8 @@ tags:
 - [[chunkWorker.js]] - `imports` [EXTRACTED]
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[generatedBlocks()]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

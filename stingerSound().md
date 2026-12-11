@@ -12,7 +12,7 @@ tags:
 # stingerSound()
 
 ## Connections
-- [[dot-update()_28]] - `indirect_call` [INFERRED]
+- [[dot-update()_34]] - `indirect_call` [INFERRED]
 - [[distortion()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
