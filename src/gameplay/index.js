@@ -4,8 +4,8 @@
 import './blocks-behaviors.js';   // formes, pose orientée, portes, trappes, échelles… (blocs non cubiques)
 import './simulation-hooks.js';   // liquides, gravité, cultures, lit (simulation du monde)
 import './saplings.js';           // pousses qui deviennent des arbres (biomes et structures)
-import './portal.js';              // portail de la Fournaise (allumage, extinction)
-import './nether-behaviors.js';      // Fournaise : verrue ardente, feu, briquet (terrain et structures de la Fournaise)
+import './portal.js';              // portail d’ᾍδης (allumage, extinction)
+import './nether-behaviors.js';      // ᾍδης : verrue ardente, feu, briquet (terrain et structures d’ᾍδης)
 import './fire.js';                  // feu qui se propage et dévore le bois, lave qui embrase, fourneaux allumés
 import './nature.js';              // nature : buissons de baies sauvages (cueillette)
 import './tir.js';                 // arc et arbalète : flèches du joueur

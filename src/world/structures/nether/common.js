@@ -1,4 +1,4 @@
-// Aides communes aux structures de la Fournaise (écriture limitée au chunk : voir ../common.js).
+// Aides communes aux structures d’ᾍδης (écriture limitée au chunk : voir ../common.js).
 import { BLOCK_DEFS } from '../../blocks.js';
 import { hash2D } from '../../noise.js';
 

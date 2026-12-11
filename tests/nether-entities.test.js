@@ -1,4 +1,4 @@
-// Créatures de la Fournaise (cahier des charges §8) : logique isolée, sans navigateur.
+// Créatures d’ᾍδης (cahier des charges §8) : logique isolée, sans navigateur.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as THREE from 'three';
@@ -79,7 +79,7 @@ function listen(name, fn) {
 }
 const GOLD_HELMET = { slots: [{ id: 'casque_or', count: 1 }, null, null, null] };
 
-test('Fournaise : chaque créature s\'instancie, avec un modèle animable et un nom', () => {
+test('ᾍδης : chaque créature s\'instancie, avec un modèle animable et un nom', () => {
   const expected = ['groinard', 'groinard_zombifie', 'groinard_barbare', 'sanglier_ardent', 'flambeur', 'squelette_fletri', 'cube_magma', 'spectre', 'arpenteur'];
   assert.deepEqual([...NETHER_TYPES].sort(), [...expected].sort());
   assert.ok(SURFACE_TYPES.length >= 58);
@@ -104,7 +104,7 @@ test('Fournaise : chaque créature s\'instancie, avec un modèle animable et un 
   assert.ok(entities.mobs.every((m) => m.alive));
 });
 
-test('Fournaise : butins, objets nouveaux, troc et recettes', () => {
+test('ᾍδης : butins, objets nouveaux, troc et recettes', () => {
   assert.ok(getItem(SPECIES.sanglier_ardent.food) && getItem(SPECIES.arpenteur.food), 'nourritures d\'élevage connues');
   assert.equal(SPECIES.sanglier_ardent.food, 'champignon_carmin');
   for (const id of ['baton_flambeur', 'poudre_flambeur', 'creme_magma', 'larme_spectre', 'crane_fletri']) {
@@ -386,7 +386,7 @@ test('sanglier ardent : charge et projette ; élevage au champignon carmin ; gro
   assert.ok(zs.every((z) => z.target === pack.player), 'toute la bande attaque');
 });
 
-test('apparition : la Fournaise n\'a que ses créatures, la surface jamais celles de la Fournaise', () => {
+test('apparition : ᾍδης n\'a que ses créatures, la surface jamais celles d’ᾍδης', () => {
   // Tables.
   for (const [biome, t] of Object.entries(BIOME_SPAWNS)) {
     for (const [type] of [...t.passive, ...(t.water ?? []), ...(t.hostile ?? [])]) assert.ok(!SPECIES[type].nether, `${biome} : ${type}`);
@@ -404,7 +404,7 @@ test('apparition : la Fournaise n\'a que ses créatures, la surface jamais celle
     assert.ok(!p || !SPECIES[p].nether);
   }
 
-  // Simulation : un monde de la Fournaise (sol de roche ardente, lac de lave au-delà de x = 30).
+  // Simulation : un monde d’ᾍδης (sol de roche ardente, lac de lave au-delà de x = 30).
   const netherFloor = (x, y) => (y === 0 ? (x >= 30 ? LAVE : ROCHE_ARDENTE) : y === -1 ? PIERRE : AIR);
   for (const [biome, structures] of [['foret_carmin', null], ['desert_fournaise', null], ['deltas_basalte', null], ['vallee_ames', ['citadelle']]]) {
     const { entities } = makeManager(makeWorld({ floor: netherFloor, biome, structures }), { mode: 'creatif' }, { rng: seeded(20), spawning: true });
@@ -416,7 +416,7 @@ test('apparition : la Fournaise n\'a que ses créatures, la surface jamais celle
     run(entities, 60);
     const types = new Set(entities.mobs.map((m) => m.type));
     assert.ok(entities.mobs.length > 0, `${biome} : des créatures apparaissent`);
-    for (const t of types) assert.ok(SPECIES[t].nether, `${biome} : ${t} dans la Fournaise`);
+    for (const t of types) assert.ok(SPECIES[t].nether, `${biome} : ${t} dans ᾍδης`);
     assert.ok(entities.hostileCount <= 28 + 4);
     for (const b of born) {
       const under = entities.world.getBlock(Math.floor(b.x), Math.floor(b.y - 0.05), Math.floor(b.z));
@@ -434,14 +434,14 @@ test('apparition : la Fournaise n\'a que ses créatures, la surface jamais celle
   run(bright.entities, 30);
   assert.ok(bright.entities.mobs.every((m) => m.type === 'cube_magma' || m.type === 'flambeur'), 'lumière ≥ 12 : seuls les ignifugés sans limite');
 
-  // Surface la nuit : jamais de créature de la Fournaise.
+  // Surface la nuit : jamais de créature d’ᾍδης.
   const surface = makeManager(makeWorld({ floor: BLOC_HERBE, dimension: 'surface', biome: 'plaines' }), { mode: 'creatif' }, { rng: seeded(22), spawning: true });
   run(surface.entities, 60);
   assert.ok(surface.entities.mobs.length > 0);
   assert.ok(surface.entities.mobs.every((m) => !m.base.nether), surface.entities.mobs.map((m) => m.type).join());
 });
 
-test('coût de l\'IA : 40 créatures de la Fournaise en moins de 2 ms par tick', () => {
+test('coût de l\'IA : 40 créatures d’ᾍδης en moins de 2 ms par tick', () => {
   const lava = (x, y) => (y === 0 ? (x > 12 ? LAVE : ROCHE_ARDENTE) : y === -1 ? PIERRE : AIR);
   const world = makeWorld({ floor: lava });
   for (let i = 0; i < 30; i++) world.set((i * 7) % 24 - 15, 1, (i * 13) % 30 - 15, ROCHE_ARDENTE);
@@ -456,5 +456,5 @@ test('coût de l\'IA : 40 créatures de la Fournaise en moins de 2 ms par tick',
   for (let i = 0; i < 200; i++) { total += entities.tick(); n++; if (i % 50 === 0) player.position.x += 1; }
   const avg = total / n;
   assert.ok(avg < 2, `IA : ${avg.toFixed(3)} ms par tick`);
-  console.log(`# coût de l'IA (40 créatures de la Fournaise) : ${avg.toFixed(3)} ms/tick, ${entities.stats.paths} chemins`);
+  console.log(`# coût de l'IA (40 créatures d’ᾍδης) : ${avg.toFixed(3)} ms/tick, ${entities.stats.paths} chemins`);
 });

@@ -100,7 +100,7 @@ function run(po, seconds, onStep) {
   for (let t = 0; t < seconds; t += 1 / 60) { po.update(1 / 60); onStep?.(t); }
 }
 
-test('Fournaise : flammes, souffle qui repousse, puis portail ouvert', () => {
+test('ᾍδης : flammes, souffle qui repousse, puis portail ouvert', () => {
   const w = scene();
   const { s, player, particles, po } = setup(w);
   const before = s.children.length;
@@ -127,7 +127,7 @@ test('Fournaise : flammes, souffle qui repousse, puis portail ouvert', () => {
   }
 });
 
-test('Fournaise : cadre cassé pendant l’animation, le portail ne s’ouvre pas', () => {
+test('ᾍδης : cadre cassé pendant l’animation, le portail ne s’ouvre pas', () => {
   const w = scene();
   const { player, po } = setup(w);
   try {

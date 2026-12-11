@@ -235,7 +235,7 @@ export class Simulation {
 
   // --- Boucle ----------------------------------------------------------------------------------
 
-  /** Délai de la lave : 30 ticks en surface, 10 dans la Fournaise. */
+  /** Délai de la lave : 30 ticks en surface, 10 dans ᾍδης. */
   lavaRate() {
     return this.world.dimension?.fastLava ? 10 : LAVA_TICK_RATE;
   }
@@ -426,7 +426,7 @@ export class Simulation {
   liquidTick(x, y, z, num, kind) {
     const world = this.world;
     const water = kind === KIND_WATER;
-    // Fournaise : la lave coule loin (7 blocs) et vite comme l'eau (§9).
+    // ᾍδης : la lave coule loin (7 blocs) et vite comme l'eau (§9).
     const fast = this.world.dimension?.fastLava;
     const drop = water || fast ? 1 : 2;
     let level = LEVEL[num]; // 0 = source, 1..7 = courant, 8 = chute

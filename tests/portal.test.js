@@ -1,4 +1,4 @@
-// Portail de la Fournaise : détection du cadre, allumage, extinction, construction, recherche.
+// Portail d’ᾍδης : détection du cadre, allumage, extinction, construction, recherche.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BLOCK, BLOCK_DEFS } from '../src/world/blocks.js';
