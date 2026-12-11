@@ -1,18 +1,22 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: ".update"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/update

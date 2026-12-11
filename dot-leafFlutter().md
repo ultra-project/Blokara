@@ -12,12 +12,12 @@ tags:
 # .leafFlutter()
 
 ## Connections
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
 - [[dot-impact()_1]] - `calls` [EXTRACTED]
 - [[dot-update()_17]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[dot-worldPos()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

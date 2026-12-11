@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "Player"
 location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Player
 ---
 
 # .stopGliding()
 
 ## Connections
-- [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Player

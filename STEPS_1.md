@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "Keybinds"
-location: "L17"
+community: "offline.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/offlinejs
 ---
 
 # STEPS
 
 ## Connections
-- [[Tutorial.js]] - `contains` [EXTRACTED]
-- [[keybinds.test.js]] - `imports` [EXTRACTED]
+- [[music.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/offlinejs

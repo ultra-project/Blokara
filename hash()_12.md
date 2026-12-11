@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/bannerPatterns.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "stations.js"
-location: "L238"
+community: "heldItem.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/heldItemjs
 ---
 
 # hash()
 
 ## Connections
-- [[bannerPatterns.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

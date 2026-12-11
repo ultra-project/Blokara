@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/underground.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "structures/index.js"
-location: "L14"
+community: "blocks-behaviors.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/blocks-behaviorsjs
 ---
 
 # DIRS
 
 ## Connections
-- [[underground.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "gameplay/epreuves.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/gameplay/epreuvesjs
 ---
 
 # TRIAL
@@ -15,4 +15,4 @@ tags:
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

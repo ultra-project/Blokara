@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "gameplay/epreuves.js"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/gameplay/epreuvesjs
 ---
 
 # spawnSpots()
@@ -18,4 +18,4 @@ tags:
 - [[tickSpawner()]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

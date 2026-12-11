@@ -9,15 +9,15 @@ members: 17
 
 ## Members
 - [[dot-active()_1]] - code - src/gameplay/achievements.js
-- [[dot-add()_1]] - code - src/gameplay/achievements.js
+- [[dot-add()_4]] - code - src/gameplay/achievements.js
 - [[dot-checkItem()]] - code - src/gameplay/achievements.js
-- [[dot-constructor()_24]] - code - src/gameplay/achievements.js
-- [[dot-count()_3]] - code - src/gameplay/achievements.js
+- [[dot-constructor()_26]] - code - src/gameplay/achievements.js
+- [[dot-count()_2]] - code - src/gameplay/achievements.js
 - [[dot-has()]] - code - src/gameplay/achievements.js
 - [[dot-onUnlock()_1]] - code - src/gameplay/achievements.js
 - [[dot-ratio()]] - code - src/gameplay/achievements.js
 - [[dot-save()]] - code - src/gameplay/achievements.js
-- [[dot-set()]] - code - src/gameplay/achievements.js
+- [[dot-set()_1]] - code - src/gameplay/achievements.js
 - [[dot-tick()_7]] - code - src/gameplay/achievements.js
 - [[dot-total()]] - code - src/gameplay/achievements.js
 - [[dot-unlock()]] - code - src/gameplay/achievements.js
@@ -36,7 +36,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[Achievements]] - degree 17, connects to 3 communities

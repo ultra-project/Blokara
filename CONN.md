@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "voltite.js"
-location: "L127"
+community: "blocks-behaviors.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/blocks-behaviorsjs
 ---
 
 # CONN
@@ -18,4 +18,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

@@ -1,25 +1,25 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # spritePixels
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-constructor()_111]] - code - src/items/icons.js
+- [[dot-constructor()_107]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()_1]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
 - [[dot-outline()]] - code - src/items/icons.js
 - [[dot-rect()]] - code - src/items/icons.js
-- [[dot-set()_7]] - code - src/items/icons.js
+- [[dot-set()_8]] - code - src/items/icons.js
 - [[Px]] - code - src/items/icons.js
 - [[WORKBENCH_ROLE]] - code - src/world/mesher.js
 - [[beetSprite()]] - code - src/items/icons.js
 - [[blades()]] - code - src/items/icons.js
-- [[blob()]] - code - src/items/icons.js
+- [[blob()_1]] - code - src/items/icons.js
 - [[carrotFrond()]] - code - src/items/icons.js
 - [[carrotSprite()]] - code - src/items/icons.js
 - [[cropSprite()]] - code - src/items/icons.js
@@ -30,15 +30,13 @@ members: 38
 - [[gourdSprite()]] - code - src/items/icons.js
 - [[hex()_2]] - code - src/items/icons.js
 - [[itemSprite()]] - code - src/items/icons.js
-- [[leaf()]] - code - src/items/icons.js
+- [[leaf()_1]] - code - src/items/icons.js
 - [[leafBlade()_1]] - code - src/items/icons.js
 - [[mixc()]] - code - src/items/icons.js
 - [[potatoSprite()]] - code - src/items/icons.js
-- [[railImage()]] - code - src/items/icons.js
 - [[riceSprite()]] - code - src/items/icons.js
-- [[rng()_7]] - code - src/items/icons.js
+- [[rng()_6]] - code - src/items/icons.js
 - [[sh()_1]] - code - src/items/icons.js
-- [[shapeIsCurve()]] - code - src/items/icons.js
 - [[sownSeeds()]] - code - src/items/icons.js
 - [[spritePixels()]] - code - src/items/icons.js
 - [[stem()]] - code - src/items/icons.js
@@ -59,11 +57,11 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_drawBlockIcon]]
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
 - 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes

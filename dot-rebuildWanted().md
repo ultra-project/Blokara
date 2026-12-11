@@ -12,9 +12,9 @@ tags:
 # .rebuildWanted()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[dot-prefetch()]] - `calls` [EXTRACTED]
-- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "gameplay/epreuves.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/gameplay/epreuvesjs
 ---
 
 # trialReward()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[rollTable()]] - `calls` [EXTRACTED]
+- [[rollTable()_1]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

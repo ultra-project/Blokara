@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "ai.js"
-location: "L725"
+community: "ItemEntity.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/ItemEntityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

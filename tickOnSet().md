@@ -12,7 +12,7 @@ tags:
 # tickOnSet()
 
 ## Connections
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]

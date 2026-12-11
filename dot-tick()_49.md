@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Goal"
-location: "L304"
+community: "ChaseGoal"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/ChaseGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

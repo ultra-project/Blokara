@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "PortalOpening"
-location: "L213"
+community: "workbenchAnimations.js"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/workbenchAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [INFERRED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[setPortalOpener()]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

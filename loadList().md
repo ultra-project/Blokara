@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-remember()_1]] - `calls` [EXTRACTED]
+- [[dot-remember()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

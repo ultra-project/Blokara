@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
 - [[dot-startShatter()]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[dot-updateFrags()]] - `calls` [EXTRACTED]

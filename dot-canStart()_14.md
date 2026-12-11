@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "IdleLookGoal"
-location: "L181"
+community: "StriderGoal"
+location: "L830"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IdleLookGoal
+  - community/StriderGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IdleLookGoal
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

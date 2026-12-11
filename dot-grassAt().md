@@ -12,7 +12,7 @@ tags:
 # .grassAt()
 
 ## Connections
-- [[dot-canStart()_10]] - `calls` [EXTRACTED]
+- [[dot-canStart()_9]] - `calls` [EXTRACTED]
 - [[dot-tick()_17]] - `calls` [EXTRACTED]
 - [[EatGrassGoal]] - `method` [EXTRACTED]
 

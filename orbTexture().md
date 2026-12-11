@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "survie.test.js"
+community: "potions-lot10.test.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/potions-lot10testjs
 ---
 
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
+- [[dot-constructor()_150]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

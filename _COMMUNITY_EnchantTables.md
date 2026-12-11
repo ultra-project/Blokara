@@ -1,18 +1,18 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # EnchantTables
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[dot-acquire()_1]] - code - src/render/enchantTable.js
 - [[dot-bookPoint()]] - code - src/render/enchantTable.js
 - [[dot-buildRig()_1]] - code - src/render/enchantTable.js
-- [[dot-constructor()_151]] - code - src/render/enchantTable.js
-- [[dot-dispose()_13]] - code - src/render/enchantTable.js
+- [[dot-constructor()_156]] - code - src/render/enchantTable.js
+- [[dot-dispose()_14]] - code - src/render/enchantTable.js
 - [[dot-emitAmbient()_1]] - code - src/render/enchantTable.js
 - [[dot-enchant()]] - code - src/render/enchantTable.js
 - [[dot-lightAt()_5]] - code - src/render/enchantTable.js
@@ -21,17 +21,16 @@ members: 24
 - [[dot-runeTo()]] - code - src/render/enchantTable.js
 - [[dot-stepScan()]] - code - src/render/enchantTable.js
 - [[dot-syncRigs()]] - code - src/render/enchantTable.js
-- [[dot-update()_54]] - code - src/render/enchantTable.js
+- [[dot-update()_55]] - code - src/render/enchantTable.js
 - [[dot-updateBurst()]] - code - src/render/enchantTable.js
 - [[dot-updateRig()_1]] - code - src/render/enchantTable.js
-- [[dot-warmObjects()_12]] - code - src/render/enchantTable.js
+- [[dot-warmObjects()_13]] - code - src/render/enchantTable.js
 - [[EnchantTables]] - code - src/render/enchantTable.js
 - [[clamp01()_11]] - code - src/render/enchantTable.js
 - [[easeOut()_3]] - code - src/render/enchantTable.js
 - [[poseEnchantBook()]] - code - src/render/enchantTable.js
 - [[rnd()_18]] - code - src/render/enchantTable.js
 - [[rune()]] - code - src/render/particles.js
-- [[shelfPositions()]] - code - src/render/enchantTable.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,5 +48,5 @@ SORT file.name ASC
 - [[EnchantTables]] - degree 21, connects to 2 communities
 - [[rune()]] - degree 5, connects to 2 communities
 - [[dot-buildRig()_1]] - degree 5, connects to 1 community
+- [[dot-acquire()_1]] - degree 4, connects to 1 community
 - [[clamp01()_11]] - degree 3, connects to 1 community
-- [[poseEnchantBook()]] - degree 3, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "getItem"
-location: "L60"
+community: "BLOCK"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK
 ---
 
 # hold()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "attelage.js"
+community: "Fireball.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/armorTrims.js"
 type: "code"
-community: "patternIcons.js"
+community: "armorModel.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/armorModeljs
 ---
 
 # armorTrims.js
@@ -26,4 +26,4 @@ tags:
 - [[trimLabel()]] - `contains` [EXTRACTED]
 - [[trimPixels()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-build()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_47]] - `method` [EXTRACTED]
+- [[dot-constructor()_46]] - `method` [EXTRACTED]
 - [[dot-thunder()]] - `method` [EXTRACTED]
-- [[dot-update()_19]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[weatherSounds.js]] - `contains` [EXTRACTED]
 

@@ -10,7 +10,7 @@ members: 10
 ## Members
 - [[dot-canContinue()_3]] - code - src/entity/ai-merveilles.js
 - [[dot-canStart()_6]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_43]] - code - src/entity/ai-merveilles.js
+- [[dot-constructor()_52]] - code - src/entity/ai-merveilles.js
 - [[dot-shoot()]] - code - src/entity/ai-merveilles.js
 - [[dot-sideTarget()]] - code - src/entity/ai-merveilles.js
 - [[dot-start()_7]] - code - src/entity/ai-merveilles.js

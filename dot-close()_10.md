@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "commands.js"
-location: "L38"
+community: "attelage.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/attelagejs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_153]] - `calls` [EXTRACTED]
+- [[dot-constructor()_146]] - `calls` [EXTRACTED]
 - [[dot-onClose()_6]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

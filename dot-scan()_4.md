@@ -15,7 +15,7 @@ tags:
 - [[dot-drop()_2]] - `calls` [EXTRACTED]
 - [[dot-syncGlow()]] - `calls` [EXTRACTED]
 - [[dot-syncMini()]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_37]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

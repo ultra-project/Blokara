@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/trialFX.js"
 type: "code"
-community: "particles.js"
+community: "trialFX.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/trialFXjs
 ---
 
 # FACING_N
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[trialFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "buildGoals"
-location: "L158"
+community: "ai-profondeurs.js"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

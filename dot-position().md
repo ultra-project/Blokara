@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "heldItem.js"
-location: "L65"
+community: "Body"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/Body
 ---
 
 # .position()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/Body

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
 - [[threatLevel()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

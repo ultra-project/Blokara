@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "EntityManager.js"
+community: "BLOCK"
 location: "L649"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/BLOCK
 ---
 
 # BREED_COOLDOWN
@@ -16,4 +16,4 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

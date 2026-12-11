@@ -12,7 +12,7 @@ tags:
 # FLAG
 
 ## Connections
-- [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[Weather.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]

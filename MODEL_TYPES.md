@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "EntityManager.js"
+community: "BLOCK"
 location: "L4738"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/BLOCK
 ---
 
 # MODEL_TYPES
@@ -17,4 +17,4 @@ tags:
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

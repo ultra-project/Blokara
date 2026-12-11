@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/behaviorsjs
 ---
 
 # simulation.js
@@ -29,8 +29,8 @@ tags:
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[N6_3]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `contains` [EXTRACTED]
+- [[N6_2]] - `contains` [EXTRACTED]
+- [[OPPOSITE]] - `contains` [EXTRACTED]
 - [[RANDOM_TICKS_PER_SECTION]] - `contains` [EXTRACTED]
 - [[SOURCE]] - `contains` [EXTRACTED]
 - [[Simulation]] - `contains` [EXTRACTED]
@@ -50,10 +50,10 @@ tags:
 - [[hasRandomTick()]] - `imports` [EXTRACTED]
 - [[isLava()]] - `contains` [EXTRACTED]
 - [[isLiquidSource()]] - `contains` [EXTRACTED]
-- [[isWater()_3]] - `contains` [EXTRACTED]
+- [[isWater()_1]] - `contains` [EXTRACTED]
 - [[liquidBlock()]] - `contains` [EXTRACTED]
 - [[neighborChanged()]] - `imports` [EXTRACTED]
-- [[posKey()_3]] - `contains` [EXTRACTED]
+- [[posKey()_2]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
 - [[scheduledTick()]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickOnSet()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

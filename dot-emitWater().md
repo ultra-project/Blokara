@@ -12,8 +12,8 @@ tags:
 # .emitWater()
 
 ## Connections
-- [[dot-update()_42]] - `calls` [EXTRACTED]
+- [[dot-update()_53]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/particlesjs

@@ -17,7 +17,7 @@ tags:
 - [[dot-hurtRing()]] - `calls` [EXTRACTED]
 - [[dot-reset()_2]] - `calls` [INFERRED]
 - [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
 - [[now()]] - `calls` [EXTRACTED]
 

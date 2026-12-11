@@ -12,9 +12,9 @@ tags:
 # .applyShake()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

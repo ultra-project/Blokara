@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "CounselGoal"
-location: "L872"
+community: "ai-merveilles.js"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CounselGoal
+  - community/ai-merveillesjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CounselGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

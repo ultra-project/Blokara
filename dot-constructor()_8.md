@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "bannerCloth.js"
-location: "L31"
+community: "frame"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerClothjs
+  - community/frame
 ---
 
 # .constructor()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerClothjs
+#graphify/code #graphify/EXTRACTED #community/frame

@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "Keybinds"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/Keybinds

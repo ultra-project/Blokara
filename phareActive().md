@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "items.js"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/itemsjs
 ---
 
 # phareActive()
@@ -17,4 +17,4 @@ tags:
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[phareTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_5]] - `calls` [EXTRACTED]
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [EXTRACTED]
 - [[dot-updateBurst()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[clamp01()_11]] - `calls` [EXTRACTED]

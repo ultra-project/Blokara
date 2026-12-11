@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "survie.test.js"
+community: "potions-lot10.test.js"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/potions-lot10testjs
 ---
 
 # smeltXp()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

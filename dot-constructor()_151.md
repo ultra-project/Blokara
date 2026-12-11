@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "EnchantTables"
-location: "L320"
+community: "ioannaPortalOpening.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/ioannaPortalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

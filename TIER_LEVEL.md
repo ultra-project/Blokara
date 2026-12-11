@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/crafting.js"
+source_file: "tests/obtention.test.js"
 type: "code"
-community: "crafting.js"
-location: "L52"
+community: "survie.test.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/survietestjs
 ---
 
 # TIER_LEVEL
 
 ## Connections
-- [[crafting.js]] - `contains` [EXTRACTED]
+- [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

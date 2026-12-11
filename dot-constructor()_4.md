@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "ExplosionFX"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "Body"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Body

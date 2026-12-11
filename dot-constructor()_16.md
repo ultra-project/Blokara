@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "DayCycle.js"
-location: "L22"
+community: "DiscFX"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/DiscFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/DiscFX

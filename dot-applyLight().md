@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "heldItem.js"
+community: "ItemEntity"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/ItemEntity
 ---
 
 # .applyLight()
@@ -17,4 +17,4 @@ tags:
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

@@ -1,22 +1,23 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: ".update"
-location: "L328"
+community: "behaviors.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/behaviorsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -12,7 +12,7 @@ tags:
 # .run()
 
 ## Connections
-- [[dot-pump()]] - `calls` [EXTRACTED]
+- [[dot-pump()_1]] - `calls` [EXTRACTED]
 - [[WorkerPool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

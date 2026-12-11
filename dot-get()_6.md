@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "mannequin.test.js"
-location: "L78"
+community: "audio.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/audiotestjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

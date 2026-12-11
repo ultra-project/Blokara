@@ -2,7 +2,7 @@
 source_file: "src/render/discFX.js"
 type: "code"
 community: "DiscFX"
-location: "L56"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DiscFX

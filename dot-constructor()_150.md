@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L20"
+community: "potions-lot10.test.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/potions-lot10testjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

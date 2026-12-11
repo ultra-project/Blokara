@@ -12,12 +12,12 @@ tags:
 # distantScreamSound()
 
 ## Connections
-- [[dot-update()_29]] - `indirect_call` [INFERRED]
+- [[dot-update()_25]] - `indirect_call` [INFERRED]
 - [[echo()_1]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[screamVoice()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

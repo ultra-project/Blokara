@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # CHUNK_HEIGHT
@@ -15,7 +15,7 @@ tags:
 - [[Chunk.js]] - `imports` [EXTRACTED]
 - [[Minimap.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
-- [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[Weather.js]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
@@ -56,6 +56,7 @@ tags:
 - [[textures.test.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
+- [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[water.js]] - `imports` [EXTRACTED]
@@ -63,4 +64,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

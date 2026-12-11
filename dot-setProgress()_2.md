@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TitleScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

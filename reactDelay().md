@@ -12,7 +12,7 @@ tags:
 # reactDelay()
 
 ## Connections
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wakeAround()]] - `calls` [EXTRACTED]
 

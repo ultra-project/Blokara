@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "computeBoxes"
-location: "L1284"
+community: "mesher.js"
+location: "L1363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/computeBoxes
+  - community/mesherjs
 ---
 
 # lanternBoxes()
@@ -16,4 +16,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[postes.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/computeBoxes
+#graphify/code #graphify/EXTRACTED #community/mesherjs

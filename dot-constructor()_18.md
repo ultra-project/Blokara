@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "DiscFX"
-location: "L128"
+community: "shellBoxes.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/shellBoxesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[shadedCube()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

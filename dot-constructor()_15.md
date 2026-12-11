@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "EliseGenerator"
-location: "L240"
+community: "DayCycle.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

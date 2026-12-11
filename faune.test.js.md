@@ -1,12 +1,12 @@
 ---
 source_file: "tests/faune.test.js"
 type: "code"
-community: "three"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/BLOCK
 ---
 
 # faune.test.js
@@ -15,10 +15,10 @@ tags:
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[EGG_COLORS]] - `imports` [EXTRACTED]
 - [[LAND]] - `contains` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[VARIANTS]] - `imports` [EXTRACTED]
-- [[WATER_1]] - `contains` [EXTRACTED]
+- [[WATER]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `imports` [EXTRACTED]
 - [[buildModel()]] - `imports` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/BLOCK

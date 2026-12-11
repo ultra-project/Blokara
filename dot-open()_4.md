@@ -1,25 +1,22 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L264"
+community: "SaveFile.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/SaveFilejs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-find()]] - `calls` [EXTRACTED]
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-layout()]] - `calls` [EXTRACTED]
-- [[dot-near()_6]] - `calls` [EXTRACTED]
-- [[dot-refreshItems()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[animatedContainer()]] - `calls` [EXTRACTED]
-- [[chestStyle()]] - `calls` [EXTRACTED]
+- [[dot-allMetas()]] - `calls` [EXTRACTED]
+- [[dot-importWorlds()]] - `calls` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

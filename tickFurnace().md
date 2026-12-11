@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "getItem"
+community: "potions-lot10.test.js"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/potions-lot10testjs
 ---
 
 # tickFurnace()
 
 ## Connections
-- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[dot-tick()_57]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

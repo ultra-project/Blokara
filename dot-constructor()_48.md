@@ -1,17 +1,25 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "FlyGoal"
-location: "L606"
+community: ".constructor"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/constructor
 ---
 
 # .constructor()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_1]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/constructor

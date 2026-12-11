@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "tridentModel.js"
-location: "L14"
+community: "patternIcons.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/patternIconsjs
 ---
 
 # mix()
 
 ## Connections
-- [[material()]] - `calls` [EXTRACTED]
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
+- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

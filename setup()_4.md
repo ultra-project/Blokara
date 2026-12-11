@@ -1,20 +1,20 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "events.js"
-location: "L47"
+community: "enchantTable.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/enchantTablejs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_8]] - `calls` [EXTRACTED]
-- [[seeded()_3]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

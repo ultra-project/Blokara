@@ -8,13 +8,13 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-add()]] - code - src/render/explosionFX.js
+- [[dot-add()_2]] - code - src/render/explosionFX.js
 - [[dot-beep()]] - code - src/entity/effects.js
 - [[dot-beep()_1]] - code - src/render/explosionFX.js
 - [[dot-clear()]] - code - src/entity/effects.js
 - [[dot-clear()_1]] - code - src/render/explosionFX.js
-- [[dot-constructor()_6]] - code - src/entity/effects.js
-- [[dot-constructor()_7]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_4]] - code - src/entity/effects.js
+- [[dot-constructor()_5]] - code - src/entity/EntityManager.js
 - [[dot-emit()]] - code - src/render/explosionFX.js
 - [[dot-explode()]] - code - src/render/explosionFX.js
 - [[dot-explosion()]] - code - src/entity/effects.js
@@ -41,15 +41,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_explosionFX.js]]
 - 3 edges to [[_COMMUNITY_dot-update]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_BlockReader]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[ExplosionFX]] - degree 18, connects to 3 communities
 - [[effects.js]] - degree 8, connects to 3 communities
 - [[Effects]] - degree 10, connects to 2 communities
-- [[dot-constructor()_7]] - degree 3, connects to 2 communities
+- [[dot-constructor()_5]] - degree 3, connects to 2 communities
 - [[dot-explode()]] - degree 6, connects to 1 community

@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L295"
+community: "Chat"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/Chat
 ---
 
 # .close()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-constructor()_60]] - `calls` [EXTRACTED]
+- [[dot-onClose()_3]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Chat

@@ -1,18 +1,17 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "events.js"
-location: "L36"
+community: "BLOCK"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK
 ---
 
 # seeded()
 
 ## Connections
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_4]] - `calls` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

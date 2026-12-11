@@ -1,25 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "DiscFX"
-location: "L219"
+community: "ParticleSystem"
+location: "L2135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-glyph()]] - `calls` [EXTRACTED]
-- [[dot-push()]] - `calls` [INFERRED]
-- [[dot-wave()_1]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[bassLevel()]] - `calls` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "illageois.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/illageoisjs
+  - community/blocksjs
 ---
 
 # illageois.js
@@ -41,6 +41,6 @@ tags:
 - [[tickIllageois()]] - `indirect_call` [INFERRED]
 - [[tickLifespan()]] - `contains` [EXTRACTED]
 - [[tickRoar()]] - `contains` [EXTRACTED]
-- [[trample()]] - `contains` [EXTRACTED]
+- [[trample()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/illageoisjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

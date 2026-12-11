@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "Options.js"
-location: "L231"
+community: "t"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_152]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-constructor()_134]] - `calls` [EXTRACTED]
+- [[dot-onClose()_5]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/t

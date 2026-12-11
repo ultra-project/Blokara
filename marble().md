@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[fbm()]] - `calls` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ramp

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "voltite-machines.js"
+community: "potions-lot10.test.js"
 location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/potions-lot10testjs
 ---
 
 # campfireResult()
@@ -18,4 +18,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[stepCampfire()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

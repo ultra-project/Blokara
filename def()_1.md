@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "items.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/itemsjs
 ---
 
 # def()
@@ -21,4 +21,4 @@ tags:
 - [[swapBase()]] - `calls` [EXTRACTED]
 - [[waxResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

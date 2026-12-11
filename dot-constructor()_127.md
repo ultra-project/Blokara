@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L6"
+community: "ai-profondeurs.js"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[MeleeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

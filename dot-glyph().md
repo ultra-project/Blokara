@@ -12,7 +12,7 @@ tags:
 # .glyph()
 
 ## Connections
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 

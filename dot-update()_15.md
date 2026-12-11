@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1427"
+community: "ElytraFX"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/ElytraFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

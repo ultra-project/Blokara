@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "EntityManager"
+community: "BLOCK"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/BLOCK
 ---
 
 # rollVerdict()
@@ -17,4 +17,4 @@ tags:
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[loot.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/BLOCK

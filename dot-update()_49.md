@@ -1,26 +1,24 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "PortalOpening"
-location: "L380"
+community: "IoannaFX"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/IoannaFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-once()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [INFERRED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateMeshes()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyColors()]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

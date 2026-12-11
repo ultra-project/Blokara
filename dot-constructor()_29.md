@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L47"
+community: "ChunkWriter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

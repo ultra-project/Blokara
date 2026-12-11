@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "blocks.js"
-location: "L57"
+community: "chestAnimations.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/chestAnimationsjs
 ---
 
 # buffer()
 
 ## Connections
-- [[splitWorkbench()]] - `calls` [EXTRACTED]
-- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
+- [[splitBarrel()]] - `calls` [EXTRACTED]
+- [[splitChest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

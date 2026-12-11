@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "crafting.js"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/craftingjs
 ---
 
 # xpOf()
@@ -15,4 +15,4 @@ tags:
 - [[grindstoneResult()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

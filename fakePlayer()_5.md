@@ -1,17 +1,17 @@
 ---
-source_file: "tests/epreuves.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "withState"
-location: "L37"
+community: "crafting.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/craftingjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[epreuves.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/craftingjs

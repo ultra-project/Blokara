@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
-community: "withState"
-location: "L20"
+community: "blocks.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()]] - `calls` [EXTRACTED]
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

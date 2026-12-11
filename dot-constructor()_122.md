@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "rand"
-location: "L146"
+community: "ChaseGoal"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/ChaseGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

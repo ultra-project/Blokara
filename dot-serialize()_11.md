@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "mannequin.test.js"
+community: "potions-lot10.test.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/potions-lot10testjs
 ---
 
 # .serialize()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

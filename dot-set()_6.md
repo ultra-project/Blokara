@@ -1,20 +1,17 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Keybinds"
-location: "L103"
+community: "Weather"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Weather
 ---
 
 # .set()
 
 ## Connections
-- [[dot-emit()_2]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Weather

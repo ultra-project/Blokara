@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # BLOCK_DEFS
@@ -22,7 +22,7 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[Vehicle.js]] - `imports` [EXTRACTED]
-- [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[Weather.js]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `imports` [EXTRACTED]
@@ -81,6 +81,7 @@ tags:
 - [[items.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `imports` [EXTRACTED]
+- [[logWoods.js]] - `imports` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
@@ -130,6 +131,7 @@ tags:
 - [[trialFX.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
+- [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
@@ -138,4 +140,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

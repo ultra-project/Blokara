@@ -1,29 +1,29 @@
 ---
 type: community
-members: 68
+members: 64
 ---
 
 # treeFall.js
 
-**Members:** 68 nodes
+**Members:** 64 nodes
 
 ## Members
 - [[dot-batch()]] - code - src/render/treeFall.js
-- [[dot-burst()_1]] - code - src/render/treeFall.js
+- [[dot-burst()_2]] - code - src/render/treeFall.js
 - [[dot-centerOf()]] - code - src/render/treeFall.js
-- [[dot-clear()_4]] - code - src/render/treeFall.js
-- [[dot-constructor()_41]] - code - src/render/treeFall.js
-- [[dot-count()_6]] - code - src/render/treeFall.js
+- [[dot-clear()_2]] - code - src/render/treeFall.js
+- [[dot-constructor()_70]] - code - src/render/treeFall.js
+- [[dot-count()_5]] - code - src/render/treeFall.js
 - [[dot-crush()]] - code - src/render/treeFall.js
-- [[dot-finish()_2]] - code - src/render/treeFall.js
+- [[dot-finish()_1]] - code - src/render/treeFall.js
 - [[dot-hard()]] - code - src/render/treeFall.js
 - [[dot-impact()_1]] - code - src/render/treeFall.js
 - [[dot-killFrag()]] - code - src/render/treeFall.js
 - [[dot-leafFlutter()]] - code - src/render/treeFall.js
-- [[dot-lightAt()_3]] - code - src/render/treeFall.js
-- [[dot-near()_4]] - code - src/render/treeFall.js
+- [[dot-lightAt()_2]] - code - src/render/treeFall.js
+- [[dot-near()_3]] - code - src/render/treeFall.js
 - [[dot-onFell()]] - code - src/render/treeFall.js
-- [[dot-pose()_1]] - code - src/render/treeFall.js
+- [[dot-pose()]] - code - src/render/treeFall.js
 - [[dot-prime()]] - code - src/render/treeFall.js
 - [[dot-scaleBlock()]] - code - src/render/treeFall.js
 - [[dot-spawnFrag()]] - code - src/render/treeFall.js
@@ -57,13 +57,10 @@ members: 68
 - [[abattage.js]] - code - src/gameplay/abattage.js
 - [[abattage.test.js]] - code - tests/abattage.test.js
 - [[bindTreeFalls()]] - code - src/render/treeFall.js
-- [[buildTerrainBlock()]] - code - src/player/heldItem.js
 - [[chop()]] - code - tests/abattage.test.js
-- [[fakePlayer()_4]] - code - tests/abattage.test.js
-- [[fakeWorld()_4]] - code - tests/abattage.test.js
-- [[fellTree()]] - code - src/gameplay/abattage.js
+- [[fakePlayer()_2]] - code - tests/abattage.test.js
+- [[fakeWorld()_2]] - code - tests/abattage.test.js
 - [[findTree()]] - code - src/gameplay/abattage.js
-- [[fortuneDrops()]] - code - src/gameplay/enchanting.js
 - [[getTerrainMaterial()]] - code - src/player/heldItem.js
 - [[holdsAxe()]] - code - src/gameplay/abattage.js
 - [[isTreeLeaf()]] - code - src/gameplay/abattage.js
@@ -71,8 +68,7 @@ members: 68
 - [[oak()]] - code - tests/abattage.test.js
 - [[octant()]] - code - src/render/treeFall.js
 - [[octantGeometry()]] - code - src/render/treeFall.js
-- [[rnd()_6]] - code - src/render/treeFall.js
-- [[terrainGeometry()]] - code - src/player/heldItem.js
+- [[rnd()_8]] - code - src/render/treeFall.js
 - [[tipAcceleration()]] - code - src/render/treeFall.js
 - [[tipModel()]] - code - src/render/treeFall.js
 - [[treeFall.js]] - code - src/render/treeFall.js
@@ -85,27 +81,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 8 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 7 edges to [[_COMMUNITY_buildChunkMesh]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_dot-updateActions]]
-- 2 edges to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_useBlock]]
 - 2 edges to [[_COMMUNITY_chestAnimations.js]]
-- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_trident.js]]
+- 2 edges to [[_COMMUNITY_stationAnimations.js]]
+- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_StationAnimations]]
 - 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[treeFall.js]] - degree 40, connects to 7 communities
-- [[abattage.js]] - degree 26, connects to 5 communities
-- [[fortuneDrops()]] - degree 7, connects to 5 communities
-- [[getTerrainMaterial()]] - degree 12, connects to 4 communities
+- [[treeFall.js]] - degree 40, connects to 9 communities
+- [[abattage.js]] - degree 26, connects to 6 communities
+- [[getTerrainMaterial()]] - degree 12, connects to 5 communities
 - [[abattage.test.js]] - degree 20, connects to 3 communities
+- [[TreeFalls]] - degree 31, connects to 1 community

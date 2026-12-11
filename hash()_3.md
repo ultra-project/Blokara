@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "tridentModel.js"
-location: "L9"
+community: "patternIcons.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/patternIconsjs
 ---
 
 # hash()
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

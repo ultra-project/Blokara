@@ -1,12 +1,12 @@
 ---
 source_file: "tests/throwables.test.js"
 type: "code"
-community: "getItem"
+community: "Vitals"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Vitals
 ---
 
 # player()
@@ -15,4 +15,4 @@ tags:
 - [[Vitals]] - `calls` [EXTRACTED]
 - [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Vitals

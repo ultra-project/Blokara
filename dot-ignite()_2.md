@@ -17,7 +17,7 @@ tags:
 - [[igniteTime()]] - `calls` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[rnd()_16]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 - [[smooth()_9]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 

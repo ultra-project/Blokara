@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "minimap.test.js"
-location: "L94"
+community: "Weather"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/Weather
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

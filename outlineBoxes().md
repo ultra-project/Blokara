@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "raycastVoxels"
+community: ".updateTarget"
 location: "L1299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raycastVoxels
+  - community/updateTarget
 ---
 
 # outlineBoxes()
@@ -16,4 +16,4 @@ tags:
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 - [[unionBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raycastVoxels
+#graphify/code #graphify/EXTRACTED #community/updateTarget

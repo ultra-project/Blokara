@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "three"
+community: "transport.test.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/transporttestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_13]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

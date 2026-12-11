@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "Player"
 location: "L510"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Player
 ---
 
 # .applyPhysics()
@@ -16,12 +16,12 @@ tags:
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
 - [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[fallFromSpeed()]] - `calls` [EXTRACTED]
 - [[glideStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Player

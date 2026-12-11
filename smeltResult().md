@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
+community: "potions-lot10.test.js"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/potions-lot10testjs
 ---
 
 # smeltResult()
@@ -35,4 +35,4 @@ tags:
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

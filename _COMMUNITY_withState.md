@@ -1,76 +1,54 @@
 ---
 type: community
-members: 63
+members: 41
 ---
 
 # withState
 
-**Members:** 63 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[AMETHYST_STAGES]] - code - src/gameplay/vegetation.js
-- [[BUD_CHANCE]] - code - src/gameplay/vegetation.js
-- [[DUNGEON_MOBS]] - code - src/gameplay/epreuves.js
-- [[FULL()]] - code - src/gameplay/epreuves.js
-- [[LIVE]] - code - src/gameplay/epreuves.js
-- [[OPPOSITE]] - code - src/world/mesher.js
-- [[SIGNS]] - code - src/gameplay/mobilier.js
-- [[SPAWNER]] - code - src/gameplay/epreuves.js
-- [[TRIAL]] - code - src/gameplay/epreuves.js
-- [[TRIAL_MOBS]] - code - src/gameplay/epreuves.js
-- [[box()]] - code - src/gameplay/mobilier.js
-- [[box()_1]] - code - src/gameplay/vegetation.js
-- [[boxes()]] - code - src/gameplay/mobilier.js
-- [[boxes()_1]] - code - src/gameplay/vegetation.js
-- [[boxesOf()_1]] - code - src/gameplay/blocks-behaviors.js
-- [[consume()_1]] - code - src/gameplay/mobilier.js
-- [[def()_3]] - code - src/gameplay/mobilier.js
-- [[def()_4]] - code - src/gameplay/vegetation.js
-- [[defaultMob()]] - code - src/gameplay/epreuves.js
-- [[drawWorkbenchIcon()]] - code - src/items/icons.js
-- [[drop()_1]] - code - src/gameplay/mobilier.js
-- [[epreuves.test.js]] - code - tests/epreuves.test.js
-- [[face6()]] - code - src/gameplay/mobilier.js
-- [[fakeEntities()_1]] - code - tests/epreuves.test.js
-- [[fakePlayer()_5]] - code - tests/epreuves.test.js
-- [[fakeWorld()_5]] - code - tests/epreuves.test.js
-- [[freeSpot()]] - code - src/gameplay/epreuves.js
-- [[gameplayepreuves.js]] - code - src/gameplay/epreuves.js
-- [[gameplayvegetation.js]] - code - src/gameplay/vegetation.js
-- [[h()]] - code - src/gameplay/epreuves.js
-- [[held()]] - code - src/gameplay/mobilier.js
-- [[hydrateTick()]] - code - src/gameplay/merveilles.js
-- [[iconBoxes()]] - code - src/items/icons.js
-- [[isNight()]] - code - src/gameplay/vegetation.js
-- [[key()_4]] - code - src/gameplay/epreuves.js
-- [[lookFacing()]] - code - src/gameplay/blocks-behaviors.js
-- [[lookFacing6()]] - code - src/gameplay/voltite.js
-- [[mobilier.js]] - code - src/gameplay/mobilier.js
-- [[modelBoxes()]] - code - src/world/mesher.js
-- [[num()_3]] - code - tests/fonctionnels.test.js
-- [[num()_4]] - code - tests/mobilier.test.js
-- [[one()_2]] - code - src/gameplay/mobilier.js
-- [[one()_3]] - code - src/gameplay/vegetation.js
-- [[openVault()]] - code - src/gameplay/epreuves.js
-- [[paintingMotif()]] - code - src/gameplay/mobilier.js
-- [[pushWorkbench()]] - code - src/world/mesher.js
-- [[recorder()]] - code - tests/epreuves.test.js
-- [[registerPlacement()]] - code - src/world/behaviors.js
-- [[rollTable()]] - code - src/gameplay/epreuves.js
-- [[sawRole()]] - code - src/world/mesher.js
-- [[setTrialState()]] - code - src/gameplay/epreuves.js
-- [[showcase()]] - code - src/gameplay/mobilier.js
-- [[sideOf()]] - code - src/gameplay/mobilier.js
-- [[spawnSpots()]] - code - src/gameplay/epreuves.js
-- [[tickSpawner()]] - code - src/gameplay/epreuves.js
-- [[tickTrial()]] - code - src/gameplay/epreuves.js
-- [[tickTrials()]] - code - src/gameplay/epreuves.js
-- [[tickVaults()]] - code - src/gameplay/epreuves.js
-- [[toward()]] - code - src/gameplay/mobilier.js
-- [[toward()_1]] - code - src/gameplay/vegetation.js
-- [[trialReward()]] - code - src/gameplay/epreuves.js
-- [[vaultLoot()]] - code - src/gameplay/epreuves.js
+- [[HANGING_LANTERN]] - code - src/world/structures/asie.js
+- [[STANDING_LANTERN]] - code - src/world/structures/asie.js
+- [[STYLES_3]] - code - src/world/structures/village.js
+- [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
+- [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
+- [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
+- [[TEMPLE_REGION]] - code - src/world/structures/asie.js
+- [[TILES]] - code - src/world/structures/asie.js
+- [[VILLAGE_REGION]] - code - src/world/structures/village.js
+- [[asie.js]] - code - src/world/structures/asie.js
+- [[bambooClump()]] - code - src/world/structures/asie.js
+- [[door()]] - code - src/world/structures/village.js
+- [[farm()]] - code - src/world/structures/village.js
+- [[house()]] - code - src/world/structures/village.js
+- [[interior()]] - code - src/world/structures/pyramid.js
+- [[inward()]] - code - src/world/structures/asie.js
+- [[lamp()]] - code - src/world/structures/village.js
+- [[mainPiece()]] - code - src/world/structures/pyramid.js
+- [[num()_1]] - code - tests/fonctionnels.test.js
+- [[num()_2]] - code - tests/mobilier.test.js
+- [[pagoda()]] - code - src/world/structures/asie.js
+- [[pathAt()]] - code - src/world/structures/village.js
+- [[planTemple()]] - code - src/world/structures/asie.js
+- [[planVillage()]] - code - src/world/structures/village.js
+- [[platform()_1]] - code - src/world/structures/asie.js
+- [[plaza()]] - code - src/world/structures/village.js
+- [[pond()]] - code - src/world/structures/asie.js
+- [[porch()]] - code - src/world/structures/pyramid.js
+- [[road()]] - code - src/world/structures/village.js
+- [[shrine()]] - code - src/world/structures/asie.js
+- [[slab()]] - code - src/world/structures/asie.js
+- [[stairs()]] - code - src/world/structures/asie.js
+- [[stairs()_1]] - code - src/world/structures/village.js
+- [[stateKeyOf()]] - code - src/world/blocks.js
+- [[stoneLantern()]] - code - src/world/structures/asie.js
+- [[torii()]] - code - src/world/structures/asie.js
+- [[upturn()]] - code - src/world/structures/village.js
+- [[village.js]] - code - src/world/structures/village.js
+- [[well()]] - code - src/world/structures/village.js
 - [[withState()]] - code - src/world/blocks.js
+- [[wood()]] - code - src/world/structures/village.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,49 +58,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_blocks.js]]
-- 27 edges to [[_COMMUNITY_getItem]]
-- 22 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 19 edges to [[_COMMUNITY_structuresindex.js]]
-- 16 edges to [[_COMMUNITY_behaviors.js]]
-- 15 edges to [[_COMMUNITY_voltite-machines.js]]
-- 14 edges to [[_COMMUNITY_voltite.js]]
-- 13 edges to [[_COMMUNITY_events.js]]
-- 12 edges to [[_COMMUNITY_mesher.js]]
-- 11 edges to [[_COMMUNITY_asie.js]]
-- 7 edges to [[_COMMUNITY_stationAnimations.js]]
-- 6 edges to [[_COMMUNITY_mannequin.test.js]]
-- 6 edges to [[_COMMUNITY_drawBlockIcon]]
-- 6 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 5 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_itemsicons.js]]
-- 5 edges to [[_COMMUNITY_trees.js]]
-- 5 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_fire.js]]
+- 33 edges to [[_COMMUNITY_structuresindex.js]]
+- 12 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 10 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_blockIndex]]
+- 7 edges to [[_COMMUNITY_voltite.js]]
+- 6 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 6 edges to [[_COMMUNITY_trees.js]]
+- 5 edges to [[_COMMUNITY_items.js]]
+- 5 edges to [[_COMMUNITY_gameplayepreuves.js]]
+- 5 edges to [[_COMMUNITY_featuresvegetation.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_asie.test.js]]
 - 3 edges to [[_COMMUNITY_IoannaGenerator]]
 - 3 edges to [[_COMMUNITY_shellBoxes.js]]
-- 3 edges to [[_COMMUNITY_stationModels.js]]
-- 3 edges to [[_COMMUNITY_merveilles.js]]
-- 3 edges to [[_COMMUNITY_passage.js]]
+- 3 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_stationAnimations.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_world.test.js]]
+- 2 edges to [[_COMMUNITY_potions-lot10.test.js]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
+- 2 edges to [[_COMMUNITY_passage.js]]
 - 2 edges to [[_COMMUNITY_portal.js]]
-- 2 edges to [[_COMMUNITY_ioanna.test.js]]
-- 2 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_commerce.js]]
+- 2 edges to [[_COMMUNITY_drawBlockIcon]]
+- 2 edges to [[_COMMUNITY_mannequin.test.js]]
+- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_nether.test.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_StationAnimations]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_EliseGenerator]]
-- 1 edge to [[_COMMUNITY_computeBoxes]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_fire.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_IoannaGenerator.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_transport.test.js]]
 
 ## Top bridge nodes
-- [[withState()]] - degree 131, connects to 30 communities
-- [[modelBoxes()]] - degree 44, connects to 12 communities
-- [[gameplayepreuves.js]] - degree 47, connects to 10 communities
-- [[epreuves.test.js]] - degree 45, connects to 9 communities
-- [[mobilier.js]] - degree 36, connects to 9 communities
+- [[withState()]] - degree 131, connects to 40 communities
+- [[asie.js]] - degree 32, connects to 7 communities
+- [[village.js]] - degree 32, connects to 7 communities
+- [[planTemple()]] - degree 12, connects to 1 community
+- [[planVillage()]] - degree 12, connects to 1 community

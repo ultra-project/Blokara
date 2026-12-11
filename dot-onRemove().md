@@ -12,8 +12,8 @@ tags:
 # .onRemove()
 
 ## Connections
-- [[dot-light()_3]] - `calls` [EXTRACTED]
+- [[dot-light()_2]] - `calls` [EXTRACTED]
 - [[MobArmorFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MobArmorFX

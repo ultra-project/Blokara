@@ -12,9 +12,9 @@ tags:
 # .surface()
 
 ## Connections
-- [[dot-level()]] - `calls` [EXTRACTED]
+- [[dot-level()_1]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
 - [[smooth()]] - `calls` [EXTRACTED]
 

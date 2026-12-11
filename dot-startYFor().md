@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "minimap.test.js"
+community: "Minimap"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/Minimap
 ---
 
 # .startYFor()
 
 ## Connections
-- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
 - [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/Minimap

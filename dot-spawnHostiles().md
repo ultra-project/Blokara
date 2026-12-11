@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: ".spawnHostiles"
 location: "L1711"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/spawnHostiles
 ---
 
 # .spawnHostiles()
@@ -24,4 +24,4 @@ tags:
 - [[herdSize()]] - `calls` [EXTRACTED]
 - [[pickHostileType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/spawnHostiles

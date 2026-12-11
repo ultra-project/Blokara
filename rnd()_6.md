@@ -1,24 +1,22 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "treeFall.js"
-location: "L41"
+community: "ElytraFX"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/ElytraFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
-- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
-- [[dot-startShatter()]] - `calls` [EXTRACTED]
-- [[treeFall.js]] - `contains` [EXTRACTED]
+- [[dot-onBoost()]] - `calls` [EXTRACTED]
+- [[dot-onClose()]] - `calls` [EXTRACTED]
+- [[dot-onCrash()]] - `calls` [EXTRACTED]
+- [[dot-onOpen()]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[elytraFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

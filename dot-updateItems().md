@@ -12,7 +12,7 @@ tags:
 # .updateItems()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canMergeStacks()]] - `calls` [EXTRACTED]
 - [[mergeStacks()]] - `calls` [EXTRACTED]

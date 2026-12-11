@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "t"
-location: "L9"
+community: "Chat"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Chat
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Chat

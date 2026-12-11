@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "masse.js"
+community: "survie.test.js"
 location: "L1058"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/massejs
+  - community/survietestjs
 ---
 
 # .attackEntity()
@@ -21,4 +21,4 @@ tags:
 - [[smash()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/massejs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

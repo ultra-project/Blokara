@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-batch()]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
 - [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-shatter()_1]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]

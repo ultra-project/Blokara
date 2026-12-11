@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/commerce.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "commerce.js"
-location: "L133"
+community: "ioanna.test.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/ioannatestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[commerce.js]] - `contains` [EXTRACTED]
-- [[offersFor()]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_14]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

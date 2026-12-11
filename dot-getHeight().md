@@ -19,7 +19,7 @@ tags:
 - [[dot-shrineBase()]] - `calls` [EXTRACTED]
 - [[dot-shrineNear()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[clamp01()_3]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaGenerator

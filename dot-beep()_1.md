@@ -12,7 +12,7 @@ tags:
 # .beep()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [EXTRACTED]
 - [[dot-beep()]] - `calls` [INFERRED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]

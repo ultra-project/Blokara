@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L178"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

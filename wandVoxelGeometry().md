@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "ioannaVoxels.js"
+community: "ioannaFX.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/ioannaFXjs
 ---
 
 # wandVoxelGeometry()
@@ -16,8 +16,8 @@ tags:
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[ioannaItemGeometry()]] - `calls` [EXTRACTED]
 - [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
-- [[mul()_4]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[voxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

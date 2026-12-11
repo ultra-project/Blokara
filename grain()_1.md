@@ -1,23 +1,20 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "mix"
-location: "L34"
+community: "flowerSprites.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/flowerSpritesjs
 ---
 
 # grain()
 
 ## Connections
-- [[cloudModel()]] - `calls` [EXTRACTED]
-- [[fletrisseur()]] - `calls` [EXTRACTED]
-- [[gelisoufre()]] - `calls` [EXTRACTED]
-- [[golem_cuivre()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
-- [[paintedBox()]] - `calls` [EXTRACTED]
-- [[sampleFace()]] - `calls` [EXTRACTED]
+- [[dome()]] - `calls` [EXTRACTED]
+- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[petal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

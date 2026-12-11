@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "computeBoxes"
-location: "L130"
+community: "mesher.js"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/computeBoxes
+  - community/mesherjs
 ---
 
 # rotateBox()
@@ -19,4 +19,4 @@ tags:
 - [[rot()]] - `calls` [EXTRACTED]
 - [[rotateAll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/computeBoxes
+#graphify/code #graphify/EXTRACTED #community/mesherjs

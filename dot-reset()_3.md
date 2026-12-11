@@ -1,22 +1,21 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Experience"
-location: "L24"
+community: "Keybinds"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Keybinds
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_25]] - `calls` [EXTRACTED]
-- [[dot-drain()_1]] - `calls` [EXTRACTED]
-- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[newSeed()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[defaultBindings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-buildVisuals()]] - `calls` [EXTRACTED]
 - [[dot-install()]] - `calls` [EXTRACTED]
-- [[dot-sound()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_36]] - `calls` [INFERRED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-start()_37]] - `calls` [INFERRED]
 - [[dot-startElise()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[frameBasis()]] - `calls` [EXTRACTED]

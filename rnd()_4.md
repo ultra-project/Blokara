@@ -12,7 +12,7 @@ tags:
 # rnd()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [EXTRACTED]
 - [[dot-beep()_1]] - `calls` [EXTRACTED]
 - [[dot-core()]] - `calls` [EXTRACTED]
 - [[dot-explode()]] - `calls` [EXTRACTED]

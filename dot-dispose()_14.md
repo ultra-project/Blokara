@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L415"
+community: "EnchantTables"
+location: "L705"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/EnchantTables
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

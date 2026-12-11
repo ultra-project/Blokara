@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Sky.js"
 type: "code"
-community: "WaterMaterial.js"
+community: "TerrainMaterial.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/TerrainMaterialjs
 ---
 
 # Sky.js
@@ -18,4 +18,4 @@ tags:
 - [[shaderLib.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "patternIcons.js"
-location: "L11"
+community: "mannequins.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/mannequinsjs
 ---
 
 # hash()
 
 ## Connections
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

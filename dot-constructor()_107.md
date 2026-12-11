@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Goal"
-location: "L301"
+community: "spritePixels"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/spritePixels

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "VexGoal"
-location: "L82"
+community: "behaviors.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VexGoal
+  - community/behaviorsjs
 ---
 
 # .start()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VexGoal
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

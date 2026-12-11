@@ -1,20 +1,19 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "events.js"
-location: "L42"
+community: "PortalOpening"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/PortalOpening
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_6]] - `calls` [EXTRACTED]
-- [[seeded()_1]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `calls` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

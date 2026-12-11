@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "mannequin.test.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/mannequintestjs
 ---
 
 # registerPlacement()
@@ -26,4 +26,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

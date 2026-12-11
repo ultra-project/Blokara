@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "merveilles.js"
-location: "L48"
+community: "crafting.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/craftingjs
 ---
 
 # dropAt()
 
 ## Connections
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[bardes.js]] - `contains` [EXTRACTED]
+- [[give()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

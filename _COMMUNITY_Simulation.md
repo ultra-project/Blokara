@@ -9,16 +9,16 @@ members: 32
 
 ## Members
 - [[dot-areaReady()]] - code - src/world/simulation.js
-- [[dot-constructor()_129]] - code - src/world/simulation.js
+- [[dot-constructor()_132]] - code - src/world/simulation.js
 - [[dot-destroyBlock()]] - code - src/world/simulation.js
 - [[dot-flowCosts()]] - code - src/world/simulation.js
 - [[dot-get()_5]] - code - src/world/simulation.js
 - [[dot-gravityTick()]] - code - src/world/simulation.js
-- [[dot-invalidateCache()]] - code - src/world/simulation.js
+- [[dot-invalidateCache()_1]] - code - src/world/simulation.js
 - [[dot-lavaRate()]] - code - src/world/simulation.js
 - [[dot-liquidTick()]] - code - src/world/simulation.js
 - [[dot-mixLava()]] - code - src/world/simulation.js
-- [[dot-onBlockChanged()]] - code - src/world/simulation.js
+- [[dot-onBlockChanged()_1]] - code - src/world/simulation.js
 - [[dot-onChunkReady()]] - code - src/world/simulation.js
 - [[dot-park()]] - code - src/world/simulation.js
 - [[dot-passable()]] - code - src/world/simulation.js
@@ -35,11 +35,11 @@ members: 32
 - [[dot-scheduleTick()_1]] - code - src/world/World.js
 - [[dot-serialize()_10]] - code - src/world/simulation.js
 - [[dot-slope()]] - code - src/world/simulation.js
-- [[dot-tick()_51]] - code - src/world/simulation.js
-- [[dot-update()_46]] - code - src/world/simulation.js
+- [[dot-tick()_56]] - code - src/world/simulation.js
+- [[dot-update()_39]] - code - src/world/simulation.js
 - [[Simulation]] - code - src/world/simulation.js
 - [[blocked()]] - code - src/world/simulation.js
-- [[posKey()_3]] - code - src/world/simulation.js
+- [[posKey()_2]] - code - src/world/simulation.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,15 +49,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 7 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_World]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_ioanna.test.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 
 ## Top bridge nodes
-- [[Simulation]] - degree 31, connects to 3 communities
-- [[dot-onBlockChanged()]] - degree 8, connects to 2 communities
+- [[dot-onBlockChanged()_1]] - degree 8, connects to 3 communities
+- [[Simulation]] - degree 31, connects to 2 communities
 - [[dot-runScheduled()]] - degree 9, connects to 1 community
 - [[blocked()]] - degree 5, connects to 1 community
 - [[dot-runRandom()]] - degree 5, connects to 1 community

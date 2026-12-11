@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "items.js"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/itemsjs
 ---
 
 # touchesWater()
@@ -15,4 +15,4 @@ tags:
 - [[blocs.js]] - `contains` [EXTRACTED]
 - [[isWater()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

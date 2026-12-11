@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "seeds"
+community: "blockTextures.js"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/seeds
+  - community/blockTexturesjs
 ---
 
 # nuggets()
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[mul()_2]] - `calls` [EXTRACTED]
-- [[nearest()]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
+- [[nearest()_3]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[seeds()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/seeds
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

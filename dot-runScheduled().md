@@ -17,9 +17,9 @@ tags:
 - [[dot-gravityTick()]] - `calls` [EXTRACTED]
 - [[dot-liquidTick()]] - `calls` [EXTRACTED]
 - [[dot-park()]] - `calls` [EXTRACTED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[dot-tick()_56]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
-- [[posKey()_3]] - `calls` [EXTRACTED]
+- [[posKey()_2]] - `calls` [EXTRACTED]
 - [[scheduledTick()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

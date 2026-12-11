@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/offline.js"
 type: "code"
-community: "audio.test.js"
+community: "offline.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/offlinejs
 ---
 
 # encodeWav()
@@ -16,4 +16,4 @@ tags:
 - [[offline.js]] - `contains` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

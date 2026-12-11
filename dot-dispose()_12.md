@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L435"
+community: "Mannequins"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/Mannequins
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-clear()_11]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/Mannequins

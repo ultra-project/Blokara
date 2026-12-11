@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "PlayerView"
 location: "L549"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/PlayerView
 ---
 
 # .obstacleDistance()
 
 ## Connections
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -12,8 +12,8 @@ tags:
 # erable()
 
 ## Connections
-- [[blob()_1]] - `calls` [EXTRACTED]
-- [[leaf()_1]] - `calls` [EXTRACTED]
+- [[blob()]] - `calls` [EXTRACTED]
+- [[leaf()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[trees.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]

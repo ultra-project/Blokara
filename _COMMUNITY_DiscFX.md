@@ -10,14 +10,14 @@ members: 18
 ## Members
 - [[dot-active()]] - code - src/render/discFX.js
 - [[dot-confetti()]] - code - src/render/discFX.js
+- [[dot-constructor()_16]] - code - src/render/discFX.js
 - [[dot-constructor()_17]] - code - src/render/discFX.js
-- [[dot-constructor()_18]] - code - src/render/discFX.js
-- [[dot-dispose()_1]] - code - src/render/discFX.js
+- [[dot-dispose()]] - code - src/render/discFX.js
 - [[dot-glyph()]] - code - src/render/discFX.js
 - [[dot-push()]] - code - src/render/discFX.js
 - [[dot-start()_2]] - code - src/render/discFX.js
 - [[dot-stop()]] - code - src/render/discFX.js
-- [[dot-update()_5]] - code - src/render/discFX.js
+- [[dot-update()_3]] - code - src/render/discFX.js
 - [[dot-wave()_1]] - code - src/render/discFX.js
 - [[BeatDetector]] - code - src/render/discFX.js
 - [[DiscFX]] - code - src/render/discFX.js
@@ -36,7 +36,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_discFX.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
@@ -44,4 +44,4 @@ SORT file.name ASC
 - [[BeatDetector]] - degree 5, connects to 2 communities
 - [[bandLevels()]] - degree 4, connects to 2 communities
 - [[bassLevel()]] - degree 3, connects to 2 communities
-- [[dot-update()_5]] - degree 9, connects to 1 community
+- [[dot-update()_3]] - degree 9, connects to 1 community

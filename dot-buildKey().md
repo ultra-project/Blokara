@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaFX"
+community: "ioannaFX.js"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/ioannaFXjs
 ---
 
 # .buildKey()
@@ -17,4 +17,4 @@ tags:
 - [[keyColors()]] - `calls` [EXTRACTED]
 - [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

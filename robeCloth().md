@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[avocat()]] - `indirect_call` [INFERRED]
 - [[juge()]] - `calls` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]

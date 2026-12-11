@@ -12,7 +12,7 @@ tags:
 # place()
 
 ## Connections
-- [[dot-setBlock()]] - `calls` [INFERRED]
+- [[dot-setBlock()_1]] - `calls` [INFERRED]
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

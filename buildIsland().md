@@ -12,7 +12,7 @@ tags:
 # buildIsland()
 
 ## Connections
-- [[dot-constructor()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_11]] - `calls` [EXTRACTED]
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `calls` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]

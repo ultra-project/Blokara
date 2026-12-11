@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
+community: "mobilier.js"
 location: "L795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/mobilierjs
 ---
 
 # lookFacing6()
@@ -16,4 +16,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

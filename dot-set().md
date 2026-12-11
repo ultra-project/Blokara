@@ -1,18 +1,26 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Achievements"
-location: "L199"
+community: "getItem"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Achievements
+  - graphify/INFERRED
+  - community/getItem
 ---
 
 # .set()
 
 ## Connections
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/INFERRED #community/getItem

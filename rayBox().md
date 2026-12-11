@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "raycastVoxels"
+community: "getItem"
 location: "L1331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raycastVoxels
+  - community/getItem
 ---
 
 # rayBox()
@@ -15,4 +15,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raycastVoxels
+#graphify/code #graphify/EXTRACTED #community/getItem

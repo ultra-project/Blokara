@@ -1,25 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Player"
-location: "L59"
+community: "ai-profondeurs.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_3]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

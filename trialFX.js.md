@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/trialFX.js"
 type: "code"
-community: "particles.js"
+community: "trialFX.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/trialFXjs
 ---
 
 # trialFX.js
@@ -30,7 +30,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_13]] - `contains` [EXTRACTED]
+- [[rnd()_11]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

@@ -15,7 +15,7 @@ tags:
 - [[dot-updateElise()_1]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[smooth()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

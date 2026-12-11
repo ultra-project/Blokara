@@ -12,7 +12,7 @@ tags:
 # fearHeartSound()
 
 ## Connections
-- [[dot-update()_29]] - `indirect_call` [INFERRED]
+- [[dot-update()_25]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]

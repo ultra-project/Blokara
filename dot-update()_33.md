@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "Keybinds"
-location: "L130"
+community: "PotionFX"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/PotionFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-playerEffects()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/PotionFX

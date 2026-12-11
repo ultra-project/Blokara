@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `calls` [EXTRACTED]
-- [[dot-arrowEffect()]] - `calls` [EXTRACTED]
+- [[dot-arrowEffect()_1]] - `calls` [EXTRACTED]
 - [[dot-arrowTrail()]] - `calls` [EXTRACTED]
 - [[dot-barkChips()]] - `calls` [EXTRACTED]
 - [[dot-blockBreak()]] - `calls` [EXTRACTED]

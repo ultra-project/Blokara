@@ -1,18 +1,18 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "EntityManager"
+community: ".tick"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/tick
 ---
 
 # ticks()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [INFERRED]
+- [[dot-tick()_2]] - `calls` [INFERRED]
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/tick

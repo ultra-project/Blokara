@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L76"
+community: ".aabb"
+location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/aabb
 ---
 
 # .collides()
 
 ## Connections
-- [[dot-scan()_6]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-aabb()]] - `calls` [EXTRACTED]
+- [[dot-boxesIn()]] - `calls` [EXTRACTED]
+- [[dot-collidesAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/aabb

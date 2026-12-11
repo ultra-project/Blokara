@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "survie.test.js"
+community: "potions-lot10.test.js"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/potions-lot10testjs
 ---
 
 # takeFurnaceXp()
@@ -17,4 +17,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

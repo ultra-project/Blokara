@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "bannerCloth.js"
+community: "BannerCloth"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerClothjs
+  - community/BannerCloth
 ---
 
 # .paint()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[dot-onPlace()]] - `calls` [EXTRACTED]
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 - [[composeBanner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerClothjs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/world.test.js"
 type: "code"
-community: "blocks.js"
+community: "world.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/worldtestjs
 ---
 
 # world.test.js
@@ -19,7 +19,7 @@ tags:
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[PAD]] - `imports` [EXTRACTED]
+- [[PAD_1]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[decodeChunk()]] - `imports` [EXTRACTED]
 - [[encodeChunk()]] - `imports` [EXTRACTED]
-- [[hash()]] - `contains` [EXTRACTED]
+- [[hash()_4]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

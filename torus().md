@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "seeds"
+community: "blockTextures.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/seeds
+  - community/blockTexturesjs
 ---
 
 # torus()
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[nearest()]] - `calls` [EXTRACTED]
+- [[nearest()_3]] - `calls` [EXTRACTED]
 - [[seeds()]] - `calls` [EXTRACTED]
 - [[wrapD()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/seeds
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

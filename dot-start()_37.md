@@ -1,23 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L209"
+community: "ioannaPortalOpening.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/ioannaPortalOpeningjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-close()_11]] - `calls` [EXTRACTED]
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[dot-near()_8]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[hammerFrame()]] - `calls` [EXTRACTED]
-- [[timeline()]] - `calls` [EXTRACTED]
+- [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
+- [[dot-start()_1]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[floorRingOrder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

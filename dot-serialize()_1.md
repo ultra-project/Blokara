@@ -1,18 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
-location: "L83"
+community: ".serialize"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/serialize
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/serialize

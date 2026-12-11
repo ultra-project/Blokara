@@ -1,19 +1,19 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/water.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L17"
+community: "blockIndex"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blockIndex
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_3]] - `calls` [INFERRED]
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[blockAt()]] - `calls` [EXTRACTED]
+- [[water.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

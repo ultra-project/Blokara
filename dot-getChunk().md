@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-isChunkReadyAt()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[dot-setBlock()]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[dot-setBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-setHidden()]] - `calls` [EXTRACTED]
 - [[dot-spawnProgress()]] - `calls` [EXTRACTED]
 - [[dot-stitchPending()]] - `calls` [EXTRACTED]

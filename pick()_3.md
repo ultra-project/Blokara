@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L88"
+community: "offline.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/offlinejs
 ---
 
 # pick()
 
 ## Connections
-- [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-burst()_3]] - `calls` [EXTRACTED]
-- [[dot-confetti()_1]] - `calls` [EXTRACTED]
-- [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[AchievementsView.js]] - `contains` [EXTRACTED]
+- [[ambience.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

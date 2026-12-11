@@ -1,18 +1,18 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "Throwables"
-location: "L20"
+community: ".tick"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_12]] - `calls` [INFERRED]
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [INFERRED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/tick

@@ -1,17 +1,19 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "getItem"
-location: "L23"
+community: "portalOpening.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/portalOpeningjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[neighborChanged()]] - `calls` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[scene()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

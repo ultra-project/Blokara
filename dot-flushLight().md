@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-setBlock()]] - `calls` [EXTRACTED]
+- [[dot-setBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-stitchPending()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 

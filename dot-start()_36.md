@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L85"
+community: "keybinds.js"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/keybindsjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_1]] - `calls` [INFERRED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[floorRingOrder()]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-restart()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "PassageFX"
-location: "L299"
+community: "ioannaFX.js"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/ioannaFXjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

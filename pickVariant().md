@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "three"
+community: "BLOCK"
 location: "L621"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/BLOCK
 ---
 
 # pickVariant()
 
 ## Connections
-- [[dot-constructor()_123]] - `calls` [EXTRACTED]
+- [[dot-constructor()_126]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[climateOf()]] - `calls` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "bannerCloth.js"
+community: "bannerPatterns.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerClothjs
+  - community/bannerPatternsjs
 ---
 
 # WEAVE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bannerCloth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerClothjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

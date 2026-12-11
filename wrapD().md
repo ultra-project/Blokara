@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "seeds"
+community: "blockTextures.js"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/seeds
+  - community/blockTexturesjs
 ---
 
 # wrapD()
@@ -15,4 +15,4 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[torus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/seeds
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "SaveFile.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/SaveFilejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaFX"
+community: "ioannaFX.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/ioannaFXjs
 ---
 
 # keyColors()
@@ -15,10 +15,10 @@ tags:
 - [[dot-buildKey()]] - `calls` [EXTRACTED]
 - [[dot-onKey()]] - `calls` [EXTRACTED]
 - [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-update()_48]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
 - [[dot-updateCeremony()]] - `calls` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
-- [[hexRgb()_4]] - `calls` [EXTRACTED]
+- [[hexRgb()]] - `calls` [EXTRACTED]
 - [[ioannaFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

@@ -12,8 +12,8 @@ tags:
 # bannerSig()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[stackIconSig()]] - `calls` [EXTRACTED]

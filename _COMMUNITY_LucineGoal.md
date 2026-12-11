@@ -10,7 +10,7 @@ members: 10
 ## Members
 - [[dot-canContinue()_2]] - code - src/entity/ai-inventees.js
 - [[dot-canStart()_5]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_42]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_50]] - code - src/entity/ai-inventees.js
 - [[dot-drop()_1]] - code - src/entity/ai-inventees.js
 - [[dot-findItem()]] - code - src/entity/ai-inventees.js
 - [[dot-start()_6]] - code - src/entity/ai-inventees.js

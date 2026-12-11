@@ -12,7 +12,7 @@ tags:
 # .restore()
 
 ## Connections
-- [[dot-clear()_10]] - `calls` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]

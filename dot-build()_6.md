@@ -1,41 +1,17 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "InventoryScreen"
-location: "L296"
+community: "Weather"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Weather
 ---
 
 # .build()
 
 ## Connections
-- [[dot-arrayRef()]] - `calls` [EXTRACTED]
-- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[dot-buildAchievements()]] - `calls` [EXTRACTED]
-- [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-invRef()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-open()_3]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
-- [[dot-renderBook()]] - `calls` [EXTRACTED]
-- [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[beaconPyramid()]] - `calls` [EXTRACTED]
-- [[findRecipe()]] - `calls` [EXTRACTED]
-- [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[keepContents()]] - `calls` [EXTRACTED]
-- [[powerButton()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Weather

@@ -1,23 +1,24 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "MobArmorFX"
-location: "L11"
+community: "treeFall.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/treeFalljs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onBrush()]] - `calls` [EXTRACTED]
-- [[dot-onEquip()]] - `calls` [EXTRACTED]
-- [[dot-onRemove()]] - `calls` [EXTRACTED]
-- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
-- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
-- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
-- [[mobArmorFX.js]] - `contains` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

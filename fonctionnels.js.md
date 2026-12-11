@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "voltite-machines.js"
+community: "fonctionnels.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/fonctionnelsjs
 ---
 
 # fonctionnels.js
@@ -16,29 +16,29 @@ tags:
 - [[BOOKSHELF_SLOTS]] - `contains` [EXTRACTED]
 - [[CAMPFIRE_COOK_TICKS]] - `contains` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `imports` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SOFT]] - `contains` [EXTRACTED]
 - [[addToCampfire()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[box()_2]] - `contains` [EXTRACTED]
+- [[box()]] - `contains` [EXTRACTED]
 - [[campfireResult()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[cauldronUse()]] - `contains` [EXTRACTED]
-- [[consume()_2]] - `contains` [EXTRACTED]
+- [[consume()]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()_5]] - `contains` [EXTRACTED]
-- [[drop()_2]] - `contains` [EXTRACTED]
+- [[def()]] - `contains` [EXTRACTED]
+- [[drop()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[face6()_1]] - `contains` [EXTRACTED]
+- [[face6()]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
-- [[held()_1]] - `contains` [EXTRACTED]
+- [[held()]] - `contains` [EXTRACTED]
 - [[heldItem()]] - `contains` [EXTRACTED]
 - [[isBook()]] - `contains` [EXTRACTED]
 - [[isCampfire()]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `contains` [EXTRACTED]
+- [[one()]] - `contains` [EXTRACTED]
 - [[registerBreak()]] - `imports` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerScheduledTick()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

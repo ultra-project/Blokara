@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "ai-profondeurs.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

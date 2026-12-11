@@ -1,18 +1,18 @@
 ---
-source_file: "tests/quality.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "Quality.js"
-location: "L35"
+community: ".tick"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_3]] - `calls` [INFERRED]
-- [[quality.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/tick

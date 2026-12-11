@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/stackIcons.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "iconURL"
-location: "L9"
+community: "items/icons.js"
+location: "L2570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/items/iconsjs
 ---
 
 # cache
 
 ## Connections
-- [[stackIcons.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

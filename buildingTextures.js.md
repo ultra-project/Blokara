@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/buildingTextures.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # buildingTextures.js
@@ -18,4 +18,4 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildingTextures()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

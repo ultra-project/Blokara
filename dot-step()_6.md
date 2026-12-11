@@ -1,17 +1,23 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Keybinds"
-location: "L113"
+community: "workbenchAnimations.js"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/workbenchAnimationsjs
 ---
 
 # .step()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-hit()_1]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerAngle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

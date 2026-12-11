@@ -12,13 +12,13 @@ tags:
 # achievements.js
 
 ## Connections
-- [[ACHIEVEMENTS_2]] - `contains` [EXTRACTED]
+- [[ACHIEVEMENTS_1]] - `contains` [EXTRACTED]
 - [[ACH_BY_ID]] - `contains` [EXTRACTED]
 - [[ACH_CATEGORIES]] - `contains` [EXTRACTED]
 - [[Achievements]] - `contains` [EXTRACTED]
 - [[AchievementsView.js]] - `re_exports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[HAVE_1]] - `contains` [EXTRACTED]
+- [[HAVE]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[blockKey()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]

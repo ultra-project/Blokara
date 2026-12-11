@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "passageFX.js"
-location: "L70"
+community: "texTile"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passageFXjs
+  - community/texTile
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passageFXjs
+#graphify/code #graphify/EXTRACTED #community/texTile

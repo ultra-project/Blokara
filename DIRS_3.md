@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "citadelle.js"
-location: "L19"
+community: "Mob.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/Mobjs
 ---
 
 # DIRS
 
 ## Connections
-- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

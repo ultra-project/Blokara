@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "blocks.js"
-location: "L18"
+community: "potions-lot10.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/potions-lot10testjs
 ---
 
 # NEW
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

@@ -1,18 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "getItem"
-location: "L32"
+community: "BLOCK_DEFS"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK_DEFS
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

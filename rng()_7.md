@@ -1,23 +1,19 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "spritePixels"
-location: "L243"
+community: "t"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/t
 ---
 
 # rng()
 
 ## Connections
-- [[carrotSprite()]] - `calls` [EXTRACTED]
-- [[itemSprite()]] - `calls` [EXTRACTED]
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[potatoSprite()]] - `calls` [EXTRACTED]
-- [[riceSprite()]] - `calls` [EXTRACTED]
-- [[spritePixels()]] - `calls` [EXTRACTED]
-- [[wheatSprite()]] - `calls` [EXTRACTED]
+- [[BookScreen.js]] - `contains` [EXTRACTED]
+- [[leatherTexture()_1]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/t

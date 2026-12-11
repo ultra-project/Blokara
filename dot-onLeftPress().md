@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "masse.js"
+community: "survie.test.js"
 location: "L780"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/massejs
+  - community/survietestjs
 ---
 
 # .onLeftPress()
@@ -17,4 +17,4 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/massejs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

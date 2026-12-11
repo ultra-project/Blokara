@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/trialFX.js"
 type: "code"
-community: "particles.js"
+community: "trialFX.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/trialFXjs
 ---
 
 # keyVoxels()
 
 ## Connections
-- [[dot-constructor()_124]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[keyPalette()]] - `calls` [EXTRACTED]
 - [[trialFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

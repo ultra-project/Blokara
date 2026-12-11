@@ -11,8 +11,8 @@ members: 17
 - [[dot-_load()]] - code - src/entity/blockReader.js
 - [[dot-blockLight()]] - code - src/entity/blockReader.js
 - [[dot-columnSky()]] - code - src/entity/blockReader.js
-- [[dot-constructor()_22]] - code - src/entity/Blast.js
-- [[dot-constructor()_23]] - code - src/entity/blockReader.js
+- [[dot-constructor()_21]] - code - src/entity/Blast.js
+- [[dot-constructor()_22]] - code - src/entity/blockReader.js
 - [[dot-exposedToSky()]] - code - src/entity/blockReader.js
 - [[dot-fallbackSkyLight()]] - code - src/entity/blockReader.js
 - [[dot-get()]] - code - src/entity/blockReader.js
@@ -36,13 +36,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Blast.js]]
 - 3 edges to [[_COMMUNITY_EntityManager]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_blockReader.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_ExplosionFX]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[BlockReader]] - degree 19, connects to 4 communities
+- [[BlockReader]] - degree 19, connects to 5 communities
 - [[dot-get()]] - degree 12, connects to 2 communities
-- [[dot-constructor()_22]] - degree 4, connects to 1 community
+- [[dot-constructor()_21]] - degree 4, connects to 1 community
 - [[dot-ready()]] - degree 3, connects to 1 community
 - [[dot-reset()_2]] - degree 3, connects to 1 community

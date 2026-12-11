@@ -1,20 +1,19 @@
 ---
 type: community
-members: 31
+members: 28
 ---
 
 # IoannaFX
 
-**Members:** 31 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[dot-addMesh()]] - code - src/render/ioannaFX.js
 - [[dot-beam()]] - code - src/render/ioannaFX.js
-- [[dot-buildKey()]] - code - src/render/ioannaFX.js
 - [[dot-column()_1]] - code - src/render/ioannaFX.js
-- [[dot-constructor()_132]] - code - src/render/ioannaFX.js
+- [[dot-constructor()_147]] - code - src/render/ioannaFX.js
 - [[dot-entrance()]] - code - src/render/ioannaFX.js
-- [[dot-flash()]] - code - src/render/ioannaFX.js
+- [[dot-flash()_1]] - code - src/render/ioannaFX.js
 - [[dot-inIoanna()_1]] - code - src/render/ioannaFX.js
 - [[dot-later()_1]] - code - src/render/ioannaFX.js
 - [[dot-material()]] - code - src/render/ioannaFX.js
@@ -29,16 +28,14 @@ members: 31
 - [[dot-scan()_5]] - code - src/render/ioannaFX.js
 - [[dot-setFilled()]] - code - src/render/ioannaFX.js
 - [[dot-shake()]] - code - src/render/ioannaFX.js
-- [[dot-sound()]] - code - src/render/ioannaFX.js
+- [[dot-sound()_1]] - code - src/render/ioannaFX.js
 - [[dot-sq()_2]] - code - src/render/ioannaFX.js
-- [[dot-update()_48]] - code - src/render/ioannaFX.js
+- [[dot-update()_49]] - code - src/render/ioannaFX.js
 - [[dot-updateCeremony()]] - code - src/render/ioannaFX.js
 - [[dot-updateMeshes()]] - code - src/render/ioannaFX.js
 - [[dot-updateWaves()]] - code - src/render/ioannaFX.js
 - [[IoannaFX]] - code - src/render/ioannaFX.js
-- [[hexRgb()_4]] - code - src/render/ioannaFX.js
-- [[keyColors()]] - code - src/render/ioannaFX.js
-- [[rnd()_14]] - code - src/render/ioannaFX.js
+- [[rnd()_13]] - code - src/render/ioannaFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,15 +45,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_ioannaFX.js]]
-- 2 edges to [[_COMMUNITY_ioannaVoxels.js]]
-- 2 edges to [[_COMMUNITY_synth.js]]
+- 9 edges to [[_COMMUNITY_ioannaFX.js]]
+- 9 edges to [[_COMMUNITY_synth.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[IoannaFX]] - degree 30, connects to 3 communities
+- [[IoannaFX]] - degree 30, connects to 2 communities
+- [[dot-updateCeremony()]] - degree 13, connects to 2 communities
+- [[dot-onKey()]] - degree 12, connects to 2 communities
 - [[dot-onVictory()]] - degree 12, connects to 2 communities
-- [[keyColors()]] - degree 8, connects to 2 communities
-- [[dot-updateCeremony()]] - degree 13, connects to 1 community
-- [[dot-onKey()]] - degree 12, connects to 1 community
+- [[rnd()_13]] - degree 11, connects to 1 community

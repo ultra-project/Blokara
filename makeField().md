@@ -12,8 +12,8 @@ tags:
 # makeField()
 
 ## Connections
-- [[dot-setBlock()]] - `calls` [INFERRED]
-- [[makeWorld()_20]] - `calls` [EXTRACTED]
+- [[dot-setBlock()_1]] - `calls` [INFERRED]
+- [[makeWorld()_19]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

@@ -1,40 +1,29 @@
 ---
 type: community
-members: 28
+members: 17
 ---
 
 # ChunkWriter
 
-**Members:** 28 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[dot-blocksTree()]] - code - src/world/structures/index.js
-- [[dot-blocksTree()_1]] - code - src/world/structures/nether/index.js
-- [[dot-chestsInChunk()_2]] - code - src/world/structures/index.js
-- [[dot-chestsInChunk()_3]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_135]] - code - src/world/structures/common.js
-- [[dot-constructor()_136]] - code - src/world/structures/index.js
-- [[dot-constructor()_137]] - code - src/world/structures/nether/index.js
-- [[dot-each()_1]] - code - src/world/structures/common.js
-- [[dot-find()_1]] - code - src/world/structures/index.js
-- [[dot-find()_2]] - code - src/world/structures/nether/index.js
+- [[dot-chestsInChunk()_1]] - code - src/world/structures/index.js
+- [[dot-constructor()_29]] - code - src/world/structures/common.js
+- [[dot-constructor()_30]] - code - src/world/structures/index.js
+- [[dot-each()]] - code - src/world/structures/common.js
+- [[dot-find()]] - code - src/world/structures/index.js
 - [[dot-foundation()]] - code - src/world/structures/common.js
-- [[dot-get()_7]] - code - src/world/structures/common.js
+- [[dot-get()_1]] - code - src/world/structures/common.js
 - [[dot-height()]] - code - src/world/structures/common.js
 - [[dot-inside()]] - code - src/world/structures/common.js
-- [[dot-namesAt()]] - code - src/world/structures/nether/index.js
-- [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
-- [[dot-place()_3]] - code - src/world/structures/index.js
-- [[dot-place()_4]] - code - src/world/structures/nether/index.js
-- [[dot-plan()_1]] - code - src/world/structures/index.js
-- [[dot-plan()_2]] - code - src/world/structures/nether/index.js
+- [[dot-place()_1]] - code - src/world/structures/index.js
+- [[dot-plan()]] - code - src/world/structures/index.js
 - [[dot-plansIn()]] - code - src/world/structures/index.js
-- [[dot-plansIn()_1]] - code - src/world/structures/nether/index.js
-- [[dot-set()_9]] - code - src/world/structures/common.js
-- [[dot-structuresAt()_1]] - code - src/world/NetherGenerator.js
+- [[dot-set()_2]] - code - src/world/structures/common.js
 - [[dot-touches()]] - code - src/world/structures/common.js
 - [[ChunkWriter]] - code - src/world/structures/common.js
-- [[NetherStructures]] - code - src/world/structures/nether/index.js
 - [[Structures]] - code - src/world/structures/index.js
 
 ## Live Query (requires Dataview plugin)
@@ -45,15 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 3 edges to [[_COMMUNITY_structuresindex.js]]
-- 3 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_NetherStructures]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[Structures]] - degree 10, connects to 3 communities
-- [[ChunkWriter]] - degree 13, connects to 2 communities
-- [[NetherStructures]] - degree 12, connects to 2 communities
-- [[dot-place()_3]] - degree 6, connects to 1 community
-- [[dot-overlapsKind()]] - degree 5, connects to 1 community
+- [[ChunkWriter]] - degree 13, connects to 4 communities
+- [[Structures]] - degree 10, connects to 2 communities
+- [[dot-place()_1]] - degree 6, connects to 1 community
+- [[dot-get()_1]] - degree 4, connects to 1 community
+- [[dot-set()_2]] - degree 3, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "TerrainMaterial.js"
-location: "L116"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED

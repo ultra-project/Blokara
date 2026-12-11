@@ -22,9 +22,9 @@ members: 19
 - [[PALE]] - code - src/render/discFX.js
 - [[PINK]] - code - src/render/discFX.js
 - [[UP]] - code - src/render/discFX.js
-- [[WHITE_1]] - code - src/render/discFX.js
+- [[WHITE]] - code - src/render/discFX.js
 - [[discFX.js]] - code - src/render/discFX.js
-- [[mix()_4]] - code - src/render/discFX.js
+- [[mix()_2]] - code - src/render/discFX.js
 - [[popIn()]] - code - src/render/discFX.js
 - [[squarePath()]] - code - src/render/discFX.js
 
@@ -37,10 +37,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_DiscFX]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_passageFX.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_audio.test.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[discFX.js]] - degree 28, connects to 5 communities

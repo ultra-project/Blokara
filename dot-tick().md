@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "getItem"
-location: "L126"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

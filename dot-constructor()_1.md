@@ -1,8 +1,8 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/items/Inventory.js"
 type: "code"
 community: "getItem"
-location: "L9"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

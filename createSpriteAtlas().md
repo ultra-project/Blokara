@@ -2,7 +2,7 @@
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
 community: "TerrainMaterial.js"
-location: "L39"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/armorTrims.js"
 type: "code"
-community: "patternIcons.js"
+community: "armorModel.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/armorModeljs
 ---
 
 # TRIM_KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

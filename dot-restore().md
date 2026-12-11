@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Experience"
-location: "L85"
+community: "getItem"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/getItem
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
 - [[dot-restore()_2]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/getItem

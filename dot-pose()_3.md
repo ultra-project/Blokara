@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "WorkbenchAnimations"
+community: "workbenchAnimations.js"
 location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/workbenchAnimationsjs
 ---
 
 # .pose()
 
 ## Connections
 - [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

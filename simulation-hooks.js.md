@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/behaviorsjs
 ---
 
 # simulation-hooks.js
@@ -45,7 +45,7 @@ tags:
 - [[caneCanStay()]] - `indirect_call` [INFERRED]
 - [[context]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()_1]] - `contains` [EXTRACTED]
+- [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
 - [[destroy()]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
@@ -61,7 +61,7 @@ tags:
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isRainWatered()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
-- [[isWater()_3]] - `imports` [EXTRACTED]
+- [[isWater()_1]] - `imports` [EXTRACTED]
 - [[isWatered()]] - `contains` [EXTRACTED]
 - [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -77,8 +77,8 @@ tags:
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
-- [[rollTable()_1]] - `contains` [EXTRACTED]
-- [[say()_2]] - `contains` [EXTRACTED]
+- [[rollTable()]] - `contains` [EXTRACTED]
+- [[say()]] - `contains` [EXTRACTED]
 - [[setSimulationContext()]] - `contains` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -88,13 +88,13 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[survival.js]] - `imports_from` [EXTRACTED]
-- [[trample()_1]] - `contains` [EXTRACTED]
+- [[trample()]] - `contains` [EXTRACTED]
 - [[useBed()]] - `contains` [EXTRACTED]
 - [[useBoneMeal()]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[waterBeside()]] - `contains` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

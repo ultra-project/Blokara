@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-later()]] - `calls` [EXTRACTED]
 - [[dot-near()_7]] - `calls` [EXTRACTED]
-- [[dot-spawn()_3]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 - [[rnd()_10]] - `calls` [EXTRACTED]
 

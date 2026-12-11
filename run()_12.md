@@ -1,18 +1,18 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "EntityManager"
-location: "L80"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [INFERRED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Throwables

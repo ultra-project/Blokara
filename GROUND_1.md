@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L18"
+community: "elise-ville.test.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/elise-villetestjs
 ---
 
 # GROUND
 
 ## Connections
-- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[EliseGenerator.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `imports` [EXTRACTED]
+- [[elise-ville.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/elise-villetestjs

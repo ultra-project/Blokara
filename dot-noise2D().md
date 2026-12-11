@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "blockIndex"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/NetherGeneratorjs
+  - community/blockIndex
 ---
 
 # .noise2D()
@@ -15,7 +15,7 @@ tags:
 - [[dot-biomeCoords()]] - `calls` [INFERRED]
 - [[dot-decorateColumn()]] - `calls` [INFERRED]
 - [[dot-fbm2D()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_3]] - `calls` [INFERRED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
 - [[dot-getHeight()]] - `calls` [INFERRED]
 - [[dot-gridColumn()]] - `calls` [INFERRED]
 - [[dot-lavaPools()]] - `calls` [INFERRED]
@@ -24,4 +24,4 @@ tags:
 - [[dot-surfaceBlock()]] - `calls` [INFERRED]
 - [[SimplexNoise]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/NetherGeneratorjs
+#graphify/code #graphify/INFERRED #community/blockIndex

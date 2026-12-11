@@ -1,37 +1,57 @@
 ---
 type: community
-members: 24
+members: 44
 ---
 
 # ItemEntity.js
 
-**Members:** 24 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-collides()_1]] - code - src/entity/Body.js
-- [[dot-constructor()_148]] - code - src/entity/Body.js
-- [[dot-constructor()_149]] - code - src/entity/ItemEntity.js
-- [[dot-constructor()_150]] - code - src/entity/PrimedDynamite.js
-- [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
-- [[dot-moveAxis()_1]] - code - src/entity/Body.js
-- [[dot-position()_3]] - code - src/entity/PrimedDynamite.js
-- [[dot-push()_1]] - code - src/entity/PrimedDynamite.js
-- [[dot-scan()_6]] - code - src/entity/Body.js
-- [[dot-step()_7]] - code - src/entity/Body.js
-- [[dot-tick()_58]] - code - src/entity/PrimedDynamite.js
+- [[dot-clear()_6]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_91]] - code - src/ui/AvatarPreview.js
+- [[dot-constructor()_92]] - code - src/ui/ItemPreview.js
+- [[dot-ensureRenderer()]] - code - src/ui/AvatarPreview.js
+- [[dot-hide()_2]] - code - src/ui/ItemPreview.js
+- [[dot-init()_1]] - code - src/ui/ItemPreview.js
+- [[dot-loop()]] - code - src/ui/ItemPreview.js
+- [[dot-place()_3]] - code - src/ui/ItemPreview.js
+- [[dot-prepare()]] - code - src/ui/AvatarPreview.js
+- [[dot-prepare()_1]] - code - src/ui/ItemPreview.js
+- [[dot-setObject()]] - code - src/ui/ItemPreview.js
+- [[dot-show()_2]] - code - src/ui/ItemPreview.js
+- [[dot-update()_28]] - code - src/ui/AvatarPreview.js
 - [[dot-updateItems()]] - code - src/entity/EntityManager.js
-- [[Body]] - code - src/entity/Body.js
+- [[AvatarPreview]] - code - src/ui/AvatarPreview.js
+- [[AvatarPreview.js]] - code - src/ui/AvatarPreview.js
 - [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
 - [[ItemEntity.js]] - code - src/entity/ItemEntity.js
-- [[MERGE_RADIUS]] - code - src/entity/ItemEntity.js
-- [[PICKUP_DELAY_DEFAULT]] - code - src/entity/ItemEntity.js
+- [[ItemPreview]] - code - src/ui/ItemPreview.js
+- [[ItemPreview.js]] - code - src/ui/ItemPreview.js
 - [[PICKUP_DELAY_PLAYER]] - code - src/entity/ItemEntity.js
-- [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
+- [[addGlint()]] - code - src/render/enchantGlint.js
 - [[canMergeStacks()]] - code - src/entity/ItemEntity.js
-- [[maxStack()]] - code - src/items/items.js
+- [[enchantGlint.js]] - code - src/render/enchantGlint.js
+- [[glintMaterial()]] - code - src/render/enchantGlint.js
+- [[glintWarmObject()]] - code - src/render/enchantGlint.js
+- [[guardShaders()]] - code - src/render/shaderGuard.js
+- [[isEnchanted()]] - code - src/render/enchantGlint.js
+- [[keep]] - code - src/render/shaderGuard.js
+- [[lightStamp()]] - code - src/render/shaderGuard.js
+- [[linkProgram()]] - code - src/render/shaderGuard.js
+- [[linked]] - code - src/render/shaderGuard.js
 - [[mergeStacks()]] - code - src/entity/ItemEntity.js
-- [[stackExtra()]] - code - src/items/items.js
+- [[nextFrame()]] - code - src/render/shaderGuard.js
+- [[pixelTexture()_1]] - code - src/render/warmObjects.js
+- [[placeInHand()]] - code - src/player/PlayerView.js
+- [[previewWarmObjects()]] - code - src/ui/AvatarPreview.js
+- [[ready()]] - code - src/render/shaderGuard.js
+- [[sceneWarmObjects()]] - code - src/render/warmObjects.js
+- [[shaderGuard.js]] - code - src/render/shaderGuard.js
+- [[uniforms]] - code - src/render/enchantGlint.js
+- [[warmModelTypes()]] - code - src/entity/models.js
+- [[warmObjects.js]] - code - src/render/warmObjects.js
+- [[warmUp()]] - code - src/render/shaderGuard.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,28 +61,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_EntityManager.js]]
-- 11 edges to [[_COMMUNITY_InventoryScreen]]
+- 23 edges to [[_COMMUNITY_BLOCK]]
+- 11 edges to [[_COMMUNITY_main.js]]
 - 9 edges to [[_COMMUNITY_heldItem.js]]
-- 8 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_EntityManager]]
-- 6 edges to [[_COMMUNITY_blockReader.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_dot-updateActions]]
-- 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_commands.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_WorkbenchAnimations]]
+- 6 edges to [[_COMMUNITY_chestAnimations.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 5 edges to [[_COMMUNITY_PlayerView.js]]
+- 4 edges to [[_COMMUNITY_ItemEntity]]
+- 4 edges to [[_COMMUNITY_InventoryScreen]]
+- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_armorModel.js]]
+- 4 edges to [[_COMMUNITY_models.js]]
+- 4 edges to [[_COMMUNITY_enchantTable.js]]
+- 3 edges to [[_COMMUNITY_PlayerView]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_Body]]
+- 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_texTile]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[maxStack()]] - degree 28, connects to 9 communities
-- [[ItemEntity.js]] - degree 28, connects to 8 communities
-- [[stackExtra()]] - degree 13, connects to 6 communities
-- [[Body]] - degree 15, connects to 5 communities
-- [[PrimedDynamite]] - degree 12, connects to 4 communities
+- [[ItemEntity.js]] - degree 28, connects to 13 communities
+- [[ItemPreview.js]] - degree 19, connects to 8 communities
+- [[AvatarPreview.js]] - degree 23, connects to 7 communities
+- [[enchantGlint.js]] - degree 13, connects to 5 communities
+- [[previewWarmObjects()]] - degree 11, connects to 4 communities

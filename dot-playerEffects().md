@@ -12,8 +12,8 @@ tags:
 # .playerEffects()
 
 ## Connections
-- [[dot-spawn()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_37]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 - [[rnd()_10]] - `calls` [EXTRACTED]
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[hexRgb()_2]] - `calls` [EXTRACTED]
+- [[hexRgb()_3]] - `calls` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hexRgb

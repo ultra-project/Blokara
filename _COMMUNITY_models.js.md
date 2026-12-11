@@ -15,9 +15,9 @@ members: 45
 - [[BUTTERFLY_WINGS]] - code - src/entity/models.js
 - [[CAT_COATS]] - code - src/entity/models.js
 - [[CHICKEN_PAL]] - code - src/entity/models.js
-- [[DEFS_1]] - code - src/entity/models.js
+- [[DEFS]] - code - src/entity/models.js
 - [[DUCK_PLUMES]] - code - src/entity/models.js
-- [[FACES_1]] - code - src/entity/models.js
+- [[FACES]] - code - src/entity/models.js
 - [[FROG_SKINS]] - code - src/entity/models.js
 - [[HORSE_COATS]] - code - src/entity/models.js
 - [[LLAMA_COATS]] - code - src/entity/models.js
@@ -45,7 +45,7 @@ members: 45
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_7]] - code - src/entity/models.js
+- [[hash()_11]] - code - src/entity/models.js
 - [[ioannaModels.js]] - code - src/entity/ioannaModels.js
 - [[models.js]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
@@ -66,30 +66,29 @@ SORT file.name ASC
 - 39 edges to [[_COMMUNITY_vnoise]]
 - 26 edges to [[_COMMUNITY_mul]]
 - 23 edges to [[_COMMUNITY_mix]]
+- 19 edges to [[_COMMUNITY_BLOCK]]
 - 19 edges to [[_COMMUNITY_headPainter]]
 - 16 edges to [[_COMMUNITY_retintAll]]
-- 14 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_sampleFace]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
 - 2 edges to [[_COMMUNITY_ioannaModels]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
 - 2 edges to [[_COMMUNITY_frissons.js]]
-- 2 edges to [[_COMMUNITY_blockReader.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_Fireball.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_trialFX.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Vehicle.js]]
 - 1 edge to [[_COMMUNITY_merveilles.js]]
 - 1 edge to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 227, connects to 24 communities
+- [[models.js]] - degree 227, connects to 23 communities
 - [[dragonModel()]] - degree 11, connects to 5 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

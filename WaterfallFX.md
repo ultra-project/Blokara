@@ -12,11 +12,11 @@ tags:
 # WaterfallFX
 
 ## Connections
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_152]] - `method` [EXTRACTED]
 - [[dot-emitLava()]] - `method` [EXTRACTED]
 - [[dot-emitWater()]] - `method` [EXTRACTED]
 - [[dot-refresh()]] - `method` [EXTRACTED]
-- [[dot-update()_42]] - `method` [EXTRACTED]
+- [[dot-update()_53]] - `method` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L21"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/Experience

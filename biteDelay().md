@@ -12,7 +12,7 @@ tags:
 # biteDelay()
 
 ## Connections
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 

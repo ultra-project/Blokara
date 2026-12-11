@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # enchantTable.js
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[BURST_TIME]] - code - src/render/enchantTable.js
@@ -25,14 +25,16 @@ members: 27
 - [[edgeTexture()]] - code - src/render/enchantTable.js
 - [[enchantFX.test.js]] - code - tests/enchantFX.test.js
 - [[enchantTable.js]] - code - src/render/enchantTable.js
-- [[fakeWorld()_7]] - code - tests/enchantFX.test.js
+- [[fakeWorld()_6]] - code - tests/enchantFX.test.js
 - [[haloTexture()_2]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
 - [[px()_1]] - code - src/render/enchantTable.js
+- [[removeGlint()]] - code - src/render/enchantGlint.js
 - [[seeded()_9]] - code - src/render/enchantTable.js
-- [[setup()_6]] - code - tests/enchantFX.test.js
+- [[setup()_4]] - code - tests/enchantFX.test.js
 - [[shade()_1]] - code - src/render/enchantTable.js
 - [[sharedResources()]] - code - src/render/enchantTable.js
+- [[shelfPositions()]] - code - src/render/enchantTable.js
 - [[sigilTexture()]] - code - src/render/enchantTable.js
 - [[waveTexture()]] - code - src/render/enchantTable.js
 
@@ -45,17 +47,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_EnchantTables]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
 - 5 edges to [[_COMMUNITY_particles.js]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
 
 ## Top bridge nodes
-- [[enchantFX.test.js]] - degree 22, connects to 7 communities
-- [[enchantTable.js]] - degree 39, connects to 5 communities
-- [[setup()_6]] - degree 4, connects to 2 communities
+- [[enchantTable.js]] - degree 39, connects to 6 communities
+- [[enchantFX.test.js]] - degree 22, connects to 6 communities
+- [[setup()_4]] - degree 4, connects to 2 communities
 - [[sharedResources()]] - degree 9, connects to 1 community
 - [[buildEnchantBook()]] - degree 6, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L821"
+location: "L896"
 tags:
   - graphify/code
   - graphify/EXTRACTED

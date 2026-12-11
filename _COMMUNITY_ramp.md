@@ -1,29 +1,24 @@
 ---
 type: community
-members: 21
+members: 16
 ---
 
 # ramp
 
-**Members:** 21 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[baleEnd()]] - code - src/world/blockTextures.js
 - [[baleSide()]] - code - src/world/blockTextures.js
 - [[coral()]] - code - src/world/blockTextures.js
-- [[deadCoral()]] - code - src/world/blockTextures.js
 - [[fbm()]] - code - src/world/blockTextures.js
 - [[fineRock()]] - code - src/world/blockTextures.js
-- [[hashI()]] - code - src/world/blockTextures.js
 - [[hiveBottom()]] - code - src/world/blockTextures.js
 - [[hiveTop()]] - code - src/world/blockTextures.js
 - [[jelly()]] - code - src/world/blockTextures.js
-- [[kelpEnd()]] - code - src/world/blockTextures.js
-- [[kelpSide()]] - code - src/world/blockTextures.js
 - [[marble()]] - code - src/world/blockTextures.js
-- [[mix()_2]] - code - src/world/blockTextures.js
+- [[mix()_4]] - code - src/world/blockTextures.js
 - [[moss()]] - code - src/world/blockTextures.js
-- [[mul()_2]] - code - src/world/blockTextures.js
 - [[mushroom()]] - code - src/world/blockTextures.js
 - [[ramp()]] - code - src/world/blockTextures.js
 - [[sponge()]] - code - src/world/blockTextures.js
@@ -38,14 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_blockTextures.js]]
-- 14 edges to [[_COMMUNITY_hex]]
-- 10 edges to [[_COMMUNITY_seeds]]
-- 5 edges to [[_COMMUNITY_texTile]]
+- 24 edges to [[_COMMUNITY_blockTextures.js]]
+- 19 edges to [[_COMMUNITY_mul_1]]
+- 3 edges to [[_COMMUNITY_texTile]]
 
 ## Top bridge nodes
-- [[ramp()]] - degree 21, connects to 4 communities
-- [[mul()_2]] - degree 19, connects to 4 communities
-- [[tileNoise()]] - degree 18, connects to 4 communities
-- [[kelpSide()]] - degree 7, connects to 3 communities
-- [[mix()_2]] - degree 10, connects to 2 communities
+- [[ramp()]] - degree 21, connects to 3 communities
+- [[tileNoise()]] - degree 18, connects to 3 communities
+- [[tileNoiseBase()]] - degree 5, connects to 3 communities
+- [[mix()_4]] - degree 10, connects to 2 communities
+- [[hiveTop()]] - degree 6, connects to 2 communities

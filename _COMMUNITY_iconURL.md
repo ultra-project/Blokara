@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[TalismanFlash.js]] - code - src/ui/TalismanFlash.js
 - [[bannerSig()]] - code - src/items/bannerPatterns.js
-- [[cache_4]] - code - src/items/stackIcons.js
+- [[cache_3]] - code - src/items/stackIcons.js
 - [[canvas32()]] - code - src/items/stackIcons.js
 - [[iconCanvas()]] - code - src/items/icons.js
 - [[iconURL()]] - code - src/items/icons.js
@@ -32,21 +32,24 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_InventoryScreen]]
 - 4 edges to [[_COMMUNITY_itemsicons.js]]
 - 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_bannerCloth.js]]
-- 3 edges to [[_COMMUNITY_AchievementsView.js]]
+- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_AchievementsView.js]]
 - 2 edges to [[_COMMUNITY_blockDecor.js]]
-- 2 edges to [[_COMMUNITY_stations.js]]
+- 2 edges to [[_COMMUNITY_TradeScreen.js]]
+- 2 edges to [[_COMMUNITY_BannerCloth]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_Hud.js]]
-- 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_AchievementToast]]
 - 1 edge to [[_COMMUNITY_drawBlockIcon]]
+- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[iconURL()]] - degree 20, connects to 7 communities
-- [[stackIcons.js]] - degree 18, connects to 6 communities
+- [[iconURL()]] - degree 20, connects to 8 communities
+- [[stackIcons.js]] - degree 18, connects to 8 communities
 - [[iconCanvas()]] - degree 9, connects to 4 communities
 - [[stackIconCanvas()]] - degree 8, connects to 2 communities
 - [[bannerSig()]] - degree 6, connects to 2 communities

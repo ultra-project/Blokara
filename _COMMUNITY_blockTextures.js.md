@@ -1,35 +1,40 @@
 ---
 type: community
-members: 22
+members: 27
 ---
 
 # blockTextures.js
 
-**Members:** 22 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[ALL()]] - code - src/world/blockTextures.js
 - [[BUILDING]] - code - src/world/blockTextures.js
 - [[CORAL_KEYS]] - code - src/world/blockTextures.js
-- [[DEFS]] - code - src/world/blockTextures.js
+- [[DEFS_1]] - code - src/world/blockTextures.js
 - [[HAY]] - code - src/world/blockTextures.js
 - [[REF]] - code - src/world/blockTextures.js
 - [[SET_KEYS]] - code - src/world/blockTextures.js
-- [[STRAW]] - code - src/world/blockTextures.js
+- [[STRAW_1]] - code - src/world/blockTextures.js
 - [[TEXTURED_KEYS]] - code - src/world/blockTextures.js
-- [[TEX_FRONT]] - code - src/world/blockTextures.js
-- [[TEX_ROLE]] - code - src/world/blockTextures.js
-- [[TEX_SET]] - code - src/world/blockTextures.js
 - [[TEX_SET_COUNT]] - code - src/world/blockTextures.js
 - [[TEX_TILE_COUNT]] - code - src/world/blockTextures.js
 - [[alphaCache]] - code - src/world/blockTextures.js
 - [[baseKey()]] - code - src/world/blockTextures.js
 - [[blockTextures.js]] - code - src/world/blockTextures.js
-- [[cache]] - code - src/world/blockTextures.js
+- [[cache_12]] - code - src/world/blockTextures.js
 - [[coralTones]] - code - src/world/blockTextures.js
+- [[crystalline()]] - code - src/world/blockTextures.js
+- [[facets()]] - code - src/world/blockTextures.js
 - [[ioannaTextures()]] - code - src/world/ioannaTextures.js
 - [[ioannaTextures.js]] - code - src/world/ioannaTextures.js
+- [[nearest()_3]] - code - src/world/blockTextures.js
+- [[nuggets()]] - code - src/world/blockTextures.js
 - [[rawCache]] - code - src/world/blockTextures.js
+- [[reefStone()]] - code - src/world/blockTextures.js
+- [[seeds()]] - code - src/world/blockTextures.js
+- [[torus()]] - code - src/world/blockTextures.js
+- [[wrapD()]] - code - src/world/blockTextures.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,21 +44,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_ramp]]
-- 10 edges to [[_COMMUNITY_hex]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
+- 24 edges to [[_COMMUNITY_ramp]]
+- 19 edges to [[_COMMUNITY_mul_1]]
 - 8 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 8 edges to [[_COMMUNITY_seeds]]
-- 6 edges to [[_COMMUNITY_texTile]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
+- 7 edges to [[_COMMUNITY_texTile]]
+- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 4 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_drawBlockIcon]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_buildingTextures]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_drawBlockIcon]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[blockTextures.js]] - degree 86, connects to 11 communities
-- [[TEX_ROLE]] - degree 4, connects to 3 communities
-- [[TEX_SET]] - degree 4, connects to 3 communities
-- [[TEX_FRONT]] - degree 3, connects to 2 communities
-- [[TEXTURED_KEYS]] - degree 2, connects to 1 community
+- [[blockTextures.js]] - degree 86, connects to 10 communities
+- [[reefStone()]] - degree 6, connects to 2 communities
+- [[crystalline()]] - degree 5, connects to 2 communities
+- [[nuggets()]] - degree 5, connects to 2 communities
+- [[seeds()]] - degree 8, connects to 1 community

@@ -16,12 +16,12 @@ members: 76
 - [[dot-castStart()]] - code - src/render/particles.js
 - [[dot-casting()]] - code - src/render/particles.js
 - [[dot-cloudFeed()]] - code - src/render/particles.js
-- [[dot-count()_4]] - code - src/render/particles.js
+- [[dot-count()_1]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
 - [[dot-curse()]] - code - src/render/particles.js
-- [[dot-dispose()_2]] - code - src/render/particles.js
+- [[dot-dispose()_1]] - code - src/render/particles.js
 - [[dot-explosion()_1]] - code - src/render/particles.js
 - [[dot-fangSnap()]] - code - src/render/particles.js
 - [[dot-fireworkBurst()]] - code - src/render/particles.js
@@ -65,7 +65,7 @@ members: 76
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_7]] - code - src/render/particles.js
+- [[dot-update()_5]] - code - src/render/particles.js
 - [[dot-vexFade()]] - code - src/render/particles.js
 - [[dot-vexSummoned()]] - code - src/render/particles.js
 - [[dot-vexTrail()]] - code - src/render/particles.js
@@ -102,9 +102,10 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_ParticlePool]]
 - 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_PortalOpening]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 129, connects to 10 communities
+- [[ParticleSystem]] - degree 129, connects to 11 communities
 - [[rnd()_2]] - degree 111, connects to 6 communities
 - [[dot-spawn()_1]] - degree 106, connects to 6 communities

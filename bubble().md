@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "synth.js"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/synthjs
 ---
 
 # bubble()
@@ -18,7 +18,7 @@ tags:
 - [[inkSound()]] - `calls` [EXTRACTED]
 - [[metamorphSound()]] - `calls` [EXTRACTED]
 - [[puffSound()]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[spawnLaidSound()]] - `calls` [EXTRACTED]
 - [[splashSound()]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[vanishSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/synthjs

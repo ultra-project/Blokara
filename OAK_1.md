@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "mannequins.js"
-location: "L46"
+community: "explosiveTexture.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/explosiveTexturejs
 ---
 
 # OAK
 
 ## Connections
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[explosiveTexture.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "seeds"
-location: "L91"
+community: "asie.test.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/seeds
+  - community/asietestjs
 ---
 
 # nearest()
 
 ## Connections
-- [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[crystalline()]] - `calls` [EXTRACTED]
-- [[facets()]] - `calls` [EXTRACTED]
-- [[nuggets()]] - `calls` [EXTRACTED]
-- [[reefStone()]] - `calls` [EXTRACTED]
-- [[torus()]] - `calls` [EXTRACTED]
-- [[wrapV()]] - `calls` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/seeds
+#graphify/code #graphify/EXTRACTED #community/asietestjs

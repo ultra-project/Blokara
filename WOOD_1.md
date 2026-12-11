@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "tridentModel.js"
-location: "L33"
+community: "mesher.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/mesherjs
 ---
 
 # WOOD
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

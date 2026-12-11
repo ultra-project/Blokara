@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L86"
+community: "IoannaGenerator.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/IoannaGeneratorjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-thunder()]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [EXTRACTED]
-- [[weatherSounds.js]] - `contains` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

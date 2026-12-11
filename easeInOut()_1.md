@@ -12,7 +12,7 @@ tags:
 # easeInOut()
 
 ## Connections
-- [[dot-level()]] - `calls` [EXTRACTED]
+- [[dot-level()_1]] - `calls` [EXTRACTED]
 - [[clamp01()_1]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 

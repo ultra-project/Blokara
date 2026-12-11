@@ -1,17 +1,17 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L34"
+community: "items.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/itemsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

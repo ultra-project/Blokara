@@ -1,43 +1,50 @@
 ---
 type: community
-members: 33
+members: 40
 ---
 
 # InventoryScreen.js
 
-**Members:** 33 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[dot-bundleClick()]] - code - src/ui/InventoryScreen.js
-- [[dot-constructor()_127]] - code - src/ui/SurvivalHud.js
-- [[dot-update()_44]] - code - src/ui/SurvivalHud.js
+- [[BOOK_PAGES]] - code - src/gameplay/livres.js
 - [[BUNDLE_CAPACITY]] - code - src/gameplay/sacs.js
+- [[COLORS_2]] - code - tests/sacs-livres.test.js
 - [[CONTAINER_TITLES]] - code - src/ui/InventoryScreen.js
-- [[EFFECT_INFO]] - code - src/gameplay/potions.js
 - [[InventoryScreen.js]] - code - src/ui/InventoryScreen.js
-- [[LOOT_BLOCKS]] - code - src/gameplay/crafting.js
+- [[PAGE_CHARS]] - code - src/gameplay/livres.js
 - [[POWER_PIX]] - code - src/ui/InventoryScreen.js
-- [[ROMAN_1]] - code - src/gameplay/potions.js
 - [[SCREEN_ICONS]] - code - src/ui/InventoryScreen.js
-- [[SLOT_LABELS]] - code - src/player/armor.js
-- [[SurvivalHud]] - code - src/ui/SurvivalHud.js
-- [[SurvivalHud.js]] - code - src/ui/SurvivalHud.js
+- [[beaconPyramid()]] - code - src/ui/InventoryScreen.js
 - [[bookItems()]] - code - src/gameplay/recipeBook.js
+- [[build()]] - code - src/ui/enchantFX.js
 - [[bundleFill()]] - code - src/gameplay/sacs.js
 - [[bundleWeight()]] - code - src/gameplay/sacs.js
+- [[cleanPages()]] - code - src/gameplay/livres.js
 - [[craftingSteps()]] - code - src/gameplay/recipeBook.js
+- [[drawGlyph()]] - code - src/ui/enchantFX.js
 - [[droppedBy()]] - code - src/gameplay/recipeBook.js
-- [[dropsItself()]] - code - src/gameplay/recipeBook.js
+- [[enchantBurstUI()]] - code - src/ui/enchantFX.js
+- [[enchantFX.js]] - code - src/ui/enchantFX.js
 - [[ingredientItems()]] - code - src/gameplay/recipeBook.js
 - [[insertInto()_1]] - code - src/gameplay/sacs.js
 - [[isBundle()]] - code - src/gameplay/sacs.js
+- [[livres.js]] - code - src/gameplay/livres.js
+- [[offerRunes()]] - code - src/ui/enchantFX.js
 - [[plain()]] - code - src/gameplay/sacs.js
 - [[powerButton()]] - code - src/ui/InventoryScreen.js
 - [[powerSvg()]] - code - src/ui/InventoryScreen.js
 - [[recipeBook.js]] - code - src/gameplay/recipeBook.js
 - [[recipeBook.test.js]] - code - tests/recipeBook.test.js
 - [[recipesFor()]] - code - src/gameplay/recipeBook.js
+- [[rng()_5]] - code - src/ui/enchantFX.js
+- [[runeSheetURL()]] - code - src/ui/enchantFX.js
+- [[sacs-livres.test.js]] - code - tests/sacs-livres.test.js
 - [[sacs.js]] - code - src/gameplay/sacs.js
+- [[saveDraft()]] - code - src/gameplay/livres.js
+- [[signBook()]] - code - src/gameplay/livres.js
 - [[slotInner()]] - code - src/ui/InventoryScreen.js
 - [[takeOut()]] - code - src/gameplay/sacs.js
 - [[weightOf()]] - code - src/gameplay/sacs.js
@@ -50,35 +57,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_getItem]]
-- 24 edges to [[_COMMUNITY_InventoryScreen]]
-- 14 edges to [[_COMMUNITY_events.js]]
-- 8 edges to [[_COMMUNITY_enchanting.js]]
-- 8 edges to [[_COMMUNITY_stations.js]]
+- 29 edges to [[_COMMUNITY_InventoryScreen]]
+- 18 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_items.js]]
+- 13 edges to [[_COMMUNITY_getItem]]
+- 11 edges to [[_COMMUNITY_survie.test.js]]
+- 11 edges to [[_COMMUNITY_crafting.js]]
+- 11 edges to [[_COMMUNITY_potions-lot10.test.js]]
 - 8 edges to [[_COMMUNITY_balise.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_ItemEntity.js]]
-- 5 edges to [[_COMMUNITY_crafting.js]]
+- 8 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_t]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
 - 4 edges to [[_COMMUNITY_iconURL]]
-- 4 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_enchantFX.js]]
-- 3 edges to [[_COMMUNITY_Hud.js]]
 - 3 edges to [[_COMMUNITY_AchievementsView.js]]
-- 3 edges to [[_COMMUNITY_mannequin.test.js]]
-- 2 edges to [[_COMMUNITY_patternIcons.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_Hud.js]]
+- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 2 edges to [[_COMMUNITY_armorModel.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
-- 1 edge to [[_COMMUNITY_ItemPreview]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_commands.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_dot-get]]
+- 1 edge to [[_COMMUNITY_spritePixels]]
+- 1 edge to [[_COMMUNITY_TradeScreen.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[InventoryScreen.js]] - degree 109, connects to 24 communities
+- [[InventoryScreen.js]] - degree 109, connects to 20 communities
+- [[sacs-livres.test.js]] - degree 39, connects to 11 communities
+- [[recipeBook.js]] - degree 14, connects to 6 communities
 - [[slotInner()]] - degree 10, connects to 5 communities
-- [[sacs.js]] - degree 18, connects to 3 communities
-- [[isBundle()]] - degree 9, connects to 3 communities
-- [[recipeBook.js]] - degree 14, connects to 2 communities
+- [[sacs.js]] - degree 18, connects to 4 communities

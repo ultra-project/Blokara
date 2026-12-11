@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: ".damage"
+community: "getItem"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/getItem
 ---
 
 # .takeAll()
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-die()]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/getItem

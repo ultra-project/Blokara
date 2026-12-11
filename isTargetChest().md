@@ -12,7 +12,7 @@ tags:
 # isTargetChest()
 
 ## Connections
-- [[dot-plan()]] - `indirect_call` [INFERRED]
+- [[dot-plan()_2]] - `indirect_call` [INFERRED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
