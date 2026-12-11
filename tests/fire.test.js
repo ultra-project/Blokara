@@ -10,7 +10,7 @@ import { BLOCK, BLOCK_DEFS, stateOf, withState } from '../src/world/blocks.js';
 import { CATCH, BURN, neighbourCatch } from '../src/world/flammability.js';
 import { placementFor } from '../src/world/behaviors.js';
 import { canSurvive } from '../src/gameplay/blocks-behaviors.js';
-import { fireTick, lavaTick, FIRE_TICK } from '../src/gameplay/fire.js';
+import { fireTick, lavaTick, FIRE_TICK, setFireSpread } from '../src/gameplay/fire.js';
 import { BlockEntities } from '../src/gameplay/BlockEntities.js';
 import { buildChunkMesh, PAD, paddedIndex } from '../src/world/mesher.js';
 import { buildKindTable, Surroundings } from '../src/audio/surroundings.js';
@@ -148,6 +148,50 @@ test('lave : sa chaleur embrase un combustible tout proche', () => {
     fire = count(w, 'feu', 3) > 0;
   }
   assert.ok(fire, 'un feu est né près de la lave');
+});
+
+test('option « Propagation du feu » coupée : la cabane reste debout, le feu s’éteint, la lave n’allume rien', () => {
+  setFireSpread(false);
+  try {
+    const w = makeWorld();
+    w.simulation.rng = seeded(977);
+    for (let x = -2; x <= 2; x++) for (let y = 0; y < 3; y++) w.setBlock(x, Y + y, 1, BLOCK.PLANCHES_CHENE);
+    for (let x = -2; x <= 2; x++) w.setBlock(x, Y + 3, 1, BLOCK.FEUILLES_CHENE);
+    const burnt = [];
+    const spread = [];
+    const offB = events.on('fire:burn', (e) => burnt.push(e));
+    const offS = events.on('fire:spread', (e) => spread.push(e));
+    w.setBlock(-2, Y, 0, BLOCK.FEU);
+    for (let s = 0; s < 300; s++) w.simulation.run(20);
+    offB(); offS();
+    assert.equal(spread.length, 0, 'le feu ne saute pas');
+    assert.equal(burnt.length, 0, 'aucun bloc dévoré');
+    assert.equal(count(w, 'planches_chene') + count(w, 'feuilles_chene'), 20, 'la cabane est intacte');
+    assert.equal(count(w, 'feu'), 0, 'le feu a fini par s’éteindre');
+
+    const l = makeWorld();
+    l.setBlock(0, FLOOR, 0, BLOCK.LAVE);
+    l.setBlock(1, FLOOR + 1, 0, BLOCK.PLANCHES_CHENE);
+    l.simulation.enabled = false;
+    for (let i = 0; i < 400; i++) lavaTick({ world: l, x: 0, y: FLOOR, z: 0, rng: seeded(i + 7) });
+    assert.equal(count(l, 'feu', 3), 0, 'la lave n’allume rien');
+
+    // La dynamite, elle, s'allume toujours au contact des flammes.
+    const d = makeWorld();
+    d.setBlock(1, Y, 0, BLOCK.DYNAMITE);
+    d.setBlock(0, Y, 0, BLOCK.FEU);
+    d.simulation.enabled = false;
+    let lit = false;
+    for (let i = 0; i < 200 && !lit; i++) {
+      fireTick({ world: d, x: 0, y: Y, z: 0, num: BLOCK.FEU, rng: seeded(i + 1) });
+      if (d.getBlock(0, Y, 0) !== BLOCK.FEU) d.setBlock(0, Y, 0, BLOCK.FEU);
+      const def = BLOCK_DEFS[d.getBlock(1, Y, 0)];
+      lit = def.key !== 'dynamite' || def.state.lit === true;
+    }
+    assert.ok(lit, 'la dynamite s’allume');
+  } finally {
+    setFireSpread(true);
+  }
 });
 
 test('fourneau : posé face au joueur, il s’allume pendant la combustion et s’éteint après', () => {

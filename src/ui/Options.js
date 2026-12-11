@@ -8,7 +8,7 @@ const KEY = 'blokara.options';
 const VOLUME_LABELS = { general: 'Volume général', musique: 'Musique', blocs: 'Blocs', creatures: 'Créatures', joueur: 'Joueur', ambiance: 'Ambiance' };
 export const DEFAULT_OPTIONS = {
   quality: 'auto', renderDistance: 8, fov: 75, sensitivity: 1, invertY: false,
-  uiScale: 1, showFps: false, showCoords: false, showCompass: true, showMinimap: true, screamers: true,
+  uiScale: 1, showFps: false, showCoords: false, showCompass: true, showMinimap: true, screamers: true, fireSpread: true,
 };
 const DIFFICULTIES = [
   ['paisible', 'Aucun monstre, la vie remonte seule'],
@@ -294,6 +294,8 @@ export class Options {
       html = `<div class="opt-sep">Difficulté</div>` + DIFFICULTIES.map(([d, hint]) =>
         `<div class="opt"><span class="opt-label" style="text-transform:capitalize">${d}<small>${hint}</small></span><span></span>
           <button class="switch${d === diff ? ' on' : ''}" data-difficulty="${d}" role="radio" aria-checked="${d === diff}" aria-label="${d}"></button></div>`).join('');
+      html += '<div class="opt-sep">Monde</div>'
+        + this.toggle('fireSpread', 'Propagation du feu', 'Coupée : le feu brûle sur place puis s\'éteint, sans gagner le bois ni les forêts autour');
       html += '<div class="opt-sep">Frissons</div>'
         + this.toggle('screamers', 'Screamers', 'Un monstre tapi dans ton dos te saute au visage quand tu te retournes dans le noir');
       if (this.tutorial) {

@@ -52,6 +52,7 @@ import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { showCurseFlash } from './ui/CurseFlash.js';
 import { Frissons } from './gameplay/frissons.js';
+import { setFireSpread } from './gameplay/fire.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
@@ -810,6 +811,7 @@ const options = new Options({
     hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
     minimap.setEnabled(o.showMinimap !== false);
     frissons.setOptions({ screamers: o.screamers !== false });
+    setFireSpread(o.fireSpread !== false);
     screen.fit?.();
     wantedRenderDistance = o.renderDistance;
     if (qualityChoice !== (o.quality ?? 'auto')) {
