@@ -31146,6 +31146,486 @@
     "side": "#ffb6e6",
     "bottom": "#f0a0d6"
    }
+  },
+  {
+   "id": "blokara:rampe_escalier_chene",
+   "key": "rampe_escalier_chene",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b8945f",
+    "side": "#b8945f",
+    "bottom": "#b8945f"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_epicea",
+   "key": "rampe_escalier_epicea",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a5a38",
+    "side": "#7a5a38",
+    "bottom": "#6b4f31"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_bouleau",
+   "key": "rampe_escalier_bouleau",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6c58a",
+    "side": "#d6c58a",
+    "bottom": "#bcad79"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_acajou",
+   "key": "rampe_escalier_acajou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b07a52",
+    "side": "#b07a52",
+    "bottom": "#9b6b48"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_acacia",
+   "key": "rampe_escalier_acacia",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9603a",
+    "side": "#b9603a",
+    "bottom": "#a35433"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_chene_noir",
+   "key": "rampe_escalier_chene_noir",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a2f1a",
+    "side": "#4a2f1a",
+    "bottom": "#412917"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_cerisier",
+   "key": "rampe_escalier_cerisier",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e2b8b0",
+    "side": "#e2b8b0",
+    "bottom": "#c7a29b"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_bambou",
+   "key": "rampe_escalier_bambou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d4b85a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_pierre",
+   "key": "rampe_escalier_pierre",
+   "pattern": "stone_bricks",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9bda4",
+    "side": "#c9bda4",
+    "bottom": "#b3a88f"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_quartz",
+   "key": "rampe_escalier_quartz",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece6dc",
+    "side": "#ece6dc",
+    "bottom": "#d0cac2"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_fer_forge",
+   "key": "rampe_escalier_fer_forge",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2b2a",
+    "side": "#2c2b2a",
+    "bottom": "#222120"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_cuivre",
+   "key": "rampe_escalier_cuivre",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_verre",
+   "key": "rampe_escalier_verre",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8e4ec",
+    "side": "#c8e4ec",
+    "bottom": "#a9b4ba"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_verre_fume",
+   "key": "rampe_escalier_verre_fume",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4e52",
+    "side": "#4a4e52",
+    "bottom": "#2a2b2d"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_verre_givre",
+   "key": "rampe_escalier_verre_givre",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e4ecee",
+    "side": "#e4ecee",
+    "bottom": "#b8945f"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rampe_escalier_verre_lumineux",
+   "key": "rampe_escalier_verre_lumineux",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 11,
+   "gravity": false,
+   "colors": {
+    "top": "#d4f0f6",
+    "side": "#d4f0f6",
+    "bottom": "#a9b4ba"
+   },
+   "model": "railing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "double": [
+     false,
+     true
+    ]
+   }
   }
  ]
 }

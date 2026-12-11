@@ -32,6 +32,7 @@ import './profondeurs.js';           // guetteur, bourrasque, souche errante, mi
 import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
 import './bardes.js';                 // bardes du cheval, cuirasse du loup, brossage du tatou
 import './rampes.js';                 // rampes de fer : on glisse vers le bas (jamais vers le haut)
+import './rampesEscalier.js';         // rampes d'escalier : rampantes sur les marches, droites aux paliers
 import './passage.js';                 // perle d'évasion, œil de Thémis, lyrette, cristal d'Ελίζ
 import './epreuves.js';                // générateurs de créatures et des épreuves, coffres-forts, clés des épreuves
 import './cartes.js';                  // cartes d'exploration : trésor enfoui, pyramides, sanctuaires, carrières

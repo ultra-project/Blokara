@@ -24,13 +24,14 @@
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
 import { STATION_MODELS, LYRETTE_CONN, STATION_VARIANT, stationRole, stationOffset, stationEndsX, stationBoxes } from './stationModels.js';
-import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
+import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE, withState } from './blocks.js';
 import { CATCH } from './flammability.js';
-import { TEX_SET, TEX_ROLE, texVariant, texRoleVariant } from './blockTextures.js';
+import { TEX_SET, TEX_ROLE, TEX_ROLES, TEX_VARIANT, texVariant, texRoleVariant, texSetOf } from './blockTextures.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
 import { logVariant } from './logWoods.js';
+import { railingShape, railingBoxes, railingStyle, railingEdges, partGrain, LED_COLOR } from './railing.js';
 
 export const PAD = S + 2;
 
@@ -470,6 +471,7 @@ function computeBoxes(def, conn) {
       }
       return out;
     }
+    case 'railing': return railingBoxes(def, conn);
     case 'tripwire': {
       const y = st.powered ? 1 : 1.5;
       return [st.axis === 'x' ? B(0, y, 7.75, 16, y + 0.25, 8.25, 'string') : B(7.75, y, 0, 8.25, y + 0.25, 16, 'string')];
@@ -1129,6 +1131,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       }
       return;
     }
+    case 'railing': pushRailing(t, def, x, y, z, tint); return;
     case 'pole': {
       const conn = poleMask((dx, dy, dz) => at(x + dx, y + dy, z + dz));
       for (const b of modelBoxes(def, conn)) {
@@ -1177,6 +1180,44 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
 // + 40 × jointure d'un double coffre (côté de la moitié jumelle) : 0 aucune, 1 +x, 2 −x, 3 +z, 4 −z.
 export const CHEST_ROLE = { body: 0, front: 1, lid: 2, lidFront: 3, latch: 4, inside: 5, rim: 6 };
 /** Direction (dx, dz) de la moitié jumelle d'un double coffre, ou null. */
+// --- Rampes d'escalier (railing.js) ------------------------------------------------------------
+
+/**
+ * Variante de texture d'une face de pièce de rampe. Chaque pièce a sa matière (railingTextures.js) ;
+ * le fil suit la pièce : bout du bois sur les faces coupées, fil couché (« sideRot ») le long de la
+ * volée, fil debout sur les balustres. Verre : le panneau vu de face, le chant sur les tranches.
+ */
+export function railingFaceVariant(def, part, f, runAxis) {
+  const style = railingStyle(def);
+  const set = texSetOf(style.parts[part] ?? style.parts.rail);
+  const axis = f < 2 ? 1 : f < 4 ? 0 : 2; // axe de la normale
+  const grain = partGrain(style, part);
+  let role;
+  if (part === 'glass') role = axis !== 1 && axis !== runAxis ? TEX_ROLE.side : TEX_ROLE.top;
+  else if (grain === 'run') role = axis === runAxis ? TEX_ROLE.top : axis === 1 && runAxis === 2 ? TEX_ROLE.side : TEX_ROLE.sideRot;
+  else if (grain === 'up') role = axis === 1 ? TEX_ROLE.top : TEX_ROLE.side;
+  else role = axis === 1 ? TEX_ROLE.top : TEX_ROLE.side;
+  return TEX_VARIANT + set * TEX_ROLES + role;
+}
+
+function pushRailing(t, def, x, y, z, tint) {
+  for (const edge of railingEdges(def)) {
+    // Chaque bord a sa forme ; les boîtes sont celles de la rampe simple posée sur ce bord.
+    const one = BLOCK_DEFS[withState(def.num, { facing: edge, double: false })];
+    const code = railingShape(one, (dx, dy, dz) => at(x + dx, y + dy, z + dz));
+    pushRailingBoxes(t, one, x, y, z, tint, code);
+  }
+}
+function pushRailingBoxes(t, def, x, y, z, tint, code) {
+  for (const b of modelBoxes(def, code)) {
+    if (b[6] === 'led') {
+      pushBox(t, def, x, y, z, b, tint, { color: LED_COLOR, pattern: 0, variant: GLOW_VARIANT, type: FACE_FLAME, skip: b[7] });
+      continue;
+    }
+    pushBox(t, def, x, y, z, b, tint, { pattern: 0, variant: (f) => railingFaceVariant(def, b[6], f, b[8]), skip: b[7] });
+  }
+}
+
 export function chestPartner(def) {
   const t = def?.state?.type;
   if (def?.model !== 'chest' || !t || t === 'single') return null;

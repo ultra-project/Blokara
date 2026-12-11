@@ -1,0 +1,257 @@
+{
+ "_comment": "Rampes d'escalier (src/gameplay/rampesEscalier.js) : la main courante (#) sur ses balustres (B), en diagonale comme la volée.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_chene",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_chene",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_epicea",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_epicea",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_bouleau",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_bouleau",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_acajou",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_acajou",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_acacia",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_acacia",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_chene_noir",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_chene_noir",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_cerisier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_cerisier",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_bambou",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rampe_escalier_bambou",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "dalle_pierre_taillee",
+    "B": "pierre_taillee"
+   },
+   "result": {
+    "id": "rampe_escalier_pierre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "dalle_quartz",
+    "B": "bloc_quartz"
+   },
+   "result": {
+    "id": "rampe_escalier_quartz",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "lingot_fer",
+    "B": "barreaux_fer"
+   },
+   "result": {
+    "id": "rampe_escalier_fer_forge",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "lingot_cuivre",
+    "B": "paratonnerre"
+   },
+   "result": {
+    "id": "rampe_escalier_cuivre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "lingot_fer",
+    "B": "vitre"
+   },
+   "result": {
+    "id": "rampe_escalier_verre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "lingot_fer",
+    "B": "vitre_noire"
+   },
+   "result": {
+    "id": "rampe_escalier_verre_fume",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "  #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "planches_chene",
+    "B": "vitre_blanche"
+   },
+   "result": {
+    "id": "rampe_escalier_verre_givre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "G #",
+    " #B",
+    "#BB"
+   ],
+   "key": {
+    "#": "lingot_fer",
+    "B": "vitre",
+    "G": "poudre_lumineuse"
+   },
+   "result": {
+    "id": "rampe_escalier_verre_lumineux",
+    "count": 4
+   }
+  }
+ ],
+ "fuels": {
+  "rampe_escalier_chene": 1.5,
+  "rampe_escalier_epicea": 1.5,
+  "rampe_escalier_bouleau": 1.5,
+  "rampe_escalier_acajou": 1.5,
+  "rampe_escalier_acacia": 1.5,
+  "rampe_escalier_chene_noir": 1.5,
+  "rampe_escalier_cerisier": 1.5,
+  "rampe_escalier_bambou": 1.5
+ }
+}
