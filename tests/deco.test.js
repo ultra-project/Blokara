@@ -1,4 +1,4 @@
-// Familles décoratives (lot 2) : bois de la Fournaise et bambou complets, laine et béton en dalles et
+// Familles décoratives (lot 2) : bois d’ᾍδης et bambou complets, laine et béton en dalles et
 // escaliers, terre cuite émaillée, cuivre complet (sculpté, grilles, portes, trappes, chaînes,
 // lanternes, barreaux) et ciré, pierres sculptées ; noms, onglet Créatif, recettes.
 import { test } from 'node:test';

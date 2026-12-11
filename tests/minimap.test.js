@@ -38,7 +38,7 @@ test('minicarte : le relief éclaire les pentes qui montent et ombre celles qui 
   assert.ok(columnColor(BLOCK.PIERRE, 68, 70)[0] < flat[0]);
 });
 
-test('minicarte : plafond de la Fournaise ignoré quand on part de la hauteur du joueur', () => {
+test('minicarte : plafond d’ᾍδης ignoré quand on part de la hauteur du joueur', () => {
   const data = chunkWith((d, x, z) => {
     d[blockIndex(x, 30, z)] = BLOCK.SABLE;
     d[blockIndex(x, 127, z)] = BLOCK.ROCHE_MERE;

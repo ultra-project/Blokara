@@ -182,7 +182,7 @@ export class WeatherState {
 
 // --- État partagé de la partie en cours ----------------------------------------------------------
 // Le feu (gameplay/fire.js) et les créatures demandent s'il pleut à un endroit. Hors de la surface,
-// `current` reste null : jamais de pluie dans la Fournaise ni à Ελίζ.
+// `current` reste null : jamais de pluie dans ᾍδης ni à Ελίζ.
 export const weatherRef = { current: null };
 
 /**

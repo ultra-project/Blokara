@@ -350,7 +350,7 @@ test('apparition : Élise n\'a que ses créatures, sur un sol solide, jamais dan
   run(alley.entities, 60);
   assert.ok(alley.entities.mobs.some((m) => m.hostile), 'ruelles sombres');
 
-  // Surface la nuit et Fournaise : jamais de créature d'Élise.
+  // Surface la nuit et ᾍδης : jamais de créature d'Élise.
   const surface = makeManager(makeWorld({ floor: (x, y) => (y === 0 ? BLOC_HERBE : AIR), dimension: 'surface', biome: 'plaines', light: DARK }),
     { mode: 'creatif', position: new THREE.Vector3(0.5, 1, 0.5) }, { rng: seeded(22), spawning: true, daylight: 0 });
   run(surface.entities, 60);
@@ -361,7 +361,7 @@ test('apparition : Élise n\'a que ses créatures, sur un sol solide, jamais dan
   run(nether.entities, 60);
   assert.ok(nether.entities.mobs.length > 0);
   assert.ok(nether.entities.mobs.every((m) => m.base.nether), nether.entities.mobs.map((m) => m.type).join());
-  // Et dans Élise, ni surface ni Fournaise, même avec un biome inconnu.
+  // Et dans Élise, ni surface ni ᾍδης, même avec un biome inconnu.
   const unknown = makeManager(makeWorld({ biome: 'plaines', light: DARK }), { mode: 'creatif' }, { rng: seeded(26), spawning: true, daylight: 0 });
   run(unknown.entities, 60);
   assert.ok(unknown.entities.mobs.length > 0);
