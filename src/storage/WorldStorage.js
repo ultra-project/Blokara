@@ -2,6 +2,7 @@
 // - store "worlds" : métadonnées (seed, heure, joueur, DataVersion)
 // - store "chunks" : uniquement les chunks modifiés par le joueur, compressés en RLE
 // Chaque sauvegarde est une seule transaction : tout est écrit, ou rien (écriture atomique).
+import { dumpWorlds } from './idbDump.js';
 import { rleEncode, rleDecode, rleDecode8 } from './rle.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT } from '../world/constants.js';
 import { DATA_VERSION, BLOCK_DEFS, BLOCK_BY_KEY, V1_KEYS, blockFromStateKey } from '../world/blocks.js';
@@ -67,23 +68,7 @@ export class WorldStorage {
    * [{ name, meta, chunks: [[« cx,cz », enregistrement]] }], dimensions comprises.
    */
   static async exportAll() {
-    const s = await WorldStorage.open('');
-    if (!s) return [];
-    const tx = s.db.transaction(['worlds', 'chunks'], 'readonly');
-    const ws = tx.objectStore('worlds');
-    const cs = tx.objectStore('chunks');
-    const [wk, wv, ck, cv] = await Promise.all([req(ws.getAllKeys()), req(ws.getAll()), req(cs.getAllKeys()), req(cs.getAll())]);
-    const byName = new Map();
-    const entry = (name) => {
-      if (!byName.has(name)) byName.set(name, { name, meta: null, chunks: [] });
-      return byName.get(name);
-    };
-    wk.forEach((name, i) => { entry(name).meta = wv[i]; });
-    ck.forEach((key, i) => {
-      const slash = key.lastIndexOf('/');
-      if (slash > 0) entry(key.slice(0, slash)).chunks.push([key.slice(slash + 1), cv[i]]);
-    });
-    return [...byName.values()].filter((w) => w.meta);
+    try { return await dumpWorlds(); } catch { return []; }
   }
 
   /** Métadonnées de toutes les sauvegardes du navigateur : nom → meta. */
