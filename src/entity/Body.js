@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { SOLID, LIQUID, IS_LAVA } from './blockReader.js';
+import { SOLID, WET, IS_LAVA } from './blockReader.js';
 import { collisionBoxes, FULL } from '../world/behaviors.js';
 import { soulColumnDepth, columnLift, COLUMN_RISE } from '../world/bubbleColumns.js';
 
@@ -88,12 +88,13 @@ export class Body {
     const bx = Math.floor(p.x), bz = Math.floor(p.z);
     const feet = reader.get(bx, Math.floor(p.y + 0.1), bz);
     const chest = reader.get(bx, Math.floor(p.y + this.height * 0.55), bz);
-    this.inWater = LIQUID[feet] === 1 || LIQUID[chest] === 1;
+    // Les plantes aquatiques (algues, varech, coraux) sont baignées d'eau : on y est sous l'eau.
+    this.inWater = WET[feet] === 1 || WET[chest] === 1;
     this.inLava = IS_LAVA[feet] === 1 || IS_LAVA[chest] === 1;
 
     // Colonne de bulles du sable des âmes : elle emporte tout vers la surface (les nageurs y résistent un peu).
     this.inBubbles = this.inWater && reader.lookup !== undefined
-      && soulColumnDepth(reader.lookup, bx, Math.floor(p.y + (LIQUID[feet] === 1 ? 0.1 : this.height * 0.55)), bz) > 0;
+      && soulColumnDepth(reader.lookup, bx, Math.floor(p.y + (WET[feet] === 1 ? 0.1 : this.height * 0.55)), bz) > 0;
 
     if (this.inBubbles) {
       v.y = columnLift(v.y, dt, this.swimmer ? COLUMN_RISE * 0.45 : COLUMN_RISE);
@@ -106,7 +107,7 @@ export class Body {
         v.y *= 0.9;
       } else {
         // Flottaison : on remonte tant que le buste est immergé, on redescend doucement sinon.
-        if (this.floats && LIQUID[chest]) v.y = Math.min(v.y + 14 * dt, 2.2);
+        if (this.floats && WET[chest]) v.y = Math.min(v.y + 14 * dt, 2.2);
         else v.y = Math.max(v.y - 8 * dt, -2.5);
         v.x *= 0.85;
         v.z *= 0.85;

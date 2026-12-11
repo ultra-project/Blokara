@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { Body, TICK } from './Body.js';
 import { SPECIES, GROW_TICKS, pickVariant, validVariant, sizesOf, wearsGold } from './species.js';
-import { SOLID, IS_WATER, IS_LAVA, blockTop } from './blockReader.js';
+import { SOLID, IS_WATER, IS_LAVA, WET, blockTop } from './blockReader.js';
 import { effectiveSkyLight } from './spawning.js';
 import { findPath } from './pathfinding.js';
 import { buildModel, animateModel, disposeModel } from './models.js';
@@ -787,7 +787,7 @@ export class Mob {
         if (Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
       } else { v.x *= 0.9; v.z *= 0.9; }
       // On ne crève pas la surface.
-      if (v.y > 0 && !IS_WATER[ctx.reader.get(Math.floor(p.x), Math.floor(p.y + this.spec.height + 0.35), Math.floor(p.z))]) v.y = -0.2;
+      if (v.y > 0 && !WET[ctx.reader.get(Math.floor(p.x), Math.floor(p.y + this.spec.height + 0.35), Math.floor(p.z))]) v.y = -0.2;
       return;
     }
     this.airTicks++;

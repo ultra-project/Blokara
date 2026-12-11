@@ -9,11 +9,14 @@ export const LIQUID = new Uint8Array(BLOCK_COUNT);
 export const OPAQUE = new Uint8Array(BLOCK_COUNT); // arrête la lumière du ciel
 export const IS_LAVA = new Uint8Array(BLOCK_COUNT); // tous les états de la lave (niveaux d'écoulement)
 export const IS_WATER = new Uint8Array(BLOCK_COUNT);
+// Eau, ou bloc baigné d'eau (algues, varech, coraux, gorgones) : un poisson y nage, il ne s'y asphyxie pas.
+export const WET = new Uint8Array(BLOCK_COUNT);
 for (const d of BLOCK_DEFS) {
   IS_LAVA[d.num] = d.key === 'lave' ? 1 : 0;
   IS_WATER[d.num] = d.liquid && d.key !== 'lave' ? 1 : 0;
   SOLID[d.num] = d.solid ? 1 : 0;
   LIQUID[d.num] = d.liquid ? 1 : 0;
+  WET[d.num] = d.liquid || d.waterlogged ? 1 : 0;
   OPAQUE[d.num] = d.lightOpacity >= 15 ? 1 : 0;
 }
 
