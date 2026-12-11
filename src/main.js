@@ -1216,9 +1216,10 @@ function updateFog() {
     const target = abyssFog(p.y + 1.6, abyssFogState.biome, abyssFX.darkness, !player.headInWater);
     blendFog(abyssFogState, target, Math.min(1, (now - (abyssFogState.last ?? now)) * 1.6) || 0.05);
     abyssFogState.last = now;
-    scene.fog.color.setRGB(abyssFogState.r, abyssFogState.g, abyssFogState.b);
+    // Couleurs données en sRGB (comme les teintes des blocs), pas en linéaire : sinon l'eau paraît délavée.
+    scene.fog.color.setRGB(abyssFogState.r, abyssFogState.g, abyssFogState.b, THREE.SRGBColorSpace);
     scene.fog.near = abyssFogState.near; scene.fog.far = abyssFogState.far;
-    scene.background?.setRGB?.(abyssFogState.r, abyssFogState.g, abyssFogState.b);
+    scene.background?.setRGB?.(abyssFogState.r, abyssFogState.g, abyssFogState.b, THREE.SRGBColorSpace);
     return;
   }
   if (player.headInLava) {
