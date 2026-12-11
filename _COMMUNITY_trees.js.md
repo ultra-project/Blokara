@@ -1,26 +1,35 @@
 ---
 type: community
-members: 47
+members: 65
 ---
 
 # trees.js
 
-**Members:** 47 nodes
+**Members:** 65 nodes
 
 ## Members
 - [[DIRS4]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
+- [[LEAVES]] - code - src/world/features/trees.js
+- [[LOGS]] - code - src/world/features/trees.js
+- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
 - [[SAPLINGS]] - code - src/gameplay/saplings.js
-- [[SOFT_3]] - code - src/world/features/trees.js
+- [[SCRATCH]] - code - src/world/features/treePlacement.js
+- [[SCRATCH2]] - code - src/world/features/treePlacement.js
+- [[SOFT_1]] - code - src/world/features/trees.js
 - [[SOILS]] - code - src/gameplay/saplings.js
+- [[STRUCTURE_CHESTS]] - code - src/world/structures/index.js
+- [[TABLE]] - code - src/world/features/treePlacement.js
+- [[TREES]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
 - [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
 - [[acajou()]] - code - src/world/features/trees.js
 - [[acajouGeant()]] - code - src/world/features/trees.js
 - [[beeNest()]] - code - src/world/features/trees.js
+- [[biomes.test.js]] - code - tests/biomes.test.js
 - [[blob()]] - code - src/world/features/trees.js
 - [[bouleau()]] - code - src/world/features/trees.js
 - [[buisson()]] - code - src/world/features/trees.js
@@ -37,20 +46,29 @@ members: 47
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
 - [[findSquare()]] - code - src/gameplay/saplings.js
+- [[gen()]] - code - tests/biomes.test.js
+- [[generator()]] - code - tests/biomes.test.js
+- [[gens]] - code - tests/biomes.test.js
 - [[growSapling()]] - code - src/gameplay/saplings.js
 - [[growTree()]] - code - src/world/features/trees.js
 - [[hasRoom()]] - code - src/gameplay/saplings.js
+- [[hash()_6]] - code - tests/biomes.test.js
 - [[int()]] - code - src/world/features/trees.js
+- [[isSoil()]] - code - src/world/features/treePlacement.js
 - [[leaf()]] - code - src/world/features/trees.js
 - [[lightAt()_1]] - code - src/gameplay/saplings.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
+- [[placeTrees()]] - code - src/world/features/treePlacement.js
 - [[roundCanopy()]] - code - src/world/features/trees.js
 - [[sameBase()]] - code - src/world/blocks.js
 - [[saplings.js]] - code - src/gameplay/saplings.js
 - [[saule()]] - code - src/world/features/trees.js
 - [[sylvelune()]] - code - src/world/features/trees.js
+- [[table()]] - code - src/world/features/treePlacement.js
+- [[treeAt()]] - code - src/world/features/treePlacement.js
+- [[treePlacement.js]] - code - src/world/features/treePlacement.js
 - [[trees.js]] - code - src/world/features/trees.js
 - [[trunk2()]] - code - src/world/features/trees.js
 - [[vine()]] - code - src/world/features/trees.js
@@ -64,19 +82,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_withState]]
-- 6 edges to [[_COMMUNITY_biomes.test.js]]
-- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_hash2D]]
+- 27 edges to [[_COMMUNITY_blocks.js]]
+- 13 edges to [[_COMMUNITY_constants.js]]
+- 9 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 6 edges to [[_COMMUNITY_structuresindex.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
 - 1 edge to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[saplings.js]] - degree 23, connects to 7 communities
-- [[trees.js]] - degree 53, connects to 6 communities
-- [[growTree()]] - degree 8, connects to 4 communities
-- [[growSapling()]] - degree 7, connects to 2 communities
-- [[chenePale()]] - degree 6, connects to 1 community
+- [[biomes.test.js]] - degree 33, connects to 8 communities
+- [[treePlacement.js]] - degree 25, connects to 7 communities
+- [[saplings.js]] - degree 23, connects to 4 communities
+- [[trees.js]] - degree 53, connects to 3 communities
+- [[growTree()]] - degree 8, connects to 3 communities

@@ -1,20 +1,25 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L121"
+community: "events.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/eventsjs
 ---
 
 # insertInto()
 
 ## Connections
-- [[dot-give()]] - `calls` [EXTRACTED]
-- [[ai-merveilles.js]] - `contains` [EXTRACTED]
-- [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
+- [[dot-bundleClick()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[bundleWeight()]] - `calls` [EXTRACTED]
+- [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
+- [[plain()]] - `calls` [EXTRACTED]
+- [[sacs-livres.test.js]] - `imports` [EXTRACTED]
+- [[sacs.js]] - `contains` [EXTRACTED]
+- [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

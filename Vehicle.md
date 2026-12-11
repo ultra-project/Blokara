@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-alive()_1]] - `method` [EXTRACTED]
 - [[dot-attach()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_118]] - `method` [EXTRACTED]
+- [[dot-constructor()_4]] - `method` [EXTRACTED]
 - [[dot-detach()_4]] - `method` [EXTRACTED]
 - [[dot-exitSpot()]] - `method` [EXTRACTED]
 - [[dot-hit()]] - `method` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[dot-seat()]] - `method` [EXTRACTED]
 - [[dot-serialize()_9]] - `method` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[dot-tick()_40]] - `method` [EXTRACTED]
+- [[dot-tick()_39]] - `method` [EXTRACTED]
 - [[dot-tickBoat()]] - `method` [EXTRACTED]
 - [[dot-tickCart()]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]

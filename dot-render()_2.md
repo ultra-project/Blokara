@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L129"
+community: "BookScreen"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/BookScreen
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
-- [[ledOn()]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

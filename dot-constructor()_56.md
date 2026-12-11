@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L163"
+community: "ItemPreview"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

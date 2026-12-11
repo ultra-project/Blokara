@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Blast.js"
-location: "L47"
+community: "ChaseGoal"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/ChaseGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[ChaseGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

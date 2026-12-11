@@ -10,7 +10,7 @@ members: 25
 ## Members
 - [[dot-add()_5]] - code - src/render/poleSlideFX.js
 - [[dot-clear()_12]] - code - src/render/poleSlideFX.js
-- [[dot-constructor()_153]] - code - src/render/poleSlideFX.js
+- [[dot-constructor()_151]] - code - src/render/poleSlideFX.js
 - [[dot-contact()]] - code - src/render/poleSlideFX.js
 - [[dot-dispose()_13]] - code - src/render/poleSlideFX.js
 - [[dot-frame()_3]] - code - src/render/poleSlideFX.js
@@ -42,9 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes

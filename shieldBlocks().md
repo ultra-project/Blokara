@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "elytres.js"
+community: "getItem"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elytresjs
+  - community/getItem
 ---
 
 # shieldBlocks()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elytresjs
+#graphify/code #graphify/EXTRACTED #community/getItem

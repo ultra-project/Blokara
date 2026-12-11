@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L406"
+community: "Vehicle.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-shoot()]] - `calls` [EXTRACTED]
-- [[dot-sideTarget()]] - `calls` [EXTRACTED]
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[dot-tick()_3]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

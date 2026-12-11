@@ -1,26 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "elytres.js"
-location: "L26"
+community: "WeatherState"
+location: "L78"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/elytresjs
+  - graphify/EXTRACTED
+  - community/WeatherState
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/elytresjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

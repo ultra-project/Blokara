@@ -1,12 +1,12 @@
 ---
 source_file: "tests/gameplay.test.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # gameplay.test.js
@@ -39,10 +39,10 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[runCommand()]] - `imports` [EXTRACTED]
-- [[set()_1]] - `contains` [EXTRACTED]
+- [[set()]] - `contains` [EXTRACTED]
 - [[setMode()]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `imports` [EXTRACTED]
-- [[ticks()]] - `contains` [EXTRACTED]
+- [[ticks()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

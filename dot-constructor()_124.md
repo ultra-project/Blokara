@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "buildGoals"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[LurkGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

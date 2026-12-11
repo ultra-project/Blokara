@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "frissons.js"
-location: "L149"
+community: "Blast.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/Blastjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_6]] - `calls` [INFERRED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[rayGrid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

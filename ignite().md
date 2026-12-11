@@ -12,8 +12,8 @@ tags:
 # ignite()
 
 ## Connections
-- [[consume()_4]] - `calls` [EXTRACTED]
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[consume()_3]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[explosiveKey()]] - `calls` [EXTRACTED]

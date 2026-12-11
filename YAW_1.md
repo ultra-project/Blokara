@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "blockDecor.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/blockDecorjs
 ---
 
 # YAW
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Player"
+community: ".constructor"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/constructor
 ---
 
 # .onChange()
 
 ## Connections
-- [[dot-constructor()_90]] - `calls` [INFERRED]
+- [[dot-constructor()_29]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/constructor

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-constructor()_71]] - code - src/render/waterfalls.js
+- [[dot-constructor()_68]] - code - src/render/waterfalls.js
 - [[dot-emitLava()]] - code - src/render/waterfalls.js
 - [[dot-emitWater()]] - code - src/render/waterfalls.js
 - [[dot-refresh()]] - code - src/render/waterfalls.js
-- [[dot-update()_18]] - code - src/render/waterfalls.js
+- [[dot-update()_26]] - code - src/render/waterfalls.js
 - [[WaterfallFX]] - code - src/render/waterfalls.js
-- [[rnd()_6]] - code - src/render/waterfalls.js
+- [[rnd()_7]] - code - src/render/waterfalls.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,4 +30,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[WaterfallFX]] - degree 9, connects to 3 communities
-- [[rnd()_6]] - degree 3, connects to 1 community
+- [[rnd()_7]] - degree 3, connects to 1 community

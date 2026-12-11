@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/harness.js"
+source_file: "src/player/bowModel.js"
 type: "code"
-community: "harness.js"
-location: "L93"
+community: "weaponAnim.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/weaponAnimjs
 ---
 
 # box()
 
 ## Connections
-- [[buildSaddle()]] - `calls` [EXTRACTED]
-- [[harness.js]] - `contains` [EXTRACTED]
+- [[bowModel.js]] - `contains` [EXTRACTED]
+- [[buildBow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

@@ -12,7 +12,7 @@ tags:
 # .drop()
 
 ## Connections
-- [[dot-stop()_3]] - `calls` [EXTRACTED]
+- [[dot-stop()_4]] - `calls` [EXTRACTED]
 - [[dot-tick()_9]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "DayCycle.js"
-location: "L21"
+community: "ChestAnimations"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/ChestAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

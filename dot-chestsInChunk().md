@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "ChunkWriter"
-location: "L248"
+community: "IoannaGenerator"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/IoannaGenerator
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-constructor()_6]] - `calls` [EXTRACTED]
+- [[dot-shrineBase()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

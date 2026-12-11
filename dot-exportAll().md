@@ -1,20 +1,19 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L69"
+community: "SaveFile.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SaveFilejs
 ---
 
 # .exportAll()
 
 ## Connections
-- [[dot-open()_2]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
+- [[dumpWorlds()]] - `calls` [EXTRACTED]
 - [[packBrowserSaves()]] - `calls` [EXTRACTED]
-- [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

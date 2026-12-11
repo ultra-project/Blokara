@@ -12,12 +12,12 @@ tags:
 # StriderGoal
 
 ## Connections
-- [[dot-canContinue()_13]] - `method` [EXTRACTED]
-- [[dot-canStart()_17]] - `method` [EXTRACTED]
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
-- [[dot-pick()_5]] - `method` [EXTRACTED]
-- [[dot-stop()_16]] - `method` [EXTRACTED]
-- [[dot-tick()_26]] - `method` [EXTRACTED]
+- [[dot-canContinue()_11]] - `method` [EXTRACTED]
+- [[dot-canStart()_14]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `method` [EXTRACTED]
+- [[dot-pick()_4]] - `method` [EXTRACTED]
+- [[dot-stop()_13]] - `method` [EXTRACTED]
+- [[dot-tick()_20]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

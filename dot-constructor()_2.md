@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "events.js"
-location: "L53"
+community: "Body"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/Body

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L31"
+community: "AvoidPlayerGoal"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/AvoidPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

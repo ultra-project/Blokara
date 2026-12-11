@@ -1,32 +1,23 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "StationAnimations"
-location: "L1165"
+community: "workbenchAnimations.js"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/workbenchAnimationsjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
-- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
-- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
-- [[dot-stepBell()]] - `calls` [EXTRACTED]
-- [[dot-stepCartography()]] - `calls` [EXTRACTED]
-- [[dot-stepFletching()]] - `calls` [EXTRACTED]
-- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
-- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
-- [[dot-stepLoom()]] - `calls` [EXTRACTED]
-- [[dot-stepShatter()]] - `calls` [EXTRACTED]
-- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
-- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
-- [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-hit()_1]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerAngle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

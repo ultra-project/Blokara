@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ChunkWriter"
-location: "L271"
+community: "ChestAnimations"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/ChestAnimations
 ---
 
 # .find()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

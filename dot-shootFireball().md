@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Fireball"
+community: "Fireball.js"
 location: "L705"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Fireballjs
 ---
 
 # .shootFireball()
@@ -18,4 +18,4 @@ tags:
 - [[Fireball]] - `calls` [EXTRACTED]
 - [[aimFireball()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

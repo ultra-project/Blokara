@@ -1,18 +1,22 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "PassageFX"
-location: "L70"
+community: "audio.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

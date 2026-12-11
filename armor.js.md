@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # armor.js
@@ -27,4 +27,4 @@ tags:
 - [[reduceDamage()]] - `contains` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

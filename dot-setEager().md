@@ -12,7 +12,7 @@ tags:
 # .setEager()
 
 ## Connections
-- [[dot-kick()_1]] - `calls` [EXTRACTED]
+- [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-prefetch()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 

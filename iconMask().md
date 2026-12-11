@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "biomes.test.js"
+community: "getItem"
 location: "L2562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/getItem
 ---
 
 # iconMask()
@@ -20,4 +20,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

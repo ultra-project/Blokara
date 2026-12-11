@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "ioannaVoxels.js"
-location: "L431"
+community: "balise.js"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/balisejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

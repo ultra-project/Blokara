@@ -12,8 +12,8 @@ tags:
 # .renderEnchant()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [EXTRACTED]
-- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[bookCost()]] - `calls` [EXTRACTED]

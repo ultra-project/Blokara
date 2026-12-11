@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
-- [[keyOf()_2]] - `calls` [EXTRACTED]
+- [[keyOf()]] - `calls` [EXTRACTED]
 - [[refreshBeacon()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/balisejs

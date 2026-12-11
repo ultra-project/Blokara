@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-once()]] - `calls` [EXTRACTED]
 - [[dot-squareRing()]] - `calls` [EXTRACTED]
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[bellAngle()]] - `calls` [EXTRACTED]
 

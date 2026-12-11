@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "buildGoals"
-location: "L568"
+community: "ai-profondeurs.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/ai-profondeursjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[SwimGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

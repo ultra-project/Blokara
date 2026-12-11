@@ -1,27 +1,24 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PotionFX"
-location: "L22"
+community: "mannequins.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/mannequinsjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[dot-brewLonger()]] - `calls` [EXTRACTED]
-- [[dot-brewStronger()]] - `calls` [EXTRACTED]
-- [[dot-omen()]] - `calls` [EXTRACTED]
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[dot-show()_4]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-clank()]] - `calls` [EXTRACTED]
+- [[dot-dustRing()]] - `calls` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onUndress()]] - `calls` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

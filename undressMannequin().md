@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mannequin.js"
+community: "blocks.js"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/blocksjs
 ---
 
 # undressMannequin()
@@ -16,4 +16,4 @@ tags:
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[slotAtHeight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fichier-sauvegarde.test.js"
 type: "code"
-community: "WorldStorage.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/constantsjs
 ---
 
 # fichier-sauvegarde.test.js
@@ -29,4 +29,4 @@ tags:
 - [[unpackSave()]] - `imports` [EXTRACTED]
 - [[worldsToImport()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

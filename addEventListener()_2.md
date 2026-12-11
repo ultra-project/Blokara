@@ -1,8 +1,8 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
 community: "items.js"
-location: "L14"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # addEventListener()
 
 ## Connections
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/itemsjs

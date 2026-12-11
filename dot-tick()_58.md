@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Achievements"
-location: "L227"
+community: "ItemEntity.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/ItemEntityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()_4]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

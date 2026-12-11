@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "discFX.js"
-location: "L401"
+community: "PotionFX"
+location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/PotionFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

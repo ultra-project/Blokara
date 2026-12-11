@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "IoannaFX"
 location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/IoannaFX
 ---
 
 # .onBoss()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
-- [[dot-flash()_1]] - `calls` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-flash()]] - `calls` [EXTRACTED]
 - [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[dot-shake()]] - `calls` [EXTRACTED]
-- [[dot-sq()_2]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
-- [[rnd()_16]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather.js"
+community: "Weather"
 location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Weather
 ---
 
 # .columnTop()
@@ -16,4 +16,4 @@ tags:
 - [[dot-updateHeights()]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Weather

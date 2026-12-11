@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "SurvivalHud.js"
-location: "L26"
+community: "Tutorial"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHudjs
+  - community/Tutorial
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

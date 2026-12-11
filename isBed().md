@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # isBed()
@@ -15,4 +15,4 @@ tags:
 - [[bedRespawnSpot()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -12,7 +12,7 @@ tags:
 # impactTime()
 
 ## Connections
-- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[dot-update()_46]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[trackName()]] - `calls` [EXTRACTED]
 - [[weaponAnim.js]] - `contains` [EXTRACTED]

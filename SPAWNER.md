@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "obtention.test.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/obtentiontestjs
 ---
 
 # SPAWNER
@@ -15,4 +15,4 @@ tags:
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

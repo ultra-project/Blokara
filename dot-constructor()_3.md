@@ -1,24 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "iconURL"
-location: "L113"
+community: "Body"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[ItemPreview]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/Body

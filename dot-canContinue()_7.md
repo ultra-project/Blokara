@@ -12,7 +12,7 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[dot-far()_1]] - `calls` [EXTRACTED]
+- [[dot-far()]] - `calls` [EXTRACTED]
 - [[FollowPartnerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

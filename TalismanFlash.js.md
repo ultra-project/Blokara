@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/TalismanFlash.js"
 type: "code"
-community: "main.js"
+community: "bannerPatterns.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/bannerPatternsjs
 ---
 
 # TalismanFlash.js
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[showTalismanFlash()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

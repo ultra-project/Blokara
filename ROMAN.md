@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/potions.js"
+source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "SurvivalHud.js"
-location: "L192"
+community: "InventoryScreen.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHudjs
+  - community/InventoryScreenjs
 ---
 
 # ROMAN
 
 ## Connections
-- [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[SurvivalHud.js]] - `imports` [EXTRACTED]
-- [[potions.js]] - `contains` [EXTRACTED]
+- [[enchanting.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

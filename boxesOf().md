@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[clip()]] - `calls` [EXTRACTED]
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `indirect_call` [INFERRED]
 

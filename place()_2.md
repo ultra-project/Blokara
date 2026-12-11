@@ -12,7 +12,7 @@ tags:
 # place()
 
 ## Connections
-- [[dot-setBlock()_1]] - `calls` [INFERRED]
+- [[dot-setBlock()]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

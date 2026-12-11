@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "workbenchAnimations.js"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/workbenchAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L130"
+community: "audio.test.js"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/audiotestjs
 ---
 
 # .stop()
 
 ## Connections
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[dot-playTrack()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

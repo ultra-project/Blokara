@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[grain()_1]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[nuageon()]] - `calls` [EXTRACTED]

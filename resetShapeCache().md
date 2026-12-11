@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "mannequin.js"
+community: "fonctionnels.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/fonctionnelsjs
 ---
 
 # resetShapeCache()
@@ -26,4 +26,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

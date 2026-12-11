@@ -12,7 +12,7 @@ tags:
 # doorTick()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[inputPower()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]

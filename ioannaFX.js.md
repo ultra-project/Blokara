@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "IoannaFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/IoannaFX
 ---
 
 # ioannaFX.js
@@ -24,7 +24,7 @@ tags:
 - [[bindIoannaFX()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
-- [[hexRgb()_4]] - `contains` [EXTRACTED]
+- [[hexRgb()_2]] - `contains` [EXTRACTED]
 - [[ioannaChimeSound()]] - `imports` [EXTRACTED]
 - [[ioannaImpactSound()]] - `imports` [EXTRACTED]
 - [[ioannaVoxels.js]] - `imports_from` [EXTRACTED]
@@ -33,9 +33,9 @@ tags:
 - [[keyVoxelGeometry()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_16]] - `contains` [EXTRACTED]
+- [[rnd()_8]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[whistleNoteSound()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

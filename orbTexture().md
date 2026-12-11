@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "events.js"
+community: "simulation-hooks.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/simulation-hooksjs
 ---
 
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_116]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

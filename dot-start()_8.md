@@ -1,22 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "introWater.js"
-location: "L57"
+community: "FletriGoal"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/FletriGoal
 ---
 
 # .start()
 
 ## Connections
-- [[dot-constructor()_47]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-place()_1]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
-- [[WaterSim]] - `calls` [EXTRACTED]
-- [[buildCells()]] - `calls` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/FletriGoal

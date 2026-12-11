@@ -1,18 +1,18 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L36"
+community: "ioanna.test.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/ioannatestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_13]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

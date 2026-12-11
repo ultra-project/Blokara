@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 

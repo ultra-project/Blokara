@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "tridentModel.js"
-location: "L66"
+community: "stationAnimations.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/stationAnimationsjs
 ---
 
 # PARTS
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

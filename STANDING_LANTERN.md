@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "hash2D"
+community: "structures/index.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/structures/indexjs
 ---
 
 # STANDING_LANTERN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[asie.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

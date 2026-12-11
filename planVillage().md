@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "hash2D"
+community: "structures/index.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/structures/indexjs
 ---
 
 # planVillage()
@@ -25,4 +25,4 @@ tags:
 - [[village.js]] - `contains` [EXTRACTED]
 - [[well()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

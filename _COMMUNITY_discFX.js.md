@@ -8,18 +8,18 @@ members: 37
 **Members:** 37 nodes
 
 ## Members
-- [[dot-active()_6]] - code - src/render/discFX.js
-- [[dot-confetti()]] - code - src/render/discFX.js
-- [[dot-constructor()_121]] - code - src/render/discFX.js
-- [[dot-constructor()_122]] - code - src/render/discFX.js
+- [[dot-active()_4]] - code - src/render/discFX.js
+- [[dot-confetti()_1]] - code - src/render/discFX.js
+- [[dot-constructor()_111]] - code - src/render/discFX.js
+- [[dot-constructor()_112]] - code - src/render/discFX.js
 - [[dot-cube()]] - code - src/render/discFX.js
-- [[dot-dispose()_10]] - code - src/render/discFX.js
-- [[dot-draw()]] - code - src/render/discFX.js
+- [[dot-dispose()_9]] - code - src/render/discFX.js
+- [[dot-draw()_1]] - code - src/render/discFX.js
 - [[dot-glyph()]] - code - src/render/discFX.js
-- [[dot-push()]] - code - src/render/discFX.js
-- [[dot-start()_29]] - code - src/render/discFX.js
-- [[dot-stop()_28]] - code - src/render/discFX.js
-- [[dot-update()_42]] - code - src/render/discFX.js
+- [[dot-push()_1]] - code - src/render/discFX.js
+- [[dot-start()_26]] - code - src/render/discFX.js
+- [[dot-stop()_27]] - code - src/render/discFX.js
+- [[dot-update()_38]] - code - src/render/discFX.js
 - [[dot-wave()_1]] - code - src/render/discFX.js
 - [[BANDS]] - code - src/render/discFX.js
 - [[BeatDetector]] - code - src/render/discFX.js
@@ -35,14 +35,14 @@ members: 37
 - [[PALE]] - code - src/render/discFX.js
 - [[PINK]] - code - src/render/discFX.js
 - [[UP]] - code - src/render/discFX.js
-- [[WHITE]] - code - src/render/discFX.js
+- [[WHITE_1]] - code - src/render/discFX.js
 - [[bandLevels()]] - code - src/render/discFX.js
 - [[bassLevel()]] - code - src/render/discFX.js
-- [[clamp01()_6]] - code - src/render/discFX.js
+- [[clamp01()_8]] - code - src/render/discFX.js
 - [[discFX.js]] - code - src/render/discFX.js
 - [[mix()_7]] - code - src/render/discFX.js
 - [[popIn()]] - code - src/render/discFX.js
-- [[rnd()_9]] - code - src/render/discFX.js
+- [[rnd()_11]] - code - src/render/discFX.js
 - [[shadedCube()_1]] - code - src/render/discFX.js
 - [[squarePath()]] - code - src/render/discFX.js
 
@@ -54,9 +54,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_biomes.test.js]]
+- 8 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 3 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_trialFX.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes

@@ -12,7 +12,7 @@ tags:
 # dropOffset()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `calls` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "balise.js"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/balisejs
 ---
 
 # .activate()
@@ -16,4 +16,4 @@ tags:
 - [[dot-setColors()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

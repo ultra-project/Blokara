@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n.js"
 type: "code"
-community: "Quality.js"
+community: "t"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/t
 ---
 
 # blockName()
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/t

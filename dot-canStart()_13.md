@@ -1,18 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "TemptGoal"
-location: "L234"
+community: "IdleLookGoal"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/IdleLookGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-tempted()]] - `calls` [EXTRACTED]
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/IdleLookGoal

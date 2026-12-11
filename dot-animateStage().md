@@ -12,7 +12,7 @@ tags:
 # .animateStage()
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[Intro]] - `method` [EXTRACTED]
 - [[easeInOut()]] - `calls` [EXTRACTED]

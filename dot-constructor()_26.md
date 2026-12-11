@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: ".updateActions"
-location: "L43"
+community: "ChunkWriter"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[stackExtra()]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

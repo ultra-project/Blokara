@@ -12,8 +12,8 @@ tags:
 # .skip()
 
 ## Connections
-- [[dot-constructor()_32]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Tutorial

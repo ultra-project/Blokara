@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "StationAnimations"
-location: "L1427"
+community: "main.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/mainjs

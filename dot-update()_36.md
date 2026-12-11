@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "minimap.test.js"
-location: "L171"
+community: "mannequins.js"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/mannequinsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

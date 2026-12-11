@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "trialFX.js"
-location: "L89"
+community: "WaterMaterial.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/WaterMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

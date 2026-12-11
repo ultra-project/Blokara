@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulationjs
 ---
 
 # simulation.js
@@ -19,8 +19,8 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[DEFAULT_SIM_DISTANCE]] - `contains` [EXTRACTED]
-- [[DX_2]] - `contains` [EXTRACTED]
-- [[DZ_2]] - `contains` [EXTRACTED]
+- [[DX_1]] - `contains` [EXTRACTED]
+- [[DZ_1]] - `contains` [EXTRACTED]
 - [[FLUID]] - `contains` [EXTRACTED]
 - [[GRAVITY_DELAY]] - `contains` [EXTRACTED]
 - [[HARDENS]] - `contains` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[N6_1]] - `contains` [EXTRACTED]
+- [[N6]] - `contains` [EXTRACTED]
 - [[OPPOSITE_1]] - `contains` [EXTRACTED]
 - [[RANDOM_TICKS_PER_SECTION]] - `contains` [EXTRACTED]
 - [[SOURCE]] - `contains` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickOnSet()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulationjs

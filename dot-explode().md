@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: "Body"
 location: "L1260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Body
 ---
 
 # .explode()
@@ -15,8 +15,8 @@ tags:
 - [[dot-blastHit()]] - `calls` [EXTRACTED]
 - [[dot-explodeKind()]] - `calls` [EXTRACTED]
 - [[dot-explodeMob()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_1]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Body

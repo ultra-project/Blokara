@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "hash2D"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/hash2D
 ---
 
 # .fillChunk()
@@ -20,12 +20,12 @@ tags:
 - [[dot-hugeFungi()]] - `calls` [EXTRACTED]
 - [[dot-lavaFall()]] - `calls` [EXTRACTED]
 - [[dot-lavaPools()]] - `calls` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [INFERRED]
+- [[dot-place()_4]] - `calls` [INFERRED]
 - [[dot-vein()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_5]] - `calls` [INFERRED]
+- [[chunk()_3]] - `calls` [INFERRED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

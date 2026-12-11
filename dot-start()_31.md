@@ -1,17 +1,23 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "airBox"
-location: "L21"
+community: "workbenchAnimations.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/workbenchAnimationsjs
 ---
 
 # .start()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-close()_9]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_7]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerFrame()]] - `calls` [EXTRACTED]
+- [[timeline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

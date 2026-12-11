@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "obtention.test.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/obtentiontestjs
 ---
 
 # h()
@@ -16,4 +16,4 @@ tags:
 - [[defaultMob()]] - `calls` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

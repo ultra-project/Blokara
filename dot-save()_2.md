@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "audio.test.js"
-location: "L36"
+community: "Stats"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Stats
 ---
 
 # .save()
 
 ## Connections
-- [[dot-set()_6]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[dot-tick()_21]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Stats

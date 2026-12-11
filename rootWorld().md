@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/saveFormat.js"
 type: "code"
-community: "WorldStorage.js"
+community: "SaveFile.js"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SaveFilejs
 ---
 
 # rootWorld()
@@ -18,4 +18,4 @@ tags:
 - [[saveFormat.js]] - `contains` [EXTRACTED]
 - [[worldsToImport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

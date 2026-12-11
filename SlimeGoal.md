@@ -12,11 +12,11 @@ tags:
 # SlimeGoal
 
 ## Connections
-- [[dot-canContinue()_27]] - `method` [EXTRACTED]
-- [[dot-canStart()_34]] - `method` [EXTRACTED]
-- [[dot-constructor()_136]] - `method` [EXTRACTED]
-- [[dot-stop()_33]] - `method` [EXTRACTED]
-- [[dot-tick()_47]] - `method` [EXTRACTED]
+- [[dot-canContinue()_16]] - `method` [EXTRACTED]
+- [[dot-canStart()_19]] - `method` [EXTRACTED]
+- [[dot-constructor()_86]] - `method` [EXTRACTED]
+- [[dot-stop()_18]] - `method` [EXTRACTED]
+- [[dot-tick()_27]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

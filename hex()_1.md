@@ -1,18 +1,29 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Menus.js"
-location: "L6"
+community: "hex"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/hex
 ---
 
 # hex()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[mix()_5]] - `calls` [EXTRACTED]
+- [[bee()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
+- [[comb()]] - `calls` [EXTRACTED]
+- [[hiveBody()]] - `calls` [EXTRACTED]
+- [[hiveBottom()]] - `calls` [EXTRACTED]
+- [[hiveTop()]] - `calls` [EXTRACTED]
+- [[kelpEnd()]] - `calls` [EXTRACTED]
+- [[kelpSide()]] - `calls` [EXTRACTED]
+- [[nestBottom()]] - `calls` [EXTRACTED]
+- [[nestFront()]] - `calls` [EXTRACTED]
+- [[nestPaper()]] - `calls` [EXTRACTED]
+- [[nestTop()]] - `calls` [EXTRACTED]
+- [[reefStone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/hex

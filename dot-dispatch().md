@@ -12,12 +12,12 @@ tags:
 # .dispatch()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-kick()_1]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-prefetch()]] - `calls` [EXTRACTED]
 - [[dot-requestData()]] - `calls` [EXTRACTED]
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

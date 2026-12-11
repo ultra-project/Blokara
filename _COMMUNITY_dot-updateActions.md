@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # .updateActions
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-add()_3]] - code - src/items/Inventory.js
-- [[dot-constructor()_26]] - code - src/entity/ItemEntity.js
-- [[dot-dropSelected()]] - code - src/player/Player.js
+- [[dot-add()_1]] - code - src/items/Inventory.js
+- [[dot-attackEntity()]] - code - src/player/Player.js
+- [[dot-breakTarget()]] - code - src/player/Player.js
+- [[dot-changed()]] - code - src/items/Inventory.js
+- [[dot-get()_2]] - code - src/items/Inventory.js
+- [[dot-giveCreativeStarter()]] - code - src/player/Player.js
+- [[dot-onLeftPress()]] - code - src/player/Player.js
 - [[dot-placeBlock()]] - code - src/player/Player.js
 - [[dot-removeFrom()]] - code - src/items/Inventory.js
-- [[dot-restore()_1]] - code - src/items/Inventory.js
-- [[dot-restore()_2]] - code - src/player/Player.js
-- [[dot-restore()_3]] - code - src/player/Vitals.js
+- [[dot-selectedStack()]] - code - src/player/Player.js
+- [[dot-set()_3]] - code - src/items/Inventory.js
 - [[dot-spawnDrop()]] - code - src/player/Player.js
+- [[dot-takeAll()]] - code - src/items/Inventory.js
 - [[dot-updateActions()]] - code - src/player/Player.js
-- [[dot-updateItems()]] - code - src/entity/EntityManager.js
-- [[breakTime()]] - code - src/gameplay/crafting.js
-- [[canMergeStacks()]] - code - src/entity/ItemEntity.js
-- [[mergeStacks()]] - code - src/entity/ItemEntity.js
-- [[stackExtra()]] - code - src/items/items.js
+- [[dot-useBucket()]] - code - src/player/Player.js
+- [[dot-useDurability()]] - code - src/player/Player.js
+- [[isSmash()]] - code - src/gameplay/masse.js
+- [[selectedStack()]] - code - tests/sacs-livres.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,30 +35,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Player]]
-- 6 edges to [[_COMMUNITY_items.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_ItemEntity.js]]
-- 4 edges to [[_COMMUNITY_elytres.js]]
-- 3 edges to [[_COMMUNITY_Vitals]]
-- 3 edges to [[_COMMUNITY_maxStack]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_abattage.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 18 edges to [[_COMMUNITY_Player]]
+- 16 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_dot-constructor]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_dot-addExhaustion]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_dot-onRightPress]]
+- 2 edges to [[_COMMUNITY_masse.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_dot-restore]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_dot-aabb]]
+- 1 edge to [[_COMMUNITY_trident.js]]
 
 ## Top bridge nodes
 - [[dot-updateActions()]] - degree 16, connects to 6 communities
-- [[stackExtra()]] - degree 13, connects to 6 communities
-- [[dot-add()_3]] - degree 8, connects to 5 communities
-- [[canMergeStacks()]] - degree 7, connects to 5 communities
-- [[mergeStacks()]] - degree 6, connects to 4 communities
+- [[dot-breakTarget()]] - degree 10, connects to 6 communities
+- [[dot-attackEntity()]] - degree 8, connects to 5 communities
+- [[dot-placeBlock()]] - degree 8, connects to 5 communities
+- [[dot-useDurability()]] - degree 10, connects to 4 communities

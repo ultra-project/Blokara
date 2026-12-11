@@ -15,6 +15,6 @@ tags:
 - [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[ioannaImpactSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

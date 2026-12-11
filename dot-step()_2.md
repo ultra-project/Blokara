@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "introWater.js"
-location: "L155"
+community: "Tutorial"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Tutorial
 ---
 
 # .step()
 
 ## Connections
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # .cancel()
@@ -15,4 +15,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

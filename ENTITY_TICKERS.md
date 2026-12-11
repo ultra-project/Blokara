@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "potionEffects.js"
+community: "faune.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionEffectsjs
+  - community/faunejs
 ---
 
 # ENTITY_TICKERS
@@ -25,4 +25,4 @@ tags:
 - [[profondeurs.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionEffectsjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

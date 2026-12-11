@@ -12,10 +12,10 @@ tags:
 # .finish()
 
 ## Connections
-- [[dot-clear()_4]] - `calls` [EXTRACTED]
-- [[dot-dispose()_8]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-dispose()_7]] - `calls` [EXTRACTED]
+- [[dot-play()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

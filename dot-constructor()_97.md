@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Goal"
-location: "L301"
+community: "explosionFX.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

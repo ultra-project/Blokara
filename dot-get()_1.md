@@ -1,20 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "ChunkWriter"
-location: "L29"
+community: "audio.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/audiotestjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-foundation()]] - `calls` [EXTRACTED]
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

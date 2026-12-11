@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "abattage.js"
+community: "getItem"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/getItem
 ---
 
 # harvestDrops()
@@ -24,4 +24,4 @@ tags:
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/getItem

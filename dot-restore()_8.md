@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "crafting.js"
-location: "L152"
+community: "Simulation"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Simulation
 ---
 
 # .restore()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-park()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

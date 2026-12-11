@@ -17,7 +17,7 @@ tags:
 - [[igniteTime()]] - `calls` [EXTRACTED]
 - [[orbPosition()]] - `calls` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 - [[smooth()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

@@ -1,20 +1,20 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "EntityManager"
-location: "L28"
+community: "getItem"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/getItem
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_13]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[makeWorld()_21]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/getItem

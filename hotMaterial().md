@@ -12,8 +12,8 @@ tags:
 # hotMaterial()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[WORKBENCH_ROLE]] - `calls` [EXTRACTED]
 - [[carrotFrond()]] - `calls` [EXTRACTED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[rng()_6]] - `calls` [EXTRACTED]
+- [[rng()_7]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/spritePixels

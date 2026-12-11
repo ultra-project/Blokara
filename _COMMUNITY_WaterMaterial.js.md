@@ -1,17 +1,17 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # WaterMaterial.js
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-constructor()_33]] - code - src/render/Clouds.js
-- [[dot-constructor()_34]] - code - src/render/Sky.js
-- [[dot-update()_14]] - code - src/render/Clouds.js
-- [[dot-update()_15]] - code - src/render/Sky.js
+- [[dot-constructor()_38]] - code - src/render/Clouds.js
+- [[dot-constructor()_39]] - code - src/render/Sky.js
+- [[dot-update()_18]] - code - src/render/Clouds.js
+- [[dot-update()_19]] - code - src/render/Sky.js
 - [[Clouds]] - code - src/render/Clouds.js
 - [[Clouds.js]] - code - src/render/Clouds.js
 - [[GLSL_LIGHT]] - code - src/render/shaderLib.js
@@ -19,6 +19,7 @@ members: 12
 - [[Sky]] - code - src/render/Sky.js
 - [[Sky.js]] - code - src/render/Sky.js
 - [[WaterMaterial.js]] - code - src/render/WaterMaterial.js
+- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
 - [[shaderLib.js]] - code - src/render/shaderLib.js
 
 ## Live Query (requires Dataview plugin)
@@ -31,14 +32,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_WorkerPool]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 3 edges to [[_COMMUNITY_textures.test.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[WaterMaterial.js]] - degree 7, connects to 4 communities
+- [[WaterMaterial.js]] - degree 7, connects to 3 communities
+- [[createWaterMaterial()]] - degree 4, connects to 3 communities
 - [[Clouds.js]] - degree 5, connects to 2 communities
 - [[Sky.js]] - degree 5, connects to 2 communities
 - [[shaderLib.js]] - degree 6, connects to 1 community
-- [[GLSL_NOISE]] - degree 5, connects to 1 community

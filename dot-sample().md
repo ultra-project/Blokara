@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-classify()]] - `calls` [EXTRACTED]
 - [[dot-fbm2D()]] - `calls` [INFERRED]
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[dot-getBiome3D()]] - `calls` [EXTRACTED]
-- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_3]] - `calls` [EXTRACTED]
+- [[dot-getBiome3D()_3]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
 - [[spline()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

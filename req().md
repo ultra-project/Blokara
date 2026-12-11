@@ -1,25 +1,18 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/storage/idbDump.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L13"
+community: "SaveFile.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SaveFilejs
 ---
 
 # req()
 
 ## Connections
-- [[dot-allMetas()]] - `calls` [EXTRACTED]
-- [[dot-exportAll()]] - `calls` [EXTRACTED]
-- [[dot-importWorlds()]] - `calls` [EXTRACTED]
-- [[dot-listChunks()]] - `calls` [EXTRACTED]
-- [[dot-listWorlds()]] - `calls` [EXTRACTED]
-- [[dot-loadChunk()]] - `calls` [EXTRACTED]
-- [[dot-loadMeta()]] - `calls` [EXTRACTED]
-- [[dot-open()_2]] - `calls` [EXTRACTED]
-- [[WorldStorage.js]] - `contains` [EXTRACTED]
+- [[dumpWorlds()]] - `calls` [EXTRACTED]
+- [[idbDump.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

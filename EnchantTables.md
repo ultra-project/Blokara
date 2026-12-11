@@ -15,11 +15,11 @@ tags:
 - [[dot-acquire()_1]] - `method` [EXTRACTED]
 - [[dot-bookPoint()]] - `method` [EXTRACTED]
 - [[dot-buildRig()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_156]] - `method` [EXTRACTED]
+- [[dot-constructor()_154]] - `method` [EXTRACTED]
 - [[dot-dispose()_14]] - `method` [EXTRACTED]
 - [[dot-emitAmbient()_1]] - `method` [EXTRACTED]
 - [[dot-enchant()]] - `method` [EXTRACTED]
-- [[dot-lightAt()_6]] - `method` [EXTRACTED]
+- [[dot-lightAt()_5]] - `method` [EXTRACTED]
 - [[dot-note()_1]] - `method` [EXTRACTED]
 - [[dot-release()_2]] - `method` [EXTRACTED]
 - [[dot-runeTo()]] - `method` [EXTRACTED]
@@ -32,6 +32,6 @@ tags:
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[setup()_5]] - `calls` [EXTRACTED]
+- [[setup()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

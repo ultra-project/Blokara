@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L21"
+community: ".update"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/update
 ---
 
 # .constructor()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/update

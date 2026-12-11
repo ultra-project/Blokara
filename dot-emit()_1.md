@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "explosionFX.js"
-location: "L252"
+community: "SaveFile.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/SaveFilejs
 ---
 
 # .emit()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[dot-fail()]] - `calls` [EXTRACTED]
+- [[dot-forget()]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

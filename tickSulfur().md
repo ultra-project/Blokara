@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[canStandAt()]] - `calls` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
-- [[keyOf()_1]] - `calls` [EXTRACTED]
+- [[keyOf()_2]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[tickMerveilles()]] - `calls` [EXTRACTED]
 

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-light()_3]] - `calls` [EXTRACTED]
-- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]

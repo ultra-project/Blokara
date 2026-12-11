@@ -12,14 +12,14 @@ tags:
 # riceSprite()
 
 ## Connections
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[WORKBENCH_ROLE]] - `calls` [EXTRACTED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
 - [[hex()_2]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[mixc()]] - `calls` [EXTRACTED]
-- [[rng()_6]] - `calls` [EXTRACTED]
+- [[rng()_7]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 - [[sownSeeds()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/constantsjs
 ---
 
 # WorldStorage.js
@@ -25,14 +25,16 @@ tags:
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[decodeChunk()]] - `contains` [EXTRACTED]
 - [[done()]] - `contains` [EXTRACTED]
+- [[dumpWorlds()]] - `imports` [EXTRACTED]
 - [[encodeChunk()]] - `contains` [EXTRACTED]
 - [[fichier-sauvegarde.test.js]] - `imports_from` [EXTRACTED]
+- [[idbDump.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
-- [[req()]] - `contains` [EXTRACTED]
+- [[req()_1]] - `contains` [EXTRACTED]
 - [[rle.js]] - `imports_from` [EXTRACTED]
 - [[rleDecode()]] - `imports` [EXTRACTED]
 - [[rleDecode8()]] - `imports` [EXTRACTED]
 - [[rleEncode()]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

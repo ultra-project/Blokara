@@ -23,7 +23,7 @@ tags:
 - [[MAX_VOXELS]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
-- [[STYLES_2]] - `imports` [EXTRACTED]
+- [[STYLES_1]] - `imports` [EXTRACTED]
 - [[airCount()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
@@ -42,10 +42,10 @@ tags:
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_8]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `contains` [EXTRACTED]
+- [[seeded()_7]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
-- [[ticks()_2]] - `contains` [EXTRACTED]
+- [[ticks()_1]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosifstestjs

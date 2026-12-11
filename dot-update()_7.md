@@ -1,19 +1,22 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "surroundings.js"
-location: "L178"
+community: ".tick"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-render()]] - `calls` [INFERRED]
+- [[dot-render()_9]] - `calls` [INFERRED]
+- [[dot-tick()_3]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/tick

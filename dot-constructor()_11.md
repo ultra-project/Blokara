@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Fireball"
-location: "L28"
+community: "WeatherState"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/WeatherState

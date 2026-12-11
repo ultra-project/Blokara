@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "Player"
+community: ".onRightPress"
 location: "L1101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/onRightPress
 ---
 
 # chestPartner()
@@ -19,4 +19,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/onRightPress

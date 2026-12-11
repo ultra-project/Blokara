@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "ioanna.test.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/ioannatestjs
 ---
 
 # STAGE_CENTER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ioanna.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

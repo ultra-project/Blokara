@@ -1,20 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "BookScreen"
-location: "L166"
+community: "shellBoxes.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/shellBoxesjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

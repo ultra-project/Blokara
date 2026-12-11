@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
-- [[makeManager()_3]] - `calls` [EXTRACTED]
+- [[makeManager()_1]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/itemsjs

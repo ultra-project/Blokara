@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "ioanna.test.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/ioannatestjs
 ---
 
 # resetIoanna()
@@ -15,4 +15,4 @@ tags:
 - [[ioanna.js]] - `contains` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "bowModel.js"
+community: "weaponAnim.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bowModeljs
+  - community/weaponAnimjs
 ---
 
 # mat()
@@ -15,4 +15,4 @@ tags:
 - [[bowModel.js]] - `contains` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bowModeljs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

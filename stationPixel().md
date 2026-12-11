@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
+community: "mesher.js"
 location: "L1575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/mesherjs
 ---
 
 # stationPixel()
@@ -17,4 +17,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/mesherjs

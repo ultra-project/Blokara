@@ -1,22 +1,22 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "maxStack"
+community: "events.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/eventsjs
 ---
 
 # weightOf()
 
 ## Connections
 - [[bundleWeight()]] - `calls` [EXTRACTED]
-- [[insertInto()]] - `calls` [EXTRACTED]
+- [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/eventsjs

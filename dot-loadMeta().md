@@ -1,18 +1,18 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L135"
+community: "SaveFile.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SaveFilejs
 ---
 
 # .loadMeta()
 
 ## Connections
 - [[WorldStorage]] - `method` [EXTRACTED]
-- [[req()]] - `calls` [EXTRACTED]
+- [[req()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

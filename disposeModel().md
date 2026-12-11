@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-clear()_2]] - `calls` [EXTRACTED]
-- [[dot-detach()]] - `calls` [EXTRACTED]
 - [[dot-detach()_1]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [EXTRACTED]
 - [[dot-detach()_2]] - `calls` [EXTRACTED]
 - [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]

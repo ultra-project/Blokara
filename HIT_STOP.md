@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "noise"
+community: "portalOpening.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/portalOpeningjs
 ---
 
 # HIT_STOP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

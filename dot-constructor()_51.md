@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "Chat"
-location: "L5"
+community: "ElytraFX"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/ElytraFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

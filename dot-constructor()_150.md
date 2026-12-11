@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "EliseGenerator"
-location: "L240"
+community: "buildHeldItem"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/buildHeldItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_2]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

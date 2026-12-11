@@ -1,8 +1,8 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
 community: "blocks.js"
-location: "L53"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

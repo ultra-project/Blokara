@@ -1,38 +1,31 @@
 ---
 type: community
-members: 25
+members: 18
 ---
 
 # .tick
 
-**Members:** 25 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-clear()_11]] - code - src/entity/EntityManager.js
 - [[dot-computePaths()]] - code - src/entity/EntityManager.js
-- [[dot-detach()_3]] - code - src/entity/PrimedDynamite.js
-- [[dot-detach()_4]] - code - src/entity/Vehicle.js
-- [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
-- [[dot-position()_3]] - code - src/entity/PrimedDynamite.js
-- [[dot-push()_1]] - code - src/entity/PrimedDynamite.js
 - [[dot-separate()]] - code - src/entity/EntityManager.js
-- [[dot-sweep()_2]] - code - src/entity/EntityManager.js
-- [[dot-tick()_56]] - code - src/entity/EntityManager.js
-- [[dot-tick()_57]] - code - src/entity/PrimedDynamite.js
-- [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
-- [[run()_7]] - code - tests/attelage.test.js
-- [[run()_8]] - code - tests/creatures-inventees.test.js
-- [[run()_9]] - code - tests/dragons.test.js
-- [[run()_10]] - code - tests/elise-defis.test.js
-- [[run()_11]] - code - tests/elise-entities.test.js
-- [[run()_12]] - code - tests/entity.test.js
-- [[run()_13]] - code - tests/ioanna.test.js
-- [[run()_14]] - code - tests/nether-entities.test.js
-- [[run()_15]] - code - tests/potions-lot10.test.js
-- [[run()_16]] - code - tests/transport.test.js
-- [[ticks()_1]] - code - tests/dynamite.test.js
-- [[ticks()_2]] - code - tests/explosifs.test.js
+- [[dot-sweep()_1]] - code - src/entity/EntityManager.js
+- [[dot-tick()_3]] - code - src/entity/EntityManager.js
+- [[dot-update()_7]] - code - src/entity/EntityManager.js
+- [[dot-updateBlasts()]] - code - src/entity/EntityManager.js
+- [[run()_5]] - code - tests/attelage.test.js
+- [[run()_6]] - code - tests/creatures-inventees.test.js
+- [[run()_7]] - code - tests/dragons.test.js
+- [[run()_8]] - code - tests/elise-defis.test.js
+- [[run()_9]] - code - tests/elise-entities.test.js
+- [[run()_10]] - code - tests/entity.test.js
+- [[run()_11]] - code - tests/ioanna.test.js
+- [[run()_12]] - code - tests/nether-entities.test.js
+- [[run()_13]] - code - tests/potions-lot10.test.js
+- [[run()_14]] - code - tests/transport.test.js
+- [[ticks()]] - code - tests/dynamite.test.js
+- [[ticks()_1]] - code - tests/explosifs.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,20 +35,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EntityManager]]
-- 10 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_explosifs.test.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_dot-updateActions]]
-- 1 edge to [[_COMMUNITY_findGround]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
+- 9 edges to [[_COMMUNITY_EntityManager]]
+- 6 edges to [[_COMMUNITY_items.js]]
+- 3 edges to [[_COMMUNITY_explosifs.test.js]]
+- 2 edges to [[_COMMUNITY_Vehicle.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_Body]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_profondeurs.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_ioanna.test.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[dot-tick()_56]] - degree 25, connects to 6 communities
-- [[PrimedDynamite]] - degree 12, connects to 4 communities
-- [[dot-detach()_4]] - degree 3, connects to 2 communities
-- [[dot-clear()_11]] - degree 4, connects to 1 community
+- [[dot-tick()_3]] - degree 25, connects to 6 communities
+- [[dot-update()_7]] - degree 6, connects to 4 communities
 - [[dot-computePaths()]] - degree 2, connects to 1 community
+- [[dot-separate()]] - degree 2, connects to 1 community
+- [[dot-sweep()_1]] - degree 2, connects to 1 community

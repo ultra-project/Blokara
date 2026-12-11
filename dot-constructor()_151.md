@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L42"
+community: "PoleSlideFX"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/PoleSlideFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[shadedCube()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

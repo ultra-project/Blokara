@@ -12,15 +12,15 @@ tags:
 # .updateActions()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [INFERRED]
+- [[dot-add()_1]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-eat()]] - `calls` [INFERRED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()]] - `calls` [INFERRED]
+- [[dot-set()_3]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[breakTime()]] - `calls` [EXTRACTED]
 - [[drinkPotion()]] - `calls` [EXTRACTED]

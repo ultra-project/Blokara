@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L192"
+community: "EliseGenerator"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/EliseGenerator
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-constructor()_152]] - `calls` [EXTRACTED]
-- [[dot-shrineBase()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[dot-constructor()_146]] - `calls` [EXTRACTED]
+- [[dot-palaisChests()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

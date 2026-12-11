@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "Menus.js"
+community: "Hud.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Hudjs
 ---
 
 # applySky()
@@ -15,4 +15,4 @@ tags:
 - [[SkyClock.js]] - `contains` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

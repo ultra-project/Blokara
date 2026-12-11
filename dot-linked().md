@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L60"
+community: "SaveFile.js"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SaveFilejs
 ---
 
 # .linked()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "audio.test.js"
-location: "L77"
+community: "SaveFile.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/SaveFilejs
 ---
 
 # .allow()
 
 ## Connections
-- [[dot-play()_1]] - `calls` [INFERRED]
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

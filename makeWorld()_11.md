@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosifstestjs

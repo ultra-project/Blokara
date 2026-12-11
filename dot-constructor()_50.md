@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "Arrow"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/Arrow
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/Arrow

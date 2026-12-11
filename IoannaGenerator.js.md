@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "ioanna.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/ioannatestjs
 ---
 
 # IoannaGenerator.js
 
 ## Connections
 - [[ARRIVAL_PORTAL]] - `contains` [EXTRACTED]
-- [[B()_5]] - `contains` [EXTRACTED]
+- [[B()]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[FEATURES]] - `contains` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[biomeAngle()]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[clamp01()_10]] - `contains` [EXTRACTED]
+- [[clamp01()_7]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[dimensions.js]] - `imports_from` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 - [[shrineTable()]] - `contains` [EXTRACTED]
-- [[smooth()_9]] - `contains` [EXTRACTED]
+- [[smooth()_3]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

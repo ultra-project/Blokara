@@ -1,26 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Options.js"
-location: "L54"
+community: "EnchantTables"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[dot-close()_11]] - `calls` [EXTRACTED]
-- [[dot-importFile()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onInput()]] - `calls` [EXTRACTED]
-- [[dot-onSaveFile()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
-- [[loadOptions()]] - `calls` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

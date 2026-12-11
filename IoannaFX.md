@@ -1,26 +1,26 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "IoannaFX"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/IoannaFX
 ---
 
 # IoannaFX
 
 ## Connections
 - [[dot-addMesh()]] - `method` [EXTRACTED]
-- [[dot-beam()_1]] - `method` [EXTRACTED]
+- [[dot-beam()]] - `method` [EXTRACTED]
 - [[dot-buildKey()]] - `method` [EXTRACTED]
-- [[dot-column()]] - `method` [EXTRACTED]
-- [[dot-constructor()_151]] - `method` [EXTRACTED]
+- [[dot-column()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_93]] - `method` [EXTRACTED]
 - [[dot-entrance()]] - `method` [EXTRACTED]
-- [[dot-flash()_1]] - `method` [EXTRACTED]
+- [[dot-flash()]] - `method` [EXTRACTED]
 - [[dot-inIoanna()_1]] - `method` [EXTRACTED]
-- [[dot-later()_1]] - `method` [EXTRACTED]
+- [[dot-later()]] - `method` [EXTRACTED]
 - [[dot-material()]] - `method` [EXTRACTED]
 - [[dot-onBoss()]] - `method` [EXTRACTED]
 - [[dot-onKey()]] - `method` [EXTRACTED]
@@ -30,17 +30,17 @@ tags:
 - [[dot-onWhistle()]] - `method` [EXTRACTED]
 - [[dot-onWindup()]] - `method` [EXTRACTED]
 - [[dot-ring()_1]] - `method` [EXTRACTED]
-- [[dot-scan()_6]] - `method` [EXTRACTED]
+- [[dot-scan()_4]] - `method` [EXTRACTED]
 - [[dot-setFilled()]] - `method` [EXTRACTED]
 - [[dot-shake()]] - `method` [EXTRACTED]
-- [[dot-sound()_1]] - `method` [EXTRACTED]
-- [[dot-sq()_2]] - `method` [EXTRACTED]
-- [[dot-update()_53]] - `method` [EXTRACTED]
+- [[dot-sound()]] - `method` [EXTRACTED]
+- [[dot-sq()_1]] - `method` [EXTRACTED]
+- [[dot-update()_32]] - `method` [EXTRACTED]
 - [[dot-updateCeremony()]] - `method` [EXTRACTED]
 - [[dot-updateMeshes()]] - `method` [EXTRACTED]
 - [[dot-updateWaves()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_3]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_5]] - `method` [EXTRACTED]
 - [[ioannaFX.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

@@ -1,24 +1,27 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "mannequins.js"
-location: "L31"
+community: "IoannaFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/IoannaFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-clank()]] - `calls` [EXTRACTED]
-- [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onUndress()]] - `calls` [EXTRACTED]
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[dot-entrance()]] - `calls` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onKey()]] - `calls` [EXTRACTED]
+- [[dot-onPop()]] - `calls` [EXTRACTED]
+- [[dot-onVictory()]] - `calls` [EXTRACTED]
+- [[dot-onWhistle()]] - `calls` [EXTRACTED]
+- [[dot-onWindup()]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[ioannaFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

@@ -12,7 +12,7 @@ tags:
 # ease()
 
 ## Connections
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[potionFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

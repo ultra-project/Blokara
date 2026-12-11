@@ -1,0 +1,24 @@
+---
+source_file: "src/storage/WorldStorage.js"
+type: "code"
+community: "SaveFile.js"
+location: "L14"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/SaveFilejs
+---
+
+# req()
+
+## Connections
+- [[dot-allMetas()]] - `calls` [EXTRACTED]
+- [[dot-importWorlds()]] - `calls` [EXTRACTED]
+- [[dot-listChunks()]] - `calls` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[dot-loadChunk()]] - `calls` [EXTRACTED]
+- [[dot-loadMeta()]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[WorldStorage.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

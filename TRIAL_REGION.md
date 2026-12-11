@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/epreuves.js"
 type: "code"
-community: "hash2D"
+community: "structures/index.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/structures/indexjs
 ---
 
 # TRIAL_REGION
@@ -16,4 +16,4 @@ tags:
 - [[structuresepreuves.js]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

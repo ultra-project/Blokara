@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L92"
+community: "ChestAnimations"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/ChestAnimations
 ---
 
 # .close()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

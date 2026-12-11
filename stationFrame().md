@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "StationAnimations"
+community: "stationAnimations.js"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/stationAnimationsjs
 ---
 
 # stationFrame()
 
 ## Connections
 - [[dot-brewBubble()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_4]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[center()]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[stationFrame()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

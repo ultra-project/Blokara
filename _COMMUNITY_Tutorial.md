@@ -8,17 +8,17 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-active()]] - code - src/ui/Tutorial.js
+- [[dot-active()_1]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
-- [[dot-constructor()_32]] - code - src/ui/Tutorial.js
-- [[dot-finish()]] - code - src/ui/Tutorial.js
+- [[dot-constructor()_40]] - code - src/ui/Tutorial.js
+- [[dot-finish()_1]] - code - src/ui/Tutorial.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
-- [[dot-render()_4]] - code - src/ui/Tutorial.js
+- [[dot-render()_3]] - code - src/ui/Tutorial.js
 - [[dot-restart()]] - code - src/ui/Tutorial.js
 - [[dot-skip()]] - code - src/ui/Tutorial.js
-- [[dot-start()_4]] - code - src/ui/Tutorial.js
-- [[dot-step()_1]] - code - src/ui/Tutorial.js
-- [[dot-update()_13]] - code - src/ui/Tutorial.js
+- [[dot-start()_5]] - code - src/ui/Tutorial.js
+- [[dot-step()_2]] - code - src/ui/Tutorial.js
+- [[dot-update()_20]] - code - src/ui/Tutorial.js
 - [[dot-write()]] - code - src/ui/Tutorial.js
 - [[Tutorial]] - code - src/ui/Tutorial.js
 
@@ -30,9 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Keybinds]]
+- 3 edges to [[_COMMUNITY_keybinds.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
 - [[Tutorial]] - degree 15, connects to 2 communities
-- [[dot-constructor()_32]] - degree 6, connects to 1 community
+- [[dot-constructor()_40]] - degree 6, connects to 1 community

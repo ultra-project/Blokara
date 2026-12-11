@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "t"
-location: "L91"
+community: "Options.js"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Optionsjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

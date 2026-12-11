@@ -15,10 +15,10 @@ tags:
 - [[dot-addRing()]] - `calls` [EXTRACTED]
 - [[dot-burnFrame()]] - `calls` [EXTRACTED]
 - [[dot-dread()]] - `calls` [EXTRACTED]
-- [[dot-flash()]] - `calls` [EXTRACTED]
+- [[dot-flash()_1]] - `calls` [EXTRACTED]
 - [[dot-geyser()]] - `calls` [EXTRACTED]
 - [[dot-once()_1]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-sound()_1]] - `calls` [EXTRACTED]
 - [[dot-update()_50]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[demonGrowlSound()]] - `indirect_call` [INFERRED]
@@ -29,7 +29,7 @@ tags:
 - [[portalBlastSound()]] - `indirect_call` [INFERRED]
 - [[portalDroneSound()]] - `indirect_call` [INFERRED]
 - [[portalOpenSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 - [[smooth()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

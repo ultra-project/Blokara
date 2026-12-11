@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "obtention.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/obtentiontestjs
 ---
 
 # gameplay/epreuves.js
@@ -48,7 +48,7 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[rollTable()_1]] - `contains` [EXTRACTED]
+- [[rollTable()]] - `contains` [EXTRACTED]
 - [[setTrialState()]] - `contains` [EXTRACTED]
 - [[spawnSpots()]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[vaultLoot()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

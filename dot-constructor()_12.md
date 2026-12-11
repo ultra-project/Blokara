@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "WeatherState"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-onStrike()]] - `calls` [INFERRED]
+- [[dot-strike()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
+- [[WeatherState]] - `calls` [EXTRACTED]
+- [[createPrecipLayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/WeatherState

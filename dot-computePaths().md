@@ -12,7 +12,7 @@ tags:
 # .computePaths()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[dot-tick()_3]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tick

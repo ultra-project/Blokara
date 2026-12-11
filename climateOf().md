@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "faune.js"
+community: "getItem"
 location: "L585"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/getItem
 ---
 
 # climateOf()
@@ -18,4 +18,4 @@ tags:
 - [[pickVariant()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/getItem

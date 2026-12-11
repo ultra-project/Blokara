@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "airBox"
-location: "L725"
+community: "buildGoals"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[SwimGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/buildGoals

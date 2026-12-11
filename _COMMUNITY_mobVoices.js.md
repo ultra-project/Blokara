@@ -8,7 +8,7 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[ALIASES_1]] - code - src/audio/mobVoices.js
+- [[ALIASES]] - code - src/audio/mobVoices.js
 - [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[VOICES]] - code - src/audio/mobVoices.js
 - [[clack()]] - code - src/audio/mobVoices.js
@@ -27,15 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_synth.js]]
-- 8 edges to [[_COMMUNITY_noise]]
+- 12 edges to [[_COMMUNITY_synth.js]]
+- 5 edges to [[_COMMUNITY_rand]]
 - 4 edges to [[_COMMUNITY_audio.test.js]]
 - 4 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_offline.js]]
 
 ## Top bridge nodes
 - [[mobVoices.js]] - degree 22, connects to 5 communities
-- [[mobVoice()]] - degree 7, connects to 2 communities
+- [[mobVoice()]] - degree 7, connects to 3 communities
 - [[defaultVoice()]] - degree 6, connects to 2 communities
 - [[voiceKeyFor()]] - degree 5, connects to 2 communities
 - [[clack()]] - degree 4, connects to 2 communities

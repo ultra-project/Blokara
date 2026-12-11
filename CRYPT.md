@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "hash2D"
+community: "structures/index.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/structures/indexjs
 ---
 
 # CRYPT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pyramid.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

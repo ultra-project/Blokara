@@ -15,6 +15,6 @@ tags:
 - [[dot-finish()_6]] - `calls` [EXTRACTED]
 - [[dot-update()_50]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

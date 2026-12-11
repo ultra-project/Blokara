@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "weaponAnim.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/weaponAnimjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

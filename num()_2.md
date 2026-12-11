@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "withState"
+community: "InventoryScreen.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/InventoryScreenjs
 ---
 
 # num()
@@ -15,4 +15,4 @@ tags:
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

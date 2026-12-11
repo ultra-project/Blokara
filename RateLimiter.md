@@ -12,9 +12,9 @@ tags:
 # RateLimiter
 
 ## Connections
-- [[dot-allow()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_111]] - `calls` [EXTRACTED]
-- [[dot-constructor()_113]] - `method` [EXTRACTED]
+- [[dot-allow()]] - `method` [EXTRACTED]
+- [[dot-constructor()_14]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[pools.js]] - `contains` [EXTRACTED]

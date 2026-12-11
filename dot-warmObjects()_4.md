@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Weather.js"
-location: "L387"
+community: "chestAnimations.js"
+location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/chestAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

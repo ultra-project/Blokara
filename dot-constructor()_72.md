@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "SeekShadeGoal"
-location: "L306"
+community: "SaveFile.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SeekShadeGoal
+  - community/SaveFilejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SeekShadeGoal
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

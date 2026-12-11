@@ -1,48 +1,14 @@
 ---
 type: community
-members: 60
+members: 20
 ---
 
 # Weather.js
 
-**Members:** 60 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-applyAtmosphere()]] - code - src/render/Weather.js
-- [[dot-build()_5]] - code - src/render/Weather.js
-- [[dot-columnTop()]] - code - src/render/Weather.js
-- [[dot-constructor()_77]] - code - src/gameplay/weather.js
-- [[dot-constructor()_78]] - code - src/render/Weather.js
-- [[dot-constructor()_79]] - code - src/render/Weather.js
-- [[dot-debugLine()]] - code - src/render/Weather.js
-- [[dot-dispose()_5]] - code - src/render/Weather.js
-- [[dot-heightAt()]] - code - src/render/Weather.js
-- [[dot-impact()_1]] - code - src/render/Weather.js
-- [[dot-measureOpen()]] - code - src/render/Weather.js
-- [[dot-onStrike()]] - code - src/gameplay/weather.js
-- [[dot-postUpdate()]] - code - src/render/Weather.js
-- [[dot-precipAt()]] - code - src/render/Weather.js
-- [[dot-precipCell()]] - code - src/render/Weather.js
-- [[dot-raining()]] - code - src/gameplay/weather.js
-- [[dot-restore()_5]] - code - src/gameplay/weather.js
-- [[dot-restore()_6]] - code - src/render/Weather.js
-- [[dot-serialize()_4]] - code - src/gameplay/weather.js
-- [[dot-serialize()_5]] - code - src/render/Weather.js
-- [[dot-set()_4]] - code - src/gameplay/weather.js
-- [[dot-set()_5]] - code - src/render/Weather.js
-- [[dot-splash()_2]] - code - src/render/Weather.js
-- [[dot-strike()]] - code - src/render/Weather.js
-- [[dot-strikeAt()]] - code - src/render/Weather.js
-- [[dot-targets()]] - code - src/gameplay/weather.js
-- [[dot-topBlock()]] - code - src/render/Weather.js
-- [[dot-update()_21]] - code - src/gameplay/weather.js
-- [[dot-update()_22]] - code - src/render/Weather.js
-- [[dot-update()_23]] - code - src/render/Weather.js
-- [[dot-updateHeights()]] - code - src/render/Weather.js
-- [[dot-updatePrecip()]] - code - src/render/Weather.js
-- [[dot-warmObjects()_4]] - code - src/render/Weather.js
 - [[BIOMES]] - code - src/world/features/biomes.js
-- [[Bolt]] - code - src/render/Weather.js
 - [[DRY]] - code - src/gameplay/weather.js
 - [[DURATIONS]] - code - src/gameplay/weather.js
 - [[IS_WATER]] - code - src/render/Weather.js
@@ -54,16 +20,10 @@ members: 60
 - [[SOUND_SPEED]] - code - src/audio/weatherSounds.js
 - [[STOPS]] - code - src/render/Weather.js
 - [[WEATHER_STATES]] - code - src/gameplay/weather.js
-- [[Weather]] - code - src/render/Weather.js
 - [[Weather.js_1]] - code - src/render/Weather.js
-- [[WeatherState]] - code - src/gameplay/weather.js
-- [[approach()]] - code - src/gameplay/weather.js
 - [[biomes.js]] - code - src/world/features/biomes.js
-- [[clamp01()_3]] - code - src/gameplay/weather.js
-- [[createPrecipLayer()]] - code - src/render/Weather.js
 - [[precipitationFor()]] - code - src/gameplay/weather.js
 - [[range()]] - code - src/gameplay/weather.js
-- [[run()_5]] - code - tests/weather.test.js
 - [[seq()]] - code - tests/weather.test.js
 - [[weather.js]] - code - src/gameplay/weather.js
 - [[weather.test.js]] - code - tests/weather.test.js
@@ -77,26 +37,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 8 edges to [[_COMMUNITY_WeatherState]]
+- 8 edges to [[_COMMUNITY_constants.js]]
+- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 5 edges to [[_COMMUNITY_trident.js]]
-- 4 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_biomes.test.js]]
+- 4 edges to [[_COMMUNITY_structuresindex.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_items.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_Weather]]
+- 2 edges to [[_COMMUNITY_commands.js]]
 - 2 edges to [[_COMMUNITY_Quality.js]]
 - 2 edges to [[_COMMUNITY_weatherSounds.js]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_commands.js]]
-- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
+- 2 edges to [[_COMMUNITY_trees.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_minimap.test.js]]
-- 1 edge to [[_COMMUNITY_featuresvegetation.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
+- [[Weather.js_1]] - degree 27, connects to 7 communities
 - [[weather.test.js]] - degree 24, connects to 7 communities
-- [[biomes.js]] - degree 15, connects to 5 communities
-- [[Weather.js_1]] - degree 27, connects to 4 communities
-- [[weather.js]] - degree 22, connects to 4 communities
+- [[weather.js]] - degree 22, connects to 5 communities
+- [[biomes.js]] - degree 15, connects to 4 communities
 - [[BIOMES]] - degree 6, connects to 2 communities

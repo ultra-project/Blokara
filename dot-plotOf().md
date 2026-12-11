@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".cityColumn"
+community: "EliseGenerator"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cityColumn
+  - community/EliseGenerator
 ---
 
 # .plotOf()
@@ -20,4 +20,4 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[plotsOf()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/cityColumn
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

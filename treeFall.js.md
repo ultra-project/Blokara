@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "heldItem.js"
+community: "treeFall.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/treeFalljs
 ---
 
 # treeFall.js
@@ -47,10 +47,10 @@ tags:
 - [[octantGeometry()]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_12]] - `contains` [EXTRACTED]
+- [[rnd()_13]] - `contains` [EXTRACTED]
 - [[terrainGeometry()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tipAcceleration()]] - `contains` [EXTRACTED]
 - [[tipModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

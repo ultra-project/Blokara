@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "bardes.js"
+community: "faune.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bardesjs
+  - community/faunejs
 ---
 
 # MOB_INTERACTIONS
@@ -22,4 +22,4 @@ tags:
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bardesjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

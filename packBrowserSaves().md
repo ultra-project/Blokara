@@ -1,22 +1,22 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L206"
+community: "SaveFile.js"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SaveFilejs
 ---
 
 # packBrowserSaves()
 
 ## Connections
 - [[dot-exportAll()]] - `calls` [EXTRACTED]
-- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[dot-writeOnce()]] - `calls` [EXTRACTED]
 - [[SaveFile.js]] - `contains` [EXTRACTED]
 - [[downloadSaves()]] - `calls` [EXTRACTED]
 - [[localSnapshot()]] - `calls` [EXTRACTED]
 - [[packSave()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

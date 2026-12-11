@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[buildTrident()]] - `calls` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 - [[paintTexture()]] - `calls` [EXTRACTED]
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 

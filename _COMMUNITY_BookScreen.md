@@ -8,13 +8,13 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-close()_1]] - code - src/ui/BookScreen.js
-- [[dot-constructor()_21]] - code - src/ui/BookScreen.js
+- [[dot-close()_2]] - code - src/ui/BookScreen.js
+- [[dot-constructor()_28]] - code - src/ui/BookScreen.js
 - [[dot-done()]] - code - src/ui/BookScreen.js
 - [[dot-isOpen()]] - code - src/ui/BookScreen.js
 - [[dot-onClose()_1]] - code - src/ui/BookScreen.js
-- [[dot-open()_1]] - code - src/ui/BookScreen.js
-- [[dot-render()_3]] - code - src/ui/BookScreen.js
+- [[dot-open()_2]] - code - src/ui/BookScreen.js
+- [[dot-render()_2]] - code - src/ui/BookScreen.js
 - [[dot-showSign()]] - code - src/ui/BookScreen.js
 - [[dot-startSign()]] - code - src/ui/BookScreen.js
 - [[dot-turn()]] - code - src/ui/BookScreen.js
@@ -23,7 +23,7 @@ members: 16
 - [[TITLE_CHARS]] - code - src/gameplay/livres.js
 - [[leatherTexture()]] - code - src/ui/BookScreen.js
 - [[paperTexture()]] - code - src/ui/BookScreen.js
-- [[rng()]] - code - src/ui/BookScreen.js
+- [[rng()_1]] - code - src/ui/BookScreen.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_t]]
 - 5 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes
-- [[BookScreen.js]] - degree 12, connects to 4 communities
+- [[BookScreen.js]] - degree 12, connects to 3 communities
 - [[BookScreen]] - degree 14, connects to 1 community
-- [[dot-constructor()_21]] - degree 8, connects to 1 community
+- [[dot-constructor()_28]] - degree 8, connects to 1 community
 - [[dot-showSign()]] - degree 5, connects to 1 community
-- [[dot-render()_3]] - degree 4, connects to 1 community
+- [[dot-render()_2]] - degree 4, connects to 1 community

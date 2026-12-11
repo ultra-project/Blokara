@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L241"
+community: "EliseGenerator"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/EliseGenerator
 ---
 
 # .oreAt()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[hash2D()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[hash3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

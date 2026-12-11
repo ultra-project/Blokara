@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "ioanna.test.js"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/ioannatestjs
 ---
 
 # tickIoanna()
 
 ## Connections
 - [[ioanna.js]] - `indirect_call` [INFERRED]
-- [[say()_2]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

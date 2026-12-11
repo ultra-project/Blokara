@@ -1,20 +1,20 @@
 ---
 source_file: "tests/motifs-ornements.test.js"
 type: "code"
-community: "crafting.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/itemsjs
 ---
 
 # motifs-ornements.test.js
 
 ## Connections
 - [[BlockEntities.js]] - `dynamic_import` [EXTRACTED]
-- [[MOTIFS_1]] - `contains` [EXTRACTED]
-- [[addEventListener()_8]] - `contains` [EXTRACTED]
+- [[MOTIFS]] - `contains` [EXTRACTED]
+- [[addEventListener()_3]] - `contains` [EXTRACTED]
 - [[armorModel.js]] - `dynamic_import` [EXTRACTED]
 - [[armorTrims.js]] - `dynamic_import` [EXTRACTED]
 - [[bannerCloth.js]] - `dynamic_import` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

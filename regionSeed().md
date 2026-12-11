@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "hash2D"
+community: "structures/index.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/structures/indexjs
 ---
 
 # regionSeed()
@@ -37,4 +37,4 @@ tags:
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

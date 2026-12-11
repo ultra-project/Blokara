@@ -12,12 +12,12 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-constructor()_154]] - `calls` [EXTRACTED]
+- [[dot-constructor()_152]] - `calls` [EXTRACTED]
 - [[dot-importFile()]] - `calls` [EXTRACTED]
 - [[dot-keysHtml()]] - `calls` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
 - [[dot-onSaveFile()]] - `calls` [EXTRACTED]
-- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-open()_10]] - `calls` [EXTRACTED]
 - [[dot-savesHtml()]] - `calls` [EXTRACTED]
 - [[dot-slider()]] - `calls` [EXTRACTED]
 - [[dot-toggle()]] - `calls` [EXTRACTED]

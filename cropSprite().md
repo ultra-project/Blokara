@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-disc()]] - `calls` [INFERRED]
 - [[dot-line()]] - `calls` [INFERRED]
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[beetSprite()]] - `calls` [EXTRACTED]
 - [[blades()]] - `calls` [EXTRACTED]
 - [[carrotSprite()]] - `calls` [EXTRACTED]

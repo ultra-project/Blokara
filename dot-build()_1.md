@@ -1,19 +1,24 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "offline.js"
-location: "L160"
+community: "blockDecor.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/blockDecorjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_9]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
+- [[frontOf()]] - `calls` [EXTRACTED]
+- [[iconCanvas()]] - `calls` [EXTRACTED]
+- [[paintingCanvas()]] - `calls` [EXTRACTED]
+- [[plane()]] - `calls` [EXTRACTED]
+- [[signCanvas()]] - `calls` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

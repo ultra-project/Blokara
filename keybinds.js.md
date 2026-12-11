@@ -1,18 +1,18 @@
 ---
 source_file: "src/input/keybinds.js"
 type: "code"
-community: "Keybinds"
+community: "keybinds.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/keybindsjs
 ---
 
 # keybinds.js
 
 ## Connections
-- [[ACTIONS_1]] - `contains` [EXTRACTED]
+- [[ACTIONS]] - `contains` [EXTRACTED]
 - [[BY_ID]] - `contains` [EXTRACTED]
 - [[Keybinds]] - `contains` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[ls()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

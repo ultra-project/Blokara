@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
 community: "introWater.js"
-location: "L108"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

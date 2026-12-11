@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # rgb
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[abeille()]] - code - src/entity/models.js
@@ -25,7 +25,6 @@ members: 35
 - [[lama_marchand()]] - code - src/entity/models.js
 - [[lapin()]] - code - src/entity/models.js
 - [[loup()]] - code - src/entity/models.js
-- [[lucine()]] - code - src/entity/models.js
 - [[mule()]] - code - src/entity/models.js
 - [[nautile()]] - code - src/entity/models.js
 - [[nautileModel()]] - code - src/entity/models.js
@@ -52,9 +51,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_models.js]]
-- 38 edges to [[_COMMUNITY_vnoise]]
-- 29 edges to [[_COMMUNITY_mul]]
+- 42 edges to [[_COMMUNITY_models.js]]
+- 39 edges to [[_COMMUNITY_vnoise]]
+- 28 edges to [[_COMMUNITY_mul]]
 - 20 edges to [[_COMMUNITY_mix]]
 - 17 edges to [[_COMMUNITY_headPainter]]
 - 15 edges to [[_COMMUNITY_retintAll]]

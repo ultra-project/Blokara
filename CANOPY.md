@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/mapPreview.js"
 type: "code"
-community: "minimap.test.js"
+community: "constants.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/constantsjs
 ---
 
 # CANOPY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mapPreview.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

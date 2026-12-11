@@ -12,7 +12,7 @@ tags:
 # round2()
 
 ## Connections
-- [[dot-serialize()_6]] - `calls` [EXTRACTED]
+- [[dot-serialize()_11]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ItemEntityjs

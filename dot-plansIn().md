@@ -12,8 +12,8 @@ tags:
 # .plansIn()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
-- [[dot-find()]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-find()_1]] - `calls` [EXTRACTED]
 - [[dot-place()]] - `calls` [EXTRACTED]
 - [[dot-plan()]] - `calls` [EXTRACTED]
 - [[Structures]] - `method` [EXTRACTED]

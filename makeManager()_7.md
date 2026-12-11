@@ -1,8 +1,8 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
 community: "EntityManager"
-location: "L43"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

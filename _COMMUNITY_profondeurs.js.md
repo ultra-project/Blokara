@@ -51,18 +51,18 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_items.js]]
 - 9 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_events.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_ai.js]]
-- 3 edges to [[_COMMUNITY_findGround]]
-- 2 edges to [[_COMMUNITY_potionEffects.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_faune.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_dot-tick]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[profondeurs.js]] - degree 42, connects to 8 communities
-- [[specials.js]] - degree 24, connects to 7 communities
+- [[specials.js]] - degree 24, connects to 8 communities
+- [[profondeurs.js]] - degree 42, connects to 7 communities
 - [[teleportAway()]] - degree 6, connects to 2 communities
 - [[specialTick()]] - degree 5, connects to 2 communities
 - [[SEEDS]] - degree 3, connects to 2 communities

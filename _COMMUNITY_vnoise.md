@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # vnoise
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[arpenteur()]] - code - src/entity/models.js
@@ -25,6 +25,7 @@ members: 29
 - [[groinard()]] - code - src/entity/models.js
 - [[groinard_barbare()]] - code - src/entity/models.js
 - [[groinard_zombifie()]] - code - src/entity/models.js
+- [[lucine()]] - code - src/entity/models.js
 - [[meduse()]] - code - src/entity/models.js
 - [[moussard()]] - code - src/entity/models.js
 - [[phoque()]] - code - src/entity/models.js
@@ -46,9 +47,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_models.js]]
-- 38 edges to [[_COMMUNITY_rgb]]
-- 18 edges to [[_COMMUNITY_mul]]
+- 39 edges to [[_COMMUNITY_models.js]]
+- 39 edges to [[_COMMUNITY_rgb]]
+- 19 edges to [[_COMMUNITY_mul]]
 - 14 edges to [[_COMMUNITY_mix]]
 - 14 edges to [[_COMMUNITY_retintAll]]
 - 11 edges to [[_COMMUNITY_headPainter]]

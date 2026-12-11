@@ -1,19 +1,18 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L142"
+community: "audio.test.js"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/audiotestjs
 ---
 
 # .allow()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-write()_1]] - `calls` [EXTRACTED]
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[dot-play()]] - `calls` [INFERRED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

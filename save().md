@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-serialize()_8]] - `calls` [INFERRED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[openWorld()]] - `calls` [EXTRACTED]
 - [[options_1]] - `calls` [EXTRACTED]

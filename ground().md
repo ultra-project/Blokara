@@ -12,7 +12,7 @@ tags:
 # ground()
 
 ## Connections
-- [[def()_8]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[growLyrette()]] - `calls` [EXTRACTED]
 - [[lyretteHolds()]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]

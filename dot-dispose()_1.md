@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "portalOpening.test.js"
-location: "L213"
+community: "Weather"
+location: "L828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningtestjs
+  - community/Weather
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-finish()_7]] - `calls` [INFERRED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[setPortalOpener()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

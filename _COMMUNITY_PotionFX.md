@@ -11,10 +11,10 @@ members: 37
 - [[dot-brewCorrupt()]] - code - src/render/potionFX.js
 - [[dot-brewLonger()]] - code - src/render/potionFX.js
 - [[dot-brewStronger()]] - code - src/render/potionFX.js
-- [[dot-constructor()_123]] - code - src/render/potionFX.js
-- [[dot-dispose()_11]] - code - src/render/potionFX.js
+- [[dot-constructor()_113]] - code - src/render/potionFX.js
+- [[dot-dispose()_10]] - code - src/render/potionFX.js
 - [[dot-faceTo()]] - code - src/render/potionFX.js
-- [[dot-later()]] - code - src/render/potionFX.js
+- [[dot-later()_1]] - code - src/render/potionFX.js
 - [[dot-near()_6]] - code - src/render/potionFX.js
 - [[dot-omen()]] - code - src/render/potionFX.js
 - [[dot-onBlessure()]] - code - src/render/potionFX.js
@@ -27,11 +27,11 @@ members: 37
 - [[dot-onWebs()]] - code - src/render/potionFX.js
 - [[dot-playerEffects()]] - code - src/render/potionFX.js
 - [[dot-pool()]] - code - src/render/potionFX.js
-- [[dot-show()_4]] - code - src/render/potionFX.js
-- [[dot-spawn()_3]] - code - src/render/potionFX.js
+- [[dot-show()_3]] - code - src/render/potionFX.js
+- [[dot-spawn()_2]] - code - src/render/potionFX.js
 - [[dot-squareRing()_1]] - code - src/render/potionFX.js
-- [[dot-update()_43]] - code - src/render/potionFX.js
-- [[dot-warmObjects()_7]] - code - src/render/potionFX.js
+- [[dot-update()_39]] - code - src/render/potionFX.js
+- [[dot-warmObjects()_8]] - code - src/render/potionFX.js
 - [[DROP]] - code - src/render/potionFX.js
 - [[HOURGLASS]] - code - src/render/potionFX.js
 - [[PAL]] - code - src/render/potionFX.js
@@ -41,9 +41,9 @@ members: 37
 - [[bindPotionFX()]] - code - src/render/potionFX.js
 - [[ease()_1]] - code - src/render/potionFX.js
 - [[glyphCubes()]] - code - src/render/potionFX.js
-- [[hexRgb()_3]] - code - src/render/potionFX.js
+- [[hexRgb()_4]] - code - src/render/potionFX.js
 - [[potionFX.js]] - code - src/render/potionFX.js
-- [[rnd()_10]] - code - src/render/potionFX.js
+- [[rnd()_12]] - code - src/render/potionFX.js
 - [[romanRows()]] - code - src/render/potionFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -54,7 +54,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_crafting.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_items.js]]

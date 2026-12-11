@@ -1,18 +1,18 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "passage.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/passagejs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [INFERRED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[tickPassage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/passagejs

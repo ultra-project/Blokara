@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-giveBack()]] - `calls` [EXTRACTED]
-- [[dot-tick()_54]] - `calls` [EXTRACTED]
+- [[dot-tick()_57]] - `calls` [EXTRACTED]
 - [[ThrownTrident]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tridentjs

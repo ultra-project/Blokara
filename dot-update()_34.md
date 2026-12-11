@@ -1,8 +1,8 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
 community: "explosionFX.js"
-location: "L328"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,7 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()_1]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

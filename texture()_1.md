@@ -12,7 +12,7 @@ tags:
 # texture()
 
 ## Connections
-- [[dot-spawn()_2]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

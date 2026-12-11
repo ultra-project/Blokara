@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "PassageFX"
-location: "L209"
+community: "Body"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/Body
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-buildCrystal()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-collides()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/Body

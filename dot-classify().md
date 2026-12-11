@@ -12,7 +12,7 @@ tags:
 # .classify()
 
 ## Connections
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_3]] - `calls` [EXTRACTED]
 - [[dot-sample()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 

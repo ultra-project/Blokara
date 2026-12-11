@@ -12,7 +12,7 @@ tags:
 # tile()
 
 ## Connections
-- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
 - [[material()_1]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 

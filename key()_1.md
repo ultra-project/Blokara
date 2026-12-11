@@ -1,8 +1,8 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
 community: "blocks.js"
-location: "L41"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # key()
 
 ## Connections
-- [[count()]] - `calls` [EXTRACTED]
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [INFERRED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

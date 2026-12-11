@@ -1,19 +1,27 @@
 ---
 type: community
-members: 18
+members: 24
 ---
 
 # commands.js
 
-**Members:** 18 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[ALIASES]] - code - src/gameplay/commands.js
+- [[dot-close()_11]] - code - src/ui/Chat.js
+- [[dot-constructor()_153]] - code - src/ui/Chat.js
+- [[dot-isOpen()_9]] - code - src/ui/Chat.js
+- [[dot-onClose()_6]] - code - src/ui/Chat.js
+- [[dot-open()_11]] - code - src/ui/Chat.js
+- [[dot-print()]] - code - src/ui/Chat.js
+- [[dot-submit()]] - code - src/ui/Chat.js
+- [[ALIASES_1]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
+- [[Chat]] - code - src/ui/Chat.js
+- [[Chat.js]] - code - src/ui/Chat.js
 - [[CommandError]] - code - src/gameplay/commands.js
-- [[DIFFICULTIES]] - code - src/gameplay/commands.js
+- [[DIFFICULTIES_1]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
-- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -23,9 +31,7 @@ members: 18
 - [[commandNames()]] - code - src/gameplay/commands.js
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
-- [[i18n.js]] - code - src/i18n.js
-- [[lang]] - code - src/i18n.js
-- [[nav]] - code - src/i18n.js
+- [[runCommand()]] - code - src/gameplay/commands.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,25 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_iconURL]]
-- 3 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_biomes.test.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_InventoryScreen]]
+- 6 edges to [[_COMMUNITY_constants.js]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_Options.js]]
-- 1 edge to [[_COMMUNITY_Quality.js]]
-- 1 edge to [[_COMMUNITY_maxStack]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_Chat]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_Weather.js]]
-- 1 edge to [[_COMMUNITY_IoannaGenerator.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_BookScreen]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
+- 2 edges to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[i18n.js]] - degree 18, connects to 10 communities
-- [[commands.js]] - degree 30, connects to 9 communities
-- [[lang]] - degree 3, connects to 2 communities
+- [[commands.js]] - degree 30, connects to 7 communities
+- [[runCommand()]] - degree 9, connects to 4 communities
+- [[Chat]] - degree 9, connects to 1 community
+- [[Chat.js]] - degree 4, connects to 1 community
 - [[CommandError]] - degree 3, connects to 1 community

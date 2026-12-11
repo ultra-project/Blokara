@@ -12,7 +12,7 @@ tags:
 # .onResize()
 
 ## Connections
-- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

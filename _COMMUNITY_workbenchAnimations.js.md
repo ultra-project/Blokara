@@ -1,30 +1,29 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # workbenchAnimations.js
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[dot-build()_9]] - code - src/render/workbenchAnimations.js
-- [[dot-clear()_9]] - code - src/render/workbenchAnimations.js
-- [[dot-close()_7]] - code - src/render/workbenchAnimations.js
-- [[dot-constructor()_132]] - code - src/render/workbenchAnimations.js
-- [[dot-count()_7]] - code - src/render/workbenchAnimations.js
+- [[dot-clear()_10]] - code - src/render/workbenchAnimations.js
+- [[dot-close()_9]] - code - src/render/workbenchAnimations.js
+- [[dot-constructor()_128]] - code - src/render/workbenchAnimations.js
+- [[dot-count()_8]] - code - src/render/workbenchAnimations.js
 - [[dot-craft()]] - code - src/render/workbenchAnimations.js
-- [[dot-dispose()_12]] - code - src/render/workbenchAnimations.js
+- [[dot-dispose()_11]] - code - src/render/workbenchAnimations.js
 - [[dot-finish()_4]] - code - src/render/workbenchAnimations.js
 - [[dot-hit()_1]] - code - src/render/workbenchAnimations.js
-- [[dot-light()_4]] - code - src/render/workbenchAnimations.js
 - [[dot-near()_7]] - code - src/render/workbenchAnimations.js
-- [[dot-open()_7]] - code - src/render/workbenchAnimations.js
+- [[dot-open()_9]] - code - src/render/workbenchAnimations.js
 - [[dot-pop()]] - code - src/render/workbenchAnimations.js
 - [[dot-pose()_2]] - code - src/render/workbenchAnimations.js
-- [[dot-start()_34]] - code - src/render/workbenchAnimations.js
-- [[dot-step()_8]] - code - src/render/workbenchAnimations.js
-- [[dot-update()_46]] - code - src/render/workbenchAnimations.js
+- [[dot-start()_31]] - code - src/render/workbenchAnimations.js
+- [[dot-step()_6]] - code - src/render/workbenchAnimations.js
+- [[dot-update()_45]] - code - src/render/workbenchAnimations.js
 - [[dot-warmObjects()_9]] - code - src/render/workbenchAnimations.js
 - [[HIT_AT]] - code - src/render/workbenchAnimations.js
 - [[MAX_SHOWN]] - code - src/render/workbenchAnimations.js
@@ -52,22 +51,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_ItemEntity.js]]
-- 5 edges to [[_COMMUNITY_heldItem.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
+- 11 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_buildHeldItem]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_ItemEntity.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_chestAnimations.js]]
 - 2 edges to [[_COMMUNITY_StationAnimations]]
 - 2 edges to [[_COMMUNITY_TreeFalls]]
-- 1 edge to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_stationAnimations.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[workbenchAnimations.js]] - degree 39, connects to 11 communities
+- [[workbenchAnimations.js]] - degree 39, connects to 13 communities
+- [[WorkbenchAnimations]] - degree 21, connects to 3 communities
 - [[dot-build()_9]] - degree 9, connects to 3 communities
-- [[WorkbenchAnimations]] - degree 21, connects to 2 communities
-- [[dot-step()_8]] - degree 7, connects to 1 community
+- [[dot-step()_6]] - degree 7, connects to 1 community
 - [[splitWorkbench()]] - degree 5, connects to 1 community

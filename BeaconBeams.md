@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "balise.js"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/balisejs
 ---
 
 # BeaconBeams
@@ -16,7 +16,7 @@ tags:
 - [[dot-ambient()]] - `method` [EXTRACTED]
 - [[dot-buildRig()]] - `method` [EXTRACTED]
 - [[dot-burst()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_124]] - `method` [EXTRACTED]
+- [[dot-constructor()_65]] - `method` [EXTRACTED]
 - [[dot-deactivate()]] - `method` [EXTRACTED]
 - [[dot-launchRing()]] - `method` [EXTRACTED]
 - [[dot-powerUp()]] - `method` [EXTRACTED]
@@ -25,11 +25,11 @@ tags:
 - [[dot-shard()]] - `method` [EXTRACTED]
 - [[dot-suck()]] - `method` [EXTRACTED]
 - [[dot-tierSparks()]] - `method` [EXTRACTED]
-- [[dot-update()_44]] - `method` [EXTRACTED]
+- [[dot-update()_25]] - `method` [EXTRACTED]
 - [[dot-updateRig()]] - `method` [EXTRACTED]
 - [[dot-updateShards()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_8]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_3]] - `method` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

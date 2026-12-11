@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # elise-ville.test.js
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
 - [[CELL]] - code - src/world/EliseCity.js
@@ -15,10 +15,11 @@ members: 12
 - [[ELISE_SPAWNS]] - code - src/entity/spawning.js
 - [[GROUND]] - code - src/world/EliseGenerator.js
 - [[ROAD]] - code - src/world/EliseCity.js
-- [[cache_5]] - code - tests/elise-ville.test.js
+- [[cache_7]] - code - tests/elise-ville.test.js
 - [[elise-ville.test.js]] - code - tests/elise-ville.test.js
 - [[gen_1]] - code - tests/elise-ville.test.js
 - [[get()]] - code - tests/elise-ville.test.js
+- [[plotsOf()]] - code - tests/elise-ville.test.js
 - [[topY()]] - code - tests/elise-ville.test.js
 
 ## Live Query (requires Dataview plugin)
@@ -30,13 +31,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_EliseCity.js]]
 - 4 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 3 edges to [[_COMMUNITY_EliseGenerator]]
+- 3 edges to [[_COMMUNITY_constants.js]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_dot-cityColumn]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes

@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "Blast.js"
-location: "L56"
+community: "TreeFalls"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/TreeFalls
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

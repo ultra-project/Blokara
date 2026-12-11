@@ -12,7 +12,7 @@ tags:
 # .finish()
 
 ## Connections
-- [[dot-dispose()_1]] - `calls` [INFERRED]
+- [[dot-dispose()_12]] - `calls` [INFERRED]
 - [[dot-placePlayer()_1]] - `calls` [EXTRACTED]
 - [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]

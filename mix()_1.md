@@ -1,50 +1,26 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mix"
-location: "L10"
+community: "ramp"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/ramp
 ---
 
 # mix()
 
 ## Connections
-- [[ane()]] - `calls` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[araignee_venimeuse()]] - `calls` [EXTRACTED]
-- [[calmar_luisant()]] - `calls` [EXTRACTED]
-- [[cerf()]] - `calls` [EXTRACTED]
-- [[chevre()]] - `calls` [EXTRACTED]
-- [[cloudModel()]] - `calls` [EXTRACTED]
-- [[dragonModel()]] - `calls` [EXTRACTED]
-- [[gelisoufre()]] - `calls` [EXTRACTED]
-- [[golem_cuivre()]] - `calls` [EXTRACTED]
-- [[headPainter()]] - `calls` [EXTRACTED]
-- [[hippocampe()]] - `calls` [EXTRACTED]
-- [[joueur()]] - `calls` [EXTRACTED]
-- [[lapin()]] - `calls` [EXTRACTED]
-- [[mite_ombre()]] - `calls` [EXTRACTED]
-- [[models.js]] - `indirect_call` [INFERRED]
-- [[mule()]] - `calls` [EXTRACTED]
-- [[noye()]] - `calls` [EXTRACTED]
-- [[ocelot()]] - `calls` [EXTRACTED]
-- [[pile_de_dossiers()]] - `calls` [EXTRACTED]
-- [[poisson_globe()]] - `calls` [EXTRACTED]
-- [[robeCloth()]] - `calls` [EXTRACTED]
-- [[rodeur()]] - `calls` [EXTRACTED]
-- [[sanglier_zombifie()]] - `calls` [EXTRACTED]
-- [[saumon()]] - `calls` [EXTRACTED]
-- [[slime()]] - `calls` [EXTRACTED]
-- [[squelette_givre()]] - `calls` [EXTRACTED]
-- [[squelette_marais()]] - `calls` [EXTRACTED]
-- [[squelette_sables()]] - `calls` [EXTRACTED]
-- [[vacheFroide()]] - `calls` [EXTRACTED]
-- [[vacheTemperee()]] - `calls` [EXTRACTED]
-- [[vice_de_procedure()]] - `calls` [EXTRACTED]
-- [[villageois_zombie()]] - `calls` [EXTRACTED]
-- [[wagonnet()]] - `calls` [EXTRACTED]
+- [[baleSide()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
+- [[comb()]] - `calls` [EXTRACTED]
+- [[deadCoral()]] - `calls` [EXTRACTED]
+- [[hiveTop()]] - `calls` [EXTRACTED]
+- [[jelly()]] - `calls` [EXTRACTED]
+- [[marble()]] - `calls` [EXTRACTED]
+- [[nestFront()]] - `calls` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[sponge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/ramp

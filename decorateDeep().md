@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "features/vegetation.js"
+community: "TerrainGenerator.js"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/TerrainGeneratorjs
 ---
 
 # decorateDeep()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

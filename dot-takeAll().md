@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Player"
+community: ".updateActions"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/updateActions
 ---
 
 # .takeAll()
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-die()]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/updateActions

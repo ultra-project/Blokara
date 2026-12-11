@@ -12,8 +12,8 @@ tags:
 # with
 
 ## Connections
-- [[cache_4]] - `contains` [EXTRACTED]
+- [[cache_6]] - `contains` [EXTRACTED]
 - [[node-version]] - `contains` [EXTRACTED]
-- [[steps]] - `contains` [EXTRACTED]
+- [[steps_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

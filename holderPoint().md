@@ -12,7 +12,7 @@ tags:
 # holderPoint()
 
 ## Connections
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[attelage.js]] - `contains` [EXTRACTED]
 - [[leashes.js]] - `imports` [EXTRACTED]
 - [[tickLeashes()]] - `calls` [EXTRACTED]

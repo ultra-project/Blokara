@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-actor()]] - `calls` [EXTRACTED]
 - [[dot-after()_1]] - `calls` [EXTRACTED]
-- [[dot-beam()]] - `calls` [EXTRACTED]
+- [[dot-beam()_1]] - `calls` [EXTRACTED]
 - [[dot-camera()]] - `calls` [EXTRACTED]
 - [[dot-finish()_7]] - `calls` [EXTRACTED]
 - [[dot-ignite()_2]] - `calls` [EXTRACTED]

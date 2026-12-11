@@ -30,12 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
 - 2 edges to [[_COMMUNITY_explosifs.test.js]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_drawBlockIcon]]
+- 2 edges to [[_COMMUNITY_textures.test.js]]
 
 ## Top bridge nodes
 - [[explosiveTexture.js]] - degree 15, connects to 3 communities
-- [[explosivePixel()]] - degree 7, connects to 3 communities
+- [[explosivePixel()]] - degree 7, connects to 2 communities
 - [[EXPLOSIVE_GLSL]] - degree 2, connects to 1 community
