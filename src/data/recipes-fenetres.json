@@ -1,0 +1,462 @@
+{
+ "_comment": "Fenêtres et ouvertures (src/gameplay/fenetres.js) : portes vitrées et coulissantes, rideaux, stores, rebords de fenêtre, jardinières.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "#V",
+    "#V",
+    "##"
+   ],
+   "key": {
+    "#": "planches_chene",
+    "V": "vitre"
+   },
+   "result": {
+    "id": "porte_vitree_chene",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "IV",
+    "IV",
+    "II"
+   ],
+   "key": {
+    "I": "lingot_fer",
+    "V": "vitre"
+   },
+   "result": {
+    "id": "porte_vitree_acier",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "VV",
+    "VV",
+    "IV"
+   ],
+   "key": {
+    "I": "lingot_fer",
+    "V": "verre"
+   },
+   "result": {
+    "id": "porte_verre_trempe",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#V",
+    "#V",
+    "##"
+   ],
+   "key": {
+    "#": "planches_bouleau",
+    "V": "verre_blanc"
+   },
+   "result": {
+    "id": "porte_vitree_givree",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "VV",
+    "VV",
+    "II"
+   ],
+   "key": {
+    "I": "lingot_fer",
+    "V": "vitre"
+   },
+   "result": {
+    "id": "porte_coulissante_verre",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "II"
+   ],
+   "key": {
+    "#": "planches_chene",
+    "I": "lingot_fer"
+   },
+   "result": {
+    "id": "porte_coulissante_bois",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#V",
+    "#V",
+    "II"
+   ],
+   "key": {
+    "#": "planches_bouleau",
+    "V": "verre_blanc"
+   },
+   "result": {
+    "id": "porte_coulissante_givree",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "ficelle"
+   },
+   "result": {
+    "id": "rideau_blanc",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_blanche"
+   },
+   "result": {
+    "id": "rideau_lin",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_grise"
+   },
+   "result": {
+    "id": "rideau_gris",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_bleue"
+   },
+   "result": {
+    "id": "rideau_bleu",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_verte"
+   },
+   "result": {
+    "id": "rideau_vert",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_rouge"
+   },
+   "result": {
+    "id": "rideau_rouge",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_jaune"
+   },
+   "result": {
+    "id": "rideau_jaune",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_rose"
+   },
+   "result": {
+    "id": "rideau_rose",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_violette"
+   },
+   "result": {
+    "id": "rideau_violet",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "L L",
+    "L L"
+   ],
+   "key": {
+    "B": "baton",
+    "L": "laine_orange"
+   },
+   "result": {
+    "id": "rideau_orange",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "FIF",
+    "III",
+    "III"
+   ],
+   "key": {
+    "F": "ficelle",
+    "I": "pepite_fer"
+   },
+   "result": {
+    "id": "store_venitien_blanc",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "F F",
+    "BBB",
+    "BBB"
+   ],
+   "key": {
+    "F": "ficelle",
+    "B": "baton"
+   },
+   "result": {
+    "id": "store_venitien_bois",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "III",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "I": "pepite_fer",
+    "L": "laine_blanche"
+   },
+   "result": {
+    "id": "store_enrouleur_lin",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "III",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "I": "pepite_fer",
+    "L": "laine_grise"
+   },
+   "result": {
+    "id": "store_enrouleur_gris",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "BBB",
+    "BBB"
+   ],
+   "key": {
+    "F": "ficelle",
+    "B": "bambou"
+   },
+   "result": {
+    "id": "store_bambou",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "B B"
+   ],
+   "key": {
+    "X": "pierre_lisse",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rebord_pierre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "B B"
+   ],
+   "key": {
+    "X": "marbre_blanc",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rebord_marbre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "B B"
+   ],
+   "key": {
+    "X": "planches_chene",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rebord_chene",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "B B"
+   ],
+   "key": {
+    "X": "briques",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rebord_brique",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "B B"
+   ],
+   "key": {
+    "X": "ardoisombre_polie",
+    "B": "baton"
+   },
+   "result": {
+    "id": "rebord_ardoise",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XTX"
+   ],
+   "key": {
+    "X": "planches_chene",
+    "T": "terre"
+   },
+   "result": {
+    "id": "jardiniere_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XTX"
+   ],
+   "key": {
+    "X": "terre_cuite",
+    "T": "terre"
+   },
+   "result": {
+    "id": "jardiniere_terre_cuite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XTX"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "T": "terre"
+   },
+   "result": {
+    "id": "jardiniere_zinc",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XTX"
+   ],
+   "key": {
+    "X": "pierre_lisse",
+    "T": "terre"
+   },
+   "result": {
+    "id": "jardiniere_pierre",
+    "count": 1
+   }
+  }
+ ]
+}

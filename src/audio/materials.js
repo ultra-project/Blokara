@@ -35,6 +35,9 @@ const BY_KEY = {
   barreaux_fer: 'metal',
   toile: 'laine',
   lit: 'laine',
+  // Fenêtres et ouvertures (gameplay/fenetres.js).
+  porte_verre_trempe: 'verre', porte_vitree_givree: 'verre', porte_coulissante_verre: 'verre', porte_coulissante_givree: 'verre',
+  porte_vitree_acier: 'metal', store_venitien_blanc: 'metal', jardiniere_zinc: 'metal',
 };
 
 /** Indices dans le nom, pour les blocs ajoutés plus tard dont le motif n'est pas (encore) connu ici. */

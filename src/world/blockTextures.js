@@ -17,6 +17,7 @@ import { BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
 import { buildingTextures } from './buildingTextures.js';
 import { ioannaTextures } from './ioannaTextures.js';
 import { railingTextures } from './railingTextures.js';
+import { fenetresTextures } from './fenetresTextures.js';
 
 export const TEX_VARIANT = 512;
 export const TEX_ROLE = { top: 0, bottom: 1, side: 2, front: 3, sideRot: 4 };
@@ -642,6 +643,10 @@ Object.assign(DEFS, BUILDING.defs);
 const ALIAS = BUILDING.alias;
 // Dimension Ιωάννα (ioannaTextures.js) : blocs des neuf biomes, du portail et de la Scène.
 Object.assign(DEFS, ioannaTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest }).defs);
+// Fenêtres et ouvertures (fenetresTextures.js) : portes vitrées et coulissantes, rideaux, stores, rebords,
+// jardinières ; leurs matières communes (laiton, fer noir, cordon, aluminium, terreau) vont avec les rampes.
+const FENETRES = fenetresTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest, marble, fineRock });
+Object.assign(DEFS, FENETRES.defs);
 
 /** Escaliers, dalles, murets, tapis : la texture du bloc de base. */
 function baseKey(key) {
@@ -669,6 +674,7 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
 // Matières des rampes d'escalier (railingTextures.js) : jeux sans bloc propre, choisis pièce par pièce
 // par le mailleur (texSetOf).
 const EXTRA = railingTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest, marble, fineRock }).defs;
+Object.assign(EXTRA, FENETRES.extra);
 for (const k of Object.keys(EXTRA)) SET_KEYS.push(k);
 /** Jeu de textures d'une matière nommée (rampes : « rampe_inox »…), −1 si inconnue. */
 export function texSetOf(key) { return SET_KEYS.indexOf(key); }

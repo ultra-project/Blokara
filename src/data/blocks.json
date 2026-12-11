@@ -31690,6 +31690,1126 @@
      true
     ]
    }
+  },
+  {
+   "id": "blokara:porte_vitree_chene",
+   "key": "porte_vitree_chene",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a27748",
+    "side": "#a27748",
+    "bottom": "#a27748"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_vitree_acier",
+   "key": "porte_vitree_acier",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#26282b",
+    "side": "#26282b",
+    "bottom": "#26282b"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_verre_trempe",
+   "key": "porte_verre_trempe",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cfe6e2",
+    "side": "#cfe6e2",
+    "bottom": "#cfe6e2"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_vitree_givree",
+   "key": "porte_vitree_givree",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e6e3dc",
+    "side": "#e6e3dc",
+    "bottom": "#e6e3dc"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:porte_coulissante_verre",
+   "key": "porte_coulissante_verre",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a3e42",
+    "side": "#3a3e42",
+    "bottom": "#3a3e42"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "slide": true
+  },
+  {
+   "id": "blokara:porte_coulissante_bois",
+   "key": "porte_coulissante_bois",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a27748",
+    "side": "#a27748",
+    "bottom": "#a27748"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "slide": true
+  },
+  {
+   "id": "blokara:porte_coulissante_givree",
+   "key": "porte_coulissante_givree",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8a26a",
+    "side": "#c8a26a",
+    "bottom": "#c8a26a"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "slide": true
+  },
+  {
+   "id": "blokara:rideau_blanc",
+   "key": "rideau_blanc",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2f0ea",
+    "side": "#f2f0ea",
+    "bottom": "#f2f0ea"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_lin",
+   "key": "rideau_lin",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cbbb9b",
+    "side": "#cbbb9b",
+    "bottom": "#cbbb9b"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_gris",
+   "key": "rideau_gris",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4d52",
+    "side": "#4a4d52",
+    "bottom": "#4a4d52"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_bleu",
+   "key": "rideau_bleu",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f6390",
+    "side": "#3f6390",
+    "bottom": "#3f6390"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_vert",
+   "key": "rideau_vert",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1f5e4a",
+    "side": "#1f5e4a",
+    "bottom": "#1f5e4a"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_rouge",
+   "key": "rideau_rouge",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7c1f2c",
+    "side": "#7c1f2c",
+    "bottom": "#7c1f2c"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_jaune",
+   "key": "rideau_jaune",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c99628",
+    "side": "#c99628",
+    "bottom": "#c99628"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_rose",
+   "key": "rideau_rose",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d4999a",
+    "side": "#d4999a",
+    "bottom": "#d4999a"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_violet",
+   "key": "rideau_violet",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#56294d",
+    "side": "#56294d",
+    "bottom": "#56294d"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rideau_orange",
+   "key": "rideau_orange",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b8603a",
+    "side": "#b8603a",
+    "bottom": "#b8603a"
+   },
+   "model": "curtain",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:store_venitien_blanc",
+   "key": "store_venitien_blanc",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e6e6e1",
+    "side": "#e6e6e1",
+    "bottom": "#e6e6e1"
+   },
+   "model": "blind",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:store_venitien_bois",
+   "key": "store_venitien_bois",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a4630",
+    "side": "#6a4630",
+    "bottom": "#6a4630"
+   },
+   "model": "blind",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:store_enrouleur_lin",
+   "key": "store_enrouleur_lin",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8cdb2",
+    "side": "#d8cdb2",
+    "bottom": "#d8cdb2"
+   },
+   "model": "blind",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:store_enrouleur_gris",
+   "key": "store_enrouleur_gris",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3d4044",
+    "side": "#3d4044",
+    "bottom": "#3d4044"
+   },
+   "model": "blind",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:store_bambou",
+   "key": "store_bambou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b8994e",
+    "side": "#b8994e",
+    "bottom": "#b8994e"
+   },
+   "model": "blind",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   },
+   "collision": false
+  },
+  {
+   "id": "blokara:rebord_pierre",
+   "key": "rebord_pierre",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d4c9ae",
+    "side": "#d4c9ae",
+    "bottom": "#d4c9ae"
+   },
+   "model": "sill",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ]
+   }
+  },
+  {
+   "id": "blokara:rebord_marbre",
+   "key": "rebord_marbre",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ecece9",
+    "side": "#ecece9",
+    "bottom": "#ecece9"
+   },
+   "model": "sill",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ]
+   }
+  },
+  {
+   "id": "blokara:rebord_chene",
+   "key": "rebord_chene",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a27748",
+    "side": "#a27748",
+    "bottom": "#a27748"
+   },
+   "model": "sill",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ]
+   }
+  },
+  {
+   "id": "blokara:rebord_brique",
+   "key": "rebord_brique",
+   "pattern": "brick",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#984630",
+    "side": "#984630",
+    "bottom": "#984630"
+   },
+   "model": "sill",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ]
+   }
+  },
+  {
+   "id": "blokara:rebord_ardoise",
+   "key": "rebord_ardoise",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3c4349",
+    "side": "#3c4349",
+    "bottom": "#3c4349"
+   },
+   "model": "sill",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "top",
+     "bottom"
+    ]
+   }
+  },
+  {
+   "id": "blokara:jardiniere_bois",
+   "key": "jardiniere_bois",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a5b3c",
+    "side": "#9a5b3c",
+    "bottom": "#9a5b3c"
+   },
+   "model": "planter",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "plante": [
+     "vide",
+     "coquelicot",
+     "pissenlit",
+     "tulipe_rouge",
+     "tulipe_orange",
+     "tulipe_blanche",
+     "tulipe_rose",
+     "marguerite",
+     "bleuet",
+     "muguet",
+     "orchidee_bleue",
+     "allium",
+     "houstonie",
+     "lavande",
+     "myosotis",
+     "campanule",
+     "iris",
+     "edelweiss",
+     "chardon",
+     "fleur_de_lune",
+     "rose_des_sables",
+     "fougere",
+     "trefle",
+     "fleurs_sauvages"
+    ]
+   }
+  },
+  {
+   "id": "blokara:jardiniere_terre_cuite",
+   "key": "jardiniere_terre_cuite",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b45c3c",
+    "side": "#b45c3c",
+    "bottom": "#b45c3c"
+   },
+   "model": "planter",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "plante": [
+     "vide",
+     "coquelicot",
+     "pissenlit",
+     "tulipe_rouge",
+     "tulipe_orange",
+     "tulipe_blanche",
+     "tulipe_rose",
+     "marguerite",
+     "bleuet",
+     "muguet",
+     "orchidee_bleue",
+     "allium",
+     "houstonie",
+     "lavande",
+     "myosotis",
+     "campanule",
+     "iris",
+     "edelweiss",
+     "chardon",
+     "fleur_de_lune",
+     "rose_des_sables",
+     "fougere",
+     "trefle",
+     "fleurs_sauvages"
+    ]
+   }
+  },
+  {
+   "id": "blokara:jardiniere_zinc",
+   "key": "jardiniere_zinc",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#879198",
+    "side": "#879198",
+    "bottom": "#879198"
+   },
+   "model": "planter",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "plante": [
+     "vide",
+     "coquelicot",
+     "pissenlit",
+     "tulipe_rouge",
+     "tulipe_orange",
+     "tulipe_blanche",
+     "tulipe_rose",
+     "marguerite",
+     "bleuet",
+     "muguet",
+     "orchidee_bleue",
+     "allium",
+     "houstonie",
+     "lavande",
+     "myosotis",
+     "campanule",
+     "iris",
+     "edelweiss",
+     "chardon",
+     "fleur_de_lune",
+     "rose_des_sables",
+     "fougere",
+     "trefle",
+     "fleurs_sauvages"
+    ]
+   }
+  },
+  {
+   "id": "blokara:jardiniere_pierre",
+   "key": "jardiniere_pierre",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bdb7aa",
+    "side": "#bdb7aa",
+    "bottom": "#bdb7aa"
+   },
+   "model": "planter",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "plante": [
+     "vide",
+     "coquelicot",
+     "pissenlit",
+     "tulipe_rouge",
+     "tulipe_orange",
+     "tulipe_blanche",
+     "tulipe_rose",
+     "marguerite",
+     "bleuet",
+     "muguet",
+     "orchidee_bleue",
+     "allium",
+     "houstonie",
+     "lavande",
+     "myosotis",
+     "campanule",
+     "iris",
+     "edelweiss",
+     "chardon",
+     "fleur_de_lune",
+     "rose_des_sables",
+     "fougere",
+     "trefle",
+     "fleurs_sauvages"
+    ]
+   }
   }
  ]
 }
