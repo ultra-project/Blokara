@@ -39,7 +39,9 @@ import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
 import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
+import { HammerSmashes, bindHammerSmashes } from './render/hammerSmash.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
+import { FenetreAnimations, bindFenetreAnimations } from './render/fenetresAnimations.js';
 import { PoleSlideFX } from './render/poleSlideFX.js';
 import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
 import { StationAnimations, bindStationAnimations } from './render/stationAnimations.js';
@@ -52,6 +54,7 @@ import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { showCurseFlash } from './ui/CurseFlash.js';
 import { Frissons } from './gameplay/frissons.js';
+import { setFireSpread } from './gameplay/fire.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
@@ -213,14 +216,14 @@ scene.add(sky.mesh);
 const clouds = new Clouds(200);
 scene.add(clouds.mesh);
 const postfx = new PostFX(renderer, scene, camera);
-// Ombres et nuages selon la dimension (la Fournaise n'en a pas), puis selon la qualité.
+// Ombres et nuages selon la dimension (ᾍδης n'en a pas), puis selon la qualité.
 const dimShadows = dimension.hasSky || dimension.fixedDay === true;
 const dimClouds = dimension.hasSky || dimension.fixedDay === true;
 
 // --- Monde & joueur ----------------------------------------------------------
 const world = new World(scene, { seed, renderDistance, storage: chunkStorage, savedChunks: dimChunks, dimension: dimensionId });
 const player = new Player(camera, world, renderer.domElement);
-scene.add(player.highlight, player.crack);
+scene.add(player.highlight, player.crack, player.crackArea);
 // Vues (1re personne, 3e personne de dos et de face), main à l'écran, champ de vision du sprint.
 const view = new PlayerView({ renderer, scene, camera, player, world, cycle });
 view.overlayPass = postfx.addOverlay(view.handScene, view.handCamera);
@@ -256,7 +259,7 @@ function completeArrival() {
   if (a.exact) { player.spawnAt(a.x, a.z, a.y); return; }
   if (a.spawn) { player.spawnAt(a.x, a.z); return; }
   // Portail : un portail existant à proximité, sinon on en construit un (du type emprunté).
-  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα ou à Άβυσσος, sinon celui de la Fournaise.
+  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα ou à Άβυσσος, sinon celui d’ᾍδης.
   const key = a.portalKey ?? (dimensionId === 'ioanna' ? 'portail_ioanna' : dimensionId === 'abysses' ? 'portail_abysses' : 'portail_fournaise');
   const T = portalTypeOf(BLOCK[key.toUpperCase()]) ?? PORTAL_TYPES.fournaise;
   const radius = dimensionId === 'fournaise' ? 16 : 32;
@@ -384,13 +387,16 @@ const weatherFX = dimension.hasSky ? new Weather({
 }) : null;
 weatherFX?.restore(meta?.weather);
 // Animations de blocs : chute du sable et du gravier, casse et pose (render/blockAnimations.js).
-// Ouverture des portails en cinématique (flammes et souffle de la Fournaise, marteau de juge d'Ελίζ).
+// Ouverture des portails en cinématique (flammes et souffle d’ᾍδης, marteau de juge d'Ελίζ).
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
 // Arbres abattus à la hache : bascule, impact, éclatement en cubes (render/treeFall.js).
 const treeFalls = new TreeFalls({ scene, world, particles: fx.particles, cycle, events, eye: () => player.eye ?? camera.position });
 bindTreeFalls(events, treeFalls);
+// Coup de marteau (3 × 3) : éclair de tuiles, onde de choc carrée, éclats texturés (render/hammerSmash.js).
+const hammerSmashes = new HammerSmashes({ scene, world, particles: fx.particles, frags: treeFalls, eye: () => player.eye ?? camera.position });
+bindHammerSmashes(events, hammerSmashes);
 // Tables d'enchantement : livre flottant, sceau de runes, transe quand on enchante (render/enchantTable.js).
 const enchantTables = new EnchantTables({
   scene, world: () => player.world ?? world, particles: fx.particles, cycle,
@@ -407,6 +413,9 @@ bindShellBoxes(events, shellBoxes);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
+// Portes qui pivotent ou coulissent, rideaux et stores qui s'ouvrent (render/fenetresAnimations.js).
+const fenetreAnims = new FenetreAnimations({ scene, world, particles: fx.particles, events, cycle, eye: () => player.eye ?? camera.position });
+bindFenetreAnimations(events, fenetreAnims);
 // Rampes de fer : étincelles, acier chauffé, souffle et onde de choc à l'arrivée (render/poleSlideFX.js).
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
@@ -548,7 +557,7 @@ boot.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), abyssFX.warmObjects(), potionFX.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...fenetreAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), ...hammerSmashes.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), abyssFX.warmObjects(), potionFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -821,6 +830,7 @@ const options = new Options({
     hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
     minimap.setEnabled(o.showMinimap !== false);
     frissons.setOptions({ screamers: o.screamers !== false });
+    setFireSpread(o.fireSpread !== false);
     screen.fit?.();
     wantedRenderDistance = o.renderDistance;
     if (qualityChoice !== (o.quality ?? 'auto')) {
@@ -921,7 +931,7 @@ let pendingDimension = null; // voyage en cours : dimension d'arrivée
 let pendingArrival = null;   // { x, z, portal } enregistré pour la dimension d'arrivée
 
 /**
- * Voyage vers une autre dimension : position convertie (1 bloc de Fournaise = 8 en surface),
+ * Voyage vers une autre dimension : position convertie (1 bloc d’ᾍδης = 8 en surface),
  * sauvegarde, puis rechargement de la page dans la nouvelle dimension.
  * opts : { portal: true } (chercher ou construire un portail), { exact: true, x, y, z }, { spawn: true }.
  */
@@ -941,7 +951,7 @@ async function travel(target, opts = {}) {
     : back ? { x: back.x, z: back.z, portal: true, portalKey: opts.portalKey }
     : { x: Math.floor(p.x * k) + 0.5, z: Math.floor(p.z * k) + 0.5, portal: !!opts.portal, portalKey: opts.portalKey };
   pendingDimension = target;
-  hud.toast(target === 'surface' ? 'Retour à la surface…' : target === 'fournaise' ? 'Voyage vers la Fournaise…' : `Voyage vers ${to.name}…`);
+  hud.toast(target === 'surface' ? 'Retour à la surface…' : target === 'fournaise' ? 'Voyage vers ᾍδης…' : `Voyage vers ${to.name}…`);
   document.exitPointerLock();
   // Attendre une éventuelle sauvegarde en cours, puis sauvegarder avec la nouvelle dimension.
   while (saving) await new Promise((r) => setTimeout(r, 50));
@@ -1083,7 +1093,7 @@ function frame() {
     cycle.ambient.groundColor.setRGB(0.06, 0.12, 0.18);
     cycle.daylight = 0;
   } else if (!dimension.hasSky) {
-    // Fournaise : ni soleil ni lune, lumière ambiante fixe et chaude.
+    // ᾍδης : ni soleil ni lune, lumière ambiante fixe et chaude.
     cycle.sun.intensity = 0;
     cycle.ambient.intensity = 0.55;
     cycle.ambient.color.setRGB(1.0, 0.55, 0.42);
@@ -1102,6 +1112,7 @@ function frame() {
   if (readyTime !== null) frissons.update(dt);
   blockAnims.update(dt);
   treeFalls.update(dt);
+  hammerSmashes.update(dt);
   enchantTables.update(dt);
   beaconBeams.update(dt);
   shellBoxes.update(dt);
@@ -1116,6 +1127,7 @@ function frame() {
   weaponFX.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
+  fenetreAnims.update(dt);
   poleFX.update(dt);
   workbenchAnims.update(dt);
   stationAnims.update(dt);
@@ -1298,4 +1310,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, hammerSmashes, chestAnims, fenetreAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

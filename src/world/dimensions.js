@@ -1,5 +1,5 @@
 // Dimensions (cahier des charges §3.6) : chacune a son générateur, ses chunks sauvegardés à part,
-// sa lumière et son ambiance. Un bloc parcouru dans la Fournaise vaut 8 blocs en surface.
+// sa lumière et son ambiance. Un bloc parcouru dans ᾍδης vaut 8 blocs en surface.
 import { TerrainGenerator } from './TerrainGenerator.js';
 import { NetherGenerator } from './NetherGenerator.js';
 import { EliseGenerator } from './EliseGenerator.js';
@@ -12,7 +12,7 @@ export const DIMENSIONS = {
     ambient: [0, 0, 0], fogFloor: 0.02,
   },
   fournaise: {
-    id: 'fournaise', name: 'Fournaise', scale: 8, hasSky: false, minY: 0, maxY: 127,
+    id: 'fournaise', name: 'ᾍδης', scale: 8, hasSky: false, minY: 0, maxY: 127,
     // Ni jour ni nuit : lumière ambiante fixe, rouge sourd (§10.1) ; brouillard épais et chaud.
     ambient: [0.27, 0.12, 0.09], fogFloor: 1, fogColor: 0x45120c, fogNear: 0.12, fogFar: 0.75,
     lavaLevel: 31, waterEvaporates: true, bedsExplode: true, fastLava: true,

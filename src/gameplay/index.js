@@ -4,8 +4,8 @@
 import './blocks-behaviors.js';   // formes, pose orientée, portes, trappes, échelles… (blocs non cubiques)
 import './simulation-hooks.js';   // liquides, gravité, cultures, lit (simulation du monde)
 import './saplings.js';           // pousses qui deviennent des arbres (biomes et structures)
-import './portal.js';              // portail de la Fournaise (allumage, extinction)
-import './nether-behaviors.js';      // Fournaise : verrue ardente, feu, briquet (terrain et structures de la Fournaise)
+import './portal.js';              // portail d’ᾍδης (allumage, extinction)
+import './nether-behaviors.js';      // ᾍδης : verrue ardente, feu, briquet (terrain et structures d’ᾍδης)
 import './fire.js';                  // feu qui se propage et dévore le bois, lave qui embrase, fourneaux allumés
 import './nature.js';              // nature : buissons de baies sauvages (cueillette)
 import './tir.js';                 // arc et arbalète : flèches du joueur
@@ -34,6 +34,7 @@ import './sacs.js';                   // sacs : plusieurs sortes d'objets dans u
 import './bardes.js';                 // bardes du cheval, cuirasse du loup, brossage du tatou
 import './rampes.js';                 // rampes de fer : on glisse vers le bas (jamais vers le haut)
 import './rampesEscalier.js';         // rampes d'escalier : rampantes sur les marches, droites aux paliers
+import './fenetres.js';               // portes vitrées et coulissantes, rideaux, stores, rebords, jardinières
 import './passage.js';                 // perle d'évasion, œil de Thémis, lyrette, cristal d'Ελίζ
 import './epreuves.js';                // générateurs de créatures et des épreuves, coffres-forts, clés des épreuves
 import './cartes.js';                  // cartes d'exploration : trésor enfoui, pyramides, sanctuaires, carrières

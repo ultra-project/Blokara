@@ -1,4 +1,4 @@
-// Structures de la Fournaise (cahier des charges §3.5) : citadelle, vestige de bastion, ruines de
+// Structures d’ᾍδης (cahier des charges §3.5) : citadelle, vestige de bastion, ruines de
 // portail. Même principe que les structures de la surface (../index.js) : un plan par région de la
 // grille (fonction pure de la seed, mis en cache), chaque chunk n'écrit que sa partie.
 import { CHUNK_SIZE as S } from '../../constants.js';
@@ -9,7 +9,7 @@ import { planRuines, RUINES_REGION, RUINES_EXTENT } from './ruines.js';
 import { overlaps } from './common.js';
 
 /**
- * Butin des coffres des structures de la Fournaise (`loot` de chaque coffre), même format que
+ * Butin des coffres des structures d’ᾍδης (`loot` de chaque coffre), même format que
  * LOOT_TABLES de la surface : rolls [min, max], entrées { item, count [min, max], weight }.
  */
 export const NETHER_LOOT_TABLES = {

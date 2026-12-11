@@ -21,8 +21,8 @@
 //   flutterChance               chance par tick de s'envoler (perroquet : 0,004 ; papillon : bien plus)
 //   silent                      ne pousse jamais de cri spontané (papillon)
 //
-// Créatures de la Fournaise (cahier des charges §8, lexique : Piglin → Groinard, Wither → Flétri) :
-//   nether                      n'apparaît que dans la Fournaise (et les créatures de surface jamais là-bas)
+// Créatures d’ᾍδης (cahier des charges §8, lexique : Piglin → Groinard, Wither → Flétri) :
+//   nether                      n'apparaît que dans ᾍδης (et les créatures de surface jamais là-bas)
 //   fireImmune                  insensible au feu et à la lave
 //   piglin                      groinard : hostile au joueur qui ne porte aucune pièce d'armure en or, troc
 //   charges                     sanglier ardent : charge et projette sa cible en l'air
@@ -34,7 +34,7 @@
 //   blockLightMax               n'apparaît pas si la lumière de bloc dépasse cette valeur
 //   avoids                      clé du bloc qu'elle fuit (sanglier : champylium biscornu)
 //   followRange                 portée de repérage propre à l'espèce (spectre : 48 blocs)
-//   zombifiesTo                 hors de la Fournaise, se change au bout de 15 s en cette espèce zombifiée
+//   zombifiesTo                 hors d’ᾍδης, se change au bout de 15 s en cette espèce zombifiée
 //   undead                      mort-vivant (chevaux, dromadaire momie…) : ni nourriture ni reproduction
 //   curable                     villageois zombie : espèce rendue par la guérison (faiblesse + pomme dorée)
 //   weakens                     squelette des sables : secondes de faiblesse infligées par flèche
@@ -46,7 +46,7 @@
 //   swarms                      lépisme : blessé, il réveille les lépismes cachés dans la roche infestée voisine
 //
 // Créatures d'Ελίζ (dimension du droit : ville moderne, palais de justice, cour internationale) :
-//   elise                       n'apparaît que dans Ελίζ (et ni les créatures de surface ni celles de la Fournaise là-bas)
+//   elise                       n'apparaît que dans Ελίζ (et ni les créatures de surface ni celles d’ᾍδης là-bas)
 //   counsel                     avocat : clic droit avec un papier, il rédige puis donne un texte juridique
 //   carries                     greffier : porte une pile de dossiers (bras tendus en avant)
 //   guard                       gendarme, agent : attaque les hostiles proches et qui frappe une créature paisible d'Ελίζ ;
@@ -65,7 +65,7 @@
 // Dragons (réservés à une dimension à venir : aucune apparition naturelle pour l'instant, seulement l'œuf
 // d'apparition du Créatif) :
 //   dragon                      dragon : jamais tiré par les tables d'apparition de la surface, de la
-//                               Fournaise ni d'Ελίζ
+//                               ᾍδης ni d'Ελίζ
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -376,7 +376,7 @@ export const SPECIES = {
     hp: 28, width: 1.4, height: 1.5, speed: 0.8, runSpeed: 2.0, eye: 1.2, food: 'graines_citrouille', digs: true,
     babyChance: 0.15,
   },
-  // --- Fournaise -------------------------------------------------------------------------------
+  // --- ᾍδης -------------------------------------------------------------------------------
   groinard: {
     hp: 16, width: 0.6, height: 1.95, speed: 1.2, runSpeed: 3.6, eye: 1.7, nether: true, category: 'hostile',
     neutral: true, piglin: true, melee: 5, attackInterval: 1.0, pack: true, blockLightMax: 11, zombifiesTo: 'groinard_zombifie',
@@ -406,7 +406,7 @@ export const SPECIES = {
     hp: 10, width: 3.6, height: 3.6, hostile: true, speed: 1.0, runSpeed: 2.0, eye: 2.0, nether: true, fireImmune: true,
     ghast: true, flySpeed: 1.6, attackInterval: 3.0, safeFall: Infinity, blockLightMax: 11, followRange: 48,
   },
-  // Sanglier zombifié : sanglier ardent pourri hors de la Fournaise ; il charge tout ce qui bouge.
+  // Sanglier zombifié : sanglier ardent pourri hors d’ᾍδης ; il charge tout ce qui bouge.
   sanglier_zombifie: {
     hp: 40, width: 1.3, height: 1.4, hostile: true, speed: 1.1, runSpeed: 3.6, eye: 1.0, fireImmune: true, undead: true,
     melee: 6, attackInterval: 1.5, charges: true, blockLightMax: 11, young: true,
@@ -681,7 +681,7 @@ export const PASSIVE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].categ
 export const NEUTRAL_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].neutral);
 export const HOSTILE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].hostile);
 export const ALL_TYPES = Object.keys(SPECIES);
-/** Créatures de la Fournaise, d'Ελίζ, les dragons (dimension à venir), et celles de la surface. */
+/** Créatures d’ᾍδης, d'Ελίζ, les dragons (dimension à venir), et celles de la surface. */
 export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
 export const ELISE_TYPES = ALL_TYPES.filter((t) => SPECIES[t].elise);
 export const DRAGON_TYPES = ALL_TYPES.filter((t) => SPECIES[t].dragon);

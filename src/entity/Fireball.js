@@ -1,4 +1,4 @@
-// Boules de feu de la Fournaise : celle du flambeur (petite, enflamme ce qu'elle touche) et celle du
+// Boules de feu d’ᾍδης : celle du flambeur (petite, enflamme ce qu'elle touche) et celle du
 // spectre (grosse, explose). Projectiles sans gravité qui avancent en ligne droite par petits pas.
 // Un joueur peut renvoyer une boule de feu d'un coup (elle part alors dans la direction de son regard).
 // Ελίζ : la boulette de papier du vice de procédure (kind 'boulette') suit le même trajet, sans feu ni

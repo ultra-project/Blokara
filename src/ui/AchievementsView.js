@@ -37,9 +37,10 @@ function cardHtml(ach, a) {
   const ratio = ach.ratio(a.id);
   let foot = '';
   if (got) foot = `<span class="ach-date">${CHECK} Obtenu le ${dateFmt(ach.done[a.id])}</span>`;
+  else if (hidden) foot = '';
   else if (a.goal) foot = `<span class="ach-prog">${bricks(ratio)}<b>${fmt(ach.value(a.id))} / ${fmt(a.goal)}${a.unit ? ` ${a.unit}` : ''}</b></span>`;
-  else if (a.id === 'maitre') foot = `<span class="ach-prog">${bricks(ratio)}<b>${ach.count} / ${ach.total - 1}</b></span>`;
-  return `<article class="ach-card ${got ? 'got' : 'locked'} tier-${tier}" data-ach="${a.id}">
+  else if (a.id === 'maitre') foot = `<span class="ach-prog">${bricks(ratio)}<b>${ach.coreCount} / ${ach.coreTotal}</b></span>`;
+  return `<article class="ach-card ${got ? 'got' : 'locked'} tier-${tier}" data-ach="${a.id}"${a.secret ? ' data-secret' : ''}>
     <span class="ach-well">${hidden ? '<span class="ach-q">?</span>' : `<img src="${iconURL(a.icon)}" alt="" draggable="false" loading="lazy" decoding="async">`}
       <span class="ach-flag">${got ? CHECK : LOCK}</span></span>
     <span class="ach-text">
@@ -82,6 +83,8 @@ const PALETTES = {
   normal: { accent: '#9be15d', edge: '#5c9a2c', sparks: ['#9be15d', '#d8ff9e', '#ffffff', '#5c9a2c', '#ffe07a'] },
   objectif: { accent: '#f2c744', edge: '#b08a1c', sparks: ['#f2c744', '#fff1a8', '#ffffff', '#ff9e3d', '#b08a1c'] },
   defi: { accent: '#b98cff', edge: '#8657d9', sparks: ['#b98cff', '#f2c744', '#ffffff', '#6ad7ff', '#ff7ad9', '#8657d9'] },
+  // Secret découvert : rose de la Scène d'Ιωάννα, or et nacre.
+  secret: { accent: '#ff8fd0', edge: '#c2508f', sparks: ['#ff8fd0', '#ffd6ee', '#ffffff', '#f2c744', '#c8a8ff', '#c2508f'] },
 };
 const SLATE = ['#171a24', '#1f2331', '#11131c', '#2c3243', '#262b3a'];
 const rand = (a, b) => a + Math.random() * (b - a);
@@ -130,10 +133,11 @@ export class AchievementToast {
     this.busy = true;
     this.ensureDom();
     const tier = a.tier ?? 'normal';
-    const pal = PALETTES[tier] ?? PALETTES.normal;
-    const label = tier === 'defi' ? 'Défi relevé !' : tier === 'objectif' ? 'Objectif atteint !' : 'Succès débloqué !';
+    const secret = !!a.secret;
+    const pal = secret ? PALETTES.secret : PALETTES[tier] ?? PALETTES.normal;
+    const label = secret ? 'Secret découvert !' : tier === 'defi' ? 'Défi relevé !' : tier === 'objectif' ? 'Objectif atteint !' : 'Succès débloqué !';
     const el = this.el;
-    el.className = `tier-${tier}`;
+    el.className = `tier-${tier}${secret ? ' secret' : ''}`;
     el.style.setProperty('--ach', pal.accent);
     el.style.setProperty('--ach-edge', pal.edge);
     // Chaque lettre de l'étiquette arrive à son tour, en marche d'escalier.
@@ -153,9 +157,9 @@ export class AchievementToast {
       // Impact de l'icône : onde carrée, gerbe d'éclats, petite secousse du panneau.
       const w = el.querySelector('.ach-t-well').getBoundingClientRect();
       const cx = w.left + w.width / 2, cy = w.top + w.height / 2;
-      this.burst(cx, cy, pal, tier === 'defi' ? 70 : tier === 'objectif' ? 52 : 38);
-      for (let i = 0; i < (tier === 'normal' ? 2 : 3); i++) this.rings.push({ x: cx, y: cy, t: -i * 0.12, life: 0.7, color: i ? pal.accent : '#ffffff', rot: i % 2 ? Math.PI / 4 : 0 });
-      if (tier === 'defi') this.confetti(pal);
+      this.burst(cx, cy, pal, secret ? 80 : tier === 'defi' ? 70 : tier === 'objectif' ? 52 : 38);
+      for (let i = 0; i < (secret ? 4 : tier === 'normal' ? 2 : 3); i++) this.rings.push({ x: cx, y: cy, t: -i * 0.12, life: 0.7, color: i ? pal.accent : '#ffffff', rot: i % 2 ? Math.PI / 4 : 0 });
+      if (tier === 'defi' || secret) this.confetti(pal);
       this.play();
     });
     T(5000, () => {

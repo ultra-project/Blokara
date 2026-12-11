@@ -9,7 +9,7 @@ import { keybinds } from '../input/keybinds.js';
 export const SPLASHES = [
   'Fait avec des cubes !', 'Cent pour cent carré !', 'Les lucioles approuvent !', 'Creuse, mais pas tout droit !',
   'Maintenant avec une boussole !', 'Plante un arbre aujourd\'hui !', 'Ça sent le feu de camp !', 'Attention à la lave !',
-  'Plus de blocs que d\'étoiles !', 'La Fournaise t\'attend…', 'Objection retenue à Ελίζ !', 'Les nuages aussi sont des blocs !',
+  'Plus de blocs que d\'étoiles !', 'ᾍδης t\'attend…', 'Objection retenue à Ελίζ !', 'Les nuages aussi sont des blocs !',
   'Garanti sans pixel rond !', 'Une lanterne pour la nuit !', 'Bonne aventure !', 'Construis grand, rêve carré !',
 ];
 

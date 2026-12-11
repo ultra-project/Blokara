@@ -4,8 +4,9 @@
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, anvilClangSound, anvilShatterSound, grindSound, disenchantSound, sawSpinSound, sawCutSound, bubblingSound, brewPopSound, brewDripSound, brewSparkleSound, compostFillSound, compostReadySound, fireWhooshSound, fireHissSound, needleDropSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
   shellOpenSound, shellCloseSound, mannequinSound, elytraSound, tridentSound, maceSound, bardeSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
-import { bigExplosionSound, armedSound, sirenSound } from './synth.js'; // gros explosifs (entity/explosives.js)
+import { bigExplosionSound, armedSound, sirenSound, hammerSmashSound } from './synth.js'; // gros explosifs (entity/explosives.js)
 import { mobVoice } from './mobVoices.js';
+import { doorSwingSound, doorShutSound, doorSlideSound, doorSoftCloseSound, curtainSound, blindSound, blindLandSound, plantSound } from './fenetresSounds.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
 const P = { ambient: 0, low: 1, normal: 2, high: 3, vital: 5 };
@@ -34,7 +35,7 @@ export function bindSoundEvents(events, engine, materials) {
     // Blocs.
     events.on('block:break', (e) => {
       if (e.by === 'ignite') return; // dynamite allumée : la mèche a son propre son
-      const byPlayer = e.by === 'player' || e.by === undefined;
+      const byPlayer = (e.by === 'player' || e.by === undefined) && !e.hammer;
       block('block:break', 'break', e, byPlayer ? P.high : P.low, byPlayer ? 1 : 0.7);
     }),
     events.on('block:place', (e) => block('block:place', 'place', e, P.normal)),
@@ -42,6 +43,9 @@ export function bindSoundEvents(events, engine, materials) {
     // Abattage (render/treeFall.js) : l'arbre craque, s'écrase, puis se brise bloc par bloc.
     events.on('tree:creak', (e) => engine.play('tree:creak', treeCreakSound, { size: e.size }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 48 })),
     events.on('tree:crash', (e) => engine.play('tree:crash', treeCrashSound, { size: e.size }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 64 })),
+    // Marteau : un seul gros choc pour tout le carré (les casses des voisins restent discrètes).
+    events.on('hammer:smash', (e) => engine.play('hammer:smash', hammerSmashSound, { count: 1 + (e.blocks?.length ?? 0), metal: e.tier !== 'bois' && e.tier !== 'pierre' },
+      { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.high, maxDistance: 40 })),
     events.on('tree:shatter', (e) => block('tree:shatter', 'break', e, P.low, 0.75)),
 
     // Joueur : sons « dans la tête », sans position.
@@ -207,6 +211,15 @@ export function bindSoundEvents(events, engine, materials) {
     // Coffres (render/chestAnimations.js) : ouverture, couvercle qui claque, objets pris ou rangés.
     events.on('chest:open', (e) => engine.play('chest:open', chestOpenSound, { style: e.style }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('chest:slam', (e) => engine.play('chest:slam', chestSlamSound, { style: e.style, force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    // Portes, rideaux, stores et jardinières (render/fenetresAnimations.js, gameplay/fenetres.js).
+    events.on('door:swing', (e) => engine.play('door:swing', doorSwingSound, { kind: e.kind, open: e.open }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('door:shut', (e) => engine.play('door:shut', doorShutSound, { kind: e.kind, force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('door:slide', (e) => engine.play('door:slide', doorSlideSound, { kind: e.kind }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('door:softclose', (e) => engine.play('door:softclose', doorSoftCloseSound, { open: e.open }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('curtain:draw', (e) => engine.play('curtain:draw', curtainSound, { fabric: e.fabric, size: e.size }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('blind:move', (e) => engine.play('blind:move', blindSound, { kind: e.kind, open: e.open }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('blind:land', (e) => engine.play('blind:land', blindLandSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('planter:plant', (e) => engine.play('planter:plant', plantSound, null, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.low })),
     events.on('forge:hit', (e) => engine.play('forge:hit', forgeHitSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('forge:dunk', (e) => engine.play('forge:dunk', forgeDunkSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('forge:quench', (e) => engine.play('forge:quench', forgeQuenchSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),

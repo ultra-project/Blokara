@@ -2200,6 +2200,8 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
   const off = [
     events.on('block:break', (e) => {
       if (e.by === 'ignite') return; // dynamite qui devient entité : elle ne se brise pas
+      // Voisin emporté par un marteau : ses éclats texturés font l'essentiel (render/hammerSmash.js).
+      if (e.hammer) { particles.blockBreak(e.x, e.y, e.z, e.num, 8); return; }
       if (e.by === 'player' || e.by === undefined) { particles.blockBreak(e.x, e.y, e.z, e.num); return; }
       // Explosion, physique… : beaucoup de blocs d'un coup, donc peu d'éclats chacun et un plafond par image.
       if (burstFrame !== particles.frame) { burstFrame = particles.frame; burst = 0; }

@@ -39,7 +39,7 @@ const AMBIENT_RANGE2 = 32 * 32; // cris spontanés : seulement près du joueur
 let nextId = 1;
 const HURT_TINT = new THREE.Color(1, 0.32, 0.28);
 const COLD_TINT = new THREE.Color(0.78, 0.72, 1.0); // arpenteur transi, hors de la lave
-const NETHER_MIN_LIGHT = 0.72; // la Fournaise baigne dans une lueur rouge : pas de créature noire
+const NETHER_MIN_LIGHT = 0.72; // ᾍδης baigne dans une lueur rouge : pas de créature noire
 const NETHER_GLOW = 2.3;       // ni soleil ni lune : la lueur propre des créatures y est renforcée
 const FIRE_TINT = new THREE.Color(1, 0.62, 0.35);
 const CURE_TINT = new THREE.Color(0xffc860);
@@ -55,7 +55,7 @@ function buildGoals(m) {
   if (s.copperGolem) return [new PanicGoal(m), new CopperGolemGoal(m), ...look()];
   if (s.sulfur) return [new PanicGoal(m), new SulfurGoal(m), ...look()];
   if (s.wither) return [new FletriGoal(m)];
-  // Fournaise.
+  // ᾍδης.
   if (s.hovers) return [new HoverGoal(m)];
   if (s.ghast) return [new GhastGoal(m)];
   if (s.lavaWalker) {
@@ -180,7 +180,7 @@ export class Mob {
     this.emerge = 0;              // mort-vivant qui sort de terre (1 → 0, src/gameplay/morts-vivants.js)
     this.shudder = 0;             // tremblement (guérison, zombification) : 0 à 1
     this.cureTicks = 0;           // villageois zombie : temps restant avant la guérison
-    this.zombTicks = 0;           // groinard, sanglier ardent hors de la Fournaise : temps avant la zombification
+    this.zombTicks = 0;           // groinard, sanglier ardent hors d’ᾍδης : temps avant la zombification
     this.whistleTicks = 0;        // Grande Diva : élan de la note sifflée
     this.castTicks = 0;           // conjureur : incantation en cours ; saccageur : rugissement
     this.castSpell = null;        // sort en préparation ('line', 'circle', 'summon')

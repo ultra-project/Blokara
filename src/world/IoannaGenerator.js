@@ -5,6 +5,10 @@
 // next, positions, eternal sunshine, glinda, petal. Au centre, la Scène : un disque de marbre rose où neuf
 // socles attendent chacun la clé d'un biome ; au sud, le portail au sol par lequel on arrive.
 //
+// Plus loin, entre 215 et 290 blocs du centre, chaque biome cache aussi un écrin : une petite vitrine dorée aux
+// vitres roses sur une estrade, entre quatre poteaux lumineux, avec dans son coffre le collector du biome (un souvenir sans pouvoir,
+// src/gameplay/achievements.js compte la collection). Sa place est tirée de la seed : il faut explorer.
+//
 // Chaque biome garde sa clé dans un sanctuaire, à 150 blocs du centre sur l'axe du biome (un coffre posé
 // sur un socle, sous un toit soutenu par quatre piliers, dans les matières du biome). Les décors (îles à
 // l'envers de sweetener, anneaux géants de thank u, next, oreilles de lapin de dangerous woman, manoirs de
@@ -51,6 +55,10 @@ export const SOCLES = IOANNA_BIOMES.map((b, k) => ({
   biome: b, x: Math.round(Math.cos(biomeAngle(k)) * SOCLE_R), y: SCENE_Y + 1, z: Math.round(Math.sin(biomeAngle(k)) * SOCLE_R),
 }));
 
+export const ECRIN_R = [215, 290];  // distance des écrins au centre (tirée de la seed, dans cet intervalle)
+/** Collector caché dans l'écrin du biome. */
+export const COLLECTORS = IOANNA_BIOMES.map((b) => `collector_${b}`);
+
 /** Centre de chaque sanctuaire. */
 export const SHRINES = IOANNA_BIOMES.map((b, k) => ({
   biome: b, k, x: Math.round(Math.cos(biomeAngle(k)) * SHRINE_R), z: Math.round(Math.sin(biomeAngle(k)) * SHRINE_R),
@@ -66,7 +74,25 @@ const shrineTable = (biome, extra) => ({
     ...extra,
   ],
 });
+// Écrins : le collector du biome toujours, et une poignée de matières du biome (aucun trésor : c'est un souvenir).
+const ecrinTable = (biome, extra) => ({
+  rolls: [1, 2],
+  always: [{ item: `collector_${biome}`, count: [1, 1] }],
+  entries: extra.map((e) => ({ ...e, count: [1, Math.max(1, Math.ceil(e.count[1] / 2))] })),
+});
+const ECRIN_EXTRA = {
+  yours_truly: [{ item: 'velours_rouge', count: [2, 8], weight: 1 }],
+  my_everything: [{ item: 'cristal_comete', count: [1, 4], weight: 1 }],
+  dangerous_woman: [{ item: 'rose_noire', count: [1, 3], weight: 1 }],
+  sweetener: [{ item: 'sucre', count: [4, 16], weight: 1 }],
+  thank_u_next: [{ item: 'marbre_rose', count: [4, 12], weight: 1 }],
+  positions: [{ item: 'marbre_blanc', count: [4, 12], weight: 1 }],
+  eternal_sunshine: [{ item: 'fragment_souvenir', count: [1, 4], weight: 1 }],
+  glinda: [{ item: 'bulle_rose', count: [2, 8], weight: 1 }],
+  petal: [{ item: 'petale_geant', count: [2, 8], weight: 1 }],
+};
 export const IOANNA_LOOT_TABLES = {
+  ...Object.fromEntries(IOANNA_BIOMES.map((b) => [`ecrin_${b}`, ecrinTable(b, ECRIN_EXTRA[b])])),
   sanctuaire_yours_truly: shrineTable('yours_truly', [{ item: 'velours_rouge', count: [2, 8], weight: 12 }, { item: 'damier_retro', count: [4, 12], weight: 10 }]),
   sanctuaire_my_everything: shrineTable('my_everything', [{ item: 'cristal_comete', count: [1, 4], weight: 12 }, { item: 'metal_galactique', count: [2, 8], weight: 10 }]),
   sanctuaire_dangerous_woman: shrineTable('dangerous_woman', [{ item: 'latex_noir', count: [2, 6], weight: 12 }, { item: 'rose_noire', count: [1, 3], weight: 10 }]),
@@ -120,6 +146,35 @@ export class IoannaGenerator {
     this.shrineMat = SHRINE_MAT();
     this.featureCache = new Map();
     this.structures = { chestsInChunk: (cx, cz) => this.chestsInChunk(cx, cz) };
+    this.ecrins = this.placeEcrins();
+  }
+
+  /**
+   * Écrins des neuf collectors : { biome, k, x, z }, un par biome, à une distance et un angle tirés de la seed
+   * (au plus un dixième de secteur de part et d'autre de l'axe), en gardant une place qui tombe bien dans le biome.
+   */
+  placeEcrins() {
+    return IOANNA_BIOMES.map((biome, k) => {
+      let pick = null;
+      for (let tries = 0; tries < 12 && !pick; tries++) {
+        const u = hash2D(k * 17 + tries * 3, 91, this.seed + 4242), v = hash2D(k * 29 + tries * 5, 37, this.seed + 4243);
+        const a = biomeAngle(k) + (u - 0.5) * SECTOR * 0.2, r = ECRIN_R[0] + v * (ECRIN_R[1] - ECRIN_R[0]);
+        const x = Math.round(Math.cos(a) * r), z = Math.round(Math.sin(a) * r);
+        if (this.sectorAt(x, z).k === k) pick = { biome, k, x, z };
+      }
+      const a = biomeAngle(k), r = (ECRIN_R[0] + ECRIN_R[1]) / 2;
+      return pick ?? { biome, k, x: Math.round(Math.cos(a) * r), z: Math.round(Math.sin(a) * r) };
+    });
+  }
+
+  /** Écrin à moins de `radius` blocs de (x, z), ou null. */
+  ecrinNear(x, z, radius) {
+    for (const e of this.ecrins) if (Math.abs(x - e.x) <= radius && Math.abs(z - e.z) <= radius) return e;
+    return null;
+  }
+
+  ecrinBase(e) {
+    return GROUND + Math.round(RELIEF[e.biome][0]);
   }
 
   // --- Biomes et relief ---------------------------------------------------------------------------
@@ -172,6 +227,13 @@ export class IoannaGenerator {
       const flat = this.shrineBase(sh) - GROUND;
       h = flat + (h - flat) * smooth(clamp01((d - 8) / 6));
     }
+    // Les écrins aussi, sur une plus petite terrasse.
+    const ec = this.ecrinNear(x, z, 11);
+    if (ec) {
+      const d = Math.hypot(x - ec.x, z - ec.z);
+      const flat = this.ecrinBase(ec) - GROUND;
+      h = flat + (h - flat) * smooth(clamp01((d - 5) / 6));
+    }
     return GROUND + Math.round(h);
   }
 
@@ -195,6 +257,10 @@ export class IoannaGenerator {
     for (const s of SHRINES) {
       if (s.x < x0 || s.x >= x0 + S || s.z < z0 || s.z >= z0 + S) continue;
       out.push({ x: s.x, y: this.shrineBase(s) + 2, z: s.z, loot: `sanctuaire_${s.biome}`, structure: 'sanctuaire_ioanna' });
+    }
+    for (const e of this.ecrins) {
+      if (e.x < x0 || e.x >= x0 + S || e.z < z0 || e.z >= z0 + S) continue;
+      out.push({ x: e.x, y: this.ecrinBase(e) + 3, z: e.z, loot: `ecrin_${e.biome}`, structure: 'ecrin_ioanna' });
     }
     return out;
   }
@@ -235,6 +301,8 @@ export class IoannaGenerator {
     this.features(x, z, h, col, get);
     const sh = this.shrineNear(x, z, 6);
     if (sh) this.shrineColumn(sh, x - sh.x, z - sh.z, col);
+    const ec = this.ecrinNear(x, z, 3);
+    if (ec) this.ecrinColumn(ec, x - ec.x, z - ec.z, col);
   }
 
   /** Cristaux de comète, rares, dans la pierre profonde (sous Y = 30). */
@@ -330,6 +398,42 @@ export class IoannaGenerator {
     if ((ax === 2 && az === 0) || (ax === 0 && az === 2)) col(base + 6, light);
   }
 
+  // --- Écrins des collectors ---------------------------------------------------------------------
+  // 7 × 7 : terrasse aux matières du sanctuaire, estrade de 5 × 5, quatre poteaux coiffés de leur lumière ; au
+  // centre, une vitrine de 3 × 3 à montants d'or et vitres roses, posée sur un socle de marbre : le coffre est
+  // dedans, une vitre manque au sud pour l'atteindre, et une lumière brille au milieu du toit.
+
+  ecrinColumn(e, dx, dz, col) {
+    const base = this.ecrinBase(e);
+    const [floor, pillar, roof, light] = this.shrineMat[e.biome];
+    const [top, sub] = this.mat[e.biome];
+    const ax = Math.abs(dx), az = Math.abs(dz);
+    if (ax > 3 || az > 3) return;
+    for (let y = base - 3; y < base; y++) col(y, sub);
+    col(base, ax === 3 || az === 3 ? top : floor);
+    for (let y = base + 1; y <= base + 8; y++) col(y, BLOCK.AIR);
+    if (ax === 3 || az === 3) return;
+    col(base + 1, floor);                                   // estrade
+    if (ax === 2 && az === 2) {
+      const post = pillar === BLOCK.PILIER_QUARTZ || pillar === BLOCK.BUCHE_BOULEAU ? withState(pillar, { axis: 'y' }) : pillar;
+      for (let y = base + 2; y <= base + 4; y++) col(y, post);
+      col(base + 5, light);
+      return;
+    }
+    if (ax > 1 || az > 1) return;
+    col(base + 2, BLOCK.MARBRE_SCENE);                      // socle de la vitrine
+    const corner = ax === 1 && az === 1;
+    if (ax === 0 && az === 0) {
+      col(base + 3, withState(BLOCK.COFFRE, { facing: 's' }));
+      col(base + 5, light);
+      return;
+    }
+    const opening = dx === 0 && dz === 1;                   // vitre manquante au sud, devant le coffre
+    col(base + 3, corner ? BLOCK.BLOC_OR : opening ? BLOCK.AIR : BLOCK.VERRE_ROSE);
+    col(base + 4, corner ? BLOCK.BLOC_OR : BLOCK.VERRE_ROSE);
+    col(base + 5, corner ? BLOCK.BLOC_OR : roof);
+  }
+
   // --- Décors sur la grille -----------------------------------------------------------------------
 
   /** Décor de la case (gx, gz) : { type, x, z, biome, h, rnd } ou null (mémorisé). */
@@ -342,7 +446,7 @@ export class IoannaGenerator {
     const hv = (i) => hash2D(gx * 7 + i, gz * 13 - i, this.seed + 515);
     const x = gx * CELL + 10 + Math.floor(hv(1) * 20), z = gz * CELL + 10 + Math.floor(hv(2) * 20);
     const r = Math.hypot(x, z);
-    if (r > SCENE_R + 18 && !this.shrineNear(x, z, 22)) {
+    if (r > SCENE_R + 18 && !this.shrineNear(x, z, 22) && !this.ecrinNear(x, z, 18)) {
       const biome = this.biomeKey(x, z);
       const pick = hv(3);
       const T = {

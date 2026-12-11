@@ -19,7 +19,7 @@
 //   applyWither(seconds)                    flétrissement du joueur (squelette flétri)
 //   serialize() / restore(data)             sauvegarde
 //
-// Fournaise (world.dimension.id === 'fournaise') : seules les créatures de la Fournaise y apparaissent
+// ᾍδης (world.dimension.id === 'fournaise') : seules les créatures d’ᾍδης y apparaissent
 // (table par biome et par structure, `world.generator.structuresAt`), et elles n'apparaissent jamais ailleurs.
 //
 // Ελίζ (world.dimension.id === 'elise') : de même, seules les créatures d'Ελίζ y apparaissent (table par
@@ -145,7 +145,7 @@ export class EntityManager {
     return this.mobs.length + this.items.length + this.arrows.length + this.fireballs.length + this.dynamites.length;
   }
 
-  /** Le monde est-il la Fournaise ? */
+  /** Le monde est-il ᾍδης ? */
   get inNether() {
     return this.world?.dimension?.id === 'fournaise';
   }
@@ -1529,7 +1529,7 @@ export class EntityManager {
     if (!pl) return;
     const t = this.tickCount;
     if (this.inNether) {
-      // Fournaise : ni troupeaux, ni poissons, ni chauves-souris ; seulement ses propres créatures.
+      // ᾍδης : ni troupeaux, ni poissons, ni chauves-souris ; seulement ses propres créatures.
       if (t % 20 === 0) this.despawn();
       if (t % 20 === 10) this.spawnNether();
       return;
@@ -1762,7 +1762,7 @@ export class EntityManager {
     }
   }
 
-  /** Structures de la Fournaise en (x, z) (citadelle, bastion…) d'après le générateur, ou []. */
+  /** Structures d’ᾍδης en (x, z) (citadelle, bastion…) d'après le générateur, ou []. */
   structuresAt(x, z) {
     let s = null;
     try { s = this.world.generator?.structuresAt?.(x, z); } catch { s = null; }
@@ -1772,7 +1772,7 @@ export class EntityManager {
   }
 
   /**
-   * Apparitions dans la Fournaise, entre 20 et 64 blocs du joueur : groupes de l'espèce du biome (ou de la
+   * Apparitions dans ᾍδης, entre 20 et 64 blocs du joueur : groupes de l'espèce du biome (ou de la
    * structure) sur un sol solide à une hauteur proche de la sienne, ou arpenteurs à la surface de la lave.
    * La lumière ne compte pas, sauf une lumière de bloc ≥ 12 pour les espèces qui ont `blockLightMax`.
    */

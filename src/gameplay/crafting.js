@@ -25,6 +25,8 @@ import recipesMobilier from '../data/recipes-mobilier.json' with { type: 'json' 
 import recipesFonctionnels from '../data/recipes-fonctionnels.json' with { type: 'json' };
 import recipesAsie from '../data/recipes-asie.json' with { type: 'json' };
 import recipesRampes from '../data/recipes-rampes.json' with { type: 'json' };
+import recipesFenetres from '../data/recipes-fenetres.json' with { type: 'json' };
+import recipesMarteaux from '../data/recipes-marteaux.json' with { type: 'json' };
 import baseLoot from '../data/loot.json' with { type: 'json' };
 import lootConstruction from '../data/loot-construction.json' with { type: 'json' };
 import lootAgriculture from '../data/loot-agriculture.json' with { type: 'json' };
@@ -38,7 +40,7 @@ import lootVoltite from '../data/loot-voltite.json' with { type: 'json' };
 
 // Chaque chantier a ses fichiers de recettes et de butin ; on les fusionne ici.
 const recipes = { tags: {}, shaped: [], shapeless: [], smelting: [], fuels: {}, smeltSeconds: baseRecipes.smeltSeconds };
-for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesIoanna, recipesAbysses, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9, recipesObjetsLot10, recipesRampes]) {
+for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesIoanna, recipesAbysses, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9, recipesObjetsLot10, recipesRampes, recipesMarteaux, recipesFenetres]) {
   for (const [k, v] of Object.entries(r.tags ?? {})) recipes.tags[k] = [...new Set([...(recipes.tags[k] ?? []), ...v])];
   recipes.shaped.push(...(r.shaped ?? []));
   recipes.shapeless.push(...(r.shapeless ?? []));
@@ -53,6 +55,14 @@ import { BLOCK_DEFS } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 
 const TIER_LEVEL = { bois: 0, pierre: 1, fer: 2, diamant: 3 };
+
+/**
+ * Famille d'outil qui compte pour miner : la sienne, ou celle qu'il imite (`mines`). Un marteau mine
+ * comme une pioche (mêmes blocs, même niveau requis), il en casse seulement neuf d'un coup.
+ */
+export function miningType(tool) {
+  return tool ? tool.mines ?? tool.type : null;
+}
 
 /** L'ingrédient `want` (clé ou "#tag") accepte-t-il l'objet `id` ? */
 export function matches(want, id) {
@@ -133,7 +143,7 @@ export function canHarvest(blockNum, toolItem) {
   if (!def || def.hardness < 0) return false;
   if (!def.toolLevel) return true;
   const tool = toolItem?.tool;
-  return !!tool && tool.type === def.tool && tool.level >= TIER_LEVEL[def.toolLevel];
+  return !!tool && miningType(tool) === def.tool && tool.level >= TIER_LEVEL[def.toolLevel];
 }
 
 /** Temps de minage en secondes (§4.3) avec l'objet tenu. Infinity si incassable. */
@@ -142,7 +152,7 @@ export function breakTime(blockNum, toolItem) {
   if (!def || def.hardness < 0) return Infinity;
   if (def.hardness === 0) return 0;
   const tool = toolItem?.tool;
-  const speed = tool && def.tool && tool.type === def.tool ? tool.speed : 1;
+  const speed = tool && def.tool && miningType(tool) === def.tool ? tool.speed : 1;
   return (def.hardness * (canHarvest(blockNum, toolItem) ? 1.5 : 5)) / speed;
 }
 

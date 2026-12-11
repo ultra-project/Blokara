@@ -1114,14 +1114,14 @@ function fleche() {
   };
 }
 
-// --- Créatures de la Fournaise -------------------------------------------------------
+// --- Créatures d’ᾍδης -------------------------------------------------------
 // Designs originaux : peuple-sanglier aux crêtes tressées, sanglier à crinière de braises, flambeur en
 // cage de basalte entourée d'éclats de flamme, spectre-lanterne aux longs filaments, arpenteur échassier.
 
 const glow = (hex, k = 1) => [...mul(rgb(hex), k), 1];
 
 /**
- * Bipède de la Fournaise (groinard, groinard zombifié, squelette flétri) : jambes, torse, bras, tête,
+ * Bipède d’ᾍδης (groinard, groinard zombifié, squelette flétri) : jambes, torse, bras, tête,
  * une épée dans la main droite, un lingot d'or (troc) dans la main gauche, masqué au repos.
  */
 function biped({ legH, legW, torso, armW, armL, head, legPaint, torsoPaint, armPaint, headPaint, extras = [], sword, ingot = false }) {
@@ -2149,21 +2149,304 @@ function quadAnimal(o) {
   return { kind: 'quad', density: o.density ?? 16, legSwing: o.legSwing ?? 0.6, parts };
 }
 
-const HORSE_COATS = { bai: 0x7a4a2a, alezan: 0xa8622e, gris: 0xb8b4ac, noir: 0x2a2624, blanc: 0xe8e4dc };
+// --- Cheval -----------------------------------------------------------------------------------------
+// Anatomie en blocs : tronc avec ventre arrondi, épaules et garrot, croupe musclée ; encolure en deux
+// tronçons (épaisse à la base, fine sous la nuque) portant la crinière ; tête longue (ganaches, chanfrein,
+// bout du nez, lèvre inférieure), yeux sur les côtés, oreilles pointues ; jambes articulées (avant-bras,
+// genou, canon, boulet, paturon, sabot ; à l'arrière jarret coudé) ; queue en trois mèches. Robes peintes
+// poil à poil : reflets des muscles (épaule, hanche, avant-bras), ventre dans l'ombre, poil qui file vers
+// l'arrière, extrémités noires du bai, pommelures du gris, liste et balzanes de l'alezan.
+
+const HORSE_COATS = {
+  bai: {
+    coat: 0x8a4722, shade: 0x5a2a12, light: 0xb4693a, points: 0x1b1613, pointsUp: 0.5, ears: 0x1b1613,
+    mane: [0x1a1513, 0x3a2a20], muzzle: 0x3c2e28, muzzleMix: 0x5a4032, hoof: 0x2e2824, star: true,
+  },
+  alezan: {
+    coat: 0xa85a28, shade: 0x7a3c16, light: 0xd08648, mane: [0xe2c890, 0xb08a52], muzzle: 0x7a5c54,
+    muzzleMix: 0xc8a8a0, hoof: 0x3a302a, blaze: true, socks: { legBL: 0.3, legBR: 0.22, legFL: 0.12 },
+  },
+  gris: {
+    coat: 0x9e9b96, shade: 0x6a6764, light: 0xdedbd4, dapple: 0xe2dfd8, points: 0x4e4b48, pointsUp: 0.32,
+    mane: [0xd8d4cc, 0x8a8682], muzzle: 0x34302e, muzzleMix: 0x5a5452, hoof: 0x34302c, ears: 0x5a5754,
+  },
+  noir: {
+    coat: 0x2c2523, shade: 0x151110, light: 0x5c5250, sheen: 0x4a5464, mane: [0x131010, 0x2c2624],
+    muzzle: 0x302724, muzzleMix: 0x4a3a30, hoof: 0x26221f,
+  },
+  blanc: {
+    coat: 0xe6e1d6, shade: 0xb8b0a2, light: 0xfaf8f2, mane: [0xf4f1ea, 0xcfc8ba], muzzle: 0xc49c96,
+    muzzleMix: 0x6e5c5a, hoof: 0xb4a07c, pinkSkin: true,
+  },
+};
+
+const sstep = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+/** Bosse douce (1 au centre, 0 à `r`) dans le plan (y, z). */
+const bump = (y, z, cy, cz, r) => { const d = Math.hypot(y - cy, z - cz) / r; return d >= 1 ? 0 : (1 - d * d) ** 2; };
+
+/** Œil du cheval, sur le côté de la tête (repère de la boîte) : pupille, reflet, iris, paupière, ou null. */
+export function horseEye(p) {
+  if (p.face !== 'px' && p.face !== 'nx') return null;
+  const dz = p.z, dy = p.y - 0.045; // dz > 0 : vers l'avant de la tête
+  if (Math.abs(dz) < 0.05 && Math.abs(dy) < 0.032) {
+    if (dy > 0.016 && dz > 0.02 && dz < 0.04) return 'glint';
+    if (dy < -0.012 && dz < 0) return 'iris';
+    return 'pupil';
+  }
+  if (Math.abs(dz) < 0.06 && dy >= 0.032 && dy < 0.06) return 'lid';
+  return null;
+}
+
+/**
+ * Cheval. `key` : robe (bai, alezan, gris, noir, blanc). Rend une définition de modèle de genre 'horse'
+ * (allures animées : pas, trot, galop, saut ; il broute encolure baissée, chasse les mouches de la queue).
+ */
 function cheval(key = 'bai') {
-  const coat = rgb(HORSE_COATS[key] ?? HORSE_COATS.bai);
-  const mane = key === 'blanc' || key === 'gris' ? mul(coat, 0.7) : rgb(0x1e1a18), hoof = rgb(0x2a2420);
-  const fur = (p) => (vnoise(p.mx * 5, p.my * 5, p.mz * 5, 951) > 0.7 ? mul(coat, 0.92) : coat);
-  return quadAnimal({
-    bodyY: 1.12, body: [0.5, 0.5, 1.1], head: [0.24, 0.26, 0.5], headAt: [1.62, 0.66], headRot: [0.55, 0, 0],
-    ear: [0.06, 0.12, 0.05], earTilt: 0.1, leg: [0.14, 0.86], legX: 0.16, legZ: 0.4, legSwing: 0.55,
-    tail: [0.1, 0.6, 0.1], tailRot: 0.35, tailPaint: () => mane, coat: fur, eyeRow: 2,
-    legPaint: (p) => (p.y < -0.74 ? hoof : fur(p)),
-    extras: [
-      { name: 'neck', parent: 'body', size: [0.2, 0.5, 0.26], pivot: [0, 0.18, 0.46], center: [0, 0.2, 0], rot: [0.6, 0, 0], paint: fur },
-      { name: 'mane', parent: 'neck', size: [0.06, 0.5, 0.1], pivot: [0, 0.22, -0.13], paint: () => mane },
-    ],
-  });
+  const R = HORSE_COATS[key] ?? HORSE_COATS.bai;
+  const coat = rgb(R.coat), shade = rgb(R.shade), light = rgb(R.light);
+  const maneA = rgb(R.mane[0]), maneB = rgb(R.mane[1]);
+  const muzzleC = rgb(R.muzzle), muzzleM = rgb(R.muzzleMix), hoofC = rgb(R.hoof);
+  const white = rgb(0xf4f2ec), whiteShade = rgb(0xd6d0c4), pinkSkin = rgb(0xc8a49c);
+  const points = R.points != null ? rgb(R.points) : null;
+
+  /** Couleur de robe d'après un éclairage « sculpté » `L` (0 creux, 0,5 neutre, 1 reflet). */
+  const tone = (L) => (L < 0.5 ? mix(shade, coat, Math.max(0, L) * 2) : mix(coat, light, Math.min(1, (L - 0.5) * 2)));
+
+  /** Poil : stries fines dans le sens du poil (`flow` : 'z' le long du corps, 'y' le long des jambes). */
+  const hairGrain = (p, flow = 'z') => {
+    const n = flow === 'y'
+      ? vnoise(p.mx * 34, p.my * 7, p.mz * 34, 951)
+      : vnoise(p.mx * 30, p.my * 30, p.mz * 6, 952);
+    const fleck = hash(Math.round(p.mx * 32), Math.round(p.my * 32), Math.round(p.mz * 32), 953);
+    return 0.93 + n * 0.1 + (fleck > 0.93 ? 0.06 : fleck < 0.05 ? -0.06 : 0);
+  };
+
+  /** Robe en un point du corps : base sculptée, pommelures, reflets, puis grain du poil. */
+  const hair = (p, L, flow) => {
+    let c = tone(L);
+    if (R.dapple != null) {
+      // Pommelures : ronds clairs cernés d'un réseau plus sombre, effacés sur les jambes et la tête.
+      const d = vnoise(p.mx * 13, p.my * 13, p.mz * 13, 961);
+      const k = flow === 'y' ? 0.35 : 1;
+      if (d > 0.6) c = mix(c, rgb(R.dapple), 0.7 * k);
+      else if (d > 0.53) c = mix(c, shade, 0.22 * k);
+    }
+    if (R.sheen != null && L > 0.62) c = mix(c, rgb(R.sheen), (L - 0.62) * 1.4); // reflet bleuté du noir
+    return mul(c, hairGrain(p, flow));
+  };
+
+  // --- Corps : épaule, hanche, ventre, ligne du dos, sillon du flanc -----------------------------
+  const sculptBody = (p) => {
+    let L = 0.5;
+    const side = p.face === 'px' || p.face === 'nx';
+    L += 0.34 * bump(p.my, p.mz, 1.2, 0.5, 0.3);              // épaule
+    L += 0.36 * bump(p.my, p.mz, 1.24, -0.5, 0.32);           // hanche et cuisse
+    L += 0.16 * bump(p.my, p.mz, 1.0, 0.0, 0.34);             // côtes
+    L -= 0.42 * sstep(1.02, 0.8, p.my);                       // ventre et passage de sangle dans l'ombre
+    if (p.face === 'py') L += 0.12;                           // ligne du dos au soleil
+    if (side) {
+      // Sillon derrière l'épaule et pli du grasset.
+      if (Math.abs(p.mz - (0.24 + (p.my - 1.1) * 0.3)) < 0.03 && p.my < 1.32) L -= 0.12;
+      if (Math.abs(p.mz - (-0.28 - (p.my - 1.0) * 0.5)) < 0.025 && p.my < 1.25) L -= 0.14;
+    }
+    if (p.face === 'pz' && Math.abs(p.mx) < 0.025) L -= 0.18;   // creux entre les pectoraux
+    if (p.face === 'nz' && Math.abs(p.mx) < 0.03) L -= 0.22;    // raie des fesses
+    if (p.face === 'ny') L -= 0.2;
+    return L;
+  };
+  const body = (p) => hair(p, sculptBody(p), 'z');
+
+  // --- Jambes : extrémités (bai, gris), balzanes (alezan), sabots ---------------------------------
+  const sockTop = (leg) => R.socks?.[leg] ?? -1;
+  const legHair = (leg) => (p) => {
+    let L = 0.5 - 0.1 * sstep(0.7, 0.2, p.my);
+    if (p.face === 'nz') L -= 0.12;                             // tendons à l'ombre
+    if (p.face === 'pz') L += 0.08;
+    L += 0.22 * bump(p.my, 0, 0.72, 0, 0.18) * (leg[3] === 'F' ? 1 : 0); // avant-bras musclé
+    let c = hair(p, L, 'y');
+    // Châtaigne : callosité gris sombre sur l'intérieur de l'avant-bras (au-dessus du genou).
+    const inner = (p.face === 'nx' && leg.endsWith('L')) || (p.face === 'px' && leg.endsWith('R'));
+    if (leg[3] === 'F' && inner && Math.abs(p.my - 0.66) < 0.04 && Math.abs(p.z) < 0.04) return rgb(0x5a5048);
+    if (points) {
+      const edge = R.pointsUp + (vnoise(p.mx * 20, 0, p.mz * 20, 971) - 0.5) * 0.08;
+      if (p.my < edge) c = mul(points, hairGrain(p, 'y'));
+      else if (p.my < edge + 0.06) c = mix(points, c, (p.my - edge) / 0.06);
+    }
+    const st = sockTop(leg);
+    if (st > 0) {
+      const e = st + (vnoise(p.mx * 26, 3, p.mz * 26, 973) - 0.5) * 0.06;
+      if (p.my < e) c = mul(p.face === 'nz' ? whiteShade : white, hairGrain(p, 'y'));
+    }
+    return c;
+  };
+
+  /** Paturon et boulet : poil de la jambe, fanon un peu plus long et sombre derrière, couronne au bas. */
+  const pastern = (leg) => {
+    const base = legHair(leg);
+    return (p) => {
+      let c = base(p);
+      if (p.face === 'nz' && p.y < 0) c = mul(c, 0.8);               // fanon
+      if (p.y < -0.035 && p.face !== 'ny') c = mul(c, 0.86);         // bourrelet de la couronne
+      return c;
+    };
+  };
+
+  /** Sabot : corne striée à la verticale, plus claire sous une balzane ; sole et fourchette en dessous. */
+  const hoof = (leg) => {
+    const light = sockTop(leg) > 0 || R.pinkSkin;
+    const horn = light ? rgb(0xc4ae84) : hoofC;
+    return (p) => {
+      if (p.face === 'ny') {
+        const fr = Math.abs(p.x) < 0.02 + (p.z + 0.08) * 0.12 && p.z > -0.06;  // fourchette en V
+        return fr ? mul(horn, 0.55) : Math.hypot(p.x, p.z) > 0.06 ? mul(horn, 0.85) : mul(horn, 0.7);
+      }
+      const col = p.face === 'pz' || p.face === 'nz' ? p.x : p.z;
+      let k = 0.9 + hash(Math.round(col * 64), 0, 0, 977) * 0.16;          // stries verticales
+      if (p.y > 0.035) k *= 0.82;                                           // ombre sous la couronne
+      if (p.y < -0.04) k *= 1.08;                                           // corne usée, plus claire au sol
+      if (p.face === 'nz') k *= 0.85;                                       // talons
+      return mul(horn, k);
+    };
+  };
+
+  // --- Tête -------------------------------------------------------------------------------------
+  const faceWhite = (p, onTop) => {
+    // Liste (alezan) : bande blanche de l'entre-deux yeux au bout du nez ; étoile (bai) sur le front.
+    if (!onTop) return false;
+    const wob = (vnoise(p.mz * 20, 1, 0, 981) - 0.5) * 0.025;
+    if (R.blaze) return Math.abs(p.x + wob) < 0.045 + Math.max(0, p.z) * 0.04;
+    return false;
+  };
+  const headPaint = (p) => {
+    const e = horseEye(p);
+    if (e === 'pupil') return rgb(0x120c0a);
+    if (e === 'iris') return rgb(0x3e2416);
+    if (e === 'glint') return rgb(0x9a9a94);
+    if (e === 'lid') return mul(tone(0.22), 0.9);
+    let L = 0.5;
+    if (p.face === 'px' || p.face === 'nx') {
+      L += 0.26 * bump(p.y, p.z, -0.07, -0.05, 0.11);                     // ganache ronde
+      if (Math.abs(p.y + 0.01) < 0.016 && p.z > 0.03) L += 0.22;          // crête zygomatique
+      if (p.y > 0.06 && p.y < 0.1 && p.z > -0.04 && p.z < 0.05) L -= 0.2; // salière au-dessus de l'œil
+    }
+    if (p.face === 'ny') L -= 0.25;
+    if (p.face === 'py') {
+      L += 0.12;
+      if (R.star && Math.hypot(p.x, p.z - 0.075) < 0.04 + vnoise(p.x * 40, p.z * 40, 0, 983) * 0.02) return white; // étoile
+      if (faceWhite(p, true)) return white;
+    }
+    return mul(hair({ ...p, mx: p.mx, my: 1.2, mz: p.mz }, L, 'z'), 1);
+  };
+  const muzzlePaint = (p) => {
+    // Chanfrein : le poil se mêle peu à peu à la peau fine et sombre du bout du nez.
+    const t = sstep(0.0, 0.12, p.z);
+    let c = hair({ ...p, my: 1.2 }, p.face === 'ny' ? 0.3 : p.face === 'py' ? 0.6 : 0.5, 'z');
+    if (p.face === 'py' && faceWhite(p, true)) c = white;
+    else if (points) c = mix(c, mix(points, muzzleC, 0.5), t * 0.8);
+    else c = mix(c, muzzleC, t * 0.5);
+    return c;
+  };
+  const noseSkin = (p) => {
+    const mott = vnoise(p.x * 60, p.y * 60, p.z * 60, 987);
+    let c = R.blaze && p.face !== 'ny' && Math.abs(p.x) < 0.07 ? pinkSkin : muzzleC;
+    if (mott > 0.66) c = mix(c, muzzleM, 0.6);                              // marbrures de la peau
+    if (p.face !== 'py' && hash(Math.round(p.x * 64), Math.round(p.y * 64), Math.round(p.z * 64), 989) > 0.95) c = mix(c, rgb(0xd8d0c4), 0.25); // vibrisses
+    return c;
+  };
+  const nosePaint = (p) => {
+    const nostril = rgb(0x080606);
+    if (p.face === 'pz') {
+      // Naseaux en virgule, de part et d'autre, ouverts vers le bas et le côté.
+      const ax = Math.abs(p.x), y = p.y;
+      if (ax > 0.03 && ax < 0.085 && y > -0.035 && y < 0.06 && !(ax < 0.055 && y > 0.025)) return ax > 0.07 && y < -0.01 ? mul(nostril, 2.5) : nostril;
+      if (y < -0.05) return mul(muzzleC, 0.6);           // commissure des lèvres
+    }
+    if ((p.face === 'px' || p.face === 'nx') && p.z > 0.0 && p.y > 0.0 && p.y < 0.05) return mul(muzzleC, 0.55); // aile du naseau
+    if (p.face === 'py' && R.blaze && Math.abs(p.x) < 0.07) return pinkSkin;
+    return noseSkin(p);
+  };
+
+  // --- Crins : mèches claires et sombres, reflets ------------------------------------------------
+  const strands = (p, across, along) => {
+    const s = hash(Math.round(across * 40), 0, 0, 991);
+    const n = vnoise(across * 40, along * 5, 0, 993);
+    let c = mix(maneA, maneB, Math.min(1, s * 0.7 + n * 0.5));
+    if (n > 0.72) c = mul(c, 1.25);                                         // reflet
+    if (s < 0.12) c = mul(c, 0.7);                                          // mèche dans l'ombre
+    return c;
+  };
+  const manePaint = (p) => strands(p, p.face === 'px' || p.face === 'nx' ? p.y + p.z * 0.3 : p.y + p.x, p.face === 'py' ? p.z : p.x + p.z);
+  const tailPaint = (p) => strands(p, p.face === 'px' || p.face === 'nx' ? p.z : p.x, p.y);
+  const earPaint = (p) => {
+    const ec = R.ears != null ? rgb(R.ears) : null;
+    if (p.face === 'pz') {
+      // Pavillon : creux sombre bordé de poils clairs.
+      if (Math.abs(p.x) < 0.018 && p.y < 0.05) return mix(mul(coat, 0.3), maneA, hash(p.i, p.j, 0, 995) > 0.6 ? 0.5 : 0);
+    }
+    const base = hair({ ...p, my: 1.3 }, 0.55, 'y');
+    return ec && p.y > 0.02 ? mix(base, ec, 0.8) : base;
+  };
+
+  const legParts = (leg, x, y, z, front) => {
+    const up = front ? [0.15, 0.48, 0.18] : [0.17, 0.5, 0.22];
+    const shinLen = front ? 0.32 : 0.37;
+    const L = leg.slice(3);
+    const parts = [
+      { name: leg, size: up, pivot: [x, y, z], center: [0, -up[1] / 2, front ? 0 : -0.01], rot: [front ? 0 : 0.28, 0, 0], paint: legHair(leg) },
+      // Masse musculaire du haut de la jambe (bras, cuisse) : la jambe s'affine vers le bas.
+      front
+        ? { name: `arm${L}`, parent: leg, size: [0.17, 0.2, 0.24], pivot: [0, -0.1, 0.0], paint: legHair(leg) }
+        : { name: `thigh${L}`, parent: leg, size: [0.19, 0.22, 0.25], pivot: [0, -0.1, 0.04], paint: legHair(leg) },
+      { name: `shin${L}`, parent: leg, size: [0.11, shinLen, front ? 0.12 : 0.13], pivot: [0, -up[1], 0], center: [0, -shinLen / 2, 0], rot: [front ? 0 : -0.28, 0, 0], paint: legHair(leg) },
+      // Genou en avant (devant), pointe du jarret en arrière (derrière).
+      front
+        ? { name: `knee${L}`, parent: `shin${L}`, size: [0.13, 0.08, 0.05], pivot: [0, 0.0, 0.055], paint: legHair(leg) }
+        : { name: `hock${L}`, parent: `shin${L}`, size: [0.1, 0.1, 0.06], pivot: [0, 0.0, -0.08], paint: legHair(leg) },
+      { name: `fet${L}`, parent: `shin${L}`, size: [0.12, 0.1, 0.13], pivot: [0, -shinLen, 0], center: [0, -0.05, 0], rot: [-0.12, 0, 0], paint: pastern(leg) },
+      { name: `hoof${L}`, parent: `fet${L}`, size: [0.14, 0.11, 0.16], pivot: [0, -0.09, 0.012], center: [0, -0.055, 0.01], rot: [0.12, 0, 0], paint: hoof(leg) },
+    ];
+    return parts;
+  };
+
+  const parts = [
+    // Tronc, ventre, épaules et garrot, croupe : le dos se creuse là où vient la selle.
+    { name: 'body', size: [0.5, 0.52, 0.86], pivot: [0, 1.12, 0], paint: body },
+    { name: 'belly', parent: 'body', size: [0.44, 0.06, 0.5], pivot: [0, -0.29, 0.12], paint: body },
+    { name: 'chest', parent: 'body', size: [0.52, 0.6, 0.32], pivot: [0, 0.02, 0.5], paint: body },
+    { name: 'brisket', parent: 'chest', size: [0.36, 0.07, 0.22], pivot: [0, -0.33, 0.02], paint: body },
+    { name: 'withers', parent: 'chest', size: [0.22, 0.05, 0.24], pivot: [0, 0.32, -0.05], paint: body },
+    { name: 'croup', parent: 'body', size: [0.54, 0.54, 0.36], pivot: [0, 0.07, -0.5], paint: body },
+    { name: 'rump', parent: 'croup', size: [0.42, 0.04, 0.28], pivot: [0, 0.29, 0.01], paint: body },
+    // Encolure : base épaisse, haut plus fin ; crinière sur le bord supérieur, retombant à droite.
+    { name: 'neck', parent: 'chest', size: [0.27, 0.5, 0.5], pivot: [0, 0.12, 0.08], center: [0, 0.22, 0], rot: [0.72, 0, 0],
+      paint: (p) => hair(p, 0.5 + (p.face === 'nz' ? 0.1 : 0) - (p.face === 'pz' ? 0.12 : 0) + 0.25 * bump(p.y, p.z, -0.05, -0.02, 0.2), 'z') },
+    { name: 'neckUp', parent: 'neck', size: [0.22, 0.34, 0.36], pivot: [0, 0.44, -0.05], center: [0, 0.15, 0],
+      paint: (p) => hair(p, 0.5 + (p.face === 'nz' ? 0.12 : 0) - (p.face === 'pz' ? 0.14 : 0), 'z') },
+    { name: 'mane', parent: 'neck', size: [0.07, 0.52, 0.07], pivot: [0, 0.22, -0.255], paint: manePaint },
+    { name: 'maneSide', parent: 'neck', size: [0.03, 0.46, 0.14], pivot: [-0.145, 0.22, -0.18], paint: manePaint },
+    { name: 'maneUp', parent: 'neckUp', size: [0.07, 0.36, 0.07], pivot: [0, 0.15, -0.185], paint: manePaint },
+    { name: 'maneUpSide', parent: 'neckUp', size: [0.03, 0.32, 0.12], pivot: [-0.12, 0.15, -0.12], paint: manePaint },
+    // Tête : ganaches et front, chanfrein, bout du nez, lèvre inférieure mobile.
+    { name: 'head', parent: 'neckUp', size: [0.24, 0.27, 0.28], pivot: [0, 0.3, -0.02], center: [0, -0.02, 0.1], rot: [0.08, 0, 0], paint: headPaint },
+    { name: 'muzzle', parent: 'head', size: [0.18, 0.19, 0.24], pivot: [0, 0.02, 0.34], paint: muzzlePaint },
+    { name: 'nose', parent: 'head', size: [0.19, 0.18, 0.08], pivot: [0, 0.02, 0.49], paint: nosePaint },
+    { name: 'chin', parent: 'head', size: [0.12, 0.045, 0.1], pivot: [0, -0.07, 0.42], center: [0, -0.022, 0.05], paint: noseSkin },
+    { name: 'forelock', parent: 'head', size: [0.09, 0.025, 0.17], pivot: [0, 0.122, 0.055], paint: (p) => strands(p, p.x, p.z) },
+    { name: 'earL', parent: 'head', size: [0.06, 0.11, 0.045], pivot: [0.07, 0.11, -0.01], center: [0, 0.055, 0], rot: [-0.75, 0, -0.12], paint: earPaint },
+    { name: 'earR', parent: 'head', size: [0.06, 0.11, 0.045], pivot: [-0.07, 0.11, -0.01], center: [0, 0.055, 0], rot: [-0.75, 0, 0.12], paint: earPaint },
+    { name: 'earTipL', parent: 'earL', size: [0.034, 0.04, 0.03], pivot: [0, 0.11, 0.0], center: [0, 0.02, 0], paint: earPaint },
+    { name: 'earTipR', parent: 'earR', size: [0.034, 0.04, 0.03], pivot: [0, 0.11, 0.0], center: [0, 0.02, 0], paint: earPaint },
+    // Jambes.
+    ...legParts('legFL', 0.15, 1.0, 0.5, true),
+    ...legParts('legFR', -0.15, 1.0, 0.5, true),
+    ...legParts('legBL', 0.16, 1.05, -0.5, false),
+    ...legParts('legBR', -0.16, 1.05, -0.5, false),
+    // Queue : tronçon de la queue (couvert de crins), puis deux mèches qui s'évasent.
+    { name: 'tail', parent: 'croup', size: [0.1, 0.24, 0.11], pivot: [0, 0.23, -0.18], center: [0, -0.12, 0], rot: [0.55, 0, 0], paint: tailPaint },
+    { name: 'tail2', parent: 'tail', size: [0.17, 0.38, 0.14], pivot: [0, -0.22, 0], center: [0, -0.19, 0], rot: [-0.38, 0, 0], paint: tailPaint },
+    { name: 'tail3', parent: 'tail2', size: [0.2, 0.32, 0.13], pivot: [0, -0.36, 0], center: [0, -0.16, 0], rot: [-0.12, 0, 0], paint: tailPaint },
+  ];
+  return { kind: 'horse', density: 32, atlas: 256, legSwing: 0.55, parts };
 }
 
 function ane() {
@@ -3684,6 +3967,7 @@ function cheval_zombie() {
     if (n < 0.26) return pale;
     return hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 1202) > 0.9 ? mul(hide, 0.85) : hide;
   };
+  const teeth = (p) => (Math.round(p.x * 40) % 2 ? bone : mul(bone, 0.8));
   return retintAll(cheval('bai'), (c, p, name) => {
     if (name === 'body' && (p.face === 'px' || p.face === 'nx')) {
       // Plaie au flanc : bord à vif, côtes blanches sur le creux sombre du ventre.
@@ -3693,61 +3977,82 @@ function cheval_zombie() {
         return (Math.round(p.mz * 20) % 2 === 0) ? bone : hollow;
       }
     }
-    if (name === 'mane' || name === 'tail') return hash(p.i, p.j, p.face.charCodeAt(1), 1205) > 0.55 ? mul(mane, 0.6) : mane;
-    if (name === 'legFL') {
-      if (p.y < -0.74) return rgb(0x23201c);                                            // sabots
-      if (p.y < -0.42 && p.face === 'pz' && vnoise(p.mx * 9, p.my * 9, 1, 1207) > 0.55) return bone; // canon à nu
-    }
+    if (/^(mane|tail|forelock)/.test(name)) return hash(p.i, p.j, p.face.charCodeAt(1), 1205) > 0.55 ? mul(mane, 0.6) : mane; // crins éteints
+    if (name.startsWith('hoof')) return mul(rgb(0x23201c), 0.9 + hash(p.i, 0, 0, 1206) * 0.2);                                  // sabots
+    if (name.startsWith('shin') && p.face === 'pz' && vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1207) > 0.58) return bone;          // canon à nu
     if (name === 'head') {
-      if (p.face === 'pz') {
-        if (p.j === p.H - 1) return p.i % 2 ? bone : hollow;                            // dents découvertes
-        if (lum(c) < 0.1) return [196, 224, 110, 1];                                     // yeux vitreux
-      }
-      if ((p.face === 'px' || p.face === 'nx') && p.y < -0.04 && p.z > 0.02 && vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1209) > 0.5) return bone; // mâchoire
+      if (horseEye(p) && horseEye(p) !== 'lid') return [196, 224, 110, 1];                                                     // yeux vitreux
+      if ((p.face === 'px' || p.face === 'nx') && p.y < -0.05 && vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1209) > 0.5) return bone; // mâchoire
     }
+    if (name === 'muzzle' && (p.face === 'px' || p.face === 'nx') && p.y < -0.03 && p.z > 0) return p.y < -0.06 ? teeth(p) : raw; // lèvre arrachée
+    if (name === 'nose' && p.face === 'pz' && p.y < -0.02) return teeth(p);
+    if (name === 'nose' && lum(c) < 0.05) return hollow;                                                                       // naseaux
+    if (name === 'chin') return p.face === 'py' ? teeth(p) : mix(raw, hide, 0.4);
     return rot(p);
   });
 }
 
-/** Cheval squelette : échine, côtes et bassin d'os blanchis sur le creux du corps, crâne aux orbites bleutées. */
+/** Cheval squelette : échine, côtes, omoplates et bassin d'os blanchis sur le creux du corps, crâne aux orbites bleutées. */
 function cheval_squelette() {
   const bone = rgb(0xe8e0ca), boneDark = rgb(0xb4a88a), hollow = rgb(0x1e1a18), marrow = rgb(0x8e826a);
   const ring = (v, n) => (Math.round(v * n) % 2 === 0 ? bone : boneDark);
+  const ribs = (p) => (Math.round((p.mz + 0.3) * 17) % 2 === 0 && p.my > 0.9 - (p.mz + 0.3) * 0.1 ? bone : hollow);
+  const teeth = (p) => (Math.round(p.x * 40) % 2 ? bone : hollow);
   return retintAll(cheval('blanc'), (c, p, name) => {
     switch (name) {
-      case 'body': {
-        if (p.face === 'py') return Math.abs(p.mx) < 0.05 ? ring(p.mz, 22) : p.mz < -0.28 ? bone : hollow; // échine, bassin
-        if (p.face === 'ny') return Math.abs(p.mx) < 0.04 && p.mz > 0.2 ? bone : hollow;                    // sternum
-        if (p.face === 'pz') return Math.abs(p.mx) < 0.05 || p.my > 1.3 ? bone : hollow;                    // poitrail
-        if (p.face === 'nz') return p.my > 1.0 && Math.abs(p.mx) > 0.08 ? bone : Math.abs(p.mx) < 0.04 ? boneDark : hollow; // croupe
-        if (p.mz < -0.3) return p.my > 1.0 ? (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1213) > 0.7 ? boneDark : bone) : hollow; // os de la hanche
-        if (p.my > 1.3) return boneDark;                                                                     // attache des côtes
-        return Math.round((p.mz + 0.3) * 17) % 2 === 0 && p.my > 0.9 - (p.mz + 0.3) * 0.1 ? bone : hollow; // côtes
-      }
-      case 'neck': return p.face === 'nz' || p.face === 'py' ? ring(p.my + p.mz, 18) : Math.round((p.my + p.mz) * 18) % 2 === 0 ? boneDark : hollow; // vertèbres
-      case 'mane': return p.j % 2 === 0 ? bone : hollow;                                    // apophyses
-      case 'tail': return ring(p.y, 22);
-      case 'legFL':
-        if (p.y < -0.78) return boneDark;                                                   // sabot d'os
-        if (Math.abs(p.y + 0.44) < 0.04 || p.y > -0.06) return boneDark;                     // genou, épaule
-        return p.face === 'px' && Math.abs(p.z) < 0.02 ? marrow : bone;
-      case 'head': {
-        if (p.face === 'pz') {
-          if (p.j >= p.H - 2) return (p.i + p.j) % 2 ? bone : hollow;                       // deux rangées de dents
-          if (p.j === 1 && (p.i === 1 || p.i === p.W - 2)) return hollow;                    // naseaux
-          return bone;
-        }
+      case 'body':
+        if (p.face === 'py') return Math.abs(p.mx) < 0.05 ? ring(p.mz, 22) : hollow;           // échine
+        if (p.face === 'ny') return hollow;
+        if (p.my > 1.3) return boneDark;                                                       // attache des côtes
+        return ribs(p);
+      case 'belly': return hollow;
+      case 'chest':
+        if (p.face === 'py') return Math.abs(p.mx) < 0.05 ? ring(p.mz, 22) : hollow;
+        if (p.face === 'pz') return Math.abs(p.mx) < 0.05 ? bone : hollow;                    // sternum
+        if (p.face === 'ny') return Math.abs(p.mx) < 0.05 ? boneDark : hollow;
         if (p.face === 'px' || p.face === 'nx') {
-          const sock = Math.hypot(p.z + 0.12, p.y - 0.04);
-          if (sock < 0.035) return [140, 220, 255, 1];                                       // lueur au fond de l'orbite
-          if (sock < 0.07) return hollow;
-          if (Math.abs(p.y + 0.06) < 0.015 && p.z > -0.05) return boneDark;                 // jointure de la mâchoire
-          if (p.z > 0.08 && p.y < -0.06) return (Math.round(p.z * 40) % 2) ? bone : hollow; // dents de côté
+          const blade = Math.abs(p.mz - (0.5 - (p.my - 1.3) * 0.35)) < 0.07 && p.my > 1.0;     // omoplate
+          return blade ? (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1211) > 0.7 ? boneDark : bone) : ribs(p);
         }
-        if (p.face === 'py' && Math.abs(p.x) < 0.015) return boneDark;                       // suture du crâne
+        return hollow;
+      case 'brisket': return ring(p.mz, 20);
+      case 'croup':
+        if (p.face === 'py') return Math.abs(p.mx) < 0.05 ? ring(p.mz, 22) : p.mz < -0.4 ? bone : hollow; // sacrum, bassin
+        if (p.face === 'nz') return p.my > 1.0 && Math.abs(p.mx) > 0.08 ? bone : Math.abs(p.mx) < 0.04 ? boneDark : hollow;
+        if (p.face === 'ny') return hollow;
+        if (p.face === 'px' || p.face === 'nx') return p.my > 1.0 ? (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1213) > 0.7 ? boneDark : bone) : hollow; // hanche
+        return hollow;
+      case 'withers': case 'rump': return p.face === 'py' ? ring(p.mz, 22) : boneDark;         // apophyses
+      case 'neck': case 'neckUp':
+        return p.face === 'nz' || p.face === 'py' ? ring(p.y, 18) : Math.round(p.y * 18) % 2 === 0 ? boneDark : hollow; // vertèbres
+      case 'mane': case 'maneUp': return p.j % 2 === 0 ? bone : hollow;
+      case 'maneSide': case 'maneUpSide': return hollow;
+      case 'forelock': return boneDark;
+      case 'tail': case 'tail2': case 'tail3': return ring(p.y, 22);
+      case 'head': {
+        if (p.face === 'px' || p.face === 'nx') {
+          const sock = Math.hypot(p.z, p.y - 0.045);
+          if (sock < 0.03) return [140, 220, 255, 1];                                          // lueur au fond de l'orbite
+          if (sock < 0.065) return hollow;
+          if (Math.abs(p.y + 0.06) < 0.015 && p.z < 0.06) return boneDark;                     // jointure de la mâchoire
+        }
+        if (p.face === 'py' && Math.abs(p.x) < 0.012) return boneDark;                         // suture du crâne
         return bone;
       }
-      default: return bone;
+      case 'muzzle':
+        if (p.face === 'py' && Math.abs(p.x) < 0.012) return boneDark;
+        if ((p.face === 'px' || p.face === 'nx') && p.y < -0.04) return teeth({ x: p.z });       // dents de côté
+        if ((p.face === 'px' || p.face === 'nx') && Math.hypot(p.z - 0.02, p.y - 0.03) < 0.03) return hollow; // trou sous l'orbite
+        return bone;
+      case 'nose':
+        if (p.face === 'pz') return p.y < -0.02 ? teeth(p) : Math.abs(p.x) < 0.05 && p.y > 0.0 ? hollow : bone; // dents, cavité nasale
+        return bone;
+      case 'chin': return p.face === 'py' || p.face === 'pz' ? teeth(p) : bone;
+      default:
+        if (name.startsWith('hoof') || name.startsWith('fet')) return boneDark;                // sabot d'os, boulet
+        if (name.startsWith('knee') || name.startsWith('hock')) return boneDark;               // genou, jarret
+        if (name.startsWith('leg') || name.startsWith('shin')) return p.face === 'px' && Math.abs(p.z) < 0.02 ? marrow : bone;
+        return bone;
     }
   });
 }
@@ -4883,6 +5188,85 @@ export function disposeModel(model) {
   model.shell?.dispose();
 }
 
+// --- Allures du cheval ------------------------------------------------------------------------------
+// Décalage de phase de chaque jambe (en fraction de foulée) pour le pas (quatre temps), le trot (diagonales)
+// et le galop (bipèdes postérieur puis antérieur, avec projection) ; on passe de l'un à l'autre selon la vitesse.
+const HORSE_GAITS = {
+  pas: { BL: 0, FL: 0.25, BR: 0.5, FR: 0.75 },
+  trot: { FL: 0, BR: 0, FR: 0.5, BL: 0.5 },
+  galop: { BL: 0, BR: 0.12, FL: 0.42, FR: 0.54 },
+};
+const lerp = (a, b, t) => a + (b - a) * t;
+
+function animateHorse(P, s, hit) {
+  const speed = s.speed ?? 0, amt = s.amount ?? 0, t = s.time ?? 0;
+  const trot = Math.min(1, Math.max(0, (speed - 2.4) / 1.6));
+  const gal = Math.min(1, Math.max(0, (speed - 5) / 1.8));
+  const air = s.airborne ? 1 : 0;
+  const graze = s.graze ?? 0;
+  const amp = lerp(lerp(0.32, 0.5, trot), 0.78, gal) * amt;
+  const lift = lerp(lerp(0.9, 1.3, trot), 1.6, gal) * amt;
+  // Repos : le cheval met un postérieur au repos (hanche basse, sabot en pince), en alternant.
+  const idle = Math.max(0, 1 - amt * 3) * (1 - graze) * (1 - air);
+  const restLeg = Math.floor(t / 9) % 2 ? 'BL' : 'BR';
+  for (const L of ['FL', 'FR', 'BL', 'BR']) {
+    const front = L[0] === 'F';
+    const off = lerp(lerp(HORSE_GAITS.pas[L], HORSE_GAITS.trot[L], trot), HORSE_GAITS.galop[L], gal) * Math.PI * 2;
+    const ph = s.walk + off;
+    const swing = Math.sin(ph) * amp;                     // + : jambe en arrière
+    const flex = Math.max(0, -Math.cos(ph)) * lift;       // jambe ramenée en avant : on plie
+    const upper = P[`leg${L}`], shin = P[`shin${L}`], fet = P[`fet${L}`], hoof = P[`hoof${L}`];
+    const r = upper.userData.rest[0], rs = shin.userData.rest[0], rf = fet.userData.rest[0], rh = hoof.userData.rest[0];
+    if (front) {
+      // Saut : antérieurs repliés sous le poitrail.
+      upper.rotation.x = lerp(r + swing - flex * 0.25 + graze * (L === 'FL' ? -0.2 : 0.16), -0.75, air);
+      shin.rotation.x = lerp(rs + flex * 1.1, 1.7, air);
+      fet.rotation.x = lerp(rf + flex * 0.5, 0.5, air);
+      hoof.rotation.x = rh + flex * 0.2;
+    } else {
+      const cock = L === restLeg ? idle : 0;
+      upper.rotation.x = lerp(r + swing - flex * 0.2, 0.75, air) - cock * 0.1;
+      shin.rotation.x = lerp(rs - flex * 0.55, -0.35, air) - cock * 0.12;
+      fet.rotation.x = lerp(rf + flex * 0.7, 0.4, air) + cock * 0.5;
+      hoof.rotation.x = rh + flex * 0.25 + cock * 0.55;
+    }
+  }
+  // Tronc : léger tangage au galop, petit balancement au pas, respiration au repos.
+  const b = P.body;
+  b.rotation.x = Math.sin(s.walk) * 0.06 * gal - air * 0.12;
+  b.rotation.z = Math.sin(s.walk) * 0.015 * amt * (1 - gal);
+  b.position.y = b.userData.pos[1] - Math.abs(Math.sin(s.walk)) * 0.02 * amt + gal * Math.sin(s.walk * 2) * 0.025;
+  P.belly.scale.set(1 + Math.sin(t * 1.6) * 0.03, 1, 1);
+  // Encolure : elle hoche au pas, s'étire au galop, descend jusqu'à l'herbe pour brouter.
+  const nod = Math.sin(s.walk * 2) * 0.05 * amt * (1 - gal) + Math.sin(s.walk) * 0.08 * gal;
+  P.neck.rotation.x = P.neck.userData.rest[0] + graze * 1.75 + nod + gal * 0.22 - s.headPitch * 0.35 - (s.riding ? 0.12 : 0);
+  P.neck.rotation.y = s.headYaw * 0.45;
+  P.neckUp.rotation.x = graze * 0.3 - s.headPitch * 0.25;
+  const head = P.head, hr = head.userData.rest;
+  head.rotation.y = hr[1] + s.headYaw * 0.55;
+  head.rotation.x = hr[0] - s.headPitch * 0.4 - graze * 0.95 - gal * 0.12 - hit * 0.6 - (s.riding ? 0.1 : 0);
+  head.scale.setScalar(s.baby ? 1.45 : 1);
+  // Mâchonnement en broutant ; ébrouement de temps en temps.
+  P.chin.rotation.x = graze * (0.12 + Math.sin(t * 9) * 0.12);
+  const snort = Math.max(0, Math.sin(t * 0.7 + 2)) ** 30;
+  P.nose.scale.set(1 + snort * 0.08, 1, 1);
+  // Oreilles : mobiles chacune de son côté ; couchées au galop.
+  const flickL = Math.max(0, Math.sin(t * 1.3 + 1)) ** 10, flickR = Math.max(0, Math.sin(t * 1.1 + 3)) ** 10;
+  P.earL.rotation.x = P.earL.userData.rest[0] + gal * 0.7 - hit * 0.6;
+  P.earR.rotation.x = P.earR.userData.rest[0] + gal * 0.7 - hit * 0.6;
+  P.earL.rotation.y = flickL * 0.9; P.earR.rotation.y = -flickR * 0.9;
+  // Queue : coups de queue contre les mouches (le haut d'abord, la mèche suit), portée haute au galop.
+  const fly = Math.max(0, Math.sin(t * 0.9)) ** 6;
+  const sw = Math.sin(t * 6.5) * 0.45 * fly + Math.sin(t * 1.4) * 0.06;
+  P.tail.rotation.z = sw;
+  P.tail.rotation.x = P.tail.userData.rest[0] + gal * 0.3 + air * 0.15 + amt * 0.08;
+  P.tail2.rotation.z = Math.sin(t * 6.5 - 0.9) * 0.35 * fly;
+  P.tail2.rotation.x = P.tail2.userData.rest[0] + gal * 0.15;
+  P.tail3.rotation.z = Math.sin(t * 6.5 - 1.8) * 0.3 * fly;
+  P.tail3.rotation.x = P.tail3.userData.rest[0] + gal * 0.1 + Math.sin(s.walk) * 0.1 * amt;
+  P.mane.rotation.z = P.maneUp.rotation.z = Math.sin(s.walk * 2) * 0.05 * gal;
+}
+
 /**
  * Anime un modèle. `s` : { walk (phase, rad), amount (0..1 intensité de marche), headYaw, headPitch, time,
  * airborne, attack (0..1), aiming (0..1), graze (0..1), sit (0..1), flying, hanging, inWater, vy, speed, baby,
@@ -4927,6 +5311,10 @@ export function animateModel(model, s) {
         P.earL.rotation.z = P.earL.userData.rest[2] - flick;
         P.earR.rotation.z = P.earR.userData.rest[2] + flick;
       }
+      break;
+    }
+    case 'horse': {
+      animateHorse(P, s, hit);
       break;
     }
     case 'butterfly': {

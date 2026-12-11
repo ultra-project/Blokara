@@ -9,7 +9,7 @@ import { getItem } from '../items/items.js';
 import { BLOCK, BLOCK_DEFS } from '../world/blocks.js';
 import { mulberry32 } from '../world/noise.js';
 
-const TOOLS = ['pioche', 'pelle', 'hache', 'houe', 'cisailles'];
+const TOOLS = ['pioche', 'marteau', 'pelle', 'hache', 'houe', 'cisailles'];
 
 /**
  * Enchantements : niveau max, objets concernés (`kinds` : types d'outil, emplacements d'armure,
@@ -19,9 +19,9 @@ export const ENCHANTMENTS = {
   efficacite: { max: 5, weight: 10, tools: TOOLS, name: 'Efficacité', en: 'Efficiency' },
   tranchant: { max: 5, weight: 10, tools: ['epee', 'hache'], name: 'Tranchant', en: 'Sharpness' },
   solidite: { max: 3, weight: 5, tools: [...TOOLS, 'epee', 'canne', 'arrosoir', 'trident', 'masse'], armor: ['head', 'chest', 'legs', 'feet'], name: 'Solidité', en: 'Unbreaking' },
-  fortune: { max: 3, weight: 2, tools: ['pioche', 'pelle', 'hache', 'houe'], name: 'Fortune', en: 'Fortune' },
+  fortune: { max: 3, weight: 2, tools: ['pioche', 'marteau', 'pelle', 'hache', 'houe'], name: 'Fortune', en: 'Fortune' },
   // Le bloc cassé tombe tel quel (minerai, bloc d'herbe, verre, corail…) : voir harvestDrops (crafting.js).
-  toucher_soie: { max: 1, weight: 1, tools: ['pioche', 'pelle', 'hache', 'houe'], name: 'Toucher de soie', en: 'Silk Touch' },
+  toucher_soie: { max: 1, weight: 1, tools: ['pioche', 'marteau', 'pelle', 'hache', 'houe'], name: 'Toucher de soie', en: 'Silk Touch' },
   protection: { max: 4, weight: 10, armor: ['head', 'chest', 'legs', 'feet'], name: 'Protection', en: 'Protection' },
   chute_amortie: { max: 4, weight: 5, armor: ['feet'], name: 'Chute amortie', en: 'Feather Falling' },
   apnee: { max: 3, weight: 2, armor: ['head'], name: 'Apnée', en: 'Respiration' },

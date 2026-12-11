@@ -1,6 +1,6 @@
 // Ouverture des portails en cinématique.
 //
-// Fournaise : les flammes courent tout autour du cadre d'obsidienne à partir du point allumé, le
+// ᾍδης : les flammes courent tout autour du cadre d'obsidienne à partir du point allumé, le
 // portail aspire l'air puis le recrache dans un souffle de feu qui repousse le joueur, et la surface
 // du portail s'ouvre depuis le centre en tourbillonnant.
 //
@@ -24,7 +24,7 @@ import { portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound,
 // --- Horaires (secondes de cinématique) ----------------------------------------------------------
 
 /**
- * Fournaise : flammes autour du cadre (le cœur se met à battre), ténèbres qui montent dans le cadre,
+ * ᾍδης : flammes autour du cadre (le cœur se met à battre), ténèbres qui montent dans le cadre,
  * deux yeux rouges qui s'ouvrent, une gueule de crocs, aspiration qui attire le joueur, rugissement
  * et souffle de feu, puis ouverture.
  */
@@ -461,7 +461,7 @@ export class PortalOpening {
     }
   }
 
-  // --- Fournaise ----------------------------------------------------------------------------------
+  // --- ᾍδης ----------------------------------------------------------------------------------
 
   updateFournaise(s, dt) {
     const T = FOURNAISE_TIMES;

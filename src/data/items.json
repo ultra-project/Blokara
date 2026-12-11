@@ -2871,6 +2871,146 @@
    }
   },
   {
+   "key": "marteau_bois",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "bois",
+    "level": 0,
+    "durability": 160,
+    "speed": 1.3,
+    "damage": 4,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "marteau_pierre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "pierre",
+    "level": 1,
+    "durability": 380,
+    "speed": 2.6,
+    "damage": 5,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "marteau_cuivre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 520,
+    "speed": 3.2,
+    "damage": 5,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "marteau_fer",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "fer",
+    "level": 2,
+    "durability": 700,
+    "speed": 3.9,
+    "damage": 6,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "marteau_or",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "or",
+    "level": 0,
+    "durability": 90,
+    "speed": 7.8,
+    "damage": 4,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "marteau_diamant",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "diamant",
+    "level": 3,
+    "durability": 4400,
+    "speed": 5.2,
+    "damage": 7,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "marteau_equitine",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "marteau",
+    "mines": "pioche",
+    "area": 1,
+    "tier": "equitine",
+    "level": 3,
+    "durability": 6800,
+    "speed": 5.9,
+    "damage": 8,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "hammer",
+    "color": "#8ff0b8"
+   }
+  },
+  {
    "key": "pelle_equitine",
    "kind": "tool",
    "stack": 1,
@@ -7671,6 +7811,105 @@
     "shape": "note_sifflee",
     "color": "#c8a8ff",
     "spots": "#ffffff"
+   }
+  },
+  {
+   "key": "collector_yours_truly",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 1,
+   "icon": {
+    "shape": "micro_retro",
+    "color": "#c3c7d2",
+    "spots": "#b9a2e0"
+   }
+  },
+  {
+   "key": "collector_my_everything",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 2,
+   "icon": {
+    "shape": "fiole_etoiles",
+    "color": "#cfe8f2",
+    "spots": "#5a4ab0"
+   }
+  },
+  {
+   "key": "collector_dangerous_woman",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 3,
+   "icon": {
+    "shape": "masque_lapin",
+    "color": "#34303c",
+    "spots": "#f4a0c8"
+   }
+  },
+  {
+   "key": "collector_sweetener",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 4,
+   "icon": {
+    "shape": "nuage_bocal",
+    "color": "#8fc3e8",
+    "spots": "#ffc890"
+   }
+  },
+  {
+   "key": "collector_thank_u_next",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 5,
+   "icon": {
+    "shape": "bague_diamant",
+    "color": "#bfefff",
+    "spots": "#e8c040"
+   }
+  },
+  {
+   "key": "collector_positions",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 6,
+   "icon": {
+    "shape": "stylo_plume",
+    "color": "#23294a",
+    "spots": "#e8c040"
+   }
+  },
+  {
+   "key": "collector_eternal_sunshine",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 7,
+   "icon": {
+    "shape": "polaroid_efface",
+    "color": "#e6b89a",
+    "spots": "#86b06a"
+   }
+  },
+  {
+   "key": "collector_glinda",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 8,
+   "icon": {
+    "shape": "diademe_bulle",
+    "color": "#f4d8ec",
+    "spots": "#ff7ac0"
+   }
+  },
+  {
+   "key": "collector_petal",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 9,
+   "icon": {
+    "shape": "fleur_cloche",
+    "color": "#d6eef4",
+    "spots": "#d83a4a"
    }
   },
   {

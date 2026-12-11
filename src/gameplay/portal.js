@@ -1,4 +1,4 @@
-// Portail de la Fournaise (cahier des charges §3.6) : cadre d'obsidienne de 4×5 (intérieur 2×3)
+// Portail d’ᾍδης (cahier des charges §3.6) : cadre d'obsidienne de 4×5 (intérieur 2×3)
 // jusqu'à 23×23, allumé au briquet ; casser un bloc du cadre éteint tout le portail.
 // Fonctions pures sur un objet monde { getBlock(x,y,z), setBlock(x,y,z,num) } : testables sous Node.
 import { BLOCK, BLOCK_DEFS, withState, stateOf } from '../world/blocks.js';
@@ -7,7 +7,7 @@ import { registerNeighborUpdate, registerShape, registerUse } from '../world/beh
 export const MIN_W = 2, MIN_H = 3, MAX_INNER = 21;
 
 /**
- * Types de portails : cadre, bloc de portail, dimension visée. La Fournaise s'ouvre avec un cadre
+ * Types de portails : cadre, bloc de portail, dimension visée. ᾍδης s'ouvre avec un cadre
  * d'obsidienne et un briquet ; Ελίζ avec un cadre de bibliothèques et un marteau de juge.
  */
 export const PORTAL_TYPES = {

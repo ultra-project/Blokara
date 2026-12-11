@@ -236,7 +236,7 @@ export function chunkRoll(seed, cx, cz) {
   return (h >>> 0) / 4294967296;
 }
 
-// --- Fournaise ------------------------------------------------------------------------------------
+// --- ᾍδης ------------------------------------------------------------------------------------
 // Ni ciel ni jour : la lumière ne bloque pas l'apparition, sauf une lumière de bloc forte (≥ 12) pour les
 // espèces qui ont `blockLightMax` ; les créatures apparaissent sur un bloc solide, jamais dans la lave,
 // sauf l'arpenteur qui naît à la surface des lacs de lave. Les structures (citadelle, bastion) ont leur
@@ -263,13 +263,13 @@ export const STRUCTURE_SPAWNS = {
 /** Probabilité, par tentative, de chercher plutôt un arpenteur sur la lave. */
 export const STRIDER_CHANCE = 0.2;
 
-/** Table d'apparition d'un biome de la Fournaise (repli : le désert). */
+/** Table d'apparition d'un biome d’ᾍδης (repli : le désert). */
 export function netherSpawns(biome) {
   return Object.hasOwn(NETHER_SPAWNS, biome) ? NETHER_SPAWNS[biome] : NETHER_SPAWNS.desert_fournaise;
 }
 
 /**
- * Espèce de la Fournaise qui apparaît en (biome, structures). `structures` : noms rendus par
+ * Espèce d’ᾍδης qui apparaît en (biome, structures). `structures` : noms rendus par
  * `world.generator.structuresAt` (citadelle, bastion…), ou rien.
  */
 export function pickNetherType(biome, structures = null, rng = Math.random) {
@@ -281,7 +281,7 @@ export function pickNetherType(biome, structures = null, rng = Math.random) {
   return weighted(netherSpawns(biome), rng);
 }
 
-/** Taille d'un groupe de la Fournaise : [min, max]. */
+/** Taille d'un groupe d’ᾍδης : [min, max]. */
 export function netherGroupSize(type) {
   switch (type) {
     case 'groinard_zombifie': case 'groinard': case 'sanglier_ardent': return [2, 4];
@@ -293,7 +293,7 @@ export function netherGroupSize(type) {
 }
 
 /**
- * Une créature de la Fournaise peut-elle apparaître les pieds en (x, y, z) ? Sur un bloc solide, au sec
+ * Une créature d’ᾍδης peut-elle apparaître les pieds en (x, y, z) ? Sur un bloc solide, au sec
  * (jamais dans la lave), et sans lumière de bloc forte pour les espèces qui la craignent.
  */
 export function canSpawnNetherAt(reader, x, y, z, spec) {

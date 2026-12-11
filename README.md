@@ -123,7 +123,7 @@ polices Space Grotesk (titres) et Inter. Le code est dans `src/ui/` :
 | Statistiques (`Stats.js`) | Temps de jeu, distance, blocs cassés et posés, créatures, objets ramassés… par monde |
 | HUD (`Hud.js`) | Horloge jour / nuit, boussole, titre du biome traversé, messages empilés, objets ramassés, vignette de santé basse |
 | Créatif | Recherche toujours active, catégories en colonne (bois, fleurs, décoration…), récents, favoris, grille qui défile, fiche de l’objet (prendre ×1 / ×64), 1–9 en survol pour ranger dans la barre |
-| Œufs d’apparition | Catégorie « Créatures » du Créatif : un œuf par créature (surface, Fournaise, Ελίζ). Clic droit sur un bloc : elle apparaît sur la face visée ; sur une créature de la même espèce : un petit |
+| Œufs d’apparition | Catégorie « Créatures » du Créatif : un œuf par créature (surface, ᾍδης, Ελίζ). Clic droit sur un bloc : elle apparaît sur la face visée ; sur une créature de la même espèce : un petit |
 | Inventaire, établi, fourneau, coffre | Même logique qu’avant, nouvel habillage |
 | Mort | Cause, temps de survie, jour, position ; réapparaître ou revenir au menu |
 
@@ -162,7 +162,7 @@ génération et maillage dans des Web Workers.
 **Jalon 3 et au-delà** (déjà fusionné) : blocs non cubiques (escaliers, dalles, portes, barrières, fleurs), eau et
 lave qui coulent, gravité du sable, cultures, lit, armures, commandes (`/aide`), difficulté, 20 nouvelles créatures
 avec élevage et tonte, explosions, 25 biomes avec villages, mines, carrières, puits de mine et donjons, sons et musique synthétisés, particules,
-et deux autres dimensions reliées par des portails : la **Fournaise** et **Ελίζ**.
+et deux autres dimensions reliées par des portails : **ᾍδης** et **Ελίζ**.
 
 **Pas encore fait** : multijoueur, expérience et enchantements, potions, pêche, mise en ligne publique.
 
@@ -182,7 +182,7 @@ Il y a à peu près une carrière et un puits de mine tous les 500 blocs (selon 
 
 ## Météo
 
-Le temps change tout seul en surface (jamais dans la Fournaise ni à Ελίζ) : de longues périodes de beau temps, puis
+Le temps change tout seul en surface (jamais dans ᾍδης ni à Ελίζ) : de longues périodes de beau temps, puis
 des averses de 3 à 9 minutes, dont un tiers tournent à l'orage. Tout arrive progressivement : le ciel se couvre et
 la lumière baisse avant les premières gouttes, l'averse respire (rafales, accalmies), la pluie cesse avant que le
 ciel ne se dégage.
@@ -416,15 +416,15 @@ Code : `src/world/EliseCity.js` ; tests : `tests/elise-ville.test.js`.
 ## Ελίζ : des raisons d'y aller
 
 La dimension du droit (portail de bibliothèques ouvert au marteau de juge) a ses ressources, ses lieux à explorer
-et ses défis. Ce n'est pas la fin du jeu : on y vient après la Fournaise, et la dimension des dragons reste à venir.
+et ses défis. Ce n'est pas la fin du jeu : on y vient après ᾍδης, et la dimension des dragons reste à venir.
 
-**Progression** : surface (fer, puis diamants) → Fournaise (bâton de flambeur, gabarit d'équitine des bastions) →
+**Progression** : surface (fer, puis diamants) → ᾍδης (bâton de flambeur, gabarit d'équitine des bastions) →
 marteau de juge (tête de diamant, manche en bâton de flambeur) → Ελίζ (équitine, mandats, Grand Contentieux).
-Le Flétrisseur (Fournaise) et le Grand Contentieux (Ελίζ) ont chacun leur succès.
+Le Flétrisseur (ᾍδης) et le Grand Contentieux (Ελίζ) ont chacun leur succès.
 
 | Ajout | Détail |
 | --- | --- |
-| **Équitine** | Le minerai le plus rare du jeu : vert pâle et lumineux, en petits filons sous Y = 0 seulement, sous la ville d'Ελίζ (2 à 3 blocs par chunk, pioche en diamant). À la table de forge, gabarit d'équitine (bastions de la Fournaise) + objet en diamant + éclat → le même objet en équitine, bien plus endurant ; bloc d'équitine lumineux |
+| **Équitine** | Le minerai le plus rare du jeu : vert pâle et lumineux, en petits filons sous Y = 0 seulement, sous la ville d'Ελίζ (2 à 3 blocs par chunk, pioche en diamant). À la table de forge, gabarit d'équitine (bastions d’ᾍδης) + objet en diamant + éclat → le même objet en équitine, bien plus endurant ; bloc d'équitine lumineux |
 | **Salles d'audience** | Chaque palais de justice s'ouvre par une grande porte : tapis rouge, bancs, estrade et pupitre du juge, **barre du tribunal**, rayonnages, coffre du greffe |
 | **Archives souterraines** | Un escalier descend sous chaque palais : rayonnages dans le noir (piles de dossiers et vices de procédure y rôdent), toiles, un éclat d'équitine très rare dans les murs, trois coffres d'archives et, au centre, la **salle des scellés** (meilleur butin, parfois un gabarit d'équitine) |
 | **Mandats du juge** | Clic droit sur un juge avec un dossier : il délivre un **mandat d'arrêt** et un **prévenu en fuite** apparaît en ville (40 à 72 blocs). Mandat en main, sa distance et sa direction s'affichent. Il détale mais s'essouffle après 10 s ; les gendarmes le poursuivent aussi. Sa **pièce à conviction** rapportée à un juge : émeraudes, parfois un éclat d'équitine ou un texte juridique. Répétable |
@@ -486,7 +486,7 @@ Code : `src/world/AbyssGenerator.js`, `src/world/abyssTextures.js`, `src/entity/
 ## Dragons
 
 Cinq dragons hostiles, prévus pour une dimension à venir. **Ils n'apparaissent pas encore naturellement**
-(ni en surface, ni dans la Fournaise, ni dans Ελίζ) : on les fait venir avec leur œuf d'apparition du Créatif.
+(ni en surface, ni dans ᾍδης, ni dans Ελίζ) : on les fait venir avec leur œuf d'apparition du Créatif.
 
 | Dragon | Comportement |
 | --- | --- |

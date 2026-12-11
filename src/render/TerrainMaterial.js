@@ -2690,7 +2690,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               if (part == 0.0 && (p.x == 12.0 || p.x == 3.0) && p.y >= 11.0 && p.y <= 12.0) { col = vec3(0.3); detail = 1.0; }
             }
           } else if (bPat == P_GLASS && bVar > 39.5) {
-            // Balise : cœur de cristal (10 pixels) où brûle l'étoile de la Fournaise. Liseré de facettes sarcelle
+            // Balise : cœur de cristal (10 pixels) où brûle l'étoile d’ᾍδης. Liseré de facettes sarcelle
             // au bord, dégradé cyan qui blanchit vers le centre, étoile à quatre branches blanche qui respire,
             // reflets en diagonale et éclats qui scintillent au hasard.
             float dx = p.x - 7.5, dy = p.y - 7.5;
@@ -3003,7 +3003,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float n = fbm(rot * (q + warp) + vec2(t * 0.15, -t * 0.25));
             float band = sin(n * 14.0 - t * 2.4) * 0.5 + 0.5;
             float v = n * 0.7 + band * 0.3;
-            // Teinte du bloc : violet pour la Fournaise, vert clair pour Ελίζ.
+            // Teinte du bloc : violet pour ᾍδης, vert clair pour Ελίζ.
             vec3 pc = diffuseColor.rgb;
             col = mix(pc * 0.33, pc * 1.08, smoothstep(0.3, 0.75, v));
             if (band > 0.93 && n > 0.45) col = mix(pc, vec3(1.0), 0.55);
