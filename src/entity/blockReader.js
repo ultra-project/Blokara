@@ -47,6 +47,7 @@ export class BlockReader {
   constructor(world) {
     this.world = world;
     this.fast = world.chunks instanceof Map;
+    this.lookup = (x, y, z) => this.get(x, y, z); // même lecture, en fonction libre
     this.reset();
   }
 

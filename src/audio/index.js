@@ -15,6 +15,7 @@ import { Ambience } from './ambience.js';
 import { MusicDirector } from './music.js';
 import { Surroundings } from './surroundings.js';
 import { WaterfallFX } from '../render/waterfalls.js';
+import { BubbleColumnFX } from '../render/bubbleColumns.js';
 import { buildMaterialTable } from './materials.js';
 import { bindSoundEvents } from './sounds.js';
 import { clickSound } from './synth.js';
@@ -44,6 +45,8 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
   const particles = new ParticleSystem({ scene, world, cycle, capacity: maxParticles });
   // Embruns des cascades, et chute la plus proche pour son grondement (ambience.js).
   const waterfalls = new WaterfallFX({ world, particles, around });
+  // Colonnes de bulles du sable des âmes, et la plus proche pour leur bouillonnement (ambience.js).
+  const bubbleColumns = new BubbleColumnFX({ world, particles, around, player });
 
   // Tourne-disque : le disque inséré joue son morceau, composé d'après son ambiance et sa graine,
   // ou, pour un disque enregistré (`disc.src`), son fichier audio, lu en flux depuis le tourne-disque.
@@ -120,12 +123,13 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
 
     particles.emitAmbient(dt, around, eye, env.headInWater);
     waterfalls.update(dt, eye);
+    bubbleColumns.update(dt, eye);
     particles.update(dt);
     stats.updateMs += (performance.now() - t0 - stats.updateMs) * 0.05;
   }
 
   const audio = {
-    engine, music, ambience, around, stats, waterfalls, discFx,
+    engine, music, ambience, around, stats, waterfalls, bubbleColumns, discFx,
     /** Catégories de volume : 'general', 'musique', 'blocs', 'creatures', 'joueur', 'ambiance'. */
     categories: engine.categories,
     setVolume: (category, value) => engine.setVolume(category, value),

@@ -59,6 +59,7 @@ export class Chunk {
   applyMesh(mesh, materials) {
     this.disposeMeshes();
     this.falls = mesh.falls ?? null; // pieds des chutes d'eau et de lave (render/waterfalls.js)
+    this.vents = mesh.vents ?? null; // colonnes de bulles du sable des âmes (render/bubbleColumns.js)
     this.solidMesh = makeMesh(mesh.solid, materials.solid);
     this.waterMesh = makeMesh(mesh.water, materials.water);
     if (this.solidMesh) {

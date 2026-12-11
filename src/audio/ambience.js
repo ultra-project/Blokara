@@ -127,6 +127,29 @@ export function bubblesSound(ctx, out, t) {
   return time - t + 0.1;
 }
 
+/**
+ * Colonne de bulles du sable des âmes : un chapelet serré de bulles qui montent (leur note grimpe)
+ * sur un gargouillis sourd.
+ */
+export function columnSound(ctx, out, t) {
+  noise(ctx, t, 0.35).connect(filter(ctx, 'bandpass', rand(220, 380), 3)).connect(envAD(ctx, t, 0.04, 0.3, 0.35)).connect(out);
+  const n = 5 + Math.floor(Math.random() * 7);
+  let time = t + rand(0, 0.03);
+  for (let i = 0; i < n; i++) {
+    bubble(ctx, out, time, rand(320, 620) * (1 + i * 0.06), rand(0.12, 0.26));
+    time += rand(0.018, 0.06);
+  }
+  return time - t + 0.12;
+}
+
+/** Grosse bulle qui crève la surface : « bloop » grave qui remonte, et un petit clapot. */
+export function bloopSound(ctx, out, t) {
+  const f = rand(150, 240);
+  sweepOsc(ctx, t, 'sine', f, f * rand(2.4, 3.2), 0.11).connect(envAD(ctx, t, 0.006, 0.12, 0.42)).connect(out);
+  noise(ctx, t + 0.07, 0.16).connect(filter(ctx, 'bandpass', rand(1400, 2600), 1.5)).connect(envAD(ctx, t + 0.07, 0.004, 0.12, 0.16)).connect(out);
+  return 0.35;
+}
+
 // --- Nappes en boucle et déclenchement -----------------------------------------------------------
 
 const smooth = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
@@ -152,7 +175,8 @@ export class Ambience {
     this.gust = 0.5;
     this.gustTimer = 0;
     // Délais avant le prochain événement de chaque famille (secondes).
-    this.next = { drip: rand(2, 6), deep: rand(25, 60), bird: rand(2, 6), cricket: rand(1, 3), lava: 1, bubbles: 1, fire: 0.5 };
+    this.next = { drip: rand(2, 6), deep: rand(25, 60), bird: rand(2, 6), cricket: rand(1, 3), lava: 1, bubbles: 1, fire: 0.5, column: 0.2 };
+    this.lastBloop = 0;
     engine.onStart(() => this.build());
   }
 
@@ -259,6 +283,28 @@ export class Ambience {
       nodes.water.gain.setTargetAtTime(L.water, now, 0.15);
       nodes.fall.gain.setTargetAtTime(L.fall, now, 0.6);
       nodes.waterBand.frequency.setTargetAtTime(300 + 250 * this.gust, now, 2);
+    }
+
+    // Colonne de bulles du sable des âmes la plus proche (render/bubbleColumns.js) : bouillonnement
+    // continu au point de la colonne le plus proche, « bloop » quand une grosse bulle crève la surface.
+    const col = around.column;
+    if (col && col.distance < 20) {
+      if ((next.column -= dt) <= 0) {
+        next.column = rand(0.12, 0.3) * (1 + col.distance / 6);
+        const y = Math.max(col.y, Math.min(col.surface, engine.listenerPos.y));
+        engine.play('ambiance:colonne', columnSound, null, {
+          category: 'ambiance', priority: 0, gain: underwater ? 0.65 : 0.4, maxDistance: 20,
+          x: col.x + rand(-0.3, 0.3), y, z: col.z + rand(-0.3, 0.3),
+        });
+      }
+      if (col.bloop !== this.lastBloop) {
+        this.lastBloop = col.bloop;
+        if (col.open && col.distance < 16) {
+          engine.play('ambiance:bloop', bloopSound, null, {
+            category: 'ambiance', priority: 0, gain: 0.55, maxDistance: 18, x: col.x, y: col.surface, z: col.z,
+          });
+        }
+      }
     }
 
     // Événements aléatoires.

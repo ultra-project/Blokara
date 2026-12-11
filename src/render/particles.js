@@ -11,8 +11,10 @@ import { getItem } from '../items/items.js';
 /**
  * Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle), rune.
  * Rune : glyphe pixelisé de 5×5 cases ; la partie décimale de la forme choisit le glyphe (voir rune()).
+ * Bulle carrée : bulle en pixel art (cadre de 8×8 cases aux coins coupés, reflet en haut à gauche).
+ * Âme : visage d'âme en pixel art (deux yeux et une bouche creusés dans un carré pâle qui luit).
  */
-export const SHAPE = { SQUARE: 0, SOFT: 1, HEART: 2, BUBBLE: 3, GLOW: 4, RUNE: 5 };
+export const SHAPE = { SQUARE: 0, SOFT: 1, HEART: 2, BUBBLE: 3, GLOW: 4, RUNE: 5, CUBE_BUBBLE: 6, SOUL: 7 };
 
 /** Forme « rune » avec le glyphe n (0..63, tiré au hasard si absent). */
 export function rune(n = Math.floor(Math.random() * 64)) {
@@ -47,6 +49,7 @@ export class ParticlePool {
     this.gravity = new Float32Array(capacity);
     this.drag = new Float32Array(capacity);
     this.flags = new Uint8Array(capacity);
+    this.spin = new Float32Array(capacity); // rad/s : la vitesse horizontale tourne (trajectoire en hélice)
     /** (x, y, z) → vrai si ce point est dans l'eau ; fourni par le système (bulles). */
     this.inWater = null;
   }
@@ -55,7 +58,7 @@ export class ParticlePool {
    * Fait naître une particule ; retourne son indice. Pool plein : la plus ancienne place du
    * tour est écrasée (le nombre de particules ne dépasse jamais la capacité).
    */
-  spawn(x, y, z, vx, vy, vz, life, size, r, g, b, alpha = 1, shape = 0, gravity = 0, drag = 0, flags = 0, grow = 0) {
+  spawn(x, y, z, vx, vy, vz, life, size, r, g, b, alpha = 1, shape = 0, gravity = 0, drag = 0, flags = 0, grow = 0, spin = 0) {
     if (this.density < 1 && Math.random() >= this.density) return -1;
     let i;
     if (this.count < this.capacity) i = this.count++;
@@ -68,7 +71,7 @@ export class ParticlePool {
     this.info[i * 2] = size; this.info[i * 2 + 1] = shape;
     this.life[i] = life; this.maxLife[i] = life;
     this.size[i] = size; this.grow[i] = grow; this.alpha[i] = alpha;
-    this.gravity[i] = gravity; this.drag[i] = drag; this.flags[i] = flags;
+    this.gravity[i] = gravity; this.drag[i] = drag; this.flags[i] = flags; this.spin[i] = spin;
     return i;
   }
 
@@ -85,6 +88,7 @@ export class ParticlePool {
     this.life[i] = this.life[j]; this.maxLife[i] = this.maxLife[j];
     this.size[i] = this.size[j]; this.grow[i] = this.grow[j]; this.alpha[i] = this.alpha[j];
     this.gravity[i] = this.gravity[j]; this.drag[i] = this.drag[j]; this.flags[i] = this.flags[j];
+    this.spin[i] = this.spin[j];
   }
 
   clear() {
@@ -96,13 +100,20 @@ export class ParticlePool {
    * Avance la simulation. `world` (optionnel) : { isSolidAt(x, y, z) } pour les rebonds.
    */
   update(dt, world = null) {
-    const { position, velocity, color, info, life, maxLife, size, grow, alpha, gravity, drag, flags } = this;
+    const { position, velocity, color, info, life, maxLife, size, grow, alpha, gravity, drag, flags, spin } = this;
     for (let i = this.count - 1; i >= 0; i--) {
       life[i] -= dt;
       if (life[i] <= 0) { this.kill(i); continue; }
       const p = i * 3;
       const f = flags[i];
       let vx = velocity[p], vy = velocity[p + 1] - gravity[i] * dt, vz = velocity[p + 2];
+      if (spin[i] !== 0) {
+        // Hélice : la vitesse horizontale tourne autour de la verticale (cercle de rayon |v| / spin).
+        const c = Math.cos(spin[i] * dt), s = Math.sin(spin[i] * dt);
+        const rx = vx * c - vz * s;
+        vz = vx * s + vz * c;
+        vx = rx;
+      }
       if (drag[i] > 0) {
         const k = Math.max(0, 1 - drag[i] * dt);
         vx *= k; vy *= k; vz *= k;
@@ -179,6 +190,28 @@ const FRAGMENT = /* glsl */ `
       float d = max(0.0, 1.0 - length(p)); // lueur : cœur très clair qui déclenche le bloom
       a *= d;
       rgb *= 1.0 + 2.0 * d * d;
+    } else if (vShape > 5.995) {
+      // Bulle carrée (6) et âme (7) : pixel art sur une grille de 8×8 cases.
+      vec2 c = floor(gl_PointCoord * 8.0);
+      vec2 m = min(c, 7.0 - c);                 // distance au bord, en cases
+      float edge = min(m.x, m.y);
+      float corner = step(m.x + m.y, 0.5);      // coins coupés : la bulle reste ronde… en carré
+      if (corner > 0.5) discard;
+      if (vShape < 6.5) {
+        float rim = clamp(step(edge, 0.5) + step(m.x + m.y, 2.5) * step(edge, 1.5), 0.0, 1.0); // cadre et coins intérieurs
+        float shine = step(abs(c.x - 2.0) + abs(c.y - 2.0), 0.5) + step(abs(c.x - 3.0) + abs(c.y - 2.0), 0.5)
+                    + step(abs(c.x - 2.0) + abs(c.y - 3.0), 0.5);
+        float glint = step(abs(c.x - 5.0) + abs(c.y - 5.0), 0.5);
+        a *= clamp(rim * 0.85 + shine + glint * 0.5 + 0.12, 0.0, 1.0);
+        rgb *= 1.0 + 0.6 * clamp(shine + glint, 0.0, 1.0) - 0.15 * rim;
+      } else {
+        // Âme : carré pâle qui luit, yeux et bouche sombres, halo plus clair au bord.
+        float eyes = step(abs(c.y - 3.0), 0.5) * (step(abs(c.x - 2.0), 0.5) + step(abs(c.x - 5.0), 0.5));
+        float mouth = step(abs(c.y - 5.0), 0.5) * step(abs(c.x - 3.5), 1.0);
+        float hollow = clamp(eyes + mouth, 0.0, 1.0);
+        rgb = mix(rgb * (1.2 + 0.6 * step(edge, 0.5)), rgb * 0.12, hollow);
+        a *= mix(0.55 + 0.45 * step(0.5, edge), 0.95, hollow);
+      }
     } else {
       // Rune : glyphe de 5×5 cases, symétrique (moitié gauche miroir de la droite), toujours relié par
       // un trait central ; halo pâle autour des cases allumées pour la lueur magique.
