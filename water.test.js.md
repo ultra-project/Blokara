@@ -1,12 +1,12 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # water.test.js
@@ -17,7 +17,7 @@ tags:
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[LAVA_FALLING]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[PAD]] - `imports` [EXTRACTED]
+- [[PAD_1]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[WATER_FALLING]] - `imports` [EXTRACTED]
@@ -31,11 +31,11 @@ tags:
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
-- [[cache]] - `contains` [EXTRACTED]
+- [[cache_3]] - `contains` [EXTRACTED]
 - [[chunk()]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[createWaterMaterial()]] - `calls` [EXTRACTED]
-- [[g]] - `contains` [EXTRACTED]
+- [[g_1]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[waterfallLevel()]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

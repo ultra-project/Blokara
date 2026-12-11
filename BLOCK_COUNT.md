@@ -24,5 +24,6 @@ tags:
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
+- [[worldbubbleColumns.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

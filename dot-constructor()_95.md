@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "weather.js"
-location: "L211"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

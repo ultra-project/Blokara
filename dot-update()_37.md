@@ -1,22 +1,23 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L312"
+community: "simulation-hooks.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/simulation-hooksjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "bubble-columns.test.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/bubble-columnstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[BubbleColumnFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

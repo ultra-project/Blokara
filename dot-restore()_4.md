@@ -1,18 +1,23 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "weather.js"
-location: "L413"
+community: "merveilles.js"
+location: "L1968"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/merveillesjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_3]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-clear()]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

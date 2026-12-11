@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "heldItem.js"
+community: "mannequin.test.js"
 location: "L2427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/mannequintestjs
 ---
 
 # iconBoxes()
@@ -20,4 +20,4 @@ tags:
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

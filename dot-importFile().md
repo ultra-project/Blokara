@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[dot-constructor()_155]] - `calls` [EXTRACTED]
+- [[dot-constructor()_156]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

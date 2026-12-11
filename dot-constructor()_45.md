@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ChunkWriter"
-location: "L189"
+community: "AvoidPlayerGoal"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/AvoidPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_8]] - `calls` [INFERRED]
+- [[dot-set()_7]] - `calls` [INFERRED]
 - [[beetSprite()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[potatoSprite()]] - `calls` [EXTRACTED]

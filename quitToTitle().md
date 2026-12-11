@@ -1,21 +1,21 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
+community: "Menus.js"
 location: "L731"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Menusjs
 ---
 
 # quitToTitle()
 
 ## Connections
-- [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-show()_5]] - `calls` [INFERRED]
+- [[dot-setReady()_1]] - `calls` [INFERRED]
+- [[dot-show()_4]] - `calls` [INFERRED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Menusjs

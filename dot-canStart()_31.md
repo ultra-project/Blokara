@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L142"
+community: "ChaseGoal"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/ChaseGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

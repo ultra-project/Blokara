@@ -1,21 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L66"
+community: "ItemPreview"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_1]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

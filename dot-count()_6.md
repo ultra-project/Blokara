@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L87"
+community: "AchievementsView.js"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/AchievementsViewjs
 ---
 
 # .count()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

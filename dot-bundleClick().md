@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
-- [[insertInto()_1]] - `calls` [EXTRACTED]
+- [[insertInto()]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[takeOut()]] - `calls` [EXTRACTED]
 

@@ -1,21 +1,20 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L470"
+community: "blockAnimations.test.js"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_4]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

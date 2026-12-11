@@ -1,25 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: ".shatter"
-location: "L386"
+community: "FugitiveGoal"
+location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shatter
+  - community/FugitiveGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-brewBubble()]] - `calls` [EXTRACTED]
-- [[dot-campfireFx()]] - `calls` [EXTRACTED]
-- [[dot-cauldronFx()]] - `calls` [EXTRACTED]
-- [[dot-emptied()]] - `calls` [EXTRACTED]
-- [[dot-lecternFx()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
-- [[dot-toss()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_2]] - `calls` [EXTRACTED]
+- [[dot-canStart()_3]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shatter
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

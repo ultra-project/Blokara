@@ -12,7 +12,7 @@ tags:
 # .eliseCamera()
 
 ## Connections
-- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-once()_1]] - `calls` [EXTRACTED]
 - [[dot-placePlayer()]] - `calls` [EXTRACTED]
 - [[dot-updateElise()_1]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]

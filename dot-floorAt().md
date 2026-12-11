@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator"
+community: "hash2D"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/hash2D
 ---
 
 # .floorAt()
@@ -17,4 +17,4 @@ tags:
 - [[dot-getHeight()_3]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

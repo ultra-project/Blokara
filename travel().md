@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
+community: "main.js"
 location: "L917"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/mainjs
 ---
 
 # travel()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/mainjs

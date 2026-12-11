@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "FLAG"
-location: "L82"
+community: "explosifs.test.js"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/explosifstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
-- [[dot-light()_1]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_11]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

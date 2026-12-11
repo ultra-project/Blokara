@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "buildModel"
+community: "AvatarPreview.js"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/AvatarPreviewjs
 ---
 
 # .prepare()
@@ -17,4 +17,4 @@ tags:
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

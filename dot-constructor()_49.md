@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "introWater.js"
-location: "L20"
+community: "LucineGoal"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-start()_15]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

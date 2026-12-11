@@ -12,10 +12,10 @@ members: 21
 - [[CAMPFIRE_COOK_TICKS]] - code - src/gameplay/fonctionnels.js
 - [[COMPARATOR_READERS]] - code - src/gameplay/voltite-machines.js
 - [[SOFT]] - code - src/gameplay/fonctionnels.js
-- [[addToCampfire()]] - code - src/gameplay/fonctionnels.js
 - [[box()]] - code - src/gameplay/fonctionnels.js
-- [[consume()_1]] - code - src/gameplay/fonctionnels.js
-- [[def()_2]] - code - src/gameplay/fonctionnels.js
+- [[cauldronUse()]] - code - src/gameplay/fonctionnels.js
+- [[consume()]] - code - src/gameplay/fonctionnels.js
+- [[def()]] - code - src/gameplay/fonctionnels.js
 - [[drop()]] - code - src/gameplay/fonctionnels.js
 - [[face6()]] - code - src/gameplay/fonctionnels.js
 - [[fonctionnels.js]] - code - src/gameplay/fonctionnels.js
@@ -38,21 +38,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_mobilier.js]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_mannequin.js]]
-- 2 edges to [[_COMMUNITY_blocs.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 7 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_mannequin.test.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[fonctionnels.js]] - degree 50, connects to 11 communities
-- [[addToCampfire()]] - degree 3, connects to 2 communities
-- [[def()_2]] - degree 4, connects to 1 community
+- [[fonctionnels.js]] - degree 50, connects to 10 communities
+- [[cauldronUse()]] - degree 4, connects to 2 communities
 - [[heldItem()]] - degree 3, connects to 1 community
 - [[solidBoxes()]] - degree 3, connects to 1 community
+- [[CAMPFIRE_COOK_TICKS]] - degree 2, connects to 1 community

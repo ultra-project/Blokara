@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Body.js"
+community: "Fireball"
 location: "L642"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/Fireball
 ---
 
 # .shootArrow()
@@ -18,4 +18,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[aimArrow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "species.js"
+community: "items.js"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/itemsjs
 ---
 
 # NETHER_SPAWNS
@@ -16,4 +16,4 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

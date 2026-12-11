@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "FLAG"
-location: "L22"
+community: "particles.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/particlesjs
 ---
 
 # FLAG
 
 ## Connections
-- [[Weather.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
@@ -27,6 +27,7 @@ tags:
 - [[passageFX.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[potionFX.js]] - `imports` [EXTRACTED]
+- [[renderbubbleColumns.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
@@ -35,4 +36,4 @@ tags:
 - [[weaponFX.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/particlesjs

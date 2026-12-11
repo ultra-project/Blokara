@@ -12,7 +12,7 @@ tags:
 # .foundation()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-inside()]] - `calls` [EXTRACTED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 

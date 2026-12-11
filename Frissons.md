@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-behind()]] - `method` [EXTRACTED]
-- [[dot-constructor()_117]] - `method` [EXTRACTED]
+- [[dot-constructor()_83]] - `method` [EXTRACTED]
 - [[dot-darkAt()]] - `method` [EXTRACTED]
 - [[dot-drawVignette()]] - `method` [EXTRACTED]
-- [[dot-play()_2]] - `method` [EXTRACTED]
+- [[dot-play()]] - `method` [EXTRACTED]
 - [[dot-scream()]] - `method` [EXTRACTED]
 - [[dot-setOptions()]] - `method` [EXTRACTED]
-- [[dot-update()_33]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

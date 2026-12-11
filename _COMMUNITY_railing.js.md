@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 29
 ---
 
 # railing.js
 
-**Members:** 36 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[CF]] - code - src/world/railing.js
@@ -25,22 +25,15 @@ members: 36
 - [[decodeRailing()]] - code - src/world/railing.js
 - [[faceIndex()]] - code - src/world/railing.js
 - [[isRailing()]] - code - src/world/railing.js
-- [[partGrain()]] - code - src/world/railing.js
 - [[perpendicular()]] - code - src/world/railing.js
-- [[pushRailing()]] - code - src/world/mesher.js
-- [[pushRailingBoxes()]] - code - src/world/mesher.js
 - [[rail()]] - code - tests/rampes-escalier.test.js
 - [[railing.js]] - code - src/world/railing.js
 - [[railingBoxes()]] - code - src/world/railing.js
-- [[railingEdges()]] - code - src/world/railing.js
-- [[railingFaceVariant()]] - code - src/world/mesher.js
 - [[railingShape()]] - code - src/world/railing.js
-- [[railingStyle()]] - code - src/world/railing.js
 - [[rampes-escalier.test.js]] - code - tests/rampes-escalier.test.js
 - [[rotDir()]] - code - src/world/railing.js
 - [[slopeStair()]] - code - src/world/railing.js
 - [[stair]] - code - tests/rampes-escalier.test.js
-- [[texSetOf()]] - code - src/world/blockTextures.js
 - [[world()]] - code - tests/rampes-escalier.test.js
 - [[xformDir()]] - code - src/world/railing.js
 - [[xformPoint()]] - code - src/world/railing.js
@@ -53,16 +46,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_mesher.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_rampesEscalier.js]]
-- 2 edges to [[_COMMUNITY_buildChunkMesh]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
+- 10 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[rampes-escalier.test.js]] - degree 16, connects to 3 communities
-- [[pushRailing()]] - degree 7, connects to 3 communities
-- [[pushRailingBoxes()]] - degree 5, connects to 3 communities
-- [[railing.js]] - degree 31, connects to 2 communities
-- [[texSetOf()]] - degree 3, connects to 2 communities
+- [[rampes-escalier.test.js]] - degree 16, connects to 5 communities
+- [[railing.js]] - degree 31, connects to 3 communities
+- [[railingBoxes()]] - degree 10, connects to 1 community
+- [[railingShape()]] - degree 7, connects to 1 community
+- [[rail()]] - degree 2, connects to 1 community

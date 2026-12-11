@@ -12,8 +12,8 @@ tags:
 # .startSwing()
 
 ## Connections
-- [[dot-constructor()_146]] - `calls` [EXTRACTED]
-- [[dot-update()_48]] - `calls` [EXTRACTED]
+- [[dot-constructor()_130]] - `calls` [EXTRACTED]
+- [[dot-update()_46]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerView

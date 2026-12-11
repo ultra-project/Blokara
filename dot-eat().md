@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".addExhaustion"
+community: "Vitals"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/addExhaustion
+  - community/Vitals
 ---
 
 # .eat()
@@ -16,4 +16,4 @@ tags:
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/addExhaustion
+#graphify/code #graphify/EXTRACTED #community/Vitals

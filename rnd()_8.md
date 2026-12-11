@@ -1,19 +1,24 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "WaterfallFX"
-location: "L15"
+community: "commerce.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/commercejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[waterfalls.js]] - `contains` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-heatBand()]] - `calls` [EXTRACTED]
+- [[dot-land()]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/commercejs

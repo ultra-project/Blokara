@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "three"
+community: "TerrainMaterial.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/TerrainMaterialjs
 ---
 
 # TerrainMaterial.js
@@ -19,7 +19,7 @@ tags:
 - [[LOG_WOODS]] - `imports` [EXTRACTED]
 - [[LOG_WOOD_COUNT]] - `contains` [EXTRACTED]
 - [[LOG_WOOD_LIST]] - `contains` [EXTRACTED]
-- [[PATTERNS]] - `imports` [EXTRACTED]
+- [[PATTERNS_1]] - `imports` [EXTRACTED]
 - [[PATTERN_DEFINES]] - `contains` [EXTRACTED]
 - [[SPRITE_COUNT]] - `imports` [EXTRACTED]
 - [[SPRITE_TILE]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[weatherUniforms()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

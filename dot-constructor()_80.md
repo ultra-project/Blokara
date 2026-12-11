@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "Goal"
-location: "L180"
+community: "treeFall.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/treeFalljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

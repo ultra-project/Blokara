@@ -1,17 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "audio.test.js"
-location: "L73"
+community: "AvatarPreview.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/AvatarPreviewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

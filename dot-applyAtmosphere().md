@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "weather.js"
+community: "Weather"
 location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/Weather
 ---
 
 # .applyAtmosphere()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_36]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/Weather

@@ -10,8 +10,8 @@ members: 42
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
 - [[dot-close()_5]] - code - src/ui/WorldMap.js
-- [[dot-constructor()_109]] - code - src/ui/Minimap.js
-- [[dot-constructor()_110]] - code - src/ui/WorldMap.js
+- [[dot-constructor()_98]] - code - src/ui/Minimap.js
+- [[dot-constructor()_99]] - code - src/ui/WorldMap.js
 - [[dot-drawBase()]] - code - src/ui/WorldMap.js
 - [[dot-drawTarget()]] - code - src/ui/WorldMap.js
 - [[dot-fillPreviews()]] - code - src/ui/WorldMap.js
@@ -27,8 +27,8 @@ members: 42
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_30]] - code - src/ui/Minimap.js
-- [[dot-update()_31]] - code - src/ui/WorldMap.js
+- [[dot-update()_31]] - code - src/ui/Minimap.js
+- [[dot-update()_32]] - code - src/ui/WorldMap.js
 - [[AIR_COLOR]] - code - src/ui/Minimap.js
 - [[CANOPY]] - code - src/ui/mapPreview.js
 - [[MAP_ZOOM]] - code - src/ui/WorldMap.js
@@ -59,16 +59,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[minimap.test.js]] - degree 21, connects to 4 communities
+- [[minimap.test.js]] - degree 21, connects to 5 communities
+- [[Minimap.js]] - degree 18, connects to 3 communities
+- [[mapPreview.js]] - degree 16, connects to 3 communities
 - [[WorldMap.js]] - degree 15, connects to 3 communities
-- [[Minimap.js]] - degree 18, connects to 2 communities
-- [[mapPreview.js]] - degree 16, connects to 2 communities
 - [[WorldMap]] - degree 15, connects to 1 community

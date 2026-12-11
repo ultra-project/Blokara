@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "obtention.test.js"
+community: "crafting.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/craftingjs
 ---
 
 # TRIAL
@@ -15,4 +15,4 @@ tags:
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

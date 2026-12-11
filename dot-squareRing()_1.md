@@ -1,28 +1,21 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "StationAnimations"
-location: "L670"
+community: "PotionFX"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/PotionFX
 ---
 
 # .squareRing()
 
 ## Connections
-- [[dot-campfireFx()]] - `calls` [EXTRACTED]
-- [[dot-cauldronFx()]] - `calls` [EXTRACTED]
-- [[dot-emptied()]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
-- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
-- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
-- [[dot-stepBell()]] - `calls` [EXTRACTED]
-- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
-- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
-- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
-- [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-brewLonger()]] - `calls` [EXTRACTED]
+- [[dot-brewStronger()]] - `calls` [EXTRACTED]
+- [[dot-onGust()]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/PotionFX

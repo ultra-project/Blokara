@@ -12,7 +12,7 @@ tags:
 # .save()
 
 ## Connections
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-tick()_38]] - `calls` [EXTRACTED]
 - [[dot-unlock()]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]
 

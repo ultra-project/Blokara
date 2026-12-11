@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Mob.js"
+community: "buildGoals"
 location: "L312"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/buildGoals
 ---
 
 # Faune réelle
@@ -16,4 +16,4 @@ tags:
 - [[Faune marine]] - `contains` [EXTRACTED]
 - [[quadAnimal()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Mobjs
+#graphify/document #graphify/EXTRACTED #community/buildGoals

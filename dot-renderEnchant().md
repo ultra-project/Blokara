@@ -12,7 +12,7 @@ tags:
 # .renderEnchant()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]

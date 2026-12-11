@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "rampesEscalier.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesEscalierjs
+  - community/behaviorsjs
 ---
 
 # rampesEscalier.js
@@ -33,9 +33,9 @@ tags:
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[rot()]] - `contains` [EXTRACTED]
+- [[rot()_1]] - `contains` [EXTRACTED]
 - [[rotateBox()]] - `imports` [EXTRACTED]
 - [[strips()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

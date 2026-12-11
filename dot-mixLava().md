@@ -12,7 +12,7 @@ tags:
 # .mixLava()
 
 ## Connections
-- [[dot-get()_7]] - `calls` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 

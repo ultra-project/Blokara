@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "crafting.js"
+community: "BLOCK_DEFS"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/BLOCK_DEFS
 ---
 
 # smeltResult()
@@ -35,4 +35,4 @@ tags:
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

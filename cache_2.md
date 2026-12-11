@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L15"
+community: "items/icons.js"
+location: "L2570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/items/iconsjs
 ---
 
 # cache
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

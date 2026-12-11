@@ -1,17 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "species.js"
-location: "L21"
+community: "getItem"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

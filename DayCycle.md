@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clockText()]] - `method` [EXTRACTED]
-- [[dot-constructor()_40]] - `method` [EXTRACTED]
+- [[dot-constructor()_19]] - `method` [EXTRACTED]
 - [[dot-dayFraction()]] - `method` [EXTRACTED]
 - [[dot-moonPhase()]] - `method` [EXTRACTED]
 - [[dot-ticks()]] - `method` [EXTRACTED]

@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Goal"
-location: "L31"
+community: "AchievementsView.js"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/AchievementsViewjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-whistle()]] - `calls` [EXTRACTED]
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()_3]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

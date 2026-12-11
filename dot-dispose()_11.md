@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "PotionFX"
-location: "L430"
+community: "Weather"
+location: "L828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/Weather
 ---
 
 # .dispose()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/Weather

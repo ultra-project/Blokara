@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "obtention.test.js"
+community: "frame"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/frame
 ---
 
 # spawnSpots()
@@ -18,4 +18,4 @@ tags:
 - [[tickSpawner()]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/frame

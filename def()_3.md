@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "rampesEscalier.js"
+community: "behaviors.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesEscalierjs
+  - community/behaviorsjs
 ---
 
 # def()
@@ -17,4 +17,4 @@ tags:
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]
 - [[strips()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

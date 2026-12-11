@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "rampesEscalier.js"
+community: "behaviors.js"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesEscalierjs
+  - community/behaviorsjs
 ---
 
 # isLiquid()
@@ -34,4 +34,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

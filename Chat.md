@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-close()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-constructor()_55]] - `method` [EXTRACTED]
 - [[dot-isOpen()_1]] - `method` [EXTRACTED]
 - [[dot-onClose()_2]] - `method` [EXTRACTED]
-- [[dot-open()_3]] - `method` [EXTRACTED]
+- [[dot-open()_2]] - `method` [EXTRACTED]
 - [[dot-print()]] - `method` [EXTRACTED]
 - [[dot-submit()]] - `method` [EXTRACTED]
 - [[Chat.js]] - `contains` [EXTRACTED]

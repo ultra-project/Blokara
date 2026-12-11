@@ -1,19 +1,24 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "fishing.js"
-location: "L90"
+community: "treeFall.js"
+location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/treeFalljs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateFall()]] - `calls` [EXTRACTED]
+- [[dot-updateFrags()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateShrink()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

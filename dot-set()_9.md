@@ -1,20 +1,26 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "audio.test.js"
-location: "L45"
+community: ".damage"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/audiotestjs
+  - graphify/INFERRED
+  - community/damage
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_4]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/INFERRED #community/damage

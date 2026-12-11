@@ -1,19 +1,19 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # makeField()
 
 ## Connections
-- [[dot-setBlock()_1]] - `calls` [INFERRED]
-- [[makeWorld()_5]] - `calls` [EXTRACTED]
+- [[dot-setBlock()]] - `calls` [INFERRED]
+- [[makeWorld()_12]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

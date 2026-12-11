@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "SHAPE"
-location: "L21"
+community: "FollowOwnerGoal"
+location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/FollowOwnerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

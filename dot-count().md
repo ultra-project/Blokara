@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BannerCloth"
-location: "L226"
+community: "EntityManager.js"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/EntityManagerjs
 ---
 
 # .count()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

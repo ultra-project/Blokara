@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "armorModel.js"
+community: "items.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/itemsjs
 ---
 
 # speed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,23 +1,22 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "Hud.js"
-location: "L114"
+community: "beaconBeams.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/beaconBeamsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-setBar()]] - `calls` [EXTRACTED]
-- [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

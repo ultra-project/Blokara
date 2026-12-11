@@ -1,23 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "introWater.js"
-location: "L40"
+community: "mannequins.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/mannequinsjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[easeInOut()_1]] - `calls` [EXTRACTED]
-- [[introGate()]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

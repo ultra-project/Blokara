@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L240"
+community: "rand"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/rand
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/rand

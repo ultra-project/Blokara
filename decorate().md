@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_125]] - `calls` [EXTRACTED]
-- [[dot-constructor()_155]] - `calls` [EXTRACTED]
-- [[dot-show()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_104]] - `calls` [EXTRACTED]
+- [[dot-constructor()_156]] - `calls` [EXTRACTED]
+- [[dot-show()_3]] - `calls` [EXTRACTED]
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[Options.js]] - `imports` [EXTRACTED]

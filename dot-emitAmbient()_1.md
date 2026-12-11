@@ -15,6 +15,6 @@ tags:
 - [[dot-runeTo()]] - `calls` [EXTRACTED]
 - [[dot-updateRig()_1]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[rnd()_19]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

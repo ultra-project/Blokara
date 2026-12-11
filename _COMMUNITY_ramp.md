@@ -1,17 +1,18 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # ramp
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[baleEnd()]] - code - src/world/blockTextures.js
 - [[baleSide()]] - code - src/world/blockTextures.js
 - [[bee()]] - code - src/world/blockTextures.js
 - [[comb()]] - code - src/world/blockTextures.js
+- [[coral()]] - code - src/world/blockTextures.js
 - [[deadCoral()]] - code - src/world/blockTextures.js
 - [[fbm()]] - code - src/world/blockTextures.js
 - [[fineRock()]] - code - src/world/blockTextures.js
@@ -27,13 +28,13 @@ members: 29
 - [[mix()_8]] - code - src/world/blockTextures.js
 - [[moss()]] - code - src/world/blockTextures.js
 - [[mul()_4]] - code - src/world/blockTextures.js
-- [[mushroom()_1]] - code - src/world/blockTextures.js
 - [[nestBottom()]] - code - src/world/blockTextures.js
 - [[nestFront()]] - code - src/world/blockTextures.js
 - [[nestPaper()]] - code - src/world/blockTextures.js
 - [[nestSide()]] - code - src/world/blockTextures.js
 - [[nestTop()]] - code - src/world/blockTextures.js
 - [[ramp()]] - code - src/world/blockTextures.js
+- [[reefStone()]] - code - src/world/blockTextures.js
 - [[sponge()]] - code - src/world/blockTextures.js
 - [[tileNoise()]] - code - src/world/blockTextures.js
 - [[tileNoiseBase()]] - code - src/world/blockTextures.js
@@ -46,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_blockTextures.js]]
+- 44 edges to [[_COMMUNITY_blockTextures.js]]
 - 5 edges to [[_COMMUNITY_texTile]]
 
 ## Top bridge nodes

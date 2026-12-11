@@ -12,7 +12,7 @@ tags:
 # isCampfire()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

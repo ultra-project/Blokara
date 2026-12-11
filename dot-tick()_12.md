@@ -1,20 +1,19 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Mob.js"
-location: "L31"
+community: "explosifs.test.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/explosifstestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-ring()]] - `calls` [EXTRACTED]
-- [[SwoopGoal]] - `method` [EXTRACTED]
-- [[floorBelow()]] - `calls` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_11]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

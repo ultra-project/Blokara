@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".constructor"
-location: "L760"
+location: "L769"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .updateTarget()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]

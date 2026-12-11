@@ -1,18 +1,18 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # st()
 
 ## Connections
-- [[dot-getBlock()_1]] - `calls` [INFERRED]
+- [[dot-getBlock()]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

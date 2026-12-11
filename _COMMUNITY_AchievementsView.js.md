@@ -1,24 +1,24 @@
 ---
 type: community
-members: 48
+members: 51
 ---
 
 # AchievementsView.js
 
-**Members:** 48 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[dot-active()_4]] - code - src/gameplay/achievements.js
-- [[dot-add()_5]] - code - src/gameplay/achievements.js
+- [[dot-active()_2]] - code - src/gameplay/achievements.js
+- [[dot-add()_2]] - code - src/gameplay/achievements.js
 - [[dot-assemble()]] - code - src/ui/AchievementsView.js
-- [[dot-burst()_1]] - code - src/ui/AchievementsView.js
+- [[dot-burst()_2]] - code - src/ui/AchievementsView.js
 - [[dot-checkItem()]] - code - src/gameplay/achievements.js
-- [[dot-confetti()_1]] - code - src/ui/AchievementsView.js
-- [[dot-constructor()_105]] - code - src/gameplay/achievements.js
-- [[dot-constructor()_106]] - code - src/ui/AchievementsView.js
-- [[dot-count()_3]] - code - src/gameplay/achievements.js
+- [[dot-confetti()]] - code - src/ui/AchievementsView.js
+- [[dot-constructor()_84]] - code - src/gameplay/achievements.js
+- [[dot-constructor()_85]] - code - src/ui/AchievementsView.js
+- [[dot-count()_6]] - code - src/gameplay/achievements.js
 - [[dot-dissolve()]] - code - src/ui/AchievementsView.js
-- [[dot-draw()_1]] - code - src/ui/AchievementsView.js
+- [[dot-draw()]] - code - src/ui/AchievementsView.js
 - [[dot-ensureDom()]] - code - src/ui/AchievementsView.js
 - [[dot-has()]] - code - src/gameplay/achievements.js
 - [[dot-next()]] - code - src/ui/AchievementsView.js
@@ -27,9 +27,9 @@ members: 48
 - [[dot-ratio()]] - code - src/gameplay/achievements.js
 - [[dot-resize()_1]] - code - src/ui/AchievementsView.js
 - [[dot-save()_3]] - code - src/gameplay/achievements.js
-- [[dot-set()_7]] - code - src/gameplay/achievements.js
-- [[dot-show()_1]] - code - src/ui/AchievementsView.js
-- [[dot-tick()_48]] - code - src/gameplay/achievements.js
+- [[dot-set()_4]] - code - src/gameplay/achievements.js
+- [[dot-show()_2]] - code - src/ui/AchievementsView.js
+- [[dot-tick()_38]] - code - src/gameplay/achievements.js
 - [[dot-total()_1]] - code - src/gameplay/achievements.js
 - [[dot-unlock()]] - code - src/gameplay/achievements.js
 - [[dot-value()]] - code - src/gameplay/achievements.js
@@ -48,14 +48,17 @@ members: 48
 - [[achievementsHtml()]] - code - src/ui/AchievementsView.js
 - [[blockKey()]] - code - src/gameplay/achievements.js
 - [[bricks()]] - code - src/ui/AchievementsView.js
+- [[bus()]] - code - tests/succes.test.js
 - [[cardHtml()]] - code - src/ui/AchievementsView.js
 - [[dateFmt()]] - code - src/ui/AchievementsView.js
-- [[easeOut()]] - code - src/ui/AchievementsView.js
+- [[easeOut()_1]] - code - src/ui/AchievementsView.js
 - [[escapeHtml()_1]] - code - src/ui/AchievementsView.js
 - [[fmt()]] - code - src/ui/AchievementsView.js
 - [[isHostile()]] - code - src/gameplay/achievements.js
-- [[pick()_3]] - code - src/ui/AchievementsView.js
+- [[pick()_2]] - code - src/ui/AchievementsView.js
 - [[rand()_1]] - code - src/ui/AchievementsView.js
+- [[store]] - code - tests/succes.test.js
+- [[succes.test.js]] - code - tests/succes.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,17 +69,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_items.js]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_species.js]]
+- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
 - [[AchievementsView.js]] - degree 24, connects to 5 communities
 - [[achievements.js]] - degree 15, connects to 4 communities
+- [[succes.test.js]] - degree 12, connects to 3 communities
 - [[achievementsHtml()]] - degree 7, connects to 3 communities
-- [[Achievements]] - degree 17, connects to 2 communities
-- [[ACHIEVEMENTS_1]] - degree 4, connects to 2 communities
+- [[Achievements]] - degree 17, connects to 1 community

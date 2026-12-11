@@ -1,20 +1,27 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "EnchantTables"
-location: "L582"
+community: "bubble-columns.test.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/bubble-columnstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-baseDetail()]] - `calls` [EXTRACTED]
+- [[dot-bloop()]] - `calls` [EXTRACTED]
+- [[dot-carried()]] - `calls` [EXTRACTED]
+- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
+- [[dot-columnBubble()]] - `calls` [EXTRACTED]
+- [[dot-refresh()_1]] - `calls` [EXTRACTED]
+- [[dot-soulBubble()]] - `calls` [EXTRACTED]
+- [[dot-soulWisp()]] - `calls` [EXTRACTED]
+- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
+- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[rnd()_18]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

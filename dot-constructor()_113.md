@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "PotionFX"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/PotionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/PotionFX

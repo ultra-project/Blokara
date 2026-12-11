@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".damage"
-location: "L1024"
+location: "L1033"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,10 @@ tags:
 # .useBucket()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [INFERRED]
+- [[dot-add()_4]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]

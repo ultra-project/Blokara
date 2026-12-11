@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "TrialFX"
-location: "L401"
+community: "portalOpening.test.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/portalOpeningtestjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [INFERRED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[setPortalOpener()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs

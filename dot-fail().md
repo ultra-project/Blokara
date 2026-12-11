@@ -12,8 +12,8 @@ tags:
 # .fail()
 
 ## Connections
-- [[dot-emit()_2]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
 - [[dot-write()]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ioanna.js]] - `indirect_call` [INFERRED]
-- [[say()_2]] - `calls` [EXTRACTED]
+- [[say()_1]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannatestjs

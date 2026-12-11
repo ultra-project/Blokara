@@ -1,20 +1,21 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/creatures-lot6d.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L63"
+community: "creatures-lot6d.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/creatures-lot6dtestjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_9]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[clearShots()]] - `calls` [EXTRACTED]
+- [[creatures-lot6d.test.js]] - `contains` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

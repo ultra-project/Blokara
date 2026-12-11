@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-forget()]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
 - [[SaveFile.js]] - `contains` [EXTRACTED]
 

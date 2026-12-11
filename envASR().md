@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "noise"
+community: "synth.js"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/synthjs
 ---
 
 # envASR()
@@ -87,4 +87,4 @@ tags:
 - [[workbenchCraftSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/synthjs

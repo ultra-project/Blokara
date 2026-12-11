@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "getItem"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # ref_node_assert
@@ -24,6 +24,7 @@ tags:
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports_from` [EXTRACTED]
+- [[bubble-columns.test.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
 - [[cartes-exploration.test.js]] - `imports_from` [EXTRACTED]
 - [[chargement.test.js]] - `imports_from` [EXTRACTED]
@@ -99,4 +100,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

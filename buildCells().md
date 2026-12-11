@@ -12,7 +12,7 @@ tags:
 # buildCells()
 
 ## Connections
-- [[dot-start()_15]] - `calls` [EXTRACTED]
+- [[dot-start()_7]] - `calls` [EXTRACTED]
 - [[Intro.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `imports` [EXTRACTED]
 - [[intro.test.js]] - `imports` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Mob.js"
-location: "L111"
+community: "LucineGoal"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/LucineGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

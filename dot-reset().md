@@ -12,8 +12,8 @@ tags:
 # .reset()
 
 ## Connections
-- [[dot-constructor()_31]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

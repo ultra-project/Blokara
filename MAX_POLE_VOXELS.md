@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "PoleSlideFX"
+community: "commerce.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/commercejs
 ---
 
 # MAX_POLE_VOXELS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/commercejs

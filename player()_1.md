@@ -1,18 +1,17 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "events.js"
-location: "L18"
+community: "blocks.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/blocksjs
 ---
 
 # player()
 
 ## Connections
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Body.js"
+community: "Fireball"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/Fireball
 ---
 
 # aimFireball()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

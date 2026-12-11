@@ -1,18 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "World"
-location: "L48"
+community: "withState"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/withState
 ---
 
 # place()
 
 ## Connections
-- [[dot-setBlock()_1]] - `calls` [INFERRED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-setBlock()]] - `calls` [INFERRED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/withState

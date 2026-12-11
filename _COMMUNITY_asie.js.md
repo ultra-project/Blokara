@@ -10,7 +10,7 @@ members: 33
 ## Members
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
 - [[STANDING_LANTERN]] - code - src/world/structures/asie.js
-- [[STYLES_2]] - code - src/world/structures/village.js
+- [[STYLES_3]] - code - src/world/structures/village.js
 - [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
 - [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
@@ -50,15 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_structuresindex.js]]
-- 17 edges to [[_COMMUNITY_blocks.js]]
+- 25 edges to [[_COMMUNITY_structuresindex.js]]
+- 11 edges to [[_COMMUNITY_withState]]
 - 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 5 edges to [[_COMMUNITY_hash2D]]
-- 2 edges to [[_COMMUNITY_noise.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[asie.js]] - degree 32, connects to 5 communities
-- [[village.js]] - degree 32, connects to 5 communities
+- [[asie.js]] - degree 32, connects to 6 communities
+- [[village.js]] - degree 32, connects to 6 communities
 - [[house()]] - degree 5, connects to 2 communities
 - [[farm()]] - degree 4, connects to 2 communities
 - [[planTemple()]] - degree 12, connects to 1 community

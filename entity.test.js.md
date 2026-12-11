@@ -1,12 +1,12 @@
 ---
 source_file: "tests/entity.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/Mobjs
 ---
 
 # entity.test.js
@@ -24,7 +24,7 @@ tags:
 - [[GROW_TICKS]] - `imports` [EXTRACTED]
 - [[ITEM_LIFETIME]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports_from` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[MODEL_TYPES]] - `imports` [EXTRACTED]
 - [[NEW_TYPES]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -47,10 +47,10 @@ tags:
 - [[findPath()]] - `imports` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_3]] - `contains` [EXTRACTED]
+- [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_11]] - `contains` [EXTRACTED]
-- [[makeWorld()_23]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `contains` [EXTRACTED]
+- [[makeWorld()_6]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `imports` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pathfinding.js]] - `imports_from` [EXTRACTED]
@@ -62,8 +62,8 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_12]] - `contains` [EXTRACTED]
-- [[seeded()_8]] - `contains` [EXTRACTED]
+- [[run()_7]] - `contains` [EXTRACTED]
+- [[seeded()_4]] - `contains` [EXTRACTED]
 - [[shouldDespawnHostile()]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useDurability()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

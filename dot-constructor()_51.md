@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/ui/introWater.js"
 type: "code"
 community: "introWater.js"
-location: "L23"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

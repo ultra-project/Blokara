@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "MobArmorFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/MobArmorFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[MobArmorFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

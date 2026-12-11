@@ -1,18 +1,24 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "EntityManager"
-location: "L761"
+community: "ioannaPortalOpening.js"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/ioannaPortalOpeningjs
 ---
 
 # .ignite()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[igniteTime()]] - `calls` [EXTRACTED]
+- [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
+- [[phase()_2]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
+- [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

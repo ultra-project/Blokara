@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "species.js"
-location: "L28"
+community: "ioanna.test.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/ioannatestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Player"
-location: "L210"
+community: "Weather"
+location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Weather
 ---
 
 # .restore()
 
 ## Connections
 - [[dot-restore()_5]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Weather

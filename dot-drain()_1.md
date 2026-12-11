@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "fishing.js"
-location: "L57"
+community: "Blast.js"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Blastjs
 ---
 
 # .drain()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-advance()]] - `calls` [EXTRACTED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[now()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

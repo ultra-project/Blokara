@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
-- [[Weather.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[biomes.js]] - `contains` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
-- [[weather.js_1]] - `imports` [EXTRACTED]
+- [[weather.js]] - `imports` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

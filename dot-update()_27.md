@@ -1,23 +1,24 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "IoannaFX"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/IoannaFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateMeshes()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyColors()]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

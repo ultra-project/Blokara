@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "hash2D"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

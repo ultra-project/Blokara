@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "weather.js"
+community: "Weather"
 location: "L733"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/Weather
 ---
 
 # .splash()
@@ -15,7 +15,7 @@ tags:
 - [[dot-heightAt()]] - `calls` [EXTRACTED]
 - [[dot-precipAt()]] - `calls` [EXTRACTED]
 - [[dot-topBlock()]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_36]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/Weather

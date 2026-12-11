@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L96"
+community: "sampleFace"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/sampleFace

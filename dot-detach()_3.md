@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "EntityManager"
+community: "explosifs.test.js"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/explosifstestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_11]] - `calls` [INFERRED]
+- [[dot-clear()]] - `calls` [INFERRED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

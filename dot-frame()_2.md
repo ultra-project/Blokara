@@ -1,20 +1,23 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "FLAG"
-location: "L29"
+community: "introWater.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/introWaterjs
 ---
 
 # .frame()
 
 ## Connections
-- [[dot-onBoost()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-sprite()]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[dropOffset()]] - `calls` [EXTRACTED]
+- [[project()]] - `calls` [EXTRACTED]
+- [[rng()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

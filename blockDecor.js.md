@@ -15,8 +15,8 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BlockDecor]] - `contains` [EXTRACTED]
 - [[DECOR_MODELS]] - `contains` [EXTRACTED]
-- [[MOTIFS]] - `contains` [EXTRACTED]
-- [[YAW_1]] - `contains` [EXTRACTED]
+- [[MOTIFS_1]] - `contains` [EXTRACTED]
+- [[YAW]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[frontOf()]] - `contains` [EXTRACTED]
 - [[iconCanvas()]] - `imports` [EXTRACTED]
@@ -24,10 +24,10 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paintingCanvas()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
-- [[rng()]] - `contains` [EXTRACTED]
+- [[rng()_1]] - `contains` [EXTRACTED]
 - [[signCanvas()]] - `contains` [EXTRACTED]
 - [[texCache]] - `contains` [EXTRACTED]
-- [[texture()_1]] - `contains` [EXTRACTED]
+- [[texture()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

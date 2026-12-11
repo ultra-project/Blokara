@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Body.js"
+community: "explosifs.test.js"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/explosifstestjs
 ---
 
 # ledOn()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

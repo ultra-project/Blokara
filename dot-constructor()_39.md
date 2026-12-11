@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "frame"
-location: "L7"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

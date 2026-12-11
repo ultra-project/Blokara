@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "surroundings.js"
+community: "mobVoices.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/mobVoicesjs
 ---
 
 # furnaceInfo()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

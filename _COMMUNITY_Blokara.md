@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Blokara
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[Architecture]] - document - README.md
@@ -16,6 +16,7 @@ members: 24
 - [[Contenu « nature »]] - document - README.md
 - [[Contrôles (§7.1)]] - document - README.md
 - [[Créatures inventées]] - document - README.md
+- [[Dragons]] - document - README.md
 - [[Interfaces (style « Verre givré »)]] - document - README.md
 - [[Jouer en ligne]] - document - README.md
 - [[Lancer]] - document - README.md
@@ -41,9 +42,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes
-- [[Blokara]] - degree 26, connects to 3 communities
+- [[Blokara]] - degree 26, connects to 2 communities
+- [[Dragons]] - degree 2, connects to 1 community

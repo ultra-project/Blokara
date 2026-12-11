@@ -1,17 +1,17 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "weather.js"
+community: "asie.test.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/asietestjs
 ---
 
 # SNOWY
 
 ## Connections
-- [[weather.js_1]] - `contains` [EXTRACTED]
+- [[weather.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

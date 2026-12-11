@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "buildChunkMesh"
-location: "L725"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[at()_3]] - `calls` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
+- [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[buildTreeMesh()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[chunkWorker.js]] - `imports` [EXTRACTED]
@@ -32,9 +33,9 @@ tags:
 - [[mesh()_1]] - `calls` [EXTRACTED]
 - [[meshOf()]] - `calls` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]
-- [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[meshOne()_2]] - `calls` [EXTRACTED]
 - [[meshOne()_3]] - `calls` [EXTRACTED]
+- [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]

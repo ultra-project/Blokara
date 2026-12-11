@@ -1,23 +1,23 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite.js"
+community: "withState"
 location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/withState
 ---
 
 # explosiveTick()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[detonate()]] - `calls` [EXTRACTED]
 - [[ignite()]] - `calls` [EXTRACTED]
 - [[inputPower()]] - `calls` [EXTRACTED]
-- [[posKey()]] - `calls` [EXTRACTED]
+- [[posKey()_1]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/withState

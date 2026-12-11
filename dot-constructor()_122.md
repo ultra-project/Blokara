@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "ChaseGoal"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/ChaseGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

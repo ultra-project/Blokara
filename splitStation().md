@@ -12,9 +12,9 @@ tags:
 # splitStation()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
-- [[buffer()]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[buffer()_1]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]

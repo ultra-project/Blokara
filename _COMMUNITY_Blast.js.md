@@ -1,20 +1,20 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Blast.js
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[dot-advance()]] - code - src/entity/Blast.js
 - [[dot-after()]] - code - src/entity/Blast.js
 - [[dot-burnColumn()]] - code - src/entity/Blast.js
-- [[dot-drain()]] - code - src/entity/Blast.js
+- [[dot-drain()_1]] - code - src/entity/Blast.js
 - [[dot-hurtRing()]] - code - src/entity/Blast.js
 - [[dot-stepRays()]] - code - src/entity/Blast.js
-- [[dot-update()_5]] - code - src/entity/Blast.js
+- [[dot-update()_4]] - code - src/entity/Blast.js
 - [[BURNT]] - code - src/entity/Blast.js
 - [[Blast]] - code - src/entity/Blast.js
 - [[Blast.js]] - code - src/entity/Blast.js
@@ -23,7 +23,6 @@ members: 18
 - [[burntOf()]] - code - src/entity/Blast.js
 - [[keyOf()]] - code - src/entity/Blast.js
 - [[now()]] - code - src/entity/Blast.js
-- [[rayGrid()]] - code - src/entity/explosives.js
 - [[ringColumns()]] - code - src/entity/Blast.js
 - [[vitrified()]] - code - src/entity/Blast.js
 
@@ -35,18 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_BlockReader]]
-- 3 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_Body.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_explosifs.test.js]]
+- 4 edges to [[_COMMUNITY_BlockReader]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
 - [[Blast.js]] - degree 24, connects to 6 communities
 - [[Blast]] - degree 11, connects to 3 communities
-- [[rayGrid()]] - degree 4, connects to 3 communities
 - [[dot-advance()]] - degree 8, connects to 1 community
 - [[dot-after()]] - degree 8, connects to 1 community

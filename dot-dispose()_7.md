@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "weather.js"
-location: "L828"
+community: "commerce.js"
+location: "L435"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/commercejs
 ---
 
 # .dispose()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/commercejs

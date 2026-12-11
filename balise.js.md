@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "balise.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/balisetestjs
 ---
 
 # balise.js
@@ -53,4 +53,4 @@ tags:
 - [[tracked]] - `contains` [EXTRACTED]
 - [[validChoice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
-location: "L90"
+community: "ParticlePool"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/ParticlePool
 ---
 
 # .clear()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

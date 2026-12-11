@@ -12,7 +12,7 @@ tags:
 # .shade()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
 - [[mul()_4]] - `calls` [EXTRACTED]
 

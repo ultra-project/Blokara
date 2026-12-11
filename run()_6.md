@@ -1,18 +1,18 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "passage.js"
-location: "L44"
+community: "explosifs.test.js"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/explosifstestjs
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[dot-tick()_11]] - `calls` [INFERRED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

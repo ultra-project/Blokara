@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "railing.js"
-location: "L1211"
+community: "mesher.js"
+location: "L1225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/mesherjs
 ---
 
 # pushRailingBoxes()
@@ -18,4 +18,4 @@ tags:
 - [[pushRailing()]] - `calls` [EXTRACTED]
 - [[railingFaceVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "EntityManager"
-location: "L77"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_57]] - `calls` [INFERRED]
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Throwables

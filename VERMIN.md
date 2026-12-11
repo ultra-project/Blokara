@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potionEffects.js"
 type: "code"
-community: "potionEffects.js"
+community: "getItem"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionEffectsjs
+  - community/getItem
 ---
 
 # VERMIN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[potionEffects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionEffectsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

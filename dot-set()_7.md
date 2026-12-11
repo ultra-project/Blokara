@@ -1,18 +1,36 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L199"
+community: "spritePixels"
+location: "L256"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - graphify/INFERRED
+  - community/spritePixels
 ---
 
 # .set()
 
 ## Connections
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
+- [[beetSprite()]] - `calls` [INFERRED]
+- [[blob()_1]] - `calls` [INFERRED]
+- [[carrotFrond()]] - `calls` [INFERRED]
+- [[carrotSprite()]] - `calls` [INFERRED]
+- [[cropSprite()]] - `calls` [INFERRED]
+- [[curve()]] - `calls` [INFERRED]
+- [[drawRail()]] - `calls` [INFERRED]
+- [[drawVegetation()]] - `calls` [INFERRED]
+- [[gourdLeaf()]] - `calls` [INFERRED]
+- [[gourdSprite()]] - `calls` [INFERRED]
+- [[itemSprite()]] - `calls` [INFERRED]
+- [[leaf()_1]] - `calls` [INFERRED]
+- [[leafBlade()_1]] - `calls` [INFERRED]
+- [[potatoSprite()]] - `calls` [INFERRED]
+- [[riceSprite()]] - `calls` [INFERRED]
+- [[sownSeeds()]] - `calls` [INFERRED]
+- [[spritePixels()]] - `calls` [INFERRED]
+- [[stem()]] - `calls` [INFERRED]
+- [[wheatSprite()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/INFERRED #community/spritePixels

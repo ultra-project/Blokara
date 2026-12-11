@@ -12,7 +12,7 @@ tags:
 # .onEyeShatter()
 
 ## Connections
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()]] - `calls` [EXTRACTED]
 - [[PassageFX]] - `method` [EXTRACTED]
 - [[rnd()_9]] - `calls` [EXTRACTED]
 

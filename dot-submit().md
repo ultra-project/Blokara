@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_69]] - `calls` [EXTRACTED]
+- [[dot-constructor()_55]] - `calls` [EXTRACTED]
 - [[Chat]] - `method` [EXTRACTED]
 - [[runCommand()]] - `calls` [EXTRACTED]
 

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/DayCyclejs

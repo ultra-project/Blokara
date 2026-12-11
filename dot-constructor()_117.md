@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "frissons.js"
-location: "L149"
+community: "airBox"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/airBox
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/airBox

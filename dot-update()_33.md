@@ -1,35 +1,18 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "frissons.js"
-location: "L195"
+community: "Player"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/Player
 ---
 
 # .update()
 
 ## Connections
-- [[dot-behind()]] - `calls` [EXTRACTED]
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-play()_2]] - `calls` [EXTRACTED]
-- [[dot-scream()]] - `calls` [EXTRACTED]
-- [[Frissons]] - `method` [EXTRACTED]
-- [[breathSound()]] - `indirect_call` [INFERRED]
-- [[buildEyes()]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
-- [[creepStepsSound()]] - `indirect_call` [INFERRED]
-- [[distantScreamSound()]] - `indirect_call` [INFERRED]
-- [[fearHeartSound()]] - `indirect_call` [INFERRED]
-- [[isScary()]] - `calls` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
-- [[scratchSound()]] - `indirect_call` [INFERRED]
-- [[screamerAllowed()]] - `calls` [EXTRACTED]
-- [[smooth()_6]] - `calls` [EXTRACTED]
-- [[stingerSound()]] - `indirect_call` [INFERRED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/Player

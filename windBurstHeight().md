@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "trident-masse.test.js"
+community: "masse.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trident-massetestjs
+  - community/massejs
 ---
 
 # windBurstHeight()
@@ -15,4 +15,4 @@ tags:
 - [[masse.js]] - `contains` [EXTRACTED]
 - [[smash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trident-massetestjs
+#graphify/code #graphify/EXTRACTED #community/massejs

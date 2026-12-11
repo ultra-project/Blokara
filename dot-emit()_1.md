@@ -1,20 +1,22 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "Keybinds"
-location: "L71"
+community: "WorldStorage.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/WorldStoragejs
 ---
 
 # .emit()
 
 ## Connections
-- [[dot-constructor()_53]] - `calls` [EXTRACTED]
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[dot-set()_2]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-fail()]] - `calls` [EXTRACTED]
+- [[dot-forget()]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

@@ -1,23 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "EntityManager"
-location: "L1968"
+community: "mannequin.test.js"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/mannequintestjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-clear()_11]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[setAbsorbed()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

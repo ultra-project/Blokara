@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "Body.js"
+community: "Mob.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/Mobjs
 ---
 
 # classify()
@@ -16,4 +16,4 @@ tags:
 - [[findPath()]] - `calls` [EXTRACTED]
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

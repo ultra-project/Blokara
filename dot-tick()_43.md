@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Body.js"
-location: "L50"
+community: "airBox"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/airBox
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-ring()_1]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/airBox

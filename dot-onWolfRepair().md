@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "SHAPE"
+community: "MobArmorFX"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/MobArmorFX
 ---
 
 # .onWolfRepair()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-light()_2]] - `calls` [EXTRACTED]
 - [[MobArmorFX]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

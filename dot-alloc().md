@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "Atlas"
+community: "sampleFace"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/sampleFace
 ---
 
 # .alloc()
@@ -15,4 +15,4 @@ tags:
 - [[Atlas]] - `method` [EXTRACTED]
 - [[paintedBox()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/sampleFace

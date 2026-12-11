@@ -12,8 +12,8 @@ tags:
 # .finish()
 
 ## Connections
-- [[dot-constructor()_49]] - `calls` [EXTRACTED]
-- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[Intro]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

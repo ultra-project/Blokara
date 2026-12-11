@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[connectedState()]] - `calls` [EXTRACTED]
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[layRails()]] - `calls` [EXTRACTED]
 - [[railShape()]] - `calls` [EXTRACTED]
 - [[settleAround()]] - `calls` [EXTRACTED]

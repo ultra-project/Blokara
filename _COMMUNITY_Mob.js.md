@@ -1,195 +1,106 @@
 ---
 type: community
-members: 182
+members: 93
 ---
 
 # Mob.js
 
-**Members:** 182 nodes
+**Members:** 93 nodes
 
 ## Members
-- [[dot-begin()]] - code - src/entity/ai-illageois.js
-- [[dot-canContinue()]] - code - src/entity/ai.js
-- [[dot-canContinue()_1]] - code - src/entity/ai.js
-- [[dot-canContinue()_2]] - code - src/entity/ai.js
-- [[dot-canContinue()_3]] - code - src/entity/ai-illageois.js
-- [[dot-canContinue()_4]] - code - src/entity/ai-inventees.js
-- [[dot-canContinue()_5]] - code - src/entity/ai-inventees.js
-- [[dot-canContinue()_6]] - code - src/entity/ai-merveilles.js
-- [[dot-canContinue()_7]] - code - src/entity/ai.js
-- [[dot-canContinue()_8]] - code - src/entity/ai-profondeurs.js
-- [[dot-canContinue()_9]] - code - src/entity/ai-profondeurs.js
-- [[dot-canContinue()_10]] - code - src/entity/ai.js
-- [[dot-canContinue()_11]] - code - src/entity/ai.js
-- [[dot-canStart()]] - code - src/entity/ai.js
-- [[dot-canStart()_1]] - code - src/entity/ai.js
-- [[dot-canStart()_2]] - code - src/entity/ai.js
-- [[dot-canStart()_3]] - code - src/entity/ai.js
-- [[dot-canStart()_4]] - code - src/entity/ai.js
-- [[dot-canStart()_5]] - code - src/entity/ai.js
-- [[dot-canStart()_6]] - code - src/entity/ai-illageois.js
-- [[dot-canStart()_7]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_8]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_9]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_10]] - code - src/entity/ai.js
-- [[dot-canStart()_11]] - code - src/entity/ai-profondeurs.js
-- [[dot-canStart()_12]] - code - src/entity/ai-profondeurs.js
-- [[dot-canStart()_13]] - code - src/entity/ai.js
-- [[dot-canStart()_14]] - code - src/entity/ai.js
-- [[dot-canStart()_15]] - code - src/entity/ai.js
-- [[dot-chase()]] - code - src/entity/ai.js
-- [[dot-constructor()]] - code - src/entity/ai.js
-- [[dot-constructor()_1]] - code - src/entity/ai.js
-- [[dot-constructor()_2]] - code - src/entity/ai.js
-- [[dot-constructor()_3]] - code - src/entity/ai.js
-- [[dot-constructor()_4]] - code - src/entity/ai.js
-- [[dot-constructor()_5]] - code - src/entity/ai.js
-- [[dot-constructor()_6]] - code - src/entity/ai.js
-- [[dot-constructor()_7]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_8]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_9]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_10]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_11]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_12]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_13]] - code - src/entity/ai.js
-- [[dot-constructor()_14]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_15]] - code - src/entity/ai.js
-- [[dot-constructor()_16]] - code - src/entity/ai-profondeurs.js
-- [[dot-constructor()_17]] - code - src/entity/ai-profondeurs.js
-- [[dot-constructor()_18]] - code - src/entity/ai-profondeurs.js
-- [[dot-constructor()_19]] - code - src/entity/ai-profondeurs.js
-- [[dot-constructor()_20]] - code - src/entity/ai.js
-- [[dot-constructor()_21]] - code - src/entity/ai.js
-- [[dot-constructor()_22]] - code - src/entity/ai.js
-- [[dot-constructor()_23]] - code - src/entity/ai.js
-- [[dot-drop()]] - code - src/entity/ai-inventees.js
-- [[dot-findItem()]] - code - src/entity/ai-inventees.js
-- [[dot-pick()]] - code - src/entity/ai.js
-- [[dot-pick()_1]] - code - src/entity/ai.js
-- [[dot-pickIdle()]] - code - src/entity/ai.js
-- [[dot-pickIdle()_1]] - code - src/entity/ai.js
-- [[dot-release()]] - code - src/entity/ai-illageois.js
-- [[dot-ring()]] - code - src/entity/ai-inventees.js
-- [[dot-start()]] - code - src/entity/ai.js
-- [[dot-start()_1]] - code - src/entity/ai.js
-- [[dot-start()_2]] - code - src/entity/ai.js
-- [[dot-start()_3]] - code - src/entity/ai.js
-- [[dot-start()_4]] - code - src/entity/ai.js
-- [[dot-start()_5]] - code - src/entity/ai.js
-- [[dot-start()_6]] - code - src/entity/ai-illageois.js
-- [[dot-start()_7]] - code - src/entity/ai-inventees.js
-- [[dot-start()_8]] - code - src/entity/ai-inventees.js
-- [[dot-start()_9]] - code - src/entity/ai.js
-- [[dot-start()_10]] - code - src/entity/ai-profondeurs.js
-- [[dot-start()_11]] - code - src/entity/ai.js
-- [[dot-start()_12]] - code - src/entity/ai.js
-- [[dot-stop()]] - code - src/entity/ai.js
-- [[dot-stop()_1]] - code - src/entity/ai.js
-- [[dot-stop()_2]] - code - src/entity/ai.js
-- [[dot-stop()_3]] - code - src/entity/ai.js
-- [[dot-stop()_4]] - code - src/entity/ai.js
-- [[dot-stop()_5]] - code - src/entity/ai.js
-- [[dot-stop()_6]] - code - src/entity/ai.js
-- [[dot-stop()_7]] - code - src/entity/ai-illageois.js
-- [[dot-stop()_8]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_9]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_10]] - code - src/entity/ai.js
-- [[dot-stop()_11]] - code - src/entity/ai-profondeurs.js
-- [[dot-stop()_12]] - code - src/entity/ai-profondeurs.js
-- [[dot-stop()_13]] - code - src/entity/ai.js
-- [[dot-tick()]] - code - src/entity/ai.js
-- [[dot-tick()_1]] - code - src/entity/ai.js
-- [[dot-tick()_2]] - code - src/entity/ai.js
-- [[dot-tick()_3]] - code - src/entity/ai.js
-- [[dot-tick()_4]] - code - src/entity/ai.js
-- [[dot-tick()_5]] - code - src/entity/ai.js
-- [[dot-tick()_6]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_7]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_8]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_9]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_10]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_11]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_12]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_13]] - code - src/entity/ai.js
-- [[dot-tick()_14]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_15]] - code - src/entity/ai.js
-- [[dot-tick()_16]] - code - src/entity/ai-profondeurs.js
-- [[dot-tick()_17]] - code - src/entity/ai-profondeurs.js
-- [[dot-tick()_18]] - code - src/entity/ai-profondeurs.js
-- [[dot-tick()_19]] - code - src/entity/ai-profondeurs.js
-- [[dot-tick()_20]] - code - src/entity/ai-profondeurs.js
-- [[dot-tick()_21]] - code - src/entity/ai.js
-- [[dot-tick()_22]] - code - src/entity/ai.js
-- [[dot-tick()_23]] - code - src/entity/ai.js
-- [[dot-tick()_24]] - code - src/entity/ai.js
-- [[dot-wander()]] - code - src/entity/ai-inventees.js
-- [[BarterGoal]] - code - src/entity/ai.js
+- [[dot-collides()]] - code - src/entity/Body.js
+- [[dot-computePath()]] - code - src/entity/Mob.js
+- [[dot-constructor()_4]] - code - src/entity/Body.js
+- [[dot-constructor()_5]] - code - src/entity/ItemEntity.js
+- [[dot-constructor()_6]] - code - src/entity/Mob.js
+- [[dot-detach()_2]] - code - src/entity/Mob.js
+- [[dot-moveAxis()]] - code - src/entity/Body.js
+- [[dot-scan()]] - code - src/entity/Body.js
+- [[dot-step()_2]] - code - src/entity/Body.js
+- [[dot-updateItems()]] - code - src/entity/EntityManager.js
+- [[ARROW_GRAVITY]] - code - src/entity/Arrow.js
+- [[ARROW_SPEED]] - code - src/entity/Arrow.js
+- [[Arrow.js]] - code - src/entity/Arrow.js
+- [[BIOME_IDS]] - code - src/entity/spawning.js
+- [[BREED_COOLDOWN]] - code - src/entity/species.js
+- [[Body]] - code - src/entity/Body.js
+- [[Body.js]] - code - src/entity/Body.js
 - [[CAST_TICKS]] - code - src/entity/ai-illageois.js
 - [[COLD_TINT]] - code - src/entity/Mob.js
+- [[COLUMN_RISE]] - code - src/world/bubbleColumns.js
 - [[CURE_TINT]] - code - src/entity/Mob.js
-- [[ChaseGoal]] - code - src/entity/ai.js
-- [[ConjureGoal]] - code - src/entity/ai-illageois.js
-- [[CounselGoal]] - code - src/entity/ai.js
-- [[ExplodeGoal]] - code - src/entity/ai.js
+- [[DARK_2]] - code - tests/entity.test.js
+- [[DIRS]] - code - src/entity/pathfinding.js
+- [[DIRS4]] - code - src/entity/blockReader.js
 - [[FANG_COOLDOWN]] - code - src/entity/ai-illageois.js
 - [[FIRE_TINT]] - code - src/entity/Mob.js
 - [[FLAME_GEO]] - code - src/entity/Mob.js
 - [[FLAME_MAT_A]] - code - src/entity/Mob.js
 - [[FLAME_MAT_B]] - code - src/entity/Mob.js
+- [[FORWARD]] - code - src/entity/Arrow.js
 - [[FUGITIVE_REST]] - code - src/entity/ai.js
-- [[FUGITIVE_RUN]] - code - src/entity/ai.js
-- [[Faune marine]] - document - README.md
-- [[Faune réelle]] - document - README.md
-- [[FollowParentGoal]] - code - src/entity/ai.js
-- [[GUST_COOLDOWN]] - code - src/entity/ai-profondeurs.js
-- [[GhastGoal]] - code - src/entity/ai.js
-- [[GuetteurGoal]] - code - src/entity/ai-profondeurs.js
-- [[GustGoal]] - code - src/entity/ai-profondeurs.js
-- [[HOP_COOLDOWN]] - code - src/entity/ai-profondeurs.js
+- [[FULL]] - code - src/world/behaviors.js
+- [[Fireball.js]] - code - src/entity/Fireball.js
+- [[GROW_TICKS]] - code - src/entity/species.js
 - [[HURT_TINT]] - code - src/entity/Mob.js
-- [[HoverGoal]] - code - src/entity/ai.js
+- [[IS_LAVA]] - code - src/entity/blockReader.js
+- [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
+- [[ItemEntity.js]] - code - src/entity/ItemEntity.js
+- [[LARGE_FIREBALL]] - code - src/entity/Fireball.js
 - [[LASER_CHARGE]] - code - src/entity/ai-illageois.js
+- [[LAVA]] - code - src/entity/blockReader.js
 - [[LOOK]] - code - src/entity/ai.js
-- [[LaserGoal]] - code - src/entity/ai-illageois.js
-- [[LucineGoal]] - code - src/entity/ai-inventees.js
-- [[LurkGoal]] - code - src/entity/ai-inventees.js
+- [[MERGE_RADIUS]] - code - src/entity/ItemEntity.js
+- [[MODEL_TYPES]] - code - src/entity/models.js
 - [[MOVE]] - code - src/entity/ai.js
-- [[MeleeGoal]] - code - src/entity/ai.js
+- [[MUSIC_NOTE]] - code - src/entity/Fireball.js
 - [[Mob.js]] - code - src/entity/Mob.js
+- [[NEW_TYPES]] - code - tests/entity.test.js
 - [[OPAQUE]] - code - src/entity/blockReader.js
-- [[PaperGoal]] - code - src/entity/ai.js
+- [[PAPER_BALL]] - code - src/entity/Fireball.js
+- [[PICKUP_DELAY_DEFAULT]] - code - src/entity/ItemEntity.js
+- [[PICKUP_DELAY_PLAYER]] - code - src/entity/ItemEntity.js
 - [[ROT_TINT]] - code - src/entity/Mob.js
-- [[RangedGoal]] - code - src/entity/ai.js
 - [[SEAT]] - code - src/entity/Mob.js
-- [[SONIC_CHARGE]] - code - src/entity/ai-profondeurs.js
-- [[SONIC_COOLDOWN]] - code - src/entity/ai-profondeurs.js
-- [[SONIC_RANGE]] - code - src/entity/ai-profondeurs.js
+- [[SMALL_FIREBALL]] - code - src/entity/Fireball.js
+- [[SOFT_1]] - code - src/entity/Fireball.js
+- [[SOFT_MODEL]] - code - src/entity/Fireball.js
+- [[SOFT_PUFF]] - code - src/entity/Fireball.js
+- [[SOLID]] - code - src/entity/blockReader.js
 - [[SUMMON_COOLDOWN]] - code - src/entity/ai-illageois.js
-- [[ShellGoal]] - code - src/entity/ai-profondeurs.js
-- [[SitGoal]] - code - src/entity/ai.js
-- [[SlimeGoal]] - code - src/entity/ai.js
-- [[SniffGoal]] - code - src/entity/ai-profondeurs.js
-- [[StingGoal]] - code - src/entity/ai-inventees.js
-- [[StumpGoal]] - code - src/entity/ai-profondeurs.js
-- [[SulfurGoal]] - code - src/entity/ai-merveilles.js
-- [[SwimGoal]] - code - src/entity/ai.js
-- [[SwoopGoal]] - code - src/entity/ai-inventees.js
-- [[VexGoal]] - code - src/entity/ai-illageois.js
-- [[WATCH_COS]] - code - src/entity/ai-profondeurs.js
+- [[TEAR]] - code - src/entity/Fireball.js
+- [[TICK]] - code - src/entity/Body.js
+- [[TIP_GEO]] - code - src/entity/Arrow.js
+- [[WATER_1]] - code - src/entity/blockReader.js
 - [[WITHER_TINT]] - code - src/entity/Mob.js
 - [[ai-illageois.js]] - code - src/entity/ai-illageois.js
 - [[ai-inventees.js]] - code - src/entity/ai-inventees.js
-- [[ai-profondeurs.js]] - code - src/entity/ai-profondeurs.js
 - [[ai.js]] - code - src/entity/ai.js
-- [[airBox()]] - code - src/entity/ai.js
-- [[buildGoals()]] - code - src/entity/Mob.js
-- [[carryItems()]] - code - src/entity/ai-inventees.js
-- [[floorBelow()]] - code - src/entity/ai.js
-- [[heightOf()]] - code - src/entity/ai.js
-- [[isWatched()]] - code - src/entity/ai-profondeurs.js
-- [[lookDir()]] - code - src/entity/ai-profondeurs.js
-- [[offset()]] - code - src/entity/ai-inventees.js
-- [[widthOf()]] - code - src/entity/ai.js
+- [[blockReader.js]] - code - src/entity/blockReader.js
+- [[blockTop()]] - code - src/entity/blockReader.js
+- [[canMergeStacks()]] - code - src/entity/ItemEntity.js
+- [[classify()]] - code - src/entity/pathfinding.js
+- [[columnLift()]] - code - src/world/bubbleColumns.js
+- [[disposeArmor()]] - code - src/entity/mobArmorModel.js
+- [[disposeGear()]] - code - src/entity/harness.js
+- [[entity.test.js]] - code - tests/entity.test.js
+- [[findPath()]] - code - src/entity/pathfinding.js
+- [[fleeFrom()]] - code - src/entity/ai.js
+- [[floorOffset()]] - code - src/entity/pathfinding.js
+- [[hit]] - code - src/entity/Body.js
+- [[listen()_2]] - code - tests/entity.test.js
+- [[makeManager()_5]] - code - tests/entity.test.js
+- [[makeWorld()_6]] - code - tests/entity.test.js
+- [[mergeStacks()]] - code - src/entity/ItemEntity.js
+- [[pathfinding.js]] - code - src/entity/pathfinding.js
+- [[sameExtra()]] - code - src/items/items.js
+- [[seeded()_4]] - code - tests/entity.test.js
+- [[sizesOf()]] - code - src/entity/species.js
+- [[soulColumnDepth()]] - code - src/world/bubbleColumns.js
+- [[src_data_recipes_creatures]] - concept
+- [[stackExtra()]] - code - src/items/items.js
+- [[useDurability()]] - code - tests/entity.test.js
+- [[validVariant()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -199,39 +110,69 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Goal]]
-- 18 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 13 edges to [[_COMMUNITY_FugitiveGoal]]
-- 12 edges to [[_COMMUNITY_EntityManager.js]]
-- 11 edges to [[_COMMUNITY_getItem]]
-- 9 edges to [[_COMMUNITY_Mob]]
-- 9 edges to [[_COMMUNITY_Body.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_events.js]]
-- 6 edges to [[_COMMUNITY_harness.js]]
-- 3 edges to [[_COMMUNITY_FlyGoal]]
-- 3 edges to [[_COMMUNITY_GoHomeGoal]]
-- 3 edges to [[_COMMUNITY_FollowOwnerGoal]]
-- 3 edges to [[_COMMUNITY_TemptGoal]]
-- 3 edges to [[_COMMUNITY_StriderGoal]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_species.js]]
-- 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_ioanna.test.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_weather.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_buildModel]]
-- 1 edge to [[_COMMUNITY_rgb]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
-- 1 edge to [[_COMMUNITY_profondeurs.js]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_Blokara]]
+- 52 edges to [[_COMMUNITY_EntityManager.js]]
+- 52 edges to [[_COMMUNITY_items.js]]
+- 30 edges to [[_COMMUNITY_blocks.js]]
+- 17 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 15 edges to [[_COMMUNITY_explosifs.test.js]]
+- 13 edges to [[_COMMUNITY_buildGoals]]
+- 12 edges to [[_COMMUNITY_Mob]]
+- 11 edges to [[_COMMUNITY_airBox]]
+- 11 edges to [[_COMMUNITY_ChaseGoal]]
+- 10 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 9 edges to [[_COMMUNITY_Goal]]
+- 9 edges to [[_COMMUNITY_transport.test.js]]
+- 9 edges to [[_COMMUNITY_getItem]]
+- 8 edges to [[_COMMUNITY_merveilles.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen]]
+- 6 edges to [[_COMMUNITY_bubble-columns.test.js]]
+- 6 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_ioanna.test.js]]
+- 5 edges to [[_COMMUNITY_FugitiveGoal]]
+- 5 edges to [[_COMMUNITY_models.js]]
+- 4 edges to [[_COMMUNITY_Fireball]]
+- 4 edges to [[_COMMUNITY_BlockReader]]
+- 4 edges to [[_COMMUNITY_SlimeGoal]]
+- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_trident.js]]
+- 3 edges to [[_COMMUNITY_ItemEntity]]
+- 3 edges to [[_COMMUNITY_AvoidPlayerGoal]]
+- 3 edges to [[_COMMUNITY_PanicGoal]]
+- 3 edges to [[_COMMUNITY_mobArmorModel.js]]
+- 2 edges to [[_COMMUNITY_FlyGoal]]
+- 2 edges to [[_COMMUNITY_GoHomeGoal]]
+- 2 edges to [[_COMMUNITY_LucineGoal]]
+- 2 edges to [[_COMMUNITY_EatGrassGoal]]
+- 2 edges to [[_COMMUNITY_FollowOwnerGoal]]
+- 2 edges to [[_COMMUNITY_FollowPartnerGoal]]
+- 2 edges to [[_COMMUNITY_GhastGoal]]
+- 2 edges to [[_COMMUNITY_LookAtPlayerGoal]]
+- 2 edges to [[_COMMUNITY_TemptGoal]]
+- 2 edges to [[_COMMUNITY_BreedGoal]]
+- 2 edges to [[_COMMUNITY_IdleLookGoal]]
+- 2 edges to [[_COMMUNITY_StriderGoal]]
+- 2 edges to [[_COMMUNITY_WanderGoal]]
+- 2 edges to [[_COMMUNITY_BarterGoal]]
+- 2 edges to [[_COMMUNITY_CounselGoal]]
+- 2 edges to [[_COMMUNITY_ConjureGoal]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_creatures-lot6c.test.js]]
+- 2 edges to [[_COMMUNITY_Blast.js]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_CopperGolemGoal]]
+- 1 edge to [[_COMMUNITY_FletriGoal]]
+- 1 edge to [[_COMMUNITY_DivaGoal]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_elytres.js]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 
 ## Top bridge nodes
-- [[Mob.js]] - degree 112, connects to 23 communities
-- [[ai.js]] - degree 63, connects to 18 communities
-- [[buildGoals()]] - degree 47, connects to 9 communities
-- [[ai-profondeurs.js]] - degree 22, connects to 2 communities
-- [[ai-illageois.js]] - degree 16, connects to 2 communities
+- [[Mob.js]] - degree 112, connects to 39 communities
+- [[ai.js]] - degree 63, connects to 29 communities
+- [[Body.js]] - degree 35, connects to 11 communities
+- [[blockReader.js]] - degree 37, connects to 10 communities
+- [[ItemEntity.js]] - degree 28, connects to 10 communities

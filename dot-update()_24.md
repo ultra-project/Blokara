@@ -1,25 +1,22 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "weather.js"
-location: "L643"
+community: "commerce.js"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/commercejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
-- [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
-- [[dot-measureOpen()]] - `calls` [EXTRACTED]
-- [[dot-precipAt()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
-- [[dot-updateHeights()]] - `calls` [EXTRACTED]
-- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[heatColor()]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/commercejs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "NetherGenerator"
-location: "L25"
+community: "audio.test.js"
+location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

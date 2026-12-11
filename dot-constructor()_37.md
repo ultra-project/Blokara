@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "trialFX.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/trialFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
+- [[keyVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

@@ -12,10 +12,10 @@ tags:
 # .advanceIfDone()
 
 ## Connections
-- [[dot-constructor()_145]] - `calls` [EXTRACTED]
+- [[dot-constructor()_140]] - `calls` [EXTRACTED]
 - [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `calls` [EXTRACTED]
-- [[dot-update()_47]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_50]] - `calls` [EXTRACTED]
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 

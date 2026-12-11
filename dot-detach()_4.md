@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "EntityManager"
+community: "explosifs.test.js"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/explosifstestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_11]] - `calls` [INFERRED]
+- [[dot-clear()]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

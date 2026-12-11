@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "mannequin.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/behaviorsjs
 ---
 
 # rampes.js
 
 ## Connections
-- [[B()]] - `contains` [EXTRACTED]
+- [[B()_1]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[POLE_ACCEL]] - `contains` [EXTRACTED]
 - [[POLE_BRAKE_SPEED]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[slideVelocity()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

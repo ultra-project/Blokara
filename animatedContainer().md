@@ -12,7 +12,7 @@ tags:
 # animatedContainer()
 
 ## Connections
-- [[dot-open()_5]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 

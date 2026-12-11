@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: ".update"
-location: "L89"
+community: "ParticleSystem"
+location: "L2168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_18]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

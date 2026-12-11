@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Goal"
-location: "L29"
+community: "airBox"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/airBox
 ---
 
 # .canStart()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/airBox

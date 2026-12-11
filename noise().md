@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "noise"
+community: "synth.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/synthjs
 ---
 
 # noise()
@@ -20,6 +20,7 @@ tags:
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconPowerSound()]] - `calls` [EXTRACTED]
 - [[bigExplosionSound()]] - `calls` [EXTRACTED]
+- [[bloopSound()]] - `calls` [EXTRACTED]
 - [[breathSound()]] - `calls` [EXTRACTED]
 - [[brewPopSound()]] - `calls` [EXTRACTED]
 - [[brushSound()]] - `calls` [EXTRACTED]
@@ -33,6 +34,7 @@ tags:
 - [[clickSound()]] - `calls` [EXTRACTED]
 - [[cloudBirthSound()]] - `calls` [EXTRACTED]
 - [[cloudCooSound()]] - `calls` [EXTRACTED]
+- [[columnSound()]] - `calls` [EXTRACTED]
 - [[compostFillSound()]] - `calls` [EXTRACTED]
 - [[compostReadySound()]] - `calls` [EXTRACTED]
 - [[copperSound()]] - `calls` [EXTRACTED]
@@ -144,4 +146,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/synthjs

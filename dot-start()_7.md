@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "Mob.js"
-location: "L81"
+community: "introWater.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/introWaterjs
 ---
 
 # .start()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[WaterSim]] - `calls` [EXTRACTED]
+- [[buildCells()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

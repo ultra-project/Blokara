@@ -1,12 +1,12 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "trident-masse.test.js"
+community: "items.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trident-massetestjs
+  - community/itemsjs
 ---
 
 # tick()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trident-massetestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

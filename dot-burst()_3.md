@@ -1,24 +1,21 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "TreeFalls"
-location: "L552"
+community: "beaconBeams.js"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/beaconBeamsjs
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
-- [[dot-updateShatter()]] - `calls` [EXTRACTED]
-- [[dot-worldPos()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[octant()]] - `calls` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[dot-powerUp()]] - `calls` [EXTRACTED]
+- [[dot-shard()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

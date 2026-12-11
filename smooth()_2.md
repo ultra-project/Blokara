@@ -1,18 +1,20 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L39"
+community: "frissons.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/frissonsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

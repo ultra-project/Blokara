@@ -1,18 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/epreuves.test.js"
 type: "code"
-community: "crafting.js"
-location: "L32"
+community: "structures/index.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/structures/indexjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[epreuves.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # BannerCloth
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-build()_3]] - code - src/render/bannerCloth.js
+- [[dot-build()_1]] - code - src/render/bannerCloth.js
 - [[dot-burst()]] - code - src/render/bannerCloth.js
-- [[dot-constructor()_54]] - code - src/render/bannerCloth.js
-- [[dot-count()]] - code - src/render/bannerCloth.js
+- [[dot-constructor()_28]] - code - src/render/bannerCloth.js
+- [[dot-count()_1]] - code - src/render/bannerCloth.js
 - [[dot-dispose()_3]] - code - src/render/bannerCloth.js
 - [[dot-fibers()]] - code - src/render/bannerCloth.js
-- [[dot-lightAt()_2]] - code - src/render/bannerCloth.js
+- [[dot-lightAt()_1]] - code - src/render/bannerCloth.js
 - [[dot-onPlace()]] - code - src/render/bannerCloth.js
-- [[dot-paint()_1]] - code - src/render/bannerCloth.js
-- [[dot-scan()_2]] - code - src/render/bannerCloth.js
-- [[dot-update()_9]] - code - src/render/bannerCloth.js
+- [[dot-paint()]] - code - src/render/bannerCloth.js
+- [[dot-scan()_1]] - code - src/render/bannerCloth.js
+- [[dot-update()_8]] - code - src/render/bannerCloth.js
 - [[dot-worldDir()]] - code - src/render/bannerCloth.js
 - [[dot-worldPoint()]] - code - src/render/bannerCloth.js
 - [[BannerCloth]] - code - src/render/bannerCloth.js
-- [[bannerSig()]] - code - src/items/bannerPatterns.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 7 edges to [[_COMMUNITY_bannerPatterns.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
 - [[BannerCloth]] - degree 15, connects to 2 communities
-- [[bannerSig()]] - degree 6, connects to 1 community
-- [[dot-update()_9]] - degree 6, connects to 1 community
-- [[dot-build()_3]] - degree 5, connects to 1 community
-- [[dot-paint()_1]] - degree 5, connects to 1 community
+- [[dot-scan()_1]] - degree 7, connects to 1 community
+- [[dot-update()_8]] - degree 6, connects to 1 community
+- [[dot-build()_1]] - degree 5, connects to 1 community
+- [[dot-paint()]] - degree 5, connects to 1 community

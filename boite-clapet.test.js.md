@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boite-clapet.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # boite-clapet.test.js
@@ -33,4 +33,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

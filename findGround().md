@@ -12,11 +12,11 @@ tags:
 # findGround()
 
 ## Connections
-- [[dot-canStart()_17]] - `calls` [EXTRACTED]
-- [[dot-canStart()_28]] - `calls` [EXTRACTED]
-- [[dot-canStart()_29]] - `calls` [EXTRACTED]
+- [[dot-canStart()_7]] - `calls` [EXTRACTED]
+- [[dot-canStart()_35]] - `calls` [EXTRACTED]
+- [[dot-canStart()_20]] - `calls` [EXTRACTED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
-- [[dot-pick()_2]] - `calls` [EXTRACTED]
+- [[dot-pick()_3]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]
 - [[dot-spawnHostiles()]] - `calls` [EXTRACTED]
 - [[dot-spawnIoanna()]] - `calls` [EXTRACTED]
@@ -24,8 +24,8 @@ tags:
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-summonBoss()]] - `calls` [EXTRACTED]
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
-- [[dot-tick()_30]] - `calls` [EXTRACTED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[dot-tick()_23]] - `calls` [EXTRACTED]
+- [[dot-tick()_24]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

@@ -12,13 +12,13 @@ tags:
 # .omen()
 
 ## Connections
-- [[dot-later()]] - `calls` [EXTRACTED]
+- [[dot-later()_1]] - `calls` [EXTRACTED]
 - [[dot-onDrink()]] - `calls` [EXTRACTED]
 - [[dot-onTrialOmen()]] - `calls` [EXTRACTED]
-- [[dot-show()_2]] - `calls` [EXTRACTED]
-- [[dot-spawn()_3]] - `calls` [EXTRACTED]
+- [[dot-show()_5]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 - [[glyphCubes()]] - `calls` [EXTRACTED]
-- [[rnd()_11]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

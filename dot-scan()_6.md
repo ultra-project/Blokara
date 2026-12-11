@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "IoannaFX"
-location: "L158"
+community: "mobVoices.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/mobVoicesjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-buildKey()]] - `calls` [EXTRACTED]
-- [[dot-inIoanna()]] - `calls` [EXTRACTED]
-- [[dot-setFilled()]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-update()_53]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[furnaceInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

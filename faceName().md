@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "rampesEscalier.js"
+community: "behaviors.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesEscalierjs
+  - community/behaviorsjs
 ---
 
 # faceName()
@@ -15,4 +15,4 @@ tags:
 - [[placeRailing()]] - `calls` [EXTRACTED]
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

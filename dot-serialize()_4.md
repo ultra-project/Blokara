@@ -1,18 +1,19 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "fishing.js"
-location: "L205"
+community: "explosifs.test.js"
+location: "L1954"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/fishingjs
+  - graphify/INFERRED
+  - community/explosifstestjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_3]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-serialize()_5]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/INFERRED #community/explosifstestjs

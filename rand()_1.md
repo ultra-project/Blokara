@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
-- [[dot-confetti()_1]] - `calls` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
 - [[AchievementsView.js]] - `contains` [EXTRACTED]
 

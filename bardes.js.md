@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "bardes.js"
+community: "ioanna.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bardesjs
+  - community/ioannatestjs
 ---
 
 # bardes.js
@@ -34,4 +34,4 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bardesjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

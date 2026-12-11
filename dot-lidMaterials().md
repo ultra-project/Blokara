@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "shellBoxes.js"
+community: "ShellBoxes"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/ShellBoxes
 ---
 
 # .lidMaterials()
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 - [[shellPixel()]] - `calls` [EXTRACTED]
 - [[tex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/ShellBoxes

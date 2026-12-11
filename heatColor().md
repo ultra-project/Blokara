@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ease"
-location: "L294"
+community: "commerce.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ease
+  - community/commercejs
 ---
 
 # heatColor()
 
 ## Connections
-- [[dot-pose()]] - `calls` [EXTRACTED]
-- [[postes.test.js]] - `imports` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ease
+#graphify/code #graphify/EXTRACTED #community/commercejs

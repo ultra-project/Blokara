@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "weather.js"
-location: "L107"
+community: "chestAnimations.js"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/chestAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
-- [[run()_5]] - `calls` [INFERRED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

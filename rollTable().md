@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "obtention.test.js"
+community: "structures/index.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/structures/indexjs
 ---
 
 # rollTable()
@@ -16,4 +16,4 @@ tags:
 - [[trialReward()]] - `calls` [EXTRACTED]
 - [[vaultLoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

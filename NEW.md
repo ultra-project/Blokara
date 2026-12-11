@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/objets.test.js"
 type: "code"
-community: "blocks.js"
-location: "L18"
+community: "items.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/itemsjs
 ---
 
 # NEW
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[objets.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

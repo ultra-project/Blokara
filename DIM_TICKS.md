@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "faune.js"
+community: "ioanna.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/ioannatestjs
 ---
 
 # DIM_TICKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

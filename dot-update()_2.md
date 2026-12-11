@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "TrialFX"
-location: "L443"
+community: "explosionFX.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

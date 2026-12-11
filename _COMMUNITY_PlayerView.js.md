@@ -8,15 +8,15 @@ members: 57
 **Members:** 57 nodes
 
 ## Members
-- [[dot-constructor()_92]] - code - src/player/weaponAnim.js
-- [[dot-kick()]] - code - src/player/weaponAnim.js
+- [[dot-constructor()_81]] - code - src/player/weaponAnim.js
+- [[dot-kick()_1]] - code - src/player/weaponAnim.js
 - [[dot-sampleSwing()]] - code - src/player/PlayerView.js
-- [[dot-step()_3]] - code - src/player/weaponAnim.js
+- [[dot-step()_4]] - code - src/player/weaponAnim.js
 - [[BOW3_AIM_Q]] - code - src/player/PlayerView.js
 - [[BOW3_REST_Q]] - code - src/player/PlayerView.js
 - [[BOW_FULL]] - code - src/gameplay/tir.js
 - [[CAM]] - code - src/player/weaponAnim.js
-- [[COLORS_3]] - code - src/player/bowModel.js
+- [[COLORS_1]] - code - src/player/bowModel.js
 - [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
 - [[CROSSBOW_LOAD]] - code - src/gameplay/tir.js
 - [[DRAW_LENGTH]] - code - src/player/bowModel.js
@@ -74,21 +74,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_PlayerView]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_buildModel]]
-- 5 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_ItemEntity.js]]
+- 22 edges to [[_COMMUNITY_PlayerView]]
+- 7 edges to [[_COMMUNITY_items.js]]
+- 7 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 3 edges to [[_COMMUNITY_armorModel.js]]
 - 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_transport.test.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 71, connects to 12 communities
+- [[PlayerView.js]] - degree 71, connects to 13 communities
 - [[weaponAnim.test.js]] - degree 19, connects to 2 communities
 - [[weaponAnim.js]] - degree 22, connects to 1 community
 - [[bowModel.js]] - degree 11, connects to 1 community

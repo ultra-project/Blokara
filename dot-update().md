@@ -1,29 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "offline.js"
-location: "L231"
+community: "fishing.js"
+location: "L135"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/offlinejs
+  - graphify/EXTRACTED
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

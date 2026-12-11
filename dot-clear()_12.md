@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L429"
+community: "ExplosionFX"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/ExplosionFX
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dispose()_13]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-clear()_11]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

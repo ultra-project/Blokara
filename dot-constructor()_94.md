@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "weather.js"
-location: "L65"
+community: "StationAnimations"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

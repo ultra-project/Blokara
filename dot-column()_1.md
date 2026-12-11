@@ -1,25 +1,27 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaFX"
-location: "L91"
+community: "IoannaGenerator.js"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/IoannaGeneratorjs
 ---
 
 # .column()
 
 ## Connections
-- [[dot-addMesh()]] - `calls` [EXTRACTED]
-- [[dot-entrance()]] - `calls` [EXTRACTED]
-- [[dot-material()]] - `calls` [EXTRACTED]
-- [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onSummon()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-features()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_2]] - `calls` [EXTRACTED]
+- [[dot-onYellowRoad()]] - `calls` [EXTRACTED]
+- [[dot-oreAt()_1]] - `calls` [EXTRACTED]
+- [[dot-scatter()]] - `calls` [EXTRACTED]
+- [[dot-sceneColumn()]] - `calls` [EXTRACTED]
+- [[dot-sectorAt()]] - `calls` [EXTRACTED]
+- [[dot-shrineColumn()]] - `calls` [EXTRACTED]
+- [[dot-shrineNear()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

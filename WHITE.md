@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "TrialFX"
-location: "L84"
+community: "mesher.js"
+location: "L905"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/mesherjs
 ---
 
 # WHITE
 
 ## Connections
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/mesherjs

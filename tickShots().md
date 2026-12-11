@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "profondeurs.js"
+community: "creatures-lot6d.test.js"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/creatures-lot6dtestjs
 ---
 
 # tickShots()
 
 ## Connections
 - [[profondeurs.js]] - `contains` [EXTRACTED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[solidAt()_2]] - `calls` [EXTRACTED]
 - [[tickProfondeurs()]] - `calls` [EXTRACTED]
 - [[windBurst()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

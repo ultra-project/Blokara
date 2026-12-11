@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-ensureBus()]] - `calls` [EXTRACTED]
 - [[dot-stop()_31]] - `calls` [EXTRACTED]
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[composePiece()]] - `calls` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]

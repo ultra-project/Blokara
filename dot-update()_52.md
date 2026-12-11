@@ -1,22 +1,21 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "EntityManager"
-location: "L182"
+community: "TrialFX"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-tick()_57]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/TrialFX

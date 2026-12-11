@@ -12,7 +12,7 @@ tags:
 # .restart()
 
 ## Connections
-- [[dot-start()_36]] - `calls` [EXTRACTED]
+- [[dot-start()_33]] - `calls` [EXTRACTED]
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 

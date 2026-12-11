@@ -1,26 +1,26 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/withState
 ---
 
 # voltite.js
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[B()_4]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BUTTONS]] - `contains` [EXTRACTED]
 - [[BUTTON_TICKS]] - `contains` [EXTRACTED]
 - [[CONN]] - `imports` [EXTRACTED]
-- [[DIRS6]] - `imports` [EXTRACTED]
+- [[DIRS6_1]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[EXPLOSIVES]] - `imports` [EXTRACTED]
 - [[EXPLOSIVE_BLOCKS]] - `imports` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[dayTicks()]] - `imports` [EXTRACTED]
-- [[def()_4]] - `contains` [EXTRACTED]
+- [[def()_5]] - `contains` [EXTRACTED]
 - [[detonate()]] - `contains` [EXTRACTED]
 - [[doorTick()]] - `indirect_call` [INFERRED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
@@ -84,12 +84,12 @@ tags:
 - [[networkDone]] - `contains` [EXTRACTED]
 - [[occludes()]] - `imports` [EXTRACTED]
 - [[onVoltiteFrame()]] - `contains` [EXTRACTED]
-- [[one()_2]] - `contains` [EXTRACTED]
+- [[one()_4]] - `contains` [EXTRACTED]
 - [[pistonTick()]] - `indirect_call` [INFERRED]
 - [[plateSeen]] - `contains` [EXTRACTED]
 - [[plateTick()]] - `indirect_call` [INFERRED]
 - [[playNote()]] - `contains` [EXTRACTED]
-- [[posKey()]] - `contains` [EXTRACTED]
+- [[posKey()_1]] - `contains` [EXTRACTED]
 - [[powerFrom()]] - `contains` [EXTRACTED]
 - [[pressPlate()]] - `contains` [EXTRACTED]
 - [[pushEntities()]] - `contains` [EXTRACTED]
@@ -122,4 +122,4 @@ tags:
 - [[wirePointing()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/withState

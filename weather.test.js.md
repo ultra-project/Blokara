@@ -1,12 +1,12 @@
 ---
 source_file: "tests/weather.test.js"
 type: "code"
-community: "weather.js"
+community: "asie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/asietestjs
 ---
 
 # weather.test.js
@@ -22,7 +22,7 @@ tags:
 - [[SOUND_SPEED]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
-- [[Weather.js]] - `imports_from` [EXTRACTED]
+- [[Weather.js_1]] - `imports_from` [EXTRACTED]
 - [[WeatherState]] - `imports` [EXTRACTED]
 - [[biomes.js]] - `imports_from` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
@@ -30,11 +30,11 @@ tags:
 - [[precipitationFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_5]] - `contains` [EXTRACTED]
+- [[run()_14]] - `contains` [EXTRACTED]
 - [[runCommand()]] - `imports` [EXTRACTED]
-- [[seq()]] - `contains` [EXTRACTED]
-- [[weather.js_1]] - `imports_from` [EXTRACTED]
+- [[seq()_1]] - `contains` [EXTRACTED]
+- [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[weatherSounds.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L111"
+community: "texTile"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/texTile
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-getHeight()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/texTile

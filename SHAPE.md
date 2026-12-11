@@ -1,20 +1,21 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "SHAPE"
-location: "L15"
+community: "particles.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/particlesjs
 ---
 
 # SHAPE
 
 ## Connections
-- [[Weather.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
+- [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[elytraFX.js]] - `imports` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
@@ -27,6 +28,7 @@ tags:
 - [[passageFX.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[potionFX.js]] - `imports` [EXTRACTED]
+- [[renderbubbleColumns.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
@@ -35,4 +37,4 @@ tags:
 - [[weaponFX.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/particlesjs

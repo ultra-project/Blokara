@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "BLOCK_DEFS"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/BLOCK_DEFS
 ---
 
 # NETHER_BIOMES
@@ -15,4 +15,4 @@ tags:
 - [[NetherGenerator.js]] - `contains` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: ".play"
-location: "L1436"
+community: "treeFall.js"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/play
+  - community/treeFalljs
 ---
 
 # .clear()
 
 ## Connections
 - [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/play
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

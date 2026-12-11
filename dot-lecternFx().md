@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: ".shatter"
+community: "StationAnimations"
 location: "L1049"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shatter
+  - community/StationAnimations
 ---
 
 # .lecternFx()
 
 ## Connections
-- [[dot-near()]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[dot-runes()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shatter
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

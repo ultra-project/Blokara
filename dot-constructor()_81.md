@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "Goal"
-location: "L21"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "noise"
+community: "portalOpening.js"
 location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/portalOpeningjs
 ---
 
 # portalDroneSound()
@@ -20,4 +20,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

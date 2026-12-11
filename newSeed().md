@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "fishing.js"
+community: "Experience"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Experience
 ---
 
 # newSeed()
 
 ## Connections
 - [[dot-reseed()]] - `calls` [EXTRACTED]
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Experience

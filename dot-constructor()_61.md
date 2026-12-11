@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "texTile"
-location: "L103"
+community: "LookAtPlayerGoal"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/LookAtPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

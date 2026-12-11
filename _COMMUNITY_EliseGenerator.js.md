@@ -44,17 +44,20 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_EliseCity.js]]
 - 6 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 5 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_obtention.test.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 3 edges to [[_COMMUNITY_dot-landmarkColumn]]
 - 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_passage.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_hash2D]]
-- 1 edge to [[_COMMUNITY_noise.js]]
+- 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
 
 ## Top bridge nodes
-- [[EliseGenerator.js]] - degree 55, connects to 11 communities
+- [[EliseGenerator.js]] - degree 55, connects to 14 communities
 - [[ELISE_LOOT_TABLES]] - degree 4, connects to 3 communities
 - [[distToLine()]] - degree 3, connects to 1 community
 - [[lyretteBush()]] - degree 2, connects to 1 community

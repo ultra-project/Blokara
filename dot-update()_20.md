@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "fishing.js"
-location: "L135"
+community: "SurvivalHud"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/SurvivalHud
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/SurvivalHud

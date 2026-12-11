@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "weatherSounds.js"
+community: "rand"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/rand
 ---
 
 # noiseBuffer()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[shared()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[weatherSounds.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/rand

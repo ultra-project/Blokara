@@ -12,10 +12,10 @@ tags:
 # .onGust()
 
 ## Connections
-- [[dot-later()]] - `calls` [EXTRACTED]
-- [[dot-near()_3]] - `calls` [EXTRACTED]
-- [[dot-spawn()_3]] - `calls` [EXTRACTED]
-- [[dot-squareRing()]] - `calls` [EXTRACTED]
+- [[dot-later()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_7]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
+- [[dot-squareRing()_1]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

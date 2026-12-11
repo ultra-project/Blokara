@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "PotionFX"
-location: "L356"
+community: "Weather"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
+- [[run()_14]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/Weather

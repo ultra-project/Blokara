@@ -1,28 +1,22 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # .constructor
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-bindEvents()]] - code - src/player/Player.js
-- [[dot-constructor()_47]] - code - src/player/Player.js
-- [[dot-dropSelected()]] - code - src/player/Player.js
-- [[dot-onChange()]] - code - src/items/Inventory.js
-- [[dot-onHotbarChange()]] - code - src/player/Player.js
-- [[dot-onKeyPress()]] - code - src/player/Player.js
-- [[dot-pickBlock()]] - code - src/player/Player.js
-- [[dot-selectSlot()]] - code - src/player/Player.js
-- [[dot-setMode()]] - code - src/player/Player.js
-- [[dot-startGliding()]] - code - src/player/Player.js
+- [[dot-constructor()_42]] - code - src/player/Player.js
+- [[dot-onChange()_1]] - code - src/items/Inventory.js
 - [[dot-updateTarget()]] - code - src/player/Player.js
 - [[createCrack()]] - code - src/player/Player.js
 - [[createHighlight()]] - code - src/player/Player.js
 - [[outlineBoxes()]] - code - src/player/Player.js
 - [[outlineGeometry()]] - code - src/player/Player.js
+- [[rayBox()_1]] - code - src/player/Player.js
+- [[raycastVoxels()]] - code - src/player/Player.js
 - [[unionBox()]] - code - src/player/Player.js
 
 ## Live Query (requires Dataview plugin)
@@ -33,18 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Player]]
-- 8 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_dot-damage]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_fishing.js]]
-- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_elytres.js]]
+- 9 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_Player]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_Experience]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[dot-constructor()_47]] - degree 9, connects to 4 communities
-- [[dot-pickBlock()]] - degree 6, connects to 3 communities
-- [[dot-dropSelected()]] - degree 5, connects to 3 communities
-- [[dot-bindEvents()]] - degree 7, connects to 2 communities
-- [[dot-onKeyPress()]] - degree 6, connects to 2 communities
+- [[dot-constructor()_42]] - degree 9, connects to 4 communities
+- [[raycastVoxels()]] - degree 6, connects to 4 communities
+- [[dot-updateTarget()]] - degree 5, connects to 1 community
+- [[outlineGeometry()]] - degree 4, connects to 1 community
+- [[createHighlight()]] - degree 3, connects to 1 community

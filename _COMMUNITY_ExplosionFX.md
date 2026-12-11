@@ -1,34 +1,36 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # ExplosionFX
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-add()_1]] - code - src/render/explosionFX.js
+- [[dot-add()_5]] - code - src/render/explosionFX.js
 - [[dot-beep()]] - code - src/entity/effects.js
 - [[dot-beep()_1]] - code - src/render/explosionFX.js
-- [[dot-clear()]] - code - src/entity/effects.js
-- [[dot-clear()_1]] - code - src/render/explosionFX.js
-- [[dot-constructor()_28]] - code - src/entity/effects.js
-- [[dot-constructor()_29]] - code - src/entity/EntityManager.js
-- [[dot-emit()]] - code - src/render/explosionFX.js
-- [[dot-explode()]] - code - src/render/explosionFX.js
-- [[dot-explosion()]] - code - src/entity/effects.js
+- [[dot-clear()_11]] - code - src/entity/effects.js
+- [[dot-clear()_12]] - code - src/render/explosionFX.js
+- [[dot-constructor()_152]] - code - src/entity/effects.js
+- [[dot-constructor()_153]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_154]] - code - src/render/explosionFX.js
+- [[dot-emit()_2]] - code - src/render/explosionFX.js
+- [[dot-explode()_1]] - code - src/render/explosionFX.js
+- [[dot-explosion()_1]] - code - src/entity/effects.js
 - [[dot-flashScreen()]] - code - src/render/explosionFX.js
 - [[dot-fuseSparks()]] - code - src/entity/effects.js
 - [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
 - [[dot-quake()]] - code - src/render/explosionFX.js
-- [[dot-spawn()]] - code - src/entity/effects.js
-- [[dot-wave()]] - code - src/render/explosionFX.js
+- [[dot-spawn()_3]] - code - src/entity/effects.js
+- [[dot-wave()_1]] - code - src/render/explosionFX.js
 - [[Effects]] - code - src/entity/effects.js
 - [[ExplosionFX]] - code - src/render/explosionFX.js
-- [[SHAPES]] - code - src/entity/effects.js
+- [[SHAPES_1]] - code - src/entity/effects.js
 - [[effects.js]] - code - src/entity/effects.js
-- [[texture()]] - code - src/entity/effects.js
+- [[shadedCube()_2]] - code - src/render/explosionFX.js
+- [[texture()_1]] - code - src/entity/effects.js
 - [[textures]] - code - src/entity/effects.js
 
 ## Live Query (requires Dataview plugin)
@@ -39,18 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_explosionFX.js]]
-- 3 edges to [[_COMMUNITY_dot-update]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_Body.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 12 edges to [[_COMMUNITY_explosionFX.js]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_explosifs.test.js]]
 - 1 edge to [[_COMMUNITY_BlockReader]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[ExplosionFX]] - degree 18, connects to 4 communities
 - [[effects.js]] - degree 8, connects to 3 communities
+- [[ExplosionFX]] - degree 18, connects to 2 communities
 - [[Effects]] - degree 10, connects to 2 communities
-- [[dot-constructor()_29]] - degree 3, connects to 2 communities
-- [[dot-explode()]] - degree 6, connects to 1 community
+- [[dot-constructor()_153]] - degree 3, connects to 2 communities
+- [[dot-explode()_1]] - degree 6, connects to 1 community

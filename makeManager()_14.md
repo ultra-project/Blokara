@@ -1,12 +1,12 @@
 ---
 source_file: "tests/transport.test.js"
 type: "code"
-community: "EntityManager"
+community: "transport.test.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/transporttestjs
 ---
 
 # makeManager()
@@ -15,4 +15,4 @@ tags:
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

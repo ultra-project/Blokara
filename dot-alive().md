@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Mob"
-location: "L264"
+community: "explosifs.test.js"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/explosifstestjs
 ---
 
 # .alive()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

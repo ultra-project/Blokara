@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/logWoods.js"
 type: "code"
-community: "items/icons.js"
-location: "L232"
+community: "buildChunkMesh"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/buildChunkMesh
 ---
 
 # BARK
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[logWoods.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

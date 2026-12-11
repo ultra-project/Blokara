@@ -12,8 +12,8 @@ tags:
 # WeatherAudio
 
 ## Connections
-- [[dot-build()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_63]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_39]] - `method` [EXTRACTED]
 - [[dot-thunder()]] - `method` [EXTRACTED]
 - [[dot-update()_15]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

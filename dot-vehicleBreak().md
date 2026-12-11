@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: ".lightAt"
-location: "L374"
+location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED

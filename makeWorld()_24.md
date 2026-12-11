@@ -1,17 +1,17 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L34"
+community: "mannequin.test.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/mannequintestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

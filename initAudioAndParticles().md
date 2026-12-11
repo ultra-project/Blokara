@@ -2,7 +2,7 @@
 source_file: "src/audio/index.js"
 type: "code"
 community: "audio.test.js"
-location: "L39"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -24,6 +24,7 @@ tags:
 - [[dot-suspend()]] - `calls` [INFERRED]
 - [[Ambience]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `calls` [EXTRACTED]
+- [[BubbleColumnFX]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `calls` [EXTRACTED]

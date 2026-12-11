@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "shellBoxes.js"
+community: "particles.js"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/particlesjs
 ---
 
 # bindShellBoxes()
@@ -15,4 +15,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

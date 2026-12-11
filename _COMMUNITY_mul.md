@@ -45,11 +45,10 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_headPainter]]
 - 12 edges to [[_COMMUNITY_mix]]
 - 9 edges to [[_COMMUNITY_retintAll]]
-- 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_frissons.js]]
+- 2 edges to [[_COMMUNITY_sampleFace]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 68, connects to 8 communities
+- [[mul()]] - degree 68, connects to 7 communities
 - [[villageois_zombie()]] - degree 7, connects to 5 communities
 - [[vacheFroide()]] - degree 6, connects to 4 communities
 - [[vacheTemperee()]] - degree 6, connects to 4 communities

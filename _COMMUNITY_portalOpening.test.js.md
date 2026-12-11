@@ -8,18 +8,18 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-dispose()_1]] - code - src/render/portalOpening.js
+- [[dot-dispose()]] - code - src/render/portalOpening.js
 - [[dot-install()]] - code - src/render/portalOpening.js
-- [[dot-start()_14]] - code - src/render/portalOpening.js
+- [[dot-start()]] - code - src/render/portalOpening.js
 - [[ELISE_TIMES]] - code - src/render/portalOpening.js
 - [[F]] - code - tests/portalOpening.test.js
 - [[FOURNAISE_TIMES]] - code - src/render/portalOpening.js
-- [[PORTAL_TYPES]] - code - src/gameplay/portal.js
-- [[easeOutBack()_1]] - code - src/render/portalOpening.js
-- [[fakeWorld()_3]] - code - tests/portalOpening.test.js
+- [[fakeWorld()_1]] - code - tests/portal.test.js
+- [[fakeWorld()_2]] - code - tests/portalOpening.test.js
 - [[frameBasis()]] - code - src/render/portalOpening.js
 - [[frameRing()]] - code - src/render/portalOpening.js
 - [[ignitionDistances()]] - code - src/render/portalOpening.js
+- [[neighborChanged()]] - code - src/world/behaviors.js
 - [[planeDistance()]] - code - src/render/portalOpening.js
 - [[portalOpening.test.js]] - code - tests/portalOpening.test.js
 - [[run()_3]] - code - tests/portalOpening.test.js
@@ -35,23 +35,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_PortalOpening]]
-- 10 edges to [[_COMMUNITY_noise]]
-- 5 edges to [[_COMMUNITY_portal.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_PortalOpening]]
+- 8 edges to [[_COMMUNITY_portalOpening.js]]
+- 6 edges to [[_COMMUNITY_portal.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_ioanna.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_rand]]
+- 1 edge to [[_COMMUNITY_Simulation]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_nether-behaviors.js]]
 - 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[portalOpening.test.js]] - degree 29, connects to 9 communities
-- [[PORTAL_TYPES]] - degree 5, connects to 4 communities
-- [[dot-start()_14]] - degree 11, connects to 3 communities
+- [[portalOpening.test.js]] - degree 29, connects to 10 communities
+- [[neighborChanged()]] - degree 9, connects to 6 communities
+- [[dot-start()]] - degree 11, connects to 3 communities
 - [[setPortalOpener()]] - degree 5, connects to 2 communities
-- [[easeOutBack()_1]] - degree 4, connects to 2 communities
+- [[dot-dispose()]] - degree 4, connects to 2 communities

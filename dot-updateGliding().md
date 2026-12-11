@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "elytres.js"
-location: "L610"
+location: "L619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-stopGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[wallDamage()]] - `calls` [EXTRACTED]

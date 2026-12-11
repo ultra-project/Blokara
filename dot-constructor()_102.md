@@ -1,18 +1,22 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "Weather"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/Weather
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[dot-onStrike()]] - `calls` [INFERRED]
+- [[dot-strike()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
+- [[WeatherState]] - `calls` [EXTRACTED]
+- [[createPrecipLayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/Weather

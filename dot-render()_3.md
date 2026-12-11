@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Body.js"
-location: "L127"
+community: "explosifs.test.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/explosifstestjs
 ---
 
 # .render()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[ledOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

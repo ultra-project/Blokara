@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "creatures-lot6d.test.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/creatures-lot6dtestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[StumpGoal]] - `method` [EXTRACTED]
+- [[isWatched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

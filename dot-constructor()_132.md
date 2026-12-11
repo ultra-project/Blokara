@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L73"
+community: "hash2D"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

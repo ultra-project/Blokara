@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L194"
+community: "ExplosionFX"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/ExplosionFX
 ---
 
 # .add()
 
 ## Connections
-- [[dot-constructor()_105]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

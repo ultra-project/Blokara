@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-build()_9]] - `calls` [EXTRACTED]
 - [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_8]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[hammerFrame()]] - `calls` [EXTRACTED]
 - [[timeline()]] - `calls` [EXTRACTED]

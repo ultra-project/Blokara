@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "Body.js"
-location: "L18"
+community: "TerrainGenerator.js"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/TerrainGeneratorjs
 ---
 
 # SOFT
 
 ## Connections
-- [[Fireball.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

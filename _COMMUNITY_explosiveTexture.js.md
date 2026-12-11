@@ -31,8 +31,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_explosifs.test.js]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_drawBlockIcon]]
 
 ## Top bridge nodes

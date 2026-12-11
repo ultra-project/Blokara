@@ -22,6 +22,7 @@ tags:
 - [[bigExplosionSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
+- [[bloopSound()]] - `calls` [EXTRACTED]
 - [[breathSound()]] - `calls` [EXTRACTED]
 - [[brewDripSound()]] - `calls` [EXTRACTED]
 - [[brewPopSound()]] - `calls` [EXTRACTED]

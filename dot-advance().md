@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-after()]] - `calls` [EXTRACTED]
-- [[dot-drain()]] - `calls` [EXTRACTED]
+- [[dot-drain()_1]] - `calls` [EXTRACTED]
 - [[dot-hurtRing()]] - `calls` [EXTRACTED]
-- [[dot-reset()_1]] - `calls` [INFERRED]
+- [[dot-reset()_2]] - `calls` [INFERRED]
 - [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
 - [[now()]] - `calls` [EXTRACTED]
 

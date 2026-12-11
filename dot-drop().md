@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Mob.js"
-location: "L133"
+community: "ShellBoxes"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ShellBoxes
 ---
 
 # .drop()
 
 ## Connections
-- [[dot-stop()_8]] - `calls` [EXTRACTED]
-- [[dot-tick()_9]] - `calls` [EXTRACTED]
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ShellBoxes

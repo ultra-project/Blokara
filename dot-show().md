@@ -12,7 +12,7 @@ tags:
 # .show()
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
 - [[dot-nextTip()]] - `calls` [EXTRACTED]
 - [[dot-resize()]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]

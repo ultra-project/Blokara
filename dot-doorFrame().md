@@ -12,7 +12,7 @@ tags:
 # .doorFrame()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
 - [[dot-onLocked()]] - `calls` [EXTRACTED]
 - [[dot-onUnlock()]] - `calls` [EXTRACTED]
 - [[dot-onVaultEject()]] - `calls` [EXTRACTED]

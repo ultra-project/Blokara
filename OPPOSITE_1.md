@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mobilier.js"
-location: "L134"
+community: "blocks-behaviors.js"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/blocks-behaviorsjs
 ---
 
 # OPPOSITE
@@ -21,4 +21,4 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[rampesEscalier.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

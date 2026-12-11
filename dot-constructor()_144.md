@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "three"
-location: "L9"
+community: "Goal"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Goal

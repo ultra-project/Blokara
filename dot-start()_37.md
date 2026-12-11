@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_14]] - `calls` [INFERRED]
+- [[dot-start()]] - `calls` [INFERRED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[floorRingOrder()]] - `calls` [EXTRACTED]
 

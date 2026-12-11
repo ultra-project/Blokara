@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "EntityManager"
-location: "L157"
+community: "IoannaFX"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/IoannaFX
 ---
 
 # .inIoanna()
 
 ## Connections
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

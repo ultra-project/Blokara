@@ -20,7 +20,7 @@ tags:
 - [[dot-onSmash()]] - `calls` [EXTRACTED]
 - [[dot-onStuck()]] - `calls` [EXTRACTED]
 - [[dot-onThrow()]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[weaponFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeaponFX

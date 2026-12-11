@@ -25,7 +25,7 @@ members: 23
 - [[dot-hydrate()]] - code - src/render/particles.js
 - [[dot-jellyAbsorb()]] - code - src/render/particles.js
 - [[dot-lepismeOut()]] - code - src/render/particles.js
-- [[dot-lightAt()]] - code - src/render/particles.js
+- [[dot-lightAt()_6]] - code - src/render/particles.js
 - [[dot-mobDeath()]] - code - src/render/particles.js
 - [[dot-mobHurt()]] - code - src/render/particles.js
 - [[dot-oarSplash()]] - code - src/render/particles.js
@@ -41,12 +41,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 61 edges to [[_COMMUNITY_ParticleSystem]]
+- 1 edge to [[_COMMUNITY_dot-emitAmbient]]
 - 1 edge to [[_COMMUNITY_dot-itemArc]]
 - 1 edge to [[_COMMUNITY_dot-jelly]]
-- 1 edge to [[_COMMUNITY_dot-emitAmbient]]
 
 ## Top bridge nodes
-- [[dot-lightAt()]] - degree 23, connects to 4 communities
+- [[dot-lightAt()_6]] - degree 23, connects to 4 communities
 - [[dot-chip()]] - degree 9, connects to 1 community
 - [[dot-blockBreak()]] - degree 6, connects to 1 community
 - [[dot-emerge()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "crafting.js"
+community: "explosifs.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/explosifstestjs
 ---
 
 # explosifs.test.js
@@ -23,7 +23,7 @@ tags:
 - [[MAX_VOXELS]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
-- [[STYLES]] - `imports` [EXTRACTED]
+- [[STYLES_1]] - `imports` [EXTRACTED]
 - [[airCount()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
@@ -38,14 +38,14 @@ tags:
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[ledOn()]] - `imports` [EXTRACTED]
-- [[makeWorld()_10]] - `contains` [EXTRACTED]
+- [[makeWorld()_17]] - `contains` [EXTRACTED]
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_2]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `contains` [EXTRACTED]
+- [[seeded()_7]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
-- [[ticks()_2]] - `contains` [EXTRACTED]
+- [[ticks()_1]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

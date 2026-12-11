@@ -12,13 +12,13 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[dot-renderBrewing()]] - `calls` [EXTRACTED]
 - [[dot-renderEnchant()]] - `calls` [EXTRACTED]
 - [[dot-renderFurnace()]] - `calls` [EXTRACTED]
 - [[dot-updateLoader()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

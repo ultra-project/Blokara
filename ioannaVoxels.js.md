@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "ioannaVoxels.js"
+community: "IoannaFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/IoannaFX
 ---
 
 # ioannaVoxels.js
 
 ## Connections
 - [[MASKS_OBJETS]] - `imports` [EXTRACTED]
-- [[cache_6]] - `contains` [EXTRACTED]
+- [[cache_5]] - `contains` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[hexRgb()_2]] - `contains` [EXTRACTED]
@@ -23,10 +23,10 @@ tags:
 - [[ioannaItemGeometry()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[keyVoxelGeometry()]] - `contains` [EXTRACTED]
-- [[mix()_3]] - `contains` [EXTRACTED]
+- [[mix()_2]] - `contains` [EXTRACTED]
 - [[mul()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelGeometry()]] - `contains` [EXTRACTED]
 - [[wandVoxelGeometry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

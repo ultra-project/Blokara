@@ -1,19 +1,20 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "weather.js"
-location: "L172"
+community: "getItem"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/getItem
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_4]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-restore()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/getItem

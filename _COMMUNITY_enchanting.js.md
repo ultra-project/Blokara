@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # enchanting.js
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
@@ -17,6 +17,7 @@ members: 20
 - [[applicableEnchants()]] - code - src/gameplay/enchanting.js
 - [[applyBook()]] - code - src/gameplay/enchanting.js
 - [[applyOffer()]] - code - src/gameplay/enchanting.js
+- [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
 - [[bookCost()]] - code - src/gameplay/enchanting.js
 - [[compatible()]] - code - src/gameplay/enchanting.js
 - [[countBookshelves()]] - code - src/gameplay/enchanting.js
@@ -37,27 +38,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 9 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 9 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 7 edges to [[_COMMUNITY_InventoryScreen]]
-- 7 edges to [[_COMMUNITY_behaviors.js]]
 - 6 edges to [[_COMMUNITY_stations.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_trident.js]]
+- 3 edges to [[_COMMUNITY_dot-damage]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
 - 2 edges to [[_COMMUNITY_enchantFX.js]]
 - 2 edges to [[_COMMUNITY_fishing.js]]
+- 2 edges to [[_COMMUNITY_masse.js]]
 - 2 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_trident-masse.test.js]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_elytres.js]]
-- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
-- [[enchanting.js]] - degree 42, connects to 15 communities
+- [[enchanting.js]] - degree 42, connects to 14 communities
 - [[applyBook()]] - degree 10, connects to 4 communities
+- [[armorEnchantReduction()]] - degree 5, connects to 4 communities
 - [[enchantOffers()]] - degree 9, connects to 3 communities
 - [[describeEnchants()]] - degree 6, connects to 3 communities
-- [[countBookshelves()]] - degree 4, connects to 3 communities

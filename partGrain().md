@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/railing.js"
 type: "code"
-community: "railing.js"
+community: "mesher.js"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/mesherjs
 ---
 
 # partGrain()
@@ -16,4 +16,4 @@ tags:
 - [[railing.js]] - `contains` [EXTRACTED]
 - [[railingFaceVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

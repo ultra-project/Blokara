@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-assemble()]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[dot-draw()_1]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
 

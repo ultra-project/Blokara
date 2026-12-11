@@ -1,18 +1,22 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L24"
+community: "hexRgb"
+location: "L2357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/hexRgb
 ---
 
 # hexRgb()
 
 ## Connections
-- [[ioannaFX.js]] - `contains` [EXTRACTED]
-- [[keyColors()]] - `calls` [EXTRACTED]
+- [[dot-arrowEffect()_1]] - `calls` [EXTRACTED]
+- [[dot-arrowTrail()]] - `calls` [EXTRACTED]
+- [[dot-bundleEmpty()]] - `calls` [EXTRACTED]
+- [[dot-metamorph()]] - `calls` [EXTRACTED]
+- [[dot-mobEffect()]] - `calls` [EXTRACTED]
+- [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hexRgb

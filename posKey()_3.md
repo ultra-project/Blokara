@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "Simulation"
-location: "L107"
+community: "blocks-behaviors.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/blocks-behaviorsjs
 ---
 
 # posKey()
 
 ## Connections
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireAge()]] - `calls` [EXTRACTED]
+- [[putOut()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

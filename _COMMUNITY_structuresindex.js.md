@@ -1,18 +1,19 @@
 ---
 type: community
-members: 64
+members: 71
 ---
 
 # structures/index.js
 
-**Members:** 64 nodes
+**Members:** 71 nodes
 
 ## Members
 - [[CRYPT]] - code - src/world/structures/pyramid.js
 - [[DEEP_ORE]] - code - src/world/structures/underground.js
-- [[DIRS]] - code - src/world/structures/underground.js
+- [[DIRS_1]] - code - src/world/structures/underground.js
 - [[DUNGEON_REGION]] - code - src/world/structures/underground.js
 - [[DUNGEON_SPAWNS]] - code - src/world/structures/underground.js
+- [[GRAD3]] - code - src/world/noise.js
 - [[KINDS]] - code - src/world/structures/index.js
 - [[LOOSE]] - code - src/world/structures/common.js
 - [[MINE_EXTENT]] - code - src/world/structures/underground.js
@@ -40,16 +41,19 @@ members: 64
 - [[deepEnough()]] - code - src/world/structures/underground.js
 - [[desertCandidates()]] - code - src/world/structures/pyramid.js
 - [[desertSite()]] - code - src/world/structures/pyramid.js
+- [[epreuves.test.js]] - code - tests/epreuves.test.js
 - [[facingBlock()]] - code - src/world/structures/pyramid.js
+- [[fakeEntities()]] - code - tests/epreuves.test.js
+- [[fakePlayer()_2]] - code - tests/epreuves.test.js
+- [[fakeWorld()_3]] - code - tests/epreuves.test.js
 - [[growGalleries()]] - code - src/world/structures/underground.js
 - [[int()]] - code - src/world/structures/common.js
-- [[interior()]] - code - src/world/structures/pyramid.js
-- [[mainPiece()]] - code - src/world/structures/pyramid.js
 - [[miniPiece()]] - code - src/world/structures/pyramid.js
 - [[mulberry32()]] - code - src/world/noise.js
 - [[nearVillage()]] - code - src/world/structures/quarries.js
+- [[noise.js]] - code - src/world/noise.js
+- [[openVault()]] - code - src/gameplay/epreuves.js
 - [[oreAt()]] - code - src/world/structures/underground.js
-- [[planBastion()]] - code - src/world/structures/nether/bastion.js
 - [[planDungeon()]] - code - src/world/structures/underground.js
 - [[planMine()]] - code - src/world/structures/underground.js
 - [[planPyramid()]] - code - src/world/structures/pyramid.js
@@ -57,11 +61,12 @@ members: 64
 - [[planShaft()]] - code - src/world/structures/quarries.js
 - [[planTreasure()]] - code - src/world/structures/tresor.js
 - [[planTrialHall()]] - code - src/world/structures/epreuves.js
-- [[porch()]] - code - src/world/structures/pyramid.js
 - [[pyramid.js]] - code - src/world/structures/pyramid.js
 - [[quarries.js]] - code - src/world/structures/quarries.js
 - [[recorded]] - code - src/world/structures/index.js
+- [[recorder()]] - code - tests/epreuves.test.js
 - [[regionSeed()]] - code - src/world/structures/common.js
+- [[rollTable()]] - code - src/gameplay/epreuves.js
 - [[room()]] - code - src/world/structures/underground.js
 - [[shaftPiece()]] - code - src/world/structures/quarries.js
 - [[siteOk()]] - code - src/world/structures/quarries.js
@@ -71,7 +76,9 @@ members: 64
 - [[structuresepreuves.js]] - code - src/world/structures/epreuves.js
 - [[structuresindex.js]] - code - src/world/structures/index.js
 - [[tresor.js]] - code - src/world/structures/tresor.js
+- [[trialReward()]] - code - src/gameplay/epreuves.js
 - [[underground.js]] - code - src/world/structures/underground.js
+- [[vaultLoot()]] - code - src/gameplay/epreuves.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,26 +88,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_blocks.js]]
-- 28 edges to [[_COMMUNITY_noise.js]]
-- 23 edges to [[_COMMUNITY_asie.js]]
-- 17 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 10 edges to [[_COMMUNITY_hash2D]]
-- 8 edges to [[_COMMUNITY_obtention.test.js]]
+- 26 edges to [[_COMMUNITY_citadelle.js]]
+- 25 edges to [[_COMMUNITY_asie.js]]
+- 21 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 21 edges to [[_COMMUNITY_blocks.js]]
+- 18 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 13 edges to [[_COMMUNITY_hash2D]]
+- 12 edges to [[_COMMUNITY_withState]]
+- 8 edges to [[_COMMUNITY_crafting.js]]
+- 7 edges to [[_COMMUNITY_items.js]]
+- 4 edges to [[_COMMUNITY_frame]]
 - 3 edges to [[_COMMUNITY_ChunkWriter]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_enchanting.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
+- 3 edges to [[_COMMUNITY_enchanting.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_trialFX.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_trees.js]]
+- 2 edges to [[_COMMUNITY_commerce.js]]
+- 1 edge to [[_COMMUNITY_mannequin.test.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_EliseCity.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_IoannaGenerator.js]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_discFX.js]]
 
 ## Top bridge nodes
-- [[mulberry32()]] - degree 37, connects to 11 communities
-- [[structuresindex.js]] - degree 52, connects to 9 communities
-- [[structuresepreuves.js]] - degree 16, connects to 5 communities
-- [[underground.js]] - degree 29, connects to 4 communities
-- [[quarries.js]] - degree 28, connects to 4 communities
+- [[noise.js]] - degree 29, connects to 13 communities
+- [[epreuves.test.js]] - degree 45, connects to 12 communities
+- [[structuresindex.js]] - degree 52, connects to 10 communities
+- [[mulberry32()]] - degree 37, connects to 10 communities
+- [[structurescommon.js]] - degree 21, connects to 6 communities

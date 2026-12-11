@@ -1,24 +1,38 @@
 ---
 type: community
-members: 25
+members: 45
 ---
 
 # StationAnimations
 
-**Members:** 25 nodes
+**Members:** 45 nodes
 
 ## Members
+- [[dot-brewed()]] - code - src/render/stationAnimations.js
 - [[dot-campfireFx()]] - code - src/render/stationAnimations.js
-- [[dot-constructor()_153]] - code - src/render/stationAnimations.js
-- [[dot-count()_9]] - code - src/render/stationAnimations.js
+- [[dot-cauldronFx()]] - code - src/render/stationAnimations.js
+- [[dot-clear()_6]] - code - src/render/stationAnimations.js
+- [[dot-closed()]] - code - src/render/stationAnimations.js
+- [[dot-constructor()_94]] - code - src/render/stationAnimations.js
+- [[dot-count()_7]] - code - src/render/stationAnimations.js
+- [[dot-dispose()_8]] - code - src/render/stationAnimations.js
 - [[dot-dot()]] - code - src/render/stationAnimations.js
+- [[dot-emptied()]] - code - src/render/stationAnimations.js
+- [[dot-finish()_3]] - code - src/render/stationAnimations.js
 - [[dot-forge()]] - code - src/render/stationAnimations.js
+- [[dot-lecternFx()]] - code - src/render/stationAnimations.js
+- [[dot-light()_3]] - code - src/render/stationAnimations.js
+- [[dot-near()_5]] - code - src/render/stationAnimations.js
 - [[dot-note()]] - code - src/render/stationAnimations.js
-- [[dot-once()_1]] - code - src/render/stationAnimations.js
+- [[dot-once()]] - code - src/render/stationAnimations.js
+- [[dot-play()_2]] - code - src/render/stationAnimations.js
+- [[dot-pose()_1]] - code - src/render/stationAnimations.js
+- [[dot-poseItems()]] - code - src/render/stationAnimations.js
+- [[dot-poseWorkItem()]] - code - src/render/stationAnimations.js
 - [[dot-runes()]] - code - src/render/stationAnimations.js
 - [[dot-spark()_2]] - code - src/render/stationAnimations.js
-- [[dot-squareRing()_1]] - code - src/render/stationAnimations.js
-- [[dot-step()_8]] - code - src/render/stationAnimations.js
+- [[dot-squareRing()]] - code - src/render/stationAnimations.js
+- [[dot-step()_5]] - code - src/render/stationAnimations.js
 - [[dot-stepAlembic()]] - code - src/render/stationAnimations.js
 - [[dot-stepAnvil()]] - code - src/render/stationAnimations.js
 - [[dot-stepBell()]] - code - src/render/stationAnimations.js
@@ -31,8 +45,14 @@ members: 25
 - [[dot-stepSmithing()]] - code - src/render/stationAnimations.js
 - [[dot-stepStonecutter()]] - code - src/render/stationAnimations.js
 - [[dot-stepToss()]] - code - src/render/stationAnimations.js
-- [[dot-update()_54]] - code - src/render/stationAnimations.js
+- [[dot-toss()]] - code - src/render/stationAnimations.js
+- [[dot-update()_28]] - code - src/render/stationAnimations.js
 - [[StationAnimations]] - code - src/render/stationAnimations.js
+- [[animatedStation()]] - code - src/render/stationAnimations.js
+- [[bellAngle()]] - code - src/render/stationAnimations.js
+- [[ease()]] - code - src/render/stationAnimations.js
+- [[hammerAngle()]] - code - src/render/workbenchAnimations.js
+- [[heatColor()_1]] - code - src/render/stationAnimations.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,18 +62,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_dot-shatter]]
-- 8 edges to [[_COMMUNITY_ease]]
-- 7 edges to [[_COMMUNITY_dot-play]]
-- 4 edges to [[_COMMUNITY_stationAnimations.js]]
+- 21 edges to [[_COMMUNITY_stationAnimations.js]]
+- 2 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[StationAnimations]] - degree 46, connects to 6 communities
-- [[dot-step()_8]] - degree 16, connects to 2 communities
-- [[dot-squareRing()_1]] - degree 12, connects to 1 community
-- [[dot-spark()_2]] - degree 10, connects to 1 community
-- [[dot-stepAnvil()]] - degree 7, connects to 1 community
+- [[dot-toss()]] - degree 6, connects to 3 communities
+- [[hammerAngle()]] - degree 6, connects to 3 communities
+- [[StationAnimations]] - degree 46, connects to 2 communities
+- [[dot-light()_3]] - degree 5, connects to 2 communities
+- [[dot-squareRing()]] - degree 12, connects to 1 community

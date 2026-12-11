@@ -1,24 +1,20 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: ".play"
-location: "L394"
+community: "frissons.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/play
+  - community/frissonsjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-brewed()]] - `calls` [EXTRACTED]
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-closed()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-near()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[animatedStation()]] - `calls` [EXTRACTED]
-- [[stationFrame()]] - `calls` [EXTRACTED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/play
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

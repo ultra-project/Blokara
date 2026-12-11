@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "behaviors.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/behaviorsjs
 ---
 
 # hasRoom()
@@ -15,4 +15,4 @@ tags:
 - [[growSapling()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

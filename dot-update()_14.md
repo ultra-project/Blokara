@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Throwables"
-location: "L162"
+community: "WaterMaterial.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/WaterMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_4]] - `calls` [INFERRED]
-- [[solidAt()_1]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

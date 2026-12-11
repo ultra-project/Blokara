@@ -15,7 +15,7 @@ tags:
 - [[dot-reel()]] - `calls` [EXTRACTED]
 - [[catchCategory()]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
-- [[pick()_2]] - `calls` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
 - [[randomBook()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 

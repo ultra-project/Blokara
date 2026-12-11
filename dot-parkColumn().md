@@ -12,7 +12,7 @@ tags:
 # .parkColumn()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-houseColumn()]] - `calls` [EXTRACTED]
 - [[dot-monument()]] - `calls` [EXTRACTED]
 - [[dot-parkLamp()]] - `calls` [EXTRACTED]

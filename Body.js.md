@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Body.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/Mobjs
 ---
 
 # Body.js
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[Arrow.js]] - `imports_from` [EXTRACTED]
 - [[Body]] - `contains` [EXTRACTED]
+- [[COLUMN_RISE]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
@@ -28,7 +29,9 @@ tags:
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
+- [[bubble-columns.test.js]] - `imports_from` [EXTRACTED]
 - [[collisionBoxes()]] - `imports` [EXTRACTED]
+- [[columnLift()]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
@@ -39,8 +42,10 @@ tags:
 - [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports_from` [EXTRACTED]
+- [[soulColumnDepth()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
+- [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

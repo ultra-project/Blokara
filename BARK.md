@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/logWoods.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "logWoods.js"
-location: "L8"
+community: "items/icons.js"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/logWoodsjs
+  - community/items/iconsjs
 ---
 
 # BARK
 
 ## Connections
-- [[logWoods.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/logWoodsjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

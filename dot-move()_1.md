@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "PoleSlideFX"
+community: "commerce.js"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/commercejs
 ---
 
 # .move()
 
 ## Connections
-- [[dot-update()_53]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/commercejs

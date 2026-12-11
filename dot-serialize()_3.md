@@ -1,20 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "fishing.js"
-location: "L1240"
+community: "Experience"
+location: "L206"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/fishingjs
+  - graphify/EXTRACTED
+  - community/Experience
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[dot-serialize()_1]] - `calls` [INFERRED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Experience

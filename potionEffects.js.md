@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potionEffects.js"
 type: "code"
-community: "potionEffects.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionEffectsjs
+  - community/getItem
 ---
 
 # potionEffects.js
@@ -32,4 +32,4 @@ tags:
 - [[tickPotionEffects()]] - `indirect_call` [INFERRED]
 - [[weave()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionEffectsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

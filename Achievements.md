@@ -12,17 +12,17 @@ tags:
 # Achievements
 
 ## Connections
-- [[dot-active()_4]] - `method` [EXTRACTED]
-- [[dot-add()_5]] - `method` [EXTRACTED]
+- [[dot-active()_2]] - `method` [EXTRACTED]
+- [[dot-add()_2]] - `method` [EXTRACTED]
 - [[dot-checkItem()]] - `method` [EXTRACTED]
-- [[dot-constructor()_105]] - `method` [EXTRACTED]
-- [[dot-count()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_84]] - `method` [EXTRACTED]
+- [[dot-count()_6]] - `method` [EXTRACTED]
 - [[dot-has()]] - `method` [EXTRACTED]
 - [[dot-onUnlock()_1]] - `method` [EXTRACTED]
 - [[dot-ratio()]] - `method` [EXTRACTED]
 - [[dot-save()_3]] - `method` [EXTRACTED]
-- [[dot-set()_7]] - `method` [EXTRACTED]
-- [[dot-tick()_48]] - `method` [EXTRACTED]
+- [[dot-set()_4]] - `method` [EXTRACTED]
+- [[dot-tick()_38]] - `method` [EXTRACTED]
 - [[dot-total()_1]] - `method` [EXTRACTED]
 - [[dot-unlock()]] - `method` [EXTRACTED]
 - [[dot-value()]] - `method` [EXTRACTED]

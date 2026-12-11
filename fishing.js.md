@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BITE_WINDOW]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[FISH]] - `contains` [EXTRACTED]
+- [[FISH_1]] - `contains` [EXTRACTED]
 - [[Fishing]] - `contains` [EXTRACTED]
 - [[JUNK]] - `contains` [EXTRACTED]
 - [[MAX_LINE]] - `contains` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[isWaterNum()]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[randomBook()]] - `imports` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[rollCatch()]] - `contains` [EXTRACTED]

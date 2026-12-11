@@ -1,17 +1,17 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "blocks.js"
-location: "L48"
+community: "items.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/itemsjs
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

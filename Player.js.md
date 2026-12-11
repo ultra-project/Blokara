@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # Player.js
@@ -16,6 +16,8 @@ tags:
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
+- [[COLUMN_RISE]] - `imports` [EXTRACTED]
+- [[COLUMN_RISE_SNEAK]] - `imports` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
 - [[DEATH_SAVERS]] - `imports` [EXTRACTED]
 - [[DEFAULT_HOTBAR]] - `imports` [EXTRACTED]
@@ -50,6 +52,7 @@ tags:
 - [[chestPartner()]] - `imports` [EXTRACTED]
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[collisionBoxes()]] - `imports` [EXTRACTED]
+- [[columnLift()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[createCrack()]] - `contains` [EXTRACTED]
@@ -97,7 +100,7 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[rampes.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
-- [[rayBox()]] - `contains` [EXTRACTED]
+- [[rayBox()_1]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `contains` [EXTRACTED]
 - [[reduceDamage()]] - `imports` [EXTRACTED]
 - [[selectionBoxes()]] - `imports` [EXTRACTED]
@@ -105,6 +108,7 @@ tags:
 - [[sleep.js]] - `imports_from` [EXTRACTED]
 - [[slideVelocity()]] - `imports` [EXTRACTED]
 - [[smash()]] - `imports` [EXTRACTED]
+- [[soulColumnDepth()]] - `imports` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `dynamic_import` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[speedFactor()]] - `imports` [EXTRACTED]
@@ -124,6 +128,7 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[wallDamage()]] - `imports` [EXTRACTED]
 - [[wearElytra()]] - `imports` [EXTRACTED]
+- [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

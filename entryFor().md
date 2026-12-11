@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "logWoods.js"
+community: "buildChunkMesh"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/logWoodsjs
+  - community/buildChunkMesh
 ---
 
 # entryFor()
@@ -15,4 +15,4 @@ tags:
 - [[logKind()]] - `calls` [EXTRACTED]
 - [[logWoods.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/logWoodsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

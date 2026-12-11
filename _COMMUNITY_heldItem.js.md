@@ -8,16 +8,17 @@ members: 35
 **Members:** 35 nodes
 
 ## Members
+- [[dot-ensureArrow()]] - code - src/player/PlayerView.js
 - [[BRONZE]] - code - src/render/tridentModel.js
 - [[BRONZE_L]] - code - src/render/tridentModel.js
 - [[LEATHER_1]] - code - src/render/tridentModel.js
 - [[LEATHER_L]] - code - src/render/tridentModel.js
 - [[PARTS_2]] - code - src/render/tridentModel.js
 - [[PATINA]] - code - src/render/tridentModel.js
-- [[STEEL_1]] - code - src/render/tridentModel.js
+- [[STEEL]] - code - src/render/tridentModel.js
 - [[STEEL_D]] - code - src/render/tridentModel.js
 - [[STEEL_L]] - code - src/render/tridentModel.js
-- [[WOOD_1]] - code - src/render/tridentModel.js
+- [[WOOD_2]] - code - src/render/tridentModel.js
 - [[WOOD_D]] - code - src/render/tridentModel.js
 - [[blockGeometries()]] - code - src/player/heldItem.js
 - [[blockGeos]] - code - src/player/heldItem.js
@@ -32,9 +33,8 @@ members: 35
 - [[faceTextures]] - code - src/player/heldItem.js
 - [[flatGeometry()]] - code - src/player/heldItem.js
 - [[flatGeos]] - code - src/player/heldItem.js
-- [[hash()_11]] - code - src/render/tridentModel.js
+- [[hash()_12]] - code - src/render/tridentModel.js
 - [[heldItem.js]] - code - src/player/heldItem.js
-- [[iconBoxes()]] - code - src/items/icons.js
 - [[isFlatBlockIcon()]] - code - src/items/icons.js
 - [[material()_1]] - code - src/render/tridentModel.js
 - [[mix()_6]] - code - src/render/tridentModel.js
@@ -52,35 +52,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_buildModel]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 6 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_blockAnimations.js]]
-- 4 edges to [[_COMMUNITY_ItemEntity.js]]
+- 4 edges to [[_COMMUNITY_stationAnimations.js]]
+- 4 edges to [[_COMMUNITY_blockAnimations.test.js]]
 - 4 edges to [[_COMMUNITY_buildChunkMesh]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_ioannaVoxels.js]]
-- 3 edges to [[_COMMUNITY_chestAnimations.js]]
-- 3 edges to [[_COMMUNITY_drawBlockIcon]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_PlayerView]]
+- 3 edges to [[_COMMUNITY_IoannaFX]]
 - 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 2 edges to [[_COMMUNITY_itemsicons.js]]
+- 2 edges to [[_COMMUNITY_mannequin.test.js]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_PlayerView.js]]
-- 2 edges to [[_COMMUNITY_noise]]
-- 2 edges to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_dot-shatter]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
+- 2 edges to [[_COMMUNITY_chestAnimations.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_drawBlockIcon]]
+- 1 edge to [[_COMMUNITY_explosifs.test.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_ItemPreview]]
+- 1 edge to [[_COMMUNITY_StationAnimations]]
 - 1 edge to [[_COMMUNITY_PortalOpening]]
-- 1 edge to [[_COMMUNITY_TreeFalls]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
 
 ## Top bridge nodes
-- [[heldItem.js]] - degree 49, connects to 21 communities
-- [[buildHeldItem()]] - degree 26, connects to 12 communities
-- [[iconBoxes()]] - degree 7, connects to 4 communities
+- [[heldItem.js]] - degree 49, connects to 23 communities
+- [[buildHeldItem()]] - degree 26, connects to 13 communities
 - [[buildBlockMesh()]] - degree 9, connects to 3 communities
 - [[tridentModel.js]] - degree 22, connects to 2 communities
+- [[isFlatBlockIcon()]] - degree 5, connects to 2 communities

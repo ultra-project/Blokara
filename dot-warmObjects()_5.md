@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "passage.js"
-location: "L299"
+community: "mannequins.js"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/mannequinsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs
