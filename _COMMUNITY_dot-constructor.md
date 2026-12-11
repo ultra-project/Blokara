@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # .constructor
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[dot-active()_3]] - code - src/entity/ai.js
-- [[dot-constructor()_71]] - code - src/entity/ai.js
-- [[dot-constructor()_72]] - code - src/entity/Mob.js
-- [[dot-tick()_35]] - code - src/entity/ai.js
-- [[GoalSelector]] - code - src/entity/ai.js
-- [[climateOf()]] - code - src/entity/species.js
-- [[pickVariant()]] - code - src/entity/species.js
-- [[sizesOf()]] - code - src/entity/species.js
-- [[validVariant()]] - code - src/entity/species.js
+- [[dot-bindEvents()]] - code - src/player/Player.js
+- [[dot-constructor()_65]] - code - src/player/Player.js
+- [[dot-onChange()_2]] - code - src/items/Inventory.js
+- [[dot-onHotbarChange()]] - code - src/player/Player.js
+- [[dot-onKeyPress()]] - code - src/player/Player.js
+- [[dot-pickBlock()]] - code - src/player/Player.js
+- [[dot-selectSlot()]] - code - src/player/Player.js
+- [[dot-setMode()]] - code - src/player/Player.js
+- [[dot-startGliding()]] - code - src/player/Player.js
+- [[createCrack()]] - code - src/player/Player.js
+- [[createCrackArea()]] - code - src/player/Player.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Mob.js]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_Mob]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_dot-hurt]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_dot-simulate]]
+- 9 edges to [[_COMMUNITY_Player]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_dot-updateActions]]
+- 1 edge to [[_COMMUNITY_Experience]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_dot-step]]
 
 ## Top bridge nodes
-- [[dot-constructor()_72]] - degree 8, connects to 4 communities
-- [[climateOf()]] - degree 5, connects to 3 communities
-- [[pickVariant()]] - degree 5, connects to 3 communities
-- [[validVariant()]] - degree 4, connects to 3 communities
-- [[GoalSelector]] - degree 7, connects to 2 communities
+- [[dot-constructor()_65]] - degree 10, connects to 5 communities
+- [[dot-onKeyPress()]] - degree 6, connects to 3 communities
+- [[dot-pickBlock()]] - degree 6, connects to 3 communities
+- [[dot-bindEvents()]] - degree 7, connects to 2 communities
+- [[dot-selectSlot()]] - degree 5, connects to 1 community

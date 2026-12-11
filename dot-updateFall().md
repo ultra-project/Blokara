@@ -16,9 +16,9 @@ tags:
 - [[dot-crush()]] - `calls` [EXTRACTED]
 - [[dot-impact()_3]] - `calls` [EXTRACTED]
 - [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
 - [[dot-touching()]] - `calls` [EXTRACTED]
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[tipAcceleration()]] - `calls` [EXTRACTED]
 

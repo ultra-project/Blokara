@@ -12,8 +12,8 @@ tags:
 # .scan()
 
 ## Connections
-- [[dot-collides()]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "particles.js"
-location: "L249"
+community: "portalOpening.js"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/portalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

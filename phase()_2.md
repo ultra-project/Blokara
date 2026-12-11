@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-burnGold()]] - `calls` [EXTRACTED]
 - [[dot-eliseCamera()]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

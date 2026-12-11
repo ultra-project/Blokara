@@ -12,7 +12,7 @@ tags:
 # .key()
 
 ## Connections
-- [[dot-constructor()_127]] - `calls` [EXTRACTED]
+- [[dot-constructor()_26]] - `calls` [EXTRACTED]
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
@@ -23,13 +23,13 @@ tags:
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[flatWorld()]] - `calls` [INFERRED]
-- [[makeWorld()_14]] - `calls` [INFERRED]
-- [[makeWorld()_15]] - `calls` [INFERRED]
-- [[makeWorld()_16]] - `calls` [INFERRED]
 - [[makeWorld()_17]] - `calls` [INFERRED]
 - [[makeWorld()_18]] - `calls` [INFERRED]
 - [[makeWorld()_19]] - `calls` [INFERRED]
 - [[makeWorld()_20]] - `calls` [INFERRED]
 - [[makeWorld()_21]] - `calls` [INFERRED]
+- [[makeWorld()_22]] - `calls` [INFERRED]
+- [[makeWorld()_23]] - `calls` [INFERRED]
+- [[makeWorld()_24]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

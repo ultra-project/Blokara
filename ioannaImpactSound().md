@@ -2,7 +2,7 @@
 source_file: "src/audio/synth.js"
 type: "code"
 community: "synth.js"
-location: "L2164"
+location: "L2197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-entrance()]] - `indirect_call` [INFERRED]
-- [[dot-impact()]] - `indirect_call` [INFERRED]
+- [[dot-impact()_2]] - `indirect_call` [INFERRED]
 - [[dot-onVictory()]] - `indirect_call` [INFERRED]
-- [[echo()]] - `calls` [EXTRACTED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]

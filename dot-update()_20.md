@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "ElytraFX"
-location: "L82"
+community: "Fishing"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/Fishing
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
-- [[dot-light()_1]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/Fishing

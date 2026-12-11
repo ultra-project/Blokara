@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
-location: "L1106"
+community: ".updateActions"
+location: "L1158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/updateActions
 ---
 
 # .dropSelected()
@@ -18,4 +18,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/updateActions

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L375"
+community: "enchantTable.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

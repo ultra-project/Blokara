@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "specials.js"
+community: "blockReader.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/blockReaderjs
 ---
 
 # blockTop()
@@ -22,4 +22,4 @@ tags:
 - [[pathfinding.js]] - `imports` [EXTRACTED]
 - [[supports()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

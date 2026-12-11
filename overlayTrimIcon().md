@@ -12,7 +12,7 @@ tags:
 # overlayTrimIcon()
 
 ## Connections
-- [[hexRGB()_3]] - `calls` [EXTRACTED]
+- [[hexRGB()_4]] - `calls` [EXTRACTED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
+community: "blockTextures.js"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # nestPaper()
@@ -19,4 +19,4 @@ tags:
 - [[nestSide()]] - `calls` [EXTRACTED]
 - [[nestTop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

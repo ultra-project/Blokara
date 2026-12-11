@@ -12,7 +12,7 @@ tags:
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 - [[columnLift()]] - `calls` [EXTRACTED]
 - [[soulColumnDepth()]] - `calls` [EXTRACTED]

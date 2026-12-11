@@ -1,24 +1,19 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: ".constructor"
-location: "L120"
+community: "Chat"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Chat
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyShape()]] - `calls` [EXTRACTED]
-- [[Body]] - `calls` [EXTRACTED]
-- [[GoalSelector]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[buildGoals()]] - `calls` [EXTRACTED]
-- [[pickVariant()]] - `calls` [EXTRACTED]
-- [[sizesOf()]] - `calls` [EXTRACTED]
-- [[validVariant()]] - `calls` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Chat

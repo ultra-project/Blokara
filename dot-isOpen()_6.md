@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "t"
-location: "L91"
+community: "attelage.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/attelagejs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/attelagejs

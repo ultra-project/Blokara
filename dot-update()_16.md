@@ -1,35 +1,22 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: ".update"
-location: "L195"
+community: "BannerCloth"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/BannerCloth
 ---
 
 # .update()
 
 ## Connections
-- [[dot-behind()]] - `calls` [EXTRACTED]
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[dot-scream()]] - `calls` [EXTRACTED]
-- [[Frissons]] - `method` [EXTRACTED]
-- [[breathSound()]] - `indirect_call` [INFERRED]
-- [[buildEyes()]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
-- [[creepStepsSound()]] - `indirect_call` [INFERRED]
-- [[distantScreamSound()]] - `indirect_call` [INFERRED]
-- [[fearHeartSound()]] - `indirect_call` [INFERRED]
-- [[isScary()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[scratchSound()]] - `indirect_call` [INFERRED]
-- [[screamerAllowed()]] - `calls` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
-- [[stingerSound()]] - `indirect_call` [INFERRED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-fibers()]] - `calls` [EXTRACTED]
+- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[rowsAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

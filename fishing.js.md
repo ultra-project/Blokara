@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "fishing.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/eventsjs
 ---
 
 # fishing.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BITE_WINDOW]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[FISH_1]] - `contains` [EXTRACTED]
+- [[FISH]] - `contains` [EXTRACTED]
 - [[Fishing]] - `contains` [EXTRACTED]
 - [[JUNK]] - `contains` [EXTRACTED]
 - [[MAX_LINE]] - `contains` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[isWaterNum()]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[randomBook()]] - `imports` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[rollCatch()]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/eventsjs
 ---
 
 # farming.js
@@ -43,4 +43,4 @@ tags:
 - [[waterArea()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # CONTAINER_TYPES
@@ -20,8 +20,9 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
+- [[marteau.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

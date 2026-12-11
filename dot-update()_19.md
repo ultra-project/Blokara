@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: "Tutorial"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/Tutorial
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

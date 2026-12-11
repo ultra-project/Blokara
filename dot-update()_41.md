@@ -20,6 +20,6 @@ tags:
 - [[DiscFX]] - `method` [EXTRACTED]
 - [[bandLevels()]] - `calls` [EXTRACTED]
 - [[bassLevel()]] - `calls` [EXTRACTED]
-- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/discFXjs

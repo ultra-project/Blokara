@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applySettings()]] - `method` [EXTRACTED]
-- [[dot-constructor()_131]] - `method` [EXTRACTED]
+- [[dot-constructor()_126]] - `method` [EXTRACTED]
 - [[dot-flashHurt()]] - `method` [EXTRACTED]
 - [[dot-pickup()]] - `method` [EXTRACTED]
 - [[dot-renderHotbar()]] - `method` [EXTRACTED]

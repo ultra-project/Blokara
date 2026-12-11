@@ -1,19 +1,22 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "Tutorial"
-location: "L130"
+community: "Throwables"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()_2]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()_5]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/Throwables

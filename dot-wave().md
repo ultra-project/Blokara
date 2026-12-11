@@ -12,7 +12,7 @@ tags:
 # .wave()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

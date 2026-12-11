@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "railing.js"
+community: "mesher.js"
 location: "L1204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/mesherjs
 ---
 
 # railingFaceVariant()
@@ -18,4 +18,4 @@ tags:
 - [[railingStyle()]] - `calls` [EXTRACTED]
 - [[texSetOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

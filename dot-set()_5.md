@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "grain"
-location: "L59"
+community: "texTile"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/grain
+  - community/texTile
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/grain
+#graphify/code #graphify/EXTRACTED #community/texTile

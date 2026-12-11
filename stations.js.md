@@ -52,6 +52,7 @@ tags:
 - [[isStone()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loomOptions()]] - `contains` [EXTRACTED]
+- [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[matches()]] - `imports` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 - [[mergeBooks()]] - `contains` [EXTRACTED]

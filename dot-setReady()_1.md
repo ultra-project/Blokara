@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TitleScreen]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [INFERRED]
 - [[quitToTitle()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/frame

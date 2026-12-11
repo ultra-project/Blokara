@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "railing.js"
+community: "mesher.js"
 location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/mesherjs
 ---
 
 # texSetOf()
@@ -16,4 +16,4 @@ tags:
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[railingFaceVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

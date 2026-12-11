@@ -12,7 +12,7 @@ tags:
 # scratchSound()
 
 ## Connections
-- [[dot-update()_16]] - `indirect_call` [INFERRED]
+- [[dot-update()_17]] - `indirect_call` [INFERRED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]

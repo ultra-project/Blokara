@@ -1,27 +1,24 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "IoannaFX"
-location: "L23"
+community: "TreeFalls"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/TreeFalls
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-entrance()]] - `calls` [EXTRACTED]
-- [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onPop()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-onWhistle()]] - `calls` [EXTRACTED]
-- [[dot-onWindup()]] - `calls` [EXTRACTED]
-- [[dot-update()_53]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[dot-updateWaves()]] - `calls` [EXTRACTED]
-- [[ioannaFX.js]] - `contains` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
+- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

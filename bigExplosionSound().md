@@ -12,7 +12,7 @@ tags:
 # bigExplosionSound()
 
 ## Connections
-- [[echo()]] - `calls` [EXTRACTED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]

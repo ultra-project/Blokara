@@ -1,18 +1,20 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L24"
+community: "enchantTable.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/enchantTablejs
 ---
 
 # setup()
 
 ## Connections
-- [[solid()]] - `indirect_call` [INFERRED]
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

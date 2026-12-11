@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # crafting.js
@@ -52,9 +52,12 @@ tags:
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[isShearable()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[loot_1]] - `contains` [EXTRACTED]
+- [[loot]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
+- [[marteau.js]] - `imports_from` [EXTRACTED]
+- [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
+- [[miningType()]] - `contains` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
@@ -94,6 +97,7 @@ tags:
 - [[src_data_recipes_fonctionnels]] - `imports_from` [EXTRACTED]
 - [[src_data_recipes_inventes]] - `imports_from` [EXTRACTED]
 - [[src_data_recipes_ioanna]] - `imports_from` [EXTRACTED]
+- [[src_data_recipes_marteaux]] - `imports_from` [EXTRACTED]
 - [[src_data_recipes_mobilier]] - `imports_from` [EXTRACTED]
 - [[src_data_recipes_nature]] - `imports_from` [EXTRACTED]
 - [[src_data_recipes_objets]] - `imports_from` [EXTRACTED]
@@ -117,4 +121,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

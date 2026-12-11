@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "pyramid.js"
+community: "withState"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidjs
+  - community/withState
 ---
 
 # porch()
@@ -15,4 +15,4 @@ tags:
 - [[mainPiece()]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidjs
+#graphify/code #graphify/EXTRACTED #community/withState

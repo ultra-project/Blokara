@@ -1,24 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "BookScreen"
-location: "L54"
+community: "PassageFX"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/PassageFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-showSign()]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[leatherTexture()_1]] - `calls` [EXTRACTED]
-- [[paperTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/PassageFX

@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mannequins.js"
-location: "L35"
+community: "mobilier.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/mobilierjs
 ---
 
 # isMannequin()
 
 ## Connections
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[mannequin.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

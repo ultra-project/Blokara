@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "Player"
-location: "L932"
+location: "L959"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,15 +12,10 @@ tags:
 # .breakTarget()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [INFERRED]
+- [[dot-breakBlockAt()]] - `calls` [EXTRACTED]
+- [[dot-hammerSquare()]] - `calls` [EXTRACTED]
 - [[dot-onLeftPress()]] - `calls` [EXTRACTED]
-- [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
-- [[blockBroken()]] - `calls` [EXTRACTED]
-- [[fellTree()]] - `calls` [EXTRACTED]
-- [[fortuneDrops()]] - `calls` [EXTRACTED]
-- [[harvestDrops()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Player

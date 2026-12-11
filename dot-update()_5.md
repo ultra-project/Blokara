@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "audio.test.js"
-location: "L178"
+community: "isSolid"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/isSolid
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/isSolid

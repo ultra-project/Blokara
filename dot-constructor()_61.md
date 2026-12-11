@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "grain"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/grain
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/grain

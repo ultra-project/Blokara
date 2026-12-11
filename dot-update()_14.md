@@ -1,22 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "BannerCloth"
-location: "L175"
+community: "WeatherState"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/WeatherState
 ---
 
 # .update()
 
 ## Connections
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
-- [[dot-fibers()]] - `calls` [EXTRACTED]
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[rowsAt()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/WeatherState

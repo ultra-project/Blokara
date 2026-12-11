@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView"
-location: "L492"
+location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-applyBlastShake()]] - `calls` [EXTRACTED]
 - [[dot-applyPoleShake()]] - `calls` [EXTRACTED]
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()_2]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]

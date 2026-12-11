@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "potions-lot10.test.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/potions-lot10testjs
 ---
 
 # SCAN_SECONDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[balise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

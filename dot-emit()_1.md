@@ -15,7 +15,7 @@ tags:
 - [[dot-fail()]] - `calls` [EXTRACTED]
 - [[dot-forget()]] - `calls` [EXTRACTED]
 - [[dot-init()]] - `calls` [EXTRACTED]
-- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 

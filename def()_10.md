@@ -1,23 +1,20 @@
 ---
-source_file: "src/gameplay/passage.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "passage.js"
-location: "L32"
+community: "fire.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/firejs
 ---
 
 # def()
 
 ## Connections
-- [[ground()]] - `calls` [EXTRACTED]
-- [[growLyrette()]] - `calls` [EXTRACTED]
-- [[isLyrette()]] - `calls` [EXTRACTED]
-- [[isStem()]] - `calls` [EXTRACTED]
-- [[passage.js]] - `contains` [EXTRACTED]
-- [[solidAt()_2]] - `calls` [EXTRACTED]
-- [[tickCrystals()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[isWater()_3]] - `calls` [EXTRACTED]
+- [[lavaTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/firejs

@@ -12,7 +12,7 @@ tags:
 # isHostile()
 
 ## Connections
-- [[dot-constructor()_44]] - `calls` [EXTRACTED]
+- [[dot-constructor()_46]] - `calls` [EXTRACTED]
 - [[achievements.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Achievements

@@ -17,7 +17,7 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[bricks()]] - `calls` [EXTRACTED]
 - [[cardHtml()]] - `calls` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

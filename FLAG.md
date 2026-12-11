@@ -1,24 +1,25 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "SHAPE"
+community: "particles.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/particlesjs
 ---
 
 # FLAG
 
 ## Connections
-- [[Weather.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[elytraFX.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]
+- [[hammerSmash.js]] - `imports` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `imports` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
@@ -36,4 +37,4 @@ tags:
 - [[weaponFX.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/particlesjs

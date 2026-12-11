@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "noise.js"
+community: "citadelle.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/citadellejs
 ---
 
 # BASTION_REGION
@@ -15,4 +15,4 @@ tags:
 - [[bastion.js]] - `contains` [EXTRACTED]
 - [[netherindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

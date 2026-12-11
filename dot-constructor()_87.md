@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "portalOpening.js"
-location: "L78"
+community: "ai-profondeurs.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

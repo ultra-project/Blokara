@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "mannequins.js"
-location: "L154"
+community: "IoannaFX"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/IoannaFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[woodMaterials()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

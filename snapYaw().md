@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "Player.js"
+community: "mobilier.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/mobilierjs
 ---
 
 # snapYaw()
@@ -15,4 +15,4 @@ tags:
 - [[mannequin.js]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

@@ -1,22 +1,22 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Weather"
-location: "L329"
+community: "minimap.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onStrike()]] - `calls` [INFERRED]
-- [[dot-strike()]] - `calls` [EXTRACTED]
-- [[Bolt]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
-- [[WeatherState]] - `calls` [EXTRACTED]
-- [[createPrecipLayer()]] - `calls` [EXTRACTED]
+- [[dot-close()_6]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

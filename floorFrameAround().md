@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "main.js"
+community: "portal.js"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/portaljs
 ---
 
 # floorFrameAround()
@@ -18,4 +18,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

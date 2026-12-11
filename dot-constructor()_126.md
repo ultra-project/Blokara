@@ -1,17 +1,20 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "blockIndex"
-location: "L11"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Hudjs

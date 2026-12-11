@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-barkChips()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

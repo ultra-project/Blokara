@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "LucineGoal"
-location: "L742"
+community: "ai-profondeurs.js"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()]] - `calls` [EXTRACTED]
-- [[HoverGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

@@ -8,31 +8,31 @@ members: 43
 **Members:** 43 nodes
 
 ## Members
-- [[dot-add()_4]] - code - src/render/explosionFX.js
+- [[dot-add()_5]] - code - src/render/explosionFX.js
 - [[dot-beep()]] - code - src/entity/effects.js
 - [[dot-beep()_1]] - code - src/render/explosionFX.js
 - [[dot-clear()_5]] - code - src/entity/effects.js
 - [[dot-clear()_6]] - code - src/render/explosionFX.js
-- [[dot-constructor()_106]] - code - src/entity/effects.js
-- [[dot-constructor()_107]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_108]] - code - src/render/explosionFX.js
+- [[dot-constructor()_110]] - code - src/entity/effects.js
+- [[dot-constructor()_111]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_112]] - code - src/render/explosionFX.js
 - [[dot-core()]] - code - src/render/explosionFX.js
 - [[dot-emit()_2]] - code - src/render/explosionFX.js
-- [[dot-explode()_1]] - code - src/render/explosionFX.js
+- [[dot-explode()]] - code - src/render/explosionFX.js
 - [[dot-explosion()_1]] - code - src/entity/effects.js
 - [[dot-flashScreen()]] - code - src/render/explosionFX.js
 - [[dot-fuseSparks()]] - code - src/entity/effects.js
 - [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
 - [[dot-move()]] - code - src/render/explosionFX.js
 - [[dot-quake()]] - code - src/render/explosionFX.js
-- [[dot-spawn()_1]] - code - src/entity/effects.js
+- [[dot-spawn()_2]] - code - src/entity/effects.js
 - [[dot-update()_32]] - code - src/entity/effects.js
 - [[dot-update()_33]] - code - src/render/explosionFX.js
 - [[dot-wave()]] - code - src/render/explosionFX.js
 - [[Effects]] - code - src/entity/effects.js
 - [[ExplosionFX]] - code - src/render/explosionFX.js
 - [[FIRE_RAMP]] - code - src/render/explosionFX.js
-- [[KIND]] - code - src/render/explosionFX.js
+- [[KIND_1]] - code - src/render/explosionFX.js
 - [[ROCK_1]] - code - src/render/explosionFX.js
 - [[SHAPES_1]] - code - src/entity/effects.js
 - [[STYLES_2]] - code - src/render/explosionFX.js
@@ -44,8 +44,8 @@ members: 43
 - [[fireball()]] - code - src/render/explosionFX.js
 - [[lerp()_1]] - code - src/render/explosionFX.js
 - [[mushroom()]] - code - src/render/explosionFX.js
-- [[pick()_1]] - code - src/render/explosionFX.js
-- [[rnd()_12]] - code - src/render/explosionFX.js
+- [[pick()_2]] - code - src/render/explosionFX.js
+- [[rnd()_11]] - code - src/render/explosionFX.js
 - [[rubble()]] - code - src/render/explosionFX.js
 - [[shadedCube()]] - code - src/render/explosionFX.js
 - [[texture()_1]] - code - src/entity/effects.js
@@ -64,11 +64,11 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_BlockReader]]
+- 1 edge to [[_COMMUNITY_blockReader.js]]
 
 ## Top bridge nodes
 - [[explosionFX.js]] - degree 21, connects to 2 communities
 - [[effects.js]] - degree 8, connects to 2 communities
-- [[dot-constructor()_107]] - degree 3, connects to 2 communities
+- [[dot-constructor()_111]] - degree 3, connects to 2 communities
 - [[ExplosionFX]] - degree 18, connects to 1 community
 - [[Effects]] - degree 10, connects to 1 community

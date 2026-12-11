@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[avocat()]] - `indirect_call` [INFERRED]
 - [[juge()]] - `calls` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

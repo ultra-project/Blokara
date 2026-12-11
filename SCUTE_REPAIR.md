@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "bardes.js"
+community: "merveilles.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bardesjs
+  - community/merveillesjs
 ---
 
 # SCUTE_REPAIR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bardes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bardesjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

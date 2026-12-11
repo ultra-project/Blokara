@@ -1,17 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "audio.test.js"
-location: "L10"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Experience

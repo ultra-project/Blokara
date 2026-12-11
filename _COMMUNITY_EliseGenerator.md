@@ -1,18 +1,18 @@
 ---
 type: community
-members: 28
+members: 29
 ---
 
 # EliseGenerator
 
-**Members:** 28 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[dot-archiveColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-buildingColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-chestsInChunk()_1]] - code - src/world/EliseGenerator.js
 - [[dot-cityColumn()]] - code - src/world/EliseGenerator.js
-- [[dot-constructor()_147]] - code - src/world/EliseGenerator.js
+- [[dot-constructor()_138]] - code - src/world/EliseGenerator.js
 - [[dot-courtroom()]] - code - src/world/EliseGenerator.js
 - [[dot-fillChunk()_3]] - code - src/world/EliseGenerator.js
 - [[dot-getBiome()_3]] - code - src/world/EliseGenerator.js
@@ -34,6 +34,7 @@ members: 28
 - [[dot-stairColumn()]] - code - src/world/EliseGenerator.js
 - [[EliseGenerator]] - code - src/world/EliseGenerator.js
 - [[hash3()]] - code - src/world/EliseGenerator.js
+- [[reader()]] - code - tests/elise-defis.test.js
 - [[textPixel()]] - code - src/world/EliseGenerator.js
 - [[textWidth()]] - code - src/world/EliseGenerator.js
 
@@ -45,15 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 5 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 4 edges to [[_COMMUNITY_EliseCity.js]]
+- 3 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[EliseGenerator]] - degree 29, connects to 3 communities
-- [[dot-fillChunk()_3]] - degree 7, connects to 3 communities
-- [[dot-plotOf()]] - degree 7, connects to 2 communities
+- [[EliseGenerator]] - degree 29, connects to 4 communities
+- [[dot-plotOf()]] - degree 7, connects to 3 communities
+- [[dot-fillChunk()_3]] - degree 7, connects to 2 communities
+- [[reader()]] - degree 3, connects to 2 communities
 - [[dot-cityColumn()]] - degree 7, connects to 1 community
-- [[dot-parkColumn()]] - degree 7, connects to 1 community

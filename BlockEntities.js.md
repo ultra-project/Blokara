@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "getItem"
+community: "potions-lot10.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/potions-lot10testjs
 ---
 
 # BlockEntities.js
@@ -44,6 +44,7 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
+- [[marteau.js]] - `imports_from` [EXTRACTED]
 - [[maxStack()]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
@@ -62,4 +63,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

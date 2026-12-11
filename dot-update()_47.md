@@ -12,8 +12,8 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [INFERRED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [INFERRED]
 - [[Simulation]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

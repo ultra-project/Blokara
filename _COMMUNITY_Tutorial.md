@@ -8,17 +8,17 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-active()_2]] - code - src/ui/Tutorial.js
+- [[dot-active()_1]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
-- [[dot-constructor()_63]] - code - src/ui/Tutorial.js
-- [[dot-finish()_2]] - code - src/ui/Tutorial.js
+- [[dot-constructor()_59]] - code - src/ui/Tutorial.js
+- [[dot-finish()_4]] - code - src/ui/Tutorial.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
-- [[dot-render()_1]] - code - src/ui/Tutorial.js
+- [[dot-render()_5]] - code - src/ui/Tutorial.js
 - [[dot-restart()]] - code - src/ui/Tutorial.js
 - [[dot-skip()]] - code - src/ui/Tutorial.js
-- [[dot-start()_17]] - code - src/ui/Tutorial.js
+- [[dot-start()_18]] - code - src/ui/Tutorial.js
 - [[dot-step()_3]] - code - src/ui/Tutorial.js
-- [[dot-update()_18]] - code - src/ui/Tutorial.js
+- [[dot-update()_19]] - code - src/ui/Tutorial.js
 - [[dot-write()]] - code - src/ui/Tutorial.js
 - [[Tutorial]] - code - src/ui/Tutorial.js
 
@@ -35,4 +35,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Tutorial]] - degree 15, connects to 2 communities
-- [[dot-constructor()_63]] - degree 6, connects to 1 community
+- [[dot-constructor()_59]] - degree 6, connects to 1 community

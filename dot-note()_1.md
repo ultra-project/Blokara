@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "enchantTable.js"
-location: "L368"
+community: "StationAnimations"
+location: "L1148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/StationAnimations
 ---
 
 # .note()
 
 ## Connections
-- [[dot-enchant()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

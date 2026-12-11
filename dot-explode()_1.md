@@ -1,22 +1,22 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "explosionFX.js"
-location: "L166"
+community: "EntityManager"
+location: "L1260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/EntityManager
 ---
 
 # .explode()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
-- [[dot-explosion()_1]] - `calls` [INFERRED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[cubeDir()]] - `calls` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[dot-blastHit()]] - `calls` [EXTRACTED]
+- [[dot-explodeKind()]] - `calls` [EXTRACTED]
+- [[dot-explodeMob()]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

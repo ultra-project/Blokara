@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "buildModel"
+community: "getItem"
 location: "L5273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/getItem
 ---
 
 # animateModel()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-actor()]] - `calls` [EXTRACTED]
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_44]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[faune.test.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `imports` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/getItem

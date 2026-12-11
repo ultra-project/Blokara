@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "voltite-machines.js"
+community: "mobilier.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/mobilierjs
 ---
 
 # isNight()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

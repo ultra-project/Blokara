@@ -18,7 +18,7 @@ tags:
 - [[dot-listWorlds()]] - `calls` [EXTRACTED]
 - [[dot-loadChunk()]] - `calls` [EXTRACTED]
 - [[dot-loadMeta()]] - `calls` [EXTRACTED]
-- [[dot-open()_5]] - `calls` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WorldStoragejs

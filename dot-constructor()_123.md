@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "spritePixels"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_7]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/spritePixels

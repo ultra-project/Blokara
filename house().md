@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "mulberry32"
+community: "asie.js"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/asiejs
 ---
 
 # house()
 
 ## Connections
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[planVillage()]] - `calls` [EXTRACTED]
 - [[village.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/asiejs

@@ -1,18 +1,18 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "stations.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/stationsjs
 ---
 
 # solid()
 
 ## Connections
-- [[setup()_4]] - `indirect_call` [INFERRED]
+- [[setup()_6]] - `indirect_call` [INFERRED]
 - [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-canStart()]] - `method` [EXTRACTED]
-- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()]] - `method` [EXTRACTED]
 - [[dot-start()]] - `method` [EXTRACTED]
 - [[dot-stop()]] - `method` [EXTRACTED]
-- [[dot-tick()_1]] - `method` [EXTRACTED]
+- [[dot-tick()]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

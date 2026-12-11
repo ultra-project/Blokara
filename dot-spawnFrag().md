@@ -15,6 +15,6 @@ tags:
 - [[dot-batch()]] - `calls` [EXTRACTED]
 - [[dot-burst()_3]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TreeFalls

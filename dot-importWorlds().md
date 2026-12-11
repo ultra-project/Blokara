@@ -12,7 +12,7 @@ tags:
 # .importWorlds()
 
 ## Connections
-- [[dot-open()_5]] - `calls` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
 - [[done()]] - `calls` [EXTRACTED]
 - [[mergeIntoBrowser()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "BlockReader"
+community: "blockReader.js"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/blockReaderjs
 ---
 
 # .blockLight()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

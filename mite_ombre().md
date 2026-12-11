@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[lepisme()]] - `calls` [EXTRACTED]
 - [[lum()_1]] - `calls` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[retintAll()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]

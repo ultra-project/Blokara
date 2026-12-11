@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L30"
+community: "attelage.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

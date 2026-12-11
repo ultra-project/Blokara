@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "enchantTable.js"
-location: "L694"
+community: "workbenchAnimations.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/workbenchAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-prime()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[terrainGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

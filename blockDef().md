@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "explosifs.test.js"
+community: "InventoryScreen.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/InventoryScreenjs
 ---
 
 # blockDef()
@@ -15,4 +15,4 @@ tags:
 - [[categories.js]] - `contains` [EXTRACTED]
 - [[itemCategory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

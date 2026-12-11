@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: ".constructor"
-location: "L46"
+community: "Fishing"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Fishing
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Fishing

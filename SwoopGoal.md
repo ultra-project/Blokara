@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "LucineGoal"
+community: "Mob.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Mobjs
 ---
 
 # SwoopGoal
 
 ## Connections
-- [[dot-canContinue()_23]] - `method` [EXTRACTED]
-- [[dot-canStart()_29]] - `method` [EXTRACTED]
-- [[dot-constructor()_93]] - `method` [EXTRACTED]
+- [[dot-canContinue()_8]] - `method` [EXTRACTED]
+- [[dot-canStart()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_13]] - `method` [EXTRACTED]
 - [[dot-ring()]] - `method` [EXTRACTED]
-- [[dot-start()_28]] - `method` [EXTRACTED]
-- [[dot-stop()_25]] - `method` [EXTRACTED]
-- [[dot-tick()_44]] - `method` [EXTRACTED]
+- [[dot-start()_9]] - `method` [EXTRACTED]
+- [[dot-stop()_10]] - `method` [EXTRACTED]
+- [[dot-tick()_14]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

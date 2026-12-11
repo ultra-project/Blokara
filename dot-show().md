@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[dot-nextTip()]] - `calls` [EXTRACTED]
-- [[dot-resize()_1]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

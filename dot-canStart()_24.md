@@ -12,7 +12,7 @@ tags:
 # .canStart()
 
 ## Connections
-- [[dot-far()_1]] - `calls` [EXTRACTED]
+- [[dot-far()]] - `calls` [EXTRACTED]
 - [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

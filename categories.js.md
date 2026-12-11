@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "explosifs.test.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/InventoryScreenjs
 ---
 
 # categories.js
 
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[CATEGORIES_1]] - `contains` [EXTRACTED]
+- [[CATEGORIES]] - `contains` [EXTRACTED]
 - [[FUNCTIONAL]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,25 +1,21 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "PassageFX"
-location: "L21"
+community: "portalOpening.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/portalOpeningjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onExplode()]] - `calls` [EXTRACTED]
-- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
-- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
-- [[dot-onGrow()]] - `calls` [EXTRACTED]
-- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
-- [[dot-onTeleport()]] - `calls` [EXTRACTED]
-- [[dot-onWilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[passageFX.js]] - `contains` [EXTRACTED]
+- [[dot-after()]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
+- [[dot-impact()_2]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

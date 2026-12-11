@@ -1,24 +1,18 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "blockIndex"
-location: "L22"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
+- [[makeManager()_8]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/getItem

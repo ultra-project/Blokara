@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/balise.js"
 type: "code"
-community: "discFX.js"
-location: "L84"
+community: "potions-lot10.test.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/potions-lot10testjs
 ---
 
 # WHITE
 
 ## Connections
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[balise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

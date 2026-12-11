@@ -12,10 +12,10 @@ tags:
 # .splinters()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
 - [[dot-onHit()_1]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

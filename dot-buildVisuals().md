@@ -12,7 +12,7 @@ tags:
 # .buildVisuals()
 
 ## Connections
-- [[dot-start()_23]] - `calls` [EXTRACTED]
+- [[dot-start()_16]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

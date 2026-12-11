@@ -1,8 +1,8 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/items/Inventory.js"
 type: "code"
 community: "Experience"
-location: "L206"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Experience

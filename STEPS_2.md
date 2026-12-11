@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "offline.js"
+community: "music.js"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/musicjs
 ---
 
 # STEPS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[music.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/musicjs

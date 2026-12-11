@@ -52,7 +52,7 @@ members: 57
 - [[WHITE_P]] - code - src/items/icons.js
 - [[YELLOW_P]] - code - src/items/icons.js
 - [[badgeRows()]] - code - src/items/icons.js
-- [[cache_3]] - code - src/items/icons.js
+- [[cache_4]] - code - src/items/icons.js
 - [[drawBadge()]] - code - src/items/icons.js
 - [[encodeIcons()]] - code - src/items/icons.js
 - [[iconCacheKey()]] - code - src/items/icons.js
@@ -74,38 +74,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_drawBlockIcon]]
+- 40 edges to [[_COMMUNITY_drawBlockIcon]]
 - 31 edges to [[_COMMUNITY_spritePixels]]
-- 14 edges to [[_COMMUNITY_mesher.js]]
-- 11 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 13 edges to [[_COMMUNITY_mesher.js]]
+- 12 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_flowerSprites.js]]
+- 4 edges to [[_COMMUNITY_iconURL]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_introWater.js]]
+- 4 edges to [[_COMMUNITY_asie.test.js]]
 - 4 edges to [[_COMMUNITY_blockTextures.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 2 edges to [[_COMMUNITY_shellBoxes.js]]
 - 2 edges to [[_COMMUNITY_explosiveTexture.js]]
+- 2 edges to [[_COMMUNITY_potions-lot10.test.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_trialFX.js]]
-- 1 edge to [[_COMMUNITY_texTile]]
+- 2 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_shellBoxes.js]]
-- 1 edge to [[_COMMUNITY_blockDecor.js]]
 - 1 edge to [[_COMMUNITY_explosifs.test.js]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_attelage.test.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_blockAnimations.js]]
 - 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[itemsicons.js]] - degree 185, connects to 29 communities
+- [[itemsicons.js]] - degree 186, connects to 31 communities
 - [[TEX_ROLE]] - degree 4, connects to 3 communities
 - [[TEX_SET]] - degree 4, connects to 3 communities
 - [[TEX_FRONT]] - degree 3, connects to 2 communities

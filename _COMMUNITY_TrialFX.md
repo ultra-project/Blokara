@@ -27,9 +27,9 @@ members: 33
 - [[dot-onVaultEmpty()]] - code - src/render/trialFX.js
 - [[dot-onWake()]] - code - src/render/trialFX.js
 - [[dot-pool()_1]] - code - src/render/trialFX.js
-- [[dot-pop()]] - code - src/render/trialFX.js
-- [[dot-scan()_5]] - code - src/render/trialFX.js
-- [[dot-sq()_1]] - code - src/render/trialFX.js
+- [[dot-pop()_1]] - code - src/render/trialFX.js
+- [[dot-scan()_6]] - code - src/render/trialFX.js
+- [[dot-sq()_2]] - code - src/render/trialFX.js
 - [[dot-squareWave()]] - code - src/render/trialFX.js
 - [[dot-stepComet()]] - code - src/render/trialFX.js
 - [[dot-stepUnlock()]] - code - src/render/trialFX.js
@@ -50,9 +50,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_trialFX.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_buildModel]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[TrialFX]] - degree 34, connects to 2 communities

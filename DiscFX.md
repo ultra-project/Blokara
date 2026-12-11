@@ -12,11 +12,11 @@ tags:
 # DiscFX
 
 ## Connections
-- [[dot-active()_7]] - `method` [EXTRACTED]
+- [[dot-active()_6]] - `method` [EXTRACTED]
 - [[dot-confetti()]] - `method` [EXTRACTED]
 - [[dot-constructor()_120]] - `method` [EXTRACTED]
 - [[dot-cube()]] - `method` [EXTRACTED]
-- [[dot-dispose()_10]] - `method` [EXTRACTED]
+- [[dot-dispose()_11]] - `method` [EXTRACTED]
 - [[dot-draw()]] - `method` [EXTRACTED]
 - [[dot-glyph()]] - `method` [EXTRACTED]
 - [[dot-start()_33]] - `method` [EXTRACTED]

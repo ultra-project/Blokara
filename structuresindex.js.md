@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/structures/indexjs
 ---
 
 # structures/index.js
@@ -15,8 +15,8 @@ tags:
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[ChunkWriter]] - `imports` [EXTRACTED]
 - [[DUNGEON_REGION]] - `imports` [EXTRACTED]
-- [[KINDS_2]] - `contains` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `contains` [EXTRACTED]
+- [[KINDS]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES]] - `contains` [EXTRACTED]
 - [[MINE_EXTENT]] - `imports` [EXTRACTED]
 - [[MINE_REGION]] - `imports` [EXTRACTED]
 - [[PYRAMID_EXTENT]] - `imports` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[underground.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

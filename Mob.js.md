@@ -65,7 +65,7 @@ tags:
 - [[ROT_TINT]] - `contains` [EXTRACTED]
 - [[RangedGoal]] - `imports` [EXTRACTED]
 - [[SEAT]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[SONIC_CHARGE]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[SULFUR_KINDS]] - `imports` [EXTRACTED]
@@ -123,7 +123,7 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
-- [[weather.js_1]] - `imports_from` [EXTRACTED]
+- [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -12,9 +12,9 @@ tags:
 # .beep()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
 - [[dot-beep()]] - `calls` [INFERRED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

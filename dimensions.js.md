@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # dimensions.js
@@ -31,4 +31,4 @@ tags:
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # nether-entities.test.js
@@ -17,13 +17,13 @@ tags:
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
-- [[DARK_2]] - `contains` [EXTRACTED]
+- [[DARK_1]] - `contains` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[Fireball]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
 - [[GOLD_HELMET]] - `contains` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[MODEL_TYPES]] - `imports` [EXTRACTED]
 - [[NETHER_BIOME_IDS]] - `imports` [EXTRACTED]
 - [[NETHER_SPAWNS]] - `imports` [EXTRACTED]
@@ -44,8 +44,8 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()_3]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_13]] - `contains` [EXTRACTED]
-- [[makeWorld()_12]] - `contains` [EXTRACTED]
+- [[makeManager()_12]] - `contains` [EXTRACTED]
+- [[makeWorld()_13]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
 - [[pickNetherType()]] - `imports` [EXTRACTED]
@@ -54,8 +54,8 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollBarter()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
-- [[seeded()_5]] - `contains` [EXTRACTED]
+- [[run()_13]] - `contains` [EXTRACTED]
+- [[seeded()_8]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

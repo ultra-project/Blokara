@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "explosionFX.js"
-location: "L102"
+community: "Vehicle.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

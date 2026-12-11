@@ -26,13 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[logWoods.js]] - degree 14, connects to 4 communities
+- [[logWoods.js]] - degree 14, connects to 3 communities
 - [[logVariant()]] - degree 5, connects to 2 communities
 - [[LOG_WOODS]] - degree 3, connects to 2 communities
 - [[logIndexOf()]] - degree 4, connects to 1 community

@@ -1,21 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "Vehicle.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_47]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

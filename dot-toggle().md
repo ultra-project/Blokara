@@ -12,7 +12,7 @@ tags:
 # .toggle()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

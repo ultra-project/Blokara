@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "blocks.js"
+community: "blockReader.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockReaderjs
 ---
 
 # VITRIFY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Blast.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

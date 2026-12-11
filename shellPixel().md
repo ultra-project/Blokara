@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
-location: "L2500"
+community: "shellBoxes.js"
+location: "L2505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/shellBoxesjs
 ---
 
 # shellPixel()
@@ -19,4 +19,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

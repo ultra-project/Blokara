@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "ChunkWriter"
-location: "L63"
+community: "hammerSmash.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/hammerSmashjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
+- [[tileTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

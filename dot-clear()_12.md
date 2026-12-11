@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L434"
+community: "hammerSmash.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/hammerSmashjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-finish()_8]] - `calls` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

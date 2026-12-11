@@ -26,6 +26,7 @@ tags:
 - [[holdTremble()]] - `contains` [EXTRACTED]
 - [[impactTime()]] - `contains` [EXTRACTED]
 - [[limbBend()]] - `contains` [EXTRACTED]
+- [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[releaseFollow()]] - `contains` [EXTRACTED]
 - [[sampleTrack()]] - `contains` [EXTRACTED]
 - [[stringVibration()]] - `contains` [EXTRACTED]

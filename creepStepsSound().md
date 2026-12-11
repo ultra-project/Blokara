@@ -12,7 +12,7 @@ tags:
 # creepStepsSound()
 
 ## Connections
-- [[dot-update()_16]] - `indirect_call` [INFERRED]
+- [[dot-update()_17]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]

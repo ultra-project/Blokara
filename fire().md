@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "attelage.test.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/attelagetestjs
 ---
 
 # fire()
@@ -17,4 +17,4 @@ tags:
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

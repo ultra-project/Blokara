@@ -19,8 +19,8 @@ tags:
 - [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
-- [[clamp01()_9]] - `calls` [EXTRACTED]
-- [[easeOutBack()_2]] - `calls` [EXTRACTED]
+- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[easeOutBack()_3]] - `calls` [EXTRACTED]
 - [[easeOutCubic()]] - `calls` [EXTRACTED]
 - [[tintArmor()]] - `calls` [EXTRACTED]
 

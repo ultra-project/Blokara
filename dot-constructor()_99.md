@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Vehicle.js"
-location: "L22"
+community: "ai-merveilles.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

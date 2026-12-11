@@ -1,23 +1,22 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "buildModel"
-location: "L62"
+community: "PotionFX"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/PotionFX
 ---
 
 # .show()
 
 ## Connections
-- [[dot-hide()_1]] - `calls` [EXTRACTED]
-- [[dot-init()_1]] - `calls` [EXTRACTED]
-- [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-place()_2]] - `calls` [EXTRACTED]
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
+- [[dot-brewLonger()]] - `calls` [EXTRACTED]
+- [[dot-brewStronger()]] - `calls` [EXTRACTED]
+- [[dot-omen()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/PotionFX

@@ -12,7 +12,7 @@ tags:
 # .primeDynamite()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [INFERRED]
+- [[dot-attach()_3]] - `calls` [INFERRED]
 - [[dot-explodeKind()]] - `calls` [EXTRACTED]
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

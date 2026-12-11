@@ -65,6 +65,7 @@ tags:
 - [[grain()_2]] - `calls` [EXTRACTED]
 - [[guetteurRoarSound()]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
+- [[hammerSmashSound()]] - `calls` [EXTRACTED]
 - [[heartbeatSound()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[hurtSound()]] - `calls` [EXTRACTED]

@@ -1,18 +1,22 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "PlayerView"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/PlayerView
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

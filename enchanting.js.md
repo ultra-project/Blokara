@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "stations.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/eventsjs
 ---
 
 # enchanting.js
@@ -42,6 +42,7 @@ tags:
 - [[ignoresWear()]] - `contains` [EXTRACTED]
 - [[isEnchantable()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
+- [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[masse.js]] - `imports_from` [EXTRACTED]
 - [[miningMultiplier()]] - `contains` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
@@ -55,4 +56,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

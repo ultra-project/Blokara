@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".damage"
-location: "L134"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .selectedStack()
 
 ## Connections
-- [[dot-get()]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/damage

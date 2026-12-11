@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L19"
+community: "merveilles.js"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/merveillesjs
 ---
 
 # creative()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
-- [[consume()]] - `calls` [EXTRACTED]
+- [[bardes.js]] - `contains` [EXTRACTED]
+- [[give()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

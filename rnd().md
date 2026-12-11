@@ -1,23 +1,26 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "BeaconBeams"
-location: "L39"
+community: "WeaponFX"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/WeaponFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-deactivate()]] - `calls` [EXTRACTED]
-- [[dot-suck()]] - `calls` [EXTRACTED]
-- [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[dot-onCatch()]] - `calls` [EXTRACTED]
+- [[dot-onHit()]] - `calls` [EXTRACTED]
+- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
+- [[dot-onReturn()]] - `calls` [EXTRACTED]
+- [[dot-onRiptide()]] - `calls` [EXTRACTED]
+- [[dot-onSmash()]] - `calls` [EXTRACTED]
+- [[dot-onStuck()]] - `calls` [EXTRACTED]
+- [[dot-onThrow()]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

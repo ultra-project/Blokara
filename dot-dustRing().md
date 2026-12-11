@@ -12,8 +12,8 @@ tags:
 # .dustRing()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

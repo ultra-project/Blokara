@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
+- [[dot-update()_44]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]

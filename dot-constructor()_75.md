@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Chat"
-location: "L5"
+community: "LookAtPlayerGoal"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/LookAtPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

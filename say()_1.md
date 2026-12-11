@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L42"
+community: "ioanna.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/ioannajs
 ---
 
 # say()
 
 ## Connections
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
-- [[useBed()]] - `calls` [EXTRACTED]
+- [[ioanna.js]] - `contains` [EXTRACTED]
+- [[tickIoanna()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/ioannajs

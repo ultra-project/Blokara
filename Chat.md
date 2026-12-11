@@ -12,9 +12,9 @@ tags:
 # Chat
 
 ## Connections
-- [[dot-close()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_75]] - `method` [EXTRACTED]
-- [[dot-isOpen()_2]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_72]] - `method` [EXTRACTED]
+- [[dot-isOpen()_1]] - `method` [EXTRACTED]
 - [[dot-onClose()_2]] - `method` [EXTRACTED]
 - [[dot-open()_4]] - `method` [EXTRACTED]
 - [[dot-print()]] - `method` [EXTRACTED]

@@ -12,9 +12,9 @@ tags:
 # .after()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

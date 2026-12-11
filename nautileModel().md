@@ -16,7 +16,7 @@ tags:
 - [[mul()]] - `calls` [EXTRACTED]
 - [[nautile()]] - `calls` [EXTRACTED]
 - [[nautile_zombie()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/vnoise

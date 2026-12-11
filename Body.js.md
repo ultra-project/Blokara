@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # Body.js
@@ -22,7 +22,7 @@ tags:
 - [[ItemEntity.js]] - `imports_from` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[TICK]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
 - [[WET]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[trident.js]] - `imports_from` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

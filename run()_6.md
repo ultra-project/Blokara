@@ -1,8 +1,8 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
 community: "EntityManager"
-location: "L80"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_28]] - `calls` [INFERRED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

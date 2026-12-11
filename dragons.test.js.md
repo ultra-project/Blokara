@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dragons.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # dragons.test.js
@@ -21,7 +21,7 @@ tags:
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[HOSTILE_TYPES]] - `imports` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[NETHER_TYPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[SURFACE_TYPES]] - `imports` [EXTRACTED]
@@ -45,8 +45,8 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
-- [[seeded()_2]] - `contains` [EXTRACTED]
+- [[run()_8]] - `contains` [EXTRACTED]
+- [[seeded()_5]] - `contains` [EXTRACTED]
 - [[spawnEggs.js]] - `imports_from` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

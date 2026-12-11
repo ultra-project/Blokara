@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "portalOpening.js"
-location: "L42"
+community: "enchantTable.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/enchantTablejs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[phase()_2]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-enchant()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

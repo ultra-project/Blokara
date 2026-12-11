@@ -15,7 +15,7 @@ tags:
 - [[dot-cube()]] - `calls` [EXTRACTED]
 - [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 - [[popIn()]] - `calls` [EXTRACTED]
 - [[squarePath()]] - `calls` [EXTRACTED]
 

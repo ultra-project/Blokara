@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L801"
+location: "L806"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # leafBlade()
 
 ## Connections
-- [[dot-set()_8]] - `calls` [INFERRED]
+- [[dot-set()_7]] - `calls` [INFERRED]
 - [[beetSprite()]] - `calls` [EXTRACTED]
 - [[gourdSprite()]] - `calls` [EXTRACTED]
 - [[itemSprite()]] - `calls` [EXTRACTED]

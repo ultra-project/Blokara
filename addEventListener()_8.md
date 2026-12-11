@@ -1,17 +1,17 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/elytres.test.js"
 type: "code"
-community: "armorModel.js"
+community: "Player.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/Playerjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[elytres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

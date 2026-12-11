@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
-location: "L176"
+community: "Player.js"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Playerjs
 ---
 
 # harvestDrops()
 
 ## Connections
-- [[dot-breakTarget()]] - `calls` [EXTRACTED]
+- [[dot-breakBlockAt()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `imports` [EXTRACTED]
 - [[blockDrops()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Playerjs

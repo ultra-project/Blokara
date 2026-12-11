@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ioannaVoxels.js"
-location: "L431"
+community: "enchantTable.js"
+location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/enchantTablejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

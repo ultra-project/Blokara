@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1415"
+community: "BannerCloth"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/BannerCloth
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

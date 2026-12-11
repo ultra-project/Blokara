@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "BeaconBeams"
-location: "L38"
+community: "shellBoxes.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/shellBoxesjs
 ---
 
 # easeIn()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

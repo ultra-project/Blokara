@@ -19,9 +19,9 @@ tags:
 - [[dragon_obsidienne()]] - `calls` [EXTRACTED]
 - [[dragon_tempete()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/modelsjs

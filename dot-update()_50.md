@@ -1,8 +1,8 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/Sky.js"
 type: "code"
 community: "TerrainMaterial.js"
-location: "L66"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

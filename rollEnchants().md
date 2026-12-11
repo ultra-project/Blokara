@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "stations.js"
+community: "events.js"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/eventsjs
 ---
 
 # rollEnchants()
@@ -18,4 +18,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

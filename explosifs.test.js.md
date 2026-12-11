@@ -38,14 +38,14 @@ tags:
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[ledOn()]] - `imports` [EXTRACTED]
-- [[makeWorld()_23]] - `contains` [EXTRACTED]
+- [[makeWorld()_4]] - `contains` [EXTRACTED]
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_9]] - `contains` [EXTRACTED]
-- [[setup()_6]] - `contains` [EXTRACTED]
+- [[seeded()_2]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
-- [[ticks()_2]] - `contains` [EXTRACTED]
+- [[ticks()_1]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosifstestjs

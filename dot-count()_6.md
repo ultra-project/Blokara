@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L364"
+community: "workbenchAnimations.js"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

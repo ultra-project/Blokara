@@ -2,7 +2,7 @@
 source_file: "src/gameplay/crafting.js"
 type: "code"
 community: "stations.js"
-location: "L74"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED

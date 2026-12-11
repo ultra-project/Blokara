@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "mulberry32"
+community: "structures/index.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/structures/indexjs
 ---
 
 # WET
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[quarries.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

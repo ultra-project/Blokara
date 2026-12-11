@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "blocks.js"
+community: "workbenchAnimations.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/workbenchAnimationsjs
 ---
 
 # hammerBoxes()
@@ -17,4 +17,4 @@ tags:
 - [[splitWorkbench()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

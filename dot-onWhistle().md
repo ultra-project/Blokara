@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-flash()_1]] - `calls` [EXTRACTED]
-- [[dot-later()_1]] - `calls` [EXTRACTED]
+- [[dot-later()]] - `calls` [EXTRACTED]
 - [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[dot-shake()]] - `calls` [EXTRACTED]
 - [[dot-sound()_1]] - `calls` [EXTRACTED]
-- [[dot-sq()_2]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

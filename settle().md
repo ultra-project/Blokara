@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/mobArmorModel.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "mobArmorModel.js"
-location: "L287"
+community: "blocks.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobArmorModeljs
+  - community/blocksjs
 ---
 
 # settle()
 
 ## Connections
-- [[mobArmorModel.js]] - `contains` [EXTRACTED]
-- [[syncArmor()]] - `calls` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

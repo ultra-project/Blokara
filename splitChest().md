@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[buffer()_2]] - `calls` [EXTRACTED]
+- [[buffer()_1]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[roleOf()]] - `calls` [EXTRACTED]

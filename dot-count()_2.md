@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "ChestAnimations"
-location: "L252"
+community: "Achievements"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/Achievements
 ---
 
 # .count()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/Achievements

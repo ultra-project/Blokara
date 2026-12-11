@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "StriderGoal"
-location: "L31"
+community: "FollowOwnerGoal"
+location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StriderGoal
+  - community/FollowOwnerGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-whistle()]] - `calls` [EXTRACTED]
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StriderGoal
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

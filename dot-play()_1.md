@@ -1,20 +1,22 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: ".update"
-location: "L179"
+community: "music.js"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/musicjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-behind()]] - `calls` [EXTRACTED]
-- [[dot-scream()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[Frissons]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[dot-stop()_30]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[composePiece()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/musicjs

@@ -12,7 +12,7 @@ tags:
 # igniteTime()
 
 ## Connections
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
 - [[dot-orbs()]] - `calls` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]

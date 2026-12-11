@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "mobArmorModel.js"
+community: "harness.js"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobArmorModeljs
+  - community/harnessjs
 ---
 
 # WOLF_PIECES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs
+#graphify/code #graphify/EXTRACTED #community/harnessjs

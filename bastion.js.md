@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "noise.js"
+community: "citadelle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/citadellejs
 ---
 
 # bastion.js
@@ -19,7 +19,7 @@ tags:
 - [[cellHash()]] - `imports` [EXTRACTED]
 - [[clear()]] - `imports` [EXTRACTED]
 - [[column()_1]] - `contains` [EXTRACTED]
-- [[int()_1]] - `imports` [EXTRACTED]
+- [[int()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nethercommon.js]] - `re_exports` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[regionSeed()]] - `imports` [EXTRACTED]
 - [[wallBlock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

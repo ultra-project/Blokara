@@ -1,15 +1,14 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # frissons.js
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[BEHIND_COS]] - code - src/gameplay/frissons.js
-- [[DEFAULT_OPTIONS]] - code - src/ui/Options.js
 - [[FACING_COS]] - code - src/gameplay/frissons.js
 - [[PITCH]] - code - src/gameplay/frissons.js
 - [[SCREAMER_CHANCE]] - code - src/gameplay/frissons.js
@@ -28,7 +27,7 @@ members: 25
 - [[frissons.js]] - code - src/gameplay/frissons.js
 - [[frissons.test.js]] - code - tests/frissons.test.js
 - [[haloTexture()_2]] - code - src/gameplay/frissons.js
-- [[hash()_11]] - code - src/ui/Screamer.js
+- [[hash()_12]] - code - src/ui/Screamer.js
 - [[isScary()]] - code - src/gameplay/frissons.js
 - [[plane]] - code - src/gameplay/frissons.js
 - [[screamerAllowed()]] - code - src/gameplay/frissons.js
@@ -46,15 +45,16 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_rand]]
 - 5 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_grain]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_models.js]]
 - 2 edges to [[_COMMUNITY_Options.js]]
-- 1 edge to [[_COMMUNITY_buildModel]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_Mob]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[frissons.test.js]] - degree 23, connects to 8 communities
-- [[frissons.js]] - degree 37, connects to 7 communities
+- [[frissons.js]] - degree 37, connects to 8 communities
+- [[frissons.test.js]] - degree 23, connects to 7 communities
 - [[faceOf()]] - degree 5, connects to 2 communities
 - [[showScreamer()]] - degree 7, connects to 1 community
 - [[buildEyes()]] - degree 5, connects to 1 community

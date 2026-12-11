@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "tests/portal.test.js"
 type: "code"
-community: "noise.js"
-location: "L29"
+community: "blocks.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/blocksjs
 ---
 
 # frame()
 
 ## Connections
-- [[balcony()]] - `calls` [EXTRACTED]
-- [[boxOf()]] - `calls` [EXTRACTED]
-- [[bridge()]] - `calls` [EXTRACTED]
-- [[citadelle.js]] - `contains` [EXTRACTED]
-- [[wartRoom()]] - `calls` [EXTRACTED]
+- [[portal.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

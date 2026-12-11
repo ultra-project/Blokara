@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "BubbleColumnFX"
-location: "L28"
+community: "blocks-behaviors.js"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BubbleColumnFX
+  - community/blocks-behaviorsjs
 ---
 
 # SAND
 
 ## Connections
-- [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Player.js"
+community: "Mob.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Mobjs
 ---
 
 # WET
@@ -17,4 +17,4 @@ tags:
 - [[ai.js]] - `imports` [EXTRACTED]
 - [[blockReader.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
 - [[dot-stepComet()]] - `calls` [EXTRACTED]
 - [[dot-stepUnlock()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]

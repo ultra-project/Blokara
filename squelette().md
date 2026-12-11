@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[squelette_givre()]] - `calls` [EXTRACTED]
 - [[squelette_marais()]] - `calls` [EXTRACTED]
 - [[squelette_sables()]] - `calls` [EXTRACTED]

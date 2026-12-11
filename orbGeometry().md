@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "trialFX.js"
+community: "PassageFX"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/PassageFX
 ---
 
 # orbGeometry()
 
 ## Connections
-- [[dot-constructor()_35]] - `calls` [EXTRACTED]
+- [[dot-constructor()_45]] - `calls` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
 - [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/PassageFX

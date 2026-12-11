@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "portalOpening.js"
+community: "texTile"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/texTile
 ---
 
 # clamp01()
 
 ## Connections
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/texTile

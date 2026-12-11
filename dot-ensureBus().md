@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "offline.js"
+community: "music.js"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/musicjs
 ---
 
 # .ensureBus()
 
 ## Connections
-- [[dot-constructor()_98]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_118]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[createMusicBus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/musicjs

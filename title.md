@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L683"
+community: "main.js"
+location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/mainjs
 ---
 
 # title
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[startWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/mainjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-emit()]] - `calls` [EXTRACTED]
 - [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[dot-save()_2]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

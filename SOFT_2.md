@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/features/trees.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L12"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/getItem
 ---
 
 # SOFT
 
 ## Connections
-- [[saplings.js]] - `imports` [EXTRACTED]
-- [[trees.js]] - `contains` [EXTRACTED]
+- [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/getItem

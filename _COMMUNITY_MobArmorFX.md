@@ -8,7 +8,7 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_69]] - code - src/render/mobArmorFX.js
+- [[dot-constructor()_67]] - code - src/render/mobArmorFX.js
 - [[dot-light()_2]] - code - src/render/mobArmorFX.js
 - [[dot-onBrush()]] - code - src/render/mobArmorFX.js
 - [[dot-onEquip()]] - code - src/render/mobArmorFX.js
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_SHAPE]]
+- 2 edges to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes

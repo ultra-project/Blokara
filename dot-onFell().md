@@ -12,14 +12,14 @@ tags:
 # .onFell()
 
 ## Connections
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
-- [[dot-near()_5]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
+- [[dot-near()_6]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[buildTreeMesh()]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[isTreeLog()]] - `calls` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 - [[tipModel()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TreeFalls

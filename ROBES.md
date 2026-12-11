@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cheval-3d.test.js"
 type: "code"
-community: "buildModel"
+community: "getItem"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/getItem
 ---
 
 # ROBES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cheval-3d.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/getItem

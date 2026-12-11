@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-emit()_1]] - `calls` [EXTRACTED]
 - [[dot-fail()]] - `calls` [EXTRACTED]
-- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
 - [[dot-queue()]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 - [[idb()]] - `calls` [EXTRACTED]

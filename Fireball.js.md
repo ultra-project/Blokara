@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Fireball.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireballjs
+  - community/getItem
 ---
 
 # Fireball.js
@@ -20,10 +20,10 @@ tags:
 - [[MUSIC_NOTE]] - `contains` [EXTRACTED]
 - [[PAPER_BALL]] - `contains` [EXTRACTED]
 - [[SMALL_FIREBALL]] - `contains` [EXTRACTED]
-- [[SOFT_3]] - `contains` [EXTRACTED]
+- [[SOFT_2]] - `contains` [EXTRACTED]
 - [[SOFT_MODEL]] - `contains` [EXTRACTED]
 - [[SOFT_PUFF]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[TEAR]] - `contains` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[aimFireball()]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/getItem

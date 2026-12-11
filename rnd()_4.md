@@ -1,26 +1,25 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "WeaponFX"
-location: "L20"
+community: "portalOpening.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/portalOpeningjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onCatch()]] - `calls` [EXTRACTED]
-- [[dot-onHit()]] - `calls` [EXTRACTED]
-- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
-- [[dot-onReturn()]] - `calls` [EXTRACTED]
-- [[dot-onRiptide()]] - `calls` [EXTRACTED]
-- [[dot-onSmash()]] - `calls` [EXTRACTED]
-- [[dot-onStuck()]] - `calls` [EXTRACTED]
-- [[dot-onThrow()]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
-- [[weaponFX.js]] - `contains` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-burnFrame()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-geyser()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

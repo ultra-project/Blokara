@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "frame"
-location: "L1174"
+location: "L1179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # updateNightVision()
 
 ## Connections
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frame

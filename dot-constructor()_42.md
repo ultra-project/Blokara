@@ -1,18 +1,21 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "IoannaGenerator.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/IoannaGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[B()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

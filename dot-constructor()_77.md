@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L47"
+community: ".restore"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/restore
 ---
 
 # .constructor()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/restore

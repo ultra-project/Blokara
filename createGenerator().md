@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_127]] - `calls` [EXTRACTED]
+- [[dot-constructor()_26]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

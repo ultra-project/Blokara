@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 

@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "Weather"
-location: "L107"
+community: "minimap.test.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_10]] - `calls` [EXTRACTED]
-- [[run()_12]] - `calls` [INFERRED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

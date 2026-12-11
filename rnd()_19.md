@@ -1,24 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L27"
+community: "hammerSmash.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/hammerSmashjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
-- [[dot-release()_2]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[dot-spark()_2]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[dot-burst()_4]] - `calls` [EXTRACTED]
+- [[hammerSmash.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets-lot5.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L32"
+community: "attelage.test.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/attelagetestjs
 ---
 
 # seen()
 
 ## Connections
-- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

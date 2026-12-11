@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/trident.js"
 type: "code"
-community: "SHAPE"
+community: "WeaponFX"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/WeaponFX
 ---
 
 # thrown
@@ -16,4 +16,4 @@ tags:
 - [[trident.js]] - `contains` [EXTRACTED]
 - [[weaponFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

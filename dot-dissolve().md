@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-next()]] - `calls` [EXTRACTED]
-- [[dot-play()_4]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
 - [[pick()_3]] - `calls` [EXTRACTED]
 - [[rand()_2]] - `calls` [EXTRACTED]

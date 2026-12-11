@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "enchantTable.js"
-location: "L55"
+community: "getItem"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/getItem
 ---
 
 # seeded()
 
 ## Connections
-- [[coverTexture()]] - `calls` [EXTRACTED]
-- [[edgeTexture()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[pageTexture()]] - `calls` [EXTRACTED]
-- [[sigilTexture()]] - `calls` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "frame"
+community: "Menus.js"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Menusjs
 ---
 
 # .show()
@@ -16,4 +16,4 @@ tags:
 - [[TitleScreen]] - `method` [EXTRACTED]
 - [[quitToTitle()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Menusjs

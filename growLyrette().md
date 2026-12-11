@@ -12,7 +12,7 @@ tags:
 # growLyrette()
 
 ## Connections
-- [[def()_10]] - `calls` [EXTRACTED]
+- [[def()_9]] - `calls` [EXTRACTED]
 - [[freeAround()]] - `calls` [EXTRACTED]
 - [[ground()]] - `calls` [EXTRACTED]
 - [[isStem()]] - `calls` [EXTRACTED]

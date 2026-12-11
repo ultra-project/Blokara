@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L62"
+community: "SleepController"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/SleepController
 ---
 
 # .active()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/SleepController

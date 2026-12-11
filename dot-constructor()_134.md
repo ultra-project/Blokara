@@ -1,23 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "TerrainMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()_1]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "t"
-location: "L37"
+community: "attelage.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/attelagejs
 ---
 
 # .open()
 
 ## Connections
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/attelagejs

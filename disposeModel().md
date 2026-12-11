@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-clear()_9]] - `calls` [EXTRACTED]
-- [[dot-detach()_3]] - `calls` [EXTRACTED]
-- [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[dot-detach()]] - `calls` [EXTRACTED]
+- [[dot-detach()_1]] - `calls` [EXTRACTED]
 - [[dot-detach()_2]] - `calls` [EXTRACTED]
+- [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]

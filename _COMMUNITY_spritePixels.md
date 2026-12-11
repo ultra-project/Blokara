@@ -8,13 +8,13 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-constructor()_129]] - code - src/items/icons.js
+- [[dot-constructor()_123]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()_1]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
 - [[dot-outline()]] - code - src/items/icons.js
 - [[dot-rect()]] - code - src/items/icons.js
-- [[dot-set()_8]] - code - src/items/icons.js
+- [[dot-set()_7]] - code - src/items/icons.js
 - [[Px]] - code - src/items/icons.js
 - [[WORKBENCH_ROLE]] - code - src/world/mesher.js
 - [[beetSprite()]] - code - src/items/icons.js
@@ -56,11 +56,11 @@ SORT file.name ASC
 - 31 edges to [[_COMMUNITY_itemsicons.js]]
 - 4 edges to [[_COMMUNITY_drawBlockIcon]]
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
+- 1 edge to [[_COMMUNITY_attelage.test.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes

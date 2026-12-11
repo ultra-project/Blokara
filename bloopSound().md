@@ -12,7 +12,7 @@ tags:
 # bloopSound()
 
 ## Connections
-- [[dot-update()_31]] - `indirect_call` [INFERRED]
+- [[dot-update()_30]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]

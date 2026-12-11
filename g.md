@@ -1,12 +1,12 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "blocks.js"
+community: "TerrainGenerator.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/TerrainGeneratorjs
 ---
 
 # g
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[water.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

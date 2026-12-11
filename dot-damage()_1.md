@@ -16,7 +16,7 @@ tags:
 - [[dot-addExhaustion()]] - `calls` [EXTRACTED]
 - [[dot-damage()]] - `calls` [INFERRED]
 - [[dot-effectLevel()]] - `calls` [EXTRACTED]
-- [[dot-tick()_30]] - `calls` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vitals

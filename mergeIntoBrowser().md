@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-allMetas()]] - `calls` [EXTRACTED]
 - [[dot-importWorlds()]] - `calls` [EXTRACTED]
-- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
 - [[SaveFile.js]] - `contains` [EXTRACTED]
 - [[localKeyWorld()]] - `calls` [EXTRACTED]
 - [[main.js]] - `indirect_call` [INFERRED]

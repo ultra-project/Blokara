@@ -12,7 +12,7 @@ tags:
 # fireSound()
 
 ## Connections
-- [[dot-update()_31]] - `indirect_call` [INFERRED]
+- [[dot-update()_30]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]

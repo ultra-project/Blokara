@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "tests/weaponAnim.test.js"
 type: "code"
-community: "noise.js"
-location: "L55"
+community: "PlayerView.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/PlayerViewjs
 ---
 
 # KINDS
 
 ## Connections
-- [[netherindex.js]] - `contains` [EXTRACTED]
+- [[weaponAnim.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

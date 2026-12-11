@@ -35,6 +35,7 @@ tags:
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
+- [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]

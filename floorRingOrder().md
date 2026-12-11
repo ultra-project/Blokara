@@ -12,7 +12,7 @@ tags:
 # floorRingOrder()
 
 ## Connections
-- [[dot-start()_23]] - `calls` [EXTRACTED]
+- [[dot-start()_16]] - `calls` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

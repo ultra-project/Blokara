@@ -75,6 +75,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mannequin.js]] - `imports_from` [EXTRACTED]
 - [[mannequins.js]] - `imports_from` [EXTRACTED]
+- [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `contains` [EXTRACTED]
 - [[maxStack()]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports_from` [EXTRACTED]

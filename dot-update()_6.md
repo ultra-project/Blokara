@@ -12,13 +12,13 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
-- [[easeIn()_1]] - `calls` [EXTRACTED]
+- [[easeIn()]] - `calls` [EXTRACTED]
 - [[easeOutBack()]] - `calls` [EXTRACTED]
 - [[isBox()]] - `calls` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/shellBoxesjs

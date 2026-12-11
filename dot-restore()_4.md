@@ -1,18 +1,23 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/player/Player.js"
 type: "code"
 community: ".restore"
-location: "L211"
+location: "L1313"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/restore
 ---
 
 # .restore()
 
 ## Connections
+- [[dot-add()_4]] - `calls` [INFERRED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [INFERRED]
 - [[dot-restore()_3]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-restore()_5]] - `calls` [INFERRED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/INFERRED #community/restore

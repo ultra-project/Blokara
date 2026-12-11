@@ -33,7 +33,7 @@ members: 47
 - [[WOOL_COLORS]] - code - src/entity/models.js
 - [[animateHorse()]] - code - src/entity/models.js
 - [[animateIoanna()]] - code - src/entity/ioannaModels.js
-- [[cache_4]] - code - src/entity/models.js
+- [[cache_5]] - code - src/entity/models.js
 - [[cloudModel()]] - code - src/entity/models.js
 - [[dragonModel()]] - code - src/entity/models.js
 - [[dragon_braise()]] - code - src/entity/models.js
@@ -44,7 +44,7 @@ members: 47
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()]] - code - src/entity/models.js
+- [[hash()_2]] - code - src/entity/models.js
 - [[ioannaModels.js]] - code - src/entity/ioannaModels.js
 - [[lerp()]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
@@ -68,29 +68,25 @@ SORT file.name ASC
 - 36 edges to [[_COMMUNITY_mix]]
 - 33 edges to [[_COMMUNITY_vnoise]]
 - 25 edges to [[_COMMUNITY_mul]]
+- 23 edges to [[_COMMUNITY_getItem]]
 - 19 edges to [[_COMMUNITY_headPainter]]
-- 12 edges to [[_COMMUNITY_getItem]]
 - 9 edges to [[_COMMUNITY_grain]]
-- 8 edges to [[_COMMUNITY_buildModel]]
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 2 edges to [[_COMMUNITY_ioannaModels]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
 - 2 edges to [[_COMMUNITY_frissons.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_trialFX.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_armorModel.js]]
-- 1 edge to [[_COMMUNITY_Fireball.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_merveilles.js]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 234, connects to 23 communities
+- [[models.js]] - degree 234, connects to 19 communities
 - [[cloudModel()]] - degree 8, connects to 5 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

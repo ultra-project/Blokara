@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "portalOpening.js"
-location: "L85"
+community: "LookAtPlayerGoal"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/LookAtPlayerGoal
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[dot-start()_24]] - `calls` [INFERRED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[floorRingOrder()]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

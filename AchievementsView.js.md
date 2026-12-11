@@ -12,7 +12,7 @@ tags:
 # AchievementsView.js
 
 ## Connections
-- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
 - [[ACH_BY_ID]] - `imports` [EXTRACTED]
 - [[ACH_CATEGORIES]] - `imports` [EXTRACTED]
 - [[AchievementToast]] - `contains` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[cardHtml()]] - `contains` [EXTRACTED]
 - [[dateFmt()]] - `contains` [EXTRACTED]
 - [[easeOut()_2]] - `contains` [EXTRACTED]
-- [[escapeHtml()_2]] - `contains` [EXTRACTED]
+- [[escapeHtml()_1]] - `contains` [EXTRACTED]
 - [[fmt()]] - `contains` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]

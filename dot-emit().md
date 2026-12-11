@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-constructor()_51]] - `calls` [EXTRACTED]
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
 - [[dot-set()_3]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 

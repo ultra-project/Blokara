@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L13"
+community: "bannerPatterns.js"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/bannerPatternsjs
 ---
 
 # hash()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[bannerPatterns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/blocksjs
 ---
 
 # simulation.test.js
@@ -44,12 +44,12 @@ tags:
 - [[isRainWatered()]] - `imports` [EXTRACTED]
 - [[isWater()_2]] - `indirect_call` [INFERRED]
 - [[isWatered()]] - `imports` [EXTRACTED]
-- [[keyAt()_1]] - `contains` [EXTRACTED]
+- [[keyAt()]] - `contains` [EXTRACTED]
 - [[levelAt()]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
 - [[liquidBlock()]] - `imports` [EXTRACTED]
 - [[makeField()]] - `contains` [EXTRACTED]
-- [[makeWorld()_18]] - `contains` [EXTRACTED]
+- [[makeWorld()_21]] - `contains` [EXTRACTED]
 - [[matureBonus()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
@@ -65,8 +65,8 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[trample()_1]] - `imports` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
-- [[weather.js_1]] - `imports_from` [EXTRACTED]
+- [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

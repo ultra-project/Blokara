@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[drawIcon()]] - `calls` [EXTRACTED]
-- [[hexRGB()_3]] - `calls` [EXTRACTED]
+- [[hexRGB()_4]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()_4]] - `calls` [EXTRACTED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[patternAt()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]

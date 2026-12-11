@@ -12,7 +12,7 @@ tags:
 # .stepUnlock()
 
 ## Connections
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[dot-squareWave()]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[dot-update()_46]] - `calls` [EXTRACTED]

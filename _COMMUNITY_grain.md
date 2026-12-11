@@ -9,8 +9,8 @@ members: 12
 
 ## Members
 - [[dot-alloc()]] - code - src/entity/models.js
-- [[dot-constructor()_66]] - code - src/entity/models.js
-- [[dot-set()_5]] - code - src/entity/models.js
+- [[dot-constructor()_61]] - code - src/entity/models.js
+- [[dot-set()_6]] - code - src/entity/models.js
 - [[dot-texture()]] - code - src/entity/models.js
 - [[Atlas]] - code - src/entity/models.js
 - [[fletrisseur()]] - code - src/entity/models.js
@@ -35,7 +35,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_vnoise]]
 - 3 edges to [[_COMMUNITY_frissons.js]]
 - 2 edges to [[_COMMUNITY_mix]]
-- 1 edge to [[_COMMUNITY_buildModel]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[gelisoufre()]] - degree 6, connects to 5 communities

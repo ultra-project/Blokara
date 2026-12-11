@@ -12,7 +12,7 @@ tags:
 # .onTrialOmen()
 
 ## Connections
-- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[dot-omen()]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 

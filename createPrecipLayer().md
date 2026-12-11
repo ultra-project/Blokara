@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather"
+community: "WeatherState"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/WeatherState
 ---
 
 # createPrecipLayer()
 
 ## Connections
-- [[dot-constructor()_115]] - `calls` [EXTRACTED]
-- [[Weather.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_55]] - `calls` [EXTRACTED]
+- [[Weather.js_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/WeatherState

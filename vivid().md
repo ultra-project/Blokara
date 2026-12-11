@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-setColors()]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[clamp01()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

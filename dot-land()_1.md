@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-add()_6]] - `calls` [EXTRACTED]
-- [[dot-constructor()_156]] - `calls` [EXTRACTED]
+- [[dot-constructor()_157]] - `calls` [EXTRACTED]
 - [[dot-frame()_3]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
 - [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_19]] - `calls` [EXTRACTED]
+- [[rnd()_20]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

@@ -33,6 +33,7 @@ tags:
 - [[forgeHitSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
+- [[hammerSmashSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[maceSound()]] - `calls` [EXTRACTED]
 - [[mannequinSound()]] - `calls` [EXTRACTED]

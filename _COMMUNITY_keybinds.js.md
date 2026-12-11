@@ -41,8 +41,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[keybinds.js]] - degree 15, connects to 5 communities

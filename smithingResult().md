@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "blockIndex"
+community: "stations.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/stationsjs
 ---
 
 # smithingResult()
@@ -14,7 +14,8 @@ tags:
 ## Connections
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
+- [[marteau.test.js]] - `imports` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/stationsjs

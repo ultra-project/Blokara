@@ -66,6 +66,7 @@ tags:
 - [[golemClankSound()]] - `calls` [EXTRACTED]
 - [[grain()_2]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
+- [[hammerSmashSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[heartbeatSound()]] - `calls` [EXTRACTED]
 - [[hurtSound()]] - `calls` [EXTRACTED]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
 - [[dot-constructor()_105]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
@@ -61,6 +61,7 @@ tags:
 - [[golemClankSound()]] - `calls` [EXTRACTED]
 - [[grain()_2]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
+- [[hammerSmashSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[hurtSound()]] - `calls` [EXTRACTED]

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_7]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

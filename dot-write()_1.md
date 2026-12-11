@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-afterSave()]] - `calls` [EXTRACTED]
-- [[dot-allow()_1]] - `calls` [EXTRACTED]
+- [[dot-allow()]] - `calls` [EXTRACTED]
 - [[dot-choose()]] - `calls` [EXTRACTED]
 - [[dot-emit()_1]] - `calls` [EXTRACTED]
 - [[dot-fail()]] - `calls` [EXTRACTED]

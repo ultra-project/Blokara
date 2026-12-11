@@ -12,7 +12,7 @@ tags:
 # WeaponFX
 
 ## Connections
-- [[dot-constructor()_55]] - `method` [EXTRACTED]
+- [[dot-constructor()_33]] - `method` [EXTRACTED]
 - [[dot-groundAt()]] - `method` [EXTRACTED]
 - [[dot-light()]] - `method` [EXTRACTED]
 - [[dot-onCatch()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-onSmash()]] - `method` [EXTRACTED]
 - [[dot-onStuck()]] - `method` [EXTRACTED]
 - [[dot-onThrow()]] - `method` [EXTRACTED]
-- [[dot-update()_15]] - `method` [EXTRACTED]
+- [[dot-update()_2]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[weaponFX.js]] - `contains` [EXTRACTED]
 

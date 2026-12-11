@@ -12,7 +12,7 @@ tags:
 # glassFaceMask()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[faceAxes()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]

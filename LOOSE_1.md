@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "noise.js"
+community: "citadelle.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/citadellejs
 ---
 
 # LOOSE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nethercommon.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

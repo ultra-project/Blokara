@@ -1,18 +1,18 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "Vitals"
-location: "L28"
+community: "attelage.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/attelagetestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_8]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

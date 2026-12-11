@@ -1,17 +1,36 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Weather"
-location: "L416"
+community: "spritePixels"
+location: "L261"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Weather
+  - graphify/INFERRED
+  - community/spritePixels
 ---
 
 # .set()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
+- [[beetSprite()]] - `calls` [INFERRED]
+- [[blob()_1]] - `calls` [INFERRED]
+- [[carrotFrond()]] - `calls` [INFERRED]
+- [[carrotSprite()]] - `calls` [INFERRED]
+- [[cropSprite()]] - `calls` [INFERRED]
+- [[curve()]] - `calls` [INFERRED]
+- [[drawRail()]] - `calls` [INFERRED]
+- [[drawVegetation()]] - `calls` [INFERRED]
+- [[gourdLeaf()]] - `calls` [INFERRED]
+- [[gourdSprite()]] - `calls` [INFERRED]
+- [[itemSprite()]] - `calls` [INFERRED]
+- [[leaf()_1]] - `calls` [INFERRED]
+- [[leafBlade()_1]] - `calls` [INFERRED]
+- [[potatoSprite()]] - `calls` [INFERRED]
+- [[riceSprite()]] - `calls` [INFERRED]
+- [[sownSeeds()]] - `calls` [INFERRED]
+- [[spritePixels()]] - `calls` [INFERRED]
+- [[stem()]] - `calls` [INFERRED]
+- [[wheatSprite()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/INFERRED #community/spritePixels

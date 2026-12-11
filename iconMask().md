@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "getItem"
-location: "L2562"
+community: "asie.test.js"
+location: "L2567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/asietestjs
 ---
 
 # iconMask()
@@ -18,6 +18,7 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[marteau.test.js]] - `imports` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/asietestjs

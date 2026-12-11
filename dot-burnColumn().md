@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "BlockReader"
+community: "blockReader.js"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/blockReaderjs
 ---
 
 # .burnColumn()
@@ -16,4 +16,4 @@ tags:
 - [[Blast]] - `method` [EXTRACTED]
 - [[burntOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

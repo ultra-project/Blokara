@@ -12,7 +12,7 @@ tags:
 # paneFaceMask()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[connectionMask()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]

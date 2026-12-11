@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "specials.js"
+community: "blockReader.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/blockReaderjs
 ---
 
 # IS_LAVA
@@ -19,4 +19,4 @@ tags:
 - [[pathfinding.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

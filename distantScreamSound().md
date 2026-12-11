@@ -12,8 +12,8 @@ tags:
 # distantScreamSound()
 
 ## Connections
-- [[dot-update()_16]] - `indirect_call` [INFERRED]
-- [[echo()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `indirect_call` [INFERRED]
+- [[echo()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]

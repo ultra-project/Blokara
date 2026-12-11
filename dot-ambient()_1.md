@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-doorFrame()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[dot-update()_46]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]

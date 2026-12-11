@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather"
+community: "WeatherState"
 location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/WeatherState
 ---
 
 # .serialize()
@@ -15,4 +15,4 @@ tags:
 - [[dot-serialize()_6]] - `calls` [INFERRED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/WeatherState

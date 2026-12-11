@@ -44,7 +44,7 @@ members: 42
 - [[raie()]] - code - src/entity/models.js
 - [[renard()]] - code - src/entity/models.js
 - [[requin()]] - code - src/entity/models.js
-- [[rgb()_1]] - code - src/entity/models.js
+- [[rgb()]] - code - src/entity/models.js
 - [[rodeur()]] - code - src/entity/models.js
 - [[sentinelle()]] - code - src/entity/models.js
 - [[squelette_fletri()]] - code - src/entity/models.js
@@ -65,10 +65,10 @@ SORT file.name ASC
 - 31 edges to [[_COMMUNITY_mix]]
 - 18 edges to [[_COMMUNITY_headPainter]]
 - 3 edges to [[_COMMUNITY_grain]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes
-- [[rgb()_1]] - degree 129, connects to 6 communities
+- [[rgb()]] - degree 129, connects to 6 communities
 - [[cerf()]] - degree 6, connects to 4 communities
 - [[chevre()]] - degree 6, connects to 4 communities
 - [[mule()]] - degree 6, connects to 4 communities

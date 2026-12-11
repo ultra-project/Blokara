@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "fire.js"
+community: "blockReader.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/blockReaderjs
 ---
 
 # explosiveOf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[explosives.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

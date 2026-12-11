@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "offline.js"
-location: "L327"
+community: "blockReader.js"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/blockReaderjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

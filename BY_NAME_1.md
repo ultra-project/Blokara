@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/audio/materials.js"
 type: "code"
-community: "noise.js"
-location: "L60"
+community: "audio.test.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/audiotestjs
 ---
 
 # BY_NAME
 
 ## Connections
-- [[netherindex.js]] - `contains` [EXTRACTED]
+- [[materials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

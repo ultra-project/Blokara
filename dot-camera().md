@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-placePlayer()]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
 - [[smooth()_4]] - `calls` [EXTRACTED]

@@ -12,9 +12,9 @@ tags:
 # offset()
 
 ## Connections
+- [[dot-tick()_12]] - `calls` [EXTRACTED]
 - [[dot-tick()_13]] - `calls` [EXTRACTED]
 - [[dot-tick()_14]] - `calls` [EXTRACTED]
-- [[dot-tick()_44]] - `calls` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

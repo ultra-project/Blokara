@@ -1,12 +1,12 @@
 ---
 source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "getItem"
+community: "potions-lot10.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/potions-lot10testjs
 ---
 
 # potions-lot10.test.js
@@ -25,7 +25,7 @@ tags:
 - [[INGREDIENTS]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[MOD_INGREDIENTS]] - `imports` [EXTRACTED]
-- [[NEW_1]] - `contains` [EXTRACTED]
+- [[NEW_2]] - `contains` [EXTRACTED]
 - [[SKULL]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[Vitals]] - `imports` [EXTRACTED]
@@ -49,8 +49,8 @@ tags:
 - [[iconMask()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_8]] - `contains` [EXTRACTED]
-- [[makeWorld()_7]] - `contains` [EXTRACTED]
+- [[makeManager()_1]] - `contains` [EXTRACTED]
+- [[makeWorld()_5]] - `contains` [EXTRACTED]
 - [[newBrewingStand()]] - `imports` [EXTRACTED]
 - [[potionEffects.js]] - `imports_from` [EXTRACTED]
 - [[potionFX.js]] - `imports_from` [EXTRACTED]
@@ -58,7 +58,7 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[romanRows()]] - `imports` [EXTRACTED]
-- [[run()_8]] - `contains` [EXTRACTED]
+- [[run()_14]] - `contains` [EXTRACTED]
 - [[speedFactor()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[tickTrials()]] - `imports` [EXTRACTED]
 - [[weave()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

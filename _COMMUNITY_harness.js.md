@@ -1,30 +1,49 @@
 ---
 type: community
-members: 17
+members: 36
 ---
 
 # harness.js
 
-**Members:** 17 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-seat()]] - code - src/entity/Mob.js
+- [[dot-seat()_1]] - code - src/entity/Mob.js
 - [[BOX]] - code - src/entity/harness.js
-- [[IRON]] - code - src/entity/harness.js
+- [[HORSE_PIECES]] - code - src/entity/mobArmorModel.js
+- [[IRON_1]] - code - src/entity/harness.js
 - [[LEATHER]] - code - src/entity/harness.js
 - [[LEATHER_DARK]] - code - src/entity/harness.js
+- [[MAT_OF]] - code - src/entity/mobArmorModel.js
+- [[PAINTERS]] - code - src/entity/mobArmorModel.js
 - [[RIDEABLE]] - code - src/entity/harness.js
-- [[box()]] - code - src/entity/harness.js
+- [[WOLF_PIECES]] - code - src/entity/mobArmorModel.js
+- [[box()_4]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
+- [[buildPieces()]] - code - src/entity/mobArmorModel.js
 - [[buildSaddle()]] - code - src/entity/harness.js
+- [[clamp()_3]] - code - src/entity/mobArmorModel.js
+- [[crackedScale()]] - code - src/entity/mobArmorModel.js
+- [[disposeArmor()]] - code - src/entity/mobArmorModel.js
+- [[disposePieces()]] - code - src/entity/mobArmorModel.js
 - [[harness.js]] - code - src/entity/harness.js
+- [[hashN()]] - code - src/entity/mobArmorModel.js
 - [[ironTexture()]] - code - src/entity/harness.js
-- [[leatherTexture()]] - code - src/entity/harness.js
+- [[leatherTexture()_1]] - code - src/entity/harness.js
+- [[lookOf()]] - code - src/entity/mobArmorModel.js
+- [[material()]] - code - src/entity/mobArmorModel.js
+- [[materials]] - code - src/entity/mobArmorModel.js
+- [[mobArmorModel.js]] - code - src/entity/mobArmorModel.js
 - [[nameTexture()]] - code - src/entity/harness.js
+- [[plate()]] - code - src/entity/mobArmorModel.js
 - [[popScale()]] - code - src/entity/harness.js
 - [[saddleDropOffset()]] - code - src/entity/harness.js
 - [[saddleTop()]] - code - src/entity/harness.js
+- [[scale()]] - code - src/entity/mobArmorModel.js
+- [[settle()_2]] - code - src/entity/mobArmorModel.js
+- [[syncArmor()]] - code - src/entity/mobArmorModel.js
 - [[syncGear()]] - code - src/entity/harness.js
+- [[tile()]] - code - src/entity/mobArmorModel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,16 +53,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 3 edges to [[_COMMUNITY_mobArmorModel.js]]
-- 2 edges to [[_COMMUNITY_dot-render]]
-- 1 edge to [[_COMMUNITY_Mob]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_Mob]]
+- 3 edges to [[_COMMUNITY_attelage.test.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
 - [[harness.js]] - degree 26, connects to 5 communities
-- [[syncGear()]] - degree 8, connects to 3 communities
+- [[mobArmorModel.js]] - degree 22, connects to 3 communities
+- [[syncGear()]] - degree 8, connects to 2 communities
+- [[disposeArmor()]] - degree 4, connects to 2 communities
 - [[RIDEABLE]] - degree 3, connects to 2 communities
-- [[popScale()]] - degree 3, connects to 1 community
-- [[saddleTop()]] - degree 3, connects to 1 community

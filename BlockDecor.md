@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-constructor()_47]] - `method` [EXTRACTED]
-- [[dot-dispose()_1]] - `method` [EXTRACTED]
-- [[dot-lightAt()]] - `method` [EXTRACTED]
-- [[dot-update()_8]] - `method` [EXTRACTED]
+- [[dot-dispose()_2]] - `method` [EXTRACTED]
+- [[dot-lightAt()_2]] - `method` [EXTRACTED]
+- [[dot-update()_9]] - `method` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

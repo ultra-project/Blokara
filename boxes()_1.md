@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "voltite-machines.js"
+community: "mobilier.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/mobilierjs
 ---
 
 # boxes()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

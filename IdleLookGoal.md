@@ -12,9 +12,9 @@ tags:
 # IdleLookGoal
 
 ## Connections
-- [[dot-canContinue()_4]] - `method` [EXTRACTED]
-- [[dot-canStart()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_10]] - `method` [EXTRACTED]
+- [[dot-canContinue()_6]] - `method` [EXTRACTED]
+- [[dot-canStart()_9]] - `method` [EXTRACTED]
+- [[dot-constructor()_9]] - `method` [EXTRACTED]
 - [[dot-start()_7]] - `method` [EXTRACTED]
 - [[dot-stop()_8]] - `method` [EXTRACTED]
 - [[dot-tick()_9]] - `method` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L171"
+community: "citadelle.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/citadellejs
 ---
 
 # KINDS
 
 ## Connections
-- [[structuresindex.js]] - `contains` [EXTRACTED]
+- [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

@@ -12,7 +12,7 @@ tags:
 # .canStart()
 
 ## Connections
-- [[dot-canContinue()_3]] - `calls` [EXTRACTED]
+- [[dot-canContinue()_4]] - `calls` [EXTRACTED]
 - [[Goal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -1,46 +1,21 @@
 ---
-source_file: "src/main.js"
+source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "frame"
-location: "L995"
+community: "citadelle.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/citadellejs
 ---
 
 # frame()
 
 ## Connections
-- [[dot-pump()_1]] - `calls` [INFERRED]
-- [[dot-renderHand()]] - `calls` [INFERRED]
-- [[dot-setProgress()_2]] - `calls` [INFERRED]
-- [[dot-setReady()_1]] - `calls` [INFERRED]
-- [[dot-tick()_29]] - `calls` [INFERRED]
-- [[dot-update()_52]] - `calls` [INFERRED]
-- [[dot-update()_9]] - `calls` [INFERRED]
-- [[dot-update()]] - `calls` [INFERRED]
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[dot-update()_2]] - `calls` [INFERRED]
-- [[dot-update()_55]] - `calls` [INFERRED]
-- [[dot-update()_56]] - `calls` [INFERRED]
-- [[dot-update()_25]] - `calls` [INFERRED]
-- [[dot-update()_13]] - `calls` [INFERRED]
-- [[dot-update()_29]] - `calls` [INFERRED]
-- [[applyQuality()]] - `calls` [EXTRACTED]
-- [[completeArrival()]] - `calls` [EXTRACTED]
-- [[debugLines()]] - `calls` [EXTRACTED]
-- [[main.js]] - `contains` [EXTRACTED]
-- [[removeHostiles()]] - `calls` [EXTRACTED]
-- [[save()]] - `calls` [EXTRACTED]
-- [[startWorld()]] - `calls` [EXTRACTED]
-- [[tickBeacons()]] - `calls` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
-- [[tickTrials()]] - `calls` [EXTRACTED]
-- [[tickVaults()]] - `calls` [EXTRACTED]
-- [[updateFog()]] - `calls` [EXTRACTED]
-- [[updateGlint()]] - `calls` [EXTRACTED]
-- [[updateNightVision()]] - `calls` [EXTRACTED]
-- [[voltiteFrame()]] - `calls` [EXTRACTED]
+- [[balcony()]] - `calls` [EXTRACTED]
+- [[boxOf()]] - `calls` [EXTRACTED]
+- [[bridge()]] - `calls` [EXTRACTED]
+- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/citadellejs

@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "BlockReader"
-location: "L56"
+community: "EliseGenerator"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_6]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

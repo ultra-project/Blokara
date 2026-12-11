@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "abattage.js"
+community: "Player.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/Playerjs
 ---
 
 # MAX_BLOCKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[abattage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

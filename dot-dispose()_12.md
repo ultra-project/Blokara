@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "blockIndex"
-location: "L83"
+community: "PotionFX"
+location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/PotionFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/PotionFX

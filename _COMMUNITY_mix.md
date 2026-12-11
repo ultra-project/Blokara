@@ -23,7 +23,7 @@ members: 32
 - [[lepisme()]] - code - src/entity/models.js
 - [[lum()_1]] - code - src/entity/models.js
 - [[mite_ombre()]] - code - src/entity/models.js
-- [[mix()_6]] - code - src/entity/models.js
+- [[mix()_7]] - code - src/entity/models.js
 - [[momie()]] - code - src/entity/models.js
 - [[noye()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
@@ -55,10 +55,10 @@ SORT file.name ASC
 - 17 edges to [[_COMMUNITY_mul]]
 - 2 edges to [[_COMMUNITY_headPainter]]
 - 2 edges to [[_COMMUNITY_grain]]
-- 2 edges to [[_COMMUNITY_buildModel]]
+- 2 edges to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[mix()_6]] - degree 36, connects to 7 communities
+- [[mix()_7]] - degree 36, connects to 7 communities
 - [[cheval()]] - degree 10, connects to 4 communities
 - [[cheval_zombie()]] - degree 9, connects to 4 communities
 - [[sanglier_zombifie()]] - degree 8, connects to 4 communities

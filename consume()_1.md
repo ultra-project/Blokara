@@ -1,17 +1,22 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L86"
+community: "voltite.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/voltitejs
 ---
 
 # consume()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[chainFuse()]] - `calls` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[ignite()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/voltitejs

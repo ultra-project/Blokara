@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "BubbleColumnFX"
-location: "L52"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BubbleColumnFX
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()_15]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

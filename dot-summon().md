@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-onSpawn()]] - `calls` [EXTRACTED]
 - [[dot-onTrialSpawn()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 - [[rnd()_16]] - `calls` [EXTRACTED]
 

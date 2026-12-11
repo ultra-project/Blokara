@@ -16,10 +16,10 @@ tags:
 - [[dot-after()]] - `calls` [EXTRACTED]
 - [[dot-beam()]] - `calls` [EXTRACTED]
 - [[dot-camera()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
 - [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
-- [[clamp01()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 - [[orbPosition()]] - `calls` [EXTRACTED]
 

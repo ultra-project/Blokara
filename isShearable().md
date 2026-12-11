@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "withState"
-location: "L166"
+community: "crafting.js"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/craftingjs
 ---
 
 # isShearable()
@@ -17,4 +17,4 @@ tags:
 - [[obtainable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/craftingjs

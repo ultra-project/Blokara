@@ -12,7 +12,7 @@ tags:
 # .onTrialWon()
 
 ## Connections
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 - [[rnd()_16]] - `calls` [EXTRACTED]

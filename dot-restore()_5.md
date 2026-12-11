@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Weather"
-location: "L172"
+community: ".restore"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/restore
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_6]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[clamp01()_10]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/restore

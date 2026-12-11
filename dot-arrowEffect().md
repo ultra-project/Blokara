@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "EntityManager"
-location: "L693"
+community: "hexRgb"
+location: "L988"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/hexRgb
 ---
 
 # .arrowEffect()
 
 ## Connections
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[hexRgb()]] - `calls` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/hexRgb

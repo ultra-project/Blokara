@@ -75,6 +75,7 @@ tags:
 - [[grindSound()]] - `imports` [EXTRACTED]
 - [[guetteurRoarSound()]] - `imports` [EXTRACTED]
 - [[gurgleSound()]] - `imports` [EXTRACTED]
+- [[hammerSmashSound()]] - `imports` [EXTRACTED]
 - [[harnessSound()]] - `imports` [EXTRACTED]
 - [[hornSound()]] - `imports` [EXTRACTED]
 - [[hurtSound()]] - `imports` [EXTRACTED]

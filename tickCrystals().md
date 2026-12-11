@@ -12,7 +12,7 @@ tags:
 # tickCrystals()
 
 ## Connections
-- [[def()_10]] - `calls` [EXTRACTED]
+- [[def()_9]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]
 - [[tickPassage()]] - `calls` [EXTRACTED]
 

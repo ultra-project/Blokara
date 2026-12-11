@@ -12,7 +12,7 @@ tags:
 # setAbsorbed()
 
 ## Connections
-- [[dot-restore()]] - `calls` [EXTRACTED]
+- [[dot-restore()_7]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]

@@ -67,6 +67,7 @@ tags:
 - [[grindSound()]] - `indirect_call` [INFERRED]
 - [[guetteurRoarSound()]] - `indirect_call` [INFERRED]
 - [[gurgleSound()]] - `indirect_call` [INFERRED]
+- [[hammerSmashSound()]] - `indirect_call` [INFERRED]
 - [[harnessSound()]] - `indirect_call` [INFERRED]
 - [[hornSound()]] - `indirect_call` [INFERRED]
 - [[hurtSound()]] - `indirect_call` [INFERRED]

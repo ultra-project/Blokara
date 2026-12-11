@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
-location: "L1120"
+community: ".updateActions"
+location: "L1172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/updateActions
 ---
 
 # .spawnDrop()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [INFERRED]
-- [[dot-breakTarget()]] - `calls` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [INFERRED]
+- [[dot-breakBlockAt()]] - `calls` [EXTRACTED]
 - [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/updateActions

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/tresor.js"
 type: "code"
-community: "blocks.js"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/structures/indexjs
 ---
 
 # tresor.js
@@ -18,7 +18,7 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[cartes-exploration.test.js]] - `dynamic_import` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
-- [[int()_1]] - `imports` [EXTRACTED]
+- [[int()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[planTreasure()]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

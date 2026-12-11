@@ -73,6 +73,7 @@ tags:
 - [[grindSound()]] - `calls` [EXTRACTED]
 - [[guetteurRoarSound()]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
+- [[hammerSmashSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[heartbeatSound()]] - `calls` [EXTRACTED]
 - [[hiss()]] - `calls` [EXTRACTED]

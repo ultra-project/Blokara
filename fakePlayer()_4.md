@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "blockIndex"
-location: "L56"
+community: "crafting.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/craftingjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -18,7 +18,7 @@ tags:
 - [[easeOut()_3]] - `contains` [EXTRACTED]
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
-- [[hash()_11]] - `contains` [EXTRACTED]
+- [[hash()_12]] - `contains` [EXTRACTED]
 - [[showScreamer()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

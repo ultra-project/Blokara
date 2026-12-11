@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-cast()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_128]] - `calls` [EXTRACTED]
+- [[dot-constructor()_127]] - `calls` [EXTRACTED]
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[armorEnchantReduction()]] - `calls` [EXTRACTED]

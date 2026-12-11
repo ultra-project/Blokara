@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Player.js"
+community: "blockReader.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/blockReaderjs
 ---
 
 # blockReader.js
@@ -33,7 +33,7 @@ tags:
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[OPAQUE]] - `contains` [EXTRACTED]
-- [[SOLID]] - `contains` [EXTRACTED]
+- [[SOLID_1]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
 - [[WATER_1]] - `contains` [EXTRACTED]
 - [[WET]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[supports()]] - `contains` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

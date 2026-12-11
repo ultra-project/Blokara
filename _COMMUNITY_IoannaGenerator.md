@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 18
 ---
 
 # IoannaGenerator
 
-**Members:** 23 nodes
+**Members:** 18 nodes
 
 ## Members
 - [[dot-biomeKey()]] - code - src/world/IoannaGenerator.js
@@ -13,7 +13,7 @@ members: 23
 - [[dot-column()]] - code - src/world/IoannaGenerator.js
 - [[dot-featureOf()]] - code - src/world/IoannaGenerator.js
 - [[dot-features()]] - code - src/world/IoannaGenerator.js
-- [[dot-fillChunk()]] - code - src/world/IoannaGenerator.js
+- [[dot-fillChunk()_1]] - code - src/world/IoannaGenerator.js
 - [[dot-getBiome()]] - code - src/world/IoannaGenerator.js
 - [[dot-getBiome3D()]] - code - src/world/IoannaGenerator.js
 - [[dot-getHeight()]] - code - src/world/IoannaGenerator.js
@@ -26,11 +26,6 @@ members: 23
 - [[dot-shrineColumn()]] - code - src/world/IoannaGenerator.js
 - [[dot-shrineNear()]] - code - src/world/IoannaGenerator.js
 - [[IoannaGenerator]] - code - src/world/IoannaGenerator.js
-- [[SHRINES]] - code - src/world/IoannaGenerator.js
-- [[SOCLES]] - code - src/world/IoannaGenerator.js
-- [[biomeAngle()]] - code - src/world/IoannaGenerator.js
-- [[clamp01()]] - code - src/world/IoannaGenerator.js
-- [[smooth()]] - code - src/world/IoannaGenerator.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_IoannaGenerator.js]]
-- 5 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_ioanna.test.js]]
+- 8 edges to [[_COMMUNITY_IoannaGenerator.js]]
+- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_NetherGenerator]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
 - [[IoannaGenerator]] - degree 21, connects to 2 communities
-- [[SOCLES]] - degree 5, connects to 2 communities
+- [[dot-getHeight()]] - degree 9, connects to 2 communities
+- [[dot-sectorAt()]] - degree 7, connects to 2 communities
 - [[dot-scatter()]] - degree 4, connects to 2 communities
-- [[SHRINES]] - degree 3, connects to 2 communities
-- [[dot-getHeight()]] - degree 9, connects to 1 community
+- [[dot-sceneColumn()]] - degree 4, connects to 2 communities

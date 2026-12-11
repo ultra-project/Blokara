@@ -17,10 +17,10 @@ members: 15
 - [[dot-label()]] - code - src/input/keybinds.js
 - [[dot-labelFor()]] - code - src/input/keybinds.js
 - [[dot-matches()]] - code - src/input/keybinds.js
-- [[dot-onChange()_1]] - code - src/input/keybinds.js
+- [[dot-onChange()]] - code - src/input/keybinds.js
 - [[dot-rebuild()]] - code - src/input/keybinds.js
-- [[dot-reset()_3]] - code - src/input/keybinds.js
-- [[dot-save()_2]] - code - src/input/keybinds.js
+- [[dot-reset()_2]] - code - src/input/keybinds.js
+- [[dot-save()_1]] - code - src/input/keybinds.js
 - [[dot-set()_3]] - code - src/input/keybinds.js
 - [[Keybinds]] - code - src/input/keybinds.js
 
@@ -40,6 +40,6 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Keybinds]] - degree 21, connects to 5 communities
-- [[dot-reset()_3]] - degree 5, connects to 1 community
+- [[dot-reset()_2]] - degree 5, connects to 1 community
 - [[dot-constructor()_51]] - degree 4, connects to 1 community
 - [[dot-label()]] - degree 3, connects to 1 community

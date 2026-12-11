@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: ".update"
-location: "L33"
+community: "IoannaGenerator.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/IoannaGeneratorjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

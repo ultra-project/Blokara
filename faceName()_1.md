@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L46"
+community: "railing.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/railingjs
 ---
 
 # faceName()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/railingjs

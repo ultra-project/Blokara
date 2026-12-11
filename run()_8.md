@@ -1,8 +1,8 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
 community: "EntityManager"
-location: "L47"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_28]] - `calls` [INFERRED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

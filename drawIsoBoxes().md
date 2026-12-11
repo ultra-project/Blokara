@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "drawBlockIcon"
-location: "L1948"
+location: "L1953"
 tags:
   - graphify/code
   - graphify/EXTRACTED

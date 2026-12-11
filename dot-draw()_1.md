@@ -12,7 +12,7 @@ tags:
 # .draw()
 
 ## Connections
-- [[dot-play()_4]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
 - [[easeOut()_2]] - `calls` [EXTRACTED]
 

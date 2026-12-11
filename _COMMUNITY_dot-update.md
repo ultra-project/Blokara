@@ -12,14 +12,14 @@ members: 13
 - [[dot-constructor()_57]] - code - src/gameplay/frissons.js
 - [[dot-darkAt()]] - code - src/gameplay/frissons.js
 - [[dot-drawVignette()]] - code - src/gameplay/frissons.js
-- [[dot-play()_1]] - code - src/gameplay/frissons.js
+- [[dot-play()]] - code - src/gameplay/frissons.js
 - [[dot-scream()]] - code - src/gameplay/frissons.js
 - [[dot-setOptions()]] - code - src/gameplay/frissons.js
-- [[dot-update()_16]] - code - src/gameplay/frissons.js
+- [[dot-update()_17]] - code - src/gameplay/frissons.js
 - [[Frissons]] - code - src/gameplay/frissons.js
-- [[clamp()_2]] - code - src/gameplay/frissons.js
+- [[clamp()_1]] - code - src/gameplay/frissons.js
 - [[rand()]] - code - src/gameplay/frissons.js
-- [[smooth()_1]] - code - src/gameplay/frissons.js
+- [[smooth()_6]] - code - src/gameplay/frissons.js
 - [[threatLevel()]] - code - src/gameplay/frissons.js
 
 ## Live Query (requires Dataview plugin)
@@ -33,11 +33,11 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_frissons.js]]
 - 7 edges to [[_COMMUNITY_rand]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_Mob]]
 
 ## Top bridge nodes
-- [[dot-update()_16]] - degree 19, connects to 2 communities
+- [[dot-update()_17]] - degree 19, connects to 2 communities
 - [[Frissons]] - degree 11, connects to 2 communities
 - [[dot-scream()]] - degree 6, connects to 2 communities
-- [[clamp()_2]] - degree 5, connects to 1 community
+- [[clamp()_1]] - degree 5, connects to 1 community
 - [[dot-darkAt()]] - degree 4, connects to 1 community

@@ -8,12 +8,12 @@ members: 37
 **Members:** 37 nodes
 
 ## Members
-- [[dot-active()_7]] - code - src/render/discFX.js
+- [[dot-active()_6]] - code - src/render/discFX.js
 - [[dot-confetti()]] - code - src/render/discFX.js
 - [[dot-constructor()_119]] - code - src/render/discFX.js
 - [[dot-constructor()_120]] - code - src/render/discFX.js
 - [[dot-cube()]] - code - src/render/discFX.js
-- [[dot-dispose()_10]] - code - src/render/discFX.js
+- [[dot-dispose()_11]] - code - src/render/discFX.js
 - [[dot-draw()]] - code - src/render/discFX.js
 - [[dot-glyph()]] - code - src/render/discFX.js
 - [[dot-push()_1]] - code - src/render/discFX.js
@@ -35,14 +35,14 @@ members: 37
 - [[PALE]] - code - src/render/discFX.js
 - [[PINK]] - code - src/render/discFX.js
 - [[UP]] - code - src/render/discFX.js
-- [[WHITE]] - code - src/render/discFX.js
+- [[WHITE_2]] - code - src/render/discFX.js
 - [[bandLevels()]] - code - src/render/discFX.js
 - [[bassLevel()]] - code - src/render/discFX.js
-- [[clamp01()_11]] - code - src/render/discFX.js
+- [[clamp01()_9]] - code - src/render/discFX.js
 - [[discFX.js]] - code - src/render/discFX.js
-- [[mix()_4]] - code - src/render/discFX.js
+- [[mix()_3]] - code - src/render/discFX.js
 - [[popIn()]] - code - src/render/discFX.js
-- [[rnd()_14]] - code - src/render/discFX.js
+- [[rnd()_13]] - code - src/render/discFX.js
 - [[shadedCube()_1]] - code - src/render/discFX.js
 - [[squarePath()]] - code - src/render/discFX.js
 
@@ -54,12 +54,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_getItem]]
+- 8 edges to [[_COMMUNITY_crafting.js]]
 - 3 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_trialFX.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[discFX.js]] - degree 28, connects to 3 communities
+- [[discFX.js]] - degree 28, connects to 4 communities
 - [[DiscFX]] - degree 15, connects to 2 communities
 - [[BeatDetector]] - degree 5, connects to 1 community
 - [[bandLevels()]] - degree 4, connects to 1 community

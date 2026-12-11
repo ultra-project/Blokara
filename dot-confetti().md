@@ -15,6 +15,6 @@ tags:
 - [[dot-start()_33]] - `calls` [EXTRACTED]
 - [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/discFXjs

@@ -16,7 +16,7 @@ tags:
 - [[dot-biomeCoords()]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[dot-fungusAt()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_2]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/NetherGenerator

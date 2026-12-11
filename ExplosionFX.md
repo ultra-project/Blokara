@@ -12,14 +12,14 @@ tags:
 # ExplosionFX
 
 ## Connections
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-add()_5]] - `method` [EXTRACTED]
 - [[dot-beep()_1]] - `method` [EXTRACTED]
 - [[dot-clear()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_106]] - `calls` [EXTRACTED]
-- [[dot-constructor()_108]] - `method` [EXTRACTED]
+- [[dot-constructor()_110]] - `calls` [EXTRACTED]
+- [[dot-constructor()_112]] - `method` [EXTRACTED]
 - [[dot-core()]] - `method` [EXTRACTED]
 - [[dot-emit()_2]] - `method` [EXTRACTED]
-- [[dot-explode()_1]] - `method` [EXTRACTED]
+- [[dot-explode()]] - `method` [EXTRACTED]
 - [[dot-flashScreen()]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()_1]] - `method` [EXTRACTED]
 - [[dot-move()]] - `method` [EXTRACTED]

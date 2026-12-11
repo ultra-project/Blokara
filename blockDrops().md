@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
-location: "L148"
+community: "asie.test.js"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/asietestjs
 ---
 
 # blockDrops()
@@ -36,4 +36,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/asietestjs

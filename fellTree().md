@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "abattage.js"
+community: "Player.js"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/Playerjs
 ---
 
 # fellTree()
 
 ## Connections
-- [[dot-breakTarget()]] - `calls` [EXTRACTED]
+- [[dot-breakBlockAt()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `contains` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 - [[holdsAxe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

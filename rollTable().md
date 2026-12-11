@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/epreuves.js"
+source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "withState"
-location: "L48"
+community: "simulation-hooks.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/simulation-hooksjs
 ---
 
 # rollTable()
 
 ## Connections
-- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[trialReward()]] - `calls` [EXTRACTED]
-- [[vaultLoot()]] - `calls` [EXTRACTED]
+- [[matureBonus()]] - `calls` [EXTRACTED]
+- [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
