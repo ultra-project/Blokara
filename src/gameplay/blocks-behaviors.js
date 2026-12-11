@@ -387,6 +387,8 @@ const onBroken = (ctx) => {
   const extra = (d.model === 'slab' && d.state.type === 'double') || (d.model === 'railing' && d.state.double) ? blockDrops(ctx.num, p.heldItem)
     : d.model === 'layer' && d.state.layers > 1 && blockDrops(ctx.num, p.heldItem).length
       ? [{ id: 'boule_neige', count: d.state.layers - 1 }] : [];
+  // Rampe d'escalier d'angle : une rampe de plus (et encore une si elle est aussi double).
+  if (d.model === 'railing' && d.state.angle) extra.push(...blockDrops(ctx.num, p.heldItem));
   for (const stack of extra) p.spawnDrop(ctx.x + 0.5, ctx.y + 0.5, ctx.z + 0.5, stack);
 };
 for (const model of new Set(Array.from({ length: BLOCK_COUNT }, (_, i) => BLOCK_DEFS[i].model))) registerBreak(model, onBroken);

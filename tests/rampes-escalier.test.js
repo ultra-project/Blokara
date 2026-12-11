@@ -41,3 +41,24 @@ test('rampe : pose sur le flanc d\'une marche, puis rampe double', () => {
   assert.equal(BLOCK_DEFS[again[0].num].state.double, true);
   assert.ok(again[0].restate);
 });
+
+test('rampe : coins de balcon, posés ou formés tout seuls', async () => {
+  const { cellEdges } = await import('../src/world/railing.js');
+  const { withEdge } = await import('../src/gameplay/rampesEscalier.js');
+  // Deuxième rampe sur un bord perpendiculaire de la même case : angle, poteau unique.
+  const corner = withEdge(rail({ facing: 'n' }), 'w');
+  assert.deepEqual(new Set(cellEdges(BLOCK_DEFS[corner], () => 0)), new Set(['n', 'w']));
+  const nEdge = decodeRailing(railingShape(BLOCK_DEFS[rail({ facing: 'n' })], () => 0, 'n', ['n', 'w'], 'n'));
+  const wEdge = decodeRailing(railingShape(BLOCK_DEFS[rail({ facing: 'w' })], () => 0, 'w', ['n', 'w'], 'n'));
+  assert.ok([nEdge.lo, nEdge.hi].includes(END.post));
+  assert.ok([wEdge.lo, wEdge.hi].includes(END.cont), 'la main courante file jusqu\'au poteau d\'angle');
+  // Coin formé seul : rampe nord en (0,0), rampe ouest en (0,1) → la case (0,0) prend aussi le bord ouest.
+  const w = world([[0, 0, 0, rail({ facing: 'n' })], [0, 0, 1, rail({ facing: 'w' })]]);
+  const edges = cellEdges(BLOCK_DEFS[rail({ facing: 'n' })], (dx, dy, dz) => w.getBlock(dx, dy, dz));
+  assert.deepEqual(new Set(edges), new Set(['n', 'w']));
+  // Et la rampe ouest (0,1) se raccorde à ce coin au lieu de se fermer par un poteau.
+  const g = (dx, dy, dz) => w.getBlock(dx, dy + 0, 1 + dz);
+  const s = decodeRailing(railingShape(BLOCK_DEFS[rail({ facing: 'w' })], g));
+  assert.ok([s.lo, s.hi].includes(END.cont));
+  assert.equal(withEdge(withEdge(withEdge(rail({ facing: 'n' }), 'e'), 's'), 'w'), null, 'pas plus de trois bords');
+});
