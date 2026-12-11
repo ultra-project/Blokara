@@ -1,17 +1,17 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "blocs.test.js"
-location: "L25"
+community: "getItem"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

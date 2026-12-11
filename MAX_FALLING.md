@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "simulation.js"
+community: "blockAnimations.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/blockAnimationsjs
 ---
 
 # MAX_FALLING
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

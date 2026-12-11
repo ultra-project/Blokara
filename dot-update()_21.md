@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: "fishing.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_6]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

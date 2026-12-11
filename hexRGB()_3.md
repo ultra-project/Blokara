@@ -12,7 +12,7 @@ tags:
 # hexRGB()
 
 ## Connections
-- [[dot-onPlace()_1]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[composeBanner()]] - `calls` [EXTRACTED]

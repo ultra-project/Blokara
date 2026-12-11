@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "mannequins.js"
-location: "L239"
+community: "chestAnimations.js"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/chestAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "ElytraFX"
-location: "L82"
+community: "weather.js"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
-- [[dot-light()_2]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/weatherjs

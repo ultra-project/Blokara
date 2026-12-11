@@ -1,22 +1,19 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "harness.js"
-location: "L970"
+community: "EntityManager"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/EntityManager
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-trySpawn()]] - `calls` [INFERRED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[disposeArmor()]] - `calls` [EXTRACTED]
-- [[disposeGear()]] - `calls` [EXTRACTED]
+- [[dot-clear()_11]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

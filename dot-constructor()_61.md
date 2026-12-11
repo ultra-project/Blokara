@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "GhastGoal"
-location: "L784"
+community: "texTile"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GhastGoal
+  - community/texTile
 ---
 
 # .constructor()
 
 ## Connections
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GhastGoal
+#graphify/code #graphify/EXTRACTED #community/texTile

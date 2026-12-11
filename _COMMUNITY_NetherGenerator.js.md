@@ -8,16 +8,16 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-blocksTree()]] - code - src/world/structures/nether/index.js
-- [[dot-chestsInChunk()_1]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_6]] - code - src/world/structures/nether/index.js
-- [[dot-find()]] - code - src/world/structures/nether/index.js
+- [[dot-blocksTree()_1]] - code - src/world/structures/nether/index.js
+- [[dot-chestsInChunk()_3]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_156]] - code - src/world/structures/nether/index.js
+- [[dot-find()_2]] - code - src/world/structures/nether/index.js
 - [[dot-namesAt()]] - code - src/world/structures/nether/index.js
 - [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
-- [[dot-place()_1]] - code - src/world/structures/nether/index.js
-- [[dot-plan()]] - code - src/world/structures/nether/index.js
-- [[dot-plansIn()]] - code - src/world/structures/nether/index.js
-- [[dot-structuresAt()]] - code - src/world/NetherGenerator.js
+- [[dot-place()_4]] - code - src/world/structures/nether/index.js
+- [[dot-plan()_2]] - code - src/world/structures/nether/index.js
+- [[dot-plansIn()_1]] - code - src/world/structures/nether/index.js
+- [[dot-structuresAt()_1]] - code - src/world/NetherGenerator.js
 - [[BIOME_POINTS]] - code - src/world/NetherGenerator.js
 - [[HOST]] - code - src/world/NetherGenerator.js
 - [[LAVA_FALL]] - code - src/world/NetherGenerator.js
@@ -30,8 +30,8 @@ members: 24
 - [[NetherGenerator.js]] - code - src/world/NetherGenerator.js
 - [[NetherStructures]] - code - src/world/structures/nether/index.js
 - [[OPEN]] - code - src/world/NetherGenerator.js
-- [[SCRATCH]] - code - src/world/NetherGenerator.js
-- [[SOLID]] - code - src/world/NetherGenerator.js
+- [[SCRATCH_2]] - code - src/world/NetherGenerator.js
+- [[SOLID_1]] - code - src/world/NetherGenerator.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,19 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 11 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_NetherGenerator]]
-- 5 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_citadelle.js]]
+- 4 edges to [[_COMMUNITY_noise.js]]
 - 2 edges to [[_COMMUNITY_ChunkWriter]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_hash2D]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
-- [[NetherGenerator.js]] - degree 30, connects to 8 communities
+- [[NetherGenerator.js]] - degree 30, connects to 7 communities
 - [[NetherStructures]] - degree 12, connects to 2 communities
-- [[dot-place()_1]] - degree 5, connects to 2 communities
+- [[dot-place()_4]] - degree 5, connects to 2 communities
 - [[NETHER_BIOME_NAMES_FR]] - degree 3, connects to 2 communities
 - [[dot-overlapsKind()]] - degree 5, connects to 1 community

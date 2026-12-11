@@ -1,20 +1,17 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "simulation.js"
-location: "L44"
+community: "getItem"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/getItem
 ---
 
 # setup()
 
 ## Connections
-- [[BlockAnimations]] - `calls` [EXTRACTED]
-- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_16]] - `calls` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/getItem

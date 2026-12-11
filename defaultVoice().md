@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "filter"
+community: "mobVoices.js"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/mobVoicesjs
 ---
 
 # defaultVoice()
@@ -19,4 +19,4 @@ tags:
 - [[shape()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

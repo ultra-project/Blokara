@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_8]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_6]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

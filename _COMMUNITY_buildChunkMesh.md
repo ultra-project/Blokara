@@ -8,14 +8,14 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[at()]] - code - src/world/mesher.js
+- [[at()_3]] - code - src/world/mesher.js
 - [[buildChunkMesh()]] - code - src/world/mesher.js
 - [[buildTreeMesh()]] - code - src/render/treeFall.js
 - [[cornerLight()]] - code - src/world/mesher.js
 - [[faceAxes()]] - code - src/world/mesher.js
 - [[faceVariants()]] - code - tests/textures.test.js
 - [[glassFaceMask()]] - code - src/world/mesher.js
-- [[lightAt()]] - code - src/world/mesher.js
+- [[lightAt()_2]] - code - src/world/mesher.js
 - [[liquidCorner()]] - code - src/world/mesher.js
 - [[makeBuffer()]] - code - src/world/mesher.js
 - [[mesh()]] - code - tests/postes.test.js
@@ -41,26 +41,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 29 edges to [[_COMMUNITY_blocks.js]]
 - 23 edges to [[_COMMUNITY_mesher.js]]
-- 9 edges to [[_COMMUNITY_chestAnimations.js]]
-- 8 edges to [[_COMMUNITY_withState]]
-- 7 edges to [[_COMMUNITY_treeFall.js]]
-- 6 edges to [[_COMMUNITY_heldItem.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_chestAnimations.js]]
 - 4 edges to [[_COMMUNITY_stationAnimations.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_vitres-troncs.test.js]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
+- 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 3 edges to [[_COMMUNITY_TreeFalls]]
+- 2 edges to [[_COMMUNITY_railing.js]]
+- 1 edge to [[_COMMUNITY_dot-shatter]]
+- 1 edge to [[_COMMUNITY_hash2D]]
 - 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_simulation.js]]
 - 1 edge to [[_COMMUNITY_drawBlockIcon]]
+- 1 edge to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes
-- [[paddedIndex()]] - degree 31, connects to 14 communities
-- [[buildChunkMesh()]] - degree 38, connects to 12 communities
+- [[buildChunkMesh()]] - degree 38, connects to 8 communities
+- [[paddedIndex()]] - degree 31, connects to 8 communities
+- [[pushBox()]] - degree 12, connects to 3 communities
+- [[terrainGeometry()]] - degree 7, connects to 3 communities
 - [[texVariant()]] - degree 5, connects to 3 communities
-- [[pushBox()]] - degree 11, connects to 2 communities
-- [[terrainGeometry()]] - degree 7, connects to 2 communities

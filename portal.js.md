@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "ioanna.test.js"
+community: "portal.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/portaljs
 ---
 
 # portal.js
@@ -54,4 +54,4 @@ tags:
 - [[tryLight()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

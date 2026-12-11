@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "survie.test.js"
-location: "L62"
+community: "SHAPE"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/SHAPE
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[MobArmorFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/SHAPE

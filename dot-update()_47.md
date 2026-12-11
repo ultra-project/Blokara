@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "TrialFX"
-location: "L443"
+community: "keybinds.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/keybindsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_6]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

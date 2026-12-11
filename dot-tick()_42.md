@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "buildGoals"
-location: "L17"
+community: "Body.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Bodyjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-begin()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

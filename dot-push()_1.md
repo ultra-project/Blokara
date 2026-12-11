@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "discFX.js"
-location: "L57"
+community: "EntityManager"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/EntityManager
 ---
 
 # .push()
 
 ## Connections
-- [[dot-update()_37]] - `calls` [INFERRED]
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

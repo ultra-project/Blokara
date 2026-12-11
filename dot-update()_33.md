@@ -1,26 +1,35 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "portalOpening.js"
-location: "L380"
+community: "frissons.js"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/frissonsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [INFERRED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-drawVignette()]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[breathSound()]] - `indirect_call` [INFERRED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[creepStepsSound()]] - `indirect_call` [INFERRED]
+- [[distantScreamSound()]] - `indirect_call` [INFERRED]
+- [[fearHeartSound()]] - `indirect_call` [INFERRED]
+- [[isScary()]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
+- [[scratchSound()]] - `indirect_call` [INFERRED]
+- [[screamerAllowed()]] - `calls` [EXTRACTED]
+- [[smooth()_6]] - `calls` [EXTRACTED]
+- [[stingerSound()]] - `indirect_call` [INFERRED]
+- [[threatLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

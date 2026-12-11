@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "Sheet"
-location: "L105"
+community: "WaterfallFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/WaterfallFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

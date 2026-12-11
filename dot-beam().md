@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "IoannaFX"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/IoannaFX
 ---
 
 # .beam()
@@ -17,4 +17,4 @@ tags:
 - [[dot-updateCeremony()]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

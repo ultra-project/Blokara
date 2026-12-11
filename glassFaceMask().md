@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "buildChunkMesh"
-location: "L639"
+location: "L641"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # glassFaceMask()
 
 ## Connections
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[faceAxes()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]

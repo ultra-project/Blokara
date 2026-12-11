@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "blockIndex"
+community: "hash2D"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/hash2D
 ---
 
 # decorateDeep()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/hash2D

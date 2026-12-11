@@ -1,48 +1,37 @@
 ---
 type: community
-members: 35
+members: 24
 ---
 
 # EliseGenerator.js
 
-**Members:** 35 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[ALL_CELLS]] - code - src/world/EliseGenerator.js
 - [[ARCHIVE_CHESTS]] - code - src/world/EliseGenerator.js
 - [[ARCHIVE_FLOOR]] - code - src/world/EliseGenerator.js
-- [[CELL]] - code - src/world/EliseCity.js
 - [[COURT_CHEST]] - code - src/world/EliseGenerator.js
-- [[DISTRICTS]] - code - src/world/EliseCity.js
-- [[DISTRICT_BIOME]] - code - src/world/EliseCity.js
 - [[DOOR]] - code - src/world/EliseGenerator.js
-- [[ELISE_BIOME_NAMES_FR]] - code - src/world/EliseGenerator.js
 - [[ELISE_HOUSE]] - code - src/world/EliseGenerator.js
 - [[ELISE_LOOT_TABLES]] - code - src/world/EliseGenerator.js
 - [[ELISE_ORIGIN]] - code - src/world/EliseGenerator.js
-- [[ELISE_SPAWNS]] - code - src/entity/spawning.js
 - [[EliseGenerator.js]] - code - src/world/EliseGenerator.js
 - [[FONT]] - code - src/world/EliseGenerator.js
-- [[GROUND_1]] - code - src/world/EliseGenerator.js
 - [[HOUSE]] - code - src/world/EliseGenerator.js
 - [[HOUSE_BOX]] - code - src/world/EliseGenerator.js
 - [[LANDMARKS]] - code - src/world/EliseGenerator.js
 - [[MAIN]] - code - src/world/EliseGenerator.js
 - [[MAIN_HOUSE]] - code - src/world/EliseGenerator.js
-- [[ROAD]] - code - src/world/EliseCity.js
 - [[ROADS]] - code - src/world/EliseGenerator.js
-- [[STAIR]] - code - src/world/EliseGenerator.js
-- [[VAULT]] - code - src/world/EliseGenerator.js
-- [[cache_11]] - code - tests/elise-ville.test.js
+- [[STAIR_1]] - code - src/world/EliseGenerator.js
+- [[VAULT_1]] - code - src/world/EliseGenerator.js
+- [[WALK]] - code - src/world/EliseCity.js
 - [[centroid]] - code - src/world/EliseGenerator.js
 - [[distToLine()]] - code - src/world/EliseGenerator.js
-- [[elise-ville.test.js]] - code - tests/elise-ville.test.js
-- [[gen_1]] - code - tests/elise-ville.test.js
-- [[get()]] - code - tests/elise-ville.test.js
 - [[inPolygon()]] - code - src/world/EliseGenerator.js
-- [[plotsOf()]] - code - tests/elise-ville.test.js
+- [[lyretteBush()]] - code - src/world/EliseGenerator.js
 - [[src_data_elise_osm]] - concept
-- [[topY()]] - code - tests/elise-ville.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,22 +41,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EliseCity.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_EliseGenerator]]
-- 7 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
-- 4 edges to [[_COMMUNITY_passage.test.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_EliseCity.js]]
+- 6 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 5 edges to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_obtention.test.js]]
+- 3 edges to [[_COMMUNITY_dot-landmarkColumn]]
+- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_passage.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_hash2D]]
+- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
 - [[EliseGenerator.js]] - degree 55, connects to 11 communities
-- [[elise-ville.test.js]] - degree 24, connects to 7 communities
 - [[ELISE_LOOT_TABLES]] - degree 4, connects to 3 communities
-- [[get()]] - degree 4, connects to 2 communities
-- [[ELISE_SPAWNS]] - degree 3, connects to 2 communities
+- [[distToLine()]] - degree 3, connects to 1 community
+- [[lyretteBush()]] - degree 2, connects to 1 community
+- [[WALK]] - degree 2, connects to 1 community

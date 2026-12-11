@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "Throwables"
-location: "L162"
+community: "SurvivalHud.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/SurvivalHudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_12]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs

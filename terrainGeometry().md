@@ -12,7 +12,7 @@ tags:
 # terrainGeometry()
 
 ## Connections
-- [[dot-warmObjects()_6]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_11]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[buildTerrainBlock()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]

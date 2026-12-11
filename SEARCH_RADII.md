@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "BLOCK"
+community: "events.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/eventsjs
 ---
 
 # SEARCH_RADII
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cartes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/eventsjs

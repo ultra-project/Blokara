@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "frame"
-location: "L22"
+community: "Mob.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Mobjs

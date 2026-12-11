@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "treeFall.js"
-location: "L710"
+community: "workbenchAnimations.js"
+location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/workbenchAnimationsjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [EXTRACTED]
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[dot-updateShatter()]] - `calls` [EXTRACTED]
-- [[dot-worldPos()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [EXTRACTED]
+- [[dot-dispose()_12]] - `calls` [EXTRACTED]
+- [[dot-start()_31]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

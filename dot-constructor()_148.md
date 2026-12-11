@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "ai.js"
-location: "L536"
+community: "PortalOpening"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/PortalOpening
 ---
 
 # .constructor()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "InventoryScreen"
 location: "L535"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/InventoryScreen
 ---
 
 # .remember()
@@ -18,4 +18,4 @@ tags:
 - [[loadList()]] - `calls` [EXTRACTED]
 - [[saveList()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

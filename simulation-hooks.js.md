@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/behaviorsjs
 ---
 
 # simulation-hooks.js
@@ -47,7 +47,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
-- [[destroy()]] - `contains` [EXTRACTED]
+- [[destroy()_1]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
@@ -61,7 +61,7 @@ tags:
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isRainWatered()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
-- [[isWater()]] - `imports` [EXTRACTED]
+- [[isWater()_1]] - `imports` [EXTRACTED]
 - [[isWatered()]] - `contains` [EXTRACTED]
 - [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -77,8 +77,8 @@ tags:
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
-- [[rollTable()]] - `contains` [EXTRACTED]
-- [[say()_2]] - `contains` [EXTRACTED]
+- [[rollTable()_1]] - `contains` [EXTRACTED]
+- [[say()_1]] - `contains` [EXTRACTED]
 - [[setSimulationContext()]] - `contains` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -93,8 +93,8 @@ tags:
 - [[useBoneMeal()]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[waterBeside()]] - `contains` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

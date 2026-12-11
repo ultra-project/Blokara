@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "models.js"
-location: "L4711"
+community: "blockTextures.js"
+location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/blockTexturesjs
 ---
 
 # DEFS
 
 ## Connections
-- [[models.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passageFX.js"
+community: "passage.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passageFXjs
+  - community/passagejs
 ---
 
 # PASSAGE
@@ -16,4 +16,4 @@ tags:
 - [[passage.test.js]] - `imports` [EXTRACTED]
 - [[passageFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passageFXjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

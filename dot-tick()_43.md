@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "buildGoals"
-location: "L120"
+community: "Body.js"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Bodyjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

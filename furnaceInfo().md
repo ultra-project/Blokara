@@ -12,7 +12,7 @@ tags:
 # furnaceInfo()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/surroundingsjs

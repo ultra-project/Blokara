@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-disc()]] - `calls` [INFERRED]
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
-- [[hex()_2]] - `calls` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[leafBlade()_1]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]

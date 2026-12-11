@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "Goal"
-location: "L136"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .canStart()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[dot-near()_1]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Goal

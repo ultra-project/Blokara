@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
-location: "L393"
+community: "ramp"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ramp
 ---
 
 # fineRock()
@@ -18,4 +18,4 @@ tags:
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ramp

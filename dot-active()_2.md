@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "SaveFile.js"
-location: "L62"
+community: "fishing.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/fishingjs
 ---
 
 # .active()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

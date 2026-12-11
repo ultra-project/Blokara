@@ -12,8 +12,8 @@ tags:
 # paintingCanvas()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
-- [[rng()_2]] - `calls` [EXTRACTED]
+- [[rng()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

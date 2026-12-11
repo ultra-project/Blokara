@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "WeatherState"
-location: "L294"
+community: "WaterfallFX"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/WaterfallFX
 ---
 
 # .update()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

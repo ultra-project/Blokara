@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "sleep.js"
+community: "behaviors.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/behaviorsjs
 ---
 
 # dayTicks()
 
 ## Connections
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[plantLight()]] - `calls` [EXTRACTED]
 - [[sensorPower()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[useBed()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -12,9 +12,9 @@ tags:
 # pile_de_dossiers()
 
 ## Connections
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 

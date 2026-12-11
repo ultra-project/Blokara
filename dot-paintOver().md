@@ -1,21 +1,21 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "InventoryScreen"
 location: "L983"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/InventoryScreen
 ---
 
 # .paintOver()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_143]] - `calls` [EXTRACTED]
-- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-constructor()_103]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

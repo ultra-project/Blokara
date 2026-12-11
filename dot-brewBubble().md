@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "stationAnimations.js"
+community: ".shatter"
 location: "L934"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/shatter
 ---
 
 # .brewBubble()
 
 ## Connections
-- [[dot-near()_8]] - `calls` [EXTRACTED]
+- [[dot-near()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/shatter

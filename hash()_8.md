@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L204"
+community: "bannerPatterns.js"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/bannerPatternsjs
 ---
 
 # hash()
 
 ## Connections
-- [[chestAnimations.js]] - `contains` [EXTRACTED]
+- [[bannerPatterns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

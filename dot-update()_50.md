@@ -1,23 +1,26 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "PortalOpening"
+location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/PortalOpening
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_48]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [INFERRED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

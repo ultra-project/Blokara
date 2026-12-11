@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/elytraFX.js"
 type: "code"
-community: "ElytraFX"
+community: "FLAG"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/FLAG
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-light()_2]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/FLAG

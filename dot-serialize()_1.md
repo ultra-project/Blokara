@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "WeatherState"
-location: "L163"
+community: "fishing.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/fishingjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/fishingjs

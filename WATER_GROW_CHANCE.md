@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "withState"
+community: "behaviors.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/behaviorsjs
 ---
 
 # WATER_GROW_CHANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[farming.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

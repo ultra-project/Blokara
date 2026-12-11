@@ -12,6 +12,6 @@ tags:
 # STOPS
 
 ## Connections
-- [[Weather.js_1]] - `contains` [EXTRACTED]
+- [[Weather.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

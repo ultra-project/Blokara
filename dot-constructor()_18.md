@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "Mob.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

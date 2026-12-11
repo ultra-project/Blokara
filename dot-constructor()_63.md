@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "TemptGoal"
-location: "L228"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

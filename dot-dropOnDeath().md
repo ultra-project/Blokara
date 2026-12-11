@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
+community: "fishing.js"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/fishingjs
 ---
 
 # .dropOnDeath()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/fishingjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `calls` [EXTRACTED]
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[isAir()]] - `calls` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[onBroken()]] - `calls` [EXTRACTED]

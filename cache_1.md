@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "tridentModel.js"
-location: "L7"
+community: "TerrainGenerator.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/TerrainGeneratorjs
 ---
 
 # cache
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

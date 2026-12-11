@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Body"
+community: "EntityManager"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/EntityManager
 ---
 
 # .center()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/EntityManager

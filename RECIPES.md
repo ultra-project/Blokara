@@ -1,17 +1,30 @@
 ---
-source_file: "src/audio/offline.js"
+source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "offline.js"
-location: "L46"
+community: "crafting.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/craftingjs
 ---
 
 # RECIPES
 
 ## Connections
-- [[offline.js]] - `contains` [EXTRACTED]
+- [[balise.test.js]] - `imports` [EXTRACTED]
+- [[boite-clapet.test.js]] - `imports` [EXTRACTED]
+- [[crafting.js]] - `contains` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
+- [[elise-defis.test.js]] - `imports` [EXTRACTED]
+- [[elise-entities.test.js]] - `imports` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
+- [[gameplay.test.js]] - `imports` [EXTRACTED]
+- [[mannequin.test.js]] - `imports` [EXTRACTED]
+- [[nether-entities.test.js]] - `imports` [EXTRACTED]
+- [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[passage.test.js]] - `imports` [EXTRACTED]
+- [[recipeBook.js]] - `imports` [EXTRACTED]
+- [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

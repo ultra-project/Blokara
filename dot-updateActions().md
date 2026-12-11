@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: ".damage"
 location: "L841"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/damage
 ---
 
 # .updateActions()
@@ -18,9 +18,9 @@ tags:
 - [[dot-hasEffect()]] - `calls` [INFERRED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_8]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
-- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[breakTime()]] - `calls` [EXTRACTED]
 - [[drinkPotion()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 - [[updateTrident()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/damage

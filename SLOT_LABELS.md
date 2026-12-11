@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "Player.js"
+community: "InventoryScreen.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/InventoryScreenjs
 ---
 
 # SLOT_LABELS
@@ -15,4 +15,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[armor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

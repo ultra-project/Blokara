@@ -1,23 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L322"
+community: "PlayerView.js"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/PlayerViewjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-hit()]] - `calls` [EXTRACTED]
-- [[dot-pop()]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[hammerAngle()]] - `calls` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "MobArmorFX"
-location: "L21"
+community: "introWater.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[buildIsland()]] - `calls` [EXTRACTED]
+- [[depthOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

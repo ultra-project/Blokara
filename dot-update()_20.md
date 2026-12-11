@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Tutorial"
-location: "L130"
+community: "fishing.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/fishingjs

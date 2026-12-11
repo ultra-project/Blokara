@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "Chunk"
+community: "World"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/World
 ---
 
 # .key()
 
 ## Connections
-- [[dot-constructor()_131]] - `calls` [EXTRACTED]
+- [[dot-constructor()_104]] - `calls` [EXTRACTED]
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
 - [[dot-placeMesh()]] - `calls` [EXTRACTED]
 - [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
@@ -23,13 +23,13 @@ tags:
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[flatWorld()]] - `calls` [INFERRED]
-- [[makeWorld()_16]] - `calls` [INFERRED]
-- [[makeWorld()_17]] - `calls` [INFERRED]
-- [[makeWorld()_18]] - `calls` [INFERRED]
-- [[makeWorld()_19]] - `calls` [INFERRED]
-- [[makeWorld()_20]] - `calls` [INFERRED]
-- [[makeWorld()_21]] - `calls` [INFERRED]
-- [[makeWorld()_22]] - `calls` [INFERRED]
-- [[makeWorld()_23]] - `calls` [INFERRED]
+- [[makeWorld()]] - `calls` [INFERRED]
+- [[makeWorld()_2]] - `calls` [INFERRED]
+- [[makeWorld()_3]] - `calls` [INFERRED]
+- [[makeWorld()_4]] - `calls` [INFERRED]
+- [[makeWorld()_5]] - `calls` [INFERRED]
+- [[makeWorld()_6]] - `calls` [INFERRED]
+- [[makeWorld()_7]] - `calls` [INFERRED]
+- [[makeWorld()_8]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/World

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "simulation.js"
+community: "blockAnimations.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/blockAnimationsjs
 ---
 
 # POP_DISTANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

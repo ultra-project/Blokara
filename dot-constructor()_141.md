@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "EliseGenerator"
-location: "L240"
+community: "FugitiveGoal"
+location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_3]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -1,19 +1,19 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "blockIndex"
-location: "L16"
+community: "TerrainGenerator.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGeneratorjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
-- [[blockAt()]] - `calls` [EXTRACTED]
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

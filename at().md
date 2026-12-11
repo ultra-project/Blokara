@@ -1,27 +1,20 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L610"
+community: "TerrainGenerator.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/TerrainGeneratorjs
 ---
 
 # at()
 
 ## Connections
-- [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[cornerLight()]] - `calls` [EXTRACTED]
-- [[glassFaceMask()]] - `calls` [EXTRACTED]
-- [[liquidCorner()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[paneFaceMask()]] - `calls` [EXTRACTED]
-- [[pushBox()]] - `calls` [EXTRACTED]
-- [[pushFire()]] - `calls` [EXTRACTED]
-- [[pushLiquid()]] - `calls` [EXTRACTED]
-- [[pushModel()]] - `calls` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[chunk()_2]] - `calls` [EXTRACTED]
+- [[key()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "WeatherState"
+community: "weather.js"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/weatherjs
 ---
 
 # .targets()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/weatherjs

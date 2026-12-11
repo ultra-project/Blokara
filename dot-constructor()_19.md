@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "introWater.js"
-location: "L24"
+community: "Mob.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

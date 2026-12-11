@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L431"
+community: "stationAnimations.js"
+location: "L1443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/stationAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/texAtlasWorker.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/three
 ---
 
 # texAtlasWorker.js
@@ -16,4 +16,4 @@ tags:
 - [[texAtlasPixels()]] - `imports` [EXTRACTED]
 - [[{ data }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/three

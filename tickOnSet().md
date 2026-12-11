@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "behaviors.js"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/behaviorsjs
 ---
 
 # tickOnSet()
 
 ## Connections
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

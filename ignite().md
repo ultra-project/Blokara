@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "fire.js"
+community: "voltite.js"
 location: "L527"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/voltitejs
 ---
 
 # ignite()
 
 ## Connections
-- [[consume()_2]] - `calls` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[consume()_3]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[explosiveKey()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/voltitejs

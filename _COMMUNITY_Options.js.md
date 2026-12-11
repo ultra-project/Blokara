@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Options.js
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[dot-build()_10]] - code - src/ui/Options.js
@@ -22,7 +22,6 @@ members: 25
 - [[dot-set()_10]] - code - src/ui/Options.js
 - [[dot-slider()]] - code - src/ui/Options.js
 - [[dot-toggle()]] - code - src/ui/Options.js
-- [[DEFAULT_OPTIONS]] - code - src/ui/Options.js
 - [[DIFFICULTIES_1]] - code - src/ui/Options.js
 - [[FORMATS]] - code - src/ui/Options.js
 - [[Options]] - code - src/ui/Options.js

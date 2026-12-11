@@ -1,21 +1,24 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L33"
+community: "PoleSlideFX"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/PoleSlideFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-after()_1]] - `calls` [EXTRACTED]
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
-- [[dot-impact()_3]] - `calls` [EXTRACTED]
-- [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-heatBand()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

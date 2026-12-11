@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather"
+community: "weather.js"
 location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/weatherjs
 ---
 
 # .topBlock()
 
 ## Connections
-- [[dot-splash()]] - `calls` [EXTRACTED]
+- [[dot-splash()_2]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/weatherjs

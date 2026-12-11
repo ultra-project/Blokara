@@ -1,31 +1,31 @@
 ---
 type: community
-members: 107
+members: 109
 ---
 
 # audio.test.js
 
-**Members:** 107 nodes
+**Members:** 109 nodes
 
 ## Members
-- [[dot-acquire()_1]] - code - src/audio/pools.js
-- [[dot-active()_5]] - code - src/audio/pools.js
+- [[dot-acquire()]] - code - src/audio/pools.js
+- [[dot-active()_6]] - code - src/audio/pools.js
 - [[dot-activeVoices()]] - code - src/audio/AudioEngine.js
 - [[dot-allow()_1]] - code - src/audio/pools.js
 - [[dot-applyVolume()]] - code - src/audio/AudioEngine.js
 - [[dot-bus()]] - code - src/audio/AudioEngine.js
 - [[dot-categories()]] - code - src/audio/AudioEngine.js
-- [[dot-clear()_10]] - code - src/audio/pools.js
-- [[dot-constructor()_108]] - code - src/audio/AudioEngine.js
-- [[dot-constructor()_109]] - code - src/audio/music.js
-- [[dot-constructor()_110]] - code - src/audio/pools.js
-- [[dot-constructor()_111]] - code - src/audio/pools.js
-- [[dot-constructor()_112]] - code - src/audio/settings.js
+- [[dot-clear()_8]] - code - src/audio/pools.js
+- [[dot-constructor()_127]] - code - src/audio/AudioEngine.js
+- [[dot-constructor()_128]] - code - src/audio/music.js
+- [[dot-constructor()_129]] - code - src/audio/pools.js
+- [[dot-constructor()_130]] - code - src/audio/pools.js
+- [[dot-constructor()_131]] - code - src/audio/settings.js
 - [[dot-endTrack()]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-ensureTrack()]] - code - src/audio/music.js
 - [[dot-free()]] - code - src/audio/pools.js
-- [[dot-get()_3]] - code - src/audio/settings.js
+- [[dot-get()_6]] - code - src/audio/settings.js
 - [[dot-getSkyLight()_2]] - code - tests/audio.test.js
 - [[dot-getVolume()]] - code - src/audio/AudioEngine.js
 - [[dot-load()_1]] - code - src/audio/settings.js
@@ -34,24 +34,24 @@ members: 107
 - [[dot-onChange()_3]] - code - src/audio/settings.js
 - [[dot-onStart()]] - code - src/audio/AudioEngine.js
 - [[dot-pauseTrack()]] - code - src/audio/music.js
-- [[dot-play()_1]] - code - src/audio/AudioEngine.js
-- [[dot-play()_2]] - code - src/audio/music.js
+- [[dot-play()_3]] - code - src/audio/AudioEngine.js
+- [[dot-play()_4]] - code - src/audio/music.js
 - [[dot-playTrack()]] - code - src/audio/music.js
 - [[dot-resume()]] - code - src/audio/AudioEngine.js
 - [[dot-running()]] - code - src/audio/AudioEngine.js
-- [[dot-save()_3]] - code - src/audio/settings.js
-- [[dot-set()_7]] - code - src/audio/settings.js
+- [[dot-save()_4]] - code - src/audio/settings.js
+- [[dot-set()_9]] - code - src/audio/settings.js
 - [[dot-setListener()]] - code - src/audio/AudioEngine.js
 - [[dot-setUnderwater()]] - code - src/audio/AudioEngine.js
 - [[dot-setVolume()]] - code - src/audio/AudioEngine.js
 - [[dot-spectrum()]] - code - src/audio/music.js
-- [[dot-start()_30]] - code - src/audio/AudioEngine.js
+- [[dot-start()_32]] - code - src/audio/AudioEngine.js
 - [[dot-started()]] - code - src/audio/AudioEngine.js
-- [[dot-stop()_28]] - code - src/audio/music.js
+- [[dot-stop()_31]] - code - src/audio/music.js
 - [[dot-suspend()]] - code - src/audio/AudioEngine.js
 - [[dot-sweep()_1]] - code - src/audio/pools.js
-- [[dot-update()_38]] - code - src/audio/AudioEngine.js
-- [[dot-update()_39]] - code - src/audio/music.js
+- [[dot-update()_39]] - code - src/audio/AudioEngine.js
+- [[dot-update()_40]] - code - src/audio/music.js
 - [[AudioEngine]] - code - src/audio/AudioEngine.js
 - [[AudioEngine.js]] - code - src/audio/AudioEngine.js
 - [[BY_KEY]] - code - src/audio/materials.js
@@ -63,9 +63,9 @@ members: 107
 - [[DEFAULT_VOLUMES]] - code - src/audio/settings.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[HEARING_DISTANCE]] - code - src/audio/AudioEngine.js
-- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[LENGTHS]] - code - src/audio/music.js
 - [[MATERIAL_SOUNDS]] - code - src/audio/synth.js
+- [[MOODS]] - code - src/audio/music.js
 - [[MusicDirector]] - code - src/audio/music.js
 - [[NO_PARAMS]] - code - src/audio/AudioEngine.js
 - [[PAD_HARMONICS]] - code - src/audio/music.js
@@ -73,7 +73,7 @@ members: 107
 - [[RateLimiter]] - code - src/audio/pools.js
 - [[SILENCE]] - code - src/audio/music.js
 - [[SOUND_MATERIALS]] - code - src/audio/materials.js
-- [[STEPS_2]] - code - src/audio/music.js
+- [[STEPS_1]] - code - src/audio/music.js
 - [[STORAGE_KEY]] - code - src/audio/settings.js
 - [[TRACK_HEARING]] - code - src/audio/music.js
 - [[VoicePool]] - code - src/audio/pools.js
@@ -81,9 +81,10 @@ members: 107
 - [[audio.test.js]] - code - tests/audio.test.js
 - [[audioindex.js]] - code - src/audio/index.js
 - [[bell()]] - code - src/audio/music.js
+- [[bindParticleEvents()]] - code - src/render/particles.js
 - [[buildMaterialTable()]] - code - src/audio/materials.js
 - [[buildOutputChain()]] - code - src/audio/AudioEngine.js
-- [[clamp01()_10]] - code - src/audio/settings.js
+- [[clamp01()_8]] - code - src/audio/settings.js
 - [[clickSound()]] - code - src/audio/synth.js
 - [[composePiece()]] - code - src/audio/music.js
 - [[createMusicBus()]] - code - src/audio/music.js
@@ -96,6 +97,7 @@ members: 107
 - [[initAudioAndParticles()]] - code - src/audio/index.js
 - [[materials.js]] - code - src/audio/materials.js
 - [[midiToFreq()]] - code - src/audio/music.js
+- [[mobMid()]] - code - src/render/particles.js
 - [[music.js]] - code - src/audio/music.js
 - [[nearestIndex()]] - code - src/audio/music.js
 - [[on()]] - code - tests/audio.test.js
@@ -125,23 +127,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_offline.js]]
-- 14 edges to [[_COMMUNITY_synth.js]]
-- 7 edges to [[_COMMUNITY_discFX.js]]
-- 6 edges to [[_COMMUNITY_particles.js]]
+- 13 edges to [[_COMMUNITY_synth.js]]
+- 7 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_particles.js]]
 - 5 edges to [[_COMMUNITY_surroundings.js]]
-- 4 edges to [[_COMMUNITY_filter]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_ParticleSystem]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_ParticleSystem]]
+- 4 edges to [[_COMMUNITY_mobVoices.js]]
+- 3 edges to [[_COMMUNITY_TrialFX]]
 - 3 edges to [[_COMMUNITY_WaterfallFX]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_ParticlePool]]
 - 1 edge to [[_COMMUNITY_weatherSounds.js]]
+- 1 edge to [[_COMMUNITY_noise]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[audio.test.js]] - degree 44, connects to 11 communities
 - [[audioindex.js]] - degree 32, connects to 11 communities
-- [[initAudioAndParticles()]] - degree 27, connects to 8 communities
+- [[audio.test.js]] - degree 44, connects to 9 communities
+- [[initAudioAndParticles()]] - degree 27, connects to 7 communities
 - [[music.js]] - degree 27, connects to 3 communities
-- [[composePiece()]] - degree 9, connects to 2 communities
+- [[clickSound()]] - degree 9, connects to 3 communities

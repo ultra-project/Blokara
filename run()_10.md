@@ -1,18 +1,18 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "weather.js"
-location: "L18"
+community: "EntityManager"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_57]] - `calls` [INFERRED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

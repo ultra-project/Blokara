@@ -1,26 +1,22 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L20"
+community: "FLAG"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/FLAG
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onCatch()]] - `calls` [EXTRACTED]
-- [[dot-onHit()]] - `calls` [EXTRACTED]
-- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
-- [[dot-onReturn()]] - `calls` [EXTRACTED]
-- [[dot-onRiptide()]] - `calls` [EXTRACTED]
-- [[dot-onSmash()]] - `calls` [EXTRACTED]
-- [[dot-onStuck()]] - `calls` [EXTRACTED]
-- [[dot-onThrow()]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
-- [[weaponFX.js]] - `contains` [EXTRACTED]
+- [[dot-onBoost()]] - `calls` [EXTRACTED]
+- [[dot-onClose()]] - `calls` [EXTRACTED]
+- [[dot-onCrash()]] - `calls` [EXTRACTED]
+- [[dot-onOpen()]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[elytraFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/FLAG

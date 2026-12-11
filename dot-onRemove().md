@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "MobArmorFX"
+community: "SHAPE"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/SHAPE
 ---
 
 # .onRemove()
 
 ## Connections
-- [[dot-light()_3]] - `calls` [EXTRACTED]
+- [[dot-light()_2]] - `calls` [EXTRACTED]
 - [[MobArmorFX]] - `method` [EXTRACTED]
-- [[rnd()_7]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/SHAPE

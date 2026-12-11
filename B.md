@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "asie.js"
+community: "TerrainGenerator.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/TerrainGeneratorjs
 ---
 
 # B
@@ -23,4 +23,4 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

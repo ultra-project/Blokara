@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "crafting.js"
+community: "blocks.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blocksjs
 ---
 
 # WOODS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,20 +1,20 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # offline.js
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()]] - code - src/audio/ambience.js
-- [[dot-constructor()_11]] - code - src/audio/ambience.js
-- [[dot-update()_7]] - code - src/audio/ambience.js
+- [[dot-build()_1]] - code - src/audio/ambience.js
+- [[dot-constructor()_30]] - code - src/audio/ambience.js
+- [[dot-update()]] - code - src/audio/ambience.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
-- [[RECIPES]] - code - src/audio/offline.js
+- [[RECIPES_1]] - code - src/audio/offline.js
 - [[ambience.js]] - code - src/audio/ambience.js
 - [[birdSong()]] - code - src/audio/ambience.js
 - [[bubblesSound()]] - code - src/audio/ambience.js
@@ -22,6 +22,7 @@ members: 20
 - [[cricketSound()]] - code - src/audio/ambience.js
 - [[dripSound()]] - code - src/audio/ambience.js
 - [[fireSound()]] - code - src/audio/ambience.js
+- [[fuseSound()]] - code - src/audio/synth.js
 - [[lavaSound()]] - code - src/audio/ambience.js
 - [[offline.js]] - code - src/audio/offline.js
 - [[pick()]] - code - src/audio/synth.js
@@ -37,12 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_synth.js]]
+- 39 edges to [[_COMMUNITY_synth.js]]
+- 26 edges to [[_COMMUNITY_noise]]
 - 17 edges to [[_COMMUNITY_audio.test.js]]
-- 8 edges to [[_COMMUNITY_filter]]
-- 8 edges to [[_COMMUNITY_portalOpening.js]]
 - 2 edges to [[_COMMUNITY_weatherSounds.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_mobVoices.js]]
 
 ## Top bridge nodes
 - [[ambience.js]] - degree 25, connects to 5 communities

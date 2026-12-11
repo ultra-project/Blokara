@@ -12,7 +12,7 @@ tags:
 # PRECIP_BUDGET
 
 ## Connections
-- [[Weather.js_1]] - `contains` [EXTRACTED]
+- [[Weather.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/weatherjs

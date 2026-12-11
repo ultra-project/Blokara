@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "blocks.js"
+community: "obtention.test.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/obtentiontestjs
 ---
 
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_131]] - `calls` [EXTRACTED]
+- [[dot-constructor()_104]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

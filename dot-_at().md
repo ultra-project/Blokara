@@ -15,7 +15,7 @@ tags:
 - [[dot-_flood()]] - `calls` [EXTRACTED]
 - [[dot-_raw()]] - `calls` [EXTRACTED]
 - [[dot-_unflood()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `method` [EXTRACTED]
 

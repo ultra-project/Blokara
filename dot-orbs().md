@@ -12,12 +12,12 @@ tags:
 # .orbs()
 
 ## Connections
-- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[igniteTime()]] - `calls` [EXTRACTED]
 - [[orbPosition()]] - `calls` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

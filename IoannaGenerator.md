@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "IoannaGenerator"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/IoannaGenerator
 ---
 
 # IoannaGenerator
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-biomeKey()]] - `method` [EXTRACTED]
 - [[dot-chestsInChunk()]] - `method` [EXTRACTED]
-- [[dot-column()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_3]] - `method` [EXTRACTED]
+- [[dot-column()]] - `method` [EXTRACTED]
+- [[dot-constructor()_32]] - `method` [EXTRACTED]
 - [[dot-featureOf()]] - `method` [EXTRACTED]
 - [[dot-features()]] - `method` [EXTRACTED]
 - [[dot-fillChunk()]] - `method` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[dimensions.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

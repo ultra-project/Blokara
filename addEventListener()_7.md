@@ -1,17 +1,17 @@
 ---
-source_file: "tests/motifs-ornements.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "stations.js"
-location: "L5"
+community: "getItem"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/getItem
 ---
 
 # addEventListener()
 
 ## Connections
-- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

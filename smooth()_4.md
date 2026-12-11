@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "blockIndex"
-location: "L15"
+community: "weatherSounds.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/weatherSoundsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[water.js]] - `contains` [EXTRACTED]
+- [[dot-thunder()]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

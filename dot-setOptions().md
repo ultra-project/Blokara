@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/frissons.js"
 type: "code"
-community: ".update"
+community: "frissons.js"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/frissonsjs
 ---
 
 # .setOptions()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Frissons]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

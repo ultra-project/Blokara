@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[hashN()]] - `calls` [EXTRACTED]
-- [[material()_1]] - `calls` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/harnessjs

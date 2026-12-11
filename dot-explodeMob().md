@@ -12,7 +12,7 @@ tags:
 # .explodeMob()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

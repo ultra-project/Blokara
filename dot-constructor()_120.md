@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "PotionFX"
-location: "L68"
+community: "buildModel"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/buildModel
 ---
 
 # .constructor()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/buildModel

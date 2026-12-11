@@ -1,19 +1,19 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "crafting.js"
+community: "World"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/World
 ---
 
 # use()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
+- [[dot-getBlock()_1]] - `calls` [INFERRED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/World

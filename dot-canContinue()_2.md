@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "BarterGoal"
-location: "L292"
+community: "Mob.js"
+location: "L727"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BarterGoal
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BarterGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

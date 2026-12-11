@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "heldItem.js"
-location: "L134"
+community: "crafting.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/craftingjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

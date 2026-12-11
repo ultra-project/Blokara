@@ -12,7 +12,7 @@ tags:
 # .setProgress()
 
 ## Connections
-- [[dot-setReady()]] - `calls` [EXTRACTED]
+- [[dot-setReady()_1]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

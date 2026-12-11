@@ -1,12 +1,12 @@
 ---
 source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "ioanna.test.js"
+community: "portalOpening.test.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/portalOpeningtestjs
 ---
 
 # F
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs

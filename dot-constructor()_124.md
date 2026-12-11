@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "airBox"
-location: "L725"
+community: "Menus.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[dot-close()_9]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/Menusjs

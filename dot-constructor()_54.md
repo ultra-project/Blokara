@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "BannerCloth"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/BannerCloth
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

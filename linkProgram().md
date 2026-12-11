@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "heldItem.js"
+community: "buildModel"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/buildModel
 ---
 
 # linkProgram()
@@ -16,4 +16,4 @@ tags:
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

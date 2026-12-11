@@ -1,25 +1,25 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "runCommand"
+community: "Chat"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/runCommand
+  - community/Chat
 ---
 
 # Chat
 
 ## Connections
-- [[dot-close()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_48]] - `method` [EXTRACTED]
-- [[dot-isOpen()_2]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-isOpen()_1]] - `method` [EXTRACTED]
 - [[dot-onClose()_2]] - `method` [EXTRACTED]
-- [[dot-open()_4]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `method` [EXTRACTED]
 - [[dot-print()]] - `method` [EXTRACTED]
 - [[dot-submit()]] - `method` [EXTRACTED]
 - [[Chat.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/runCommand
+#graphify/code #graphify/EXTRACTED #community/Chat

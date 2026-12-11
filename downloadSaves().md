@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "SaveFile.js"
+community: "WorldStorage.js"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/WorldStoragejs
 ---
 
 # downloadSaves()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[packBrowserSaves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

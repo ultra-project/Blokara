@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "BLOCK"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/getItem
 ---
 
 # gameplay/index.js
@@ -75,6 +75,7 @@ tags:
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[rampes.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
+- [[rampesEscalier.js]] - `imports_from` [EXTRACTED]
 - [[registerThrowableItems()]] - `imports` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs.js]] - `imports_from` [EXTRACTED]
@@ -92,4 +93,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/getItem

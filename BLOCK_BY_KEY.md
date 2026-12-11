@@ -21,6 +21,7 @@ tags:
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[logWoods.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
+- [[rampes-escalier.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]

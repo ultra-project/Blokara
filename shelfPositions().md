@@ -12,7 +12,7 @@ tags:
 # shelfPositions()
 
 ## Connections
-- [[dot-acquire()]] - `calls` [EXTRACTED]
+- [[dot-acquire()_1]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

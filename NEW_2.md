@@ -1,17 +1,17 @@
 ---
-source_file: "tests/deco.test.js"
+source_file: "tests/objets.test.js"
 type: "code"
-community: "blocs.test.js"
-location: "L19"
+community: "getItem"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/getItem
 ---
 
 # NEW
 
 ## Connections
-- [[deco.test.js]] - `contains` [EXTRACTED]
+- [[objets.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -12,12 +12,12 @@ tags:
 # WanderGoal
 
 ## Connections
-- [[dot-canContinue()_20]] - `method` [EXTRACTED]
-- [[dot-canStart()_27]] - `method` [EXTRACTED]
-- [[dot-constructor()_98]] - `method` [EXTRACTED]
+- [[dot-canContinue()_24]] - `method` [EXTRACTED]
+- [[dot-canStart()_29]] - `method` [EXTRACTED]
+- [[dot-constructor()_84]] - `method` [EXTRACTED]
 - [[dot-start()_27]] - `method` [EXTRACTED]
-- [[dot-stop()_24]] - `method` [EXTRACTED]
-- [[dot-tick()_39]] - `method` [EXTRACTED]
+- [[dot-stop()_27]] - `method` [EXTRACTED]
+- [[dot-tick()_40]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

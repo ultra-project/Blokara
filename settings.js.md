@@ -19,7 +19,7 @@ tags:
 - [[VolumeSettings]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `re_exports` [EXTRACTED]
-- [[clamp01()_10]] - `contains` [EXTRACTED]
+- [[clamp01()_8]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

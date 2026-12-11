@@ -1,17 +1,17 @@
 ---
-source_file: "tests/hitbox.test.js"
+source_file: "tests/player.test.js"
 type: "code"
-community: "items.js"
-location: "L5"
+community: "armorModel.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/armorModeljs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[hitbox.test.js]] - `contains` [EXTRACTED]
+- [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

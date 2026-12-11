@@ -12,7 +12,7 @@ tags:
 # caveWhisper()
 
 ## Connections
-- [[dot-update()_7]] - `indirect_call` [INFERRED]
+- [[dot-update()]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]

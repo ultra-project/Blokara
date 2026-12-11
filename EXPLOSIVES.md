@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "explosives.js"
+community: "fire.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosivesjs
+  - community/firejs
 ---
 
 # EXPLOSIVES
@@ -19,4 +19,4 @@ tags:
 - [[explosives.js]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosivesjs
+#graphify/code #graphify/EXTRACTED #community/firejs

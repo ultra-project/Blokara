@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "texTile"
-location: "L692"
+location: "L699"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,11 @@ tags:
 # texTile()
 
 ## Connections
-- [[dot-set()_4]] - `calls` [INFERRED]
+- [[dot-set()_3]] - `calls` [INFERRED]
 - [[dot-setA()]] - `calls` [INFERRED]
 - [[Tile]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 - [[lum()_1]] - `calls` [EXTRACTED]
 - [[rng()_4]] - `calls` [EXTRACTED]
 - [[texAlpha()]] - `calls` [EXTRACTED]

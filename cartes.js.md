@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "BLOCK"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/eventsjs
 ---
 
 # cartes.js
@@ -26,4 +26,4 @@ tags:
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[useExplorationMap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/eventsjs

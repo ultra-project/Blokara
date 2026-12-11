@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "stations.js"
-location: "L55"
+community: "crafting.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/craftingjs
 ---
 
 # matches()
@@ -20,4 +20,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

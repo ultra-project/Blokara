@@ -18,11 +18,11 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
-- [[leatherTexture()_1]] - `contains` [EXTRACTED]
+- [[leatherTexture()]] - `contains` [EXTRACTED]
 - [[livres.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paperTexture()]] - `contains` [EXTRACTED]
-- [[rng()_7]] - `contains` [EXTRACTED]
+- [[rng()_6]] - `contains` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

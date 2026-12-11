@@ -1,22 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "EntityManager"
-location: "L182"
+community: "WeaponFX"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/WeaponFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_2]] - `calls` [INFERRED]
-- [[dot-render()_9]] - `calls` [INFERRED]
-- [[dot-tick()]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

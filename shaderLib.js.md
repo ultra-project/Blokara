@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderLib.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/three
 ---
 
 # shaderLib.js
@@ -19,4 +19,4 @@ tags:
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/three

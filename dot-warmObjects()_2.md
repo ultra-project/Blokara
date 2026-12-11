@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Weather"
-location: "L387"
+community: "shellBoxes.js"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/shellBoxesjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

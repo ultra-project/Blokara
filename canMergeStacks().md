@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "heldItem.js"
+community: "EntityManager.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/EntityManagerjs
 ---
 
 # canMergeStacks()
@@ -20,4 +20,4 @@ tags:
 - [[mergeStacks()]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

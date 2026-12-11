@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L112"
+community: "EliseGenerator"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/EliseGenerator
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-constructor()_33]] - `calls` [EXTRACTED]
+- [[dot-palaisChests()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

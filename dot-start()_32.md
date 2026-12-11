@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "airBox"
-location: "L728"
+community: "audio.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/audiotestjs
 ---
 
 # .start()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

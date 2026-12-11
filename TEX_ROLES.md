@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L22"
+community: "three"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/three
 ---
 
 # TEX_ROLES
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `imports` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/three

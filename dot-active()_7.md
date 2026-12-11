@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "sleep.js"
-location: "L69"
+community: "keybinds.js"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/keybindsjs
 ---
 
 # .active()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

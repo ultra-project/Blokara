@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # withState()
@@ -17,7 +17,7 @@ tags:
 - [[dot-scatter()]] - `calls` [EXTRACTED]
 - [[dot-sceneColumn()]] - `calls` [EXTRACTED]
 - [[dot-shrineColumn()]] - `calls` [EXTRACTED]
-- [[dot-update()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[IoannaGenerator.js]] - `imports` [EXTRACTED]
@@ -81,21 +81,23 @@ tags:
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[nature.js]] - `imports` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
-- [[num()_4]] - `calls` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 - [[num()_2]] - `calls` [EXTRACTED]
-- [[num()_3]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
 - [[openVault()]] - `calls` [EXTRACTED]
 - [[pagoda()]] - `calls` [EXTRACTED]
 - [[passage.js]] - `imports` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[planQuarry()]] - `calls` [EXTRACTED]
 - [[planTrialHall()]] - `calls` [EXTRACTED]
@@ -104,8 +106,12 @@ tags:
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[pressPlate()]] - `calls` [EXTRACTED]
+- [[pushRailing()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `imports` [EXTRACTED]
 - [[quarries.js]] - `imports` [EXTRACTED]
+- [[rail()]] - `calls` [EXTRACTED]
+- [[rampes-escalier.test.js]] - `imports` [EXTRACTED]
+- [[rampesEscalier.js]] - `imports` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `imports` [EXTRACTED]
 - [[saule()]] - `calls` [EXTRACTED]
@@ -144,4 +150,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

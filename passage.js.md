@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.test.js"
+community: "passage.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/passagejs
 ---
 
 # passage.js
@@ -21,13 +21,13 @@ tags:
 - [[EYE]] - `contains` [EXTRACTED]
 - [[EliseGenerator.js]] - `re_exports` [EXTRACTED]
 - [[FRUIT_RANGE]] - `contains` [EXTRACTED]
-- [[FULL()_1]] - `indirect_call` [INFERRED]
+- [[FULL()]] - `indirect_call` [INFERRED]
 - [[PASSAGE]] - `contains` [EXTRACTED]
 - [[PEARL]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[def()_6]] - `contains` [EXTRACTED]
-- [[destroy()_1]] - `contains` [EXTRACTED]
+- [[def()_5]] - `contains` [EXTRACTED]
+- [[destroy()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[eyeTarget()]] - `contains` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[solidAt()_1]] - `contains` [EXTRACTED]
+- [[solidAt()_2]] - `contains` [EXTRACTED]
 - [[stepEye()]] - `contains` [EXTRACTED]
 - [[stepPearl()]] - `contains` [EXTRACTED]
 - [[teleport()]] - `contains` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickPassage()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

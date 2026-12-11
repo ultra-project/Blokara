@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-endTrack()]] - `calls` [EXTRACTED]
 - [[dot-ensureTrack()]] - `calls` [EXTRACTED]
-- [[dot-stop()_28]] - `calls` [EXTRACTED]
+- [[dot-stop()_31]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 - [[setPannerPosition()]] - `calls` [EXTRACTED]

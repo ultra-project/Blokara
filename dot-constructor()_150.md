@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "particles.js"
-location: "L89"
+community: "trident.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/tridentjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

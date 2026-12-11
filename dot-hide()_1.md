@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "heldItem.js"
+community: "buildModel"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/buildModel
 ---
 
 # .hide()
 
 ## Connections
-- [[dot-show()_1]] - `calls` [EXTRACTED]
+- [[dot-show()_3]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

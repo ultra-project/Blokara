@@ -1,20 +1,24 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "Tutorial"
-location: "L109"
+community: "WorldStorage.js"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/WorldStoragejs
 ---
 
 # .write()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-afterSave()]] - `calls` [EXTRACTED]
+- [[dot-allow()]] - `calls` [EXTRACTED]
+- [[dot-choose()]] - `calls` [EXTRACTED]
+- [[dot-emit()_2]] - `calls` [EXTRACTED]
+- [[dot-fail()]] - `calls` [EXTRACTED]
+- [[dot-queue()]] - `calls` [EXTRACTED]
+- [[dot-writeOnce()]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

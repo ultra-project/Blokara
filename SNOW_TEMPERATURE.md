@@ -12,6 +12,6 @@ tags:
 # SNOW_TEMPERATURE
 
 ## Connections
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[weather.js_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/weatherjs

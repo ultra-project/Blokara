@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-advance()]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[now()_1]] - `calls` [EXTRACTED]
+- [[now()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Blastjs

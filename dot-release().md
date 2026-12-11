@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "EnchantTables"
-location: "L411"
+community: "Mob.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/Mobjs
 ---
 
 # .release()
 
 ## Connections
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-tick()_6]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/Mobjs

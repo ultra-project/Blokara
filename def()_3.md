@@ -1,24 +1,20 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "blocs.test.js"
-location: "L28"
+community: "rampesEscalier.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/rampesEscalierjs
 ---
 
 # def()
 
 ## Connections
-- [[absorbWater()]] - `calls` [EXTRACTED]
-- [[axeResult()]] - `calls` [EXTRACTED]
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[chainBox()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
-- [[phareActive()]] - `calls` [EXTRACTED]
-- [[swapBase()]] - `calls` [EXTRACTED]
-- [[waxResult()]] - `calls` [EXTRACTED]
+- [[free()]] - `calls` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `contains` [EXTRACTED]
+- [[strips()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

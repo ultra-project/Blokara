@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # commands.js
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[ALIASES]] - code - src/gameplay/commands.js
@@ -13,6 +13,7 @@ members: 14
 - [[CommandError]] - code - src/gameplay/commands.js
 - [[DIFFICULTIES]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
+- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -22,6 +23,8 @@ members: 14
 - [[commandNames()]] - code - src/gameplay/commands.js
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
+- [[findItem()]] - code - src/gameplay/commands.js
+- [[normalize()]] - code - src/items/categories.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_runCommand]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 4 edges to [[_COMMUNITY_InventoryScreen]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_Chat]]
 - 1 edge to [[_COMMUNITY_weather.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 30, connects to 9 communities
-- [[CommandError]] - degree 3, connects to 1 community
+- [[commands.js]] - degree 30, connects to 8 communities
+- [[normalize()]] - degree 7, connects to 4 communities
+- [[findItem()]] - degree 5, connects to 2 communities
+- [[LANGS]] - degree 2, connects to 1 community

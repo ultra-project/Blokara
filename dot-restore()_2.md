@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "weather.js"
-location: "L413"
+community: "fishing.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/fishingjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_1]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[dot-restore()_5]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

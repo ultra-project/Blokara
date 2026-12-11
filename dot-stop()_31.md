@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "airBox"
-location: "L67"
+community: "audio.test.js"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/audiotestjs
 ---
 
 # .stop()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-play()_4]] - `calls` [EXTRACTED]
+- [[dot-playTrack()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

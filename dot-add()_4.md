@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Achievements"
-location: "L194"
+community: "fishing.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/fishingjs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-constructor()_152]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-drain()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/fishingjs

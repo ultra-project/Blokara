@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "mannequin.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/mannequinjs
 ---
 
 # resetShapeCache()
@@ -23,7 +23,8 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[passage.js]] - `imports` [EXTRACTED]
 - [[rampes.js]] - `imports` [EXTRACTED]
+- [[rampesEscalier.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/mannequinjs

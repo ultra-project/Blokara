@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "airBox"
+community: "Mob.js"
 location: "L681"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/Mobjs
 ---
 
 # airBox()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[dot-pick()]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
-- [[dot-ring()_1]] - `calls` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
 - [[dot-roam()]] - `calls` [EXTRACTED]
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[dot-tick()_5]] - `calls` [EXTRACTED]
+- [[dot-tick()_15]] - `calls` [EXTRACTED]
 - [[dot-wander()]] - `calls` [EXTRACTED]
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: "Mob.js"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
-- [[run()_11]] - `calls` [INFERRED]
+- [[dot-pick()]] - `calls` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

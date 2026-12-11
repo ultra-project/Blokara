@@ -1,19 +1,20 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L86"
+community: "frissons.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/frissonsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-thunder()]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [EXTRACTED]
-- [[weatherSounds.js]] - `contains` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

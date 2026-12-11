@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
 community: ".update"
-location: "L195"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,24 +12,11 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-behind()]] - `calls` [EXTRACTED]
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-scream()]] - `calls` [EXTRACTED]
-- [[Frissons]] - `method` [EXTRACTED]
-- [[breathSound()]] - `indirect_call` [INFERRED]
-- [[buildEyes()]] - `calls` [EXTRACTED]
-- [[clamp()_1]] - `calls` [EXTRACTED]
-- [[creepStepsSound()]] - `indirect_call` [INFERRED]
-- [[distantScreamSound()]] - `indirect_call` [INFERRED]
-- [[fearHeartSound()]] - `indirect_call` [INFERRED]
-- [[isScary()]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
-- [[scratchSound()]] - `indirect_call` [INFERRED]
-- [[screamerAllowed()]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
-- [[stingerSound()]] - `indirect_call` [INFERRED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/update

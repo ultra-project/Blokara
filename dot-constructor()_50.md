@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "introWater.js"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

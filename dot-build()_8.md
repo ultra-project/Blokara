@@ -15,7 +15,7 @@ tags:
 - [[dot-applyPose()]] - `calls` [EXTRACTED]
 - [[dot-geo()]] - `calls` [EXTRACTED]
 - [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

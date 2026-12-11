@@ -12,9 +12,9 @@ tags:
 # .finish()
 
 ## Connections
-- [[dot-dispose()_8]] - `calls` [INFERRED]
+- [[dot-dispose()_1]] - `calls` [INFERRED]
 - [[dot-placePlayer()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[openFrame()]] - `calls` [EXTRACTED]
 

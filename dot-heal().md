@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player"
+community: ".addExhaustion"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/addExhaustion
 ---
 
 # .heal()
 
 ## Connections
 - [[dot-addEffect()]] - `calls` [EXTRACTED]
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [EXTRACTED]
 - [[dot-updateVitals()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/addExhaustion

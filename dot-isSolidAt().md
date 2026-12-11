@@ -12,7 +12,7 @@ tags:
 # .isSolidAt()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 

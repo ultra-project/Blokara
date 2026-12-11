@@ -1,45 +1,30 @@
 ---
 type: community
-members: 57
+members: 41
 ---
 
 # bannerPatterns.js
 
-**Members:** 57 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-build()_6]] - code - src/render/bannerCloth.js
-- [[dot-burst()_2]] - code - src/render/bannerCloth.js
-- [[dot-constructor()_88]] - code - src/render/bannerCloth.js
-- [[dot-count()_6]] - code - src/render/bannerCloth.js
-- [[dot-dispose()_6]] - code - src/render/bannerCloth.js
-- [[dot-fibers()]] - code - src/render/bannerCloth.js
-- [[dot-lightAt()_5]] - code - src/render/bannerCloth.js
-- [[dot-onPlace()_1]] - code - src/render/bannerCloth.js
-- [[dot-paint()_1]] - code - src/render/bannerCloth.js
-- [[dot-scan()_4]] - code - src/render/bannerCloth.js
-- [[dot-update()_31]] - code - src/render/bannerCloth.js
-- [[dot-worldDir()]] - code - src/render/bannerCloth.js
-- [[dot-worldPoint()]] - code - src/render/bannerCloth.js
 - [[BANNER_H]] - code - src/items/bannerPatterns.js
 - [[BANNER_TO_DYE]] - code - src/items/bannerPatterns.js
 - [[BANNER_W]] - code - src/items/bannerPatterns.js
 - [[BASIC_PATTERNS]] - code - src/items/bannerPatterns.js
-- [[BannerCloth]] - code - src/render/bannerCloth.js
 - [[DYE_HEX]] - code - src/items/bannerPatterns.js
 - [[DYE_NAMES]] - code - src/items/bannerPatterns.js
 - [[ITEM_PATTERNS]] - code - src/items/bannerPatterns.js
 - [[MAX_LAYERS]] - code - src/items/bannerPatterns.js
-- [[OUTLINE]] - code - src/items/patternIcons.js
-- [[PATTERNS]] - code - src/items/bannerPatterns.js
+- [[OUTLINE_1]] - code - src/items/patternIcons.js
+- [[PATTERNS_1]] - code - src/items/bannerPatterns.js
 - [[ROT]] - code - src/render/bannerCloth.js
 - [[WEAVE]] - code - src/render/bannerCloth.js
 - [[art()]] - code - src/items/bannerPatterns.js
 - [[bannerCloth.js]] - code - src/render/bannerCloth.js
 - [[bannerPatterns.js]] - code - src/items/bannerPatterns.js
-- [[bannerSig()]] - code - src/items/bannerPatterns.js
 - [[bindBannerCloth()]] - code - src/render/bannerCloth.js
-- [[cache_7]] - code - src/items/stackIcons.js
+- [[cache_9]] - code - src/items/stackIcons.js
 - [[canvas32()]] - code - src/items/stackIcons.js
 - [[clothRect()]] - code - src/render/bannerCloth.js
 - [[composeBanner()]] - code - src/items/bannerPatterns.js
@@ -47,12 +32,11 @@ members: 57
 - [[drawBannerIcon()]] - code - src/items/patternIcons.js
 - [[drawBannerPatternIcon()]] - code - src/items/patternIcons.js
 - [[drawTemplateIcon()]] - code - src/items/patternIcons.js
-- [[hash()_6]] - code - src/items/bannerPatterns.js
-- [[hash()_7]] - code - src/items/patternIcons.js
+- [[hash()_8]] - code - src/items/bannerPatterns.js
+- [[hash()_9]] - code - src/items/patternIcons.js
 - [[hexRGB()_3]] - code - src/items/bannerPatterns.js
 - [[iconCanvas()]] - code - src/items/icons.js
-- [[iconURL()]] - code - src/items/icons.js
-- [[mix()_4]] - code - src/items/patternIcons.js
+- [[mix()_5]] - code - src/items/patternIcons.js
 - [[mul()_3]] - code - src/items/patternIcons.js
 - [[overlayTrimIcon()]] - code - src/items/patternIcons.js
 - [[patternAt()]] - code - src/items/bannerPatterns.js
@@ -74,23 +58,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 12 edges to [[_COMMUNITY_stations.js]]
-- 6 edges to [[_COMMUNITY_main.js]]
-- 6 edges to [[_COMMUNITY_itemsicons.js]]
+- 9 edges to [[_COMMUNITY_BannerCloth]]
+- 9 edges to [[_COMMUNITY_stations.js]]
+- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_itemsicons.js]]
 - 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_AchievementsView.js]]
-- 3 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_drawBlockIcon]]
 - 2 edges to [[_COMMUNITY_blockDecor.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_TradeScreen.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_Hud.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_armorModel.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_SHAPE]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[iconURL()]] - degree 20, connects to 6 communities
-- [[bannerCloth.js]] - degree 21, connects to 5 communities
-- [[stackIcons.js]] - degree 18, connects to 5 communities
-- [[iconCanvas()]] - degree 9, connects to 4 communities
-- [[bannerPatterns.js]] - degree 23, connects to 2 communities
+- [[bannerCloth.js]] - degree 21, connects to 8 communities
+- [[stackIcons.js]] - degree 18, connects to 6 communities
+- [[iconCanvas()]] - degree 9, connects to 5 communities
+- [[bannerPatterns.js]] - degree 23, connects to 4 communities
+- [[patternIcons.js]] - degree 21, connects to 2 communities

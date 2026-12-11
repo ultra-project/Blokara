@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Body"
-location: "L125"
+community: "Player"
+location: "L671"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/Player
 ---
 
 # .moveAxis()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
+- [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/Player

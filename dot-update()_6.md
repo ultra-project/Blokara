@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/DayCycle.js"
 type: "code"
-community: "frame"
+community: "DayCycle.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/DayCyclejs
 ---
 
 # .update()
@@ -15,4 +15,4 @@ tags:
 - [[DayCycle]] - `method` [EXTRACTED]
 - [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

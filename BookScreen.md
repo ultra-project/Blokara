@@ -12,13 +12,13 @@ tags:
 # BookScreen
 
 ## Connections
-- [[dot-close()_7]] - `method` [EXTRACTED]
-- [[dot-constructor()_132]] - `method` [EXTRACTED]
+- [[dot-close()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_111]] - `method` [EXTRACTED]
 - [[dot-done()]] - `method` [EXTRACTED]
 - [[dot-isOpen()_4]] - `method` [EXTRACTED]
-- [[dot-onClose()_3]] - `method` [EXTRACTED]
+- [[dot-onClose()_4]] - `method` [EXTRACTED]
 - [[dot-open()_7]] - `method` [EXTRACTED]
-- [[dot-render()_8]] - `method` [EXTRACTED]
+- [[dot-render()_7]] - `method` [EXTRACTED]
 - [[dot-showSign()]] - `method` [EXTRACTED]
 - [[dot-startSign()]] - `method` [EXTRACTED]
 - [[dot-turn()]] - `method` [EXTRACTED]

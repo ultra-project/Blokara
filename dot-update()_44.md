@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "Simulation"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Simulation
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-tick()_50]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

@@ -12,7 +12,7 @@ tags:
 # buildOutputChain()
 
 ## Connections
-- [[dot-start()_30]] - `calls` [EXTRACTED]
+- [[dot-start()_32]] - `calls` [EXTRACTED]
 - [[AudioEngine.js]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L21"
+community: "surroundings.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

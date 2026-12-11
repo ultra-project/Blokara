@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "PassageFX"
+community: "passage.js"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/passagejs
 ---
 
 # .warmObjects()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/passagejs

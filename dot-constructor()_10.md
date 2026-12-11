@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "frame"
-location: "L7"
+community: "Mob.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Fireball"
+community: "Body.js"
 location: "L108"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fireball
+  - community/Bodyjs
 ---
 
 # .attach()
@@ -18,4 +18,4 @@ tags:
 - [[Arrow]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fireball
+#graphify/code #graphify/INFERRED #community/Bodyjs

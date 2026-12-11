@@ -12,8 +12,8 @@ tags:
 # paperTexture()
 
 ## Connections
-- [[dot-constructor()_132]] - `calls` [EXTRACTED]
+- [[dot-constructor()_111]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_7]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

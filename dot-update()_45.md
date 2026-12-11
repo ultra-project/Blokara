@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "Player"
-location: "L287"
+community: "three"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/three
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/three

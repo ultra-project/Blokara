@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "voltite.js"
-location: "L821"
+community: ".shatter"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/shatter
 ---
 
 # boxesOf()
 
 ## Connections
-- [[clip()]] - `calls` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
-- [[voltite.js]] - `indirect_call` [INFERRED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/shatter

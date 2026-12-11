@@ -12,7 +12,7 @@ tags:
 # .around3D()
 
 ## Connections
-- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[Ambience]] - `method` [EXTRACTED]
 - [[rand()]] - `calls` [EXTRACTED]
 

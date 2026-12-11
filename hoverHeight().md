@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "airBox"
+community: "ai-merveilles.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/ai-merveillesjs
 ---
 
 # hoverHeight()
@@ -15,4 +15,4 @@ tags:
 - [[dot-roam()]] - `calls` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

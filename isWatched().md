@@ -12,7 +12,7 @@ tags:
 # isWatched()
 
 ## Connections
-- [[dot-tick()_30]] - `calls` [EXTRACTED]
+- [[dot-tick()_20]] - `calls` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 - [[lookDir()]] - `calls` [EXTRACTED]

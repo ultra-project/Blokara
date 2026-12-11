@@ -12,7 +12,7 @@ tags:
 # .findSafeGround()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-getSurfaceHeight()]] - `calls` [EXTRACTED]
 - [[dot-isChunkReadyAt()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # .onClose()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
 - [[TradeScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TradeScreenjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "discFX.js"
-location: "L401"
+community: "mannequins.js"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/mannequinsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,37 +1,18 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
-community: "voltite.js"
-location: "L36"
+community: "events.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/eventsjs
 ---
 
 # def()
 
 ## Connections
-- [[boxesOf()]] - `calls` [EXTRACTED]
-- [[doorTick()]] - `calls` [EXTRACTED]
-- [[emitPower()]] - `calls` [EXTRACTED]
-- [[explosiveKey()]] - `calls` [EXTRACTED]
-- [[explosiveTick()]] - `calls` [EXTRACTED]
-- [[extend()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[instrumentOf()]] - `calls` [EXTRACTED]
-- [[isConductor()]] - `calls` [EXTRACTED]
-- [[movability()]] - `calls` [EXTRACTED]
-- [[pistonTick()]] - `calls` [EXTRACTED]
-- [[plateTick()]] - `calls` [EXTRACTED]
-- [[playNote()]] - `calls` [EXTRACTED]
-- [[pressPlate()]] - `calls` [EXTRACTED]
-- [[reactDelay()]] - `calls` [EXTRACTED]
-- [[resolvePush()]] - `calls` [EXTRACTED]
-- [[retract()]] - `calls` [EXTRACTED]
-- [[strongPower()]] - `calls` [EXTRACTED]
-- [[updateNetwork()]] - `calls` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
-- [[voltiteFrame()]] - `calls` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

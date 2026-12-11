@@ -8,9 +8,9 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-constructor()_27]] - code - src/audio/surroundings.js
-- [[dot-scan()_2]] - code - src/audio/surroundings.js
-- [[dot-update()_12]] - code - src/audio/surroundings.js
+- [[dot-constructor()_46]] - code - src/audio/surroundings.js
+- [[dot-scan()_1]] - code - src/audio/surroundings.js
+- [[dot-update()_8]] - code - src/audio/surroundings.js
 - [[dot-updateContext()]] - code - src/audio/surroundings.js
 - [[FACING_INDEX]] - code - src/audio/surroundings.js
 - [[FURNACE_KIND]] - code - src/audio/surroundings.js
@@ -34,7 +34,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_audio.test.js]]
-- 3 edges to [[_COMMUNITY_fire.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[surroundings.js]] - degree 14, connects to 2 communities

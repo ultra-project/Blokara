@@ -8,12 +8,12 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-canContinue()_12]] - code - src/entity/ai.js
-- [[dot-canStart()_16]] - code - src/entity/ai.js
-- [[dot-constructor()_66]] - code - src/entity/ai.js
-- [[dot-pick()_5]] - code - src/entity/ai.js
-- [[dot-stop()_14]] - code - src/entity/ai.js
-- [[dot-tick()_22]] - code - src/entity/ai.js
+- [[dot-canContinue()_16]] - code - src/entity/ai.js
+- [[dot-canStart()_20]] - code - src/entity/ai.js
+- [[dot-constructor()_73]] - code - src/entity/ai.js
+- [[dot-pick()_3]] - code - src/entity/ai.js
+- [[dot-stop()_19]] - code - src/entity/ai.js
+- [[dot-tick()_32]] - code - src/entity/ai.js
 - [[StriderGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -24,10 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
-- [[StriderGoal]] - degree 10, connects to 4 communities
+- [[StriderGoal]] - degree 10, connects to 2 communities

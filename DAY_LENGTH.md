@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/DayCycle.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "DayCycle.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/DayCyclejs
 ---
 
 # DAY_LENGTH
@@ -17,4 +17,4 @@ tags:
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

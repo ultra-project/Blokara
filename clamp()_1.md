@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".update"
-location: "L32"
+community: "Vehicle.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/Vehiclejs
 ---
 
 # clamp()
 
 ## Connections
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

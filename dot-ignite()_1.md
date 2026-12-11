@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: ".emitAmbient"
-location: "L486"
+community: "ioannaPortalOpening.js"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitAmbient
+  - community/ioannaPortalOpeningjs
 ---
 
 # .ignite()
 
 ## Connections
-- [[dot-smoke()]] - `calls` [EXTRACTED]
-- [[dot-spark()]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[igniteTime()]] - `calls` [EXTRACTED]
+- [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
+- [[phase()_2]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
+- [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/emitAmbient
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

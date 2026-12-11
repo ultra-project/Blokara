@@ -12,7 +12,7 @@ tags:
 # SNOW_LINE
 
 ## Connections
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[weather.js_1]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/weatherjs

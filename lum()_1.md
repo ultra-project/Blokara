@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "texTile"
-location: "L671"
+location: "L678"
 tags:
   - graphify/code
   - graphify/EXTRACTED

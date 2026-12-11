@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-foundation()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-height()]] - `calls` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [INFERRED]
+- [[dot-place()]] - `calls` [INFERRED]
 - [[dot-set()_1]] - `calls` [EXTRACTED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ARRIVAL_PORTAL]] - `contains` [EXTRACTED]
-- [[B()]] - `contains` [EXTRACTED]
+- [[B()_1]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[FEATURES]] - `contains` [EXTRACTED]

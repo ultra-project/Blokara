@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/DayCycle.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "DayCycle.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/DayCyclejs
 ---
 
 # SUN_SUNSET
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DayCycle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

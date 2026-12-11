@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "ioannaPortalOpening.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[dot-set()_7]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

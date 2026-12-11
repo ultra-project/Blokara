@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Body"
-location: "L117"
+community: "Mob"
+location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/Mob
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_1]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-trySpawn()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[disposeArmor()]] - `calls` [EXTRACTED]
+- [[disposeGear()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/Mob

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "portalOpening.js"
-location: "L178"
+community: "fishing.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/fishingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

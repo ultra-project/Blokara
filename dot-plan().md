@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L68"
+community: "ChunkWriter"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/ChunkWriter
 ---
 
 # .plan()
 
 ## Connections
+- [[dot-blocksTree()]] - `calls` [EXTRACTED]
 - [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Experience"
-location: "L205"
+community: "ItemEntity.js"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/ItemEntityjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_10]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

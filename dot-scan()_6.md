@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "TrialFX"
-location: "L113"
+community: "IoannaFX"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/IoannaFX
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-drop()_2]] - `calls` [EXTRACTED]
-- [[dot-syncGlow()]] - `calls` [EXTRACTED]
-- [[dot-syncMini()]] - `calls` [EXTRACTED]
-- [[dot-update()_47]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-buildKey()]] - `calls` [EXTRACTED]
+- [[dot-inIoanna()]] - `calls` [EXTRACTED]
+- [[dot-setFilled()]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

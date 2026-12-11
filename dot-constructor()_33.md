@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "heldItem.js"
-location: "L14"
+community: "EliseGenerator"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

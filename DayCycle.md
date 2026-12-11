@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/DayCycle.js"
 type: "code"
-community: "frame"
+community: "DayCycle.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/DayCyclejs
 ---
 
 # DayCycle
 
 ## Connections
 - [[dot-clockText()]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
+- [[dot-constructor()_40]] - `method` [EXTRACTED]
 - [[dot-dayFraction()]] - `method` [EXTRACTED]
 - [[dot-moonPhase()]] - `method` [EXTRACTED]
 - [[dot-ticks()]] - `method` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[DayCycle.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

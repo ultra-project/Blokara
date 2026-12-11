@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "Player"
+community: "rampesEscalier.js"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/rampesEscalierjs
 ---
 
 # isLiquid()
@@ -23,13 +23,15 @@ tags:
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[blocs.js]] - `imports` [EXTRACTED]
 - [[canSurvive()]] - `calls` [EXTRACTED]
+- [[free()]] - `calls` [EXTRACTED]
 - [[freeAt()]] - `calls` [EXTRACTED]
 - [[itemUse.js]] - `imports` [EXTRACTED]
 - [[lookedAtLiquid()]] - `calls` [EXTRACTED]
 - [[movability()]] - `calls` [EXTRACTED]
 - [[placeLiquid()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `imports` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

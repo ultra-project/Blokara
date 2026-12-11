@@ -1,26 +1,26 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "withState"
-location: "L302"
+community: "blocks.js"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # modelBoxes()
 
 ## Connections
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
 - [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
-- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
@@ -43,6 +43,7 @@ tags:
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
+- [[pushRailingBoxes()]] - `calls` [EXTRACTED]
 - [[pushStation()]] - `calls` [EXTRACTED]
 - [[pushWoodcraft()]] - `calls` [EXTRACTED]
 - [[pushWorkbench()]] - `calls` [EXTRACTED]
@@ -57,4 +58,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

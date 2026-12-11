@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-ville.test.js"
 type: "code"
-community: "EliseGenerator.js"
+community: "elise-ville.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/elise-villetestjs
 ---
 
 # elise-ville.test.js
@@ -27,7 +27,7 @@ tags:
 - [[ROAD]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_11]] - `contains` [EXTRACTED]
+- [[cache_5]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[gen_1]] - `contains` [EXTRACTED]
 - [[get()]] - `contains` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[topY()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/elise-villetestjs

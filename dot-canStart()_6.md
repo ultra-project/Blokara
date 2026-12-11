@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L29"
+community: "Mob.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/Mobjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

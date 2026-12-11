@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "ioanna.test.js"
+community: "portalOpening.test.js"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/portalOpeningtestjs
 ---
 
 # setPortalOpener()
 
 ## Connections
-- [[dot-dispose()_8]] - `calls` [EXTRACTED]
+- [[dot-dispose()_1]] - `calls` [EXTRACTED]
 - [[dot-install()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs

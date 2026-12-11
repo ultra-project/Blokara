@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "SaveFile.js"
+community: "WorldStorage.js"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/WorldStoragejs
 ---
 
 # .remember()
@@ -16,4 +16,4 @@ tags:
 - [[SaveFile]] - `method` [EXTRACTED]
 - [[idb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

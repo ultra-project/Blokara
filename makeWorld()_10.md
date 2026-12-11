@@ -1,5 +1,5 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
 community: "crafting.js"
 location: "L21"
@@ -12,6 +12,7 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/craftingjs

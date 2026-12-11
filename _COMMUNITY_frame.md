@@ -1,33 +1,30 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # frame
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-add()]] - code - src/render/preparation.js
-- [[dot-clockText()]] - code - src/render/DayCycle.js
-- [[dot-constructor()_9]] - code - src/render/DayCycle.js
-- [[dot-constructor()_10]] - code - src/render/preparation.js
-- [[dot-dayFraction()]] - code - src/render/DayCycle.js
+- [[dot-add()_3]] - code - src/render/preparation.js
+- [[dot-constructor()_39]] - code - src/render/preparation.js
 - [[dot-finished()]] - code - src/render/preparation.js
-- [[dot-moonPhase()]] - code - src/render/DayCycle.js
 - [[dot-progress()]] - code - src/render/preparation.js
 - [[dot-pump()]] - code - src/render/preparation.js
 - [[dot-renderHand()]] - code - src/player/PlayerView.js
 - [[dot-report()]] - code - src/render/preparation.js
 - [[dot-setProgress()]] - code - src/ui/Menus.js
-- [[dot-ticks()]] - code - src/render/DayCycle.js
-- [[dot-update()_6]] - code - src/render/DayCycle.js
-- [[DayCycle]] - code - src/render/DayCycle.js
+- [[dot-setReady()]] - code - src/ui/Menus.js
 - [[Preparation]] - code - src/render/preparation.js
 - [[frame()]] - code - src/main.js
+- [[openWorld()]] - code - src/main.js
 - [[preparation.js]] - code - src/render/preparation.js
+- [[quitToTitle()]] - code - src/main.js
+- [[save()]] - code - src/main.js
+- [[travel()]] - code - src/main.js
 - [[updateFog()]] - code - src/main.js
-- [[updateGlint()]] - code - src/render/enchantGlint.js
 - [[updateNightVision()]] - code - src/main.js
 
 ## Live Query (requires Dataview plugin)
@@ -38,30 +35,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_Menus.js]]
+- 11 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_Menus.js]]
+- 3 edges to [[_COMMUNITY_Quality.js]]
+- 3 edges to [[_COMMUNITY_obtention.test.js]]
+- 3 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_PlayerView]]
-- 2 edges to [[_COMMUNITY_Quality.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_BlockAnimations]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_ioanna.test.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_balise.js]]
-- 1 edge to [[_COMMUNITY_passage.test.js]]
+- 1 edge to [[_COMMUNITY_passage.js]]
 - 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_DayCycle.js]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_blockAnimations.js]]
 - 1 edge to [[_COMMUNITY_chestAnimations.js]]
 - 1 edge to [[_COMMUNITY_PoleSlideFX]]
-- 1 edge to [[_COMMUNITY_WorkbenchAnimations]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
 - 1 edge to [[_COMMUNITY_StationAnimations]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_leashes.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
 
 ## Top bridge nodes
-- [[frame()]] - degree 30, connects to 18 communities
-- [[DayCycle]] - degree 8, connects to 2 communities
-- [[updateGlint()]] - degree 3, connects to 2 communities
+- [[frame()]] - degree 30, connects to 19 communities
+- [[save()]] - degree 8, connects to 4 communities
+- [[quitToTitle()]] - degree 5, connects to 3 communities
+- [[travel()]] - degree 3, connects to 2 communities
 - [[Preparation]] - degree 8, connects to 1 community
-- [[updateFog()]] - degree 2, connects to 1 community

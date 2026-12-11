@@ -1,27 +1,27 @@
 ---
 source_file: "src/gameplay/frissons.js"
 type: "code"
-community: ".update"
+community: "frissons.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/frissonsjs
 ---
 
 # Frissons
 
 ## Connections
 - [[dot-behind()]] - `method` [EXTRACTED]
-- [[dot-constructor()_40]] - `method` [EXTRACTED]
+- [[dot-constructor()_117]] - `method` [EXTRACTED]
 - [[dot-darkAt()]] - `method` [EXTRACTED]
 - [[dot-drawVignette()]] - `method` [EXTRACTED]
-- [[dot-play()]] - `method` [EXTRACTED]
+- [[dot-play()_2]] - `method` [EXTRACTED]
 - [[dot-scream()]] - `method` [EXTRACTED]
 - [[dot-setOptions()]] - `method` [EXTRACTED]
-- [[dot-update()_18]] - `method` [EXTRACTED]
+- [[dot-update()_33]] - `method` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

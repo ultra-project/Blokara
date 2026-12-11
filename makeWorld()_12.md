@@ -1,17 +1,18 @@
 ---
-source_file: "tests/blocks.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "withState"
-location: "L15"
+community: "Body.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Bodyjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

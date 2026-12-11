@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "blockIndex"
+community: "blocks.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/blocksjs
 ---
 
 # blockIndex()
@@ -15,12 +15,12 @@ tags:
 - [[dot-basaltPillars()]] - `calls` [EXTRACTED]
 - [[dot-blob()]] - `calls` [EXTRACTED]
 - [[dot-decorateColumn()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-getBlock()_1]] - `calls` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[dot-getLocal()]] - `calls` [EXTRACTED]
 - [[dot-glowstone()]] - `calls` [EXTRACTED]
 - [[dot-growFungus()]] - `calls` [EXTRACTED]
@@ -28,8 +28,8 @@ tags:
 - [[dot-lavaPools()]] - `calls` [EXTRACTED]
 - [[dot-placeOre()]] - `calls` [EXTRACTED]
 - [[dot-set()_1]] - `calls` [EXTRACTED]
-- [[dot-setBlock()]] - `calls` [EXTRACTED]
 - [[dot-setBlock()_1]] - `calls` [EXTRACTED]
+- [[dot-setBlock()]] - `calls` [EXTRACTED]
 - [[dot-setLocal()]] - `calls` [EXTRACTED]
 - [[dot-vein()]] - `calls` [EXTRACTED]
 - [[Chunk.js]] - `imports` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[at()_1]] - `calls` [EXTRACTED]
 - [[at()_2]] - `calls` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
@@ -61,14 +61,14 @@ tags:
 - [[get()]] - `calls` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
-- [[makeWorld()_16]] - `calls` [EXTRACTED]
-- [[makeWorld()_17]] - `calls` [EXTRACTED]
-- [[makeWorld()_18]] - `calls` [EXTRACTED]
-- [[makeWorld()_19]] - `calls` [EXTRACTED]
-- [[makeWorld()_20]] - `calls` [EXTRACTED]
-- [[makeWorld()_21]] - `calls` [EXTRACTED]
-- [[makeWorld()_22]] - `calls` [EXTRACTED]
-- [[makeWorld()_23]] - `calls` [EXTRACTED]
+- [[makeWorld()]] - `calls` [EXTRACTED]
+- [[makeWorld()_2]] - `calls` [EXTRACTED]
+- [[makeWorld()_3]] - `calls` [EXTRACTED]
+- [[makeWorld()_4]] - `calls` [EXTRACTED]
+- [[makeWorld()_5]] - `calls` [EXTRACTED]
+- [[makeWorld()_6]] - `calls` [EXTRACTED]
+- [[makeWorld()_7]] - `calls` [EXTRACTED]
+- [[makeWorld()_8]] - `calls` [EXTRACTED]
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
@@ -90,4 +90,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/blocksjs

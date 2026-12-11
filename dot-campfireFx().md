@@ -12,8 +12,8 @@ tags:
 # .campfireFx()
 
 ## Connections
-- [[dot-near()_8]] - `calls` [EXTRACTED]
-- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[dot-near()]] - `calls` [EXTRACTED]
+- [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[dot-squareRing()_1]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 

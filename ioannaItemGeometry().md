@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "ioannaVoxels.js"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/ioannaVoxelsjs
 ---
 
 # ioannaItemGeometry()
@@ -20,4 +20,4 @@ tags:
 - [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 - [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/behaviorsjs
 ---
 
 # behaviors.js
@@ -16,7 +16,7 @@ tags:
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FULL]] - `contains` [EXTRACTED]
-- [[NONE]] - `contains` [EXTRACTED]
+- [[NONE_1]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
@@ -58,7 +58,7 @@ tags:
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[neighborChanged()]] - `contains` [EXTRACTED]
-- [[neighbors]] - `contains` [EXTRACTED]
+- [[neighbors_1]] - `contains` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
@@ -74,6 +74,7 @@ tags:
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[rampes.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
+- [[rampesEscalier.js]] - `imports_from` [EXTRACTED]
 - [[randomTick()]] - `contains` [EXTRACTED]
 - [[randomTicks]] - `contains` [EXTRACTED]
 - [[registerBreak()]] - `contains` [EXTRACTED]
@@ -91,7 +92,7 @@ tags:
 - [[selectionBoxes()]] - `contains` [EXTRACTED]
 - [[selectionCache]] - `contains` [EXTRACTED]
 - [[setTicks]] - `contains` [EXTRACTED]
-- [[shapes]] - `contains` [EXTRACTED]
+- [[shapes_1]] - `contains` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -106,4 +107,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

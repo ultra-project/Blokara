@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "heldItem.js"
+community: "armorModel.js"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/armorModeljs
 ---
 
 # applyArmor()
 
 ## Connections
 - [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_36]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[trimMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

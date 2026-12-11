@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/ioannaVoxels.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L19"
+community: "particles.js"
+location: "L2324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/particlesjs
 ---
 
 # hexRgb()
 
 ## Connections
-- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
-- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[dot-arrowEffect()]] - `calls` [EXTRACTED]
+- [[dot-arrowTrail()]] - `calls` [EXTRACTED]
+- [[dot-bundleEmpty()]] - `calls` [EXTRACTED]
+- [[dot-metamorph()]] - `calls` [EXTRACTED]
+- [[dot-mobEffect()]] - `calls` [EXTRACTED]
+- [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

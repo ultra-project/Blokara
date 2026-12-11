@@ -1,19 +1,19 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "SaveFile.js"
+community: "WorldStorage.js"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/WorldStoragejs
 ---
 
 # .allow()
 
 ## Connections
 - [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

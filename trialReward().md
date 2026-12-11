@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[rollTable()_1]] - `calls` [EXTRACTED]
+- [[rollTable()]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/obtentiontestjs

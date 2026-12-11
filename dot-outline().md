@@ -12,7 +12,7 @@ tags:
 # .outline()
 
 ## Connections
-- [[dot-has()]] - `calls` [EXTRACTED]
+- [[dot-has()_1]] - `calls` [EXTRACTED]
 - [[Px]] - `method` [EXTRACTED]
 - [[itemSprite()]] - `calls` [INFERRED]
 

@@ -12,7 +12,7 @@ tags:
 # .chestsInChunk()
 
 ## Connections
-- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
+- [[dot-plansIn()]] - `calls` [EXTRACTED]
 - [[Structures]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "ioannaPortalOpening.js"
+community: "noise"
 location: "L2120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/noise
 ---
 
 # ioannaChimeSound()
 
 ## Connections
-- [[dot-ignite()_2]] - `indirect_call` [INFERRED]
+- [[dot-ignite()_1]] - `indirect_call` [INFERRED]
 - [[dot-onKey()]] - `indirect_call` [INFERRED]
 - [[dot-onPop()]] - `indirect_call` [INFERRED]
 - [[dot-onVictory()]] - `indirect_call` [INFERRED]
 - [[dot-updateCeremony()]] - `indirect_call` [INFERRED]
-- [[echo()]] - `calls` [EXTRACTED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/noise

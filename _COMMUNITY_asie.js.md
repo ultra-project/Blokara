@@ -1,28 +1,23 @@
 ---
 type: community
-members: 38
+members: 33
 ---
 
 # asie.js
 
-**Members:** 38 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[B]] - code - src/world/features/biomes.js
-- [[BIOMES]] - code - src/world/features/biomes.js
-- [[BIOME_NAMES_FR]] - code - src/world/features/biomes.js
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
 - [[STANDING_LANTERN]] - code - src/world/structures/asie.js
-- [[STYLES_3]] - code - src/world/structures/village.js
+- [[STYLES_2]] - code - src/world/structures/village.js
 - [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
 - [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
 - [[TEMPLE_REGION]] - code - src/world/structures/asie.js
 - [[TILES]] - code - src/world/structures/asie.js
-- [[VILLAGE_REGION]] - code - src/world/structures/village.js
 - [[asie.js]] - code - src/world/structures/asie.js
 - [[bambooClump()]] - code - src/world/structures/asie.js
-- [[biomes.js]] - code - src/world/features/biomes.js
 - [[door()]] - code - src/world/structures/village.js
 - [[farm()]] - code - src/world/structures/village.js
 - [[house()]] - code - src/world/structures/village.js
@@ -55,20 +50,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_structuresindex.js]]
-- 11 edges to [[_COMMUNITY_withState]]
-- 11 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_blockIndex]]
-- 4 edges to [[_COMMUNITY_weather.js]]
-- 2 edges to [[_COMMUNITY_featuresvegetation.js]]
-- 2 edges to [[_COMMUNITY_treePlacement.js]]
-- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 23 edges to [[_COMMUNITY_structuresindex.js]]
+- 17 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 5 edges to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
-- [[biomes.js]] - degree 16, connects to 7 communities
 - [[asie.js]] - degree 32, connects to 5 communities
 - [[village.js]] - degree 32, connects to 5 communities
-- [[B]] - degree 10, connects to 5 communities
-- [[BIOMES]] - degree 7, connects to 4 communities
+- [[house()]] - degree 5, connects to 2 communities
+- [[farm()]] - degree 4, connects to 2 communities
+- [[planTemple()]] - degree 12, connects to 1 community

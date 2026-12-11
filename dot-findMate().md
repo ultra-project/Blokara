@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "hybridOf"
+community: "species.js"
 location: "L1139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hybridOf
+  - community/speciesjs
 ---
 
 # .findMate()
@@ -15,4 +15,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canMate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hybridOf
+#graphify/code #graphify/EXTRACTED #community/speciesjs
