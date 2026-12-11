@@ -836,13 +836,17 @@ document.getElementById('options-btn').addEventListener('click', () => {
 document.getElementById('quit-btn').addEventListener('click', () => quitToTitle());
 
 document.addEventListener('keydown', (e) => {
-  // Recherche du Créatif (qui prend le focus à l'ouverture) : la touche d'inventaire ne s'y écrit pas
-  // tant que la recherche est vide (ni quand elle se répète parce qu'on la tient enfoncée) : elle referme l'écran.
+  // Recherche (qui prend le focus à l'ouverture) : toutes les lettres s'y écrivent, « e » compris.
+  // Seule la touche d'ouverture tenue enfoncée (répétition) ne remplit pas un champ encore vide.
   if (screen.isOpen && e.target instanceof HTMLInputElement && e.target.classList.contains('search')
-    && keybinds.matches('inventory', e.code) && (e.repeat || e.target.value === '')) {
+    && keybinds.matches('inventory', e.code) && e.repeat && e.target.value === '') {
     e.preventDefault();
-    if (!e.repeat) screen.close();
     return;
+  }
+  // Écran ouvert, recherche quittée (clic dans la palette) : une lettre autre que la touche d'inventaire y retourne.
+  if (screen.isOpen && !(e.target instanceof HTMLInputElement) && !e.ctrlKey && !e.metaKey && !e.altKey
+    && e.key.length === 1 && /\p{L}/u.test(e.key) && !keybinds.matches('inventory', e.code)) {
+    if (screen.focusSearch()) return;
   }
   if (signEditor.isOpen) { if (e.code === 'Escape') signEditor.close(); return; }
   if (nameTagEditor.isOpen) { if (e.code === 'Escape') nameTagEditor.close(false); return; }
