@@ -7672,6 +7672,105 @@
     "color": "#c8a8ff",
     "spots": "#ffffff"
    }
+  },
+  {
+   "key": "collector_yours_truly",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 1,
+   "icon": {
+    "shape": "micro_retro",
+    "color": "#c3c7d2",
+    "spots": "#b9a2e0"
+   }
+  },
+  {
+   "key": "collector_my_everything",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 2,
+   "icon": {
+    "shape": "fiole_etoiles",
+    "color": "#cfe8f2",
+    "spots": "#5a4ab0"
+   }
+  },
+  {
+   "key": "collector_dangerous_woman",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 3,
+   "icon": {
+    "shape": "masque_lapin",
+    "color": "#34303c",
+    "spots": "#f4a0c8"
+   }
+  },
+  {
+   "key": "collector_sweetener",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 4,
+   "icon": {
+    "shape": "nuage_bocal",
+    "color": "#8fc3e8",
+    "spots": "#ffc890"
+   }
+  },
+  {
+   "key": "collector_thank_u_next",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 5,
+   "icon": {
+    "shape": "bague_diamant",
+    "color": "#bfefff",
+    "spots": "#e8c040"
+   }
+  },
+  {
+   "key": "collector_positions",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 6,
+   "icon": {
+    "shape": "stylo_plume",
+    "color": "#23294a",
+    "spots": "#e8c040"
+   }
+  },
+  {
+   "key": "collector_eternal_sunshine",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 7,
+   "icon": {
+    "shape": "polaroid_efface",
+    "color": "#e6b89a",
+    "spots": "#86b06a"
+   }
+  },
+  {
+   "key": "collector_glinda",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 8,
+   "icon": {
+    "shape": "diademe_bulle",
+    "color": "#f4d8ec",
+    "spots": "#ff7ac0"
+   }
+  },
+  {
+   "key": "collector_petal",
+   "kind": "collector",
+   "stack": 1,
+   "collector": 9,
+   "icon": {
+    "shape": "fleur_cloche",
+    "color": "#d6eef4",
+    "spots": "#d83a4a"
+   }
   }
  ]
 }

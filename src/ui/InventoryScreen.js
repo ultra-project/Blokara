@@ -709,7 +709,8 @@ export class InventoryScreen {
     if (s.trim) extra.push(trimLabel(s.trim));
     if (s.banner?.length) extra.push(s.banner.map((l) => `${PATTERNS[l.p]?.name ?? l.p} ${DYE_NAMES[l.c] ?? l.c}`).join(', '));
     if (it?.bannerPattern) extra.push(`Motif : ${PATTERNS[it.bannerPattern]?.name ?? ''}`);
-    Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil' });
+    if (it?.collector) extra.push(`n° ${it.collector}/9 · aucun pouvoir, juste un souvenir`);
+    Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil', collector: 'Collector' });
     meta.textContent = [kinds[it?.kind] ?? '', max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`, ...extra.filter(Boolean)].join(' · ');
     if ((it?.bundle || it?.kind === 'block') && s.contents?.length) {
       meta.insertAdjacentHTML('beforeend', `<span class="bundle-list">${s.contents.slice(0, 12).map((c) =>

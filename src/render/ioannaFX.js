@@ -12,6 +12,9 @@
 //    des barres verticales qui vibrent sur son passage, la caméra tremble.
 //  - Phase 2 : couronne de carrés rouges et lilas qui jaillit ; rideau (victoire) : feu d'artifice aux
 //    couleurs des neuf biomes, pendant plusieurs secondes ; bulle de Glinda qui éclate : anneau irisé.
+//  - Collector trouvé (src/gameplay/achievements.js) : une vitrine de carrés de verre rose se referme autour du
+//    joueur, s'illumine, puis vole en éclats ; une spirale aux couleurs de l'objet monte, un carillon joue autant
+//    de notes que de collectors réunis. Le neuvième : neuf colonnes aux couleurs des biomes et un bouquet final.
 import * as THREE from 'three';
 import { SOCLES, SCENE_Y } from '../world/IoannaGenerator.js';
 import { BLOCK_DEFS } from '../world/blocks.js';
@@ -24,6 +27,11 @@ const rnd = (a, b) => a + Math.random() * (b - a);
 const hexRgb = (h) => {
   const n = parseInt(h.slice(1), 16);
   return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
+};
+/** Couleur assez claire pour briller dans le ciel (un masque de latex noir donne des éclats gris perle). */
+const bright = (c) => {
+  const l = 0.3 * c[0] + 0.59 * c[1] + 0.11 * c[2];
+  return l >= 0.45 ? c : c.map((v) => v + (1 - v) * (0.45 - l) / (1 - l + 1e-6) * 1.2);
 };
 const SCAN_EVERY = 0.4;
 const RANGE = 96;
@@ -389,6 +397,74 @@ export class IoannaFX {
     this.sound('ioanna:bulle', ioannaChimeSound, { step: 9 }, e);
   }
 
+  onCollector(e) {
+    const ic = getItem(e.id)?.icon ?? { color: '#ffffff', spots: '#ff8fd0' };
+    const main = bright(hexRgb(ic.color)), gem = bright(hexRgb(ic.spots)), pink = [1, 0.56, 0.82], white = [1, 1, 1];
+    const x = e.x, y = e.y, z = e.z;
+    // 1. La vitrine : les douze arêtes d'un cube de verre (2 × 2,6 × 2) arrivent de loin et se posent.
+    const H = 2.6, R = 1.1, edges = [];
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]) edges.push([[sx, 0, sz], [sx, 1, sz]]);
+    for (const yy of [0, 1]) {
+      for (const s of [-1, 1]) { edges.push([[-1, yy, s], [1, yy, s]]); edges.push([[s, yy, -1], [s, yy, 1]]); }
+    }
+    const pts = [];
+    for (const [a, b] of edges) for (let i = 0; i <= 6; i++) {
+      const f = i / 6;
+      pts.push([(a[0] + (b[0] - a[0]) * f) * R, (a[1] + (b[1] - a[1]) * f) * H, (a[2] + (b[2] - a[2]) * f) * R]);
+    }
+    for (const [px, py, pz] of pts) {
+      // Chaque carré part de 5 à 7 blocs et arrive sur son arête en 0,45 s (vitesse = distance / durée, freinée).
+      const a = rnd(0, Math.PI * 2), d = rnd(5, 7), sx0 = x + px + Math.cos(a) * d, sz0 = z + pz + Math.sin(a) * d, sy0 = y + py + rnd(-1, 3);
+      this.sq(sx0, sy0, sz0, (x + px - sx0) / 0.45, (y + py - sy0) / 0.45, (z + pz - sz0) / 0.45, 0.45, 0.16, Math.random() < 0.3 ? white : pink, { flags: FLAG.FADE });
+    }
+    this.sound('ioanna:vitrine', ioannaChimeSound, { step: 2 }, e);
+    // 2. Elle tient, s'illumine : arêtes posées, éclair au centre, colonne de la couleur de l'objet.
+    this.later(0.45, () => {
+      for (const [px, py, pz] of pts) this.sq(x + px, y + py, z + pz, 0, 0, 0, 0.55, 0.18, pink, { flags: FLAG.FADE });
+      this.flash(x, y + H / 2, z, { color: main, s0: 0.4, s1: 2.4, life: 0.5, opacity: 0.7 });
+      this.column(x, y - 0.2, z, { color: gem, w0: 2.2, w1: 0.25, h: 14, life: 1.4, opacity: 0.55 });
+    });
+    // 3. Elle vole en éclats : les carrés partent vers l'extérieur et retombent.
+    this.later(1, () => {
+      for (const [px, py, pz] of pts) {
+        const l = Math.hypot(px, pz) || 1;
+        this.sq(x + px, y + py, z + pz, (px / l) * rnd(3, 6), rnd(1.5, 4.5), (pz / l) * rnd(3, 6), rnd(0.9, 1.4), rnd(0.12, 0.2), Math.random() < 0.5 ? pink : white, { grav: 9, drag: 0.6 });
+      }
+      this.ring(x, y + 0.05, z, { color: pink, r0: 0.6, r1: 7, life: 0.8, h: 0.5, n: 40 });
+      this.shake(0.25);
+    });
+    // 4. Spirale aux couleurs de l'objet, et une note par collector réuni.
+    for (let i = 0; i < 48; i++) {
+      this.later(0.5 + i * 0.022, () => {
+        const a = i * 0.55, r = 0.9 + 0.25 * Math.sin(i * 0.3);
+        this.sq(x + Math.cos(a) * r, y + 0.1 + i * 0.06, z + Math.sin(a) * r, -Math.sin(a) * 0.8, 1.6, Math.cos(a) * 0.8, 0.9, 0.12, i % 3 === 0 ? white : i % 2 ? main : gem, { drag: 1.2 });
+      });
+    }
+    const n = Math.max(1, Math.min(9, e.n ?? 1));
+    for (let i = 0; i < n; i++) this.later(0.55 + i * 0.16, () => this.sound('ioanna:collector', ioannaChimeSound, { step: 4 + i }, e));
+    if (n < (e.total ?? 9)) return;
+    // 5. Collection complète : neuf colonnes aux couleurs des biomes tournent autour du joueur, puis un bouquet.
+    const BIOME_COLORS = SOCLES.map((s) => { const c = keyColors(s.biome); return { metal: bright(c.metal), gem: bright(c.gem) }; });
+    BIOME_COLORS.forEach(({ metal, gem: g }, k) => {
+      this.later(2 + k * 0.18, () => {
+        const a = (k / 9) * Math.PI * 2, px = x + Math.cos(a) * 4, pz = z + Math.sin(a) * 4;
+        this.column(px, y - 0.2, pz, { color: metal, w0: 0.2, w1: 0.9, h: 18, life: 1.8, grow: true });
+        for (let i = 0; i < 14; i++) this.sq(px, y + 0.3, pz, rnd(-1, 1), rnd(3, 7), rnd(-1, 1), rnd(0.8, 1.3), 0.16, i % 2 ? metal : g, { grav: 3 });
+        this.sound('ioanna:collector', ioannaChimeSound, { step: 6 + k }, { x: px, y, z: pz });
+      });
+    });
+    this.later(3.9, () => {
+      this.flash(x, y + 6, z, { color: white, s0: 0.5, s1: 6, life: 0.5 });
+      this.shake(0.6);
+      for (let i = 0; i < 110; i++) {
+        const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), sn = Math.sqrt(1 - u * u), v = rnd(5, 9);
+        const c = BIOME_COLORS[i % 9];
+        this.sq(x, y + 6, z, Math.cos(a) * sn * v, u * v, Math.sin(a) * sn * v, rnd(1.2, 2), rnd(0.2, 0.34), i % 4 === 0 ? white : i % 2 ? c.metal : c.gem, { grav: 4, drag: 1.1 });
+      }
+      for (let i = 0; i < 3; i++) this.later(i * 0.2, () => this.ring(x, y + 0.05, z, { color: [pink, [1, 0.85, 0.3], [0.62, 0.42, 1]][i], r0: 1, r1: 18, life: 1.2, h: 1.2, n: 72 }));
+    });
+  }
+
   // --- Image -------------------------------------------------------------------------------------------
 
   update(dt, center) {
@@ -445,6 +521,7 @@ export function bindIoannaFX(events, fx) {
     events.on('ioanna:whistle', (e) => fx.onWhistle(e)),
     events.on('ioanna:victory', (e) => fx.onVictory(e)),
     events.on('ioanna:pop', (e) => fx.onPop(e)),
+    events.on('collector:found', (e) => fx.onCollector(e)),
   ];
   return () => offs.forEach((f) => f());
 }
