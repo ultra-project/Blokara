@@ -792,6 +792,32 @@ test('poisson : nage dans l\'eau, se débat et meurt hors de l\'eau', () => {
   assert.ok(dry.dead || !entities.mobs.includes(dry), 'asphyxié hors de l\'eau');
 });
 
+test('poisson : ne s\'asphyxie pas dans les algues, le varech et les coraux', () => {
+  // Fond tapissé d'algues et de coraux, colonnes de varech : c'est encore de l'eau pour un poisson.
+  const world = makeWorld({ floor: PIERRE });
+  const plants = [BLOCK.ALGUES, BLOCK.CORAIL_CERVEAU, BLOCK.GORGONE_BULLES];
+  for (let x = -4; x <= 4; x++) for (let z = -4; z <= 4; z++) {
+    for (let y = 1; y <= 4; y++) world.set(x, y, z, EAU);
+    world.set(x, 1, z, plants[(x + z + 8) % plants.length]);
+    if ((x + z) % 3 === 0) for (let y = 1; y <= 3; y++) world.set(x, y, z, BLOCK.VARECH);
+  }
+  const { entities, player } = makeManager(world, { mode: 'creatif' }, { rng: seeded(5) });
+  player.position.set(-40, 1, 0);
+  const fish = [];
+  for (let i = 0; i < 6; i++) fish.push(entities.spawnMob('poisson', -3.5 + i * 1.3, 1.1, (i % 3) - 0.5));
+  const inKelp = entities.spawnMob('poisson', 0.5, 2.2, 0.5); // au milieu d'une colonne de varech
+  run(entities, 30);
+  for (const f of [...fish, inKelp]) {
+    assert.ok(!f.dead && entities.mobs.includes(f), 'toujours vivant');
+    assert.equal(f.hp, 3, 'aucun dégât d\'asphyxie');
+    assert.ok(f.body.inWater, 'compté sous l\'eau');
+  }
+  const body = new Body(0.5, 0.4);
+  body.position.set(1.5, 1, 1.5);
+  body.step(new BlockReader(world));
+  assert.ok(body.inWater, 'algues baignées d\'eau');
+});
+
 test('physique et A* : dalles et barrières d\'après collisionBoxes', () => {
   const SLAB = BLOCK.DALLE_CHENE, FENCE = BLOCK.BARRIERE_CHENE;
   // Formes de test (le chantier construction enregistre les vraies) : dalle basse, poteau de 1,5 bloc.

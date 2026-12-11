@@ -653,7 +653,7 @@ export function spritePixels(num) {
       return p.d;
     }
     case 'champignon_carmin': case 'champignon_biscornu': {
-      // Champignons de la Fournaise : pied clair, chapeau en dôme ; taches orange (biscornu)
+      // Champignons d’ᾍδης : pied clair, chapeau en dôme ; taches orange (biscornu)
       // ou jaunes (carmin), liseré sombre sous le chapeau.
       const carmin = key === 'champignon_carmin';
       const foot = carmin ? [214, 190, 170] : [200, 196, 176];
@@ -2332,7 +2332,7 @@ function blockPixel(def, fi, x, y, color, k, flat = false) {
   if (def.pattern === 'melon' && fi > 0) k *= (x >> 1) % 4 < 2 ? 1.2 : 0.9;
   if (def.pattern === 'hay' && fi > 0 && ((y >> 1) % 8 === 2 || (y >> 1) % 8 === 5)) col = [0.55, 0.22, 0.15];
   if (def.pattern === 'glowstone' || def.pattern === 'magma') k *= hashPix(x >> 2, y >> 2, 31) > 0.5 ? 1.2 : 0.75;
-  // Fournaise.
+  // ᾍδης.
   if (def.pattern === 'netherrack' || def.pattern === 'nylium') k *= hashPix(x >> 2, y >> 2, 41) > 0.5 ? 1.1 : 0.82;
   if (def.pattern === 'nylium' && fi > 0) {
     const edgeY = flat ? 0 : fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2;

@@ -1083,7 +1083,7 @@ export class Player {
    * la source d'eau ou de lave visée. Les liquides ne s'écoulent pas encore.
    */
   useBucket(item) {
-    // Dans la Fournaise, l'eau s'évapore aussitôt (cahier des charges §3.6).
+    // Dans ᾍδης, l'eau s'évapore aussitôt (cahier des charges §3.6).
     if (item.places === 'eau' && this.world.dimension?.waterEvaporates && this.target) {
       const p = this.target.pos.clone().add(this.target.normal);
       events.emit('water:evaporate', { x: p.x + 0.5, y: p.y + 0.5, z: p.z + 0.5 });

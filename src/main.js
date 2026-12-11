@@ -53,6 +53,7 @@ import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { showCurseFlash } from './ui/CurseFlash.js';
 import { Frissons } from './gameplay/frissons.js';
+import { setFireSpread } from './gameplay/fire.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
@@ -211,7 +212,7 @@ scene.add(sky.mesh);
 const clouds = new Clouds(200);
 scene.add(clouds.mesh);
 const postfx = new PostFX(renderer, scene, camera);
-// Ombres et nuages selon la dimension (la Fournaise n'en a pas), puis selon la qualité.
+// Ombres et nuages selon la dimension (ᾍδης n'en a pas), puis selon la qualité.
 const dimShadows = dimension.hasSky || dimension.fixedDay === true;
 const dimClouds = dimension.hasSky || dimension.fixedDay === true;
 
@@ -254,7 +255,7 @@ function completeArrival() {
   if (a.exact) { player.spawnAt(a.x, a.z, a.y); return; }
   if (a.spawn) { player.spawnAt(a.x, a.z); return; }
   // Portail : un portail existant à proximité, sinon on en construit un (du type emprunté).
-  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα, sinon celui de la Fournaise.
+  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα, sinon celui d’ᾍδης.
   const key = a.portalKey ?? (dimensionId === 'ioanna' ? 'portail_ioanna' : 'portail_fournaise');
   const T = portalTypeOf(BLOCK[key.toUpperCase()]) ?? PORTAL_TYPES.fournaise;
   const radius = dimensionId === 'fournaise' ? 16 : 32;
@@ -378,7 +379,7 @@ const weatherFX = dimension.hasSky ? new Weather({
 }) : null;
 weatherFX?.restore(meta?.weather);
 // Animations de blocs : chute du sable et du gravier, casse et pose (render/blockAnimations.js).
-// Ouverture des portails en cinématique (flammes et souffle de la Fournaise, marteau de juge d'Ελίζ).
+// Ouverture des portails en cinématique (flammes et souffle d’ᾍδης, marteau de juge d'Ελίζ).
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
@@ -814,6 +815,7 @@ const options = new Options({
     hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
     minimap.setEnabled(o.showMinimap !== false);
     frissons.setOptions({ screamers: o.screamers !== false });
+    setFireSpread(o.fireSpread !== false);
     screen.fit?.();
     wantedRenderDistance = o.renderDistance;
     if (qualityChoice !== (o.quality ?? 'auto')) {
@@ -914,7 +916,7 @@ let pendingDimension = null; // voyage en cours : dimension d'arrivée
 let pendingArrival = null;   // { x, z, portal } enregistré pour la dimension d'arrivée
 
 /**
- * Voyage vers une autre dimension : position convertie (1 bloc de Fournaise = 8 en surface),
+ * Voyage vers une autre dimension : position convertie (1 bloc d’ᾍδης = 8 en surface),
  * sauvegarde, puis rechargement de la page dans la nouvelle dimension.
  * opts : { portal: true } (chercher ou construire un portail), { exact: true, x, y, z }, { spawn: true }.
  */
@@ -934,7 +936,7 @@ async function travel(target, opts = {}) {
     : back ? { x: back.x, z: back.z, portal: true, portalKey: opts.portalKey }
     : { x: Math.floor(p.x * k) + 0.5, z: Math.floor(p.z * k) + 0.5, portal: !!opts.portal, portalKey: opts.portalKey };
   pendingDimension = target;
-  hud.toast(target === 'surface' ? 'Retour à la surface…' : target === 'fournaise' ? 'Voyage vers la Fournaise…' : `Voyage vers ${to.name}…`);
+  hud.toast(target === 'surface' ? 'Retour à la surface…' : target === 'fournaise' ? 'Voyage vers ᾍδης…' : `Voyage vers ${to.name}…`);
   document.exitPointerLock();
   // Attendre une éventuelle sauvegarde en cours, puis sauvegarder avec la nouvelle dimension.
   while (saving) await new Promise((r) => setTimeout(r, 50));
@@ -1063,7 +1065,7 @@ function frame() {
     cycle.ambient.groundColor.setRGB(0.42, 0.52, 0.38);
     cycle.daylight = 1;
   } else if (!dimension.hasSky) {
-    // Fournaise : ni soleil ni lune, lumière ambiante fixe et chaude.
+    // ᾍδης : ni soleil ni lune, lumière ambiante fixe et chaude.
     cycle.sun.intensity = 0;
     cycle.ambient.intensity = 0.55;
     cycle.ambient.color.setRGB(1.0, 0.55, 0.42);

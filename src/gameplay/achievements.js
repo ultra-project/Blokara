@@ -37,7 +37,7 @@ export const ACHIEVEMENTS = [
   { id: 'sommet', cat: 'exploration', title: 'Toucher les nuages', desc: 'Monter au-dessus du niveau 200.', icon: 'plume' },
   { id: 'voyageur', cat: 'exploration', title: 'Grand voyageur', desc: 'Parcourir 10 km.', icon: 'boussole', goal: 10000, unit: 'm' },
   { id: 'carte', cat: 'exploration', title: 'Cartographe', desc: 'Obtenir une carte.', icon: 'carte' },
-  { id: 'fournaise', cat: 'exploration', title: 'Plongée dans la Fournaise', desc: 'Entrer dans la Fournaise.', icon: 'obsidienne', tier: 'objectif' },
+  { id: 'fournaise', cat: 'exploration', title: 'Plongée dans ᾍδης', desc: 'Entrer dans ᾍδης.', icon: 'obsidienne', tier: 'objectif' },
   { id: 'elise', cat: 'exploration', title: 'Bienvenue à Ελίζ', desc: 'Entrer dans la ville d\'Ελίζ.', icon: 'livre_plume', tier: 'objectif' },
   // Combat
   { id: 'premier_sang', cat: 'combat', title: 'Premier sang', desc: 'Vaincre une créature hostile.', icon: 'epee_bois' },
