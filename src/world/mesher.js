@@ -73,6 +73,8 @@ const FALLING = new Uint8Array(BLOCK_COUNT);    // liquide qui tombe (colonne pl
 const WOOD = new Uint8Array(BLOCK_COUNT);       // essence de bois (motifs planches et portes), 0 = chêne
 const FRONT = new Uint8Array(BLOCK_COUNT).fill(255); // face avant (bouche des fourneaux), 255 = aucune
 const BARREL_AXIS = new Uint8Array(BLOCK_COUNT).fill(255); // tonneau : axe 0 = y, 1 = x, 2 = z ; 255 = pas un tonneau
+const SOUL_VENT = new Uint8Array(BLOCK_COUNT);  // sable des âmes : souffle une colonne de bulles dans l'eau
+const POOL = new Uint8Array(BLOCK_COUNT);       // eau franche (pas un bloc immergé) : la colonne y monte
 const GLASS_FAMILY = new Int16Array(BLOCK_COUNT).fill(-1); // verres et vitres raccordables : n° de famille (bloc de base), −1 = non
 const FLAT_TINT = new Uint8Array(BLOCK_COUNT);  // pas de nuance par colonne (verre, bûches : la texture continue d'un bloc à l'autre)
 /** Essences de bois, dans l'ordre des variantes du shader (TerrainMaterial.js). */
@@ -97,7 +99,9 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   LEAFY[i] = d.pattern === 'leaves' ? 1 : 0;
   AXIS[i] = d.state.axis === 'x' ? 1 : d.state.axis === 'z' ? 2 : 0;
   SOLIDISH[i] = d.solid ? 1 : 0;
+  SOUL_VENT[i] = d.key === 'sable_ames' ? 1 : 0;
   if (d.liquid) {
+    POOL[i] = d.layer === 'lava' ? 0 : 1;
     LIQ[i] = d.layer === 'lava' ? 2 : 1;
     LIQ_H[i] = d.state.falling ? 1 : (8 - (d.state.level ?? 0)) / 9;
     FALLING[i] = d.state.falling ? 1 : 0;
@@ -726,6 +730,7 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
   const solid = makeBuffer();
   const water = makeBuffer();
   const falls = []; // (x, y, z, ±hauteur) du pied de chaque chute : + eau, − lave
+  const vents = []; // (x, y, z, surface, ouvert) de chaque colonne de bulles du sable des âmes
   const ox = cx * S, oz = cz * S;
   gPadded = padded;
   gLight = paddedLight;
@@ -754,6 +759,15 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
           }
           if (!def.liquid) pushModel(solid, def, x, y, z, ox + x, oz + z, tint, light);
           continue;
+        }
+        // Sable des âmes sous l'eau : colonne de bulles jusqu'à la surface (render/bubbleColumns.js).
+        // `surface` : hauteur de l'eau au sommet ; `ouvert` : 1 si l'air est au-dessus, 0 sous un plafond.
+        if (SOUL_VENT[id] === 1 && POOL[at(x, y + 1, z)] === 1) {
+          let k = 1;
+          while (k < 160 && POOL[at(x, y + k + 1, z)] === 1) k++;
+          const top = at(x, y + k, z);
+          const above = at(x, y + k + 1, z);
+          vents.push(ox + x + 0.5, y + 1, oz + z + 0.5, y + k + LIQ_H[top], OCCLUDES[above] === 1 || SOLIDISH[above] === 1 ? 0 : 1);
         }
         const axis = AXIS[id];
         const leafy = LEAFY[id] === 1;
@@ -817,7 +831,7 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
   }
   gPadded = null;
   gLight = null;
-  return { solid: toTyped(solid), water: toTyped(water), falls: new Float32Array(falls) };
+  return { solid: toTyped(solid), water: toTyped(water), falls: new Float32Array(falls), vents: new Float32Array(vents) };
 }
 
 // --- Boîtes ------------------------------------------------------------------------------------
@@ -1559,5 +1573,6 @@ export function transferList(mesh) {
   const out = [];
   for (const part of [mesh.solid, mesh.water]) for (const k in part) out.push(part[k].buffer);
   if (mesh.falls) out.push(mesh.falls.buffer);
+  if (mesh.vents) out.push(mesh.vents.buffer);
   return out;
 }

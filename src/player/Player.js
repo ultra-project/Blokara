@@ -26,6 +26,7 @@ import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fort
 import { SPECIES } from '../entity/species.js';
 import { keybinds } from '../input/keybinds.js';
 import { poleGrip, slideVelocity, hugPoint, POLE_REGRIP } from '../gameplay/rampes.js';
+import { soulColumnDepth, columnLift, COLUMN_RISE, COLUMN_RISE_SNEAK } from '../world/bubbleColumns.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
 const PLUME_FALL = 2.4;            // vitesse de chute sous l'effet plume (blocs/s)
@@ -354,6 +355,11 @@ export class Player {
     this.inWater = feet === BLOCK.EAU || eyes === BLOCK.EAU;
     this.inLava = feet === BLOCK.LAVE || eyes === BLOCK.LAVE;
     this.headInWater = eyes === BLOCK.EAU;
+    // Colonne de bulles du sable des âmes (world/bubbleColumns.js) : hauteur au-dessus du sable, 0 = hors colonne.
+    const get = (this.lookup ??= (gx, gy, gz) => this.world.getBlock(gx, gy, gz));
+    this.bubbleColumn = this.inLiquid && !this.inLava
+      ? soulColumnDepth(get, bx, Math.floor(y + 0.3), bz) || soulColumnDepth(get, bx, Math.floor(y + 1.2), bz)
+      : 0;
     this.headInLava = eyes === BLOCK.LAVE;
     // Étouffement : seulement si l'œil est vraiment dans une boîte de collision du bloc (sous une
     // dalle haute, dans l'encadrement d'une porte ouverte, contre une lanterne… on respire).
@@ -451,7 +457,7 @@ export class Player {
       if (this.isAction('sneak')) vy -= speed * 0.75;
       this.velocity.y += (vy - this.velocity.y) * k;
     } else if (this.isAction('jump')) {
-      if (this.inLiquid) this.velocity.y = Math.min(this.velocity.y + 16 * dt, 4);
+      if (this.inLiquid) { if (!(this.bubbleColumn > 0)) this.velocity.y = Math.min(this.velocity.y + 16 * dt, 4); }
       else if (this.onGround) {
         this.velocity.y = JUMP_SPEED * jumpFactor(this.vitals);
         this.onGround = false;
@@ -512,7 +518,10 @@ export class Player {
       this.boostTime = Math.max(0, (this.boostTime ?? 0) - dt);
       glideStep(this.velocity, this.yaw, this.pitch, dt, this.boostTime > 0);
     } else if (!this.flying && !this.pole) {
-      if (this.inLiquid) {
+      if (this.bubbleColumn > 0) {
+        // Les bulles portent vers la surface ; accroupi, on se laisse monter doucement.
+        this.velocity.y = columnLift(this.velocity.y, dt, this.sneaking ? COLUMN_RISE_SNEAK : COLUMN_RISE);
+      } else if (this.inLiquid) {
         this.velocity.y = Math.max(this.velocity.y - 6 * dt, -3.5);
       } else {
         this.velocity.y -= GRAVITY * dt;
@@ -1183,6 +1192,7 @@ export class Player {
       difficulty: this.difficulty,
       headInWater: this.headInWater,
       inWater: this.inWater,
+      inBubbles: this.bubbleColumn > 0, // les bulles du sable des âmes redonnent de l'air
       inLava: this.inLava,
       inFire: this.inFire,
       inSolid: this.headInSolid,

@@ -163,7 +163,8 @@ export class Vitals {
     } else t.starve = 0;
 
     // Oxygène : 15 s, puis 2 PV par seconde.
-    if (env.headInWater && !breathes) {
+    // Dans une colonne de bulles du sable des âmes, on respire les bulles : l'oxygène remonte.
+    if (env.headInWater && !breathes && !env.inBubbles) {
       // Apnée (casque enchanté) : l'oxygène baisse moins vite.
       this.air = Math.max(0, this.air - dt / (1 + (env.apnea ?? 0)));
       if (this.air <= 0) {

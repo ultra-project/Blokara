@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { SOLID, LIQUID, IS_LAVA } from './blockReader.js';
 import { collisionBoxes, FULL } from '../world/behaviors.js';
+import { soulColumnDepth, columnLift, COLUMN_RISE } from '../world/bubbleColumns.js';
 
 export const TICK = 0.05;       // 1 tick = 1/20 s (cahier des charges §2.4)
 const GRAVITY = 32;             // blocs/s², comme le joueur
@@ -27,6 +28,7 @@ export class Body {
     this.onGround = false;
     this.inWater = false;
     this.inLava = false;
+    this.inBubbles = false;     // porté par une colonne de bulles du sable des âmes
     this.hitWall = false;       // bloqué horizontalement pendant ce tick
     this.floats = true;         // remonte à la surface de l'eau
     this.swimmer = false;       // poisson : ni flottaison ni gravité dans l'eau
@@ -89,7 +91,16 @@ export class Body {
     this.inWater = LIQUID[feet] === 1 || LIQUID[chest] === 1;
     this.inLava = IS_LAVA[feet] === 1 || IS_LAVA[chest] === 1;
 
-    if (this.inWater) {
+    // Colonne de bulles du sable des âmes : elle emporte tout vers la surface (les nageurs y résistent un peu).
+    this.inBubbles = this.inWater && reader.lookup !== undefined
+      && soulColumnDepth(reader.lookup, bx, Math.floor(p.y + (LIQUID[feet] === 1 ? 0.1 : this.height * 0.55)), bz) > 0;
+
+    if (this.inBubbles) {
+      v.y = columnLift(v.y, dt, this.swimmer ? COLUMN_RISE * 0.45 : COLUMN_RISE);
+      v.x *= 0.9;
+      v.z *= 0.9;
+      this.fallPeak = p.y;
+    } else if (this.inWater) {
       if (this.swimmer) {
         // Nageur : l'eau le porte, il ne monte ni ne descend sans le vouloir.
         v.y *= 0.9;
