@@ -39,6 +39,7 @@ import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
 import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
+import { HammerSmashes, bindHammerSmashes } from './render/hammerSmash.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
 import { PoleSlideFX } from './render/poleSlideFX.js';
 import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
@@ -217,7 +218,7 @@ const dimClouds = dimension.hasSky || dimension.fixedDay === true;
 // --- Monde & joueur ----------------------------------------------------------
 const world = new World(scene, { seed, renderDistance, storage: chunkStorage, savedChunks: dimChunks, dimension: dimensionId });
 const player = new Player(camera, world, renderer.domElement);
-scene.add(player.highlight, player.crack);
+scene.add(player.highlight, player.crack, player.crackArea);
 // Vues (1re personne, 3e personne de dos et de face), main à l'écran, champ de vision du sprint.
 const view = new PlayerView({ renderer, scene, camera, player, world, cycle });
 view.overlayPass = postfx.addOverlay(view.handScene, view.handCamera);
@@ -384,6 +385,9 @@ bindBlockAnimations(events, blockAnims);
 // Arbres abattus à la hache : bascule, impact, éclatement en cubes (render/treeFall.js).
 const treeFalls = new TreeFalls({ scene, world, particles: fx.particles, cycle, events, eye: () => player.eye ?? camera.position });
 bindTreeFalls(events, treeFalls);
+// Coup de marteau (3 × 3) : éclair de tuiles, onde de choc carrée, éclats texturés (render/hammerSmash.js).
+const hammerSmashes = new HammerSmashes({ scene, world, particles: fx.particles, frags: treeFalls, eye: () => player.eye ?? camera.position });
+bindHammerSmashes(events, hammerSmashes);
 // Tables d'enchantement : livre flottant, sceau de runes, transe quand on enchante (render/enchantTable.js).
 const enchantTables = new EnchantTables({
   scene, world: () => player.world ?? world, particles: fx.particles, cycle,
@@ -538,7 +542,7 @@ boot.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), potionFX.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), ...hammerSmashes.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), potionFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -1078,6 +1082,7 @@ function frame() {
   if (readyTime !== null) frissons.update(dt);
   blockAnims.update(dt);
   treeFalls.update(dt);
+  hammerSmashes.update(dt);
   enchantTables.update(dt);
   beaconBeams.update(dt);
   shellBoxes.update(dt);
@@ -1257,4 +1262,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, hammerSmashes, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

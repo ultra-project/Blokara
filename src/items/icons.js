@@ -22,6 +22,11 @@ const MASKS = {
     '................', '...ooooooooo....', '..oHhhhhhhhDo...', '...oDDoooDDDo...', '.......osSoDo...',
     '......osSo.oo...', '.....osSo.......', '....osSo........', '...osSo.........', '..osSo..........',
     '.osSo...........', '.oSo............', '..o.............', '................', '................', '................'],
+  // Marteau : lourde tête carrée posée en travers du manche (face de frappe éclairée en haut à gauche).
+  hammer: [
+    '................', '.......oo.......', '......owHo......', '.....owhDHo.....', '....owhDhhHo....',
+    '....oDDhhhhHo...', '.....oDDhhhhHo..', '......oDDhhDhDo.', '......osDDDhDo..', '.....osSoDDDo...',
+    '....osSo.oDo....', '...osSo...o.....', '..osSo..........', '.osSo...........', '.oSo............', '..o.............'],
   shovel: [
     '................', '..........ooo...', '.........oHhho..', '........oHhhDo..', '........ohhDDo..',
     '.......osoDDo...', '......osSooo....', '.....osSo.......', '....osSo........', '...osSo.........',

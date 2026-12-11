@@ -1,0 +1,101 @@
+{
+ "_comment": "Marteaux : une tête pleine de cinq matériaux, creusée pour le manche qui la traverse. Ils cassent un carré de 3 × 3 face au joueur (gameplay/marteau.js). Le marteau en équitine s'obtient à la table de forge, depuis celui en diamant.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "XXX",
+    "X|X",
+    " | "
+   ],
+   "key": {
+    "X": "#planches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X|X",
+    " | "
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X|X",
+    " | "
+   ],
+   "key": {
+    "X": "lingot_cuivre",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X|X",
+    " | "
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X|X",
+    " | "
+   ],
+   "key": {
+    "X": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X|X",
+    " | "
+   ],
+   "key": {
+    "X": "diamant",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_diamant",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [],
+ "smelting": [],
+ "fuels": {
+  "marteau_bois": 1
+ }
+}
