@@ -4,6 +4,7 @@ import { PATTERNS, BLOCK_COUNT } from '../world/blocks.js';
 import { SPRITE_TILE, SPRITE_COUNT } from '../world/mesher.js';
 import { spritePixels } from '../items/icons.js';
 import { EXPLOSIVE_GLSL } from '../items/explosiveTexture.js';
+import { LOG_WOODS } from '../world/logWoods.js';
 import { texAtlasPixels, texAtlasSize, TEX_VARIANT, TEX_ROLES, TEX_DRAWS } from '../world/blockTextures.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
@@ -189,6 +190,48 @@ const GLSL_FRAG_COMMON = /* glsl */ `
     return false;
   }
   /**
+   * Verre raccordé (mesher.js, GLASS_CONNECTED) : masque des voisins du même verre dans le plan de la face,
+   * −1 si la face n'est pas raccordée. Le code voyage dans les coordonnées de sprite (inutiles aux cubes).
+   */
+  float glassMask(vec2 spr) {
+    vec2 uv = floor(spr * 16.0 + 0.5);
+    float c = uv.x + 64.0 * uv.y;
+    return c > 255.5 ? c - 256.0 : -1.0;
+  }
+  bool glassBit(float m, float bit) { return mod(floor(m / bit + 0.01), 2.0) > 0.5; }
+  /**
+   * Pixel d'une grande vitre : 0 ajouré, 1 cadre clair (haut, gauche), 2 cadre sombre (bas, droite),
+   * 3 reflet vif, 4 reflet doux, 5 et 6 liseré intérieur (verre teinté). Le cadre n'existe que sur les bords
+   * libres (et aux coins rentrants) ; les reflets sont tracés en coordonnées monde : de longues diagonales qui
+   * traversent la vitre d'un bloc à l'autre, comme sur une vraie baie vitrée.
+   */
+  float glassKind(vec2 p, vec2 plane, float m, bool inner) {
+    bool cL = glassBit(m, 1.0), cR = glassBit(m, 2.0), cD = glassBit(m, 4.0), cU = glassBit(m, 8.0);
+    if ((p.x == 0.0 && !cL) || (p.y == 15.0 && !cU)) return 1.0;
+    if ((p.x == 15.0 && !cR) || (p.y == 0.0 && !cD)) return 2.0;
+    // Coins rentrants (vitre en L) : un pixel de cadre là où la diagonale manque.
+    if (p.x == 0.0 && p.y == 0.0 && !glassBit(m, 16.0)) return 1.0;
+    if (p.x == 15.0 && p.y == 0.0 && !glassBit(m, 32.0)) return 2.0;
+    if (p.x == 0.0 && p.y == 15.0 && !glassBit(m, 64.0)) return 1.0;
+    if (p.x == 15.0 && p.y == 15.0 && !glassBit(m, 128.0)) return 1.0;
+    if (inner) {
+      bool spanY = (p.y >= 2.0 || cD) && (p.y <= 13.0 || cU);
+      bool spanX = (p.x >= 2.0 || cL) && (p.x <= 13.0 || cR);
+      if ((p.x == 2.0 && !cL && spanY) || (p.y == 13.0 && !cU && spanX)) return 5.0;
+      if ((p.x == 13.0 && !cR && spanY) || (p.y == 2.0 && !cD && spanX)) return 6.0;
+    }
+    // Reflets : bandes en diagonale tous les 40 pixels (2,5 blocs), coupées en longs tronçons au hasard.
+    vec2 w = floor(plane * 16.0);
+    float d = w.y - w.x, s = w.x + w.y;
+    float band = floor(d / 40.0), k = d - 40.0 * band;
+    if (k < 1.5 && hash21(vec2(band, floor(s / 26.0)) + 3.7) > 0.42) return k < 0.5 ? 3.0 : 4.0;
+    if (k > 6.5 && k < 7.5 && hash21(vec2(band, floor(s / 10.0)) + 9.1) > 0.55) return 4.0;
+    return 0.0;
+  }
+  bool glassInner(float pat, float variant) {
+    return pat == P_NONE && variant >= ${TEX_VARIANT}.0 && blockTexA(variant, 0.0, vec2(2.0, 12.0)) > 0.5;
+  }
+  /**
    * Pixel transparent d'un motif « cutout » ? (même test pour le rendu et pour les ombres)
    * face : type de face (0..3), variant : variante (voir l'en-tête).
    */
@@ -211,6 +254,8 @@ const GLSL_FRAG_COMMON = /* glsl */ `
     }
     vec2 plane = facePlane(wpos - n * 0.01, n);
     vec2 p = floor(fract(plane) * 16.0);
+    float gm = glassMask(vSprite);
+    if (gm >= 0.0) return glassKind(p, plane, gm, glassInner(pat, variant)) < 0.5;
     if (pat == P_NONE && variant >= ${TEX_VARIANT}.0) return blockTexA(variant, blockTexDraw(wpos, n), p) < 0.5;
     if (pat == P_LEAVES) return hash21(floor(plane * 16.0) / 16.0 + 31.7) > 0.84;
     if (pat == P_GLASS) return variant < 0.5 && !glassPixel(p);
@@ -241,6 +286,143 @@ const GLSL_FRAG_COMMON = /* glsl */ `
 `;
 
 /** Couleurs des livres de la bibliothèque (choisies au hasard par pixel de colonne). */
+/**
+ * Bûches (motif 'log') : écorce et cernes. Tout est tracé en pixels du monde (16 par bloc) : deux bûches
+ * empilées, ou couchées bout à bout, forment un seul tronc dont les sillons, plaques et lenticelles se
+ * poursuivent d'un bloc à l'autre. Variante = 4 × n° de bois (world/logWoods.js) + 2 × tout écorce + fil tourné.
+ */
+const LOG_WOOD_COUNT = Math.max(1, LOG_WOODS.length);
+const LOG_WOOD_LIST = (LOG_WOODS.length ? LOG_WOODS : [{ bark: [0.42, 0.29, 0.17], style: 0 }])
+  .map((w) => `vec4(${w.bark.map((c) => c.toFixed(4)).join(', ')}, ${w.style.toFixed(1)})`).join(',\n    ');
+const GLSL_LOGS = /* glsl */ `
+  const vec4 LOG_WOODS[${LOG_WOOD_COUNT}] = vec4[${LOG_WOOD_COUNT}](
+    ${LOG_WOOD_LIST}
+  );
+  vec4 logWood(float i) { return LOG_WOODS[int(clamp(i, 0.0, ${LOG_WOOD_COUNT - 1}.0))]; }
+
+  // Chêne, érable, saule… : crêtes liégeuses séparées par des sillons profonds qui serpentent le long du
+  // tronc ; les crêtes se cassent en plaques, plus claires sur l'arête éclairée.
+  float barkFurrowed(float a, float s) {
+    float wa = a + (valueNoise(vec2(s * 0.085, a * 0.06)) - 0.5) * 6.0 + (valueNoise(vec2(s * 0.31, a * 0.2 + 7.0)) - 0.5) * 1.4;
+    float r = floor(wa / 5.0), q = wa - r * 5.0;
+    float ph = hash21(vec2(r, 3.3)) * 17.0;
+    float seg = floor((s + ph) / 10.0), sq = s + ph - seg * 10.0;
+    float d = q < 1.0 ? 0.42 : q < 1.8 ? 0.66 : q < 3.4 ? 0.98 : q < 4.3 ? 1.1 : 0.9;
+    d *= 0.88 + 0.24 * hash21(vec2(r, seg) + 4.1);
+    if (sq < 1.0 && q > 1.4 && hash21(vec2(r, seg) + 8.7) > 0.3) d *= 0.6;       // cassure entre deux plaques
+    else if (sq < 2.0 && q > 1.4 && q < 3.4) d *= 1.06;                           // bord relevé de la plaque
+    return d * mix(0.93, 1.07, hash21(vec2(a, s) + 0.5));
+  }
+  // Épicéa, acacia : écailles qui se chevauchent en quinconce ; le bas de chaque écaille fait de l'ombre.
+  float barkPlated(float a, float s) {
+    float c = floor(a / 4.0), qx = a - c * 4.0;
+    float off = floor(hash21(vec2(c, 1.7)) * 7.0);
+    float row = floor((s + off) / 6.0), qy = s + off - row * 6.0;
+    float d = 0.82 + 0.3 * hash21(vec2(c, row) + 2.3);
+    if (qy < 1.0) d *= 0.5;
+    else if (qy < 2.0) d *= 0.8;
+    else if (qy > 4.5) d *= 1.12;
+    if (qx < 1.0) d *= 0.72;
+    else if (qx > 2.5) d *= 1.05;
+    return d * mix(0.94, 1.06, hash21(vec2(a, s) + 1.5));
+  }
+  // Bouleau : écorce claire et mate, lenticelles noires en tirets horizontaux, grandes cicatrices sombres.
+  float barkBirch(float a, float s, out float scar) {
+    float d = 0.95 + 0.07 * valueNoise(vec2(a * 0.35, s * 0.05)) + 0.03 * hash21(vec2(a, s));
+    float sh = floor(hash21(vec2(s, 5.1)) * 8.0);
+    float seg = floor((a + sh) / 7.0), qa = a + sh - seg * 7.0;
+    float len = 2.0 + floor(hash21(vec2(seg, s) + 6.2) * 3.0);
+    scar = 0.0;
+    if (hash21(vec2(seg, s) + 1.9) > 0.8 && qa < len) { d = 0.34; scar = 0.5; }
+    // Cicatrices : taches noires étirées en travers du tronc, plus sombres au cœur.
+    float n = valueNoise(vec2(a * 0.16 + 3.0, s * 0.26));
+    float m = valueNoise(vec2(a * 0.09 + 11.0, s * 0.045));
+    if (n * 0.55 + m * 0.45 > 0.72) { d = 0.17 + 0.06 * hash21(vec2(a, s) + 2.0); scar = 1.0; }
+    else if (n * 0.55 + m * 0.45 > 0.67) { d = min(d, 0.55); scar = 0.5; }
+    return d;
+  }
+  // Cerisier, peuplier : écorce lisse et satinée, rangées de lenticelles claires en travers du tronc.
+  float barkSmooth(float a, float s) {
+    float d = 0.9 + 0.14 * valueNoise(vec2(a * 0.45, s * 0.035)) + 0.04 * hash21(vec2(a, s));
+    float ph = floor(hash21(vec2(floor(s / 7.0), 4.4)) * 3.0);
+    if (mod(s + ph, 7.0) < 1.0) {
+      float seg = floor((a + s * 3.0) / 3.0);
+      if (hash21(vec2(seg, s) + 7.7) > 0.45) d *= mod(a, 3.0) < 2.0 ? 1.22 : 0.85;
+    }
+    if (mod(s + ph, 7.0) > 0.5 && mod(s + ph, 7.0) < 1.5) d *= 0.93;
+    return d;
+  }
+  // Bois écorcé : fibres longues dans le sens du tronc, veines plus sombres, rares nœuds.
+  float woodStripped(float a, float s) {
+    float d = 0.9 + 0.16 * valueNoise(vec2(a * 0.6, s * 0.04));
+    float lane = floor(hash21(vec2(a, 2.2)) * 11.0);
+    if (hash21(vec2(a, floor((s + lane) / 13.0)) + 3.3) > 0.78) d *= 0.86;
+    vec2 kc = floor(vec2(a / 14.0, s / 26.0));
+    if (hash21(kc + 5.5) > 0.72) {
+      vec2 c = kc * vec2(14.0, 26.0) + vec2(4.0, 8.0) + floor(vec2(hash21(kc + 1.1) * 6.0, hash21(kc + 2.2) * 10.0));
+      vec2 k = (vec2(a, s) - c) / vec2(1.6, 2.6);
+      float r = length(k);
+      if (r < 0.7) d *= 0.5; else if (r < 1.5) d *= 0.74; else if (r < 2.2 && abs(k.x) < 1.2) d *= 0.9;
+    }
+    return d * mix(0.95, 1.05, hash21(vec2(a, s) + 0.3));
+  }
+  // Botte de bambou : tiges de 4 pixels serrées, nœuds en anneau à des hauteurs propres à chaque tige.
+  float barkBamboo(float a, float s) {
+    float c = floor(a / 4.0), qx = a - c * 4.0;
+    float off = floor(hash21(vec2(c, 9.9)) * 16.0);
+    float node = mod(s + off, 16.0);
+    float d = (0.86 + 0.18 * hash21(vec2(c, 0.7))) * (qx < 1.0 ? 0.6 : qx < 2.0 ? 1.14 : qx < 3.0 ? 1.0 : 0.86);
+    if (node < 1.0) d *= 0.68; else if (node < 2.0) d *= 1.16;
+    return d * mix(0.96, 1.04, hash21(vec2(a, s)));
+  }
+  /** Écorce d'une sorte donnée (BARK, logWoods.js) ; scar > 0 : pixel noir du bouleau (garde sa couleur). */
+  float logBark(float style, float a, float s, out float scar) {
+    scar = 0.0;
+    if (style < 0.5) return barkFurrowed(a, s);
+    if (style < 1.5) return barkPlated(a, s);
+    if (style < 2.5) return barkBirch(a, s, scar);
+    if (style < 3.5) return barkSmooth(a, s);
+    if (style < 4.5) return woodStripped(a, s);
+    return barkBamboo(a, s);
+  }
+  /**
+   * Bout coupé : cernes de croissance un peu décentrés et ondulés, bois de cœur plus sombre, aubier clair,
+   * moelle, fente de séchage ; écorce d'un pixel tout autour (ou bois plus sombre si la bûche est écorcée).
+   */
+  vec3 logEnd(vec3 wood, vec4 info, vec2 p, vec2 cell) {
+    float style = info.a;
+    vec3 bark = info.rgb;
+    float h = hash21(cell + 0.37);
+    if (style > 4.5) {
+      // Bambou : tiges coupées vues par le bout, creuses.
+      vec2 q = mod(p, 4.0);
+      float r = length(q + 0.5 - 2.0);
+      if (r > 1.9) return wood * 0.55;
+      return r < 0.9 ? wood * 0.5 : wood * (r > 1.45 ? 0.82 : 1.05);
+    }
+    float edge = min(min(p.x, p.y), min(15.0 - p.x, 15.0 - p.y));
+    if (edge < 0.5) {
+      float g = mix(0.85, 1.12, hash21(p + cell * 3.1));
+      return style > 3.5 ? wood * 0.78 * g : bark * g;
+    }
+    vec2 c = vec2(8.0) + (vec2(h, hash21(cell + 5.1)) - 0.5) * 1.6;
+    vec2 q = p + 0.5 - c;
+    float ang = atan(q.y, q.x);
+    float r = length(q) + (valueNoise(vec2(ang * 1.3 + h * 20.0, 0.5)) - 0.5) * 1.3;
+    float ringW = 1.5 + 0.4 * hash21(cell + 2.9);
+    float t = fract(r / ringW);
+    float d = t < 0.34 ? 0.8 : 1.0;                                   // bois d'été, plus dense et sombre
+    vec3 w = r < 3.6 ? wood * vec3(0.9, 0.84, 0.8) : wood;           // bois de cœur
+    if (edge < 1.5) { w = mix(wood, vec3(1.0), 0.08); d = 1.04; }     // aubier clair sous l'écorce
+    if (r < 0.9) d = 0.62;                                            // moelle
+    // Fente de séchage : un rayon sombre, du cœur vers l'écorce, sur une bûche sur deux.
+    float ca = h * 6.2832 - 3.1416;
+    float da = abs(mod(ang - ca + 3.1416, 6.2832) - 3.1416);
+    if (hash21(cell + 7.3) > 0.45 && r > 1.4 && r < 6.2 && da * length(q) < 0.55) d = 0.55;
+    return w * d * mix(0.95, 1.05, hash21(p + cell * 1.7));
+  }
+`;
+
 const GLSL_BOOKS = /* glsl */ `
   vec3 bookColor(float h) {
     if (h < 0.2) return vec3(0.55, 0.16, 0.14);
@@ -391,7 +573,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         }
       `);
   };
-  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v5' + key;
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v6' + key;
   material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
     if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
   };
@@ -428,6 +610,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         ${GLSL_NOISE}
         ${GLSL_LIGHT}
         ${GLSL_FRAG_COMMON}
+        ${GLSL_LOGS}
         ${GLSL_BOOKS}
         ${EXPLOSIVE_GLSL}
         ${GLSL_WEATHER_PARS}
@@ -1922,7 +2105,18 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           vec3 col = diffuseColor.rgb;
           float detail = mix(0.9, 1.1, grain);
 
-          if (bPat == P_NONE && bVar >= ${TEX_VARIANT}.0) {
+          float gMask = bFace < 2.5 ? glassMask(vSprite) : -1.0;
+          if (gMask >= 0.0) {
+            // Grande vitre (verre raccordé) : cadre sur les bords libres, reflets continus d'un bloc à l'autre.
+            float kind = glassKind(p, plane, gMask, glassInner(bPat, bVar));
+            vec3 g = diffuseColor.rgb;
+            col = kind < 1.5 ? mix(g, vec3(1.0), 0.6)
+                : kind < 2.5 ? mix(g * 1.06, vec3(1.0), 0.15)
+                : kind < 3.5 ? mix(g, vec3(1.0), 0.9)
+                : kind < 4.5 ? mix(g, vec3(1.0), 0.62)
+                : kind < 5.5 ? mix(g, vec3(1.0), 0.25) : g * 0.9;
+            detail = 1.0;
+          } else if (bPat == P_NONE && bVar >= ${TEX_VARIANT}.0) {
             // Texture peinte (world/blockTextures.js) : un des 4 tirages, choisi par bloc et par face.
             col = blockTexel(bVar, blockTexDraw(vWorldPos, vFaceNormal), p);
             detail = 1.0;
@@ -1983,11 +2177,22 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             col = mix(host * hostDetail, col * mix(0.85, 1.15, grain), nug);
             detail = 1.0;
           } else if (bPat == P_LOG) {
-            // Variante 1 : bûche couchée, l'écorce suit l'autre axe du plan.
-            float along = bVar == 1.0 ? texel.y : texel.x;
-            float across = bVar == 1.0 ? cell.x : cell.y;
-            if (bFace == 2.0) detail = 0.8 + 0.4 * hash21(vec2(along, across));
-            else detail = 0.9 + 0.12 * sin(length(f - 0.5) * 28.0);
+            // Écorce en pixels du monde (continue d'un bloc à l'autre) ; bouts : cernes. Fil tourné : bûche couchée.
+            float rot = mod(bVar, 2.0);
+            float allBark = mod(floor(bVar / 2.0 + 0.01), 2.0);
+            vec4 lw = logWood(floor(bVar / 4.0 + 0.01));
+            if (bFace == 2.0 || allBark > 0.5) {
+              vec2 w = mod(floor(plane * 16.0), 4096.0);
+              float a = rot > 0.5 ? w.y : w.x, s = rot > 0.5 ? w.x : w.y;
+              float scar;
+              detail = logBark(lw.a, a, s, scar);
+              // Bouleau : marques noires (couleur propre, pas un simple assombrissement du blanc).
+              if (scar > 0.75) { col = vec3(0.12, 0.11, 0.1); detail = mix(0.85, 1.15, grain); }
+              else if (scar > 0.25) { col = mix(col, vec3(0.22, 0.2, 0.19), 0.75); detail = mix(0.9, 1.05, grain); }
+            } else {
+              col = logEnd(col, lw, p, cell);
+              detail = 1.0;
+            }
           } else if (bPat == P_PLANKS) {
             detail = planks(plane, p, cell, bVar, grain);
           } else if (bPat == P_LEAVES) {
@@ -3001,7 +3206,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v9' + key;
+  material.customProgramCacheKey = () => 'blokara-terrain-v10' + key;
   material.userData.uniforms = uniforms;
   return material;
 }
