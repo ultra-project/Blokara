@@ -19,7 +19,7 @@ import { t } from '../i18n.js';
 
 export const SUMMON_TICKS = 110;            // 5,5 s de cérémonie entre la neuvième clé et l'entrée de la Diva
 export const STAGE_CENTER = { x: 0.5, y: SCENE_Y + 1, z: 0.5 };
-const NONNA_COOLDOWN = 20 * 60 * 20;        // un repas par jour de jeu (20 min)
+const NONNA_COOLDOWN = 30 * 60 * 20;        // un repas par jour de jeu (30 min)
 const EX_LESSONS = [
   { lesson: 'l’amour', gift: { id: 'colorant_rose', count: 2 } },
   { lesson: 'la patience', gift: { id: 'livre', count: 1 } },

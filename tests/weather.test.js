@@ -70,6 +70,14 @@ test('le cycle naturel alterne temps clair et intempéries, avec des orages', ()
   assert.deepEqual([...states].sort(), ['clair', 'orage', 'pluie']);
   assert.ok(wetMax > 0.9, 'le sol finit trempé');
   assert.ok(DURATIONS.clear[0] > DURATIONS.rain[0], 'le beau temps dure plus longtemps que la pluie');
+  assert.ok(DURATIONS.clear[0] >= 20 * 60, 'au moins 20 minutes de beau temps entre deux pluies');
+});
+
+test('il pleut rarement : une averse pour plusieurs dizaines de minutes de beau temps', () => {
+  const w = new WeatherState({ rng: seq(3) });
+  let clear = 0;
+  for (let t = 0; t < 60 * 60 * 10; t++) { w.update(1, { daylight: 1 }); if (w.state === 'clair') clear++; }
+  assert.ok(clear / (60 * 60 * 10) > 0.7, `beau temps ${Math.round(clear / 360)} % du temps`);
 });
 
 test('éclairs seulement pendant l\'orage, à quelques secondes d\'intervalle', () => {

@@ -11,7 +11,9 @@ import { registerScheduledTick, registerRandomTick, useBlock, blockBroken, rando
 import { liquidBlock, isWater, isLiquidSource, WATER_TICK_RATE, LAVA_TICK_RATE } from '../src/world/simulation.js';
 import {
   setSimulationContext, isMoist, isMature, dropsOf, matureBonus, dayTicks, trample, CROPS,
+  isWatered, isRainWatered, RAIN_WATERING,
 } from '../src/gameplay/simulation-hooks.js';
+import { weatherRef } from '../src/gameplay/weather.js';
 import { blockDrops, findRecipe, smeltResult } from '../src/gameplay/crafting.js';
 import { DAY_LENGTH } from '../src/render/DayCycle.js';
 
@@ -325,6 +327,29 @@ function makeField({ wet = true } = {}) {
   if (wet) world.setBlock(11, FLOOR, 8, BLOCK.EAU);
   return world;
 }
+
+test('moins de pluie, cultures plus rapides : la pluie arrose les champs à ciel ouvert', () => {
+  assert.equal(CROPS.culture_ble.chance, 1 / 2, 'le blé pousse une fois et demie plus vite qu\'avant (1/3)');
+  assert.ok(Object.values(CROPS).every((c) => c.chance >= 1 / 4));
+
+  const field = makeField({ wet: false });
+  field.getSkyLight = () => 15; // champ à ciel ouvert
+  const saved = weatherRef.current;
+  try {
+    weatherRef.current = null;
+    assert.equal(isWatered(field, 8, FLOOR, 8), false, 'sans eau ni pluie, le champ est sec');
+    weatherRef.current = { wet: RAIN_WATERING + 0.2 };
+    assert.equal(isRainWatered(field, 8, FLOOR, 8), true, 'sol mouillé par l\'averse');
+    assert.equal(isWatered(field, 8, FLOOR, 8), true);
+    weatherRef.current = { wet: RAIN_WATERING / 2 };
+    assert.equal(isWatered(field, 8, FLOOR, 8), false, 'le sol a séché');
+    weatherRef.current = { wet: 1 };
+    field.getSkyLight = () => 12;
+    assert.equal(isWatered(field, 8, FLOOR, 8), false, 'sous un toit, la pluie n\'arrose pas');
+  } finally {
+    weatherRef.current = saved;
+  }
+});
 
 test('terre labourée : humide à 4 blocs d\'eau, redevient terre si elle est sèche et vide', () => {
   const wet = makeField();

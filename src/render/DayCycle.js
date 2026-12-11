@@ -1,7 +1,8 @@
 import * as THREE from 'three';
 
-// Une journée = 20 minutes réelles = 24 000 ticks (cahier des charges §10.1).
-export const DAY_LENGTH = 1200;
+// Une journée = 30 minutes réelles = 24 000 ticks (allongée de moitié par rapport aux 20 minutes
+// du cahier des charges §10.1 : on profite plus longtemps de la lumière).
+export const DAY_LENGTH = 1800;
 
 const ZENITH_DAY = new THREE.Color(0x2f6fd6);
 const ZENITH_SUNSET = new THREE.Color(0x3a3f8a);
