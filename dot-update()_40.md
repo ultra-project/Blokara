@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L135"
+community: "beaconBeams.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/beaconBeamsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_5]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "items.js"
+community: "survie.test.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/survietestjs
 ---
 
 # SIZES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

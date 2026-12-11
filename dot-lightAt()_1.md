@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "BannerCloth"
-location: "L44"
+community: "BlockAnimations"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/BlockAnimations
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

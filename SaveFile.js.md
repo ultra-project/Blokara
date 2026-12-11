@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "SaveFile.js"
+community: "WorldStorage.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/WorldStoragejs
 ---
 
 # SaveFile.js
@@ -32,4 +32,4 @@ tags:
 - [[unpackSave()]] - `imports` [EXTRACTED]
 - [[worldsToImport()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

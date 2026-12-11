@@ -1,18 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/weather.test.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "Weather.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Weatherjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_3]] - `calls` [INFERRED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [INFERRED]
+- [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

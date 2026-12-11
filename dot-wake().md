@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-update()_41]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 - [[bedRespawnSpot()]] - `calls` [EXTRACTED]
 

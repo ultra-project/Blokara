@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "TreeFalls"
-location: "L198"
+community: "TrialFX"
+location: "L547"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/TrialFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-prime()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[terrainGeometry()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/TrialFX

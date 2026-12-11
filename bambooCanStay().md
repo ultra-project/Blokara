@@ -2,7 +2,7 @@
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L246"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # bambooCanStay()
 
 ## Connections
-- [[keyAt()]] - `calls` [EXTRACTED]
+- [[keyAt()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

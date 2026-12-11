@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L176"
+community: "chestAnimations.js"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

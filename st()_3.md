@@ -1,18 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L53"
+community: "blocks.js"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blocksjs
 ---
 
 # st()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

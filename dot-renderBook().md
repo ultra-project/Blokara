@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-bookCell()]] - `calls` [EXTRACTED]
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[dot-clickBook()]] - `calls` [EXTRACTED]
 - [[dot-recipeHtml()]] - `calls` [EXTRACTED]
 - [[dot-renderBookList()]] - `calls` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[droppedBy()]] - `calls` [EXTRACTED]
 - [[dropsItself()]] - `calls` [EXTRACTED]
 - [[escapeHtml()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]

@@ -1,21 +1,22 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L226"
+community: "audio.test.js"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/audiotestjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[dot-stop()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[composePiece()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

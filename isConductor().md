@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[comparatorRear()]] - `calls` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[occludes()]] - `calls` [EXTRACTED]
 - [[powerFrom()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]

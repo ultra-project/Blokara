@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-constructor()_28]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_1]] - `calls` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

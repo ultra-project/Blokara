@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "explosionFX.js"
-location: "L45"
+community: "ai-merveilles.js"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

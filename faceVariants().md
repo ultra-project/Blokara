@@ -1,12 +1,12 @@
 ---
 source_file: "tests/textures.test.js"
 type: "code"
-community: "chestAnimations.js"
+community: "blocks.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/blocksjs
 ---
 
 # faceVariants()
@@ -16,4 +16,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[textures.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

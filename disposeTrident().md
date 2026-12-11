@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/tridentModel.js"
 type: "code"
-community: "buildHeldItem"
+community: "heldItem.js"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/heldItemjs
 ---
 
 # disposeTrident()
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

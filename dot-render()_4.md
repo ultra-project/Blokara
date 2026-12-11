@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Arrow"
+community: "heldItem.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrow
+  - community/heldItemjs
 ---
 
 # .render()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrow
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

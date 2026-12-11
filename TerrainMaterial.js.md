@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "textures.test.js"
+community: "TerrainMaterial.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/TerrainMaterialjs
 ---
 
 # TerrainMaterial.js
@@ -16,7 +16,7 @@ tags:
 - [[EXPLOSIVE_GLSL]] - `imports` [EXTRACTED]
 - [[GLSL_LIGHT]] - `imports` [EXTRACTED]
 - [[GLSL_NOISE]] - `imports` [EXTRACTED]
-- [[PATTERNS_1]] - `imports` [EXTRACTED]
+- [[PATTERNS]] - `imports` [EXTRACTED]
 - [[PATTERN_DEFINES]] - `contains` [EXTRACTED]
 - [[SPRITE_COUNT]] - `imports` [EXTRACTED]
 - [[SPRITE_TILE]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[weatherUniforms()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

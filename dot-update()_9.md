@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "PassageFX"
-location: "L227"
+community: "surroundings.js"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/surroundingsjs
 ---
 
 # .update()
 
 ## Connections
 - [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

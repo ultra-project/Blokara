@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bardes.test.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # setup()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

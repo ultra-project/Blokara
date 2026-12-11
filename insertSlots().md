@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]

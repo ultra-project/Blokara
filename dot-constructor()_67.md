@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "StriderGoal"
-location: "L829"
+community: "Mob.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StriderGoal
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StriderGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

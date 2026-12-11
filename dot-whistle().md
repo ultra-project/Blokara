@@ -12,7 +12,7 @@ tags:
 # .whistle()
 
 ## Connections
-- [[dot-tick()_8]] - `calls` [EXTRACTED]
+- [[dot-tick()_10]] - `calls` [EXTRACTED]
 - [[DivaGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-ioannajs

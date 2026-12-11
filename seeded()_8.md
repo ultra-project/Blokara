@@ -1,18 +1,17 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L52"
+community: "three"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/three
 ---
 
 # seeded()
 
 ## Connections
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_13]] - `calls` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/three

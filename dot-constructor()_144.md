@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "ioannaPortalOpening.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ioannaPortalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

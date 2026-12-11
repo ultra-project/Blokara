@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

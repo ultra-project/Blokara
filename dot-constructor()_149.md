@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L178"
+community: "ItemEntity.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/ItemEntityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

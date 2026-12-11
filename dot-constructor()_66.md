@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "IdleLookGoal"
-location: "L180"
+community: "Mob.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IdleLookGoal
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IdleLookGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

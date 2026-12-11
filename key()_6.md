@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/epreuves.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "obtention.test.js"
-location: "L38"
+community: "asie.test.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/asietestjs
 ---
 
 # key()
 
 ## Connections
-- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[setTrialState()]] - `calls` [EXTRACTED]
-- [[tickTrials()]] - `calls` [EXTRACTED]
-- [[tickVaults()]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

@@ -12,7 +12,7 @@ tags:
 # .after()
 
 ## Connections
-- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
 - [[rnd()_16]] - `calls` [EXTRACTED]

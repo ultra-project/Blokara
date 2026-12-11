@@ -12,9 +12,9 @@ tags:
 # .updateWaves()
 
 ## Connections
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

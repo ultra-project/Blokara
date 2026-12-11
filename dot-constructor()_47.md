@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

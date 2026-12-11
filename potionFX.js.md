@@ -23,11 +23,11 @@ tags:
 - [[bindPotionFX()]] - `contains` [EXTRACTED]
 - [[ease()_1]] - `contains` [EXTRACTED]
 - [[glyphCubes()]] - `contains` [EXTRACTED]
-- [[hexRgb()_4]] - `contains` [EXTRACTED]
+- [[hexRgb()_3]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_12]] - `contains` [EXTRACTED]
+- [[rnd()_10]] - `contains` [EXTRACTED]
 - [[romanRows()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

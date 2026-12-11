@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "events.js"
+community: "InventoryScreen.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/InventoryScreenjs
 ---
 
 # isBundle()
@@ -15,11 +15,11 @@ tags:
 - [[dot-bundleClick()]] - `calls` [EXTRACTED]
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

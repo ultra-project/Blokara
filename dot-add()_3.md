@@ -1,18 +1,24 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L194"
+community: ".updateActions"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/updateActions
 ---
 
 # .add()
 
 ## Connections
-- [[dot-constructor()_91]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-spawnDrop()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/updateActions

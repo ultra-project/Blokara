@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/armorTrims.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "armorModel.js"
-location: "L8"
+community: "frissons.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/frissonsjs
 ---
 
 # hash()
 
 ## Connections
-- [[armorTrims.js]] - `contains` [EXTRACTED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

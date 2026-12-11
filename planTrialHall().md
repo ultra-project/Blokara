@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[regionSeed()]] - `calls` [EXTRACTED]
 - [[structuresepreuves.js]] - `contains` [EXTRACTED]

@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "PortalOpening"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/PortalOpening
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

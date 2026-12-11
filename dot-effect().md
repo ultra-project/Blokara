@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".addExhaustion"
+community: ".damage"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/addExhaustion
+  - community/damage
 ---
 
 # .effect()
@@ -16,4 +16,4 @@ tags:
 - [[dot-hasEffect()]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/addExhaustion
+#graphify/code #graphify/EXTRACTED #community/damage

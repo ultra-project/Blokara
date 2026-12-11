@@ -2,7 +2,7 @@
 source_file: "tests/simulation.test.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L44"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[isWater()]] - `calls` [EXTRACTED]
+- [[isWater()_3]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]
 

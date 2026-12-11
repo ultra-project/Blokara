@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "explosifs.test.js"
+community: "getItem"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/getItem
 ---
 
 # RECIPES
@@ -27,4 +27,4 @@ tags:
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

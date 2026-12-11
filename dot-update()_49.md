@@ -1,19 +1,26 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "PortalOpening"
+location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/PortalOpening
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
-- [[dot-update()_30]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-once()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [INFERRED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

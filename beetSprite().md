@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-disc()]] - `calls` [INFERRED]
-- [[dot-set()_9]] - `calls` [INFERRED]
+- [[dot-set()_7]] - `calls` [INFERRED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
 - [[hex()_2]] - `calls` [EXTRACTED]

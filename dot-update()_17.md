@@ -1,22 +1,24 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "Throwables"
-location: "L162"
+community: "treeFall.js"
+location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/treeFalljs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_15]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-pose()_1]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateFall()]] - `calls` [EXTRACTED]
+- [[dot-updateFrags()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateShrink()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

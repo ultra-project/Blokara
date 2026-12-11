@@ -1,22 +1,21 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Tutorial"
-location: "L152"
+community: "stationAnimations.js"
+location: "L1393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/stationAnimationsjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-clear()_3]] - `calls` [EXTRACTED]
+- [[dot-dispose()_5]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

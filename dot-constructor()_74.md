@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "simulation.js"
-location: "L73"
+community: "ParticlePool"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

@@ -1,20 +1,23 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Body"
-location: "L42"
+community: "bannerCloth.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/bannerClothjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-collides()]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
-- [[collisionBoxes()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-dispose()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/bannerClothjs

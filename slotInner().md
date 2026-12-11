@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "events.js"
+community: "InventoryScreen.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/InventoryScreenjs
 ---
 
 # slotInner()
@@ -18,9 +18,9 @@ tags:
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[bundleFill()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stackIconURL()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -16,7 +16,7 @@ tags:
 - [[dot-onPlace()_2]] - `calls` [EXTRACTED]
 - [[dot-onPose()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

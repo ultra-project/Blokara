@@ -1,19 +1,22 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "Menus.js"
-location: "L118"
+community: "PotionFX"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/PotionFX
 ---
 
 # .show()
 
 ## Connections
-- [[dot-confirm()]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
+- [[dot-brewLonger()]] - `calls` [EXTRACTED]
+- [[dot-brewStronger()]] - `calls` [EXTRACTED]
+- [[dot-omen()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

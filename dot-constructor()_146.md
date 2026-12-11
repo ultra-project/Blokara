@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "EliseGenerator"
-location: "L240"
+community: "blockIndex"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_3]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/blockIndex

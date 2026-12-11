@@ -1,19 +1,21 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Throwables"
-location: "L113"
+community: "Weather.js"
+location: "L733"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/Weatherjs
 ---
 
 # .splash()
 
 ## Connections
-- [[dot-affectMob()]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-heightAt()]] - `calls` [EXTRACTED]
+- [[dot-precipAt()]] - `calls` [EXTRACTED]
+- [[dot-topBlock()]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

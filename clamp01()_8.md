@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "discFX.js"
-location: "L23"
+community: "beaconBeams.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/beaconBeamsjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-update()_38]] - `calls` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[vivid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

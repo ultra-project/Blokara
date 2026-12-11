@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "AchievementsView.js"
+community: "Achievements"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Achievements
 ---
 
 # blockKey()
 
 ## Connections
-- [[dot-constructor()_91]] - `calls` [EXTRACTED]
+- [[dot-constructor()_24]] - `calls` [EXTRACTED]
 - [[achievements.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

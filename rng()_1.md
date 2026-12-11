@@ -1,19 +1,22 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/loadingIsland.js"
 type: "code"
-community: "BookScreen"
-location: "L9"
+community: "introWater.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/introWaterjs
 ---
 
 # rng()
 
 ## Connections
-- [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[leatherTexture()]] - `calls` [EXTRACTED]
-- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[dot-sprite()]] - `calls` [EXTRACTED]
+- [[LoadingScreen.js]] - `imports` [EXTRACTED]
+- [[buildIsland()]] - `calls` [EXTRACTED]
+- [[loadingIsland.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

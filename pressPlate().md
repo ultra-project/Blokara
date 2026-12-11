@@ -12,8 +12,8 @@ tags:
 # pressPlate()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
-- [[posKey()]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
+- [[posKey()_1]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]

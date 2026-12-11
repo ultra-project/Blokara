@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-stop()_4]] - `calls` [EXTRACTED]
-- [[dot-tick()_9]] - `calls` [EXTRACTED]
+- [[dot-tick()_11]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LucineGoal

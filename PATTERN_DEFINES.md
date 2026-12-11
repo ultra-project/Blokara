@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "textures.test.js"
+community: "TerrainMaterial.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/TerrainMaterialjs
 ---
 
 # PATTERN_DEFINES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TerrainMaterial.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

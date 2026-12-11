@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "obtention.test.js"
+community: "withState"
 location: "L242"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/obtentiontestjs
+  - community/withState
 ---
 
 # FULL()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gameplayepreuves.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/obtentiontestjs
+#graphify/code #graphify/INFERRED #community/withState

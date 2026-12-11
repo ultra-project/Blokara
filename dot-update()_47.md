@@ -1,24 +1,23 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "TreeFalls"
-location: "L687"
+community: "simulation-hooks.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/simulation-hooksjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-pose()_3]] - `calls` [EXTRACTED]
-- [[dot-startShatter()]] - `calls` [EXTRACTED]
-- [[dot-updateFall()]] - `calls` [EXTRACTED]
-- [[dot-updateFrags()]] - `calls` [EXTRACTED]
-- [[dot-updateShatter()]] - `calls` [EXTRACTED]
-- [[dot-updateShrink()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

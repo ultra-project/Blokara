@@ -12,9 +12,9 @@ tags:
 # archer()
 
 ## Connections
-- [[dot-set()_3]] - `calls` [INFERRED]
+- [[dot-set()_1]] - `calls` [INFERRED]
 - [[Inventory]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Preparation"
-location: "L15"
+community: "Experience"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/Experience
 ---
 
 # .add()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-drain()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/Experience

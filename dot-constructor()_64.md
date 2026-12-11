@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Preparation"
-location: "L7"
+community: "Mob.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/Mobjs

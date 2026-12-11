@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "particles.js"
+community: "passageFX.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/passageFXjs
 ---
 
 # passageFX.js
@@ -28,7 +28,7 @@ tags:
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[passage.js]] - `imports_from` [EXTRACTED]
 - [[passage.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/passageFXjs

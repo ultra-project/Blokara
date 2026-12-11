@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "frissons.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/frissonsjs
 ---
 
 # filter()
@@ -36,4 +36,4 @@ tags:
 - [[vocal()]] - `calls` [EXTRACTED]
 - [[weatherSounds.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

@@ -1,21 +1,21 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "introWater.js"
-location: "L241"
+community: "bannerCloth.js"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/bannerClothjs
 ---
 
 # .paint()
 
 ## Connections
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[composeBanner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/bannerClothjs

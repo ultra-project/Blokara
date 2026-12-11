@@ -12,7 +12,7 @@ tags:
 # .drop()
 
 ## Connections
-- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "ChestAnimations"
-location: "L503"
+community: "introWater.js"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/introWaterjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()]] - `calls` [EXTRACTED]
-- [[dot-dispose()]] - `calls` [EXTRACTED]
-- [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -9,8 +9,8 @@ members: 11
 
 ## Members
 - [[dot-canStart()_4]] - code - src/entity/ai-ioanna.js
-- [[dot-constructor()_43]] - code - src/entity/ai-ioanna.js
-- [[dot-tick()_8]] - code - src/entity/ai-ioanna.js
+- [[dot-constructor()_40]] - code - src/entity/ai-ioanna.js
+- [[dot-tick()_10]] - code - src/entity/ai-ioanna.js
 - [[dot-whistle()]] - code - src/entity/ai-ioanna.js
 - [[AXIS_Y]] - code - src/entity/ai-ioanna.js
 - [[DIVA_MINIONS]] - code - src/entity/ai-ioanna.js
@@ -33,7 +33,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Goal]]
 - 2 edges to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes

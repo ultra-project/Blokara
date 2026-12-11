@@ -21,9 +21,9 @@ members: 21
 - [[kelpEnd()]] - code - src/world/blockTextures.js
 - [[kelpSide()]] - code - src/world/blockTextures.js
 - [[marble()]] - code - src/world/blockTextures.js
-- [[mix()_1]] - code - src/world/blockTextures.js
+- [[mix()_2]] - code - src/world/blockTextures.js
 - [[moss()]] - code - src/world/blockTextures.js
-- [[mul()_1]] - code - src/world/blockTextures.js
+- [[mul()_2]] - code - src/world/blockTextures.js
 - [[mushroom()]] - code - src/world/blockTextures.js
 - [[ramp()]] - code - src/world/blockTextures.js
 - [[sponge()]] - code - src/world/blockTextures.js
@@ -45,7 +45,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[ramp()]] - degree 21, connects to 4 communities
-- [[mul()_1]] - degree 19, connects to 4 communities
+- [[mul()_2]] - degree 19, connects to 4 communities
 - [[tileNoise()]] - degree 18, connects to 4 communities
 - [[kelpSide()]] - degree 7, connects to 3 communities
-- [[mix()_1]] - degree 10, connects to 2 communities
+- [[mix()_2]] - degree 10, connects to 2 communities

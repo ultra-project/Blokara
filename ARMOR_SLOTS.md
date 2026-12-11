@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "getItem"
+community: "mannequin.test.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/mannequintestjs
 ---
 
 # ARMOR_SLOTS
@@ -18,4 +18,4 @@ tags:
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

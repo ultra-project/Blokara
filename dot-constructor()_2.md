@@ -1,20 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "Body"
-location: "L43"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[stackExtra()]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "weaponAnim.js"
+community: "PlayerView.js"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/PlayerViewjs
 ---
 
 # lookQuat()
 
 ## Connections
 - [[buildBow()]] - `contains` [EXTRACTED]
-- [[update()_1]] - `calls` [EXTRACTED]
+- [[update()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

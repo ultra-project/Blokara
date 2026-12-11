@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "blocks.js"
-location: "L114"
+community: "survie.test.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/survietestjs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

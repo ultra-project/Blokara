@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Fireball.js"
-location: "L28"
+community: "bannerCloth.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireballjs
+  - community/bannerClothjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/bannerClothjs

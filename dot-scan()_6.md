@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "TrialFX"
-location: "L113"
+community: "ItemEntity.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/ItemEntityjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-drop()_2]] - `calls` [EXTRACTED]
-- [[dot-syncGlow()]] - `calls` [EXTRACTED]
-- [[dot-syncMini()]] - `calls` [EXTRACTED]
-- [[dot-update()_48]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

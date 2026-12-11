@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "hash2D"
+community: "ChunkWriter"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/ChunkWriter
 ---
 
 # .place()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
 - [[dot-plansIn()_1]] - `calls` [EXTRACTED]
 - [[dot-touches()]] - `calls` [INFERRED]
 - [[ChunkWriter]] - `calls` [EXTRACTED]
 - [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

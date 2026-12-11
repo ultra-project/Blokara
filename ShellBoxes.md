@@ -12,14 +12,14 @@ tags:
 # ShellBoxes
 
 ## Connections
-- [[dot-close()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-close()]] - `method` [EXTRACTED]
+- [[dot-constructor()_19]] - `method` [EXTRACTED]
 - [[dot-drop()]] - `method` [EXTRACTED]
 - [[dot-lidMaterials()]] - `method` [EXTRACTED]
-- [[dot-open()_1]] - `method` [EXTRACTED]
-- [[dot-puff()]] - `method` [EXTRACTED]
-- [[dot-update()_10]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `method` [EXTRACTED]
+- [[dot-open()]] - `method` [EXTRACTED]
+- [[dot-puff()_1]] - `method` [EXTRACTED]
+- [[dot-update()_6]] - `method` [EXTRACTED]
+- [[dot-warmObjects()]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `contains` [EXTRACTED]
 

@@ -12,8 +12,8 @@ tags:
 # mulberry32()
 
 ## Connections
-- [[dot-constructor()_76]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]

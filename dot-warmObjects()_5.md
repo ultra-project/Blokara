@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "IoannaFX"
-location: "L431"
+community: "Weather.js"
+location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/Weatherjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

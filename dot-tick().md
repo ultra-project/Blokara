@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Body"
-location: "L56"
+community: "getItem"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/getItem
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_3]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/getItem

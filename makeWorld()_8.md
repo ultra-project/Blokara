@@ -1,17 +1,18 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "items.js"
-location: "L25"
+community: "events.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/eventsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

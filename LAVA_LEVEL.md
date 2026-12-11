@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "hash2D"
+community: "NetherGenerator.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/NetherGeneratorjs
 ---
 
 # LAVA_LEVEL
@@ -15,4 +15,4 @@ tags:
 - [[NetherGenerator.js]] - `contains` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "Fireball.js"
-location: "L18"
+community: "voltite-machines.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireballjs
+  - community/voltite-machinesjs
 ---
 
 # SOFT
 
 ## Connections
-- [[Fireball.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

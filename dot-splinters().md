@@ -15,7 +15,7 @@ tags:
 - [[dot-onBreak()_1]] - `calls` [EXTRACTED]
 - [[dot-onHit()_1]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

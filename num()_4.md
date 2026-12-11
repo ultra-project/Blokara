@@ -1,18 +1,18 @@
 ---
-source_file: "tests/postes.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L16"
+community: "withState"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/withState
 ---
 
 # num()
 
 ## Connections
-- [[postes.test.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/withState

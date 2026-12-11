@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-ville.test.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "elise-ville.test.js"
-location: "L11"
+community: "items/icons.js"
+location: "L2570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/items/iconsjs
 ---
 
 # cache
 
 ## Connections
-- [[elise-ville.test.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

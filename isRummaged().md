@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView"
+community: "PlayerView.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/PlayerViewjs
 ---
 
 # isRummaged()
 
 ## Connections
-- [[dot-constructor()_129]] - `calls` [EXTRACTED]
+- [[dot-constructor()_134]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

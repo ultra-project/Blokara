@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L132"
+community: "mannequin.test.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/mannequintestjs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [EXTRACTED]
-- [[dot-update()_42]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-ensure()]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

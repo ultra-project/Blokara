@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[dot-close()_10]] - `calls` [EXTRACTED]
+- [[dot-close()_9]] - `calls` [EXTRACTED]
 - [[dot-importFile()]] - `calls` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
 - [[dot-onInput()]] - `calls` [EXTRACTED]

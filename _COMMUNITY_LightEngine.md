@@ -40,8 +40,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_blockIndex]]
-- 6 edges to [[_COMMUNITY_constants.js]]
+- 6 edges to [[_COMMUNITY_World]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_ioanna.test.js]]
 
 ## Top bridge nodes
 - [[LightEngine]] - degree 16, connects to 2 communities

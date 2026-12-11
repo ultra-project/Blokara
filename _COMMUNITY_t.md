@@ -11,9 +11,9 @@ members: 38
 - [[dot-close()_5]] - code - src/ui/NameTagEditor.js
 - [[dot-close()_6]] - code - src/ui/SignEditor.js
 - [[dot-close()_7]] - code - src/ui/TradeScreen.js
-- [[dot-constructor()_107]] - code - src/ui/NameTagEditor.js
-- [[dot-constructor()_108]] - code - src/ui/SignEditor.js
-- [[dot-constructor()_109]] - code - src/ui/TradeScreen.js
+- [[dot-constructor()_108]] - code - src/ui/NameTagEditor.js
+- [[dot-constructor()_109]] - code - src/ui/SignEditor.js
+- [[dot-constructor()_110]] - code - src/ui/TradeScreen.js
 - [[dot-isOpen()_3]] - code - src/ui/NameTagEditor.js
 - [[dot-isOpen()_4]] - code - src/ui/SignEditor.js
 - [[dot-isOpen()_5]] - code - src/ui/TradeScreen.js
@@ -23,7 +23,7 @@ members: 38
 - [[dot-open()_6]] - code - src/ui/NameTagEditor.js
 - [[dot-open()_7]] - code - src/ui/SignEditor.js
 - [[dot-open()_8]] - code - src/ui/TradeScreen.js
-- [[dot-render()_8]] - code - src/ui/TradeScreen.js
+- [[dot-render()_9]] - code - src/ui/TradeScreen.js
 - [[dot-trade()]] - code - src/ui/TradeScreen.js
 - [[LANGS]] - code - src/i18n.js
 - [[LEVEL_KEYS]] - code - src/gameplay/commerce.js
@@ -61,7 +61,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 3 edges to [[_COMMUNITY_ioanna.test.js]]
 - 2 edges to [[_COMMUNITY_Quality.js]]
-- 2 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 2 edges to [[_COMMUNITY_iconURL]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_attelage.js]]
 - 2 edges to [[_COMMUNITY_commerce.js]]
@@ -75,4 +75,4 @@ SORT file.name ASC
 - [[TradeScreen.js]] - degree 14, connects to 6 communities
 - [[t()]] - degree 23, connects to 5 communities
 - [[debugLines()]] - degree 6, connects to 2 communities
-- [[dot-render()_8]] - degree 6, connects to 2 communities
+- [[dot-render()_9]] - degree 6, connects to 2 communities

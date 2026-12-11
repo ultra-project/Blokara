@@ -1,23 +1,21 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # passage.js
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[CRYSTAL]] - code - src/gameplay/passage.js
 - [[CRYSTAL_BASES]] - code - src/gameplay/passage.js
 - [[ELISE_BAR]] - code - src/gameplay/passage.js
 - [[ELISE_CRYSTALS]] - code - src/world/EliseGenerator.js
 - [[EYE]] - code - src/gameplay/passage.js
 - [[FRUIT_RANGE]] - code - src/gameplay/passage.js
 - [[FULL()_1]] - code - src/gameplay/passage.js
-- [[PASSAGE]] - code - src/gameplay/passage.js
 - [[PEARL]] - code - src/gameplay/passage.js
-- [[def()_7]] - code - src/gameplay/passage.js
+- [[def()_9]] - code - src/gameplay/passage.js
 - [[destroy()_1]] - code - src/gameplay/passage.js
 - [[eyeTarget()]] - code - src/gameplay/passage.js
 - [[freeAround()]] - code - src/gameplay/passage.js
@@ -47,17 +45,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_events.js]]
+- 11 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_passageFX.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_portal.js]]
 
 ## Top bridge nodes
-- [[passage.js]] - degree 48, connects to 7 communities
+- [[passage.js]] - degree 48, connects to 11 communities
 - [[tickPassage()]] - degree 9, connects to 2 communities
-- [[CRYSTAL]] - degree 3, connects to 2 communities
-- [[PASSAGE]] - degree 3, connects to 2 communities
+- [[growLyrette()]] - degree 7, connects to 2 communities
 - [[ELISE_CRYSTALS]] - degree 3, connects to 2 communities
+- [[fruitTeleport()]] - degree 5, connects to 1 community

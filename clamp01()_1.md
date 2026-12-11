@@ -1,19 +1,23 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "introWater.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/introWaterjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-set()_2]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[easeInOut()_1]] - `calls` [EXTRACTED]
+- [[introGate()]] - `calls` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
+- [[smooth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

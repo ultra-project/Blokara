@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
+community: "withState"
 location: "L1544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/withState
 ---
 
 # drawWorkbenchIcon()
@@ -21,4 +21,4 @@ tags:
 - [[withState()]] - `calls` [EXTRACTED]
 - [[workbenchPixel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/withState

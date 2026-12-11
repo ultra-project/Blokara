@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "audio.test.js"
-location: "L19"
+community: "DiscFX"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/DiscFX
 ---
 
 # .active()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/DiscFX

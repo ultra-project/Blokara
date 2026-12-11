@@ -12,10 +12,10 @@ tags:
 # openFrame()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
 - [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_51]] - `calls` [EXTRACTED]
-- [[dot-update()_50]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
 - [[fillFloor()]] - `calls` [EXTRACTED]
 - [[fillFrame()]] - `calls` [EXTRACTED]
 - [[findFrame()]] - `calls` [EXTRACTED]

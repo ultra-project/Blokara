@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-after()]] - `calls` [EXTRACTED]
-- [[dot-drain()_1]] - `calls` [EXTRACTED]
+- [[dot-drain()]] - `calls` [EXTRACTED]
 - [[dot-hurtRing()]] - `calls` [EXTRACTED]
-- [[dot-reset()_5]] - `calls` [INFERRED]
+- [[dot-reset()_2]] - `calls` [INFERRED]
 - [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[now()_1]] - `calls` [EXTRACTED]
+- [[now()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Blastjs

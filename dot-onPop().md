@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

@@ -8,10 +8,10 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-constructor()_38]] - code - src/render/Clouds.js
-- [[dot-constructor()_39]] - code - src/render/Sky.js
-- [[dot-update()_18]] - code - src/render/Clouds.js
-- [[dot-update()_19]] - code - src/render/Sky.js
+- [[dot-constructor()_36]] - code - src/render/Clouds.js
+- [[dot-constructor()_37]] - code - src/render/Sky.js
+- [[dot-update()_13]] - code - src/render/Clouds.js
+- [[dot-update()_14]] - code - src/render/Sky.js
 - [[Clouds]] - code - src/render/Clouds.js
 - [[Clouds.js]] - code - src/render/Clouds.js
 - [[GLSL_LIGHT]] - code - src/render/shaderLib.js
@@ -31,11 +31,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_textures.test.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 3 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_water.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_ioanna.test.js]]
 
 ## Top bridge nodes
 - [[WaterMaterial.js]] - degree 7, connects to 3 communities

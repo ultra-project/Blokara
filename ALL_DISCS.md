@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "getItem"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/getItem
 ---
 
 # ALL_DISCS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[disques.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/getItem

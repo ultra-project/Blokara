@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "WorldMap"
-location: "L231"
+community: "introWater.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/introWaterjs
 ---
 
 # .resize()
 
 ## Connections
-- [[dot-open()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-onResize()]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

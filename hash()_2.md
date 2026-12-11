@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "constants.js"
-location: "L14"
+community: "patternIcons.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/patternIconsjs
 ---
 
 # hash()
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

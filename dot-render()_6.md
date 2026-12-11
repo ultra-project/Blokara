@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickBeacon()]] - `calls` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[dot-renderFurnace()]] - `calls` [EXTRACTED]
 - [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]

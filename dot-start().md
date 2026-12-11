@@ -1,27 +1,22 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "portalOpening.js"
-location: "L222"
+community: "introWater.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/introWaterjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[dot-install()]] - `calls` [EXTRACTED]
-- [[dot-sound()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_37]] - `calls` [INFERRED]
-- [[dot-startElise()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[frameBasis()]] - `calls` [EXTRACTED]
-- [[frameRing()]] - `calls` [EXTRACTED]
-- [[ignitionDistances()]] - `calls` [EXTRACTED]
-- [[planeDistance()]] - `calls` [EXTRACTED]
-- [[portalFlameSound()]] - `indirect_call` [INFERRED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-place()]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[WaterSim]] - `calls` [EXTRACTED]
+- [[buildCells()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

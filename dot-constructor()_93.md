@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "IoannaFX"
-location: "L42"
+community: "ai.js"
+location: "L916"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/aijs

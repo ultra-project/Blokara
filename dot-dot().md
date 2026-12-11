@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "StationAnimations"
+community: "stationAnimations.js"
 location: "L530"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/stationAnimationsjs
 ---
 
 # .dot()
@@ -17,4 +17,4 @@ tags:
 - [[dot-stepSmithing()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # spawn-eggs.test.js
@@ -20,16 +20,16 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
-- [[addEventListener()_6]] - `contains` [EXTRACTED]
+- [[addEventListener()_4]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
 - [[eggKey()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsInCategory()]] - `imports` [EXTRACTED]
-- [[makeManager()_3]] - `contains` [EXTRACTED]
-- [[makeWorld()_9]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `contains` [EXTRACTED]
+- [[makeWorld()_3]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[spawnEggs.js]] - `imports_from` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

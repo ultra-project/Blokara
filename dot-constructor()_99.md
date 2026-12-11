@@ -1,17 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "hybridOf"
+community: "three"
 location: "L636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hybridOf
+  - community/three
 ---
 
 # hybridOf()
@@ -19,4 +19,4 @@ tags:
 - [[pairKey()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hybridOf
+#graphify/code #graphify/EXTRACTED #community/three

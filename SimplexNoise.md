@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
+community: "NetherGenerator.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/NetherGeneratorjs
 ---
 
 # SimplexNoise
 
 ## Connections
-- [[dot-constructor()_6]] - `calls` [EXTRACTED]
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
-- [[dot-constructor()_78]] - `calls` [EXTRACTED]
-- [[dot-constructor()_76]] - `method` [EXTRACTED]
+- [[dot-constructor()_10]] - `calls` [EXTRACTED]
+- [[dot-constructor()_96]] - `calls` [EXTRACTED]
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `method` [EXTRACTED]
 - [[dot-fbm2D()]] - `method` [EXTRACTED]
 - [[dot-noise2D()]] - `method` [EXTRACTED]
 - [[dot-noise3D()]] - `method` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[noise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bardes.test.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # bardes.test.js
@@ -26,4 +26,4 @@ tags:
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

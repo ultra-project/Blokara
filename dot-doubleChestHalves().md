@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".onRightPress"
+community: "Player"
 location: "L1421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/onRightPress
+  - community/Player
 ---
 
 # .doubleChestHalves()
@@ -16,4 +16,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[chestPartner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/onRightPress
+#graphify/code #graphify/EXTRACTED #community/Player

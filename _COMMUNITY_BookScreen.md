@@ -8,12 +8,12 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-close()_2]] - code - src/ui/BookScreen.js
+- [[dot-close()_1]] - code - src/ui/BookScreen.js
 - [[dot-constructor()_28]] - code - src/ui/BookScreen.js
 - [[dot-done()]] - code - src/ui/BookScreen.js
 - [[dot-isOpen()]] - code - src/ui/BookScreen.js
 - [[dot-onClose()_1]] - code - src/ui/BookScreen.js
-- [[dot-open()_2]] - code - src/ui/BookScreen.js
+- [[dot-open()_1]] - code - src/ui/BookScreen.js
 - [[dot-render()_2]] - code - src/ui/BookScreen.js
 - [[dot-showSign()]] - code - src/ui/BookScreen.js
 - [[dot-startSign()]] - code - src/ui/BookScreen.js
@@ -23,7 +23,7 @@ members: 16
 - [[TITLE_CHARS]] - code - src/gameplay/livres.js
 - [[leatherTexture()]] - code - src/ui/BookScreen.js
 - [[paperTexture()]] - code - src/ui/BookScreen.js
-- [[rng()_1]] - code - src/ui/BookScreen.js
+- [[rng()_3]] - code - src/ui/BookScreen.js
 
 ## Live Query (requires Dataview plugin)
 

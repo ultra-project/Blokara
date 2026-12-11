@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "simulation.js"
-location: "L89"
+community: "treeFall.js"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/treeFalljs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onPlace()_1]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

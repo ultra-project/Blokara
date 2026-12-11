@@ -15,7 +15,7 @@ tags:
 - [[dot-driveByRider()]] - `calls` [EXTRACTED]
 - [[dot-followPath()]] - `calls` [EXTRACTED]
 - [[dot-sense()]] - `calls` [EXTRACTED]
-- [[dot-tick()_28]] - `calls` [INFERRED]
+- [[dot-tick()_36]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

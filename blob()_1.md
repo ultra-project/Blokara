@@ -1,20 +1,21 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/features/trees.js"
 type: "code"
-community: "spritePixels"
-location: "L1168"
+community: "trees.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/treesjs
 ---
 
 # blob()
 
 ## Connections
-- [[dot-set()_9]] - `calls` [INFERRED]
-- [[itemSprite()]] - `calls` [EXTRACTED]
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[sh()_1]] - `calls` [EXTRACTED]
+- [[cerisier()]] - `calls` [EXTRACTED]
+- [[cheneGrand()]] - `calls` [EXTRACTED]
+- [[disc()]] - `calls` [EXTRACTED]
+- [[erable()]] - `calls` [EXTRACTED]
+- [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/treesjs

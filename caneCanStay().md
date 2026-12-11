@@ -2,7 +2,7 @@
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L229"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # caneCanStay()
 
 ## Connections
-- [[keyAt()]] - `calls` [EXTRACTED]
+- [[keyAt()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[waterBeside()]] - `calls` [EXTRACTED]
 

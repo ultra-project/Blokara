@@ -1,18 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/postes.test.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L52"
+community: "blocks.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blocksjs
 ---
 
 # num()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[postes.test.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

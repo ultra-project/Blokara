@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/items/armorTrims.js"
 type: "code"
-community: "constants.js"
-location: "L13"
+community: "patternIcons.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/patternIconsjs
 ---
 
 # hash()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".onRightPress"
+community: "Player"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/onRightPress
+  - community/Player
 ---
 
 # .onOpenScreen()
@@ -15,4 +15,4 @@ tags:
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/onRightPress
+#graphify/code #graphify/EXTRACTED #community/Player

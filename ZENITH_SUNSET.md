@@ -2,7 +2,7 @@
 source_file: "src/render/DayCycle.js"
 type: "code"
 community: "DayCycle.js"
-location: "L7"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED

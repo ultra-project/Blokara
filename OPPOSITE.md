@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "blocks.js"
+community: "withState"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/withState
 ---
 
 # OPPOSITE
@@ -20,4 +20,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/withState

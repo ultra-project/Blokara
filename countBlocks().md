@@ -2,7 +2,7 @@
 source_file: "tests/simulation.test.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L50"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED

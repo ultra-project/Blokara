@@ -1,25 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "Weather"
-location: "L643"
+community: "DayCycle.js"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
-- [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
-- [[dot-measureOpen()]] - `calls` [EXTRACTED]
-- [[dot-precipAt()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[dot-updateHeights()]] - `calls` [EXTRACTED]
-- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

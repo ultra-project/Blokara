@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconMasks.js"
 type: "code"
-community: "particles.js"
+community: "passageFX.js"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/passageFXjs
 ---
 
 # MASKS_OBJETS
@@ -19,4 +19,4 @@ tags:
 - [[passageFX.js]] - `imports` [EXTRACTED]
 - [[trialFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/passageFXjs

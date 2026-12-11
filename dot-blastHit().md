@@ -12,7 +12,7 @@ tags:
 # .blastHit()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
 - [[dot-exposure()]] - `calls` [EXTRACTED]
 - [[dot-hurtPlayer()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

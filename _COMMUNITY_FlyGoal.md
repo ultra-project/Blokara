@@ -11,11 +11,11 @@ members: 9
 - [[dot-airAt()]] - code - src/entity/ai.js
 - [[dot-canContinue()_4]] - code - src/entity/ai.js
 - [[dot-canStart()_7]] - code - src/entity/ai.js
-- [[dot-constructor()_53]] - code - src/entity/ai.js
+- [[dot-constructor()_48]] - code - src/entity/ai.js
 - [[dot-pick()_3]] - code - src/entity/ai.js
-- [[dot-start()_9]] - code - src/entity/ai.js
+- [[dot-start()_8]] - code - src/entity/ai.js
 - [[dot-stop()_6]] - code - src/entity/ai.js
-- [[dot-tick()_12]] - code - src/entity/ai.js
+- [[dot-tick()_13]] - code - src/entity/ai.js
 - [[FlyGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)

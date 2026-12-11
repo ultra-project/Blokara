@@ -2,7 +2,7 @@
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L353"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # canSleepAt()
 
 ## Connections
-- [[dot-update()_41]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[useBed()]] - `calls` [EXTRACTED]

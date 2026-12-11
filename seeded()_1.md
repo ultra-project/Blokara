@@ -1,17 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "items.js"
-location: "L32"
+community: "events.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/eventsjs
 ---
 
 # seeded()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

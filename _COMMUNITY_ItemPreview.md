@@ -8,10 +8,10 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-clear()_2]] - code - src/ui/ItemPreview.js
-- [[dot-constructor()_56]] - code - src/ui/ItemPreview.js
+- [[dot-clear()_5]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_52]] - code - src/ui/ItemPreview.js
 - [[dot-hide()_1]] - code - src/ui/ItemPreview.js
-- [[dot-init()]] - code - src/ui/ItemPreview.js
+- [[dot-init()_1]] - code - src/ui/ItemPreview.js
 - [[dot-loop()]] - code - src/ui/ItemPreview.js
 - [[dot-place()_2]] - code - src/ui/ItemPreview.js
 - [[dot-setObject()]] - code - src/ui/ItemPreview.js
@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_buildHeldItem]]
-- 3 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
@@ -36,6 +36,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[ItemPreview]] - degree 13, connects to 4 communities
 - [[dot-setObject()]] - degree 5, connects to 2 communities
-- [[dot-clear()_2]] - degree 4, connects to 2 communities
+- [[dot-clear()_5]] - degree 4, connects to 2 communities
 - [[dot-show()_1]] - degree 7, connects to 1 community
 - [[dot-loop()]] - degree 5, connects to 1 community

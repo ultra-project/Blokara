@@ -8,13 +8,13 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_6]] - code - src/entity/ai.js
-- [[dot-canStart()_9]] - code - src/entity/ai.js
-- [[dot-constructor()_58]] - code - src/entity/ai.js
+- [[dot-canContinue()_7]] - code - src/entity/ai.js
+- [[dot-canStart()_10]] - code - src/entity/ai.js
+- [[dot-constructor()_53]] - code - src/entity/ai.js
 - [[dot-grassAt()]] - code - src/entity/ai.js
-- [[dot-start()_11]] - code - src/entity/ai.js
-- [[dot-stop()_8]] - code - src/entity/ai.js
-- [[dot-tick()_15]] - code - src/entity/ai.js
+- [[dot-start()_10]] - code - src/entity/ai.js
+- [[dot-stop()_9]] - code - src/entity/ai.js
+- [[dot-tick()_17]] - code - src/entity/ai.js
 - [[EatGrassGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)

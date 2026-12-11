@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/loadingIsland.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "introWater.js"
-location: "L6"
+community: "texTile"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/texTile
 ---
 
 # rng()
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-puff()_1]] - `calls` [EXTRACTED]
-- [[dot-sprite()]] - `calls` [EXTRACTED]
-- [[LoadingScreen.js]] - `imports` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[loadingIsland.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/texTile

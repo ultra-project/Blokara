@@ -1,27 +1,23 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "IoannaFX"
-location: "L23"
+community: "MobArmorFX"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/MobArmorFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-entrance()]] - `calls` [EXTRACTED]
-- [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onPop()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-onWhistle()]] - `calls` [EXTRACTED]
-- [[dot-onWindup()]] - `calls` [EXTRACTED]
-- [[dot-update()_32]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[dot-updateWaves()]] - `calls` [EXTRACTED]
-- [[ioannaFX.js]] - `contains` [EXTRACTED]
+- [[dot-onBrush()]] - `calls` [EXTRACTED]
+- [[dot-onEquip()]] - `calls` [EXTRACTED]
+- [[dot-onRemove()]] - `calls` [EXTRACTED]
+- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
+- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
+- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
+- [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

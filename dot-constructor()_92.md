@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "ai.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -16,6 +16,7 @@ tags:
 - [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[biomes.js]] - `contains` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
+- [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[weather.js]] - `imports` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/stationsjs
 ---
 
 # bannerPatterns.js
@@ -21,19 +21,19 @@ tags:
 - [[ITEM_PATTERNS]] - `contains` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[MAX_LAYERS]] - `contains` [EXTRACTED]
-- [[PATTERNS]] - `contains` [EXTRACTED]
+- [[PATTERNS_1]] - `contains` [EXTRACTED]
 - [[art()]] - `contains` [EXTRACTED]
 - [[bannerCloth.js]] - `imports_from` [EXTRACTED]
 - [[bannerDye()]] - `contains` [EXTRACTED]
 - [[bannerSig()]] - `contains` [EXTRACTED]
 - [[composeBanner()]] - `contains` [EXTRACTED]
 - [[diag()]] - `contains` [EXTRACTED]
-- [[hash()_7]] - `contains` [EXTRACTED]
-- [[hexRGB()_1]] - `contains` [EXTRACTED]
+- [[hash()_12]] - `contains` [EXTRACTED]
+- [[hexRGB()]] - `contains` [EXTRACTED]
 - [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
 - [[patternAt()]] - `contains` [EXTRACTED]
 - [[patternIcons.js]] - `imports_from` [EXTRACTED]
 - [[stackIcons.js]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

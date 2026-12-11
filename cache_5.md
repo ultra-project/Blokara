@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "blockTextures.js"
-location: "L686"
+community: "ioannaVoxels.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ioannaVoxelsjs
 ---
 
 # cache
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

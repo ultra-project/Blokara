@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "tests/biomes.test.js"
 type: "code"
-community: "tridentModel.js"
-location: "L9"
+community: "behaviors.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/behaviorsjs
 ---
 
 # hash()
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[biomes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

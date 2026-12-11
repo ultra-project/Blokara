@@ -11,7 +11,7 @@ members: 22
 - [[dot-biomeKey()]] - code - src/world/IoannaGenerator.js
 - [[dot-chestsInChunk()]] - code - src/world/IoannaGenerator.js
 - [[dot-column()]] - code - src/world/IoannaGenerator.js
-- [[dot-constructor()_6]] - code - src/world/IoannaGenerator.js
+- [[dot-constructor()_10]] - code - src/world/IoannaGenerator.js
 - [[dot-featureOf()]] - code - src/world/IoannaGenerator.js
 - [[dot-features()]] - code - src/world/IoannaGenerator.js
 - [[dot-fillChunk()]] - code - src/world/IoannaGenerator.js
@@ -39,15 +39,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ioanna.test.js]]
-- 6 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 10 edges to [[_COMMUNITY_ioanna.test.js]]
+- 3 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 3 edges to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[IoannaGenerator]] - degree 21, connects to 2 communities
 - [[dot-getHeight()]] - degree 9, connects to 2 communities
 - [[dot-scatter()]] - degree 4, connects to 2 communities
+- [[IoannaGenerator]] - degree 21, connects to 1 community
 - [[dot-sectorAt()]] - degree 7, connects to 1 community
 - [[biomeAngle()]] - degree 6, connects to 1 community

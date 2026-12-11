@@ -1,13 +1,14 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # emitPower
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
+- [[attachSide()]] - code - src/gameplay/voltite.js
 - [[comparatorRear()]] - code - src/gameplay/voltite-machines.js
 - [[conductorPower()]] - code - src/gameplay/voltite.js
 - [[emitPower()]] - code - src/gameplay/voltite.js
@@ -16,10 +17,8 @@ members: 14
 - [[neighbor()]] - code - src/gameplay/voltite.js
 - [[occludes()]] - code - src/world/mesher.js
 - [[powerFrom()]] - code - src/gameplay/voltite.js
-- [[reactDelay()]] - code - src/gameplay/voltite.js
 - [[sideInput()]] - code - src/gameplay/voltite-machines.js
-- [[updateNetwork()]] - code - src/gameplay/voltite.js
-- [[wakeAround()]] - code - src/gameplay/voltite.js
+- [[strongPower()]] - code - src/gameplay/voltite.js
 - [[wireInput()]] - code - src/gameplay/voltite.js
 - [[wireLinks()]] - code - src/gameplay/voltite.js
 
@@ -31,14 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_voltite.js]]
+- 20 edges to [[_COMMUNITY_voltite.js]]
 - 11 edges to [[_COMMUNITY_voltite-machines.js]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_computeBoxes]]
 
 ## Top bridge nodes
-- [[emitPower()]] - degree 10, connects to 3 communities
+- [[emitPower()]] - degree 10, connects to 4 communities
 - [[isWire()]] - degree 9, connects to 3 communities
 - [[neighbor()]] - degree 10, connects to 2 communities
 - [[powerFrom()]] - degree 8, connects to 2 communities
-- [[updateNetwork()]] - degree 8, connects to 2 communities
+- [[isConductor()]] - degree 7, connects to 2 communities

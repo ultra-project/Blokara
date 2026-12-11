@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "stationAnimations.js"
+location: "L1427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/stationAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

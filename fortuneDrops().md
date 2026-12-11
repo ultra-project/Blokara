@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "treeFall.js"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/treeFalljs
 ---
 
 # fortuneDrops()
@@ -20,4 +20,4 @@ tags:
 - [[fellTree()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

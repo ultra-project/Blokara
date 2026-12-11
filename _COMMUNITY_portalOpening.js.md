@@ -9,7 +9,7 @@ members: 19
 
 ## Members
 - [[dot-install()]] - code - src/render/portalOpening.js
-- [[dot-start()]] - code - src/render/portalOpening.js
+- [[dot-start()_1]] - code - src/render/portalOpening.js
 - [[ELISE_TIMES]] - code - src/render/portalOpening.js
 - [[F]] - code - tests/portalOpening.test.js
 - [[FOURNAISE_TIMES]] - code - src/render/portalOpening.js
@@ -23,10 +23,10 @@ members: 19
 - [[planeDistance()]] - code - src/render/portalOpening.js
 - [[portalOpening.js]] - code - src/render/portalOpening.js
 - [[portalOpening.test.js]] - code - tests/portalOpening.test.js
-- [[run()_4]] - code - tests/portalOpening.test.js
+- [[run()_3]] - code - tests/portalOpening.test.js
 - [[scene()]] - code - tests/portalOpening.test.js
 - [[setPortalOpener()]] - code - src/gameplay/portal.js
-- [[setup()_3]] - code - tests/portalOpening.test.js
+- [[setup()_1]] - code - tests/portalOpening.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,24 +37,27 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_PortalOpening]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_synth.js]]
 - 7 edges to [[_COMMUNITY_portal.js]]
-- 5 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_synth.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_particles.js]]
 - 3 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_three]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
-- 2 edges to [[_COMMUNITY_offline.js]]
-- 2 edges to [[_COMMUNITY_buildHeldItem]]
+- 2 edges to [[_COMMUNITY_rand]]
+- 2 edges to [[_COMMUNITY_ioannaFX.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_ioanna.test.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
 - [[portalOpening.js]] - degree 42, connects to 13 communities
-- [[portalOpening.test.js]] - degree 29, connects to 6 communities
+- [[portalOpening.test.js]] - degree 29, connects to 8 communities
 - [[PORTAL_TYPES]] - degree 5, connects to 4 communities
-- [[dot-start()]] - degree 11, connects to 3 communities
+- [[dot-start()_1]] - degree 11, connects to 3 communities
 - [[setPortalOpener()]] - degree 5, connects to 2 communities

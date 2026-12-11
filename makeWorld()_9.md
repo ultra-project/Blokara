@@ -1,18 +1,17 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "items.js"
-location: "L18"
+community: "ioanna.test.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/ioannatestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_3]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

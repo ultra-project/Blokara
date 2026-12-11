@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "fonctionnels.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/Playerjs
 ---
 
 # rampes.js
 
 ## Connections
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[B()_5]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[POLE_ACCEL]] - `contains` [EXTRACTED]
 - [[POLE_BRAKE_SPEED]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[slideVelocity()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

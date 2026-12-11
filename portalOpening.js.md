@@ -51,7 +51,7 @@ tags:
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
 - [[rnd()_15]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[smooth()_6]] - `contains` [EXTRACTED]
+- [[smooth()_5]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

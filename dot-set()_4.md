@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "ChunkWriter"
-location: "L33"
+community: "Weather.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/Weatherjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

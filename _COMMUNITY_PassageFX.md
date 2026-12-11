@@ -1,15 +1,14 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # PassageFX
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[dot-buildCrystal()]] - code - src/render/passageFX.js
-- [[dot-constructor()_20]] - code - src/render/passageFX.js
 - [[dot-onExplode()]] - code - src/render/passageFX.js
 - [[dot-onEyeDrop()]] - code - src/render/passageFX.js
 - [[dot-onEyeHover()]] - code - src/render/passageFX.js
@@ -19,13 +18,12 @@ members: 18
 - [[dot-onRefused()]] - code - src/render/passageFX.js
 - [[dot-onTeleport()]] - code - src/render/passageFX.js
 - [[dot-onWilt()]] - code - src/render/passageFX.js
-- [[dot-scan()_1]] - code - src/render/passageFX.js
+- [[dot-scan()_2]] - code - src/render/passageFX.js
 - [[dot-sq()]] - code - src/render/passageFX.js
-- [[dot-update()_9]] - code - src/render/passageFX.js
+- [[dot-update()_10]] - code - src/render/passageFX.js
 - [[dot-warmObjects()_1]] - code - src/render/passageFX.js
 - [[PassageFX]] - code - src/render/passageFX.js
-- [[orbGeometry()]] - code - src/render/passageFX.js
-- [[rnd()]] - code - src/render/passageFX.js
+- [[rnd()_3]] - code - src/render/passageFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_passageFX.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[PassageFX]] - degree 17, connects to 2 communities
-- [[orbGeometry()]] - degree 3, connects to 2 communities
-- [[rnd()]] - degree 9, connects to 1 community
+- [[rnd()_3]] - degree 9, connects to 1 community

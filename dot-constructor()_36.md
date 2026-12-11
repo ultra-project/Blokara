@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: ".update"
-location: "L149"
+community: "WaterMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/WaterMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

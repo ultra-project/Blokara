@@ -1,22 +1,19 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Experience"
-location: "L24"
+community: "getItem"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/getItem
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_5]] - `calls` [EXTRACTED]
-- [[dot-drain()]] - `calls` [EXTRACTED]
-- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[newSeed()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_1]] - `calls` [EXTRACTED]
+- [[dot-respawn()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/getItem

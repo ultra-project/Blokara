@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "hash2D"
-location: "L63"
+community: "Weather.js"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

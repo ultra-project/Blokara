@@ -2,7 +2,7 @@
 source_file: "src/gameplay/weather.js"
 type: "code"
 community: "Weather.js"
-location: "L39"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED

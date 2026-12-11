@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "particles.js"
-location: "L89"
+community: "ioannaPortalOpening.js"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "texTile"
-location: "L108"
+community: "ChunkWriter"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/ChunkWriter
 ---
 
 # .each()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
-- [[Tile]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -12,13 +12,13 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[BlockDecor]] - `method` [EXTRACTED]
 - [[frontOf()]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[paintingCanvas()]] - `calls` [EXTRACTED]
 - [[plane()]] - `calls` [EXTRACTED]
 - [[signCanvas()]] - `calls` [EXTRACTED]
-- [[texture()]] - `calls` [EXTRACTED]
+- [[texture()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -12,8 +12,8 @@ tags:
 # .buildVisuals()
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_12]] - `calls` [EXTRACTED]
+- [[dot-start()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_11]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

@@ -12,7 +12,7 @@ tags:
 # .impact()
 
 ## Connections
-- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[ioannaImpactSound()]] - `indirect_call` [INFERRED]
 - [[rnd()_16]] - `calls` [EXTRACTED]

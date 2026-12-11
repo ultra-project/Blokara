@@ -1,8 +1,8 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
 community: "blockIndex"
-location: "L29"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -19,7 +19,7 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

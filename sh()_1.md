@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[beetSprite()]] - `calls` [EXTRACTED]
 - [[blades()]] - `calls` [EXTRACTED]
-- [[blob()_1]] - `calls` [EXTRACTED]
+- [[blob()]] - `calls` [EXTRACTED]
 - [[carrotFrond()]] - `calls` [EXTRACTED]
 - [[carrotSprite()]] - `calls` [EXTRACTED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[gourdSprite()]] - `calls` [EXTRACTED]
 - [[itemSprite()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[leaf()_1]] - `calls` [EXTRACTED]
+- [[leaf()]] - `calls` [EXTRACTED]
 - [[leafBlade()_1]] - `calls` [EXTRACTED]
 - [[potatoSprite()]] - `calls` [EXTRACTED]
 - [[riceSprite()]] - `calls` [EXTRACTED]

@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # ItemEntity.js
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-applyLight()]] - code - src/entity/ItemEntity.js
-- [[dot-buildMeshes()]] - code - src/entity/ItemEntity.js
-- [[dot-disposeMeshes()_1]] - code - src/entity/ItemEntity.js
-- [[dot-light()_4]] - code - src/render/workbenchAnimations.js
-- [[dot-position()_3]] - code - src/entity/ItemEntity.js
-- [[dot-render()_10]] - code - src/entity/ItemEntity.js
-- [[dot-serialize()_11]] - code - src/entity/ItemEntity.js
-- [[dot-tick()_58]] - code - src/entity/ItemEntity.js
+- [[dot-center()]] - code - src/entity/PrimedDynamite.js
+- [[dot-collides()_1]] - code - src/entity/Body.js
+- [[dot-constructor()_148]] - code - src/entity/Body.js
+- [[dot-constructor()_149]] - code - src/entity/ItemEntity.js
+- [[dot-constructor()_150]] - code - src/entity/PrimedDynamite.js
+- [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
+- [[dot-moveAxis()_1]] - code - src/entity/Body.js
+- [[dot-position()_3]] - code - src/entity/PrimedDynamite.js
+- [[dot-push()_1]] - code - src/entity/PrimedDynamite.js
+- [[dot-scan()_6]] - code - src/entity/Body.js
+- [[dot-step()_7]] - code - src/entity/Body.js
+- [[dot-tick()_58]] - code - src/entity/PrimedDynamite.js
 - [[dot-updateItems()]] - code - src/entity/EntityManager.js
+- [[Body]] - code - src/entity/Body.js
 - [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
-- [[ItemEntity]] - code - src/entity/ItemEntity.js
 - [[ItemEntity.js]] - code - src/entity/ItemEntity.js
 - [[MERGE_RADIUS]] - code - src/entity/ItemEntity.js
 - [[PICKUP_DELAY_DEFAULT]] - code - src/entity/ItemEntity.js
 - [[PICKUP_DELAY_PLAYER]] - code - src/entity/ItemEntity.js
-- [[addGlint()]] - code - src/render/enchantGlint.js
+- [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
 - [[canMergeStacks()]] - code - src/entity/ItemEntity.js
-- [[enchantGlint.js]] - code - src/render/enchantGlint.js
-- [[glintMaterial()]] - code - src/render/enchantGlint.js
-- [[glintWarmObject()]] - code - src/render/enchantGlint.js
-- [[isEnchanted()]] - code - src/render/enchantGlint.js
+- [[maxStack()]] - code - src/items/items.js
 - [[mergeStacks()]] - code - src/entity/ItemEntity.js
-- [[removeGlint()]] - code - src/render/enchantGlint.js
-- [[round2()]] - code - src/entity/ItemEntity.js
-- [[tintHeldItem()]] - code - src/player/heldItem.js
-- [[uniforms]] - code - src/render/enchantGlint.js
-- [[updateGlint()]] - code - src/render/enchantGlint.js
+- [[stackExtra()]] - code - src/items/items.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,30 +41,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_buildHeldItem]]
-- 9 edges to [[_COMMUNITY_items.js]]
-- 6 edges to [[_COMMUNITY_EntityManager.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_PlayerView.js]]
-- 4 edges to [[_COMMUNITY_enchantTable.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_PlayerView]]
-- 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_Body]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_ChestAnimations]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
-- 1 edge to [[_COMMUNITY_StationAnimations]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 13 edges to [[_COMMUNITY_EntityManager.js]]
+- 11 edges to [[_COMMUNITY_InventoryScreen]]
+- 9 edges to [[_COMMUNITY_heldItem.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_EntityManager]]
+- 6 edges to [[_COMMUNITY_blockReader.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_Vehicle.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_dot-updateActions]]
+- 3 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_commands.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_WorkbenchAnimations]]
 
 ## Top bridge nodes
-- [[ItemEntity.js]] - degree 28, connects to 9 communities
-- [[tintHeldItem()]] - degree 12, connects to 8 communities
-- [[enchantGlint.js]] - degree 13, connects to 5 communities
-- [[ItemEntity]] - degree 12, connects to 4 communities
-- [[isEnchanted()]] - degree 8, connects to 4 communities
+- [[maxStack()]] - degree 28, connects to 9 communities
+- [[ItemEntity.js]] - degree 28, connects to 8 communities
+- [[stackExtra()]] - degree 13, connects to 6 communities
+- [[Body]] - degree 15, connects to 5 communities
+- [[PrimedDynamite]] - degree 12, connects to 4 communities

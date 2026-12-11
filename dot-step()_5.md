@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "survie.test.js"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/survietestjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[Fishing]] - `method` [EXTRACTED]
 - [[biteDelay()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 - [[isWaterNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

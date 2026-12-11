@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-canPickUp()]] - `method` [EXTRACTED]
-- [[dot-constructor()_147]] - `method` [EXTRACTED]
+- [[dot-constructor()_143]] - `method` [EXTRACTED]
 - [[dot-giveBack()]] - `method` [EXTRACTED]
 - [[dot-tick()_57]] - `method` [EXTRACTED]
 - [[dot-tryPickUp()]] - `method` [EXTRACTED]

@@ -26,10 +26,10 @@ members: 27
 - [[enchantFX.test.js]] - code - tests/enchantFX.test.js
 - [[enchantTable.js]] - code - src/render/enchantTable.js
 - [[fakeWorld()_7]] - code - tests/enchantFX.test.js
-- [[haloTexture()_1]] - code - src/render/enchantTable.js
+- [[haloTexture()_2]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
 - [[px()_1]] - code - src/render/enchantTable.js
-- [[seeded()_10]] - code - src/render/enchantTable.js
+- [[seeded()_9]] - code - src/render/enchantTable.js
 - [[setup()_6]] - code - tests/enchantFX.test.js
 - [[shade()_1]] - code - src/render/enchantTable.js
 - [[sharedResources()]] - code - src/render/enchantTable.js
@@ -45,17 +45,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_EnchantTables]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_particles.js]]
-- 4 edges to [[_COMMUNITY_ItemEntity.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[enchantTable.js]] - degree 39, connects to 6 communities
-- [[enchantFX.test.js]] - degree 22, connects to 6 communities
+- [[enchantFX.test.js]] - degree 22, connects to 7 communities
+- [[enchantTable.js]] - degree 39, connects to 5 communities
 - [[setup()_6]] - degree 4, connects to 2 communities
 - [[sharedResources()]] - degree 9, connects to 1 community
 - [[buildEnchantBook()]] - degree 6, connects to 1 community

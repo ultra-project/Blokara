@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[weather.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 

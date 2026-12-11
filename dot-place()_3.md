@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "simulation.js"
-location: "L118"
+community: "ChunkWriter"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/ChunkWriter
 ---
 
 # .place()
 
 ## Connections
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
-- [[cubeLight()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_3]] - `calls` [INFERRED]
+- [[dot-inside()]] - `calls` [INFERRED]
+- [[dot-plansIn()]] - `calls` [EXTRACTED]
+- [[dot-touches()]] - `calls` [INFERRED]
+- [[ChunkWriter]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -12,7 +12,7 @@ tags:
 # creative()
 
 ## Connections
-- [[consume()_4]] - `calls` [EXTRACTED]
+- [[consume()_3]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/merveillesjs

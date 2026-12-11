@@ -1,21 +1,18 @@
 ---
-source_file: "src/world/blocks.js"
+source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "textures.test.js"
-location: "L16"
+community: "stations.js"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/stationsjs
 ---
 
 # PATTERNS
 
 ## Connections
-- [[TerrainMaterial.js]] - `imports` [EXTRACTED]
-- [[asie.test.js]] - `imports` [EXTRACTED]
-- [[blocks.js]] - `contains` [EXTRACTED]
-- [[mesher.js]] - `imports` [EXTRACTED]
-- [[textures.test.js]] - `imports` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[bannerPatterns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

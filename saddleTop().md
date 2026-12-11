@@ -12,7 +12,7 @@ tags:
 # saddleTop()
 
 ## Connections
-- [[dot-seat()_1]] - `calls` [EXTRACTED]
+- [[dot-seat()]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 

@@ -24,10 +24,10 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paintingCanvas()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
-- [[rng()]] - `contains` [EXTRACTED]
+- [[rng()_2]] - `contains` [EXTRACTED]
 - [[signCanvas()]] - `contains` [EXTRACTED]
 - [[texCache]] - `contains` [EXTRACTED]
-- [[texture()]] - `contains` [EXTRACTED]
+- [[texture()_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

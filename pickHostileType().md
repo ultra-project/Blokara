@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "items.js"
+community: "EntityManager.js"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/EntityManagerjs
 ---
 
 # pickHostileType()
@@ -24,4 +24,4 @@ tags:
 - [[spawning.js]] - `contains` [EXTRACTED]
 - [[weighted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "items/icons.js"
+community: "drawBlockIcon"
 location: "L757"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/drawBlockIcon
 ---
 
 # texPixelA()
@@ -19,4 +19,4 @@ tags:
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[texAlpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/drawBlockIcon

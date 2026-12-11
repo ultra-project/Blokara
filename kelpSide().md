@@ -16,7 +16,7 @@ tags:
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[hashI()]] - `calls` [EXTRACTED]
 - [[hex()_1]] - `calls` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()_2]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 

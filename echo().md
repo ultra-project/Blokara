@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "ioannaFX.js"
 location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/ioannaFXjs
 ---
 
 # echo()
@@ -21,4 +21,4 @@ tags:
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[whistleNoteSound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

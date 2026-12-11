@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-acquire()_1]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_13]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_12]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[buildEnchantBook()]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L173"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # growFruit()
 
 ## Connections
-- [[keyAt()]] - `calls` [EXTRACTED]
+- [[keyAt()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-emitAmbient()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

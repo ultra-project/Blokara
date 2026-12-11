@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/frissons.js"
 type: "code"
-community: ".update"
+community: "frissons.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/frissonsjs
 ---
 
 # clamp()
 
 ## Connections
 - [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 - [[threatLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

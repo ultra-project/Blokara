@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L111"
+community: "audio.test.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/audiotestjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-getHeight()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-set()_8]] - `calls` [EXTRACTED]
+- [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/patternIcons.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "patternIcons.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/patternIconsjs
 ---
 
 # px()
@@ -17,4 +17,4 @@ tags:
 - [[patternIcons.js]] - `contains` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

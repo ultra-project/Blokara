@@ -1,24 +1,18 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "PotionFX"
-location: "L105"
+community: "chestAnimations.js"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/chestAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onBrew()]] - `calls` [EXTRACTED]
-- [[dot-onGust()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onTrialOmen()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

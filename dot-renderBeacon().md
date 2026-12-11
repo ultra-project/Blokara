@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "balise.js"
+community: "InventoryScreen"
 location: "L710"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/InventoryScreen
 ---
 
 # .renderBeacon()
@@ -18,4 +18,4 @@ tags:
 - [[powerButton()]] - `calls` [EXTRACTED]
 - [[powersFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

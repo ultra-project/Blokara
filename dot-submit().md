@@ -12,7 +12,7 @@ tags:
 # .submit()
 
 ## Connections
-- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-close()_10]] - `calls` [EXTRACTED]
 - [[dot-constructor()_153]] - `calls` [EXTRACTED]
 - [[Chat]] - `method` [EXTRACTED]
 - [[runCommand()]] - `calls` [EXTRACTED]

@@ -1,23 +1,21 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Mob"
-location: "L977"
+community: "Keybinds"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Keybinds
 ---
 
 # .render()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-detach()_2]] - `calls` [EXTRACTED]
-- [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-renderFlames()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[syncGear()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_89]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-start()_22]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Keybinds

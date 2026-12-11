@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "Weather.js"
+community: "asie.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/asiejs
 ---
 
 # biomes.js
@@ -23,9 +23,10 @@ tags:
 - [[pyramid.js]] - `imports_from` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[quarries.js]] - `imports_from` [EXTRACTED]
+- [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[treePlacement.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 - [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/asiejs

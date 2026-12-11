@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "balise.js"
+community: "InventoryScreen.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/InventoryScreenjs
 ---
 
 # powerSvg()
@@ -15,4 +15,4 @@ tags:
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[powerButton()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

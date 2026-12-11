@@ -17,13 +17,13 @@ members: 19
 - [[STEEL]] - code - src/render/tridentModel.js
 - [[STEEL_D]] - code - src/render/tridentModel.js
 - [[STEEL_L]] - code - src/render/tridentModel.js
-- [[WOOD]] - code - src/render/tridentModel.js
+- [[WOOD_1]] - code - src/render/tridentModel.js
 - [[WOOD_D]] - code - src/render/tridentModel.js
 - [[buildTrident()]] - code - src/render/tridentModel.js
-- [[cache_4]] - code - src/render/tridentModel.js
-- [[hash()_4]] - code - src/render/tridentModel.js
+- [[cache_1]] - code - src/render/tridentModel.js
+- [[hash()_3]] - code - src/render/tridentModel.js
 - [[material()]] - code - src/render/tridentModel.js
-- [[mix()_3]] - code - src/render/tridentModel.js
+- [[mix()_5]] - code - src/render/tridentModel.js
 - [[paintTexture()]] - code - src/render/tridentModel.js
 - [[tintTridents()]] - code - src/render/tridentModel.js
 - [[tridentModel.js]] - code - src/render/tridentModel.js
@@ -36,12 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_heldItem.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_buildHeldItem]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[tridentModel.js]] - degree 22, connects to 4 communities
-- [[buildTrident()]] - degree 5, connects to 3 communities
+- [[tridentModel.js]] - degree 22, connects to 3 communities
+- [[buildTrident()]] - degree 5, connects to 2 communities
 - [[tintTridents()]] - degree 2, connects to 1 community

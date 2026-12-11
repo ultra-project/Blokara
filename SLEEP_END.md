@@ -2,7 +2,7 @@
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
 community: "simulation-hooks.js"
-location: "L349"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED

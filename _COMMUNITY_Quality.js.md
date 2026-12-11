@@ -1,20 +1,19 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Quality.js
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_7]] - code - src/render/Quality.js
-- [[dot-level()]] - code - src/render/Quality.js
+- [[dot-constructor()_14]] - code - src/render/Quality.js
+- [[dot-level()_1]] - code - src/render/Quality.js
 - [[dot-reset()_1]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
 - [[dot-step()_1]] - code - src/render/Quality.js
-- [[dot-tick()_1]] - code - src/render/Quality.js
-- [[QUALITY_IDS]] - code - src/render/Quality.js
+- [[dot-tick()_3]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js
 - [[QualityGovernor]] - code - src/render/Quality.js
@@ -41,7 +40,7 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_Weather.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 

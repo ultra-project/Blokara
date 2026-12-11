@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ExplosionFX]] - `contains` [EXTRACTED]
 - [[FIRE_RAMP]] - `contains` [EXTRACTED]
-- [[KIND_1]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[MAX_VOXELS]] - `contains` [EXTRACTED]
 - [[ROCK]] - `contains` [EXTRACTED]
 - [[STYLES_1]] - `contains` [EXTRACTED]
@@ -27,10 +27,10 @@ tags:
 - [[fireball()]] - `contains` [EXTRACTED]
 - [[lerp()]] - `contains` [EXTRACTED]
 - [[mushroom()_1]] - `contains` [EXTRACTED]
-- [[pick()_1]] - `contains` [EXTRACTED]
-- [[rnd()_9]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
+- [[rnd()_4]] - `contains` [EXTRACTED]
 - [[rubble()]] - `contains` [EXTRACTED]
-- [[shadedCube()]] - `contains` [EXTRACTED]
+- [[shadedCube()_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `contains` [EXTRACTED]
 

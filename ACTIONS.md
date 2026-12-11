@@ -1,19 +1,17 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "keybinds.js"
-location: "L11"
+community: "synth.js"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/synthjs
 ---
 
 # ACTIONS
 
 ## Connections
-- [[Options.js]] - `imports` [EXTRACTED]
-- [[keybinds.js]] - `contains` [EXTRACTED]
-- [[keybinds.test.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/synthjs

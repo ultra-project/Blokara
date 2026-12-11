@@ -1,17 +1,21 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "WeatherState"
-location: "L60"
+community: "IoannaGenerator"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/IoannaGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[B()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

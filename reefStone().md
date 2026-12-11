@@ -15,7 +15,7 @@ tags:
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[fbm()]] - `calls` [EXTRACTED]
 - [[hex()_1]] - `calls` [EXTRACTED]
-- [[nearest()_3]] - `calls` [EXTRACTED]
+- [[nearest()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[seeds()]] - `calls` [EXTRACTED]
 

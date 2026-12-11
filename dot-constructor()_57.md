@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "sampleFace"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/sampleFace

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: ".tick"
-location: "L80"
+community: "EntityManager"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_3]] - `calls` [INFERRED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_37]] - `calls` [INFERRED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/EntityManager

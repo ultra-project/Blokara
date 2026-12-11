@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[balise.test.js]] - `contains` [EXTRACTED]
-- [[num()_3]] - `calls` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.js"
+community: "voltite-machines.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/voltite-machinesjs
 ---
 
 # drop()
@@ -15,4 +15,4 @@ tags:
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[swapHeld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

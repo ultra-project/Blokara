@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "offline.js"
+community: "audio.test.js"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/audiotestjs
 ---
 
 # composePiece()
 
 ## Connections
-- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 - [[music.js]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[scaleLadder()]] - `calls` [EXTRACTED]
 - [[seededRandom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

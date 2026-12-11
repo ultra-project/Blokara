@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_10]] - `method` [EXTRACTED]
-- [[dot-close()_10]] - `method` [EXTRACTED]
+- [[dot-close()_9]] - `method` [EXTRACTED]
 - [[dot-constructor()_152]] - `method` [EXTRACTED]
 - [[dot-importFile()]] - `method` [EXTRACTED]
 - [[dot-isOpen()_8]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-onCaptureKey()]] - `method` [EXTRACTED]
 - [[dot-onInput()]] - `method` [EXTRACTED]
 - [[dot-onSaveFile()]] - `method` [EXTRACTED]
-- [[dot-open()_10]] - `method` [EXTRACTED]
+- [[dot-open()_9]] - `method` [EXTRACTED]
 - [[dot-savesHtml()]] - `method` [EXTRACTED]
 - [[dot-set()_10]] - `method` [EXTRACTED]
 - [[dot-slider()]] - `method` [EXTRACTED]

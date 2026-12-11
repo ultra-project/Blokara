@@ -1,22 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: ".tick"
-location: "L182"
+community: "ParticleSystem"
+location: "L2135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()]] - `calls` [INFERRED]
-- [[dot-render()_9]] - `calls` [INFERRED]
-- [[dot-tick()_3]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,23 +1,23 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "patternIcons.js"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/patternIconsjs
 ---
 
 # composeBanner()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-paint()_1]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[drawBannerIcon()]] - `calls` [EXTRACTED]
-- [[hexRGB()_1]] - `calls` [EXTRACTED]
+- [[hexRGB()]] - `calls` [EXTRACTED]
 - [[patternAt()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

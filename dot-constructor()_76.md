@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "hash2D"
-location: "L25"
+community: "Weather.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -12,7 +12,7 @@ tags:
 # vice_de_procedure()
 
 ## Connections
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]

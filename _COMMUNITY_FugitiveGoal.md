@@ -15,10 +15,10 @@ members: 14
 - [[dot-constructor()_33]] - code - src/entity/ai.js
 - [[dot-near()_2]] - code - src/entity/ai.js
 - [[dot-pick()_2]] - code - src/entity/ai.js
-- [[dot-start()_4]] - code - src/entity/ai.js
+- [[dot-start()_5]] - code - src/entity/ai.js
 - [[dot-stop()_3]] - code - src/entity/ai.js
-- [[dot-tick()_6]] - code - src/entity/ai.js
-- [[dot-tick()_7]] - code - src/entity/ai.js
+- [[dot-tick()_8]] - code - src/entity/ai.js
+- [[dot-tick()_9]] - code - src/entity/ai.js
 - [[BossGoal]] - code - src/entity/ai.js
 - [[FugitiveGoal]] - code - src/entity/ai.js
 - [[Ελίζ  des raisons d'y aller]] - document - README.md

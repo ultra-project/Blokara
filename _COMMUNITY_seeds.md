@@ -10,7 +10,7 @@ members: 8
 ## Members
 - [[crystalline()]] - code - src/world/blockTextures.js
 - [[facets()]] - code - src/world/blockTextures.js
-- [[nearest()_3]] - code - src/world/blockTextures.js
+- [[nearest()]] - code - src/world/blockTextures.js
 - [[nuggets()]] - code - src/world/blockTextures.js
 - [[reefStone()]] - code - src/world/blockTextures.js
 - [[seeds()]] - code - src/world/blockTextures.js
@@ -32,6 +32,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[reefStone()]] - degree 6, connects to 3 communities
 - [[seeds()]] - degree 8, connects to 2 communities
-- [[nearest()_3]] - degree 7, connects to 2 communities
+- [[nearest()]] - degree 7, connects to 2 communities
 - [[crystalline()]] - degree 5, connects to 2 communities
 - [[facets()]] - degree 5, connects to 2 communities

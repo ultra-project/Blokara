@@ -1,19 +1,18 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "constants.js"
-location: "L16"
+community: "NetherGenerator.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/NetherGeneratorjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_3]] - `calls` [INFERRED]
-- [[at()_1]] - `calls` [EXTRACTED]
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

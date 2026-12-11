@@ -1,18 +1,36 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "sampleFace"
-location: "L59"
+community: "spritePixels"
+location: "L256"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/sampleFace
+  - graphify/INFERRED
+  - community/spritePixels
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[Px]] - `method` [EXTRACTED]
+- [[beetSprite()]] - `calls` [INFERRED]
+- [[blob()]] - `calls` [INFERRED]
+- [[carrotFrond()]] - `calls` [INFERRED]
+- [[carrotSprite()]] - `calls` [INFERRED]
+- [[cropSprite()]] - `calls` [INFERRED]
+- [[curve()]] - `calls` [INFERRED]
+- [[drawRail()]] - `calls` [INFERRED]
+- [[drawVegetation()]] - `calls` [INFERRED]
+- [[gourdLeaf()]] - `calls` [INFERRED]
+- [[gourdSprite()]] - `calls` [INFERRED]
+- [[itemSprite()]] - `calls` [INFERRED]
+- [[leaf()]] - `calls` [INFERRED]
+- [[leafBlade()_1]] - `calls` [INFERRED]
+- [[potatoSprite()]] - `calls` [INFERRED]
+- [[riceSprite()]] - `calls` [INFERRED]
+- [[sownSeeds()]] - `calls` [INFERRED]
+- [[spritePixels()]] - `calls` [INFERRED]
+- [[stem()]] - `calls` [INFERRED]
+- [[wheatSprite()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/INFERRED #community/spritePixels

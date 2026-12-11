@@ -41,20 +41,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_behaviors.js]]
 - 9 edges to [[_COMMUNITY_main.js]]
 - 7 edges to [[_COMMUNITY_portalOpening.js]]
-- 5 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 5 edges to [[_COMMUNITY_ioanna.test.js]]
-- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 6 edges to [[_COMMUNITY_ioanna.test.js]]
+- 4 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_PortalOpening]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_passage.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[portal.js]] - degree 41, connects to 7 communities
+- [[portal.js]] - degree 41, connects to 10 communities
 - [[registerNeighborUpdate()]] - degree 6, connects to 5 communities
 - [[openFrame()]] - degree 12, connects to 3 communities
 - [[lightByPlayer()]] - degree 7, connects to 3 communities

@@ -12,7 +12,7 @@ tags:
 # champignonRouge()
 
 ## Connections
-- [[leaf()]] - `calls` [EXTRACTED]
+- [[leaf()_1]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[trees.js]] - `indirect_call` [INFERRED]
 

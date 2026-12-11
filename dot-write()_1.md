@@ -1,24 +1,20 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "SaveFile.js"
-location: "L164"
+community: "Keybinds"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/Keybinds
 ---
 
 # .write()
 
 ## Connections
-- [[dot-afterSave()]] - `calls` [EXTRACTED]
-- [[dot-allow()_1]] - `calls` [EXTRACTED]
-- [[dot-choose()]] - `calls` [EXTRACTED]
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
-- [[dot-fail()]] - `calls` [EXTRACTED]
-- [[dot-queue()]] - `calls` [EXTRACTED]
-- [[dot-writeOnce()]] - `calls` [EXTRACTED]
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-restart()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

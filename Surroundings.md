@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-constructor()_27]] - `method` [EXTRACTED]
-- [[dot-scan()_2]] - `method` [EXTRACTED]
-- [[dot-update()_12]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `method` [EXTRACTED]
+- [[dot-update()_9]] - `method` [EXTRACTED]
 - [[dot-updateContext()]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 49
+members: 53
 ---
 
 # Mob
 
-**Members:** 49 nodes
+**Members:** 53 nodes
 
 ## Members
+- [[dot-active()_3]] - code - src/entity/ai.js
 - [[dot-alive()]] - code - src/entity/Mob.js
 - [[dot-applyEffect()]] - code - src/entity/Mob.js
 - [[dot-applyShape()]] - code - src/entity/Mob.js
 - [[dot-arrowHitMob()]] - code - src/entity/EntityManager.js
-- [[dot-attach()_3]] - code - src/entity/Mob.js
+- [[dot-attach()_2]] - code - src/entity/Mob.js
 - [[dot-canHop()]] - code - src/entity/Mob.js
 - [[dot-computePath()]] - code - src/entity/Mob.js
-- [[dot-damage()_1]] - code - src/entity/Mob.js
+- [[dot-constructor()_81]] - code - src/entity/ai.js
+- [[dot-damage()_2]] - code - src/entity/Mob.js
 - [[dot-dash()]] - code - src/entity/Mob.js
 - [[dot-detach()_2]] - code - src/entity/Mob.js
-- [[dot-die()]] - code - src/entity/Mob.js
+- [[dot-die()_1]] - code - src/entity/Mob.js
 - [[dot-driveByRider()]] - code - src/entity/Mob.js
+- [[dot-faceToward()]] - code - src/entity/Mob.js
 - [[dot-facing()]] - code - src/entity/Mob.js
 - [[dot-fireballHitMob()]] - code - src/entity/EntityManager.js
 - [[dot-followPath()]] - code - src/entity/Mob.js
@@ -34,7 +37,7 @@ members: 49
 - [[dot-navigateTo()]] - code - src/entity/Mob.js
 - [[dot-position()_1]] - code - src/entity/Mob.js
 - [[dot-provoke()]] - code - src/entity/Mob.js
-- [[dot-render()_7]] - code - src/entity/Mob.js
+- [[dot-render()_5]] - code - src/entity/Mob.js
 - [[dot-renderFlames()]] - code - src/entity/Mob.js
 - [[dot-safeStep()]] - code - src/entity/Mob.js
 - [[dot-scale()]] - code - src/entity/Mob.js
@@ -49,9 +52,10 @@ members: 49
 - [[dot-stopNav()]] - code - src/entity/Mob.js
 - [[dot-teleport()]] - code - src/entity/Mob.js
 - [[dot-think()]] - code - src/entity/Mob.js
-- [[dot-tick()_28]] - code - src/entity/ai.js
+- [[dot-tick()_36]] - code - src/entity/ai.js
 - [[dot-updateTarget()_1]] - code - src/entity/Mob.js
 - [[dot-walkOnLava()]] - code - src/entity/Mob.js
+- [[GoalSelector]] - code - src/entity/ai.js
 - [[Mob]] - code - src/entity/Mob.js
 - [[disposeGear()]] - code - src/entity/harness.js
 - [[sulfurAfterStep()]] - code - src/entity/ai-merveilles.js
@@ -66,17 +70,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Mob.js]]
+- 8 edges to [[_COMMUNITY_three]]
 - 6 edges to [[_COMMUNITY_EntityManager]]
-- 5 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_Mob.js]]
 - 4 edges to [[_COMMUNITY_harness.js]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_bardes.js]]
 
 ## Top bridge nodes
-- [[Mob]] - degree 46, connects to 4 communities
+- [[Mob]] - degree 46, connects to 5 communities
+- [[GoalSelector]] - degree 7, connects to 3 communities
 - [[dot-detach()_2]] - degree 6, connects to 3 communities
-- [[dot-render()_7]] - degree 7, connects to 2 communities
-- [[dot-attach()_3]] - degree 5, connects to 2 communities
-- [[wearsGold()]] - degree 4, connects to 2 communities
+- [[dot-render()_5]] - degree 7, connects to 2 communities
+- [[dot-attach()_2]] - degree 5, connects to 2 communities

@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "SaveFile.js"
-location: "L64"
+community: "Player"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/Player
 ---
 
 # .onChange()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[dot-constructor()_128]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/Player

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "ioannaFX.js"
 location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/ioannaFXjs
 ---
 
 # portalBlastSound()
@@ -21,4 +21,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/ioannaFXjs

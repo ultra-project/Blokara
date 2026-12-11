@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Weather"
-location: "L828"
+community: "DiscFX"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/DiscFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/DiscFX

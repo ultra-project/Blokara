@@ -8,18 +8,18 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[dot-constructor()_110]] - code - src/items/icons.js
+- [[dot-constructor()_111]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()_1]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
 - [[dot-outline()]] - code - src/items/icons.js
 - [[dot-rect()]] - code - src/items/icons.js
-- [[dot-set()_9]] - code - src/items/icons.js
+- [[dot-set()_7]] - code - src/items/icons.js
 - [[Px]] - code - src/items/icons.js
 - [[WORKBENCH_ROLE]] - code - src/world/mesher.js
 - [[beetSprite()]] - code - src/items/icons.js
 - [[blades()]] - code - src/items/icons.js
-- [[blob()_1]] - code - src/items/icons.js
+- [[blob()]] - code - src/items/icons.js
 - [[carrotFrond()]] - code - src/items/icons.js
 - [[carrotSprite()]] - code - src/items/icons.js
 - [[cropSprite()]] - code - src/items/icons.js
@@ -30,7 +30,7 @@ members: 38
 - [[gourdSprite()]] - code - src/items/icons.js
 - [[hex()_2]] - code - src/items/icons.js
 - [[itemSprite()]] - code - src/items/icons.js
-- [[leaf()_1]] - code - src/items/icons.js
+- [[leaf()]] - code - src/items/icons.js
 - [[leafBlade()_1]] - code - src/items/icons.js
 - [[mixc()]] - code - src/items/icons.js
 - [[potatoSprite()]] - code - src/items/icons.js
@@ -55,18 +55,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_itemsicons.js]]
+- 31 edges to [[_COMMUNITY_itemsicons.js]]
+- 4 edges to [[_COMMUNITY_drawBlockIcon]]
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_textures.test.js]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[spritePixels()]] - degree 29, connects to 7 communities
+- [[spritePixels()]] - degree 29, connects to 9 communities
 - [[WORKBENCH_ROLE]] - degree 8, connects to 3 communities
+- [[itemSprite()]] - degree 15, connects to 2 communities
 - [[drawVegetation()]] - degree 14, connects to 2 communities
-- [[sh()_1]] - degree 20, connects to 1 community
-- [[cropSprite()]] - degree 15, connects to 1 community
+- [[gourdLeaf()]] - degree 6, connects to 2 communities

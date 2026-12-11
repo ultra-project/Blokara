@@ -1,23 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "TreeFalls"
-location: "L463"
+community: "Weather.js"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/Weatherjs
 ---
 
 # .impact()
 
 ## Connections
-- [[dot-centerOf()]] - `calls` [EXTRACTED]
-- [[dot-hard()]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-updateFall()]] - `calls` [EXTRACTED]
-- [[dot-worldPos()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

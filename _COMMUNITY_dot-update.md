@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # .update
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-behind()]] - code - src/gameplay/frissons.js
-- [[dot-constructor()_36]] - code - src/gameplay/frissons.js
-- [[dot-darkAt()]] - code - src/gameplay/frissons.js
-- [[dot-drawVignette()]] - code - src/gameplay/frissons.js
-- [[dot-play()_2]] - code - src/gameplay/frissons.js
-- [[dot-scream()]] - code - src/gameplay/frissons.js
-- [[dot-setOptions()]] - code - src/gameplay/frissons.js
-- [[dot-update()_16]] - code - src/gameplay/frissons.js
-- [[Frissons]] - code - src/gameplay/frissons.js
-- [[clamp()_1]] - code - src/gameplay/frissons.js
-- [[rand()]] - code - src/gameplay/frissons.js
-- [[smooth()]] - code - src/gameplay/frissons.js
-- [[threatLevel()]] - code - src/gameplay/frissons.js
+- [[dot-move()]] - code - src/render/explosionFX.js
+- [[dot-update()_20]] - code - src/entity/effects.js
+- [[dot-update()_21]] - code - src/render/explosionFX.js
+- [[fireColor()]] - code - src/render/explosionFX.js
+- [[lerp()]] - code - src/render/explosionFX.js
+- [[voxelScale()]] - code - src/render/explosionFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_frissons.js]]
-- 7 edges to [[_COMMUNITY_rand]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_ExplosionFX]]
+- 3 edges to [[_COMMUNITY_explosionFX.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
-- [[dot-update()_16]] - degree 19, connects to 2 communities
-- [[Frissons]] - degree 11, connects to 2 communities
-- [[dot-scream()]] - degree 6, connects to 2 communities
-- [[clamp()_1]] - degree 5, connects to 1 community
-- [[dot-darkAt()]] - degree 4, connects to 1 community
+- [[fireColor()]] - degree 4, connects to 2 communities
+- [[voxelScale()]] - degree 3, connects to 2 communities
+- [[dot-update()_21]] - degree 6, connects to 1 community
+- [[lerp()]] - degree 3, connects to 1 community
+- [[dot-update()_20]] - degree 2, connects to 1 community

@@ -12,9 +12,9 @@ tags:
 # .onVermin()
 
 ## Connections
-- [[dot-near()_6]] - `calls` [EXTRACTED]
-- [[dot-spawn()_2]] - `calls` [EXTRACTED]
+- [[dot-near()_7]] - `calls` [EXTRACTED]
+- [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX
