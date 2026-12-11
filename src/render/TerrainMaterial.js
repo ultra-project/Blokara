@@ -2949,6 +2949,27 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               detail = mix(0.7, 1.15, grain);
               if (p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0) detail *= 0.85;
             }
+          } else if (bPat == P_PORTAL && bFace == 0.0 && bVar > 0.5) {
+            // Portail des Abysses (style 1) : un tourbillon vu d'en haut. Eau sombre aspirée en spirale
+            // (domaine qui tourne d'autant plus vite qu'on va vers le fond), bandes d'écume carrées qui
+            // filent, gouffre presque noir au cœur des remous, points de bioluminescence qui dérivent.
+            vec2 q = texel * 0.8;
+            float t = uTime;
+            float ang = t * 0.6;
+            mat2 rot = mat2(cos(ang), -sin(ang), sin(ang), cos(ang));
+            vec2 w = rot * q;
+            float n = fbm(w * 0.9 + vec2(sin(t * 0.7 + q.y), cos(t * 0.5 + q.x)) * 0.6);
+            float n2 = fbm(rot * rot * q * 1.7 - t * 0.2 + 5.3);
+            float swirl = sin((n * 9.0 + n2 * 4.0) - t * 3.2) * 0.5 + 0.5;
+            vec3 deep = vec3(0.005, 0.03, 0.06), sea = vec3(0.04, 0.24, 0.32), teal = vec3(0.16, 0.62, 0.62);
+            col = mix(deep, sea, smoothstep(0.25, 0.7, n));
+            col = mix(col, teal, smoothstep(0.62, 0.95, swirl) * 0.7);
+            if (swirl > 0.9 && n2 > 0.5) col = mix(col, vec3(0.86, 0.98, 1.0), 0.8);            // écume
+            if (n < 0.3) col *= 0.45 + n;                                                            // le gouffre
+            float sp = hash21(floor(texel * 16.0 + vec2(t * 2.3, -t * 1.7)));
+            if (sp > 0.992) col = mix(col, vec3(0.37, 1.0, 0.9), 0.6 + 0.4 * sin(t * 6.0 + sp * 50.0)); // bioluminescence
+            bEmit = 0.95;
+            detail = 1.0;
           } else if (bPat == P_PORTAL && bFace == 0.0) {
             // Portail au sol de Ιωάννα : un ciel de nuit vu d'en haut, comme un puits ouvert sur les étoiles.
             // Nébuleuse rose et lilas qui tourne lentement, trois couches d'étoiles carrées qui dérivent à des

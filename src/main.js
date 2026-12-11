@@ -68,6 +68,8 @@ import { BannerCloth, bindBannerCloth } from './render/bannerCloth.js';
 import { TrialFX, bindTrialFX } from './render/trialFX.js';
 import { PassageFX, bindPassageFX } from './render/passageFX.js';
 import { IoannaFX, bindIoannaFX } from './render/ioannaFX.js';
+import { AbyssFX, bindAbyssFX } from './render/abyssFX.js';
+import { abyssFog, blendFog } from './render/abyssAmbience.js';
 import { PotionFX, bindPotionFX } from './render/potionFX.js';
 import { tickPassage } from './gameplay/passage.js';
 import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
@@ -88,10 +90,11 @@ import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js'
 import { NETHER_BIOME_NAMES_FR } from './world/NetherGenerator.js';
 import { ELISE_BIOME_NAMES_FR, ELISE_LOOT_TABLES } from './world/EliseGenerator.js';
 import { IOANNA_BIOME_NAMES_FR, IOANNA_LOOT_TABLES } from './world/IoannaGenerator.js';
+import { ABYSS_BIOME_NAMES_FR, ABYSS_LOOT_TABLES } from './world/AbyssGenerator.js';
 import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 // Noms des biomes (F3) et butin des coffres de structure, toutes dimensions confondues.
-const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR, ...IOANNA_BIOME_NAMES_FR };
-const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...IOANNA_LOOT_TABLES };
+const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR, ...IOANNA_BIOME_NAMES_FR, ...ABYSS_BIOME_NAMES_FR };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...IOANNA_LOOT_TABLES, ...ABYSS_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
 import { Intro } from './ui/Intro.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
@@ -256,8 +259,8 @@ function completeArrival() {
   if (a.exact) { player.spawnAt(a.x, a.z, a.y); return; }
   if (a.spawn) { player.spawnAt(a.x, a.z); return; }
   // Portail : un portail existant à proximité, sinon on en construit un (du type emprunté).
-  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα, sinon celui d’ᾍδης.
-  const key = a.portalKey ?? (dimensionId === 'ioanna' ? 'portail_ioanna' : 'portail_fournaise');
+  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα ou à Άβυσσος, sinon celui d’ᾍδης.
+  const key = a.portalKey ?? (dimensionId === 'ioanna' ? 'portail_ioanna' : dimensionId === 'abysses' ? 'portail_abysses' : 'portail_fournaise');
   const T = portalTypeOf(BLOCK[key.toUpperCase()]) ?? PORTAL_TYPES.fournaise;
   const radius = dimensionId === 'fournaise' ? 16 : 32;
   const found = findNearbyPortal(world, a.x, a.z, radius, minY, maxY, T);
@@ -330,6 +333,9 @@ if (!dimension.hasSky) {
 const FIXED_SUN = new THREE.Vector3(0.45, 0.82, 0.35).normalize();
 const IOANNA_SUN = new THREE.Vector3(-0.62, 0.48, 0.62).normalize();
 const IOANNA_SUN_COLOR = new THREE.Color(0xffd2b4);
+const ABYSS_SUN = new THREE.Vector3(0.2, 160, 0.3);
+// Άβυσσος : brouillard qui suit la zone traversée (lu deux fois par seconde) et la profondeur.
+const abyssFogState = { r: 0.04, g: 0.2, b: 0.3, near: 2, far: 34, biome: 'abysses_plaine', at: -1 };
 const fixedDayCycle = {
   daylight: 1, sunDir: FIXED_SUN, sunColor: new THREE.Color(0xfffbe8),
   horizon: new THREE.Color(dimension.fogColor ?? 0xffffff),
@@ -344,6 +350,7 @@ const stats = new Stats(worldName, events);
 events.on('item:pickup', (e) => hud.pickup(e.id, e.count ?? 1));
 events.on('elise:message', (e) => hud.toast(e.text, e.kind ?? 'info', e.kind === 'warn' ? 'sword' : undefined));
 events.on('ioanna:message', (e) => hud.toast(e.text, e.kind ?? 'info', e.kind === 'warn' ? 'sword' : undefined));
+events.on('abysses:message', (e) => hud.toast(e.text, e.kind ?? 'info', e.kind === 'warn' ? 'sword' : undefined));
 events.on('elise:boss', (e) => { if (e.phase === 2) hud.toast('Le Grand Contentieux fait appel !', 'warn', 'sword'); });
 hud.setContext({
   cycle, dayLength: DAY_LENGTH,
@@ -437,6 +444,9 @@ bindPassageFX(events, passageFX);
 // Ιωάννα : clés en voxels au-dessus des socles, cérémonie des neuf clés, Grande Diva (render/ioannaFX.js).
 const ioannaFX = new IoannaFX({ scene, world: () => player.world ?? world, entities: () => entities, particles: fx.particles, audio: fx.audio.engine, view });
 bindIoannaFX(events, ioannaFX);
+// Άβυσσος : corps du Léviathan, son réveil et sa mort, chant des sirènes, lueurs, phares (render/abyssFX.js).
+const abyssFX = new AbyssFX({ scene, world: () => player.world ?? world, entities: () => entities, particles: fx.particles, audio: fx.audio.engine, view, player: () => player });
+bindAbyssFX(events, abyssFX);
 // Potions du lot 10 : alambic renforcé, présage funeste, effets à la mort (render/potionFX.js).
 const potionFX = new PotionFX({ scene, particles: fx.particles, player: () => player });
 bindPotionFX(events, potionFX);
@@ -547,7 +557,7 @@ boot.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...fenetreAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), ...hammerSmashes.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), potionFX.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...fenetreAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), ...hammerSmashes.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), abyssFX.warmObjects(), potionFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -588,6 +598,7 @@ const DEATH_MESSAGES = {
   mob: ['Une créature t\'a eu', () => 'Les monstres sortent la nuit et dans le noir.'],
   projectile: ['Abattu par une flèche', () => 'Les squelettes tirent de loin : abrite-toi.'],
   foudre: ['Foudroyé', () => 'Pendant l\'orage, mieux vaut s\'abriter.'],
+  oursin: ['Piqué à mort par un oursin', () => 'Leurs piquants ne pardonnent pas : contourne-les.'],
 };
 const deathEl = document.getElementById('death');
 const pauseEl = document.getElementById('pause');
@@ -949,7 +960,8 @@ async function travel(target, opts = {}) {
 }
 // Portail : de la surface vers la dimension du portail, et de toute autre dimension vers la surface.
 player.onPortal = (key) => {
-  const target = dimensionId !== 'surface' ? 'surface' : key === 'portail_elise' ? 'elise' : key === 'portail_ioanna' ? 'ioanna' : 'fournaise';
+  const target = dimensionId !== 'surface' ? 'surface'
+    : key === 'portail_elise' ? 'elise' : key === 'portail_ioanna' ? 'ioanna' : key === 'portail_abysses' ? 'abysses' : 'fournaise';
   travel(target, { portal: true, portalKey: key });
 };
 let stopSaving = false;
@@ -1068,6 +1080,18 @@ function frame() {
     cycle.ambient.color.setRGB(0.86, 1.0, 0.84);
     cycle.ambient.groundColor.setRGB(0.42, 0.52, 0.38);
     cycle.daylight = 1;
+  } else if (dimension.underwater) {
+    // Άβυσσος : une lueur bleue qui filtre de très haut (de plus en plus faible en descendant), le reste
+    // vient des cristaux, des coraux et des créatures qui luisent.
+    const lift = Math.max(0, Math.min(1, (player.position.y + 30) / 150));
+    cycle.sun.intensity = 0.15 + 0.35 * lift;
+    cycle.sun.color.setRGB(0.42, 0.72, 1.0);
+    cycle.sun.position.copy(player.position).add(ABYSS_SUN);
+    cycle.sun.target.position.copy(player.position);
+    cycle.ambient.intensity = (0.45 + 0.25 * lift) * (1 - 0.6 * abyssFX.darkness);
+    cycle.ambient.color.setRGB(0.48, 0.74, 1.0);
+    cycle.ambient.groundColor.setRGB(0.06, 0.12, 0.18);
+    cycle.daylight = 0;
   } else if (!dimension.hasSky) {
     // ᾍδης : ni soleil ni lune, lumière ambiante fixe et chaude.
     cycle.sun.intensity = 0;
@@ -1097,6 +1121,7 @@ function frame() {
   trialFX.update(dt, player.position);
   passageFX.update(dt, player.position);
   ioannaFX.update(dt, player.position);
+  abyssFX.update(dt, player.position);
   potionFX.update(dt);
   elytraFX.update(dt);
   weaponFX.update(dt);
@@ -1178,7 +1203,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, passageFX, ioannaFX, potionFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, passageFX, ioannaFX, abyssFX, potionFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {
@@ -1193,6 +1218,22 @@ function updateNightVision() {
 }
 
 function updateFog() {
+  if (dimension.underwater && !player.headInLava) {
+    const now = performance.now() / 1000, p = player.position;
+    if (now - abyssFogState.at > 0.5) {
+      abyssFogState.at = now;
+      const g = world.generator;
+      abyssFogState.biome = g.getBiome3D?.(Math.floor(p.x), Math.floor(p.y + 1.6), Math.floor(p.z)) ?? 'abysses_plaine';
+    }
+    const target = abyssFog(p.y + 1.6, abyssFogState.biome, abyssFX.darkness, !player.headInWater);
+    blendFog(abyssFogState, target, Math.min(1, (now - (abyssFogState.last ?? now)) * 1.6) || 0.05);
+    abyssFogState.last = now;
+    // Couleurs données en sRGB (comme les teintes des blocs), pas en linéaire : sinon l'eau paraît délavée.
+    scene.fog.color.setRGB(abyssFogState.r, abyssFogState.g, abyssFogState.b, THREE.SRGBColorSpace);
+    scene.fog.near = abyssFogState.near; scene.fog.far = abyssFogState.far;
+    scene.background?.setRGB?.(abyssFogState.r, abyssFogState.g, abyssFogState.b, THREE.SRGBColorSpace);
+    return;
+  }
   if (player.headInLava) {
     scene.fog.color.set(0xb33a0a);
     scene.fog.near = 0.1; scene.fog.far = 3;

@@ -17,6 +17,7 @@ import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { openFrame, setPortalOpener } from '../gameplay/portal.js';
 import { IoannaOpening } from './ioannaPortalOpening.js';
+import { AbyssOpening } from './abyssPortalOpening.js';
 import { portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound,
   heartbeatSound, portalDroneSound, demonGrowlSound, demonRoarSound } from '../audio/synth.js';
 
@@ -186,6 +187,8 @@ export class PortalOpening {
     scene?.add(this.light);
     // Portail au sol de Ιωάννα : sa propre cinématique (ioannaPortalOpening.js), qui emprunte nos outils.
     this.ioanna = new IoannaOpening(this);
+    // Portail au sol des Abysses : le tourbillon (abyssPortalOpening.js), même grue de caméra.
+    this.abyss = new AbyssOpening(this);
   }
 
   /** Objets à préchauffer (shaders du voile et des anneaux), pour un premier portail sans gel. */
@@ -214,16 +217,17 @@ export class PortalOpening {
     setPortalOpener(null);
     if (this.active) this.finish(true);
     if (this.ioanna.active) this.ioanna.finish(true);
+    if (this.abyss.active) this.abyss.finish(true);
   }
 
-  get busy() { return !!this.active || this.ioanna.busy; }
+  get busy() { return !!this.active || this.ioanna.busy || this.abyss.busy; }
 
   /** Démarre l'ouverture d'un cadre ; rend true (le cadre sera rempli à la fin de l'animation). */
   start(ctx) {
     const { world, frame, type, player } = ctx;
-    if (this.active || this.ioanna.busy) return true; // une ouverture à la fois : le second clic est sans effet
+    if (this.active || this.ioanna.busy || this.abyss.busy) return true; // une ouverture à la fois : le second clic est sans effet
     if (player && player !== this.player) return false;
-    if (type.floor) return this.ioanna.start(ctx);
+    if (type.floor) return type.dimension === 'abysses' ? this.abyss.start(ctx) : this.ioanna.start(ctx);
     const kind = type.dimension === 'elise' ? 'elise' : 'fournaise';
     const basis = frameBasis(frame);
     const style = STYLES[kind];
@@ -379,6 +383,7 @@ export class PortalOpening {
   /** À appeler après view.update() : anime et, le cas échéant, prend la main sur la caméra. */
   update(dt) {
     if (this.ioanna.active) { this.ioanna.update(dt); return; }
+    if (this.abyss.active) { this.abyss.update(dt); return; }
     const s = this.active;
     if (!s) return;
     dt = Math.min(dt, 0.1);

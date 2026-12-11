@@ -144,6 +144,11 @@ export const EGG_COLORS = {
   singe_aile: ['#5a6478', '#a8242a'],
   epine_froide: ['#2a2a30', '#ff7ab0'],
   grande_diva: ['#c8a8f0', '#8a5a32'],
+  traqueur: ['#0c1a24', '#5ff0e8'],
+  meduse_royale: ['#b07ae8', '#7af0ff'],
+  colosse: ['#2a3a3c', '#e8a040'],
+  sirene_dechue: ['#3a6a6a', '#e0c890'],
+  leviathan: ['#103848', '#38f0c8'],
 };
 
 export const EGG_PREFIX = 'oeuf_apparition_';

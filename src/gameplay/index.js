@@ -13,6 +13,7 @@ import './vehicules.js';           // pose des bateaux et wagonnets
 import './blocs.js';              // blocs génériques : écorçage, patine du cuivre, coraux, éponge
 import './elise.js';               // Ελίζ : mandat d'arrêt, Recueil du droit à la barre du tribunal
 import './ioanna.js';              // Ιωάννα : clés sur les socles, Grande Diva, créatures gentilles
+import './abysses.js';             // Άβυσσος : Conque du Léviathan sur l'autel, oursins, messages
 import './voltite.js';                     // voltite : fil, torche, levier, répéteur, pistons, lampes, portes au courant
 import './voltite-machines.js';            // comparateur, entonnoir, distributeur, lanceur, rails, cible, ampoules, crochet
 import './fonctionnels.js';                // pupitre, chaudron, tourne-disque, cloche, feu de camp, bougies, bibliothèque sculptée

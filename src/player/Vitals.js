@@ -139,7 +139,7 @@ export class Vitals {
       if (t.potionRegen >= 2.5 / this.effectLevel('regeneration')) { t.potionRegen = 0; this.heal(1); }
     } else t.potionRegen = 0;
     const fireProof = this.hasEffect('resistance_feu');
-    const breathes = this.hasEffect('respiration');
+    const breathes = this.hasEffect('respiration') || !!env.pearl;
 
     // Régénération et famine (§7.2).
     if (this.hunger >= 18 && this.health < MAX_HEALTH) {

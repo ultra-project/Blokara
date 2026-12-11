@@ -1,0 +1,33 @@
+{
+ "_comment": "Butin des blocs de la dimension Άβυσσος (format de loot.json).",
+ "blocks": {
+  "minerai_metal_englouti": [
+   {
+    "id": "metal_englouti_brut"
+   }
+  ],
+  "amas_cristal_profondeurs": [
+   {
+    "id": "cristal_profondeurs",
+    "min": 2,
+    "max": 4
+   }
+  ],
+  "benitier_geant": [
+   {
+    "id": "perle_abyssale"
+   }
+  ],
+  "event_hydrothermal": [
+   {
+    "id": "basalte_coussin"
+   }
+  ],
+  "event_bulles": [
+   {
+    "id": "roche_abyssale"
+   }
+  ],
+  "oursin": []
+ }
+}

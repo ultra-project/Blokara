@@ -437,6 +437,52 @@ Code : `src/world/EliseGenerator.js` (minerai, palais, archives, coffres), `src/
 `src/entity/EntityManager.js` (juge, prévenu, boss), `src/entity/ai.js` (`FugitiveGoal`, `BossGoal`) ; données :
 `src/data/recipes-elise.json`, `src/data/loot-elise.json` ; tests : `tests/elise-defis.test.js`.
 
+## Άβυσσος : les Abysses
+
+Un océan sans fond, entièrement sous l'eau. On y va **après Ελίζ** (la Conque des marées demande le Sceau de la
+Justice du Grand Contentieux) et ce n'est **pas la fin du jeu** : le Léviathan garde le **Cœur du Léviathan**,
+qui ouvrira la dimension des dragons.
+
+**Progression** : Ελίζ (Sceau de la Justice) → **Conque des marées** (coquilles de nautile, sceau, éclat
+d'équitine) → **Cadre des Abysses** (12 blocs posés à plat autour d'un trou de 3×3, comme le portail de Ιωάννα) →
+on souffle dans la conque : cinématique du **tourbillon** (geysers de bulles, 200 cubes d'eau en entonnoir qui
+s'engouffrent, éclair, geyser jusqu'au ciel) → arrivée dans la **Cloche**, un dôme de verre plein d'air au fond
+de l'eau.
+
+| Lieu | Ce qu'on y trouve |
+| --- | --- |
+| **Cloche d'arrivée** | Dôme de verre et d'air (on y respire), coffres, lanternes ; un puits d'eau descend vers l'extérieur |
+| **Forêts de coraux lumineux** | Coraux cyan, magenta et dorés qui éclairent l'eau, varech lumineux, bénitiers géants (perles) |
+| **Cités englouties** | Tours, coupoles, maisons, places et jardins de pierre et de bronze vert-de-grisé ; temple central (une Perle abyssale toujours) |
+| **Grottes immenses** | Réseau de cavernes noyées sous la plaine, amas de cristal des profondeurs |
+| **Volcans sous-marins** | Cônes de basalte en coussins, cratères de magma, évents hydrothermaux |
+| **Eaux noires** | Fosses où l'on ne voit qu'à quelques blocs : le territoire des traqueurs |
+| **Ruines des sirènes** | Ruines piégées : la sirène attire, puis des traqueurs jaillissent des décombres |
+| **Fosse du Léviathan** | À 400 blocs au nord : huit piliers brisés autour de l'autel abyssal |
+
+**Respirer** : la Cloche, les évents à bulles (colonnes qui rendent l'air), et surtout la **Perle abyssale** :
+tant qu'elle est dans l'inventaire, on respire sous l'eau indéfiniment (bénitiers géants, temple, méduses royales).
+
+| Ressource | Usage |
+| --- | --- |
+| **Perle abyssale** | Respiration infinie sous l'eau |
+| **Écaille de Léviathan** | Armure en écailles (plus solide que le diamant, très résistante au recul) ; colosses, traqueurs, Léviathan |
+| **Cristal des profondeurs** | Lanterne des profondeurs et phare abyssal, les lumières les plus puissantes (niveau 15) |
+| **Métal englouti** | Minerai des cités, fondu en lingots : glaive, hache et lance englouties (armes anciennes) |
+
+| Créature | Comportement |
+| --- | --- |
+| **Traqueur** | Anguille noire aux yeux cyan : il te suit dans le noir, toujours dans ton dos ; regardé en face, il se fige et recule ; tout près, il fond sur toi et mord |
+| **Méduse royale** | Cloche couronnée qui pulse et dérive, canaux lumineux, filaments qui empoisonnent |
+| **Colosse** | Bête cuirassée couverte de coraux, endormie au fond (bulles aux naseaux) ; trop près, elle s'éveille, frappe et lance des ondes de choc ; se rendort au bout de 30 s sans proie |
+| **Sirène déchue** | Son chant attire le nageur (il glisse vers elle) ; à 4 blocs, elle montre son vrai visage et le piège de la ruine se referme |
+| **Le Léviathan** | Boss (640 PV). Conque du Léviathan (cristal, écailles, lingots, coquille) posée sur l'autel : la fosse tremble, il remonte en spirale. Serpent de 14 anneaux qui suivent sa tête (et blessent) : il tourne autour de sa proie, charge en la traversant, crache des jets de pression ; sous la moitié, **les eaux deviennent noires**, maelström qui aspire le joueur, traqueurs en renfort. À sa mort, les anneaux éclatent un à un en cubes d'écailles, une colonne de lumière traverse l'océan et une pluie de perles retombe |
+
+Code : `src/world/AbyssGenerator.js`, `src/world/abyssTextures.js`, `src/entity/ai-abysses.js`,
+`src/entity/abyssModels.js`, `src/gameplay/abysses.js`, `src/render/abyssFX.js`,
+`src/render/abyssPortalOpening.js`, `src/render/abyssAmbience.js` ; données : `src/data/recipes-abysses.json`,
+`src/data/loot-abysses.json` ; tests : `tests/abysses.test.js`.
+
 ## Dragons
 
 Cinq dragons hostiles, prévus pour une dimension à venir. **Ils n'apparaissent pas encore naturellement**

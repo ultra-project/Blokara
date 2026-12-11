@@ -48,6 +48,8 @@ import {
   ELISE_ANCHOR_RADIUS, pickEliseType, eliseGroupSize, canSpawnEliseAt,
   IOANNA_CIVIL_CAP, IOANNA_HOSTILE_CAP, IOANNA_MIN_DIST, IOANNA_MAX_DIST, IOANNA_HOSTILE_MIN_DIST,
   IOANNA_ANCHOR_RADIUS, pickIoannaType, ioannaGroupSize, canSpawnIoannaAt,
+  ABYSS_CIVIL_CAP, ABYSS_HOSTILE_CAP, ABYSS_COLOSSUS_CAP, ABYSS_MIN_DIST, ABYSS_MAX_DIST,
+  pickAbyssType, abyssGroupSize, canSpawnAbyssAt,
 } from './spawning.js';
 import { findGround } from './ai.js';
 import { carryItems } from './ai-inventees.js';
@@ -156,6 +158,11 @@ export class EntityManager {
   /** Le monde est-il Ιωάννα (dimension des neuf biomes) ? */
   get inIoanna() {
     return this.world?.dimension?.id === 'ioanna';
+  }
+
+  /** Le monde est-il Άβυσσος (l'océan sans fond) ? */
+  get inAbysses() {
+    return this.world?.dimension?.id === 'abysses';
   }
 
   countCategory(category) {
@@ -703,7 +710,7 @@ export class EntityManager {
 
   /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre, 'boulette' : papier). */
   shootFireball(mob, target, kind = 'petite') {
-    const big = kind === 'grosse', paper = kind === 'boulette' || kind === 'larme' || kind === 'note';
+    const big = kind === 'grosse', paper = kind === 'boulette' || kind === 'larme' || kind === 'note' || kind === 'jet';
     const p = mob.position;
     const th = target.height ?? target.spec?.height ?? 1.8;
     const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.5, target.position.z);
@@ -714,7 +721,7 @@ export class EntityManager {
     // Elle naît devant la créature (la bouche du spectre), pas en son centre ni dans son dos.
     const reach = mob.spec.width / 2 + 0.4;
     const from = new THREE.Vector3(p.x + fx * reach, p.y + mob.spec.eye - (big ? 0.4 : 0.2), p.z + fz * reach);
-    const speed = big ? 11 : kind === 'note' ? 15 : paper ? 12 : 14, spread = big ? 0.02 : paper ? 0.05 : 0.07;
+    const speed = big ? 11 : kind === 'note' ? 15 : kind === 'jet' ? 16 : paper ? 12 : 14, spread = big ? 0.02 : paper ? 0.05 : 0.07;
     const ball = new Fireball(kind, from, aimFireball(from, to, speed, this.rng, spread), { shooter: mob });
     if (this.scene) ball.attach(this.group);
     this.fireballs.push(ball);
@@ -1541,6 +1548,13 @@ export class EntityManager {
       if (t % 60 === 30) this.spawnIoanna(true);
       return;
     }
+    if (this.inAbysses) {
+      // Άβυσσος : tout nage ; méduses et calmars d'un côté, traqueurs, colosses et sirènes de l'autre.
+      if (t % 20 === 0) this.despawn();
+      if (t % 30 === 10) this.spawnAbysses(false);
+      if (t % 50 === 30) this.spawnAbysses(true);
+      return;
+    }
     if (t % 20 === 0) {
       this.populateChunks();
       this.despawn();
@@ -1915,6 +1929,51 @@ export class EntityManager {
         if (!mob) continue;
         if (!hostile && !spec.flies) mob.anchor = { x: x + 0.5, z: z + 0.5, radius: IOANNA_ANCHOR_RADIUS };
         count++;
+      }
+      if (count > 0) return count;
+    }
+    return 0;
+  }
+
+  /**
+   * Apparitions dans Άβυσσος : un groupe de l'espèce du biome entre 20 et 56 blocs du joueur, en pleine eau,
+   * entre le fond et une quinzaine de blocs au-dessus. Le colosse, lui, se pose au fond pour y dormir.
+   * @returns nombre de créatures apparues
+   */
+  spawnAbysses(hostile) {
+    const rng = this.rng, p = this.player.position, reader = this.reader, g = this.world.generator;
+    let civils = 0, hostiles = 0, colosses = 0;
+    for (const m of this.mobs) {
+      if (!m.alive || m.base.boss) continue;
+      if (m.type === 'colosse') colosses++;
+      if (m.hostile) hostiles++;
+      else civils++;
+    }
+    if (hostile ? hostiles >= ABYSS_HOSTILE_CAP : civils >= ABYSS_CIVIL_CAP) return 0;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const a = rng() * Math.PI * 2, d = ABYSS_MIN_DIST + rng() * (ABYSS_MAX_DIST - ABYSS_MIN_DIST);
+      const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
+      if (!reader.ready(x, z)) continue;
+      const floor = g?.getHeight ? g.getHeight(x, z) : Math.floor(p.y) - 8;
+      let y = Math.max(floor + 1, Math.min(floor + 16, Math.floor(p.y + (rng() - 0.5) * 20)));
+      const biome = g?.getBiome3D ? g.getBiome3D(x, y, z) : this.biomeAt(x, z);
+      const type = pickAbyssType(biome, hostile, rng);
+      if (!type) continue;
+      if (type === 'colosse') {
+        if (colosses >= ABYSS_COLOSSUS_CAP) continue;
+        y = floor + 1;
+      }
+      const spec = SPECIES[type];
+      if (!canSpawnAbyssAt(reader, x, y, z, spec)) continue;
+      const [min, max] = abyssGroupSize(type);
+      const n = min + Math.floor(rng() * (max - min + 1));
+      let count = 0;
+      for (let i = 0; i < n * 3 && count < n; i++) {
+        const mx = i === 0 ? x : x + Math.floor((rng() - 0.5) * 6), mz = i === 0 ? z : z + Math.floor((rng() - 0.5) * 6);
+        const my = i === 0 ? y : y + Math.floor((rng() - 0.5) * 4);
+        if (!canSpawnAbyssAt(reader, mx, my, mz, spec)) continue;
+        const mob = this.trySpawn(type, mx + 0.5, my + 0.1, mz + 0.5, { biome });
+        if (mob) count++;
       }
       if (count > 0) return count;
     }

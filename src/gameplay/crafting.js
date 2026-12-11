@@ -12,6 +12,7 @@ import recipesInventes from '../data/recipes-inventes.json' with { type: 'json' 
 import recipesTransport from '../data/recipes-transport.json' with { type: 'json' };
 import recipesElise from '../data/recipes-elise.json' with { type: 'json' };
 import recipesIoanna from '../data/recipes-ioanna.json' with { type: 'json' };
+import recipesAbysses from '../data/recipes-abysses.json' with { type: 'json' };
 import recipesVoltite from '../data/recipes-voltite.json' with { type: 'json' };
 import recipesDeco from '../data/recipes-deco.json' with { type: 'json' };
 import recipesVegetation from '../data/recipes-vegetation.json' with { type: 'json' };
@@ -34,11 +35,12 @@ import lootNature from '../data/loot-nature.json' with { type: 'json' };
 import lootSurvie from '../data/loot-survie.json' with { type: 'json' };
 import lootBlocs from '../data/loot-blocs.json' with { type: 'json' };
 import lootElise from '../data/loot-elise.json' with { type: 'json' };
+import lootAbysses from '../data/loot-abysses.json' with { type: 'json' };
 import lootVoltite from '../data/loot-voltite.json' with { type: 'json' };
 
 // Chaque chantier a ses fichiers de recettes et de butin ; on les fusionne ici.
 const recipes = { tags: {}, shaped: [], shapeless: [], smelting: [], fuels: {}, smeltSeconds: baseRecipes.smeltSeconds };
-for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesIoanna, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9, recipesObjetsLot10, recipesRampes, recipesMarteaux, recipesFenetres]) {
+for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets, recipesInventes, recipesTransport, recipesElise, recipesIoanna, recipesAbysses, recipesVoltite, recipesAsie, recipesDeco, recipesFonctionnels, recipesMobilier, recipesVegetation, recipesBois, recipesObjetsLot5, recipesObjetsLot6, recipesObjetsLot9, recipesObjetsLot10, recipesRampes, recipesMarteaux, recipesFenetres]) {
   for (const [k, v] of Object.entries(r.tags ?? {})) recipes.tags[k] = [...new Set([...(recipes.tags[k] ?? []), ...v])];
   recipes.shaped.push(...(r.shaped ?? []));
   recipes.shapeless.push(...(r.shapeless ?? []));
@@ -46,7 +48,7 @@ for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEq
   Object.assign(recipes.fuels, r.fuels ?? {});
 }
 const loot = { blocks: {} };
-for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement, lootNature, lootSurvie, lootBlocs, lootElise, lootVoltite]) Object.assign(loot.blocks, l.blocks ?? {});
+for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement, lootNature, lootSurvie, lootBlocs, lootElise, lootAbysses, lootVoltite]) Object.assign(loot.blocks, l.blocks ?? {});
 export const RECIPES = recipes;
 export const LOOT_BLOCKS = loot.blocks;
 import { BLOCK_DEFS } from '../world/blocks.js';

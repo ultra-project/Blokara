@@ -32810,6 +32810,514 @@
      "fleurs_sauvages"
     ]
    }
+  },
+  {
+   "id": "blokara:sable_abyssal",
+   "key": "sable_abyssal",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9c9a8c",
+    "side": "#94927f",
+    "bottom": "#888674"
+   }
+  },
+  {
+   "id": "blokara:vase_noire",
+   "key": "vase_noire",
+   "pattern": "dirt",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c2024",
+    "side": "#181b1f",
+    "bottom": "#141619"
+   }
+  },
+  {
+   "id": "blokara:roche_abyssale",
+   "key": "roche_abyssale",
+   "pattern": "stone",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a4652",
+    "side": "#34404c",
+    "bottom": "#2e3944"
+   }
+  },
+  {
+   "id": "blokara:basalte_coussin",
+   "key": "basalte_coussin",
+   "pattern": "basalt",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2e32",
+    "side": "#303236",
+    "bottom": "#26282c"
+   }
+  },
+  {
+   "id": "blokara:event_bulles",
+   "key": "event_bulles",
+   "pattern": "stone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 2,
+   "gravity": false,
+   "colors": {
+    "top": "#5a6670",
+    "side": "#4e5a64",
+    "bottom": "#46525c"
+   }
+  },
+  {
+   "id": "blokara:event_hydrothermal",
+   "key": "event_hydrothermal",
+   "pattern": "basalt",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 9,
+   "gravity": false,
+   "colors": {
+    "top": "#2a2624",
+    "side": "#322c28",
+    "bottom": "#221e1c"
+   }
+  },
+  {
+   "id": "blokara:minerai_metal_englouti",
+   "key": "minerai_metal_englouti",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 4,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a4652",
+    "side": "#3a4652",
+    "bottom": "#3a4652"
+   }
+  },
+  {
+   "id": "blokara:amas_cristal_profondeurs",
+   "key": "amas_cristal_profondeurs",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 5,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 14,
+   "gravity": false,
+   "colors": {
+    "top": "#6ee6ff",
+    "side": "#5ad8f6",
+    "bottom": "#48c4e4"
+   }
+  },
+  {
+   "id": "blokara:bloc_metal_englouti",
+   "key": "bloc_metal_englouti",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 8,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5d8a74",
+    "side": "#57806c",
+    "bottom": "#4c7260"
+   }
+  },
+  {
+   "id": "blokara:bloc_cristal_profondeurs",
+   "key": "bloc_cristal_profondeurs",
+   "pattern": "glass",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#8af2ff",
+    "side": "#7ae6fa",
+    "bottom": "#66d4ee"
+   }
+  },
+  {
+   "id": "blokara:lanterne_profondeurs",
+   "key": "lanterne_profondeurs",
+   "pattern": "none",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#a6f4ff",
+    "side": "#4e6a62",
+    "bottom": "#3e564e"
+   }
+  },
+  {
+   "id": "blokara:phare_abyssal",
+   "key": "phare_abyssal",
+   "pattern": "none",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 8,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#c8fbff",
+    "side": "#5d8a74",
+    "bottom": "#4c7260"
+   }
+  },
+  {
+   "id": "blokara:pierre_engloutie",
+   "key": "pierre_engloutie",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8f84",
+    "side": "#7f857a",
+    "bottom": "#73786e"
+   }
+  },
+  {
+   "id": "blokara:briques_englouties",
+   "key": "briques_englouties",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f7a72",
+    "side": "#66716a",
+    "bottom": "#5c665f"
+   }
+  },
+  {
+   "id": "blokara:colonne_engloutie",
+   "key": "colonne_engloutie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a6a596",
+    "side": "#9c9b8c",
+    "bottom": "#8e8d80"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:mosaique_engloutie",
+   "key": "mosaique_engloutie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a7a8a",
+    "side": "#3e6a78",
+    "bottom": "#365e6a"
+   }
+  },
+  {
+   "id": "blokara:bloc_corail_lumineux_cyan",
+   "key": "bloc_corail_lumineux_cyan",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 11,
+   "gravity": false,
+   "colors": {
+    "top": "#3ee8e0",
+    "side": "#34d8d2",
+    "bottom": "#2cc4be"
+   }
+  },
+  {
+   "id": "blokara:bloc_corail_lumineux_magenta",
+   "key": "bloc_corail_lumineux_magenta",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 11,
+   "gravity": false,
+   "colors": {
+    "top": "#f45ad2",
+    "side": "#e44ec4",
+    "bottom": "#cc44ae"
+   }
+  },
+  {
+   "id": "blokara:bloc_corail_lumineux_or",
+   "key": "bloc_corail_lumineux_or",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 11,
+   "gravity": false,
+   "colors": {
+    "top": "#ffc84a",
+    "side": "#f4b840",
+    "bottom": "#dca236"
+   }
+  },
+  {
+   "id": "blokara:corail_lumineux_cyan",
+   "key": "corail_lumineux_cyan",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 9,
+   "gravity": false,
+   "colors": {
+    "top": "#3ee8e0",
+    "side": "#3ee8e0",
+    "bottom": "#34d8d2"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:corail_lumineux_magenta",
+   "key": "corail_lumineux_magenta",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 9,
+   "gravity": false,
+   "colors": {
+    "top": "#f45ad2",
+    "side": "#f45ad2",
+    "bottom": "#e44ec4"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:corail_lumineux_or",
+   "key": "corail_lumineux_or",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 9,
+   "gravity": false,
+   "colors": {
+    "top": "#ffc84a",
+    "side": "#ffc84a",
+    "bottom": "#f4b840"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:varech_lumineux",
+   "key": "varech_lumineux",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 7,
+   "gravity": false,
+   "colors": {
+    "top": "#58e0a0",
+    "side": "#58e0a0",
+    "bottom": "#46c88a"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true,
+   "replaceable": true
+  },
+  {
+   "id": "blokara:benitier_geant",
+   "key": "benitier_geant",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 6,
+   "gravity": false,
+   "colors": {
+    "top": "#e6dccb",
+    "side": "#d4c8b4",
+    "bottom": "#bcae98"
+   },
+   "model": "benitier",
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:oursin",
+   "key": "oursin",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a4a",
+    "side": "#3a1a4a",
+    "bottom": "#2a1236"
+   },
+   "model": "oursin",
+   "waterlogged": true,
+   "damage": 2
+  },
+  {
+   "id": "blokara:cadre_abysses",
+   "key": "cadre_abysses",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 5,
+   "gravity": false,
+   "colors": {
+    "top": "#1e4a5a",
+    "side": "#1a4250",
+    "bottom": "#163844"
+   },
+   "model": "cadre_conque"
+  },
+  {
+   "id": "blokara:portail_abysses",
+   "key": "portail_abysses",
+   "pattern": "portal",
+   "layer": "translucent",
+   "hardness": -1,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#2ab8d8",
+    "side": "#2ab8d8",
+    "bottom": "#1a8aa8"
+   },
+   "model": "portal_floor",
+   "collision": false,
+   "noItem": true,
+   "style": 1
+  },
+  {
+   "id": "blokara:autel_abyssal",
+   "key": "autel_abyssal",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 6,
+   "gravity": false,
+   "colors": {
+    "top": "#5d8a74",
+    "side": "#4c7260",
+    "bottom": "#3e5e50"
+   },
+   "noItem": true,
+   "model": "autel"
   }
  ]
 }

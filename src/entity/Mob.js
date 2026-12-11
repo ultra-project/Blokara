@@ -16,6 +16,7 @@ import {
 } from './ai.js';
 import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
 import { DivaGoal } from './ai-ioanna.js';
+import { StalkerGoal, RoyalJellyGoal, ColossusGoal, SirenGoal, LeviathanGoal } from './ai-abysses.js';
 import { ConjureGoal, VexGoal, LaserGoal } from './ai-illageois.js';
 import { GuetteurGoal, SniffGoal, GustGoal, StumpGoal, ShellGoal, SONIC_CHARGE } from './ai-profondeurs.js';
 import {
@@ -65,6 +66,12 @@ function buildGoals(m) {
   if (s.paper) return [new PaperGoal(m)];
   // Ιωάννα : la Grande Diva.
   if (s.diva) return [new DivaGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
+  // Άβυσσος : le Léviathan, le traqueur, la méduse royale, le colosse, la sirène déchue.
+  if (s.leviathan) return [new LeviathanGoal(m)];
+  if (s.stalker) return [new StalkerGoal(m)];
+  if (s.royalJelly) return [new RoyalJellyGoal(m)];
+  if (s.colossus) return [new ColossusGoal(m)];
+  if (s.siren) return [new SirenGoal(m)];
   if (s.boss) return [new BossGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   if (s.fugitive) return [new FugitiveGoal(m), new WanderGoal(m), ...look()];
   if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
@@ -856,6 +863,7 @@ export class Mob {
    */
   hurt(amount, dir, { critical = false, attacker = null, knockback = 1, projectile = false } = {}) {
     if (this.dead || this.removed || this.hurtTime > 0) return false;
+    if (this.base.leviathan && this.levState === 'emerge') return false; // il remonte de la fosse : intouchable
     if (this.base.wither && (this.spawnTicks > 0 || (this.enraged && projectile))) {
       // Flétrisseur : invulnérable pendant sa charge ; à mi-vie, son armure renvoie les flèches.
       this.hurtTime = INVULNERABLE;
@@ -1028,6 +1036,7 @@ export class Mob {
       happy: Math.min(1, this.happy / 20), riding: this.rider ? 1 : 0,
       spawn: s.wither && this.spawnTicks > 0 ? 1 - this.spawnTicks / FLETRI_SPAWN : 1, enraged: this.enraged ? 1 : 0,
       recoil: this.headRecoil, dash: this.dashTicks > 0 && s.wither ? 1 : 0,
+      sleep: this.asleep ? 1 : 0, lure: this.luring ? 1 : 0,
     });
 
     // Échelle : petit, slime selon sa taille (qui s'écrase à l'atterrissage et s'étire au saut), rampeur qui gonfle.

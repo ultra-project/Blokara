@@ -152,6 +152,18 @@ export const LOOT = {
   effaceur_lacuna: [{ id: 'fragment_souvenir', min: 0, max: 1, chance: 0.5 }, { id: 'cle_eternal_sunshine', min: 1, max: 1, chance: 0.04 }],
   singe_aile: [{ id: 'plume', min: 1, max: 3 }, { id: 'cle_glinda', min: 1, max: 1, chance: 0.04 }],
   epine_froide: [{ id: 'ficelle', min: 0, max: 2 }, { id: 'fleur_fissure', min: 0, max: 1, chance: 0.4 }, { id: 'cle_petal', min: 1, max: 1, chance: 0.04 }],
+  // --- Άβυσσος.
+  traqueur: [{ id: 'ecaille_leviathan', min: 0, max: 1, chance: 0.12 }, { id: 'poche_encre', min: 0, max: 2 }],
+  meduse_royale: [{ id: 'perle_abyssale', min: 1, max: 1, chance: 0.08 }, { id: 'boule_slime', min: 0, max: 2 }, { id: 'poudre_lumineuse', min: 1, max: 3 }],
+  colosse: [
+    { id: 'ecaille_leviathan', min: 2, max: 4 }, { id: 'metal_englouti_brut', min: 2, max: 5 }, { id: 'cristal_profondeurs', min: 1, max: 3 },
+    { id: 'perle_abyssale', min: 1, max: 1, chance: 0.25 },
+  ],
+  sirene_dechue: [{ id: 'cristal_profondeurs', min: 0, max: 2 }, { id: 'lingot_englouti', min: 0, max: 1, chance: 0.3 }, { id: 'perle_abyssale', min: 1, max: 1, chance: 0.06 }],
+  leviathan: [
+    { id: 'coeur_leviathan', min: 1, max: 1 }, { id: 'ecaille_leviathan', min: 10, max: 14 }, { id: 'perle_abyssale', min: 2, max: 3 },
+    { id: 'cristal_profondeurs', min: 6, max: 10 }, { id: 'lingot_englouti', min: 4, max: 8 },
+  ],
   grande_diva: [
     { id: 'ruban_diva', min: 1, max: 1 }, { id: 'note_sifflee', min: 4, max: 8 }, { id: 'diamant', min: 2, max: 5 },
     { id: 'diamant_taille', min: 2, max: 4 }, { id: 'lingot_or', min: 3, max: 6 },
