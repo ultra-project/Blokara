@@ -2,7 +2,7 @@
 source_file: "src/entity/blockReader.js"
 type: "code"
 community: "Blast.js"
-location: "L79"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .solid()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 - [[assertValidPath()]] - `calls` [INFERRED]
 

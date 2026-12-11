@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "passage.js"
-location: "L299"
+community: "enchantTable.js"
+location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/enchantTablejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

@@ -12,8 +12,8 @@ tags:
 # bandLevels()
 
 ## Connections
-- [[dot-update()_51]] - `calls` [EXTRACTED]
-- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
+- [[clamp01()_2]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 

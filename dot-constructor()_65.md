@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "sampleFace"
-location: "L43"
+community: "buildGoals"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/buildGoals

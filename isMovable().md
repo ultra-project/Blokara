@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "profondeurs.js"
+community: "merveilles.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/merveillesjs
 ---
 
 # isMovable()
@@ -15,4 +15,4 @@ tags:
 - [[moveBlock()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

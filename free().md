@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "railing.js"
+community: "rampesEscalier.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/rampesEscalierjs
 ---
 
 # free()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[placeRailing()]] - `calls` [EXTRACTED]
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

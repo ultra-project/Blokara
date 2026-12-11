@@ -1,22 +1,25 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "EntityManager"
-location: "L182"
+community: "TrialFX"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()]] - `calls` [INFERRED]
-- [[dot-render()_10]] - `calls` [INFERRED]
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()]] - `calls` [INFERRED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/TrialFX

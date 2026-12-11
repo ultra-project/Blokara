@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/saveFormat.js"
 type: "code"
-community: "WorldStorage.js"
+community: "world.test.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/worldtestjs
 ---
 
 # inflate()
@@ -16,4 +16,4 @@ tags:
 - [[saveFormat.js]] - `contains` [EXTRACTED]
 - [[unpackSave()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

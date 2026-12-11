@@ -20,6 +20,6 @@ tags:
 - [[dot-emerging()]] - `calls` [EXTRACTED]
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lightAt

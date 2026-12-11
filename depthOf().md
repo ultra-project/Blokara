@@ -12,7 +12,7 @@ tags:
 # depthOf()
 
 ## Connections
-- [[dot-constructor()_150]] - `calls` [EXTRACTED]
+- [[dot-constructor()_30]] - `calls` [EXTRACTED]
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]
 

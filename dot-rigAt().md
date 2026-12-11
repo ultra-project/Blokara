@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequins.js"
+community: "Mannequins"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/Mannequins
 ---
 
 # .rigAt()
 
 ## Connections
 - [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
 - [[dot-onDress()]] - `calls` [EXTRACTED]
 - [[dot-onHit()_1]] - `calls` [EXTRACTED]
 - [[dot-onPlace()_2]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[Mannequins]] - `method` [EXTRACTED]
 - [[isMannequin()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/Mannequins

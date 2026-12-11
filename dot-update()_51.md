@@ -1,25 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "TrialFX"
-location: "L219"
+community: "crafting.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/craftingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-confetti()_1]] - `calls` [EXTRACTED]
-- [[dot-draw()_1]] - `calls` [EXTRACTED]
-- [[dot-glyph()]] - `calls` [EXTRACTED]
-- [[dot-push()_1]] - `calls` [INFERRED]
-- [[dot-wave()_1]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[bassLevel()]] - `calls` [EXTRACTED]
-- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/craftingjs

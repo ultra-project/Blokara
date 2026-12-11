@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "entity.test.js"
+community: ".tick"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/tick
 ---
 
 # .separate()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/tick

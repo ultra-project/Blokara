@@ -9,18 +9,18 @@ members: 13
 
 ## Members
 - [[dot-affectMob()]] - code - src/gameplay/throwables.js
-- [[dot-constructor()_37]] - code - src/gameplay/throwables.js
+- [[dot-constructor()_41]] - code - src/gameplay/throwables.js
 - [[dot-dispose()_5]] - code - src/gameplay/throwables.js
 - [[dot-hitsMob()]] - code - src/gameplay/throwables.js
 - [[dot-launchRocket()]] - code - src/gameplay/throwables.js
-- [[dot-mesh()_1]] - code - src/gameplay/throwables.js
+- [[dot-mesh()]] - code - src/gameplay/throwables.js
 - [[dot-removeMesh()]] - code - src/gameplay/throwables.js
 - [[dot-splash()_2]] - code - src/gameplay/throwables.js
 - [[dot-throwPotion()]] - code - src/gameplay/throwables.js
 - [[dot-update()_17]] - code - src/gameplay/throwables.js
 - [[Throwables]] - code - src/gameplay/throwables.js
-- [[run()_5]] - code - tests/throwables.test.js
-- [[solidAt()]] - code - src/gameplay/throwables.js
+- [[run()_4]] - code - tests/throwables.test.js
+- [[solidAt()_1]] - code - src/gameplay/throwables.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_itemUse.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[Throwables]] - degree 13, connects to 2 communities
 - [[dot-throwPotion()]] - degree 4, connects to 1 community
-- [[solidAt()]] - degree 2, connects to 1 community
-- [[run()_5]] - degree 2, connects to 1 community
+- [[solidAt()_1]] - degree 2, connects to 1 community
+- [[run()_4]] - degree 2, connects to 1 community

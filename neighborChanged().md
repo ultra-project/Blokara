@@ -12,11 +12,11 @@ tags:
 # neighborChanged()
 
 ## Connections
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[fakeWorld()_5]] - `calls` [EXTRACTED]
-- [[fakeWorld()_2]] - `calls` [EXTRACTED]
+- [[fakeWorld()_4]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]

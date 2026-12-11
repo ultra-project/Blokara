@@ -12,7 +12,7 @@ tags:
 # mobVoices.js
 
 ## Connections
-- [[ALIASES_1]] - `contains` [EXTRACTED]
+- [[ALIASES]] - `contains` [EXTRACTED]
 - [[KNOWN_VOICES]] - `contains` [EXTRACTED]
 - [[VOICES]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[noise()]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
-- [[rand()_1]] - `imports` [EXTRACTED]
+- [[rand()]] - `imports` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sounds.js]] - `imports_from` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]

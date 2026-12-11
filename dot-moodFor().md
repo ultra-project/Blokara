@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio/index.js"
+community: "offline.js"
 location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/offlinejs
 ---
 
 # .moodFor()
 
 ## Connections
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

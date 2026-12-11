@@ -1,22 +1,17 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "WorldMap"
-location: "L42"
+community: "blockDecor.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/blockDecorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-local()]] - `calls` [EXTRACTED]
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[zoomAt()]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

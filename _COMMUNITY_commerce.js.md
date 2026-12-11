@@ -1,13 +1,14 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # commerce.js
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
+- [[JOB_TRADES]] - code - src/gameplay/commerce.js
 - [[LEVEL_XP]] - code - src/gameplay/commerce.js
 - [[RESTOCK_TICKS]] - code - src/gameplay/commerce.js
 - [[TRADER_GOODS]] - code - src/gameplay/commerce.js
@@ -42,13 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_faune.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_potionEffects.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_gameplayepreuves.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_cartes-exploration.test.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
 
 ## Top bridge nodes
 - [[commerce.js]] - degree 37, connects to 7 communities
+- [[JOB_TRADES]] - degree 3, connects to 2 communities

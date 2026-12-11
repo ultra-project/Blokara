@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHostiles"
+community: "EntityManager"
 location: "L1520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHostiles
+  - community/EntityManager
 ---
 
 # .updateSpawning()
@@ -21,7 +21,7 @@ tags:
 - [[dot-spawnIoanna()]] - `calls` [EXTRACTED]
 - [[dot-spawnNether()]] - `calls` [EXTRACTED]
 - [[dot-spawnWater()]] - `calls` [EXTRACTED]
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHostiles
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -12,7 +12,7 @@ tags:
 # explosiveTick()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[detonate()]] - `calls` [EXTRACTED]
 - [[ignite()]] - `calls` [EXTRACTED]
 - [[inputPower()]] - `calls` [EXTRACTED]

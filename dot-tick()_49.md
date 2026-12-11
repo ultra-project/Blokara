@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "buildGoals"
-location: "L17"
+community: "ai-merveilles.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/ai-merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-begin()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-give()]] - `calls` [EXTRACTED]
+- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-speed()]] - `calls` [EXTRACTED]
+- [[dot-take()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

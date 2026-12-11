@@ -12,8 +12,8 @@ tags:
 # .onSummon()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
+- [[dot-sound()_1]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 

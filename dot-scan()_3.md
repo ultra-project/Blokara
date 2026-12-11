@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "audio.test.js"
-location: "L92"
+community: "passage.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/passagejs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[furnaceInfo()]] - `calls` [EXTRACTED]
+- [[dot-buildCrystal()]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

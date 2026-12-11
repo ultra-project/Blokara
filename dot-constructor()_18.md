@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L47"
+community: "TrialFX"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
+- [[keyVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

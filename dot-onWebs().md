@@ -12,10 +12,10 @@ tags:
 # .onWebs()
 
 ## Connections
-- [[dot-later()]] - `calls` [EXTRACTED]
-- [[dot-near()_6]] - `calls` [EXTRACTED]
+- [[dot-later()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_7]] - `calls` [EXTRACTED]
 - [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_11]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

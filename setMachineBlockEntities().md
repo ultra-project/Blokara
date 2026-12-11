@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
-- [[makeWorld()_19]] - `calls` [EXTRACTED]
-- [[makeWorld()_20]] - `calls` [EXTRACTED]
-- [[makeWorld()_23]] - `calls` [EXTRACTED]
+- [[makeWorld()_13]] - `calls` [EXTRACTED]
+- [[makeWorld()_14]] - `calls` [EXTRACTED]
+- [[makeWorld()_17]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]

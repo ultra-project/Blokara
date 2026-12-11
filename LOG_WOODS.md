@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "logWoods.js"
+community: "vitres-troncs.test.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/logWoodsjs
+  - community/vitres-troncstestjs
 ---
 
 # LOG_WOODS
@@ -16,4 +16,4 @@ tags:
 - [[logWoods.js]] - `contains` [EXTRACTED]
 - [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/logWoodsjs
+#graphify/code #graphify/EXTRACTED #community/vitres-troncstestjs

@@ -1,26 +1,23 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L32"
+community: "PortalOpening"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/PortalOpening
 ---
 
 # phase()
 
 ## Connections
-- [[dot-actor()]] - `calls` [EXTRACTED]
-- [[dot-after()_1]] - `calls` [EXTRACTED]
-- [[dot-beam()_1]] - `calls` [EXTRACTED]
-- [[dot-camera()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
-- [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[dot-update()_55]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
 - [[clamp01()_9]] - `calls` [EXTRACTED]
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
-- [[orbPosition()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

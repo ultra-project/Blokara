@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "itemUse.js"
+community: "getItem"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/getItem
 ---
 
 # BUNDLE_CAPACITY
@@ -16,4 +16,4 @@ tags:
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/getItem

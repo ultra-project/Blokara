@@ -12,7 +12,7 @@ tags:
 # .worldPoint()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-fibers()]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 

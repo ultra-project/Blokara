@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "introWater.js"
-location: "L108"
+community: "AchievementsView.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/AchievementsViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()_6]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

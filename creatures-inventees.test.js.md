@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "getItem"
+community: "species.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/speciesjs
 ---
 
 # creatures-inventees.test.js
@@ -27,11 +27,11 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildModel()]] - `imports` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_7]] - `contains` [EXTRACTED]
-- [[makeWorld()_2]] - `contains` [EXTRACTED]
+- [[makeManager()]] - `contains` [EXTRACTED]
+- [[makeWorld()_3]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/speciesjs

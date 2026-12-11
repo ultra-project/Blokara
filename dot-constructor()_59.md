@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L200"
+community: "sampleFace"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/sampleFace

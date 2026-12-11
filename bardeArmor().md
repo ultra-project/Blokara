@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[absorbMobArmor()]] - `calls` [EXTRACTED]
 - [[bardes.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bardesjs

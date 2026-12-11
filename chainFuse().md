@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
-- [[consume()_2]] - `calls` [EXTRACTED]
+- [[consume()_4]] - `calls` [EXTRACTED]
 - [[explosives.js]] - `contains` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 

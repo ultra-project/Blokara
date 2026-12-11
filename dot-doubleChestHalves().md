@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
+community: "Player.js"
 location: "L1431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/Playerjs
 ---
 
 # .doubleChestHalves()
@@ -16,4 +16,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[chestPartner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Playerjs

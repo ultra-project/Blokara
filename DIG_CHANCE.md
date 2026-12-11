@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "profondeurs.js"
+community: "merveilles.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/merveillesjs
 ---
 
 # DIG_CHANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

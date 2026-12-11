@@ -1,18 +1,24 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "PotionFX"
-location: "L27"
+community: "StationAnimations"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/StationAnimations
 ---
 
 # ease()
 
 ## Connections
-- [[dot-update()_36]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-poseItems()]] - `calls` [EXTRACTED]
+- [[dot-poseWorkItem()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

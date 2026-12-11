@@ -12,7 +12,7 @@ tags:
 # vacheFroide()
 
 ## Connections
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]

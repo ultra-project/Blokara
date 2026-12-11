@@ -12,14 +12,14 @@ tags:
 # GoHomeGoal
 
 ## Connections
-- [[dot-canContinue()_11]] - `method` [EXTRACTED]
-- [[dot-canStart()_17]] - `method` [EXTRACTED]
-- [[dot-constructor()_56]] - `method` [EXTRACTED]
+- [[dot-canContinue()_5]] - `method` [EXTRACTED]
+- [[dot-canStart()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_51]] - `method` [EXTRACTED]
 - [[dot-go()]] - `method` [EXTRACTED]
 - [[dot-sheltered()]] - `method` [EXTRACTED]
-- [[dot-start()_15]] - `method` [EXTRACTED]
-- [[dot-stop()_14]] - `method` [EXTRACTED]
-- [[dot-tick()_23]] - `method` [EXTRACTED]
+- [[dot-start()_7]] - `method` [EXTRACTED]
+- [[dot-stop()_5]] - `method` [EXTRACTED]
+- [[dot-tick()_12]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

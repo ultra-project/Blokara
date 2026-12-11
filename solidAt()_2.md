@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/profondeurs.js"
+source_file: "src/gameplay/passage.js"
 type: "code"
-community: "profondeurs.js"
-location: "L34"
+community: "passage.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/passagejs
 ---
 
 # solidAt()
 
 ## Connections
-- [[profondeurs.js]] - `contains` [EXTRACTED]
-- [[tickShots()]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
+- [[fruitTeleport()]] - `calls` [EXTRACTED]
+- [[landingSpot()]] - `calls` [EXTRACTED]
+- [[passage.js]] - `contains` [EXTRACTED]
+- [[stepPearl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

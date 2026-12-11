@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-constructor()_86]] - `method` [EXTRACTED]
-- [[dot-stop()_25]] - `method` [EXTRACTED]
-- [[dot-tick()_37]] - `method` [EXTRACTED]
+- [[dot-stop()_24]] - `method` [EXTRACTED]
+- [[dot-tick()_33]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]

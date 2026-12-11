@@ -1,18 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/epreuves.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L32"
+community: "gameplay/epreuves.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/gameplay/epreuvesjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[epreuves.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

@@ -1,22 +1,24 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "WorldMap"
-location: "L317"
+community: "shellBoxes.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/shellBoxesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-drawTarget()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[easeIn()_1]] - `calls` [EXTRACTED]
+- [[easeOutBack()_1]] - `calls` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

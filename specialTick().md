@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "profondeurs.js"
+community: "merveilles.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/merveillesjs
 ---
 
 # specialTick()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[moveBlock()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

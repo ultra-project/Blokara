@@ -1,27 +1,25 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "PotionFX"
-location: "L22"
+community: "passage.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/passagejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[dot-brewLonger()]] - `calls` [EXTRACTED]
-- [[dot-brewStronger()]] - `calls` [EXTRACTED]
-- [[dot-omen()]] - `calls` [EXTRACTED]
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[dot-show()_3]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-onExplode()]] - `calls` [EXTRACTED]
+- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
+- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
+- [[dot-onGrow()]] - `calls` [EXTRACTED]
+- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
+- [[dot-onTeleport()]] - `calls` [EXTRACTED]
+- [[dot-onWilt()]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/passagejs

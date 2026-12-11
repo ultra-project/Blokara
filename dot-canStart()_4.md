@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L29"
+community: "FletriGoal"
+location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/FletriGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/FletriGoal

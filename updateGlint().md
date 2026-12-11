@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "main.js"
+community: "AvatarPreview.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/AvatarPreviewjs
 ---
 
 # updateGlint()
@@ -16,4 +16,4 @@ tags:
 - [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

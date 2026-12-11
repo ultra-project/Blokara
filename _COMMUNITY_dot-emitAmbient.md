@@ -11,7 +11,7 @@ members: 15
 - [[dot-bubble()]] - code - src/render/particles.js
 - [[dot-burnUp()]] - code - src/render/particles.js
 - [[dot-ember()]] - code - src/render/particles.js
-- [[dot-emitAmbient()_1]] - code - src/render/particles.js
+- [[dot-emitAmbient()]] - code - src/render/particles.js
 - [[dot-fireOut()]] - code - src/render/particles.js
 - [[dot-fireSmoke()]] - code - src/render/particles.js
 - [[dot-fireSpread()]] - code - src/render/particles.js
@@ -37,7 +37,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[dot-splash()_1]] - degree 5, connects to 2 communities
-- [[dot-emitAmbient()_1]] - degree 11, connects to 1 community
+- [[dot-emitAmbient()]] - degree 11, connects to 1 community
 - [[dot-spark()]] - degree 9, connects to 1 community
 - [[dot-fireSmoke()]] - degree 8, connects to 1 community
 - [[dot-ember()]] - degree 6, connects to 1 community

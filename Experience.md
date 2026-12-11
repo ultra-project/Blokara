@@ -12,21 +12,21 @@ tags:
 # Experience
 
 ## Connections
-- [[dot-add()]] - `method` [EXTRACTED]
-- [[dot-constructor()_44]] - `calls` [EXTRACTED]
-- [[dot-constructor()_11]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-constructor()_32]] - `method` [EXTRACTED]
 - [[dot-drain()]] - `method` [EXTRACTED]
 - [[dot-dropOnDeath()]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-reseed()]] - `method` [EXTRACTED]
-- [[dot-reset()_2]] - `method` [EXTRACTED]
-- [[dot-restore()_4]] - `method` [EXTRACTED]
-- [[dot-serialize()]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `method` [EXTRACTED]
+- [[dot-restore()_2]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `method` [EXTRACTED]
 - [[dot-spend()]] - `method` [EXTRACTED]
 - [[dot-total()]] - `method` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()_14]] - `calls` [EXTRACTED]
+- [[makeManager()_6]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 

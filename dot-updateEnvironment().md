@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
+community: "Player"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/Player
 ---
 
 # .updateEnvironment()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[pointInBoxes()]] - `calls` [EXTRACTED]
 - [[soulColumnDepth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Player

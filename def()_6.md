@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[canSurvive()]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
 - [[connectedState()]] - `calls` [EXTRACTED]

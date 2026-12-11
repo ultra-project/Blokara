@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: ".update"
-location: "L33"
+community: "rand"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/rand
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[clamp()_1]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
+- [[dot-thunder()]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
+- [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/rand

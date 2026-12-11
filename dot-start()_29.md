@@ -1,17 +1,27 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "LucineGoal"
-location: "L27"
+community: "PortalOpening"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/PortalOpening
 ---
 
 # .start()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[dot-install()]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-start()_37]] - `calls` [INFERRED]
+- [[dot-startElise()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[frameBasis()]] - `calls` [EXTRACTED]
+- [[frameRing()]] - `calls` [EXTRACTED]
+- [[ignitionDistances()]] - `calls` [EXTRACTED]
+- [[planeDistance()]] - `calls` [EXTRACTED]
+- [[portalFlameSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L31"
+community: "PortalOpening"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/PortalOpening
 ---
 
 # clamp01()
 
 ## Connections
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

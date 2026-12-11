@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # .stitchPending()
@@ -17,7 +17,7 @@ tags:
 - [[dot-key()_1]] - `calls` [EXTRACTED]
 - [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [INFERRED]
-- [[dot-update()_53]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

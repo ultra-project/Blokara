@@ -1,19 +1,21 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "introWater.js"
-location: "L237"
+community: "ioannaPortalOpening.js"
+location: "L372"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-constructor()_148]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[dot-dispose()_9]] - `calls` [INFERRED]
+- [[dot-placePlayer()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_53]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

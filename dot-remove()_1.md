@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "XpOrbs"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/XpOrbs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-clear()_7]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-clear()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

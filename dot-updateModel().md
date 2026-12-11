@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-glideTilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_46]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[dot-updateBow3()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[releaseFollow()]] - `calls` [EXTRACTED]
 - [[rummageGrab()]] - `calls` [EXTRACTED]
 - [[setWings()]] - `calls` [EXTRACTED]
-- [[smooth()_6]] - `calls` [EXTRACTED]
+- [[smooth()_8]] - `calls` [EXTRACTED]
 - [[tintArmor()]] - `calls` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 

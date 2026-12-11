@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/potions.js"
+source_file: "src/gameplay/enchanting.js"
 type: "code"
 community: "Player.js"
-location: "L192"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,6 @@ tags:
 # ROMAN
 
 ## Connections
-- [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[SurvivalHud.js]] - `imports` [EXTRACTED]
-- [[potions.js]] - `contains` [EXTRACTED]
+- [[enchanting.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

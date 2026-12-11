@@ -1,18 +1,21 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "audio/index.js"
-location: "L327"
+community: "t"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/t

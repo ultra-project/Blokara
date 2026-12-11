@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "getItem"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/getItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/getItem

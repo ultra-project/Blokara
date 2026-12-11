@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L62"
+community: "rand"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/rand
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/rand

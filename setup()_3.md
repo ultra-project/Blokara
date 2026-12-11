@@ -1,18 +1,20 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "crafting.js"
-location: "L24"
+community: "bubble-columns.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/bubble-columnstestjs
 ---
 
 # setup()
 
 ## Connections
-- [[solid()]] - `indirect_call` [INFERRED]
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[EntityManager]] - `calls` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_19]] - `calls` [EXTRACTED]
+- [[seeded()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

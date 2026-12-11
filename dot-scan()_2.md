@@ -1,19 +1,23 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "passage.js"
-location: "L209"
+community: "BannerCloth"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/BannerCloth
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-buildCrystal()]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-dispose()_4]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

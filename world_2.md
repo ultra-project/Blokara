@@ -1,17 +1,17 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "src/main.js"
 type: "code"
-community: "itemUse.js"
-location: "L17"
+community: "main.js"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/mainjs
 ---
 
 # world
 
 ## Connections
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/mainjs

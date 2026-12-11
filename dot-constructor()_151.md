@@ -1,18 +1,21 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "introWater.js"
-location: "L24"
+community: "PoleSlideFX"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/PoleSlideFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_2]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[shadedCube()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

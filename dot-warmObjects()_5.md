@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "balise.js"
-location: "L568"
+community: "passage.js"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/passagejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/passagejs

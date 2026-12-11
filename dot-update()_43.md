@@ -1,19 +1,22 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "minimap.test.js"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_58]] - `calls` [EXTRACTED]
-- [[dot-update()_53]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-drawTarget()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

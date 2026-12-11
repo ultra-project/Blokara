@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "asie.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blocksjs
 ---
 
 # asie.test.js
@@ -22,7 +22,7 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[MAX_BAMBOO_HEIGHT]] - `imports` [EXTRACTED]
-- [[NEW_BLOCKS_1]] - `contains` [EXTRACTED]
+- [[NEW_BLOCKS]] - `contains` [EXTRACTED]
 - [[PATTERNS]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
@@ -34,23 +34,23 @@ tags:
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache]] - `contains` [EXTRACTED]
 - [[census()]] - `contains` [EXTRACTED]
-- [[chunk()_1]] - `contains` [EXTRACTED]
+- [[chunk()]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[computeChunkLight()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[dropsOf()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g_2]] - `contains` [EXTRACTED]
-- [[hash()_6]] - `contains` [EXTRACTED]
+- [[g]] - `contains` [EXTRACTED]
+- [[hash()]] - `contains` [EXTRACTED]
 - [[iconMask()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[key()_2]] - `contains` [EXTRACTED]
+- [[key()]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[nearest()_2]] - `contains` [EXTRACTED]
+- [[nearest()]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[temples]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

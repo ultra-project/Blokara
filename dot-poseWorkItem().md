@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-poseItems()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "heldItem.js"
+community: "buildChunkMesh"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/buildChunkMesh
 ---
 
 # paddedIndex()
@@ -45,4 +45,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

@@ -1,22 +1,19 @@
 ---
-source_file: "src/ui/loadingIsland.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "introWater.js"
-location: "L6"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/t
 ---
 
 # rng()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
-- [[dot-puff()_1]] - `calls` [EXTRACTED]
-- [[dot-sprite()]] - `calls` [EXTRACTED]
-- [[LoadingScreen.js]] - `imports` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[loadingIsland.js]] - `contains` [EXTRACTED]
+- [[TradeScreen.js]] - `contains` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/t

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHostiles"
+community: "EntityManager"
 location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHostiles
+  - community/EntityManager
 ---
 
 # .spawnVillagers()
@@ -18,4 +18,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHostiles
+#graphify/code #graphify/EXTRACTED #community/EntityManager

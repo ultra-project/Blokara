@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "asie.js"
+community: "withState"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/withState
 ---
 
 # STANDING_LANTERN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[asie.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/withState

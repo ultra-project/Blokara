@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "mannequins.js"
-location: "L101"
+community: "IoannaFX"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/IoannaFX
 ---
 
 # mix()
 
 ## Connections
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
-- [[woodCanvas()]] - `calls` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

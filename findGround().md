@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "profondeurs.js"
+community: "merveilles.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/merveillesjs
 ---
 
 # findGround()
 
 ## Connections
-- [[dot-canStart()_17]] - `calls` [EXTRACTED]
-- [[dot-canStart()_12]] - `calls` [EXTRACTED]
-- [[dot-canStart()_15]] - `calls` [EXTRACTED]
+- [[dot-canStart()_7]] - `calls` [EXTRACTED]
+- [[dot-canStart()_20]] - `calls` [EXTRACTED]
+- [[dot-canStart()_22]] - `calls` [EXTRACTED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
 - [[dot-pick()_3]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]
@@ -24,8 +24,8 @@ tags:
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-summonBoss()]] - `calls` [EXTRACTED]
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
-- [[dot-tick()_25]] - `calls` [EXTRACTED]
-- [[dot-tick()_26]] - `calls` [EXTRACTED]
+- [[dot-tick()_14]] - `calls` [EXTRACTED]
+- [[dot-tick()_21]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[teleportAway()]] - `calls` [EXTRACTED]
 - [[tickSulfur()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

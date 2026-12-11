@@ -1,67 +1,36 @@
 ---
 type: community
-members: 54
+members: 23
 ---
 
 # Mob.js
 
-**Members:** 54 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-bes()]] - code - src/entity/ai-merveilles.js
-- [[dot-canContinue()_19]] - code - src/entity/ai-merveilles.js
-- [[dot-canContinue()_20]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_25]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_26]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_74]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_75]] - code - src/entity/ai-merveilles.js
-- [[dot-give()]] - code - src/entity/ai-merveilles.js
-- [[dot-go()_1]] - code - src/entity/ai-merveilles.js
-- [[dot-hands()]] - code - src/entity/ai-merveilles.js
-- [[dot-plan()]] - code - src/entity/ai-merveilles.js
-- [[dot-skipped()]] - code - src/entity/ai-merveilles.js
-- [[dot-speed()]] - code - src/entity/ai-merveilles.js
-- [[dot-stop()_22]] - code - src/entity/ai-merveilles.js
-- [[dot-take()]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_33]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_34]] - code - src/entity/ai-merveilles.js
-- [[BLUE_SKULL_CHANCE]] - code - src/entity/ai-merveilles.js
-- [[CLOUD_GROW_TICKS]] - code - src/entity/ai-merveilles.js
-- [[CLOUD_TEMPT_RANGE]] - code - src/entity/ai-merveilles.js
+- [[dot-active()_7]] - code - src/entity/ai.js
+- [[dot-canContinue()_29]] - code - src/entity/ai.js
+- [[dot-canStart()_36]] - code - src/entity/ai.js
+- [[dot-constructor()_155]] - code - src/entity/ai.js
+- [[dot-constructor()_156]] - code - src/entity/ai.js
+- [[dot-constructor()_157]] - code - src/entity/Mob.js
+- [[dot-stop()_34]] - code - src/entity/ai.js
+- [[dot-tick()_58]] - code - src/entity/ai.js
 - [[COLD_TINT]] - code - src/entity/Mob.js
 - [[CURE_TINT]] - code - src/entity/Mob.js
-- [[CopperGolemGoal]] - code - src/entity/ai-merveilles.js
 - [[FIRE_TINT]] - code - src/entity/Mob.js
 - [[FLAME_GEO]] - code - src/entity/Mob.js
 - [[FLAME_MAT_A]] - code - src/entity/Mob.js
 - [[FLAME_MAT_B]] - code - src/entity/Mob.js
-- [[FLETRI_BIRTH_POWER]] - code - src/entity/ai-merveilles.js
-- [[FLETRI_DASH_EVERY]] - code - src/entity/ai-merveilles.js
-- [[FLETRI_DASH_TICKS]] - code - src/entity/ai-merveilles.js
-- [[FLETRI_REGEN_EVERY]] - code - src/entity/ai-merveilles.js
-- [[FLETRI_SPAWN]] - code - src/entity/ai-merveilles.js
-- [[GOLEM_CARRY]] - code - src/entity/ai-merveilles.js
-- [[GOLEM_RANGE]] - code - src/entity/ai-merveilles.js
+- [[FollowParentGoal]] - code - src/entity/ai.js
+- [[GoalSelector]] - code - src/entity/ai.js
 - [[HURT_TINT]] - code - src/entity/Mob.js
 - [[Mob.js]] - code - src/entity/Mob.js
-- [[OX_SPEED]] - code - src/entity/ai-merveilles.js
-- [[OX_STAGES]] - code - src/entity/ai-merveilles.js
 - [[ROT_TINT]] - code - src/entity/Mob.js
 - [[SEAT]] - code - src/entity/Mob.js
-- [[SULFUR_KINDS]] - code - src/entity/ai-merveilles.js
-- [[SulfurGoal]] - code - src/entity/ai-merveilles.js
 - [[WITHER_TINT]] - code - src/entity/Mob.js
-- [[ai-merveilles.js]] - code - src/entity/ai-merveilles.js
-- [[canAbsorb()]] - code - src/entity/ai-merveilles.js
-- [[chestsAround()]] - code - src/entity/ai-merveilles.js
-- [[insertInto()_1]] - code - src/entity/ai-merveilles.js
-- [[isCopperChest()]] - code - src/entity/ai-merveilles.js
-- [[isTargetChest()]] - code - src/entity/ai-merveilles.js
-- [[roomFor()]] - code - src/entity/ai-merveilles.js
-- [[setAbsorbed()]] - code - src/entity/ai-merveilles.js
-- [[sulfurAfterStep()]] - code - src/entity/ai-merveilles.js
-- [[sulfurKind()]] - code - src/entity/ai-merveilles.js
-- [[sulfurPhysics()]] - code - src/entity/ai-merveilles.js
+- [[sizesOf()]] - code - src/entity/species.js
+- [[validVariant()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,44 +40,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_getItem]]
-- 14 edges to [[_COMMUNITY_ai.js]]
-- 13 edges to [[_COMMUNITY_buildGoals]]
-- 10 edges to [[_COMMUNITY_ai-profondeurs.js]]
-- 9 edges to [[_COMMUNITY_LucineGoal]]
+- 14 edges to [[_COMMUNITY_buildGoals]]
+- 12 edges to [[_COMMUNITY_ai-profondeurs.js]]
+- 11 edges to [[_COMMUNITY_ai.js]]
 - 8 edges to [[_COMMUNITY_Mob]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_merveilles.js]]
+- 8 edges to [[_COMMUNITY_species.js]]
+- 6 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 6 edges to [[_COMMUNITY_ai-inventees.js]]
 - 6 edges to [[_COMMUNITY_harness.js]]
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
-- 5 edges to [[_COMMUNITY_SOLID]]
+- 4 edges to [[_COMMUNITY_ai-illageois.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_FletriGoal]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_FugitiveGoal]]
 - 2 edges to [[_COMMUNITY_ai-ioanna.js]]
-- 2 edges to [[_COMMUNITY_bardes.js]]
 - 2 edges to [[_COMMUNITY_Vehicle.js]]
-- 2 edges to [[_COMMUNITY_weather.js]]
-- 1 edge to [[_COMMUNITY_Body]]
+- 2 edges to [[_COMMUNITY_faune.js]]
+- 2 edges to [[_COMMUNITY_bardes.js]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
+- 2 edges to [[_COMMUNITY_bubble-columns.test.js]]
+- 1 edge to [[_COMMUNITY_FletriGoal]]
+- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
 - 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
-- 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
 - 1 edge to [[_COMMUNITY_GhastGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
+- 1 edge to [[_COMMUNITY_PanicGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
-- 1 edge to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_profondeurs.js]]
-- 1 edge to [[_COMMUNITY_entity.test.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[Mob.js]] - degree 112, connects to 31 communities
-- [[ai-merveilles.js]] - degree 48, connects to 11 communities
-- [[setAbsorbed()]] - degree 5, connects to 3 communities
-- [[CopperGolemGoal]] - degree 17, connects to 2 communities
-- [[SulfurGoal]] - degree 8, connects to 2 communities
+- [[Mob.js]] - degree 113, connects to 31 communities
+- [[dot-constructor()_157]] - degree 8, connects to 4 communities
+- [[FollowParentGoal]] - degree 9, connects to 2 communities
+- [[GoalSelector]] - degree 7, connects to 2 communities
+- [[validVariant()]] - degree 4, connects to 2 communities

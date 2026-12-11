@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "BlockAnimations"
-location: "L277"
+community: "audio.test.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-sweep()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

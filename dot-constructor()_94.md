@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "audio.test.js"
-location: "L44"
+community: "NetherGenerator.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

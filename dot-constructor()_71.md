@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L30"
+community: "SleepController"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/SleepController
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/SleepController

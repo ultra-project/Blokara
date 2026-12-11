@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "rand"
-location: "L169"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/Stats

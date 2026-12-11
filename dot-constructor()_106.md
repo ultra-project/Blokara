@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "IoannaFX"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/IoannaFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

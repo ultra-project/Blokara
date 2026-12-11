@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Body"
-location: "L56"
+community: "FletriGoal"
+location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/FletriGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_56]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-shoot()]] - `calls` [EXTRACTED]
+- [[dot-sideTarget()]] - `calls` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/FletriGoal

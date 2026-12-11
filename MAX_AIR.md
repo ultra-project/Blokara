@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Hud.js"
+community: "bubble-columns.test.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/bubble-columnstestjs
 ---
 
 # MAX_AIR
@@ -16,4 +16,4 @@ tags:
 - [[Vitals.js]] - `contains` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

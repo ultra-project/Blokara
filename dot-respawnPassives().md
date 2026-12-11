@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHostiles"
+community: "EntityManager"
 location: "L1633"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHostiles
+  - community/EntityManager
 ---
 
 # .respawnPassives()
@@ -17,4 +17,4 @@ tags:
 - [[dot-updateSpawning()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHostiles
+#graphify/code #graphify/EXTRACTED #community/EntityManager

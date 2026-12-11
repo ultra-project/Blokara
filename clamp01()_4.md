@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "balise.js"
-location: "L34"
+community: "introWater.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/introWaterjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[vivid()]] - `calls` [EXTRACTED]
+- [[dot-setProgress()]] - `calls` [EXTRACTED]
+- [[Intro.js]] - `contains` [EXTRACTED]
+- [[easeInOut()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

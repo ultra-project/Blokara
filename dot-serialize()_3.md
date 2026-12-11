@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
-location: "L206"
+community: ".serialize"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/serialize
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-serialize()_5]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/serialize

@@ -1,31 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "rand"
-location: "L255"
+community: "main.js"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/rand
+  - graphify/EXTRACTED
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bloopSound()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[columnSound()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/rand
+#graphify/code #graphify/EXTRACTED #community/mainjs

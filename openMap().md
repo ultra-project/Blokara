@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "itemUse.js"
+community: "events.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/eventsjs
 ---
 
 # openMap()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

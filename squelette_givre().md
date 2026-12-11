@@ -12,7 +12,7 @@ tags:
 # squelette_givre()
 
 ## Connections
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[retint()]] - `calls` [EXTRACTED]
 - [[squelette()]] - `calls` [EXTRACTED]

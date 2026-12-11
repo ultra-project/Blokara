@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "noise.js"
+community: "mulberry32"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/mulberry32
 ---
 
 # BY_NAME
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

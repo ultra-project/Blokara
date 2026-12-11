@@ -1,20 +1,25 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "rand"
-location: "L104"
+community: "chestAnimations.js"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/chestAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
-- [[patterBuffer()]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitBarrel()]] - `calls` [EXTRACTED]
+- [[splitChest()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

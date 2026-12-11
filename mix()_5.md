@@ -1,19 +1,21 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L10"
+community: "mannequins.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/mannequinsjs
 ---
 
 # mix()
 
 ## Connections
-- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
-- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

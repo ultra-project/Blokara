@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "InventoryScreen"
+community: "getItem"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/getItem
 ---
 
 # takeOut()
@@ -17,4 +17,4 @@ tags:
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/getItem

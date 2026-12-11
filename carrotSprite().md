@@ -19,7 +19,7 @@ tags:
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[rng()_5]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/spritePixels

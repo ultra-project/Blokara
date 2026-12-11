@@ -1,21 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Mob.js"
-location: "L209"
+community: "ai-profondeurs.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-give()]] - `calls` [EXTRACTED]
-- [[dot-plan()]] - `calls` [EXTRACTED]
-- [[dot-speed()]] - `calls` [EXTRACTED]
-- [[dot-take()]] - `calls` [EXTRACTED]
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

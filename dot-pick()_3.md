@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-airAt()]] - `calls` [EXTRACTED]
-- [[dot-tick()_22]] - `calls` [EXTRACTED]
+- [[dot-tick()_11]] - `calls` [EXTRACTED]
 - [[FlyGoal]] - `method` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
 

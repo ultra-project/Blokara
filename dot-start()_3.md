@@ -12,7 +12,7 @@ tags:
 # .start()
 
 ## Connections
-- [[dot-pick()_2]] - `calls` [EXTRACTED]
+- [[dot-pick()_1]] - `calls` [EXTRACTED]
 - [[FugitiveGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

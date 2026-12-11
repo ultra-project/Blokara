@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L6"
+community: "IoannaGenerator.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/IoannaGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[B()_5]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

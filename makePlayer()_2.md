@@ -1,18 +1,17 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "events.js"
-location: "L32"
+community: "behaviors.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/behaviorsjs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

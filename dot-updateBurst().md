@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "EnchantTables"
+community: "enchantTable.js"
 location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/enchantTablejs
 ---
 
 # .updateBurst()
 
 ## Connections
 - [[dot-runeTo()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 - [[rune()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

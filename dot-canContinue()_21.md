@@ -2,7 +2,7 @@
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
 community: "ai-profondeurs.js"
-location: "L151"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Vehicle.js"
-location: "L375"
+community: "Fireball.js"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Fireballjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

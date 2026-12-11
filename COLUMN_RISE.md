@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/bubbleColumns.js"
 type: "code"
-community: "Player.js"
+community: "bubble-columns.test.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/bubble-columnstestjs
 ---
 
 # COLUMN_RISE
@@ -17,4 +17,4 @@ tags:
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

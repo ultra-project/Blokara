@@ -12,8 +12,8 @@ tags:
 # quitToTitle()
 
 ## Connections
-- [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-show()_2]] - `calls` [INFERRED]
+- [[dot-setReady()_1]] - `calls` [INFERRED]
+- [[dot-show()_4]] - `calls` [INFERRED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]

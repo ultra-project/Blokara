@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio/index.js"
+community: "offline.js"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/offlinejs
 ---
 
 # bell()
@@ -16,4 +16,4 @@ tags:
 - [[music.js]] - `contains` [EXTRACTED]
 - [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

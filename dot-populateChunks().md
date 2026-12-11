@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHostiles"
+community: "EntityManager"
 location: "L1583"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHostiles
+  - community/EntityManager
 ---
 
 # .populateChunks()
@@ -20,4 +20,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[chunkRoll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHostiles
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/rampesEscalier.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
-community: "railing.js"
-location: "L16"
+community: "events.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/eventsjs
 ---
 
 # def()
 
 ## Connections
-- [[free()]] - `calls` [EXTRACTED]
-- [[placeRailing()]] - `calls` [EXTRACTED]
-- [[rampesEscalier.js]] - `contains` [EXTRACTED]
-- [[sameRailing()]] - `calls` [EXTRACTED]
-- [[strips()]] - `calls` [EXTRACTED]
-- [[withEdge()]] - `calls` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

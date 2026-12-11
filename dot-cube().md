@@ -12,7 +12,7 @@ tags:
 # .cube()
 
 ## Connections
-- [[dot-draw()_1]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

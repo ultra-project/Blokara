@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "commands.js"
-location: "L5"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-disc()]] - `calls` [INFERRED]
-- [[dot-has()_1]] - `calls` [INFERRED]
+- [[dot-has()]] - `calls` [INFERRED]
 - [[dot-line()]] - `calls` [INFERRED]
 - [[dot-rect()]] - `calls` [INFERRED]
 - [[dot-set()_7]] - `calls` [INFERRED]
@@ -32,7 +32,7 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[railImage()]] - `calls` [EXTRACTED]
-- [[rng()_5]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 - [[shapeIsCurve()]] - `calls` [EXTRACTED]

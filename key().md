@@ -1,8 +1,8 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
 community: "blocks.js"
-location: "L41"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # key()
 
 ## Connections
-- [[count()]] - `calls` [EXTRACTED]
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
+- [[census()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

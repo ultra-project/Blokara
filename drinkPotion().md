@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]

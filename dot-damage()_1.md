@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "Player.js"
 location: "L1138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Playerjs
 ---
 
 # .damage()
@@ -15,18 +15,18 @@ tags:
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
 - [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
 - [[dot-set()_5]] - `calls` [INFERRED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[armorEnchantReduction()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[reduceDamage()]] - `calls` [EXTRACTED]
 - [[shieldBlocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Playerjs

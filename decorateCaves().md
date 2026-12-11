@@ -12,7 +12,7 @@ tags:
 # decorateCaves()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]

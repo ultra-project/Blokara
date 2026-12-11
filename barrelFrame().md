@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "chestAnimations.js"
+community: "ChestAnimations"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/ChestAnimations
 ---
 
 # barrelFrame()
@@ -17,4 +17,4 @@ tags:
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[splitBarrel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

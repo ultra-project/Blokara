@@ -53,6 +53,7 @@ tags:
 - [[StriderGoal]] - `contains` [EXTRACTED]
 - [[SwimGoal]] - `contains` [EXTRACTED]
 - [[TemptGoal]] - `contains` [EXTRACTED]
+- [[WET_2]] - `imports` [EXTRACTED]
 - [[WanderGoal]] - `contains` [EXTRACTED]
 - [[ai-illageois.js]] - `imports_from` [EXTRACTED]
 - [[ai-inventees.js]] - `imports_from` [EXTRACTED]

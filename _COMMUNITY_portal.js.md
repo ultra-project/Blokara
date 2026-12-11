@@ -8,10 +8,10 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
+- [[FLOOR_RING]] - code - src/gameplay/portal.js
 - [[MAX_INNER]] - code - src/gameplay/portal.js
 - [[MIN_H]] - code - src/gameplay/portal.js
 - [[MIN_W]] - code - src/gameplay/portal.js
-- [[PORTAL_TYPES]] - code - src/gameplay/portal.js
 - [[buildFloorPortal()]] - code - src/gameplay/portal.js
 - [[buildPortal()]] - code - src/gameplay/portal.js
 - [[buildPortalInner()]] - code - src/gameplay/portal.js
@@ -42,23 +42,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_main.js]]
-- 7 edges to [[_COMMUNITY_portalOpening.js]]
-- 7 edges to [[_COMMUNITY_behaviors.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_main.js]]
+- 9 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_PortalOpening]]
 - 6 edges to [[_COMMUNITY_ioanna.test.js]]
 - 5 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_PortalOpening]]
-- 1 edge to [[_COMMUNITY_mobilier.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_offline.js]]
+- 1 edge to [[_COMMUNITY_rampes.js]]
 - 1 edge to [[_COMMUNITY_passage.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_voltite.js]]
 
 ## Top bridge nodes
-- [[portal.js]] - degree 41, connects to 9 communities
+- [[portal.js]] - degree 41, connects to 10 communities
 - [[registerNeighborUpdate()]] - degree 6, connects to 5 communities
-- [[PORTAL_TYPES]] - degree 5, connects to 4 communities
 - [[openFrame()]] - degree 12, connects to 3 communities
 - [[lightByPlayer()]] - degree 7, connects to 3 communities
+- [[buildFloorPortal()]] - degree 5, connects to 2 communities

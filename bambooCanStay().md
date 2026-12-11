@@ -12,7 +12,7 @@ tags:
 # bambooCanStay()
 
 ## Connections
-- [[keyAt()_1]] - `calls` [EXTRACTED]
+- [[keyAt()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

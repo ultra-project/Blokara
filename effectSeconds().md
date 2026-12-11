@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "potions-lot10.test.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/potions-lot10testjs
 ---
 
 # effectSeconds()
@@ -15,4 +15,4 @@ tags:
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[pulseBeacon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

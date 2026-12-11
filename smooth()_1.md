@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L39"
+community: "rand"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/rand
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[ambience.js]] - `contains` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/rand

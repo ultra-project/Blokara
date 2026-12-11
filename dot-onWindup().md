@@ -12,9 +12,9 @@ tags:
 # .onWindup()
 
 ## Connections
-- [[dot-ring()_1]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[dot-sound()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[rnd()_14]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]

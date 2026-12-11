@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "Player.js"
+community: "potions-lot10.test.js"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/potions-lot10testjs
 ---
 
 # EFFECT_INFO
@@ -18,4 +18,4 @@ tags:
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

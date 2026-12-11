@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "attelage.js"
-location: "L30"
+community: "Menus.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/Menusjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "FletriGoal"
-location: "L375"
+community: "WaterMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FletriGoal
+  - community/WaterMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FletriGoal
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

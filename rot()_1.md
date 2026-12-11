@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/rampesEscalier.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "railing.js"
-location: "L15"
+community: "mesher.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/mesherjs
 ---
 
 # rot()
 
 ## Connections
-- [[rampesEscalier.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[rotateBox()]] - `calls` [EXTRACTED]
-- [[strips()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

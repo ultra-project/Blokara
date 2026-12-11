@@ -22,6 +22,6 @@ tags:
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[ItemEntity]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

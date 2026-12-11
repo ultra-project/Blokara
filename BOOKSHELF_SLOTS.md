@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "events.js"
+community: "fonctionnels.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/fonctionnelsjs
 ---
 
 # BOOKSHELF_SLOTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

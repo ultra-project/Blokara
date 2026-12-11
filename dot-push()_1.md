@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "TrialFX"
-location: "L57"
+community: ".tick"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/tick
 ---
 
 # .push()
 
 ## Connections
-- [[dot-update()_51]] - `calls` [INFERRED]
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/tick

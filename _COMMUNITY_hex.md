@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # hex
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[bee()]] - code - src/world/blockTextures.js
@@ -17,7 +17,6 @@ members: 10
 - [[nestPaper()]] - code - src/world/blockTextures.js
 - [[nestSide()]] - code - src/world/blockTextures.js
 - [[nestTop()]] - code - src/world/blockTextures.js
-- [[wrapV()]] - code - src/world/blockTextures.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_ramp]]
-- 12 edges to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_texTile]]
+- 14 edges to [[_COMMUNITY_ramp]]
+- 11 edges to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes
-- [[hex()_1]] - degree 13, connects to 3 communities
+- [[hex()_1]] - degree 13, connects to 2 communities
 - [[comb()]] - degree 7, connects to 2 communities
 - [[hiveBody()]] - degree 6, connects to 2 communities
 - [[nestFront()]] - degree 6, connects to 2 communities

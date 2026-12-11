@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "getItem"
+community: "bubble-columns.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/bubble-columnstestjs
 ---
 
 # Body.js
@@ -20,12 +20,12 @@ tags:
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
 - [[IS_LAVA]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports_from` [EXTRACTED]
-- [[LIQUID]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
 - [[SOLID_1]] - `imports` [EXTRACTED]
 - [[TICK]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
+- [[WET_2]] - `imports` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[trident.js]] - `imports_from` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

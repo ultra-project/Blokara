@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "dimensions.js"
+community: "NetherGenerator.js"
 location: "L1573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dimensionsjs
+  - community/NetherGeneratorjs
 ---
 
 # transferList()
@@ -15,4 +15,4 @@ tags:
 - [[chunkWorker.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dimensionsjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

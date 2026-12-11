@@ -1,18 +1,18 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "entity.test.js"
+community: ".tick"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/tick
 ---
 
 # ticks()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [INFERRED]
+- [[dot-tick()_55]] - `calls` [INFERRED]
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/tick

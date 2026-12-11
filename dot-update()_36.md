@@ -1,19 +1,24 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "PotionFX"
-location: "L356"
+community: "IoannaFX"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/IoannaFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateMeshes()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyColors()]] - `calls` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

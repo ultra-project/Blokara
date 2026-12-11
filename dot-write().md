@@ -1,19 +1,19 @@
 ---
 source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "WorldStorage.js"
+community: "world.test.js"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/worldtestjs
 ---
 
 # .write()
 
 ## Connections
 - [[dot-afterSave()]] - `calls` [EXTRACTED]
-- [[dot-allow()]] - `calls` [EXTRACTED]
+- [[dot-allow()_1]] - `calls` [EXTRACTED]
 - [[dot-choose()]] - `calls` [EXTRACTED]
 - [[dot-emit()]] - `calls` [EXTRACTED]
 - [[dot-fail()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[dot-writeOnce()]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

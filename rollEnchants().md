@@ -16,6 +16,6 @@ tags:
 - [[compatible()]] - `calls` [EXTRACTED]
 - [[enchantOffers()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

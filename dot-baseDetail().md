@@ -12,10 +12,10 @@ tags:
 # .baseDetail()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[BubbleColumnFX]] - `method` [EXTRACTED]
 - [[helix()]] - `calls` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 - [[sign()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BubbleColumnFX

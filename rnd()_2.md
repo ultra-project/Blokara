@@ -1,27 +1,28 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "BubbleColumnFX"
-location: "L24"
+community: "TrialFX"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BubbleColumnFX
+  - community/TrialFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-baseDetail()]] - `calls` [EXTRACTED]
-- [[dot-bloop()]] - `calls` [EXTRACTED]
-- [[dot-carried()]] - `calls` [EXTRACTED]
-- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
-- [[dot-columnBubble()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[dot-soulBubble()]] - `calls` [EXTRACTED]
-- [[dot-soulWisp()]] - `calls` [EXTRACTED]
-- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
-- [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
+- [[dot-burstCage()]] - `calls` [EXTRACTED]
+- [[dot-onLocked()]] - `calls` [EXTRACTED]
+- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
+- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
+- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
+- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
+- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[dot-summon()]] - `calls` [EXTRACTED]
+- [[trialFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX
+#graphify/code #graphify/EXTRACTED #community/TrialFX

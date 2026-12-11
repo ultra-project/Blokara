@@ -1,23 +1,23 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # World
 
 ## Connections
 - [[dot-applyMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_156]] - `method` [EXTRACTED]
+- [[dot-constructor()_97]] - `method` [EXTRACTED]
 - [[dot-dispatch()]] - `method` [EXTRACTED]
 - [[dot-findSafeGround()]] - `method` [EXTRACTED]
 - [[dot-flushLight()]] - `method` [EXTRACTED]
-- [[dot-getBlock()]] - `method` [EXTRACTED]
+- [[dot-getBlock()_1]] - `method` [EXTRACTED]
 - [[dot-getBlockLight()_1]] - `method` [EXTRACTED]
 - [[dot-getChunk()]] - `method` [EXTRACTED]
 - [[dot-getSkyLight()_1]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[dot-rebuildWanted()]] - `method` [EXTRACTED]
 - [[dot-requestData()]] - `method` [EXTRACTED]
 - [[dot-scheduleTick()_1]] - `method` [EXTRACTED]
-- [[dot-setBlock()]] - `method` [EXTRACTED]
+- [[dot-setBlock()_1]] - `method` [EXTRACTED]
 - [[dot-setEager()]] - `method` [EXTRACTED]
 - [[dot-setHidden()]] - `method` [EXTRACTED]
 - [[dot-spawnProgress()]] - `method` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[dot-takeUnsaved()]] - `method` [EXTRACTED]
 - [[dot-tryMesh()]] - `method` [EXTRACTED]
 - [[dot-unloadFar()]] - `method` [EXTRACTED]
-- [[dot-update()_53]] - `method` [EXTRACTED]
+- [[dot-update()_28]] - `method` [EXTRACTED]
 - [[dot-updateShaders()]] - `method` [EXTRACTED]
 - [[World.js]] - `contains` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
@@ -52,18 +52,18 @@ tags:
 - [[flatWorld()]] - `calls` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
+- [[makeWorld()_11]] - `calls` [EXTRACTED]
+- [[makeWorld()_12]] - `calls` [EXTRACTED]
+- [[makeWorld()_13]] - `calls` [EXTRACTED]
+- [[makeWorld()_14]] - `calls` [EXTRACTED]
+- [[makeWorld()_15]] - `calls` [EXTRACTED]
+- [[makeWorld()_16]] - `calls` [EXTRACTED]
 - [[makeWorld()_17]] - `calls` [EXTRACTED]
 - [[makeWorld()_18]] - `calls` [EXTRACTED]
-- [[makeWorld()_19]] - `calls` [EXTRACTED]
-- [[makeWorld()_20]] - `calls` [EXTRACTED]
-- [[makeWorld()_21]] - `calls` [EXTRACTED]
-- [[makeWorld()_22]] - `calls` [EXTRACTED]
-- [[makeWorld()_23]] - `calls` [EXTRACTED]
-- [[makeWorld()_24]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

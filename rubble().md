@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[cubeDir()]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[pick()_2]] - `calls` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[pick()_1]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "getItem"
-location: "L22"
+community: "ioanna.test.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ioannatestjs
 ---
 
 # BRIGHT
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

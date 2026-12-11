@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # InventoryScreen.js
@@ -36,7 +36,7 @@ tags:
 - [[PAYMENTS]] - `imports` [EXTRACTED]
 - [[POWERS]] - `imports` [EXTRACTED]
 - [[POWER_PIX]] - `contains` [EXTRACTED]
-- [[ROMAN_1]] - `imports` [EXTRACTED]
+- [[ROMAN]] - `imports` [EXTRACTED]
 - [[SCREEN_ICONS]] - `contains` [EXTRACTED]
 - [[SECONDARY]] - `imports` [EXTRACTED]
 - [[SLOT_LABELS]] - `imports` [EXTRACTED]
@@ -78,7 +78,7 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fitsSlot()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
@@ -122,4 +122,4 @@ tags:
 - [[trimLabel()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

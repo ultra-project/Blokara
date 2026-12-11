@@ -12,7 +12,7 @@ tags:
 # .onHit()
 
 ## Connections
-- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
 - [[WeaponFX]] - `method` [EXTRACTED]
 - [[rnd()_5]] - `calls` [EXTRACTED]
 

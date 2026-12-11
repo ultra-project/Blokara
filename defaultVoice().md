@@ -15,7 +15,7 @@ tags:
 - [[hash01()]] - `calls` [EXTRACTED]
 - [[mobVoice()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `contains` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[shape()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 

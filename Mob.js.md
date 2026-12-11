@@ -83,6 +83,7 @@ tags:
 - [[TICK]] - `imports` [EXTRACTED]
 - [[TemptGoal]] - `imports` [EXTRACTED]
 - [[VexGoal]] - `imports` [EXTRACTED]
+- [[WET_2]] - `imports` [EXTRACTED]
 - [[WITHER_TINT]] - `contains` [EXTRACTED]
 - [[WanderGoal]] - `imports` [EXTRACTED]
 - [[absorbMobArmor()]] - `imports` [EXTRACTED]
@@ -122,7 +123,7 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
-- [[weather.js_1]] - `imports_from` [EXTRACTED]
+- [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "mobilier.js"
+community: "rampes.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/rampesjs
 ---
 
 # POLE_MIN_STACK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/rampesjs

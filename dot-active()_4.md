@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Mob"
-location: "L46"
+community: "Keybinds"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Keybinds
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Keybinds

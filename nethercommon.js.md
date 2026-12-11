@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "noise.js"
+community: "mulberry32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/mulberry32
 ---
 
 # nether/common.js
@@ -33,4 +33,4 @@ tags:
 - [[ruines.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

@@ -12,7 +12,7 @@ tags:
 # cubeLight()
 
 ## Connections
-- [[dot-place()]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

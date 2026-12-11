@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "BannerCloth"
-location: "L226"
+community: "events.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/eventsjs
 ---
 
 # .count()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/eventsjs

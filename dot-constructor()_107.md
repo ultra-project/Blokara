@@ -1,23 +1,24 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "InventoryScreen"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/InventoryScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

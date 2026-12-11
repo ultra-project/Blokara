@@ -1,25 +1,18 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L154"
+community: "TerrainGenerator.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/TerrainGeneratorjs
 ---
 
 # .getHeight()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
-- [[dot-featureOf()]] - `calls` [EXTRACTED]
-- [[dot-noise2D()]] - `calls` [INFERRED]
-- [[dot-sectorAt()]] - `calls` [EXTRACTED]
-- [[dot-shrineBase()]] - `calls` [EXTRACTED]
-- [[dot-shrineNear()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

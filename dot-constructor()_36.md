@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: ".update"
-location: "L149"
+community: "WeaponFX"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/WeaponFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

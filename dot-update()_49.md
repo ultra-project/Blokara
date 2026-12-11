@@ -1,24 +1,23 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "IoannaFX"
-location: "L394"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[dot-updateMeshes()]] - `calls` [EXTRACTED]
-- [[dot-updateWaves()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyColors()]] - `calls` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()_1]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/Hudjs

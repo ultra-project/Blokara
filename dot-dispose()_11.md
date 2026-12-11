@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "PortalOpening"
-location: "L213"
+community: "PotionFX"
+location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/PotionFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [INFERRED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[setPortalOpener()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/PotionFX

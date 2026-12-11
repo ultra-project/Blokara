@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "BannerCloth"
-location: "L122"
+community: "blockAnimations.test.js"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/blockAnimationstestjs
 ---
 
 # .onPlace()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[hexRGB()_3]] - `calls` [EXTRACTED]
+- [[dot-mesh()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_6]] - `calls` [EXTRACTED]
+- [[dot-pushPop()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[animatable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

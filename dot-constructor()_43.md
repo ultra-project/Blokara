@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Fishing"
-location: "L62"
+community: "WaterMaterial.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fishing
+  - community/WaterMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fishing
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

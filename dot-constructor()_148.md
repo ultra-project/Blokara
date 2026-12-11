@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "introWater.js"
-location: "L20"
+community: "ChunkWriter"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[dot-start()_37]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

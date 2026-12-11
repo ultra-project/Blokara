@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio/index.js"
+community: "offline.js"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/offlinejs
 ---
 
 # .playTrack()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-endTrack()]] - `calls` [EXTRACTED]
 - [[dot-ensureTrack()]] - `calls` [EXTRACTED]
-- [[dot-stop()_33]] - `calls` [EXTRACTED]
+- [[dot-stop()_27]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 - [[setPannerPosition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

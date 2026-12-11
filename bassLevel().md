@@ -12,7 +12,7 @@ tags:
 # bassLevel()
 
 ## Connections
-- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 

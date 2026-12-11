@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Mob"
-location: "L13"
+community: "XpOrbs"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/XpOrbs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

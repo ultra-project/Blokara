@@ -12,8 +12,8 @@ tags:
 # .onExplode()
 
 ## Connections
-- [[dot-sq()]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/passagejs

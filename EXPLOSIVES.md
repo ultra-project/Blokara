@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "fire.js"
+community: "bubble-columns.test.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/bubble-columnstestjs
 ---
 
 # EXPLOSIVES
@@ -19,4 +19,4 @@ tags:
 - [[explosives.js]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

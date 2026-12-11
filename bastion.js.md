@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "noise.js"
+community: "mulberry32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/mulberry32
 ---
 
 # bastion.js
@@ -31,4 +31,4 @@ tags:
 - [[regionSeed()]] - `imports` [EXTRACTED]
 - [[wallBlock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

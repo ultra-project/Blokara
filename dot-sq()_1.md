@@ -1,27 +1,27 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "IoannaFX"
-location: "L142"
+community: "passage.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/passagejs
 ---
 
 # .sq()
 
 ## Connections
-- [[dot-entrance()]] - `calls` [EXTRACTED]
-- [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onPop()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-onWhistle()]] - `calls` [EXTRACTED]
-- [[dot-onWindup()]] - `calls` [EXTRACTED]
-- [[dot-update()_49]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[dot-updateWaves()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-onExplode()]] - `calls` [EXTRACTED]
+- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
+- [[dot-onEyeHover()]] - `calls` [EXTRACTED]
+- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
+- [[dot-onGrow()]] - `calls` [EXTRACTED]
+- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
+- [[dot-onRefused()]] - `calls` [EXTRACTED]
+- [[dot-onTeleport()]] - `calls` [EXTRACTED]
+- [[dot-onWilt()]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/passagejs

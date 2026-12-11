@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[consume()_3]] - `calls` [EXTRACTED]
 - [[containerAt()]] - `calls` [EXTRACTED]
-- [[drop()_1]] - `calls` [EXTRACTED]
+- [[drop()_2]] - `calls` [EXTRACTED]
 - [[held()_1]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `indirect_call` [INFERRED]
 

@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: "ai-illageois.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/ai-illageoisjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[run()_3]] - `calls` [INFERRED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/ai-illageoisjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "audio/index.js"
-location: "L9"
+community: "beaconBeams.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/beaconBeamsjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[dot-set()_8]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[vivid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

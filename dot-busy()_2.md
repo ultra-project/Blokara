@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "introWater.js"
-location: "L44"
+community: "ioannaPortalOpening.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .busy()
 
 ## Connections
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

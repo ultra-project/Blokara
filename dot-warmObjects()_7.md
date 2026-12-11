@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L632"
+community: "PortalOpening"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/PortalOpening
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[glowMaterial()]] - `calls` [EXTRACTED]
-- [[textures()]] - `calls` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Mob.js"
+community: "ai-merveilles.js"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ai-merveillesjs
 ---
 
 # .bes()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

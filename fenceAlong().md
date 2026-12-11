@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "noise.js"
+community: "mulberry32"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/mulberry32
 ---
 
 # fenceAlong()
@@ -18,4 +18,4 @@ tags:
 - [[wartRoom()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

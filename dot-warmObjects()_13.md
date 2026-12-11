@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "Mannequins"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/Mannequins
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/Mannequins

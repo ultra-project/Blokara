@@ -1,17 +1,17 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "blocks.js"
+community: "Weather.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/Weatherjs
 ---
 
 # IS_WATER
 
 ## Connections
-- [[Weather.js]] - `contains` [EXTRACTED]
+- [[Weather.js_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

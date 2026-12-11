@@ -1,21 +1,19 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L8"
+community: "patternIcons.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/patternIconsjs
 ---
 
 # mix()
 
 ## Connections
-- [[clamp()]] - `calls` [EXTRACTED]
-- [[drawBlackRose()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
+- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

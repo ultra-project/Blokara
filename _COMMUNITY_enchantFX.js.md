@@ -14,7 +14,7 @@ members: 8
 - [[enchantBurstUI()]] - code - src/ui/enchantFX.js
 - [[enchantFX.js]] - code - src/ui/enchantFX.js
 - [[offerRunes()]] - code - src/ui/enchantFX.js
-- [[rng()_2]] - code - src/ui/enchantFX.js
+- [[rng()_5]] - code - src/ui/enchantFX.js
 - [[runeSheetURL()]] - code - src/ui/enchantFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -25,12 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Player.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
 
 ## Top bridge nodes
-- [[dot-clickEnchant()]] - degree 6, connects to 3 communities
+- [[dot-clickEnchant()]] - degree 6, connects to 2 communities
 - [[offerRunes()]] - degree 4, connects to 2 communities
 - [[enchantFX.js]] - degree 7, connects to 1 community
 - [[enchantBurstUI()]] - degree 4, connects to 1 community

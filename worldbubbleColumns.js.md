@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/bubbleColumns.js"
 type: "code"
-community: "Player.js"
+community: "bubble-columns.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/bubble-columnstestjs
 ---
 
 # world/bubbleColumns.js
@@ -26,4 +26,4 @@ tags:
 - [[columnLift()]] - `contains` [EXTRACTED]
 - [[soulColumnDepth()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

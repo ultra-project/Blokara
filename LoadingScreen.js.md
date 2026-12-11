@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FACE_SHADE]] - `imports` [EXTRACTED]
 - [[LoadingScreen]] - `contains` [EXTRACTED]
-- [[TIPS_1]] - `contains` [EXTRACTED]
+- [[TIPS]] - `contains` [EXTRACTED]
 - [[buildIsland()]] - `imports` [EXTRACTED]
 - [[depthOf()]] - `imports` [EXTRACTED]
 - [[dropOffset()]] - `imports` [EXTRACTED]
@@ -22,6 +22,6 @@ tags:
 - [[loadingIsland.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[project()]] - `imports` [EXTRACTED]
-- [[rng()_7]] - `imports` [EXTRACTED]
+- [[rng()_3]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

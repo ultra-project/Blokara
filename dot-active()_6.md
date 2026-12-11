@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "audio/index.js"
-location: "L19"
+community: "Achievements"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/Achievements
 ---
 
 # .active()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

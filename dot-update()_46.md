@@ -1,28 +1,19 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "PlayerView"
-location: "L324"
+community: "PotionFX"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/PotionFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[dot-updatePose()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
+- [[dot-playerEffects()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 - [[ease()_2]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[impactTime()]] - `calls` [EXTRACTED]
-- [[isEnchanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/PotionFX

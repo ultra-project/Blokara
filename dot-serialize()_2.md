@@ -1,20 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Experience"
-location: "L1250"
+community: "potions-lot10.test.js"
+location: "L148"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Experience
+  - graphify/EXTRACTED
+  - community/potions-lot10testjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_1]] - `calls` [INFERRED]
-- [[dot-serialize()_3]] - `calls` [INFERRED]
-- [[dot-serialize()]] - `calls` [INFERRED]
-- [[Player]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

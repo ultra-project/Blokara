@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "obtention.test.js"
+community: "introWater.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/introWaterjs
 ---
 
 # ref_node_fs
@@ -15,4 +15,4 @@ tags:
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/concept #graphify/EXTRACTED #community/introWaterjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "texTile"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/texTile
 ---
 
 # rng()
 
 ## Connections
-- [[TradeScreen.js]] - `contains` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/texTile

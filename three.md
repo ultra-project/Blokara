@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "getItem"
+community: "events.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/eventsjs
 ---
 
 # three
@@ -30,7 +30,7 @@ tags:
 - [[Sky.js]] - `imports_from` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
-- [[Weather.js]] - `imports_from` [EXTRACTED]
+- [[Weather.js_1]] - `imports_from` [EXTRACTED]
 - [[ai-ioanna.js]] - `imports_from` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
@@ -99,4 +99,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/eventsjs

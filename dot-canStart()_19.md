@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "FollowOwnerGoal"
-location: "L388"
+community: "buildGoals"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowOwnerGoal
+  - community/buildGoals
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-far()]] - `calls` [EXTRACTED]
-- [[FollowOwnerGoal]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

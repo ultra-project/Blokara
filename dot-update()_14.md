@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "FLAG"
-location: "L82"
+community: "particles.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/particlesjs

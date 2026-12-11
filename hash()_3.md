@@ -1,8 +1,8 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
 community: "blocks.js"
-location: "L20"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # hash()
 
 ## Connections
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

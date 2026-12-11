@@ -12,7 +12,7 @@ tags:
 # .syncGlow()
 
 ## Connections
-- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

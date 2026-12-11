@@ -13,7 +13,7 @@ members: 13
 - [[DISTRICT_BIOME]] - code - src/world/EliseCity.js
 - [[ELISE_BIOME_NAMES_FR]] - code - src/world/EliseGenerator.js
 - [[ELISE_SPAWNS]] - code - src/entity/spawning.js
-- [[GROUND_1]] - code - src/world/EliseGenerator.js
+- [[GROUND]] - code - src/world/EliseGenerator.js
 - [[ROAD]] - code - src/world/EliseCity.js
 - [[cache_5]] - code - tests/elise-ville.test.js
 - [[elise-ville.test.js]] - code - tests/elise-ville.test.js
@@ -35,9 +35,10 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_EliseCity.js]]
 - 3 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_species.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
 - [[elise-ville.test.js]] - degree 24, connects to 6 communities

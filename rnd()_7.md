@@ -1,23 +1,23 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "balise.js"
-location: "L39"
+community: "MobArmorFX"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/MobArmorFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
-- [[dot-deactivate()]] - `calls` [EXTRACTED]
-- [[dot-suck()]] - `calls` [EXTRACTED]
-- [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[dot-onBrush()]] - `calls` [EXTRACTED]
+- [[dot-onEquip()]] - `calls` [EXTRACTED]
+- [[dot-onRemove()]] - `calls` [EXTRACTED]
+- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
+- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
+- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
+- [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

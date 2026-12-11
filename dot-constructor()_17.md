@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "TrialFX"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

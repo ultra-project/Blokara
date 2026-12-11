@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "railing.js"
+community: "rampesEscalier.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/rampesEscalierjs
 ---
 
 # lateral()
@@ -15,4 +15,4 @@ tags:
 - [[placeRailing()]] - `calls` [EXTRACTED]
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

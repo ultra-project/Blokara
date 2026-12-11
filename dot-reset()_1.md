@@ -1,19 +1,22 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Vitals"
-location: "L13"
+community: "Experience"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Experience
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_10]] - `calls` [EXTRACTED]
-- [[dot-respawn()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-constructor()_32]] - `calls` [EXTRACTED]
+- [[dot-drain()]] - `calls` [EXTRACTED]
+- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[newSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Experience

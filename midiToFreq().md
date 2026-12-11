@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio/index.js"
+community: "offline.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/offlinejs
 ---
 
 # midiToFreq()
@@ -18,4 +18,4 @@ tags:
 - [[pad()]] - `calls` [EXTRACTED]
 - [[piano()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

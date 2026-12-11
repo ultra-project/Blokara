@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "passage.js"
-location: "L227"
+community: "XpOrbs"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/XpOrbs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

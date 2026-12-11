@@ -12,7 +12,7 @@ tags:
 # .scheduleTick()
 
 ## Connections
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[dot-onChunkReady()]] - `calls` [EXTRACTED]
 - [[dot-restore()_8]] - `calls` [EXTRACTED]
 - [[dot-scheduleTick()_1]] - `calls` [INFERRED]

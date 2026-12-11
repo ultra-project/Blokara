@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: ".landmarkColumn"
+community: "EliseGenerator"
 location: "L596"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/landmarkColumn
+  - community/EliseGenerator
 ---
 
 # .archiveColumn()
@@ -17,4 +17,4 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[hash3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/landmarkColumn
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

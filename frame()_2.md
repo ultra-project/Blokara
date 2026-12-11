@@ -1,17 +1,21 @@
 ---
-source_file: "tests/portal.test.js"
+source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "behaviors.js"
-location: "L26"
+community: "mulberry32"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/mulberry32
 ---
 
 # frame()
 
 ## Connections
-- [[portal.test.js]] - `contains` [EXTRACTED]
+- [[balcony()]] - `calls` [EXTRACTED]
+- [[boxOf()]] - `calls` [EXTRACTED]
+- [[bridge()]] - `calls` [EXTRACTED]
+- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

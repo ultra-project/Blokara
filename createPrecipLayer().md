@@ -12,7 +12,7 @@ tags:
 # createPrecipLayer()
 
 ## Connections
-- [[dot-constructor()_32]] - `calls` [EXTRACTED]
-- [[Weather.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_15]] - `calls` [EXTRACTED]
+- [[Weather.js_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

@@ -1,8 +1,8 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
 community: "blockIndex"
-location: "L22"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,12 @@ tags:
 ## Connections
 - [[dot-key()_1]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()_4]] - `calls` [EXTRACTED]
+- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

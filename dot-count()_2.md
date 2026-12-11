@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "BlockAnimations"
-location: "L87"
+community: "BannerCloth"
+location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/BannerCloth
 ---
 
 # .count()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

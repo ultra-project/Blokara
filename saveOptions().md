@@ -12,8 +12,8 @@ tags:
 # saveOptions()
 
 ## Connections
-- [[dot-constructor()_154]] - `calls` [EXTRACTED]
-- [[dot-set()_10]] - `calls` [EXTRACTED]
+- [[dot-constructor()_152]] - `calls` [EXTRACTED]
+- [[dot-set()_9]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

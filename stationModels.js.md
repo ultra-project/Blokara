@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "mesher.js"
+community: "stationModels.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/stationModelsjs
 ---
 
 # stationModels.js
@@ -27,4 +27,4 @@ tags:
 - [[stationOffset()]] - `contains` [EXTRACTED]
 - [[stationRole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/stationModelsjs

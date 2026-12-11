@@ -22,7 +22,7 @@ tags:
 - [[helix()]] - `contains` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[riseSpeed()]] - `contains` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BubbleColumnFX

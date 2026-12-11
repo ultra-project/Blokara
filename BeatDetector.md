@@ -12,9 +12,9 @@ tags:
 # BeatDetector
 
 ## Connections
-- [[dot-constructor()_139]] - `calls` [EXTRACTED]
-- [[dot-constructor()_138]] - `method` [EXTRACTED]
-- [[dot-push()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `method` [EXTRACTED]
+- [[dot-push()]] - `method` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 

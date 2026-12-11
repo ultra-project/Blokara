@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "introWater.js"
-location: "L101"
+community: "main.js"
+location: "L227"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/introWaterjs
+  - graphify/INFERRED
+  - community/mainjs
 ---
 
 # .setReady()
 
 ## Connections
-- [[dot-setProgress()_2]] - `calls` [EXTRACTED]
-- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[quitToTitle()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/INFERRED #community/mainjs

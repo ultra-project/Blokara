@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "mannequins.js"
-location: "L154"
+community: "PortalOpening"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/PortalOpening
 ---
 
 # .constructor()
 
 ## Connections
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[woodMaterials()]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

@@ -12,7 +12,7 @@ tags:
 # stingerSound()
 
 ## Connections
-- [[dot-update()_16]] - `indirect_call` [INFERRED]
+- [[dot-update()_45]] - `indirect_call` [INFERRED]
 - [[distortion()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[filter()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

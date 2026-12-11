@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: ".spawnHostiles"
+community: "EntityManager.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHostiles
+  - community/EntityManagerjs
 ---
 
 # shouldDespawnHostile()
@@ -17,4 +17,4 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHostiles
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

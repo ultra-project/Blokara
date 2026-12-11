@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "getItem"
+community: "species.js"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/speciesjs
 ---
 
 # SLIME_SIZES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/speciesjs

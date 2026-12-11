@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio/index.js"
+community: "offline.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/offlinejs
 ---
 
 # music.js
@@ -19,7 +19,7 @@ tags:
 - [[PAD_HARMONICS]] - `contains` [EXTRACTED]
 - [[PIANO_HARMONICS]] - `contains` [EXTRACTED]
 - [[SILENCE]] - `contains` [EXTRACTED]
-- [[STEPS_4]] - `contains` [EXTRACTED]
+- [[STEPS_1]] - `contains` [EXTRACTED]
 - [[TRACK_HEARING]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[wave()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

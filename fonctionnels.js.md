@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "events.js"
+community: "fonctionnels.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/fonctionnelsjs
 ---
 
 # fonctionnels.js
@@ -16,8 +16,8 @@ tags:
 - [[BOOKSHELF_SLOTS]] - `contains` [EXTRACTED]
 - [[CAMPFIRE_COOK_TICKS]] - `contains` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `imports` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
-- [[SOFT_1]] - `contains` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[SOFT]] - `contains` [EXTRACTED]
 - [[addToCampfire()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -26,18 +26,18 @@ tags:
 - [[campfireResult()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[cauldronUse()]] - `contains` [EXTRACTED]
-- [[consume()]] - `contains` [EXTRACTED]
+- [[consume()_1]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[def()]] - `contains` [EXTRACTED]
-- [[drop()]] - `contains` [EXTRACTED]
+- [[drop()_1]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[face6()]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[held()]] - `contains` [EXTRACTED]
 - [[heldItem()]] - `contains` [EXTRACTED]
 - [[isBook()]] - `contains` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

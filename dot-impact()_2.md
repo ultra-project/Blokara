@@ -1,23 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "TreeFalls"
-location: "L463"
+community: "Fireball.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/Fireballjs
 ---
 
 # .impact()
 
 ## Connections
-- [[dot-centerOf()]] - `calls` [EXTRACTED]
-- [[dot-hard()]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-updateFall()]] - `calls` [EXTRACTED]
-- [[dot-worldPos()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[dot-tick()_54]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

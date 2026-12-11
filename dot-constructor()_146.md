@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/structures/common.js"
 type: "code"
 community: "ChunkWriter"
-location: "L189"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

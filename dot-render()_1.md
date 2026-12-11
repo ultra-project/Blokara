@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "Fireball"
-location: "L125"
+community: "PostFX"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/PostFX
 ---
 
 # .render()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/PostFX

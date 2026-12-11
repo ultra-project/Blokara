@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
 community: "mobilier.js"
-location: "L71"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[def()_9]] - `calls` [EXTRACTED]
-- [[mobilier.js]] - `indirect_call` [INFERRED]
+- [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mobilierjs

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "buildGoals"
+community: "ai-inventees.js"
 location: "L312"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/ai-inventeesjs
 ---
 
 # Faune réelle
@@ -16,4 +16,4 @@ tags:
 - [[Faune marine]] - `contains` [EXTRACTED]
 - [[quadAnimal()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/buildGoals
+#graphify/document #graphify/EXTRACTED #community/ai-inventeesjs

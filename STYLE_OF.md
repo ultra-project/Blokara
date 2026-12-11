@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "logWoods.js"
+community: "vitres-troncs.test.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/logWoodsjs
+  - community/vitres-troncstestjs
 ---
 
 # STYLE_OF
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[logWoods.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/logWoodsjs
+#graphify/code #graphify/EXTRACTED #community/vitres-troncstestjs

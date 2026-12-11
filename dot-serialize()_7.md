@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ItemEntity.js"
+community: "AvatarPreview.js"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/AvatarPreviewjs
 ---
 
 # .serialize()
@@ -15,4 +15,4 @@ tags:
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

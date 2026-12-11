@@ -1,12 +1,12 @@
 ---
 source_file: "tests/weather.test.js"
 type: "code"
-community: "weather.js"
+community: "Weather.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherjs
+  - community/Weatherjs
 ---
 
 # seq()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

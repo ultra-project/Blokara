@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "TrialFX"
-location: "L168"
+community: "ai-merveilles.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/ai-merveillesjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-confetti()_1]] - `calls` [EXTRACTED]
-- [[dot-wave()_1]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

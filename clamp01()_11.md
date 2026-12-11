@@ -1,23 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "introWater.js"
-location: "L40"
+community: "ioannaPortalOpening.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[easeInOut()_1]] - `calls` [EXTRACTED]
-- [[introGate()]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[smooth()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

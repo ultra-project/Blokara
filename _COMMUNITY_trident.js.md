@@ -9,13 +9,13 @@ members: 32
 
 ## Members
 - [[dot-canPickUp()]] - code - src/gameplay/trident.js
-- [[dot-constructor()_124]] - code - src/gameplay/trident.js
+- [[dot-constructor()_139]] - code - src/gameplay/trident.js
 - [[dot-giveBack()]] - code - src/gameplay/trident.js
-- [[dot-tick()_57]] - code - src/gameplay/trident.js
+- [[dot-tick()_51]] - code - src/gameplay/trident.js
 - [[dot-tryPickUp()]] - code - src/gameplay/trident.js
 - [[CHANNEL_DAMAGE]] - code - src/gameplay/trident.js
 - [[CHARGE_MIN]] - code - src/gameplay/trident.js
-- [[FORWARD_1]] - code - src/gameplay/trident.js
+- [[FORWARD]] - code - src/gameplay/trident.js
 - [[RIPTIDE_SECONDS]] - code - src/gameplay/trident.js
 - [[SHOCK_RADIUS]] - code - src/gameplay/masse.js
 - [[SMASH_MIN_FALL]] - code - src/gameplay/masse.js
@@ -49,26 +49,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Player.js]]
-- 5 edges to [[_COMMUNITY_weather.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_dot-attackEntity]]
-- 2 edges to [[_COMMUNITY_itemUse.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 16 edges to [[_COMMUNITY_Player.js]]
+- 7 edges to [[_COMMUNITY_events.js]]
+- 5 edges to [[_COMMUNITY_Weather.js]]
+- 3 edges to [[_COMMUNITY_potionEffects.js]]
+- 2 edges to [[_COMMUNITY_dot-constructor]]
 - 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_weaponFX.js]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_Fishing]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
-- 1 edge to [[_COMMUNITY_SOLID]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_SHAPE]]
+- 2 edges to [[_COMMUNITY_bubble-columns.test.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_Player]]
 
 ## Top bridge nodes
-- [[trident.js]] - degree 43, connects to 11 communities
-- [[enchantLevel()]] - degree 18, connects to 4 communities
-- [[masse.js]] - degree 12, connects to 4 communities
-- [[updateTrident()]] - degree 8, connects to 2 communities
+- [[trident.js]] - degree 43, connects to 9 communities
+- [[enchantLevel()]] - degree 18, connects to 3 communities
+- [[masse.js]] - degree 12, connects to 3 communities
 - [[smash()]] - degree 6, connects to 2 communities
+- [[updateTrident()]] - degree 8, connects to 1 community

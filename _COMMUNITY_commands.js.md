@@ -1,27 +1,19 @@
 ---
 type: community
-members: 23
+members: 17
 ---
 
 # commands.js
 
-**Members:** 23 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-close()]] - code - src/ui/Chat.js
-- [[dot-constructor()_1]] - code - src/ui/Chat.js
-- [[dot-isOpen()]] - code - src/ui/Chat.js
-- [[dot-onClose()_1]] - code - src/ui/Chat.js
-- [[dot-open()]] - code - src/ui/Chat.js
-- [[dot-print()]] - code - src/ui/Chat.js
-- [[dot-submit()]] - code - src/ui/Chat.js
-- [[ALIASES]] - code - src/gameplay/commands.js
+- [[ALIASES_1]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
-- [[Chat]] - code - src/ui/Chat.js
-- [[Chat.js]] - code - src/ui/Chat.js
 - [[CommandError]] - code - src/gameplay/commands.js
 - [[DIFFICULTIES]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
+- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -31,6 +23,8 @@ members: 23
 - [[commandNames()]] - code - src/gameplay/commands.js
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
+- [[findItem()]] - code - src/gameplay/commands.js
+- [[normalize()]] - code - src/items/categories.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,18 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
-- 3 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_iconURL]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_weather.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_Chat]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 30, connects to 7 communities
-- [[Chat.js]] - degree 4, connects to 2 communities
-- [[Chat]] - degree 9, connects to 1 community
-- [[dot-submit()]] - degree 4, connects to 1 community
-- [[CommandError]] - degree 3, connects to 1 community
+- [[commands.js]] - degree 30, connects to 6 communities
+- [[normalize()]] - degree 7, connects to 4 communities
+- [[findItem()]] - degree 5, connects to 2 communities
+- [[LANGS]] - degree 2, connects to 1 community

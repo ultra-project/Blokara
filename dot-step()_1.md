@@ -1,20 +1,19 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "Body"
-location: "L83"
+community: "introWater.js"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/introWaterjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
-- [[columnLift()]] - `calls` [EXTRACTED]
-- [[soulColumnDepth()]] - `calls` [EXTRACTED]
+- [[dot-surface()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

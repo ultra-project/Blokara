@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "audio/index.js"
-location: "L66"
+community: "workbenchAnimations.js"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/workbenchAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

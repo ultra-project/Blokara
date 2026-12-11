@@ -1,28 +1,21 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "TrialFX"
-location: "L32"
+community: "ioannaPortalOpening.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/ioannaPortalOpeningjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-burstCage()]] - `calls` [EXTRACTED]
-- [[dot-onLocked()]] - `calls` [EXTRACTED]
-- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
-- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
-- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
-- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
-- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[dot-summon()]] - `calls` [EXTRACTED]
-- [[trialFX.js]] - `contains` [EXTRACTED]
+- [[dot-after()_1]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

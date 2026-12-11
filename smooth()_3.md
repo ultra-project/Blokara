@@ -1,19 +1,21 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "rand"
-location: "L155"
+community: "PortalOpening"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/PortalOpening
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

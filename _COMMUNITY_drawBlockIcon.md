@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 31
 ---
 
 # drawBlockIcon
 
-**Members:** 35 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[CHEST_KINDS()]] - code - src/items/icons.js
@@ -20,15 +20,12 @@ members: 35
 - [[drawChestIcon()]] - code - src/items/icons.js
 - [[drawDepthBoxes()]] - code - src/items/icons.js
 - [[drawDoor()]] - code - src/items/icons.js
-- [[drawIcon()]] - code - src/items/icons.js
 - [[drawIsoBoxes()]] - code - src/items/icons.js
 - [[drawLadder()]] - code - src/items/icons.js
 - [[drawLantern()]] - code - src/items/icons.js
-- [[drawMask()]] - code - src/items/icons.js
 - [[drawPaintedTile()]] - code - src/items/icons.js
 - [[drawPane()]] - code - src/items/icons.js
 - [[drawShellIcon()]] - code - src/items/icons.js
-- [[drawSprite()]] - code - src/items/icons.js
 - [[drawTorch()]] - code - src/items/icons.js
 - [[drawWorkbenchIcon()]] - code - src/items/icons.js
 - [[dynamitePixel()]] - code - src/items/icons.js
@@ -38,7 +35,6 @@ members: 35
 - [[hashPix()]] - code - src/items/icons.js
 - [[iso()]] - code - src/items/icons.js
 - [[rgbArr()]] - code - src/items/icons.js
-- [[shade()]] - code - src/items/icons.js
 - [[shellPixel()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
 - [[texPixelA()]] - code - src/world/blockTextures.js
@@ -52,23 +48,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_itemsicons.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_mesher.js]]
-- 4 edges to [[_COMMUNITY_spritePixels]]
-- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 34 edges to [[_COMMUNITY_itemsicons.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_stationModels.js]]
+- 3 edges to [[_COMMUNITY_spritePixels]]
 - 3 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_shellBoxes.js]]
 - 2 edges to [[_COMMUNITY_texTile]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_explosiveTexture.js]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_explosiveTexture.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes
 - [[drawBlockIcon()]] - degree 18, connects to 5 communities
-- [[drawIcon()]] - degree 12, connects to 5 communities
+- [[drawWorkbenchIcon()]] - degree 8, connects to 4 communities
 - [[hashPix()]] - degree 14, connects to 3 communities
 - [[blockPixel()]] - degree 9, connects to 3 communities
-- [[drawWorkbenchIcon()]] - degree 8, connects to 3 communities
+- [[blockFacePixels()]] - degree 7, connects to 3 communities

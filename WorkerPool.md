@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[dot-averageGenMs()]] - `method` [EXTRACTED]
 - [[dot-averageLightMs()]] - `method` [EXTRACTED]
-- [[dot-busy()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_156]] - `calls` [EXTRACTED]
-- [[dot-constructor()_151]] - `method` [EXTRACTED]
+- [[dot-busy()]] - `method` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
+- [[dot-constructor()_31]] - `method` [EXTRACTED]
 - [[dot-onResult()]] - `method` [EXTRACTED]
-- [[dot-pump()_1]] - `method` [EXTRACTED]
-- [[dot-run()_1]] - `method` [EXTRACTED]
+- [[dot-pump()]] - `method` [EXTRACTED]
+- [[dot-run()]] - `method` [EXTRACTED]
 - [[WorkerPool.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 

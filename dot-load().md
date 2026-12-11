@@ -1,22 +1,19 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L95"
+community: "audio.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/audiotestjs
 ---
 
 # .load()
 
 ## Connections
-- [[dot-allow()]] - `calls` [EXTRACTED]
-- [[dot-choose()]] - `calls` [EXTRACTED]
-- [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
-- [[SaveFile]] - `method` [EXTRACTED]
-- [[mergeIntoBrowser()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_7]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

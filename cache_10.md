@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "water.js"
-location: "L15"
+community: "heldItem.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/heldItemjs
 ---
 
 # cache
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

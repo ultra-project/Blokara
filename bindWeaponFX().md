@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/weaponFX.js"
 type: "code"
-community: "weaponFX.js"
+community: "SHAPE"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponFXjs
+  - community/SHAPE
 ---
 
 # bindWeaponFX()
@@ -15,4 +15,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponFXjs
+#graphify/code #graphify/EXTRACTED #community/SHAPE

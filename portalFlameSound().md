@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "offline.js"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/offlinejs
 ---
 
 # portalFlameSound()
 
 ## Connections
-- [[dot-start()]] - `indirect_call` [INFERRED]
+- [[dot-start()_29]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/offlinejs

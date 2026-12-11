@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "dimensions.js"
+community: "NetherGenerator.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dimensionsjs
+  - community/NetherGeneratorjs
 ---
 
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_156]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dimensionsjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

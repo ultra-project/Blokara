@@ -12,11 +12,11 @@ tags:
 # Preparation
 
 ## Connections
-- [[dot-add()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_66]] - `method` [EXTRACTED]
+- [[dot-add()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_72]] - `method` [EXTRACTED]
 - [[dot-finished()]] - `method` [EXTRACTED]
 - [[dot-progress()_1]] - `method` [EXTRACTED]
-- [[dot-pump()]] - `method` [EXTRACTED]
+- [[dot-pump()_1]] - `method` [EXTRACTED]
 - [[dot-report()]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[preparation.js]] - `contains` [EXTRACTED]

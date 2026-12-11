@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "balise.js"
+community: "BeaconBeams"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/BeaconBeams
 ---
 
 # .pulse()
@@ -15,4 +15,4 @@ tags:
 - [[dot-launchRing()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

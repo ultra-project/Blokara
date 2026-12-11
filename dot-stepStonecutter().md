@@ -12,11 +12,11 @@ tags:
 # .stepStonecutter()
 
 ## Connections
-- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-once()_1]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
 - [[dot-squareRing()]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "noise.js"
+community: "mulberry32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/mulberry32
 ---
 
 # citadelle.js
@@ -15,7 +15,7 @@ tags:
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[CITADELLE_EXTENT]] - `contains` [EXTRACTED]
 - [[CITADELLE_REGION]] - `contains` [EXTRACTED]
-- [[DIRS_3]] - `contains` [EXTRACTED]
+- [[DIRS]] - `contains` [EXTRACTED]
 - [[balcony()]] - `contains` [EXTRACTED]
 - [[blazeRoom()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[covered()]] - `contains` [EXTRACTED]
 - [[crossing()]] - `contains` [EXTRACTED]
 - [[fenceAlong()]] - `contains` [EXTRACTED]
-- [[frame()]] - `contains` [EXTRACTED]
+- [[frame()_2]] - `contains` [EXTRACTED]
 - [[int()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nethercommon.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[wartRoom()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

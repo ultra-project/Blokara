@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_7]] - `contains` [EXTRACTED]
+- [[addEventListener()_3]] - `contains` [EXTRACTED]
 - [[elytres.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]
 - [[itemUse.js]] - `dynamic_import` [EXTRACTED]

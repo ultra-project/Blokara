@@ -20,7 +20,7 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[leafBlade()_1]] - `calls` [EXTRACTED]
 - [[mixc()]] - `calls` [EXTRACTED]
-- [[rng()_5]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 - [[sownSeeds()]] - `calls` [EXTRACTED]
 

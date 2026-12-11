@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "blocks.js"
+community: "ai.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/aijs
 ---
 
 # blockReader.js
@@ -21,7 +21,7 @@ tags:
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DIRS4]] - `contains` [EXTRACTED]
+- [[DIRS4_1]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
@@ -35,7 +35,8 @@ tags:
 - [[OPAQUE]] - `contains` [EXTRACTED]
 - [[SOLID_1]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
-- [[WATER]] - `contains` [EXTRACTED]
+- [[WATER_1]] - `contains` [EXTRACTED]
+- [[WET_2]] - `contains` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockTop()]] - `contains` [EXTRACTED]
@@ -50,4 +51,4 @@ tags:
 - [[supports()]] - `contains` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/aijs

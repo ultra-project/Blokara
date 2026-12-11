@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "Player.js"
+community: "potions-lot10.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/potions-lot10testjs
 ---
 
 # potions.js
@@ -26,7 +26,7 @@ tags:
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[MOD_INGREDIENTS]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[ROMAN_1]] - `contains` [EXTRACTED]
+- [[ROMAN]] - `contains` [EXTRACTED]
 - [[SurvivalHud.js]] - `imports_from` [EXTRACTED]
 - [[THROW_INGREDIENTS]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
 - [[drinkMessage()]] - `contains` [EXTRACTED]
 - [[drinkPotion()]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[hasteFactor()]] - `contains` [EXTRACTED]
 - [[isBottle()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[tickBrewingStand()]] - `contains` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

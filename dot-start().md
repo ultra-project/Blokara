@@ -1,27 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "portalOpening.js"
-location: "L222"
+community: "audio.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/audiotestjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[dot-install()]] - `calls` [EXTRACTED]
-- [[dot-sound()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_36]] - `calls` [INFERRED]
-- [[dot-startElise()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[frameBasis()]] - `calls` [EXTRACTED]
-- [[frameRing()]] - `calls` [EXTRACTED]
-- [[ignitionDistances()]] - `calls` [EXTRACTED]
-- [[planeDistance()]] - `calls` [EXTRACTED]
-- [[portalFlameSound()]] - `indirect_call` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

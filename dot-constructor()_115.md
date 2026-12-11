@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Blast.js"
-location: "L56"
+community: "ai-inventees.js"
+location: "L916"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/ai-inventeesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

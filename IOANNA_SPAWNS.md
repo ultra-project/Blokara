@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "ioanna.test.js"
+community: "EntityManager.js"
 location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/EntityManagerjs
 ---
 
 # IOANNA_SPAWNS
@@ -15,4 +15,4 @@ tags:
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

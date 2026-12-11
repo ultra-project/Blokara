@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "obtention.test.js"
+community: "mulberry32"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/mulberry32
 ---
 
 # NETHER_LOOT_TABLES
@@ -17,4 +17,4 @@ tags:
 - [[netherindex.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

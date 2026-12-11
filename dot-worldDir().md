@@ -12,7 +12,7 @@ tags:
 # .worldDir()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BannerCloth

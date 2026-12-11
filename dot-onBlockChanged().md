@@ -1,24 +1,23 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "Simulation"
-location: "L370"
+community: "LightEngine"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/LightEngine
 ---
 
 # .onBlockChanged()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
-- [[dot-lavaRate()]] - `calls` [EXTRACTED]
-- [[dot-mixLava()]] - `calls` [EXTRACTED]
-- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[dot-_at()]] - `calls` [EXTRACTED]
+- [[dot-_flood()]] - `calls` [EXTRACTED]
+- [[dot-_touch()]] - `calls` [EXTRACTED]
+- [[dot-_unflood()]] - `calls` [EXTRACTED]
+- [[dot-setBlock()_1]] - `calls` [INFERRED]
 - [[dot-setBlock()]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
-- [[neighborChanged()]] - `calls` [EXTRACTED]
-- [[tickOnSet()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/LightEngine

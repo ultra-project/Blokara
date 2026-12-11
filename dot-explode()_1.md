@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-add()_4]] - `calls` [EXTRACTED]
 - [[dot-explosion()_1]] - `calls` [INFERRED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[dot-wave()_1]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 - [[cubeDir()]] - `calls` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

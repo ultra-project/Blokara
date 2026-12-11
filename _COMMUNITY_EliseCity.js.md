@@ -45,7 +45,7 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_noise.js]]
+- 1 edge to [[_COMMUNITY_mulberry32]]
 
 ## Top bridge nodes
 - [[EliseCity.js]] - degree 33, connects to 5 communities

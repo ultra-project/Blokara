@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "introWater.js"
-location: "L116"
+community: "AchievementsView.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/AchievementsViewjs
 ---
 
 # .resize()
 
 ## Connections
-- [[dot-onResize()]] - `calls` [EXTRACTED]
-- [[dot-show()_5]] - `calls` [EXTRACTED]
-- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[dot-ensureDom()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

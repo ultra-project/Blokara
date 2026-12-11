@@ -1,27 +1,27 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "getItem"
+community: "events.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/eventsjs
 ---
 
 # Inventory
 
 ## Connections
-- [[dot-add()_1]] - `method` [EXTRACTED]
+- [[dot-add()_3]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
-- [[dot-constructor()_44]] - `calls` [EXTRACTED]
-- [[dot-constructor()]] - `method` [EXTRACTED]
-- [[dot-count()]] - `method` [EXTRACTED]
-- [[dot-get()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-constructor()_110]] - `method` [EXTRACTED]
+- [[dot-count()_5]] - `method` [EXTRACTED]
+- [[dot-get()_3]] - `method` [EXTRACTED]
 - [[dot-onChange()_2]] - `method` [EXTRACTED]
 - [[dot-removeFrom()]] - `method` [EXTRACTED]
-- [[dot-restore()]] - `method` [EXTRACTED]
-- [[dot-serialize()_1]] - `method` [EXTRACTED]
+- [[dot-restore()_6]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `method` [EXTRACTED]
 - [[dot-set()_5]] - `method` [EXTRACTED]
 - [[dot-takeAll()]] - `method` [EXTRACTED]
 - [[Inventory.js]] - `contains` [EXTRACTED]
@@ -35,12 +35,12 @@ tags:
 - [[fakePlayer()_3]] - `calls` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[makeManager()_2]] - `calls` [EXTRACTED]
-- [[makeManager()_3]] - `calls` [EXTRACTED]
-- [[makeManager()_4]] - `calls` [EXTRACTED]
-- [[makePlayer()_2]] - `calls` [EXTRACTED]
+- [[makeManager()_8]] - `calls` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[makeManager()_10]] - `calls` [EXTRACTED]
+- [[makeManager()_11]] - `calls` [EXTRACTED]
+- [[makeManager()_12]] - `calls` [EXTRACTED]
+- [[makePlayer()_1]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/eventsjs

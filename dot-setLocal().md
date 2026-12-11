@@ -12,7 +12,7 @@ tags:
 # .setLocal()
 
 ## Connections
-- [[dot-setBlock()]] - `calls` [INFERRED]
+- [[dot-setBlock()_1]] - `calls` [INFERRED]
 - [[Chunk]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 

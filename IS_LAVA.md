@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "SOLID"
+community: "ai.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOLID
+  - community/aijs
 ---
 
 # IS_LAVA
@@ -19,4 +19,4 @@ tags:
 - [[pathfinding.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOLID
+#graphify/code #graphify/EXTRACTED #community/aijs

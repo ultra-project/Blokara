@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
 community: "introWater.js"
-location: "L225"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .setProgress()
 
 ## Connections
-- [[Intro]] - `method` [EXTRACTED]
-- [[clamp01()_10]] - `calls` [EXTRACTED]
+- [[dot-setReady()]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

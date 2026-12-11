@@ -1,18 +1,18 @@
 ---
 source_file: "tests/passage.test.js"
 type: "code"
-community: "behaviors.js"
+community: "crafting.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/craftingjs
 ---
 
 # vec()
 
 ## Connections
-- [[fakePlayer()_4]] - `calls` [EXTRACTED]
+- [[fakePlayer()_5]] - `calls` [EXTRACTED]
 - [[passage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

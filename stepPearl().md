@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[landingSpot()]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]
-- [[solidAt()_1]] - `calls` [EXTRACTED]
+- [[solidAt()_2]] - `calls` [EXTRACTED]
 - [[teleport()]] - `calls` [EXTRACTED]
 - [[tickPassage()]] - `calls` [EXTRACTED]
 

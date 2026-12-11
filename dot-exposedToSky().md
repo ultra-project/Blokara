@@ -2,7 +2,7 @@
 source_file: "src/entity/blockReader.js"
 type: "code"
 community: "Blast.js"
-location: "L105"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED

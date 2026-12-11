@@ -12,9 +12,9 @@ tags:
 # .poseItems()
 
 ## Connections
-- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
 - [[dot-poseWorkItem()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

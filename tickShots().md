@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[profondeurs.js]] - `contains` [EXTRACTED]
-- [[solidAt()_2]] - `calls` [EXTRACTED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 - [[tickProfondeurs()]] - `calls` [EXTRACTED]
 - [[windBurst()]] - `calls` [EXTRACTED]
 

@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "main.js"
-location: "L222"
+community: "introWater.js"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/introWaterjs
 ---
 
 # .setProgress()
 
 ## Connections
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

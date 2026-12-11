@@ -1,12 +1,12 @@
 ---
 source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "portalOpening.js"
+community: "PortalOpening"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/PortalOpening
 ---
 
 # portalOpening.test.js
@@ -22,8 +22,8 @@ tags:
 - [[PortalOpening]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[easeOutBack()]] - `imports` [EXTRACTED]
-- [[fakeWorld()_2]] - `contains` [EXTRACTED]
+- [[easeOutBack()_2]] - `imports` [EXTRACTED]
+- [[fakeWorld()_4]] - `contains` [EXTRACTED]
 - [[frameBasis()]] - `imports` [EXTRACTED]
 - [[frameRing()]] - `imports` [EXTRACTED]
 - [[ignitionDistances()]] - `imports` [EXTRACTED]
@@ -36,10 +36,10 @@ tags:
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_4]] - `contains` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
 - [[scene()]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[setup()_6]] - `contains` [EXTRACTED]
+- [[setup()_5]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

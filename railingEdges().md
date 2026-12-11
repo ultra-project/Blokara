@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/railing.js"
 type: "code"
-community: "railing.js"
+community: "rampesEscalier.js"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/rampesEscalierjs
 ---
 
 # railingEdges()
@@ -19,4 +19,4 @@ tags:
 - [[strips()]] - `calls` [EXTRACTED]
 - [[withEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
