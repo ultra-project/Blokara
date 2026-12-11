@@ -54,6 +54,7 @@ class SaveFile {
     this.again = false;    // une écriture a été demandée pendant la précédente
     this.timer = 0;
     this.listeners = new Set();
+    this.worker = null; // worker d'écriture (false : indisponible, on écrit depuis la page)
   }
 
   get name() { return this.handle?.name ?? ''; }
@@ -169,10 +170,7 @@ class SaveFile {
       do {
         this.again = false;
         try {
-          const bytes = await packBrowserSaves();
-          const w = await this.handle.createWritable(); // fichier temporaire, remplacé d'un coup à close()
-          await w.write(bytes);
-          await w.close();
+          await this.writeOnce();
           this.lastWrite = Date.now();
           this.error = '';
         } catch (err) {
@@ -185,6 +183,47 @@ class SaveFile {
       this.emit();
     })();
     return this.writing;
+  }
+
+  /**
+   * Une écriture complète, en tâche de fond (worker) pour ne pas figer le jeu. Si le navigateur
+   * refuse le worker (ancien navigateur), on écrit depuis la page.
+   */
+  async writeOnce() {
+    if (this.worker !== false) {
+      try {
+        if (!this.worker) {
+          this.worker = new Worker(new URL('./saveFileWorker.js', import.meta.url), { type: 'module' });
+          this.pending = new Map();
+          this.seq = 0;
+          this.worker.onmessage = (e) => {
+            const p = this.pending.get(e.data.id);
+            this.pending.delete(e.data.id);
+            p?.(e.data);
+          };
+        }
+        const id = ++this.seq;
+        const res = await new Promise((resolve) => {
+          this.pending.set(id, resolve);
+          this.worker.postMessage({ id, handle: this.handle, local: localSnapshot() });
+        });
+        if (res.ok) return;
+        const err = new Error(res.message);
+        err.name = res.name;
+        // Erreurs du fichier lui-même (autorisation, introuvable, disque plein) : pas la peine de réessayer ici.
+        if (['NotAllowedError', 'NotFoundError', 'QuotaExceededError', 'NoModificationAllowedError'].includes(res.name)) throw err;
+        console.warn('Fichier de sauvegarde : écriture en tâche de fond impossible, écriture depuis la page.', err);
+      } catch (err) {
+        if (err?.name && ['NotAllowedError', 'NotFoundError', 'QuotaExceededError', 'NoModificationAllowedError'].includes(err.name)) throw err;
+        console.warn('Fichier de sauvegarde : worker indisponible.', err);
+      }
+      this.worker?.terminate?.();
+      this.worker = false;
+    }
+    const bytes = await packBrowserSaves();
+    const w = await this.handle.createWritable();
+    await w.write(bytes);
+    await w.close();
   }
 
   /** Écriture de routine : au plus une toutes les WRITE_GAP ms. */
