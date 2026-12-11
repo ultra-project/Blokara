@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # elise-entities.test.js
@@ -46,11 +46,11 @@ tags:
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()_1]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_11]] - `contains` [EXTRACTED]
+- [[makeManager()_8]] - `contains` [EXTRACTED]
 - [[makeWorld()_3]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickEliseType()]] - `imports` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

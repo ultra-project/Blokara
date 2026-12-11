@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_9]] - `calls` [EXTRACTED]
-- [[seeded()_7]] - `calls` [EXTRACTED]
+- [[makeWorld()_11]] - `calls` [EXTRACTED]
+- [[seeded()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosifstestjs

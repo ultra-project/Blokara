@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L4841"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # buildModel()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-attach()_4]] - `calls` [EXTRACTED]
 - [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_144]] - `calls` [EXTRACTED]
-- [[dot-constructor()_133]] - `calls` [EXTRACTED]
+- [[dot-attach()_3]] - `calls` [EXTRACTED]
+- [[dot-attach()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_58]] - `calls` [EXTRACTED]
+- [[dot-constructor()_84]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[dot-syncMini()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[trialFX.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,20 +1,20 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen"
+community: ".updateActions"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/updateActions
 ---
 
 # stackExtra()
 
 ## Connections
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[dot-constructor()_26]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[dot-updateItems()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[sameExtra()]] - `calls` [EXTRACTED]
 - [[stackSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/updateActions

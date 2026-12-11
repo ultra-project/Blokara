@@ -1,27 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "portalOpening.js"
-location: "L222"
+community: "Goal"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/Goal
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[dot-install()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-start()_37]] - `calls` [INFERRED]
-- [[dot-startElise()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[frameBasis()]] - `calls` [EXTRACTED]
-- [[frameRing()]] - `calls` [EXTRACTED]
-- [[ignitionDistances()]] - `calls` [EXTRACTED]
-- [[planeDistance()]] - `calls` [EXTRACTED]
-- [[portalFlameSound()]] - `indirect_call` [INFERRED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/Goal

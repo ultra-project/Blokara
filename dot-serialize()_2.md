@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "ItemEntity"
-location: "L134"
+community: "Experience"
+location: "L1240"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ItemEntity
+  - graphify/INFERRED
+  - community/Experience
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[dot-serialize()]] - `calls` [INFERRED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/INFERRED #community/Experience

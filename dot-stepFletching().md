@@ -12,9 +12,9 @@ tags:
 # .stepFletching()
 
 ## Connections
-- [[dot-once()_1]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

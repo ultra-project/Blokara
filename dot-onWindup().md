@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaFX"
+community: "IoannaGenerator.js"
 location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/IoannaGeneratorjs
 ---
 
 # .onWindup()
@@ -19,4 +19,4 @@ tags:
 - [[rnd()_16]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

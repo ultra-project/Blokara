@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/Clouds.js"
 type: "code"
-community: "main.js"
+community: "WaterMaterial.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/WaterMaterialjs
 ---
 
 # Clouds
 
 ## Connections
-- [[dot-constructor()_53]] - `method` [EXTRACTED]
-- [[dot-update()_25]] - `method` [EXTRACTED]
+- [[dot-constructor()_33]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `method` [EXTRACTED]
 - [[Clouds.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

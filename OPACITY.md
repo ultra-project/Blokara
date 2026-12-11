@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "constants.js"
+community: "blocks.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blocksjs
 ---
 
 # OPACITY
@@ -15,4 +15,4 @@ tags:
 - [[World.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

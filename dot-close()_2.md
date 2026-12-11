@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "t"
-location: "L166"
+community: "Chat"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Chat
 ---
 
 # .close()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_51]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Chat

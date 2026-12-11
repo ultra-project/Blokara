@@ -12,12 +12,12 @@ tags:
 # BreedGoal
 
 ## Connections
-- [[dot-canContinue()_6]] - `method` [EXTRACTED]
-- [[dot-canStart()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_58]] - `method` [EXTRACTED]
-- [[dot-start()_9]] - `method` [EXTRACTED]
-- [[dot-stop()_8]] - `method` [EXTRACTED]
-- [[dot-tick()_9]] - `method` [EXTRACTED]
+- [[dot-canContinue()_15]] - `method` [EXTRACTED]
+- [[dot-canStart()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_92]] - `method` [EXTRACTED]
+- [[dot-start()_22]] - `method` [EXTRACTED]
+- [[dot-stop()_19]] - `method` [EXTRACTED]
+- [[dot-tick()_30]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: "findGround"
 location: "L1560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/findGround
 ---
 
 # .surfaceY()
@@ -17,4 +17,4 @@ tags:
 - [[dot-spawnShoal()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/findGround

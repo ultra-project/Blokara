@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "particles.js"
+community: "WaterfallFX"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/WaterfallFX
 ---
 
 # .emitLava()
 
 ## Connections
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

@@ -12,8 +12,8 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 - [[bannerSig()]] - `calls` [EXTRACTED]
 - [[clothRect()]] - `calls` [EXTRACTED]

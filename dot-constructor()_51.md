@@ -1,24 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "Keybinds"
-location: "L51"
+community: "Chat"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Chat
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-close()_1]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onInput()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
-- [[loadOptions()]] - `calls` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Chat

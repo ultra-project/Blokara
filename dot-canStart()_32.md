@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L537"
+community: "airBox"
+location: "L917"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/airBox
 ---
 
 # .canStart()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/airBox

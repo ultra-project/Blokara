@@ -1,15 +1,14 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # explosifs.test.js
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-render()]] - code - src/entity/PrimedDynamite.js
-- [[BLOCK_STYLE]] - code - src/world/blocks.js
+- [[dot-render()_2]] - code - src/entity/PrimedDynamite.js
 - [[CHAIN_FUSE]] - code - src/entity/PrimedDynamite.js
 - [[DYNAMITE_FUSE]] - code - src/entity/PrimedDynamite.js
 - [[DYNAMITE_POWER]] - code - src/entity/PrimedDynamite.js
@@ -23,10 +22,10 @@ members: 21
 - [[fuseLook()]] - code - src/entity/PrimedDynamite.js
 - [[isDynamiteItem()]] - code - tests/dynamite.test.js
 - [[ledOn()]] - code - src/entity/PrimedDynamite.js
-- [[makeWorld()_8]] - code - tests/dynamite.test.js
-- [[makeWorld()_9]] - code - tests/explosifs.test.js
-- [[seeded()_6]] - code - tests/dynamite.test.js
-- [[seeded()_7]] - code - tests/explosifs.test.js
+- [[makeWorld()_10]] - code - tests/dynamite.test.js
+- [[makeWorld()_11]] - code - tests/explosifs.test.js
+- [[seeded()_7]] - code - tests/dynamite.test.js
+- [[seeded()_8]] - code - tests/explosifs.test.js
 - [[setup()]] - code - tests/dynamite.test.js
 - [[setup()_1]] - code - tests/explosifs.test.js
 
@@ -38,25 +37,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_BLOCK]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
+- 15 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_items.js]]
 - 8 edges to [[_COMMUNITY_explosionFX.js]]
-- 7 edges to [[_COMMUNITY_EntityManager]]
-- 6 edges to [[_COMMUNITY_Blast.js]]
-- 6 edges to [[_COMMUNITY_events.js]]
+- 5 edges to [[_COMMUNITY_EntityManager]]
+- 5 edges to [[_COMMUNITY_fire.js]]
+- 4 edges to [[_COMMUNITY_dot-tick]]
+- 4 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
 - 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_constants.js]]
 - 2 edges to [[_COMMUNITY_explosiveTexture.js]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
+- 1 edge to [[_COMMUNITY_Blast.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[explosifs.test.js]] - degree 35, connects to 11 communities
+- [[explosifs.test.js]] - degree 35, connects to 12 communities
 - [[dynamite.test.js]] - degree 29, connects to 8 communities
 - [[PrimedDynamite.js]] - degree 21, connects to 6 communities
-- [[BLOCK_STYLE]] - degree 6, connects to 4 communities
-- [[dot-render()]] - degree 4, connects to 2 communities
+- [[dot-render()_2]] - degree 4, connects to 2 communities
+- [[setup()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "BLOCK"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/craftingjs
 ---
 
 # potions-lot10.test.js
@@ -25,7 +25,7 @@ tags:
 - [[INGREDIENTS]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[MOD_INGREDIENTS]] - `imports` [EXTRACTED]
-- [[NEW]] - `contains` [EXTRACTED]
+- [[NEW_3]] - `contains` [EXTRACTED]
 - [[SKULL]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[Vitals]] - `imports` [EXTRACTED]
@@ -43,14 +43,14 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[glyphCubes()]] - `imports` [EXTRACTED]
 - [[gust()]] - `imports` [EXTRACTED]
 - [[iconMask()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_2]] - `contains` [EXTRACTED]
-- [[makeWorld()_11]] - `contains` [EXTRACTED]
+- [[makeManager()_11]] - `contains` [EXTRACTED]
+- [[makeWorld()_12]] - `contains` [EXTRACTED]
 - [[newBrewingStand()]] - `imports` [EXTRACTED]
 - [[potionEffects.js]] - `imports_from` [EXTRACTED]
 - [[potionFX.js]] - `imports_from` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[tickTrials()]] - `imports` [EXTRACTED]
 - [[weave()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/craftingjs

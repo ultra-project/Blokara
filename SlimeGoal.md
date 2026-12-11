@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-canContinue()_27]] - `method` [EXTRACTED]
-- [[dot-canStart()_32]] - `method` [EXTRACTED]
-- [[dot-constructor()_128]] - `method` [EXTRACTED]
-- [[dot-stop()_31]] - `method` [EXTRACTED]
+- [[dot-canStart()_34]] - `method` [EXTRACTED]
+- [[dot-constructor()_136]] - `method` [EXTRACTED]
+- [[dot-stop()_33]] - `method` [EXTRACTED]
 - [[dot-tick()_47]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

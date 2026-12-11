@@ -1,22 +1,20 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L175"
+community: "WaterfallFX"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/WaterfallFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-fibers()]] - `calls` [EXTRACTED]
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[rowsAt()]] - `calls` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

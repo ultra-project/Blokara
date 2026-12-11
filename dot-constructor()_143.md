@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-close()_9]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/t

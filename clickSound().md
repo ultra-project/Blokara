@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "offline.js"
+community: "audio.test.js"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/audiotestjs
 ---
 
 # clickSound()
@@ -22,4 +22,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

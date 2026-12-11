@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "EntityManager.js"
-location: "L152"
+community: "ai-merveilles.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/ai-merveillesjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

@@ -11,11 +11,11 @@ members: 37
 - [[dot-brewCorrupt()]] - code - src/render/potionFX.js
 - [[dot-brewLonger()]] - code - src/render/potionFX.js
 - [[dot-brewStronger()]] - code - src/render/potionFX.js
-- [[dot-constructor()_129]] - code - src/render/potionFX.js
-- [[dot-dispose()_12]] - code - src/render/potionFX.js
+- [[dot-constructor()_123]] - code - src/render/potionFX.js
+- [[dot-dispose()_11]] - code - src/render/potionFX.js
 - [[dot-faceTo()]] - code - src/render/potionFX.js
 - [[dot-later()]] - code - src/render/potionFX.js
-- [[dot-near()_5]] - code - src/render/potionFX.js
+- [[dot-near()_6]] - code - src/render/potionFX.js
 - [[dot-omen()]] - code - src/render/potionFX.js
 - [[dot-onBlessure()]] - code - src/render/potionFX.js
 - [[dot-onBrew()]] - code - src/render/potionFX.js
@@ -26,12 +26,12 @@ members: 37
 - [[dot-onVermin()]] - code - src/render/potionFX.js
 - [[dot-onWebs()]] - code - src/render/potionFX.js
 - [[dot-playerEffects()]] - code - src/render/potionFX.js
-- [[dot-pool()_1]] - code - src/render/potionFX.js
+- [[dot-pool()]] - code - src/render/potionFX.js
 - [[dot-show()_4]] - code - src/render/potionFX.js
 - [[dot-spawn()_3]] - code - src/render/potionFX.js
 - [[dot-squareRing()_1]] - code - src/render/potionFX.js
-- [[dot-update()_42]] - code - src/render/potionFX.js
-- [[dot-warmObjects()_11]] - code - src/render/potionFX.js
+- [[dot-update()_43]] - code - src/render/potionFX.js
+- [[dot-warmObjects()_7]] - code - src/render/potionFX.js
 - [[DROP]] - code - src/render/potionFX.js
 - [[HOURGLASS]] - code - src/render/potionFX.js
 - [[PAL]] - code - src/render/potionFX.js
@@ -41,9 +41,9 @@ members: 37
 - [[bindPotionFX()]] - code - src/render/potionFX.js
 - [[ease()_1]] - code - src/render/potionFX.js
 - [[glyphCubes()]] - code - src/render/potionFX.js
-- [[hexRgb()_4]] - code - src/render/potionFX.js
+- [[hexRgb()_3]] - code - src/render/potionFX.js
 - [[potionFX.js]] - code - src/render/potionFX.js
-- [[rnd()_13]] - code - src/render/potionFX.js
+- [[rnd()_10]] - code - src/render/potionFX.js
 - [[romanRows()]] - code - src/render/potionFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -54,12 +54,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_crafting.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[potionFX.js]] - degree 18, connects to 3 communities
+- [[potionFX.js]] - degree 18, connects to 4 communities
 - [[PotionFX]] - degree 26, connects to 1 community
 - [[glyphCubes()]] - degree 6, connects to 1 community
 - [[romanRows()]] - degree 3, connects to 1 community

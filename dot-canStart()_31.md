@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai.js"
-location: "L307"
+community: "airBox"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/airBox
 ---
 
 # .canStart()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/airBox

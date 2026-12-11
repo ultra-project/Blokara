@@ -1,18 +1,17 @@
 ---
-source_file: "tests/enchantFX.test.js"
+source_file: "tests/epreuves.test.js"
 type: "code"
-community: "enchantTable.js"
-location: "L10"
+community: "withState"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/withState
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
+- [[epreuves.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/withState

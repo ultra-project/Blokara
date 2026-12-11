@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-begin()]] - `method` [EXTRACTED]
-- [[dot-constructor()_112]] - `method` [EXTRACTED]
-- [[dot-release()_1]] - `method` [EXTRACTED]
-- [[dot-tick()_33]] - `method` [EXTRACTED]
+- [[dot-constructor()_62]] - `method` [EXTRACTED]
+- [[dot-release()]] - `method` [EXTRACTED]
+- [[dot-tick()_19]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-illageois.js]] - `contains` [EXTRACTED]

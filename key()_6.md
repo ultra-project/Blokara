@@ -1,18 +1,20 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "biomes.test.js"
-location: "L23"
+community: "withState"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/withState
 ---
 
 # key()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
+- [[setTrialState()]] - `calls` [EXTRACTED]
+- [[tickTrials()]] - `calls` [EXTRACTED]
+- [[tickVaults()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/withState

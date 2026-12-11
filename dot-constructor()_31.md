@@ -1,22 +1,19 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "VolumeSettings"
-location: "L65"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VolumeSettings
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyVolume()]] - `calls` [EXTRACTED]
-- [[dot-onChange()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `calls` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VolumeSettings
+#graphify/code #graphify/EXTRACTED #community/Throwables

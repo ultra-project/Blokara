@@ -12,8 +12,8 @@ tags:
 # .onBoost()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ElytraFX

@@ -1,17 +1,23 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "blockIndex"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/blockIndex
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

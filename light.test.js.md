@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "constants.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blocksjs
 ---
 
 # light.test.js
@@ -19,7 +19,7 @@ tags:
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[MiniWorld]] - `contains` [EXTRACTED]
-- [[PAD_1]] - `imports` [EXTRACTED]
+- [[PAD]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[stone()]] - `indirect_call` [INFERRED]
 - [[tunnelWorld()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

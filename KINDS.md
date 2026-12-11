@@ -1,12 +1,12 @@
 ---
 source_file: "tests/weaponAnim.test.js"
 type: "code"
-community: "PlayerView.js"
+community: "weaponAnim.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/weaponAnimjs
 ---
 
 # KINDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[weaponAnim.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

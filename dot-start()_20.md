@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "LucineGoal"
-location: "L27"
+community: "survie.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/survietestjs
 ---
 
 # .start()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/survietestjs

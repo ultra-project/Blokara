@@ -1,21 +1,21 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "main.js"
-location: "L646"
+community: "frame"
+location: "L650"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/frame
 ---
 
 # startWorld()
 
 ## Connections
-- [[dot-hide()_2]] - `calls` [INFERRED]
+- [[dot-hide()]] - `calls` [INFERRED]
 - [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[showLoading()]] - `calls` [EXTRACTED]
 - [[title]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/frame

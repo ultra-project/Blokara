@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "WaterMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/WaterMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

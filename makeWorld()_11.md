@@ -1,18 +1,18 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "Vitals"
-location: "L28"
+community: "explosifs.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/explosifstestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_2]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

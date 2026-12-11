@@ -18,7 +18,7 @@ tags:
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
 - [[phase()_2]] - `calls` [EXTRACTED]
 - [[rnd()_15]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[smooth()_7]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

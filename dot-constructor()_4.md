@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "TrialFX"
-location: "L89"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

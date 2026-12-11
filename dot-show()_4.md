@@ -17,6 +17,6 @@ tags:
 - [[dot-brewStronger()]] - `calls` [EXTRACTED]
 - [[dot-omen()]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

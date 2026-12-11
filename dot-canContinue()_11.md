@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Goal"
-location: "L235"
+community: "Mob.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-tempted()]] - `calls` [EXTRACTED]
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

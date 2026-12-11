@@ -12,7 +12,7 @@ tags:
 # .near()
 
 ## Connections
-- [[dot-open()_8]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

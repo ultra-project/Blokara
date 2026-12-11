@@ -1,25 +1,24 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "passage.js"
-location: "L21"
+community: "mannequins.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/mannequinsjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onExplode()]] - `calls` [EXTRACTED]
-- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
-- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
-- [[dot-onGrow()]] - `calls` [EXTRACTED]
-- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
-- [[dot-onTeleport()]] - `calls` [EXTRACTED]
-- [[dot-onWilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_32]] - `calls` [EXTRACTED]
-- [[passageFX.js]] - `contains` [EXTRACTED]
+- [[dot-clank()]] - `calls` [EXTRACTED]
+- [[dot-dustRing()]] - `calls` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onUndress()]] - `calls` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

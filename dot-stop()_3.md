@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "GoHomeGoal"
-location: "L370"
+community: "LucineGoal"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/LucineGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[GoHomeGoal]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

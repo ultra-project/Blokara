@@ -1,17 +1,18 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "PlayerView.js"
-location: "L181"
+community: "ParticlePool"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

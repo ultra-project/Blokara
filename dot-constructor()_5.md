@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "Quality.js"
-location: "L68"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[levelIndex()]] - `calls` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

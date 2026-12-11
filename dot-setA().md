@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "texTile"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/texTile
 ---
 
 # .setA()
@@ -16,4 +16,4 @@ tags:
 - [[W()]] - `calls` [EXTRACTED]
 - [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/texTile

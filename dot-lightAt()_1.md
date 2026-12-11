@@ -12,7 +12,7 @@ tags:
 # .lightAt()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

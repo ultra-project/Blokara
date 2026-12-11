@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "introWater.js"
-location: "L20"
+community: "Fireball"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Fireball
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-start()_1]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

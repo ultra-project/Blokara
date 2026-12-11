@@ -12,7 +12,7 @@ tags:
 # blob()
 
 ## Connections
-- [[dot-set()_9]] - `calls` [INFERRED]
+- [[dot-set()_7]] - `calls` [INFERRED]
 - [[itemSprite()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "ioanna.js"
+community: "IoannaGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannajs
+  - community/IoannaGeneratorjs
 ---
 
 # ioanna.js
@@ -36,7 +36,7 @@ tags:
 - [[placeKey()]] - `contains` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[resetIoanna()]] - `contains` [EXTRACTED]
-- [[say()]] - `contains` [EXTRACTED]
+- [[say()_2]] - `contains` [EXTRACTED]
 - [[socleAt()]] - `contains` [EXTRACTED]
 - [[socleNum()]] - `indirect_call` [INFERRED]
 - [[summonState()]] - `contains` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[tickIoanna()]] - `indirect_call` [INFERRED]
 - [[tickLeaving()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannajs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

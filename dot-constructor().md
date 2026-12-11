@@ -1,17 +1,24 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "blockTextures.js"
-location: "L102"
+community: "items.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/itemsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

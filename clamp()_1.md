@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/mobArmorModel.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "mobArmorModel.js"
-location: "L25"
+community: "Vehicle.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobArmorModeljs
+  - community/Vehiclejs
 ---
 
 # clamp()
 
 ## Connections
-- [[mobArmorModel.js]] - `contains` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

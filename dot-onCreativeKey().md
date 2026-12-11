@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-remember()]] - `calls` [EXTRACTED]
-- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-remember()_1]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 

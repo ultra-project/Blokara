@@ -1,17 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "passage.test.js"
-location: "L21"
+community: "getItem"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_14]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,17 +1,25 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "sampleFace"
-location: "L43"
+community: "WorkerPool"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

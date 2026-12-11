@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # pickHostileType()
@@ -24,4 +24,4 @@ tags:
 - [[spawning.js]] - `contains` [EXTRACTED]
 - [[weighted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

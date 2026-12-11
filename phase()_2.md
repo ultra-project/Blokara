@@ -19,7 +19,7 @@ tags:
 - [[dot-ignite()_2]] - `calls` [EXTRACTED]
 - [[dot-orbs()]] - `calls` [EXTRACTED]
 - [[dot-update()_51]] - `calls` [EXTRACTED]
-- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 - [[orbPosition()]] - `calls` [EXTRACTED]
 

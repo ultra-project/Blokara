@@ -1,8 +1,8 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
 community: "explosifs.test.js"
-location: "L36"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # seeded()
 
 ## Connections
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosifstestjs

@@ -1,21 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L114"
+community: "offline.js"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
-- [[B()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

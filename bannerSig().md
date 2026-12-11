@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[stackIconSig()]] - `calls` [EXTRACTED]

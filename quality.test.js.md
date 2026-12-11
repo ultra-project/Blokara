@@ -21,6 +21,6 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[renderDistanceFor()]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

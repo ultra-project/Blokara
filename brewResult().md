@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "passage.test.js"
+community: "crafting.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/craftingjs
 ---
 
 # brewResult()
@@ -20,4 +20,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[tickBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

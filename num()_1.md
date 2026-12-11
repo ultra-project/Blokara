@@ -1,18 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/postes.test.js"
 type: "code"
-community: "passage.test.js"
-location: "L19"
+community: "blocks.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/blocksjs
 ---
 
 # num()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
-- [[buildPyramid()]] - `calls` [EXTRACTED]
+- [[postes.test.js]] - `contains` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

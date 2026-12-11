@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "ioannaFX.js"
+community: "IoannaGenerator.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaFXjs
+  - community/IoannaGeneratorjs
 ---
 
 # BEAM_STEP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ioannaFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaFXjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

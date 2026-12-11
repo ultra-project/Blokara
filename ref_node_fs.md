@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "introWater.js"
+community: "biomes.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/biomestestjs
 ---
 
 # ref_node_fs
@@ -15,4 +15,4 @@ tags:
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/introWaterjs
+#graphify/concept #graphify/EXTRACTED #community/biomestestjs

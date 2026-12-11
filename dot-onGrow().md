@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "passage.js"
+community: "PassageFX"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/PassageFX
 ---
 
 # .onGrow()
 
 ## Connections
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()]] - `calls` [EXTRACTED]
 - [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/PassageFX

@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: "elytres.js"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/elytresjs
 ---
 
 # .selectedStack()
 
 ## Connections
-- [[dot-get()_7]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/elytresjs

@@ -12,7 +12,7 @@ tags:
 # .sideTarget()
 
 ## Connections
-- [[dot-tick()_26]] - `calls` [EXTRACTED]
+- [[dot-tick()_39]] - `calls` [EXTRACTED]
 - [[FletriGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

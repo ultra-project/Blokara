@@ -12,10 +12,10 @@ tags:
 # ExplodeGoal
 
 ## Connections
-- [[dot-constructor()_110]] - `method` [EXTRACTED]
-- [[dot-start()_27]] - `method` [EXTRACTED]
-- [[dot-stop()_25]] - `method` [EXTRACTED]
-- [[dot-tick()_32]] - `method` [EXTRACTED]
+- [[dot-constructor()_61]] - `method` [EXTRACTED]
+- [[dot-start()_16]] - `method` [EXTRACTED]
+- [[dot-stop()_13]] - `method` [EXTRACTED]
+- [[dot-tick()_18]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # reader()
 
 ## Connections
-- [[dot-fillChunk()_3]] - `calls` [INFERRED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 

@@ -12,10 +12,10 @@ tags:
 # SniffGoal
 
 ## Connections
-- [[dot-canContinue()_24]] - `method` [EXTRACTED]
-- [[dot-canStart()_28]] - `method` [EXTRACTED]
-- [[dot-constructor()_120]] - `method` [EXTRACTED]
-- [[dot-tick()_41]] - `method` [EXTRACTED]
+- [[dot-canContinue()_12]] - `method` [EXTRACTED]
+- [[dot-canStart()_16]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `method` [EXTRACTED]
+- [[dot-tick()_23]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]

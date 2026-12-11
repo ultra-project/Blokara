@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "explosionFX.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

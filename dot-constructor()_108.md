@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "Menus.js"
-location: "L6"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

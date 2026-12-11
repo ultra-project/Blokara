@@ -1,20 +1,20 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "main.js"
-location: "L670"
+community: "Menus.js"
+location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/Menusjs
 ---
 
 # deleteWorld()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[removeAchievements()]] - `calls` [EXTRACTED]
 - [[removeStats()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

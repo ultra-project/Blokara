@@ -12,8 +12,8 @@ tags:
 # threatLevel()
 
 ## Connections
-- [[dot-update()_34]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 

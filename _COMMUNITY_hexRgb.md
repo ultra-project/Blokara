@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-arrowEffect()]] - code - src/render/particles.js
+- [[dot-arrowEffect()_1]] - code - src/render/particles.js
 - [[dot-arrowTrail()]] - code - src/render/particles.js
 - [[dot-bundleEmpty()]] - code - src/render/particles.js
 - [[dot-metamorph()]] - code - src/render/particles.js
 - [[dot-mobEffect()]] - code - src/render/particles.js
-- [[hexRgb()_3]] - code - src/render/particles.js
+- [[hexRgb()_2]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +27,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_particles.js]]
 
 ## Top bridge nodes
-- [[hexRgb()_3]] - degree 6, connects to 1 community
-- [[dot-arrowEffect()]] - degree 4, connects to 1 community
+- [[hexRgb()_2]] - degree 6, connects to 1 community
+- [[dot-arrowEffect()_1]] - degree 4, connects to 1 community
 - [[dot-arrowTrail()]] - degree 4, connects to 1 community
 - [[dot-bundleEmpty()]] - degree 4, connects to 1 community
 - [[dot-metamorph()]] - degree 4, connects to 1 community

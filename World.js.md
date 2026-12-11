@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "constants.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blocksjs
 ---
 
 # World.js
@@ -27,7 +27,7 @@ tags:
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[OPACITY]] - `imports` [EXTRACTED]
-- [[PAD_1]] - `imports` [EXTRACTED]
+- [[PAD]] - `imports` [EXTRACTED]
 - [[Simulation]] - `imports` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

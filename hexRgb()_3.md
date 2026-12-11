@@ -1,22 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "hexRgb"
-location: "L2324"
+community: "PotionFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hexRgb
+  - community/PotionFX
 ---
 
 # hexRgb()
 
 ## Connections
-- [[dot-arrowEffect()]] - `calls` [EXTRACTED]
-- [[dot-arrowTrail()]] - `calls` [EXTRACTED]
-- [[dot-bundleEmpty()]] - `calls` [EXTRACTED]
-- [[dot-metamorph()]] - `calls` [EXTRACTED]
-- [[dot-mobEffect()]] - `calls` [EXTRACTED]
-- [[particles.js]] - `contains` [EXTRACTED]
+- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
+- [[potionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hexRgb
+#graphify/code #graphify/EXTRACTED #community/PotionFX

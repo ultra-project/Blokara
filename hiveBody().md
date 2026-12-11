@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "ramp"
 location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ramp
 ---
 
 # hiveBody()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[bee()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[hex()]] - `calls` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[hex()_3]] - `calls` [EXTRACTED]
+- [[mul()_4]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ramp

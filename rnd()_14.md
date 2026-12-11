@@ -1,23 +1,25 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L39"
+community: "PortalOpening"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/PortalOpening
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
-- [[dot-deactivate()]] - `calls` [EXTRACTED]
-- [[dot-suck()]] - `calls` [EXTRACTED]
-- [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-burnFrame()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-geyser()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

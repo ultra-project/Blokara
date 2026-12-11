@@ -1,19 +1,26 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "blockTextures.js"
-location: "L106"
+community: "elytres.js"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - graphify/INFERRED
+  - community/elytresjs
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/INFERRED #community/elytresjs

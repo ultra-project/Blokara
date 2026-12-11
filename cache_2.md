@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-ville.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "elise-ville.test.js"
-location: "L11"
+community: "tridentModel.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/tridentModeljs
 ---
 
 # cache
 
 ## Connections
-- [[elise-ville.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

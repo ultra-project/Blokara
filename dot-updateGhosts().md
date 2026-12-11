@@ -12,7 +12,7 @@ tags:
 # .updateGhosts()
 
 ## Connections
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

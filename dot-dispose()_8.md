@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L516"
+community: "StationAnimations"
+location: "L1415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/StationAnimations
 ---
 
 # .dispose()
 
 ## Connections
 - [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

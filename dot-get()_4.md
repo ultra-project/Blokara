@@ -1,18 +1,28 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "passage.test.js"
-location: "L78"
+community: "Blast.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/Blastjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-after()]] - `calls` [INFERRED]
+- [[dot-columnSky()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_130]] - `calls` [INFERRED]
+- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
+- [[dot-grassEaten()]] - `calls` [INFERRED]
+- [[dot-liquid()]] - `calls` [EXTRACTED]
+- [[dot-populateVillage()]] - `calls` [INFERRED]
+- [[dot-solid()]] - `calls` [EXTRACTED]
+- [[dot-top()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
+- [[assertValidPath()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

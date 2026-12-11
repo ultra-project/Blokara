@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai.js"
-location: "L709"
+community: "airBox"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/airBox
 ---
 
 # .start()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/airBox

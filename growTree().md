@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "biomes.test.js"
+community: "trees.js"
 location: "L563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/treesjs
 ---
 
 # growTree()
@@ -21,4 +21,4 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

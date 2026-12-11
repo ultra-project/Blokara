@@ -1,12 +1,12 @@
 ---
 source_file: "tests/entity.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # entity.test.js
@@ -45,11 +45,11 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findPath()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_12]] - `contains` [EXTRACTED]
+- [[makeManager()_9]] - `contains` [EXTRACTED]
 - [[makeWorld()_4]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `imports` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useDurability()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

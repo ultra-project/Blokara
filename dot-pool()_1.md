@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "PotionFX"
-location: "L93"
+community: "TrialFX"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/TrialFX
 ---
 
 # .pool()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/TrialFX

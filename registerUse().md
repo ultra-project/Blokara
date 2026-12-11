@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "portal.js"
+community: "events.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/eventsjs
 ---
 
 # registerUse()
@@ -31,4 +31,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

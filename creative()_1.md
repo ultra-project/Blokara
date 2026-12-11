@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "getItem"
-location: "L19"
+community: "bardes.js"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/bardesjs
 ---
 
 # creative()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
-- [[consume()_1]] - `calls` [EXTRACTED]
+- [[bardes.js]] - `contains` [EXTRACTED]
+- [[give()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/bardesjs

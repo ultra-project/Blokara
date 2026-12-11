@@ -1,18 +1,23 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "explosionFX.js"
-location: "L45"
+community: "Menus.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[dot-nextTip()_1]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[creditsHtml()]] - `calls` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

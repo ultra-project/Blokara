@@ -1,19 +1,27 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "TrialFX"
-location: "L168"
+community: "portalOpening.test.js"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/portalOpeningtestjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[dot-install()]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-start()_37]] - `calls` [INFERRED]
+- [[dot-startElise()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[frameBasis()]] - `calls` [EXTRACTED]
+- [[frameRing()]] - `calls` [EXTRACTED]
+- [[ignitionDistances()]] - `calls` [EXTRACTED]
+- [[planeDistance()]] - `calls` [EXTRACTED]
+- [[portalFlameSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs

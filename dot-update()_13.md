@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "survie.test.js"
-location: "L135"
+community: "Tutorial"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Tutorial
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

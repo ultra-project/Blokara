@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "blockIndex"
-location: "L531"
+community: "TerrainGenerator.js"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGeneratorjs
 ---
 
 # SCRATCH
 
 ## Connections
-- [[NetherGenerator.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

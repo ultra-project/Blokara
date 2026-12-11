@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "MusicDirector"
+community: "audio.test.js"
 location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MusicDirector
+  - community/audiotestjs
 ---
 
 # .moodFor()
 
 ## Connections
-- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MusicDirector
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

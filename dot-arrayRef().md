@@ -12,7 +12,7 @@ tags:
 # .arrayRef()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

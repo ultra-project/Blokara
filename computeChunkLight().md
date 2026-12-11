@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # computeChunkLight()
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

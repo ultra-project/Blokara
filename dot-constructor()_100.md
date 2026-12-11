@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "portalOpening.js"
-location: "L178"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

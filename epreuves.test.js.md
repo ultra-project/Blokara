@@ -1,12 +1,12 @@
 ---
 source_file: "tests/epreuves.test.js"
 type: "code"
-community: "blocks.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/withState
 ---
 
 # epreuves.test.js
@@ -30,12 +30,12 @@ tags:
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakeEntities()]] - `contains` [EXTRACTED]
-- [[fakePlayer()_2]] - `contains` [EXTRACTED]
-- [[fakeWorld()_3]] - `contains` [EXTRACTED]
+- [[fakeEntities()_1]] - `contains` [EXTRACTED]
+- [[fakePlayer()_4]] - `contains` [EXTRACTED]
+- [[fakeWorld()_5]] - `contains` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[keyVoxels()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[vaultLoot()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/withState

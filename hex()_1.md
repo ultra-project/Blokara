@@ -1,20 +1,18 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L9"
+community: "Menus.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/Menusjs
 ---
 
 # hex()
 
 ## Connections
-- [[drawBlackRose()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[mix()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

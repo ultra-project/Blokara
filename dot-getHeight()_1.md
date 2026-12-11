@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "NetherGenerator.js"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/NetherGeneratorjs
 ---
 
 # .getHeight()
@@ -15,4 +15,4 @@ tags:
 - [[dot-floorAt()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

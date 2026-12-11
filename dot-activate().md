@@ -12,7 +12,7 @@ tags:
 # .activate()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[dot-setColors()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 

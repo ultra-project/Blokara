@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # makeWorld()
@@ -22,4 +22,4 @@ tags:
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-buildNewWorld()]] - `method` [EXTRACTED]
-- [[dot-constructor()_107]] - `method` [EXTRACTED]
-- [[dot-hide()_2]] - `method` [EXTRACTED]
-- [[dot-isOpen()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_102]] - `method` [EXTRACTED]
+- [[dot-hide()]] - `method` [EXTRACTED]
+- [[dot-isOpen()_3]] - `method` [EXTRACTED]
 - [[dot-nextTip()_1]] - `method` [EXTRACTED]
 - [[dot-setProgress()_2]] - `method` [EXTRACTED]
 - [[dot-setReady()_1]] - `method` [EXTRACTED]

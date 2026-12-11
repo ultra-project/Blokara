@@ -1,18 +1,19 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: ".restore"
-location: "L9"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-start()_8]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

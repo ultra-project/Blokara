@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "main.js"
-location: "L6"
+community: "FollowOwnerGoal"
+location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/FollowOwnerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Keybinds"
+community: "Options.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Optionsjs
 ---
 
 # Options.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ACTIONS_1]] - `imports` [EXTRACTED]
 - [[DEFAULT_OPTIONS]] - `contains` [EXTRACTED]
-- [[DIFFICULTIES]] - `contains` [EXTRACTED]
+- [[DIFFICULTIES_1]] - `contains` [EXTRACTED]
 - [[FORMATS]] - `contains` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
 - [[Options]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[TABS]] - `contains` [EXTRACTED]
 - [[VOLUME_LABELS]] - `contains` [EXTRACTED]
 - [[decorate()]] - `imports` [EXTRACTED]
-- [[escapeHtml()]] - `contains` [EXTRACTED]
+- [[escapeHtml()_3]] - `contains` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
@@ -32,6 +32,7 @@ tags:
 - [[loadOptions()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[saveOptions()]] - `contains` [EXTRACTED]
+- [[timeOf()]] - `contains` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

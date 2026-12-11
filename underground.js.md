@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/underground.js"
 type: "code"
-community: "structures/index.js"
+community: "hash2D"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/hash2D
 ---
 
 # underground.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[DEEP_ORE]] - `contains` [EXTRACTED]
-- [[DIRS_3]] - `contains` [EXTRACTED]
+- [[DIRS_2]] - `contains` [EXTRACTED]
 - [[DUNGEON_REGION]] - `contains` [EXTRACTED]
 - [[DUNGEON_SPAWNS]] - `contains` [EXTRACTED]
 - [[MINE_EXTENT]] - `contains` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

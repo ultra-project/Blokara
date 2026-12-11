@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "InventoryScreen"
-location: "L156"
+community: "workbenchAnimations.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/workbenchAnimationsjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-showLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[countBookshelves()]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[isWorkbench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

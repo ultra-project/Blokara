@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "blockIndex"
+community: "NetherGenerator.js"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/NetherGeneratorjs
 ---
 
 # .overlapsKind()
@@ -18,4 +18,4 @@ tags:
 - [[NetherStructures]] - `method` [EXTRACTED]
 - [[overlaps()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

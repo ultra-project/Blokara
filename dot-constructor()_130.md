@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "Blast.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/Blastjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [INFERRED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[rayGrid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

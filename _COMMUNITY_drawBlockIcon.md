@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # drawBlockIcon
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[CHEST_KINDS()]] - code - src/items/icons.js
@@ -38,11 +38,10 @@ members: 37
 - [[hashPix()]] - code - src/items/icons.js
 - [[iso()]] - code - src/items/icons.js
 - [[rgbArr()]] - code - src/items/icons.js
-- [[shade()_1]] - code - src/items/icons.js
+- [[shade()]] - code - src/items/icons.js
 - [[shellPixel()]] - code - src/items/icons.js
 - [[stationPixel()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
-- [[texPixel()]] - code - src/world/blockTextures.js
 - [[texPixelA()]] - code - src/world/blockTextures.js
 - [[workbenchPixel()]] - code - src/items/icons.js
 
@@ -54,23 +53,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_itemsicons.js]]
+- 38 edges to [[_COMMUNITY_itemsicons.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_mesher.js]]
-- 4 edges to [[_COMMUNITY_blockTextures.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_spritePixels]]
 - 3 edges to [[_COMMUNITY_bannerPatterns.js]]
 - 3 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_shellBoxes.js]]
+- 2 edges to [[_COMMUNITY_texTile]]
 - 2 edges to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_explosiveTexture.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_biomes.test.js]]
+- 1 edge to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes
 - [[drawBlockIcon()]] - degree 18, connects to 5 communities
-- [[drawIcon()]] - degree 12, connects to 4 communities
+- [[drawIcon()]] - degree 12, connects to 5 communities
 - [[drawWorkbenchIcon()]] - degree 8, connects to 4 communities
+- [[blockPixel()]] - degree 9, connects to 3 communities
 - [[blockFacePixels()]] - degree 7, connects to 3 communities
-- [[shellPixel()]] - degree 6, connects to 3 communities

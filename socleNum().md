@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "ioanna.js"
+community: "IoannaGenerator.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannajs
+  - community/IoannaGeneratorjs
 ---
 
 # socleNum()
@@ -15,4 +15,4 @@ tags:
 - [[ioanna.js]] - `indirect_call` [INFERRED]
 - [[placeKey()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannajs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

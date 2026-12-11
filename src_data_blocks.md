@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "TerrainGenerator"
+community: "blocks.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/blocksjs
 ---
 
 # src_data_blocks
@@ -14,4 +14,4 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/concept #graphify/EXTRACTED #community/blocksjs

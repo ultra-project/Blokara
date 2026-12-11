@@ -17,6 +17,6 @@ tags:
 - [[consume()_4]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
-- [[posKey()_3]] - `calls` [EXTRACTED]
+- [[posKey()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/firejs

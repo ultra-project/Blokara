@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "GoHomeGoal"
-location: "L354"
+community: "FugitiveGoal"
+location: "L976"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/FugitiveGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[GoHomeGoal]] - `method` [EXTRACTED]
+- [[dot-near()_1]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

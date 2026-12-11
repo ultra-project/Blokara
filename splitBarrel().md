@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[barrelFrame()]] - `calls` [EXTRACTED]
-- [[buffer()]] - `calls` [EXTRACTED]
+- [[buffer()_1]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[quad()]] - `calls` [EXTRACTED]

@@ -1,21 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "Weather.js"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

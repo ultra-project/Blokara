@@ -1,22 +1,22 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "AudioEngine.js"
+community: "audio.test.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AudioEnginejs
+  - community/audiotestjs
 ---
 
 # RateLimiter
 
 ## Connections
-- [[dot-allow()]] - `method` [EXTRACTED]
-- [[dot-constructor()_31]] - `calls` [EXTRACTED]
-- [[dot-constructor()_28]] - `method` [EXTRACTED]
+- [[dot-allow()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_111]] - `calls` [EXTRACTED]
+- [[dot-constructor()_113]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[pools.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AudioEnginejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

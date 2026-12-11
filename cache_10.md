@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "biomes.test.js"
-location: "L16"
+community: "blockTextures.js"
+location: "L686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/blockTexturesjs
 ---
 
 # cache
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

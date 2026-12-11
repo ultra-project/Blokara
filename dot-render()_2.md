@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: "explosifs.test.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/explosifstestjs
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[ledOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

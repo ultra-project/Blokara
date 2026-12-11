@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Achievements"
-location: "L97"
+community: "crafting.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/craftingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/craftingjs

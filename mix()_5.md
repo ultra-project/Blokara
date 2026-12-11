@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/ioannaVoxels.js"
+source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "ioannaVoxels.js"
-location: "L24"
+community: "Menus.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/Menusjs
 ---
 
 # mix()
 
 ## Connections
-- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
-- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

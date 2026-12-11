@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # nature.test.js
@@ -41,7 +41,7 @@ tags:
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[growSapling()]] - `imports` [EXTRACTED]
 - [[growTree()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

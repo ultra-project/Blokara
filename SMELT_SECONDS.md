@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "passage.test.js"
+community: "crafting.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/craftingjs
 ---
 
 # SMELT_SECONDS
@@ -16,4 +16,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

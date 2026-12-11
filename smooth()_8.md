@@ -1,23 +1,23 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L30"
+community: "PlayerView"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/PlayerView
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-actor()]] - `calls` [EXTRACTED]
-- [[dot-beam()]] - `calls` [EXTRACTED]
-- [[dot-camera()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
-- [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
-- [[orbPosition()]] - `calls` [EXTRACTED]
+- [[dot-glideTilt()]] - `calls` [EXTRACTED]
+- [[dot-gripPole()]] - `calls` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

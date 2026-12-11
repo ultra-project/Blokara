@@ -1,19 +1,25 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "PotionFX"
-location: "L356"
+community: "discFX.js"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/discFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()]] - `calls` [INFERRED]
+- [[dot-wave()_1]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

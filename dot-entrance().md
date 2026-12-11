@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaFX"
+community: "IoannaGenerator.js"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/IoannaGeneratorjs
 ---
 
 # .entrance()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
 - [[dot-flash()_1]] - `calls` [EXTRACTED]
 - [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[dot-shake()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[ioannaImpactSound()]] - `indirect_call` [INFERRED]
 - [[rnd()_16]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

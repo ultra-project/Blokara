@@ -12,7 +12,7 @@ tags:
 # .explosion()
 
 ## Connections
-- [[dot-explode()]] - `calls` [INFERRED]
+- [[dot-explode()_1]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

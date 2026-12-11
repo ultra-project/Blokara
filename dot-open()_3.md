@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "t"
-location: "L97"
+community: "Chat"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Chat
 ---
 
 # .open()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [EXTRACTED]
-- [[dot-showSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Chat

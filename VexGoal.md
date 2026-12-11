@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Mob.js"
+community: "buildGoals"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/buildGoals
 ---
 
 # VexGoal
 
 ## Connections
-- [[dot-canContinue()_22]] - `method` [EXTRACTED]
-- [[dot-canStart()_26]] - `method` [EXTRACTED]
-- [[dot-constructor()_114]] - `method` [EXTRACTED]
-- [[dot-start()_28]] - `method` [EXTRACTED]
-- [[dot-stop()_26]] - `method` [EXTRACTED]
-- [[dot-tick()_35]] - `method` [EXTRACTED]
+- [[dot-canContinue()_28]] - `method` [EXTRACTED]
+- [[dot-canStart()_35]] - `method` [EXTRACTED]
+- [[dot-constructor()_138]] - `method` [EXTRACTED]
+- [[dot-start()_36]] - `method` [EXTRACTED]
+- [[dot-stop()_34]] - `method` [EXTRACTED]
+- [[dot-tick()_49]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-illageois.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

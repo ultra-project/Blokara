@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "portalOpening.js"
-location: "L213"
+community: "mannequins.js"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/mannequinsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-finish()_7]] - `calls` [INFERRED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[setPortalOpener()]] - `calls` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

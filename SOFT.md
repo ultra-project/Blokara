@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L64"
+community: "items.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/itemsjs
 ---
 
 # SOFT
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "frissons.js"
+community: "noise"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/noise
 ---
 
 # screamVoice()
@@ -20,4 +20,4 @@ tags:
 - [[rand()]] - `calls` [EXTRACTED]
 - [[screamSound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/noise

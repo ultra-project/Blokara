@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # EliseGenerator.js
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[ALL_CELLS]] - code - src/world/EliseGenerator.js
@@ -13,6 +13,7 @@ members: 24
 - [[ARCHIVE_FLOOR]] - code - src/world/EliseGenerator.js
 - [[COURT_CHEST]] - code - src/world/EliseGenerator.js
 - [[DOOR]] - code - src/world/EliseGenerator.js
+- [[ELISE_CRYSTALS]] - code - src/world/EliseGenerator.js
 - [[ELISE_HOUSE]] - code - src/world/EliseGenerator.js
 - [[ELISE_LOOT_TABLES]] - code - src/world/EliseGenerator.js
 - [[ELISE_ORIGIN]] - code - src/world/EliseGenerator.js
@@ -41,25 +42,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_EliseCity.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_EliseGenerator]]
-- 3 edges to [[_COMMUNITY_survie.test.js]]
-- 3 edges to [[_COMMUNITY_constants.js]]
-- 2 edges to [[_COMMUNITY_dot-institutionTower]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_passage.test.js]]
+- 5 edges to [[_COMMUNITY_EliseGenerator]]
+- 4 edges to [[_COMMUNITY_EliseCity.js]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_dot-cityColumn]]
+- 2 edges to [[_COMMUNITY_hash2D]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_passage.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
 
 ## Top bridge nodes
-- [[EliseGenerator.js]] - degree 55, connects to 15 communities
+- [[EliseGenerator.js]] - degree 55, connects to 12 communities
 - [[ELISE_LOOT_TABLES]] - degree 4, connects to 3 communities
+- [[ELISE_CRYSTALS]] - degree 3, connects to 2 communities
 - [[distToLine()]] - degree 3, connects to 1 community
 - [[lyretteBush()]] - degree 2, connects to 1 community
-- [[WALK]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "passage.test.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/craftingjs
 ---
 
 # balise.test.js
@@ -37,10 +37,10 @@ tags:
 - [[jumpFactor()]] - `imports` [EXTRACTED]
 - [[litBeacons()]] - `imports` [EXTRACTED]
 - [[makePlayer()_2]] - `contains` [EXTRACTED]
-- [[makeWorld()_23]] - `contains` [EXTRACTED]
+- [[makeWorld()_24]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_1]] - `contains` [EXTRACTED]
+- [[num()_4]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[powersFor()]] - `imports` [EXTRACTED]
 - [[pyramidLevel()]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[validChoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

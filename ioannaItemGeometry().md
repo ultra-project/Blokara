@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[ioannaVoxels.js]] - `contains` [EXTRACTED]

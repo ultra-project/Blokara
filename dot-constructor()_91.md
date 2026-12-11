@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "Goal"
+location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[BarterGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/Goal

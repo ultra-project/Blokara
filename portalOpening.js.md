@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "noise"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/noise
 ---
 
 # portalOpening.js
@@ -20,7 +20,7 @@ tags:
 - [[IoannaOpening]] - `imports` [EXTRACTED]
 - [[PortalOpening]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[STYLES]] - `contains` [EXTRACTED]
+- [[STYLES_1]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildHeldItem()]] - `imports` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[demonGrowlSound()]] - `imports` [EXTRACTED]
 - [[demonRoarSound()]] - `imports` [EXTRACTED]
 - [[disposeHeldItem()]] - `imports` [EXTRACTED]
-- [[easeOutBack()_1]] - `contains` [EXTRACTED]
+- [[easeOutBack()_3]] - `contains` [EXTRACTED]
 - [[frameBasis()]] - `contains` [EXTRACTED]
 - [[frameRing()]] - `contains` [EXTRACTED]
 - [[gavelSlamSound()]] - `imports` [EXTRACTED]
@@ -49,10 +49,10 @@ tags:
 - [[portalFlameSound()]] - `imports` [EXTRACTED]
 - [[portalOpenSound()]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_10]] - `contains` [EXTRACTED]
+- [[rnd()_14]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[smooth()_5]] - `contains` [EXTRACTED]
+- [[smooth()_6]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/noise

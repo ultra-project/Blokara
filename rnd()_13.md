@@ -1,27 +1,28 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "PotionFX"
-location: "L22"
+community: "TrialFX"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/TrialFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[dot-brewLonger()]] - `calls` [EXTRACTED]
-- [[dot-brewStronger()]] - `calls` [EXTRACTED]
-- [[dot-omen()]] - `calls` [EXTRACTED]
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[dot-show()_4]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
+- [[dot-burstCage()]] - `calls` [EXTRACTED]
+- [[dot-onLocked()]] - `calls` [EXTRACTED]
+- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
+- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
+- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
+- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
+- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[dot-summon()]] - `calls` [EXTRACTED]
+- [[trialFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/TrialFX

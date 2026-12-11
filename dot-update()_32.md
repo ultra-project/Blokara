@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "passage.js"
-location: "L227"
+community: "InventoryScreen"
+location: "L848"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/InventoryScreen
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
+- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
+- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
+- [[dot-updateLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

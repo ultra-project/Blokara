@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mannequin.test.js"
+community: "mannequin.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/mannequinjs
 ---
 
 # mannequin.js
@@ -26,9 +26,9 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[freeAt()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[giveBack()]] - `contains` [EXTRACTED]
-- [[isMannequin()]] - `contains` [EXTRACTED]
+- [[isMannequin()_1]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[lowerOf()]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/mannequinjs

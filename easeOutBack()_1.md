@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "portalOpening.js"
-location: "L46"
+community: "mannequins.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/mannequinsjs
 ---
 
 # easeOutBack()
 
 ## Connections
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
-- [[portalOpening.test.js]] - `imports` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

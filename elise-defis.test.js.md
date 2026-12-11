@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # elise-defis.test.js
@@ -25,7 +25,7 @@ tags:
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FUGITIVE_RUN]] - `imports` [EXTRACTED]
-- [[GROUND_1]] - `imports` [EXTRACTED]
+- [[GROUND]] - `imports` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -43,12 +43,12 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `contains` [EXTRACTED]
 - [[makeWorld()_2]] - `contains` [EXTRACTED]
 - [[reader()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -15,7 +15,7 @@ tags:
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[frame()]] - `calls` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[key()_7]] - `calls` [EXTRACTED]
+- [[key()_6]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

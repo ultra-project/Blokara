@@ -1,18 +1,18 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/weather.test.js"
 type: "code"
-community: "passage.js"
-location: "L44"
+community: "Weather.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/Weatherjs
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [INFERRED]
+- [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

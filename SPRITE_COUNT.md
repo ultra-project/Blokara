@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "constants.js"
+community: "TerrainMaterial.js"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/TerrainMaterialjs
 ---
 
 # SPRITE_COUNT
@@ -15,4 +15,4 @@ tags:
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

@@ -12,9 +12,9 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-open()_8]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
-- [[geometryFrom()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[glowMaterial()]] - `calls` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]

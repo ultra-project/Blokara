@@ -1,17 +1,18 @@
 ---
-source_file: "tests/simulation.test.js"
+source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "simulation.test.js"
-location: "L57"
+community: "harness.js"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/harnessjs
 ---
 
 # settle()
 
 ## Connections
-- [[simulation.test.js]] - `contains` [EXTRACTED]
+- [[mobArmorModel.js]] - `contains` [EXTRACTED]
+- [[syncArmor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/harnessjs

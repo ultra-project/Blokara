@@ -12,10 +12,10 @@ tags:
 # Achievements
 
 ## Connections
-- [[dot-active()_6]] - `method` [EXTRACTED]
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-active()_7]] - `method` [EXTRACTED]
+- [[dot-add()_6]] - `method` [EXTRACTED]
 - [[dot-checkItem()]] - `method` [EXTRACTED]
-- [[dot-constructor()_148]] - `method` [EXTRACTED]
+- [[dot-constructor()_155]] - `method` [EXTRACTED]
 - [[dot-count()_9]] - `method` [EXTRACTED]
 - [[dot-has()_1]] - `method` [EXTRACTED]
 - [[dot-onUnlock()_1]] - `method` [EXTRACTED]

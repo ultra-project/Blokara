@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-beep()]] - `method` [EXTRACTED]
-- [[dot-clear()_9]] - `method` [EXTRACTED]
-- [[dot-constructor()_103]] - `calls` [EXTRACTED]
-- [[dot-constructor()_102]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_106]] - `calls` [EXTRACTED]
+- [[dot-constructor()_105]] - `method` [EXTRACTED]
 - [[dot-explosion()_1]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()]] - `method` [EXTRACTED]
 - [[dot-spawn()_2]] - `method` [EXTRACTED]
-- [[dot-update()_38]] - `method` [EXTRACTED]
+- [[dot-update()_33]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "frame"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/frame
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/frame

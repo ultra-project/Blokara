@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "biomes.test.js"
-location: "L13"
+community: "frissons.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/frissonsjs
 ---
 
 # hash()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

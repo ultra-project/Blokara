@@ -1,19 +1,19 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "constants.js"
+community: "TerrainGenerator.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/TerrainGeneratorjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
 - [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

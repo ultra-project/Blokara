@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "Goal"
+community: "ai-ioanna.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/ai-ioannajs
 ---
 
 # WHISTLE_WINDUP
@@ -15,4 +15,4 @@ tags:
 - [[ai-ioanna.js]] - `contains` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/ai-ioannajs

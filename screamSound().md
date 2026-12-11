@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "frissons.js"
+community: "noise"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/noise
 ---
 
 # screamSound()
 
 ## Connections
 - [[dot-scream()]] - `indirect_call` [INFERRED]
-- [[echo()_1]] - `calls` [EXTRACTED]
+- [[echo()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[screamVoice()]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/noise

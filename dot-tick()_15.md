@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
-location: "L31"
+community: "GhastGoal"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/GhastGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-whistle()]] - `calls` [EXTRACTED]
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/GhastGoal

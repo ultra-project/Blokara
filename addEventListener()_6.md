@@ -1,17 +1,17 @@
 ---
-source_file: "tests/motifs-ornements.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "Player.js"
-location: "L5"
+community: "behaviors.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/behaviorsjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

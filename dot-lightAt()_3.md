@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "treeFall.js"
-location: "L250"
+community: "mannequins.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/mannequinsjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

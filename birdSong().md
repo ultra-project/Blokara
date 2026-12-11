@@ -12,7 +12,7 @@ tags:
 # birdSong()
 
 ## Connections
-- [[dot-update()_55]] - `indirect_call` [INFERRED]
+- [[dot-update()_2]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]

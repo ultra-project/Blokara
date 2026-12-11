@@ -12,7 +12,7 @@ tags:
 # defaultBindings()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
 - [[keybinds.js]] - `contains` [EXTRACTED]
 - [[keybinds.test.js]] - `imports` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]

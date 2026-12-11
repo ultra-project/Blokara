@@ -13,10 +13,10 @@ members: 47
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
 - [[SAPLINGS]] - code - src/gameplay/saplings.js
-- [[SOFT_2]] - code - src/world/features/trees.js
+- [[SOFT_3]] - code - src/world/features/trees.js
 - [[SOILS]] - code - src/gameplay/saplings.js
 - [[VINES]] - code - src/world/features/trees.js
-- [[WOOD]] - code - src/world/features/trees.js
+- [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
 - [[acajou()]] - code - src/world/features/trees.js
 - [[acajouGeant()]] - code - src/world/features/trees.js
@@ -38,14 +38,14 @@ members: 47
 - [[facingOf()]] - code - src/world/features/trees.js
 - [[findSquare()]] - code - src/gameplay/saplings.js
 - [[growSapling()]] - code - src/gameplay/saplings.js
+- [[growTree()]] - code - src/world/features/trees.js
 - [[hasRoom()]] - code - src/gameplay/saplings.js
 - [[int()]] - code - src/world/features/trees.js
 - [[leaf()]] - code - src/world/features/trees.js
-- [[lightAt()_2]] - code - src/gameplay/saplings.js
+- [[lightAt()_1]] - code - src/gameplay/saplings.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
-- [[registerRandomTick()]] - code - src/world/behaviors.js
 - [[roundCanopy()]] - code - src/world/features/trees.js
 - [[sameBase()]] - code - src/world/blocks.js
 - [[saplings.js]] - code - src/gameplay/saplings.js
@@ -64,27 +64,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_biomes.test.js]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
+- 12 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_blocs.js]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_passage.js]]
-- 1 edge to [[_COMMUNITY_profondeurs.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_mobilier.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
+- 6 edges to [[_COMMUNITY_biomes.test.js]]
+- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
+- 3 edges to [[_COMMUNITY_hash2D]]
 - 1 edge to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[registerRandomTick()]] - degree 13, connects to 12 communities
-- [[saplings.js]] - degree 23, connects to 6 communities
-- [[trees.js]] - degree 53, connects to 5 communities
-- [[growSapling()]] - degree 7, connects to 3 communities
+- [[saplings.js]] - degree 23, connects to 7 communities
+- [[trees.js]] - degree 53, connects to 6 communities
+- [[growTree()]] - degree 8, connects to 4 communities
+- [[growSapling()]] - degree 7, connects to 2 communities
 - [[chenePale()]] - degree 6, connects to 1 community

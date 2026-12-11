@@ -1,18 +1,23 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L39"
+community: "ioannaPortalOpening.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/ioannaPortalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-actor()]] - `calls` [EXTRACTED]
+- [[dot-beam()]] - `calls` [EXTRACTED]
+- [[dot-camera()]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[orbPosition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

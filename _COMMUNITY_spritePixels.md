@@ -8,13 +8,13 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-constructor()_131]] - code - src/items/icons.js
+- [[dot-constructor()_125]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
 - [[dot-outline()]] - code - src/items/icons.js
 - [[dot-rect()]] - code - src/items/icons.js
-- [[dot-set()_9]] - code - src/items/icons.js
+- [[dot-set()_7]] - code - src/items/icons.js
 - [[Px]] - code - src/items/icons.js
 - [[WORKBENCH_ROLE]] - code - src/world/mesher.js
 - [[beetSprite()]] - code - src/items/icons.js
@@ -35,7 +35,7 @@ members: 36
 - [[mixc()]] - code - src/items/icons.js
 - [[potatoSprite()]] - code - src/items/icons.js
 - [[riceSprite()]] - code - src/items/icons.js
-- [[rng()_7]] - code - src/items/icons.js
+- [[rng()_6]] - code - src/items/icons.js
 - [[sh()_1]] - code - src/items/icons.js
 - [[sownSeeds()]] - code - src/items/icons.js
 - [[spritePixels()]] - code - src/items/icons.js
@@ -56,15 +56,14 @@ SORT file.name ASC
 - 31 edges to [[_COMMUNITY_itemsicons.js]]
 - 4 edges to [[_COMMUNITY_drawBlockIcon]]
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
 - 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_constants.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[spritePixels()]] - degree 29, connects to 8 communities
+- [[spritePixels()]] - degree 29, connects to 7 communities
 - [[WORKBENCH_ROLE]] - degree 8, connects to 3 communities
 - [[itemSprite()]] - degree 15, connects to 2 communities
 - [[drawVegetation()]] - degree 14, connects to 2 communities

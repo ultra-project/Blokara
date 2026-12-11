@@ -12,7 +12,7 @@ tags:
 # .grassEaten()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-get()_4]] - `calls` [INFERRED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Blastjs

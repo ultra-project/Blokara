@@ -1,18 +1,17 @@
 ---
-source_file: "tests/portal.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "portal.js"
-location: "L9"
+community: "behaviors.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/behaviorsjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[neighborChanged()]] - `calls` [EXTRACTED]
-- [[portal.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

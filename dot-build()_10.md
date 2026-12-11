@@ -1,19 +1,28 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "offline.js"
-location: "L160"
+community: "Options.js"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/Optionsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_153]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_154]] - `calls` [EXTRACTED]
+- [[dot-importFile()]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onSaveFile()]] - `calls` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-savesHtml()]] - `calls` [EXTRACTED]
+- [[dot-slider()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[escapeHtml()_3]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

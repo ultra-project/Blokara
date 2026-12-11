@@ -12,7 +12,7 @@ tags:
 # heightOf()
 
 ## Connections
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
+- [[dot-tick()_45]] - `calls` [EXTRACTED]
 - [[dot-tick()_47]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 

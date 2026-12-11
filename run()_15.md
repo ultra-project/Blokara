@@ -1,18 +1,18 @@
 ---
 source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "EntityManager"
+community: ".tick"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_48]] - `calls` [INFERRED]
+- [[dot-tick()_56]] - `calls` [INFERRED]
 - [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/tick

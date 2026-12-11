@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "Weather.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

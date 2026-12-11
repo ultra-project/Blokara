@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "blocks.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/World
+  - community/blocksjs
 ---
 
 # .getBlock()
@@ -18,8 +18,8 @@ tags:
 - [[dot-key()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [INFERRED]
 - [[key()_3]] - `calls` [INFERRED]
-- [[key()_4]] - `calls` [INFERRED]
 - [[keyAt()]] - `calls` [INFERRED]
 - [[levelAt()]] - `calls` [INFERRED]
 - [[st()]] - `calls` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/World
+#graphify/code #graphify/INFERRED #community/blocksjs

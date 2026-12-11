@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "particles.js"
-location: "L23"
+community: "IoannaGenerator.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/IoannaGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_3]] - `calls` [EXTRACTED]
+- [[B()_5]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/ioanna.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # ioanna.test.js
@@ -53,7 +53,7 @@ tags:
 - [[filledSocles()]] - `imports` [EXTRACTED]
 - [[findFloorFrameFromBlock()]] - `imports` [EXTRACTED]
 - [[floorFrameAround()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[igniteTime()]] - `imports` [EXTRACTED]
 - [[ioanna.js]] - `imports_from` [EXTRACTED]
 - [[ioannaItemGeometry()]] - `imports` [EXTRACTED]
@@ -65,7 +65,7 @@ tags:
 - [[lightByPlayer()]] - `imports` [EXTRACTED]
 - [[listen()_3]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_3]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `contains` [EXTRACTED]
 - [[makeWorld()_5]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
@@ -76,7 +76,7 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[resetIoanna()]] - `imports` [EXTRACTED]
 - [[run()_13]] - `contains` [EXTRACTED]
-- [[seeded()_8]] - `contains` [EXTRACTED]
+- [[seeded()_9]] - `contains` [EXTRACTED]
 - [[socleAt()]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[wandVoxelGeometry()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

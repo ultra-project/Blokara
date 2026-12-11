@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "BlockAnimations"
-location: "L284"
+community: "ParticlePool"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/ParticlePool
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dropMesh()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

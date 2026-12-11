@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L102"
+community: "introWater.js"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/introWaterjs
 ---
 
 # .puff()
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-update()_7]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[project()]] - `calls` [EXTRACTED]
+- [[rng()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

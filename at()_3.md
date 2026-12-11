@@ -1,20 +1,25 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "biomes.test.js"
-location: "L22"
+community: "mesher.js"
+location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/mesherjs
 ---
 
 # at()
 
 ## Connections
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_4]] - `calls` [EXTRACTED]
-- [[key()_6]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[liquidCorner()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushFire()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
+- [[pushModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "Player.js"
+community: "events.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/eventsjs
 ---
 
 # BOOST_SECONDS
@@ -15,4 +15,4 @@ tags:
 - [[elytres.js]] - `contains` [EXTRACTED]
 - [[throwables.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

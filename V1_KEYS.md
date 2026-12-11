@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "TerrainGenerator"
+community: "WorldStorage.js"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/WorldStoragejs
 ---
 
 # V1_KEYS
@@ -15,4 +15,4 @@ tags:
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

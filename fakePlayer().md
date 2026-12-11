@@ -1,20 +1,20 @@
 ---
 source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[dot-set()_8]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[Vitals]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

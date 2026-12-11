@@ -12,9 +12,9 @@ tags:
 # .plansIn()
 
 ## Connections
-- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
 - [[dot-find()]] - `calls` [EXTRACTED]
-- [[dot-place()_2]] - `calls` [EXTRACTED]
+- [[dot-place()]] - `calls` [EXTRACTED]
 - [[dot-plan()]] - `calls` [EXTRACTED]
 - [[Structures]] - `method` [EXTRACTED]
 

@@ -18,6 +18,6 @@ tags:
 - [[fillParallelogram()]] - `calls` [EXTRACTED]
 - [[iso()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[shade()_1]] - `calls` [EXTRACTED]
+- [[shade()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/drawBlockIcon

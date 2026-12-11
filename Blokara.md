@@ -31,6 +31,7 @@ tags:
 - [[Petits PC  qualité qui s'adapte]] - `contains` [EXTRACTED]
 - [[Premiers pas]] - `contains` [EXTRACTED]
 - [[README]] - `contains` [EXTRACTED]
+- [[Sauvegarder ses parties dans un fichier]] - `contains` [EXTRACTED]
 - [[Survie approfondie]] - `contains` [EXTRACTED]
 - [[Textures des blocs de construction]] - `contains` [EXTRACTED]
 - [[Transport et tir]] - `contains` [EXTRACTED]

@@ -1,20 +1,39 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "BlockAnimations"
-location: "L97"
+community: ".lightAt"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/lightAt
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-blockBreak()]] - `calls` [EXTRACTED]
+- [[dot-blockHit()]] - `calls` [EXTRACTED]
+- [[dot-boatWake()]] - `calls` [EXTRACTED]
+- [[dot-brushDust()]] - `calls` [EXTRACTED]
+- [[dot-cloudBirth()]] - `calls` [EXTRACTED]
+- [[dot-cloudGrow()]] - `calls` [EXTRACTED]
+- [[dot-cloudTrail()]] - `calls` [EXTRACTED]
+- [[dot-copper()]] - `calls` [EXTRACTED]
+- [[dot-dust()]] - `calls` [EXTRACTED]
+- [[dot-emerge()]] - `calls` [EXTRACTED]
+- [[dot-emerging()]] - `calls` [EXTRACTED]
+- [[dot-fangRise()]] - `calls` [EXTRACTED]
+- [[dot-gustHop()]] - `calls` [EXTRACTED]
+- [[dot-hydrate()]] - `calls` [EXTRACTED]
+- [[dot-itemArc()]] - `calls` [EXTRACTED]
+- [[dot-jelly()]] - `calls` [EXTRACTED]
+- [[dot-jellyAbsorb()]] - `calls` [EXTRACTED]
+- [[dot-mobDeath()]] - `calls` [EXTRACTED]
+- [[dot-mobHurt()]] - `calls` [EXTRACTED]
+- [[dot-oarSplash()]] - `calls` [EXTRACTED]
+- [[dot-roarWave()]] - `calls` [EXTRACTED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/lightAt

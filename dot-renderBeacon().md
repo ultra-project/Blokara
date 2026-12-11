@@ -12,7 +12,7 @@ tags:
 # .renderBeacon()
 
 ## Connections
-- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[beaconRange()]] - `calls` [EXTRACTED]
 - [[powerButton()]] - `calls` [EXTRACTED]

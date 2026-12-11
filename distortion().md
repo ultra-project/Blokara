@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "frissons.js"
+community: "noise"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/noise
 ---
 
 # distortion()
@@ -17,4 +17,4 @@ tags:
 - [[screamVoice()]] - `calls` [EXTRACTED]
 - [[stingerSound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/noise

@@ -1,19 +1,20 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "Experience"
-location: "L46"
+community: "LightEngine"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/LightEngine
 ---
 
 # .add()
 
 ## Connections
-- [[dot-drain()]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-stitch()]] - `calls` [INFERRED]
+- [[MiniWorld]] - `method` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[tunnelWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/LightEngine

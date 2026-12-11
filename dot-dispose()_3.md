@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "Throwables"
-location: "L59"
+community: "bannerPatterns.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/bannerPatternsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

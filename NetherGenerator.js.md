@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "NetherGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/NetherGeneratorjs
 ---
 
 # NetherGenerator.js
@@ -27,7 +27,7 @@ tags:
 - [[NetherGenerator]] - `contains` [EXTRACTED]
 - [[NetherStructures]] - `imports` [EXTRACTED]
 - [[OPEN]] - `contains` [EXTRACTED]
-- [[SCRATCH_1]] - `contains` [EXTRACTED]
+- [[SCRATCH_2]] - `contains` [EXTRACTED]
 - [[SOLID]] - `contains` [EXTRACTED]
 - [[SimplexNoise]] - `imports` [EXTRACTED]
 - [[bilerp()]] - `contains` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elytres.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "Player.js"
-location: "L6"
+community: "behaviors.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/behaviorsjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[elytres.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

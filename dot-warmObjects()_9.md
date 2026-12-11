@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "mannequins.js"
-location: "L559"
+community: "workbenchAnimations.js"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

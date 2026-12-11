@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "InventoryScreen"
-location: "L524"
+community: "WorldStorage.js"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/WorldStoragejs
 ---
 
 # .remember()
 
 ## Connections
-- [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[loadList()]] - `calls` [EXTRACTED]
-- [[saveList()]] - `calls` [EXTRACTED]
+- [[dot-choose()]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
+- [[idb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

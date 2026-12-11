@@ -12,7 +12,7 @@ tags:
 # .addEffect()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
 - [[dot-eat()]] - `calls` [EXTRACTED]
 - [[dot-effect()]] - `calls` [EXTRACTED]
 - [[dot-heal()]] - `calls` [EXTRACTED]

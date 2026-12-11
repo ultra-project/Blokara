@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaGenerator"
+community: "IoannaGenerator.js"
 location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/IoannaGeneratorjs
 ---
 
 # .shrineNear()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
 - [[dot-featureOf()]] - `calls` [EXTRACTED]
-- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "citadelle.js"
+community: "hash2D"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/hash2D
 ---
 
 # planBastion()
@@ -19,4 +19,4 @@ tags:
 - [[put()]] - `calls` [EXTRACTED]
 - [[regionSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/hash2D

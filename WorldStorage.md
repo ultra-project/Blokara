@@ -1,28 +1,32 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage"
+community: "WorldStorage.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/WorldStoragejs
 ---
 
 # WorldStorage
 
 ## Connections
+- [[dot-allMetas()]] - `method` [EXTRACTED]
 - [[dot-chunkKey()]] - `method` [EXTRACTED]
-- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-constructor()_38]] - `method` [EXTRACTED]
 - [[dot-deleteWorld()]] - `method` [EXTRACTED]
+- [[dot-exportAll()]] - `method` [EXTRACTED]
+- [[dot-importWorlds()]] - `method` [EXTRACTED]
 - [[dot-listChunks()]] - `method` [EXTRACTED]
 - [[dot-listWorlds()]] - `method` [EXTRACTED]
 - [[dot-loadChunk()]] - `method` [EXTRACTED]
 - [[dot-loadMeta()]] - `method` [EXTRACTED]
-- [[dot-open()_1]] - `method` [EXTRACTED]
+- [[dot-open()_2]] - `method` [EXTRACTED]
 - [[dot-range()]] - `method` [EXTRACTED]
 - [[dot-save()]] - `method` [EXTRACTED]
+- [[SaveFile.js]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

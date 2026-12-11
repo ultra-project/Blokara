@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/buildingTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "buildingTextures"
 location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/buildingTextures
 ---
 
 # patinaAt()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[buildingTextures()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/buildingTextures

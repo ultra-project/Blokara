@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "stationAnimations.js"
+location: "L1443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/stationAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

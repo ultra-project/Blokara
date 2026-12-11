@@ -1,17 +1,17 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "tests/abattage.test.js"
 type: "code"
-community: "blocks.js"
-location: "L97"
+community: "abattage.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/abattagejs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[coffres.test.js]] - `contains` [EXTRACTED]
+- [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/abattagejs

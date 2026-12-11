@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "blocks.js"
-location: "L52"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

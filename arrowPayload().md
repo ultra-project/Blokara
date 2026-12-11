@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[fire()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

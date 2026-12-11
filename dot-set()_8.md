@@ -1,26 +1,20 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "getItem"
-location: "L26"
+community: "Keybinds"
+location: "L103"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/getItem
+  - graphify/EXTRACTED
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()]] - `calls` [INFERRED]
+- [[dot-emit()_2]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_3]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "MusicDirector"
-location: "L327"
+community: ".updateActions"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MusicDirector
+  - community/updateActions
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MusicDirector
+#graphify/code #graphify/EXTRACTED #community/updateActions

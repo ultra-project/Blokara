@@ -1,18 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: ".serialize"
-location: "L83"
+community: "Weather.js"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serialize
+  - community/Weatherjs
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_5]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serialize
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

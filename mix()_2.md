@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "TrialFX"
-location: "L408"
+community: "tridentModel.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/tridentModeljs
 ---
 
 # mix()
 
 ## Connections
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

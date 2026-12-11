@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L144"
+community: "TerrainGenerator.js"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/TerrainGeneratorjs
 ---
 
 # .getBiome3D()
 
 ## Connections
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[dot-inCaveBiomeRange()]] - `calls` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-get()_6]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

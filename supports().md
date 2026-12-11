@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ai.js"
+community: "EntityManager.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EntityManagerjs
 ---
 
 # supports()
@@ -17,4 +17,4 @@ tags:
 - [[canStandAt()]] - `calls` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

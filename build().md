@@ -16,7 +16,7 @@ tags:
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 - [[enchantFX.js]] - `contains` [EXTRACTED]
 - [[offerRunes()]] - `calls` [EXTRACTED]
-- [[rng()_6]] - `calls` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 - [[runeSheetURL()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

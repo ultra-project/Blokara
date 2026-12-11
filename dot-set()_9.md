@@ -1,36 +1,18 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "spritePixels"
-location: "L256"
+community: "Options.js"
+location: "L237"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/spritePixels
+  - graphify/EXTRACTED
+  - community/Optionsjs
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[beetSprite()]] - `calls` [INFERRED]
-- [[blob()_1]] - `calls` [INFERRED]
-- [[carrotFrond()]] - `calls` [INFERRED]
-- [[carrotSprite()]] - `calls` [INFERRED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[curve()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[gourdLeaf()]] - `calls` [INFERRED]
-- [[gourdSprite()]] - `calls` [INFERRED]
-- [[itemSprite()]] - `calls` [INFERRED]
-- [[leaf()_1]] - `calls` [INFERRED]
-- [[leafBlade()_1]] - `calls` [INFERRED]
-- [[potatoSprite()]] - `calls` [INFERRED]
-- [[riceSprite()]] - `calls` [INFERRED]
-- [[sownSeeds()]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
-- [[wheatSprite()]] - `calls` [INFERRED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

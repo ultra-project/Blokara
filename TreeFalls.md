@@ -1,47 +1,47 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # TreeFalls
 
 ## Connections
 - [[dot-batch()]] - `method` [EXTRACTED]
-- [[dot-burst()_1]] - `method` [EXTRACTED]
+- [[dot-burst()_2]] - `method` [EXTRACTED]
 - [[dot-centerOf()]] - `method` [EXTRACTED]
-- [[dot-clear()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_67]] - `method` [EXTRACTED]
-- [[dot-count()_4]] - `method` [EXTRACTED]
+- [[dot-clear()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_133]] - `method` [EXTRACTED]
+- [[dot-count()_8]] - `method` [EXTRACTED]
 - [[dot-crush()]] - `method` [EXTRACTED]
-- [[dot-finish()_2]] - `method` [EXTRACTED]
+- [[dot-finish()_5]] - `method` [EXTRACTED]
 - [[dot-hard()]] - `method` [EXTRACTED]
-- [[dot-impact()_1]] - `method` [EXTRACTED]
+- [[dot-impact()_2]] - `method` [EXTRACTED]
 - [[dot-killFrag()]] - `method` [EXTRACTED]
 - [[dot-leafFlutter()]] - `method` [EXTRACTED]
-- [[dot-lightAt()_3]] - `method` [EXTRACTED]
-- [[dot-near()_2]] - `method` [EXTRACTED]
+- [[dot-lightAt()_5]] - `method` [EXTRACTED]
+- [[dot-near()_8]] - `method` [EXTRACTED]
 - [[dot-onFell()]] - `method` [EXTRACTED]
-- [[dot-pose()]] - `method` [EXTRACTED]
+- [[dot-pose()_3]] - `method` [EXTRACTED]
 - [[dot-prime()]] - `method` [EXTRACTED]
 - [[dot-scaleBlock()]] - `method` [EXTRACTED]
 - [[dot-spawnFrag()]] - `method` [EXTRACTED]
 - [[dot-startShatter()]] - `method` [EXTRACTED]
 - [[dot-touching()]] - `method` [EXTRACTED]
-- [[dot-update()_28]] - `method` [EXTRACTED]
+- [[dot-update()_47]] - `method` [EXTRACTED]
 - [[dot-updateFall()]] - `method` [EXTRACTED]
 - [[dot-updateFrags()]] - `method` [EXTRACTED]
 - [[dot-updateShatter()]] - `method` [EXTRACTED]
 - [[dot-updateShrink()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_4]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_10]] - `method` [EXTRACTED]
 - [[dot-worldPos()]] - `method` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

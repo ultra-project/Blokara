@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "passage.test.js"
+community: "getItem"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/getItem
 ---
 
 # THROW_INGREDIENTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

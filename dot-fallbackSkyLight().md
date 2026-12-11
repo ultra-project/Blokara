@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-columnSky()]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-skyLight()]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 

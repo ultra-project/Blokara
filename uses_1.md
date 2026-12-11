@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/behaviors.js"
+source_file: ".github/workflows/pages.yml"
 type: "code"
-community: "blocks.js"
-location: "L18"
+community: "pages.yml"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/pagesyml
 ---
 
 # uses
 
 ## Connections
-- [[behaviors.js]] - `contains` [EXTRACTED]
+- [[steps_3]] - `contains` [EXTRACTED]
+- [[steps_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/pagesyml

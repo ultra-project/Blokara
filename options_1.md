@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "Quality.js"
-location: "L766"
+location: "L796"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -19,5 +19,6 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 - [[renderDistanceFor()]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

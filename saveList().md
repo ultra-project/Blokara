@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-remember()]] - `calls` [EXTRACTED]
+- [[dot-remember()_1]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

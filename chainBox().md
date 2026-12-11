@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[blocs.js]] - `indirect_call` [INFERRED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocsjs

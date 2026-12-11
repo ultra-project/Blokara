@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "MusicDirector"
+community: "audio.test.js"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MusicDirector
+  - community/audiotestjs
 ---
 
 # .spectrum()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MusicDirector
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

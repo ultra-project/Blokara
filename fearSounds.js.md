@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "frissons.js"
+community: "noise"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/noise
 ---
 
 # fearSounds.js
@@ -17,7 +17,7 @@ tags:
 - [[curves]] - `contains` [EXTRACTED]
 - [[distantScreamSound()]] - `contains` [EXTRACTED]
 - [[distortion()]] - `contains` [EXTRACTED]
-- [[echo()_1]] - `contains` [EXTRACTED]
+- [[echo()]] - `contains` [EXTRACTED]
 - [[envAD()]] - `imports` [EXTRACTED]
 - [[envASR()]] - `imports` [EXTRACTED]
 - [[fearHeartSound()]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[sweepOsc()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/noise

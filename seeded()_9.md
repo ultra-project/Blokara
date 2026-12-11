@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "constants.js"
-location: "L48"
+community: "Experience"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/Experience
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/Experience

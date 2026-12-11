@@ -1,21 +1,23 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "ioannaFX.js"
-location: "L158"
+community: "bannerPatterns.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaFXjs
+  - community/bannerPatternsjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-buildKey()]] - `calls` [EXTRACTED]
-- [[dot-inIoanna()]] - `calls` [EXTRACTED]
-- [[dot-setFilled()]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-dispose()_2]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaFXjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

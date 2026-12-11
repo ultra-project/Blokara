@@ -12,7 +12,7 @@ tags:
 # .checkItem()
 
 ## Connections
-- [[dot-constructor()_148]] - `calls` [EXTRACTED]
+- [[dot-constructor()_155]] - `calls` [EXTRACTED]
 - [[dot-tick()_58]] - `calls` [EXTRACTED]
 - [[dot-unlock()]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]

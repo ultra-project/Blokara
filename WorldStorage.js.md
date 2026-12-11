@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "TerrainGenerator"
+community: "WorldStorage.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/WorldStoragejs
 ---
 
 # WorldStorage.js
@@ -17,6 +17,7 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[DATA_VERSION]] - `imports` [EXTRACTED]
+- [[SaveFile.js]] - `imports_from` [EXTRACTED]
 - [[V1_KEYS]] - `imports` [EXTRACTED]
 - [[WorldStorage]] - `contains` [EXTRACTED]
 - [[blockFromStateKey()]] - `imports` [EXTRACTED]
@@ -25,6 +26,7 @@ tags:
 - [[decodeChunk()]] - `contains` [EXTRACTED]
 - [[done()]] - `contains` [EXTRACTED]
 - [[encodeChunk()]] - `contains` [EXTRACTED]
+- [[fichier-sauvegarde.test.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[req()]] - `contains` [EXTRACTED]
 - [[rle.js]] - `imports_from` [EXTRACTED]
@@ -33,4 +35,4 @@ tags:
 - [[rleEncode()]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

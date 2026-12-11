@@ -1,22 +1,18 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: ".render"
-location: "L970"
+community: "Fireball"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/render
+  - community/Fireball
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-trySpawn()]] - `calls` [INFERRED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[disposeArmor()]] - `calls` [EXTRACTED]
-- [[disposeGear()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/render
+#graphify/code #graphify/EXTRACTED #community/Fireball
