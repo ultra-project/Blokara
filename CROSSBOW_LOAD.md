@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # CROSSBOW_LOAD
@@ -15,4 +15,4 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

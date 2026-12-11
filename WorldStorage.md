@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage.js"
+community: "world.test.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/worldtestjs
 ---
 
 # WorldStorage
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-allMetas()]] - `method` [EXTRACTED]
 - [[dot-chunkKey()]] - `method` [EXTRACTED]
-- [[dot-constructor()_90]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `method` [EXTRACTED]
 - [[dot-deleteWorld()]] - `method` [EXTRACTED]
 - [[dot-exportAll()]] - `method` [EXTRACTED]
 - [[dot-importWorlds()]] - `method` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

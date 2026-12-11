@@ -1,19 +1,20 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "crafting.js"
+community: "blockAnimations.test.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blockAnimationstestjs
 ---
 
 # key()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[census()]] - `calls` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onFall()]] - `calls` [EXTRACTED]
+- [[dot-onSettle()]] - `calls` [EXTRACTED]
+- [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

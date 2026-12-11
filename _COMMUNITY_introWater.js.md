@@ -1,44 +1,37 @@
 ---
 type: community
-members: 77
+members: 69
 ---
 
 # introWater.js
 
-**Members:** 77 nodes
+**Members:** 69 nodes
 
 ## Members
 - [[dot-animateStage()]] - code - src/ui/Intro.js
-- [[dot-averageGenMs()]] - code - src/world/WorkerPool.js
-- [[dot-averageLightMs()]] - code - src/world/WorkerPool.js
-- [[dot-busy()]] - code - src/world/WorkerPool.js
 - [[dot-constructor()_62]] - code - src/ui/Intro.js
 - [[dot-constructor()_63]] - code - src/ui/introWater.js
 - [[dot-constructor()_64]] - code - src/ui/LoadingScreen.js
-- [[dot-constructor()_65]] - code - src/world/WorkerPool.js
-- [[dot-finish()]] - code - src/ui/Intro.js
-- [[dot-frame()]] - code - src/ui/Intro.js
-- [[dot-frame()_1]] - code - src/ui/LoadingScreen.js
-- [[dot-hide()]] - code - src/ui/LoadingScreen.js
+- [[dot-finish()_1]] - code - src/ui/Intro.js
+- [[dot-frame()_2]] - code - src/ui/Intro.js
+- [[dot-frame()_3]] - code - src/ui/LoadingScreen.js
+- [[dot-hide()_1]] - code - src/ui/LoadingScreen.js
 - [[dot-level()_1]] - code - src/ui/introWater.js
 - [[dot-nextTip()]] - code - src/ui/LoadingScreen.js
 - [[dot-onResize()]] - code - src/ui/LoadingScreen.js
-- [[dot-onResult()]] - code - src/world/WorkerPool.js
-- [[dot-paint()]] - code - src/ui/introWater.js
+- [[dot-paint()_1]] - code - src/ui/introWater.js
 - [[dot-place()_1]] - code - src/ui/Intro.js
 - [[dot-puff()_1]] - code - src/ui/LoadingScreen.js
-- [[dot-pump()]] - code - src/world/WorkerPool.js
 - [[dot-released()]] - code - src/ui/Intro.js
 - [[dot-resize()]] - code - src/ui/LoadingScreen.js
-- [[dot-run()]] - code - src/world/WorkerPool.js
 - [[dot-setProgress()]] - code - src/ui/Intro.js
 - [[dot-setProgress()_1]] - code - src/ui/LoadingScreen.js
 - [[dot-setReady()]] - code - src/ui/LoadingScreen.js
-- [[dot-show()]] - code - src/ui/LoadingScreen.js
+- [[dot-show()_1]] - code - src/ui/LoadingScreen.js
 - [[dot-skip()_1]] - code - src/ui/Intro.js
 - [[dot-sprite()]] - code - src/ui/LoadingScreen.js
 - [[dot-start()_18]] - code - src/ui/Intro.js
-- [[dot-step()_2]] - code - src/ui/introWater.js
+- [[dot-step()_3]] - code - src/ui/introWater.js
 - [[dot-surface()]] - code - src/ui/introWater.js
 - [[BASE]] - code - src/ui/loadingIsland.js
 - [[CELL_EMPTY]] - code - src/ui/introWater.js
@@ -57,18 +50,17 @@ members: 77
 - [[LoadingScreen]] - code - src/ui/LoadingScreen.js
 - [[LoadingScreen.js]] - code - src/ui/LoadingScreen.js
 - [[ORE]] - code - src/ui/loadingIsland.js
-- [[PAD_1]] - code - src/ui/Intro.js
+- [[PAD]] - code - src/ui/Intro.js
 - [[RIM]] - code - src/ui/introWater.js
 - [[SHALLOW]] - code - src/ui/introWater.js
 - [[TIPS]] - code - src/ui/LoadingScreen.js
 - [[WaterSim]] - code - src/ui/introWater.js
-- [[WorkerPool]] - code - src/world/WorkerPool.js
 - [[WorkerPool.js]] - code - src/world/WorkerPool.js
 - [[buildCells()]] - code - src/ui/introWater.js
 - [[buildIsland()]] - code - src/ui/loadingIsland.js
 - [[chargement.test.js]] - code - tests/chargement.test.js
-- [[clamp01()_3]] - code - src/ui/Intro.js
-- [[clamp01()_4]] - code - src/ui/introWater.js
+- [[clamp01()_1]] - code - src/ui/Intro.js
+- [[clamp01()_2]] - code - src/ui/introWater.js
 - [[depthOf()]] - code - src/ui/loadingIsland.js
 - [[dropOffset()]] - code - src/ui/loadingIsland.js
 - [[easeInOut()]] - code - src/ui/Intro.js
@@ -81,9 +73,9 @@ members: 77
 - [[loadingIsland.js]] - code - src/ui/loadingIsland.js
 - [[phase()]] - code - src/ui/introWater.js
 - [[project()]] - code - src/ui/loadingIsland.js
-- [[rng()_3]] - code - src/ui/introWater.js
-- [[rng()_4]] - code - src/ui/loadingIsland.js
-- [[smooth()_1]] - code - src/ui/introWater.js
+- [[rng()_4]] - code - src/ui/introWater.js
+- [[rng()_5]] - code - src/ui/loadingIsland.js
+- [[smooth()_2]] - code - src/ui/introWater.js
 - [[workerCount()]] - code - src/world/WorkerPool.js
 
 ## Live Query (requires Dataview plugin)
@@ -94,14 +86,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
 - 4 edges to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_ref_node_assert]]
+- 1 edge to [[_COMMUNITY_LightEngine]]
+- 1 edge to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
 
 ## Top bridge nodes
 - [[chargement.test.js]] - degree 20, connects to 3 communities
+- [[WorkerPool.js]] - degree 4, connects to 2 communities
 - [[LoadingScreen]] - degree 13, connects to 1 community
 - [[Intro.js]] - degree 13, connects to 1 community
 - [[Intro]] - degree 11, connects to 1 community
-- [[LoadingScreen.js]] - degree 11, connects to 1 community

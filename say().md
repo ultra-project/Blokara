@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elise.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # say()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "leashes.js"
-location: "L28"
+community: "FlyGoal"
+location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/leashesjs
+  - community/FlyGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/leashesjs
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

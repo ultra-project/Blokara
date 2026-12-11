@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: "InventoryScreen.js"
 location: "L1158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/InventoryScreenjs
 ---
 
 # .dropSelected()
@@ -18,4 +18,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

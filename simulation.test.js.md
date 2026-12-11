@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "behaviors.js"
+community: "simulation.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/simulationtestjs
 ---
 
 # simulation.test.js
@@ -42,14 +42,14 @@ tags:
 - [[isMature()]] - `imports` [EXTRACTED]
 - [[isMoist()]] - `imports` [EXTRACTED]
 - [[isRainWatered()]] - `imports` [EXTRACTED]
-- [[isWater()_1]] - `indirect_call` [INFERRED]
+- [[isWater()_2]] - `indirect_call` [INFERRED]
 - [[isWatered()]] - `imports` [EXTRACTED]
 - [[keyAt()]] - `contains` [EXTRACTED]
 - [[levelAt()]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
 - [[liquidBlock()]] - `imports` [EXTRACTED]
 - [[makeField()]] - `contains` [EXTRACTED]
-- [[makeWorld()_11]] - `contains` [EXTRACTED]
+- [[makeWorld()_19]] - `contains` [EXTRACTED]
 - [[matureBonus()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
@@ -58,7 +58,7 @@ tags:
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerScheduledTick()]] - `imports` [EXTRACTED]
 - [[setSimulationContext()]] - `imports` [EXTRACTED]
-- [[settle()_1]] - `contains` [EXTRACTED]
+- [[settle()_2]] - `contains` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/simulationtestjs

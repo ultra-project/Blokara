@@ -1,19 +1,25 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "AvatarPreview.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/AvatarPreviewjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[addGlint()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

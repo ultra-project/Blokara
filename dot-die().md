@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
+community: ".applyPhysics"
 location: "L1263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/applyPhysics
 ---
 
 # .die()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-dismount()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()_1]] - `calls` [EXTRACTED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/applyPhysics

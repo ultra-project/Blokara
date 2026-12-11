@@ -1,20 +1,28 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "crafting.js"
-location: "L32"
+community: "buildChunkMesh"
+location: "L624"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/buildChunkMesh
 ---
 
 # at()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_4]] - `calls` [EXTRACTED]
-- [[key()_5]] - `calls` [EXTRACTED]
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[glassFaceMask()]] - `calls` [EXTRACTED]
+- [[liquidCorner()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[paneFaceMask()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushFire()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
+- [[pushModel()]] - `calls` [EXTRACTED]
+- [[pushRailing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

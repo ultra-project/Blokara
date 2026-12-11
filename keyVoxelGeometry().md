@@ -1,26 +1,26 @@
 ---
 source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "IoannaFX"
+community: "ioannaVoxels.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/ioannaVoxelsjs
 ---
 
 # keyVoxelGeometry()
 
 ## Connections
 - [[dot-buildKey()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_6]] - `calls` [EXTRACTED]
-- [[hexRgb()_3]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
+- [[hexRgb()]] - `calls` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]
 - [[ioannaItemGeometry()]] - `calls` [EXTRACTED]
 - [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[mix()_5]] - `calls` [EXTRACTED]
-- [[mul()_4]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mul()_2]] - `calls` [EXTRACTED]
 - [[voxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

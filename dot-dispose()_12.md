@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L415"
+community: "discFX.js"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/discFXjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

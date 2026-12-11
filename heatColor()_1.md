@@ -12,7 +12,7 @@ tags:
 # heatColor()
 
 ## Connections
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 

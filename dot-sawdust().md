@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "Mannequins"
+community: "mannequins.js"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/mannequinsjs
 ---
 
 # .sawdust()
 
 ## Connections
 - [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-onPlace()_2]] - `calls` [EXTRACTED]
+- [[dot-onPlace()_1]] - `calls` [EXTRACTED]
 - [[dot-onPose()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_8]] - `calls` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

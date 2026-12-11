@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/items/armorTrims.js"
 type: "code"
-community: "blocks.js"
-location: "L13"
+community: "armorModel.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/armorModeljs
 ---
 
 # hash()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

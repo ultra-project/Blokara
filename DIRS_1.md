@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/pathfinding.js"
+source_file: "src/world/railing.js"
 type: "code"
-community: "blockReader.js"
-location: "L17"
+community: "railing.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/railingjs
 ---
 
 # DIRS
 
 ## Connections
-- [[pathfinding.js]] - `contains` [EXTRACTED]
+- [[railing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/railingjs

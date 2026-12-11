@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "frissons.js"
-location: "L12"
+community: "bannerPatterns.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/bannerPatternsjs
 ---
 
 # hash()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

@@ -12,11 +12,11 @@ tags:
 # fenetreConn()
 
 ## Connections
-- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[dot-toggle()_1]] - `calls` [EXTRACTED]
 - [[fenetresAnimations.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
-- [[same()_2]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/world/fenetresjs

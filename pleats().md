@@ -12,7 +12,7 @@ tags:
 # pleats()
 
 ## Connections
-- [[P()_1]] - `calls` [EXTRACTED]
+- [[P()]] - `calls` [EXTRACTED]
 - [[curtainBoxes()]] - `calls` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]
 

@@ -1,22 +1,18 @@
 ---
-source_file: "src/world/fenetres.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "world/fenetres.js"
-location: "L42"
+community: "ioannaPortalOpening.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/world/fenetresjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[blindBoxes()]] - `calls` [EXTRACTED]
-- [[curtainBoxes()]] - `calls` [EXTRACTED]
-- [[rollThickness()]] - `calls` [EXTRACTED]
-- [[rollerBar()]] - `calls` [EXTRACTED]
-- [[venetianLayout()]] - `calls` [EXTRACTED]
-- [[worldfenetres.js]] - `contains` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/world/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

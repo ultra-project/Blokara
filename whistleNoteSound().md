@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "sweepOsc"
+community: "envASR"
 location: "L2172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sweepOsc
+  - community/envASR
 ---
 
 # whistleNoteSound()
@@ -24,4 +24,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sweepOsc
+#graphify/code #graphify/EXTRACTED #community/envASR

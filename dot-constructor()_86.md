@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "ai-merveilles.js"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

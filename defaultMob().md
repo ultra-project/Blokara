@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "gameplay/epreuves.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/gameplay/epreuvesjs
 ---
 
 # defaultMob()
@@ -17,4 +17,4 @@ tags:
 - [[tickSpawner()]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

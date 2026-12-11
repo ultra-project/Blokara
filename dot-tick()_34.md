@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L126"
+community: "ai-profondeurs.js"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

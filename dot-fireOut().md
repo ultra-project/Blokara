@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".emitAmbient"
+community: "ParticleSystem"
 location: "L563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitAmbient
+  - community/ParticleSystem
 ---
 
 # .fireOut()
 
 ## Connections
 - [[dot-fireSmoke()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitAmbient
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

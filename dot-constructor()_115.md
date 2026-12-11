@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "minimap.test.js"
-location: "L42"
+community: "audio.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[dot-local()]] - `calls` [EXTRACTED]
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[zoomAt()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

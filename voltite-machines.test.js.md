@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "blockIndex"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/BLOCK_DEFS
 ---
 
 # voltite-machines.test.js
@@ -48,14 +48,14 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[key()_3]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_13]] - `contains` [EXTRACTED]
+- [[makeWorld()_21]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_11]] - `contains` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[weightedPower()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

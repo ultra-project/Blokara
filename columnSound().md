@@ -12,13 +12,13 @@ tags:
 # columnSound()
 
 ## Connections
-- [[dot-update()_38]] - `indirect_call` [INFERRED]
+- [[dot-update()_47]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

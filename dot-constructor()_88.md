@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L116"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

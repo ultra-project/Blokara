@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen"
+community: "InventoryScreen.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/InventoryScreenjs
 ---
 
 # sameExtra()
@@ -17,4 +17,4 @@ tags:
 - [[same()]] - `calls` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

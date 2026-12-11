@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L48"
+community: "EnchantTables"
+location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/EnchantTables
 ---
 
 # .release()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-syncRigs()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

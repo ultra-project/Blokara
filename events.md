@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # events
@@ -106,4 +106,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

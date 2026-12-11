@@ -12,7 +12,7 @@ tags:
 # .lidMaterials()
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 - [[shellPixel()]] - `calls` [EXTRACTED]

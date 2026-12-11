@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-reshape()]] - `calls` [EXTRACTED]
-- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[dot-toggle()_1]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 

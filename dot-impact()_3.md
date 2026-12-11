@@ -12,9 +12,9 @@ tags:
 # .impact()
 
 ## Connections
-- [[dot-update()_57]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[ioannaImpactSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_19]] - `calls` [EXTRACTED]
+- [[rnd()_18]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

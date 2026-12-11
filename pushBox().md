@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "buildChunkMesh"
 location: "L854"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/buildChunkMesh
 ---
 
 # pushBox()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
 - [[lightAt()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[pushWorkbench()]] - `calls` [EXTRACTED]
 - [[texVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

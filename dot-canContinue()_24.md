@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "TemptGoal"
-location: "L235"
+community: "ai-inventees.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/ai-inventeesjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-tempted()]] - `calls` [EXTRACTED]
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

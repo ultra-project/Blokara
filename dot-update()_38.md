@@ -1,31 +1,20 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "rand"
-location: "L255"
+community: "blockAnimations.test.js"
+location: "L277"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/rand
+  - graphify/EXTRACTED
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bloopSound()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[columnSound()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/rand
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

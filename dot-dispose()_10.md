@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "StationAnimations"
-location: "L1415"
+community: "ParticleSystem"
+location: "L2183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/ParticleSystem
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

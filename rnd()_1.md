@@ -1,27 +1,19 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "BubbleColumnFX"
-location: "L24"
+community: "EnchantTables"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BubbleColumnFX
+  - community/EnchantTables
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-baseDetail()]] - `calls` [EXTRACTED]
-- [[dot-bloop()]] - `calls` [EXTRACTED]
-- [[dot-carried()]] - `calls` [EXTRACTED]
-- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
-- [[dot-columnBubble()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[dot-soulBubble()]] - `calls` [EXTRACTED]
-- [[dot-soulWisp()]] - `calls` [EXTRACTED]
-- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
-- [[dot-update()_2]] - `calls` [EXTRACTED]
-- [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

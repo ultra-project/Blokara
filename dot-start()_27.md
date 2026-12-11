@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L82"
+community: "ai-inventees.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/ai-inventeesjs
 ---
 
 # .start()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

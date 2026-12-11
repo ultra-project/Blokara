@@ -2,7 +2,7 @@
 source_file: "src/gameplay/achievements.js"
 type: "code"
 community: "Achievements"
-location: "L206"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # .checkItem()
 
 ## Connections
-- [[dot-constructor()_155]] - `calls` [EXTRACTED]
-- [[dot-tick()_58]] - `calls` [EXTRACTED]
+- [[dot-collect()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_27]] - `calls` [EXTRACTED]
+- [[dot-tick()_20]] - `calls` [EXTRACTED]
 - [[dot-unlock()]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]
 

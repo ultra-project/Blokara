@@ -1,18 +1,17 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L17"
+community: "ioanna.test.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/ioannatestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[setup()_6]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

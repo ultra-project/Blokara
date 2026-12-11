@@ -2,7 +2,7 @@
 source_file: "src/ui/AchievementsView.js"
 type: "code"
 community: "AchievementsView.js"
-location: "L92"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,16 +13,16 @@ tags:
 
 ## Connections
 - [[dot-assemble()]] - `method` [EXTRACTED]
-- [[dot-burst()_4]] - `method` [EXTRACTED]
+- [[dot-burst()_3]] - `method` [EXTRACTED]
 - [[dot-confetti()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_154]] - `method` [EXTRACTED]
+- [[dot-constructor()_130]] - `method` [EXTRACTED]
 - [[dot-dissolve()]] - `method` [EXTRACTED]
 - [[dot-draw()_1]] - `method` [EXTRACTED]
 - [[dot-ensureDom()]] - `method` [EXTRACTED]
 - [[dot-next()]] - `method` [EXTRACTED]
 - [[dot-play()_4]] - `method` [EXTRACTED]
-- [[dot-resize()_3]] - `method` [EXTRACTED]
-- [[dot-show()_5]] - `method` [EXTRACTED]
+- [[dot-resize()_2]] - `method` [EXTRACTED]
+- [[dot-show()_3]] - `method` [EXTRACTED]
 - [[AchievementsView.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

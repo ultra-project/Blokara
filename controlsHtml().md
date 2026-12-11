@@ -12,9 +12,9 @@ tags:
 # controlsHtml()
 
 ## Connections
-- [[dot-constructor()_136]] - `calls` [EXTRACTED]
+- [[dot-constructor()_135]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
-- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[escapeHtml()_3]] - `calls` [EXTRACTED]
 - [[groups()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

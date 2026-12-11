@@ -2,7 +2,7 @@
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
 community: "IoannaGenerator"
-location: "L113"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,17 +13,21 @@ tags:
 
 ## Connections
 - [[dot-biomeKey()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
 - [[dot-column()]] - `method` [EXTRACTED]
-- [[dot-constructor()_32]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-ecrinBase()]] - `method` [EXTRACTED]
+- [[dot-ecrinColumn()]] - `method` [EXTRACTED]
+- [[dot-ecrinNear()]] - `method` [EXTRACTED]
 - [[dot-featureOf()]] - `method` [EXTRACTED]
 - [[dot-features()]] - `method` [EXTRACTED]
-- [[dot-fillChunk()]] - `method` [EXTRACTED]
-- [[dot-getBiome()]] - `method` [EXTRACTED]
-- [[dot-getBiome3D()]] - `method` [EXTRACTED]
-- [[dot-getHeight()]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `method` [EXTRACTED]
+- [[dot-getBiome()_1]] - `method` [EXTRACTED]
+- [[dot-getBiome3D()_1]] - `method` [EXTRACTED]
+- [[dot-getHeight()_1]] - `method` [EXTRACTED]
 - [[dot-onYellowRoad()]] - `method` [EXTRACTED]
-- [[dot-oreAt()]] - `method` [EXTRACTED]
+- [[dot-oreAt()_1]] - `method` [EXTRACTED]
+- [[dot-placeEcrins()]] - `method` [EXTRACTED]
 - [[dot-scatter()]] - `method` [EXTRACTED]
 - [[dot-sceneColumn()]] - `method` [EXTRACTED]
 - [[dot-sectorAt()]] - `method` [EXTRACTED]

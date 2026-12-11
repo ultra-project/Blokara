@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[dot-update()_54]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

@@ -12,7 +12,7 @@ tags:
 # toggleFenetre()
 
 ## Connections
-- [[def()_11]] - `calls` [EXTRACTED]
+- [[def()_10]] - `calls` [EXTRACTED]
 - [[fenetreGroup()]] - `calls` [EXTRACTED]
 - [[gameplayfenetres.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]

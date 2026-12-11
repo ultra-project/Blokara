@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "three"
+community: "ref_node_assert"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # SLIME_SIZES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

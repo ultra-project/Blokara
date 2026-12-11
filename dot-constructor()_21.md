@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "Mob.js"
-location: "L536"
+community: "IoannaGenerator"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/IoannaGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-placeEcrins()]] - `calls` [EXTRACTED]
+- [[B()_7]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

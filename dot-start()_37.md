@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L85"
+community: "sleep.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/sleepjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_16]] - `calls` [INFERRED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[floorRingOrder()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

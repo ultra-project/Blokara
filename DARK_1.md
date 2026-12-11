@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "three"
-location: "L23"
+community: "ref_node_assert"
+location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # DARK
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

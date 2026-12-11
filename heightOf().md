@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-profondeurs.js"
+community: "Mob.js"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Mobjs
 ---
 
 # heightOf()
 
 ## Connections
-- [[dot-tick()_39]] - `calls` [EXTRACTED]
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
+- [[dot-tick()_12]] - `calls` [EXTRACTED]
+- [[dot-tick()_15]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

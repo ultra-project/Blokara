@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/quality.test.js"
 type: "code"
-community: "EntityManager"
-location: "L73"
+community: "Quality.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Qualityjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_51]] - `calls` [INFERRED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[quality.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L312"
+community: "survie.test.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

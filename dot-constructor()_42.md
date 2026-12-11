@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "texTile"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/texTile
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/texTile

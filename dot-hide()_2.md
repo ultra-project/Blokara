@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "frame"
-location: "L208"
+community: "AvatarPreview.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/AvatarPreviewjs
 ---
 
 # .hide()
 
 ## Connections
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[startWorld()]] - `calls` [INFERRED]
+- [[dot-show()_4]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

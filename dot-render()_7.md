@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-update()_46]] - `calls` [INFERRED]
+- [[dot-update()]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]
 

@@ -33,8 +33,8 @@ tags:
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
-- [[pick()_3]] - `contains` [EXTRACTED]
-- [[rand()_2]] - `contains` [EXTRACTED]
+- [[pick()_2]] - `contains` [EXTRACTED]
+- [[rand()_1]] - `contains` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L284"
+community: "audio.test.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/audiotestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dropMesh()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-free()]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,21 +1,21 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "frissons.js"
-location: "L32"
+community: "flowerSprites.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/flowerSpritesjs
 ---
 
 # clamp()
 
 ## Connections
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
-- [[smooth()_6]] - `calls` [EXTRACTED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[dome()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
+- [[petal()]] - `calls` [EXTRACTED]
+- [[sh()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

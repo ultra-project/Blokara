@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "survie.test.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

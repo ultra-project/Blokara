@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "passage.js"
-location: "L227"
+community: "mannequins.js"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/mannequinsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

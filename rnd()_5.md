@@ -1,28 +1,23 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "TrialFX"
-location: "L32"
+community: "MobArmorFX"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/MobArmorFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burstCage()]] - `calls` [EXTRACTED]
-- [[dot-onLocked()]] - `calls` [EXTRACTED]
-- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
-- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
-- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
-- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
-- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[dot-summon()]] - `calls` [EXTRACTED]
-- [[trialFX.js]] - `contains` [EXTRACTED]
+- [[dot-onBrush()]] - `calls` [EXTRACTED]
+- [[dot-onEquip()]] - `calls` [EXTRACTED]
+- [[dot-onRemove()]] - `calls` [EXTRACTED]
+- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
+- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
+- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
+- [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

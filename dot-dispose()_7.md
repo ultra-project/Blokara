@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L91"
+community: "blockIndex"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/blockIndex
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [INFERRED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

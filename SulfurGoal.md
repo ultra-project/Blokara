@@ -12,10 +12,10 @@ tags:
 # SulfurGoal
 
 ## Connections
-- [[dot-canContinue()_11]] - `method` [EXTRACTED]
-- [[dot-canStart()_15]] - `method` [EXTRACTED]
-- [[dot-constructor()_17]] - `method` [EXTRACTED]
-- [[dot-tick()_18]] - `method` [EXTRACTED]
+- [[dot-canContinue()_8]] - `method` [EXTRACTED]
+- [[dot-canStart()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_12]] - `method` [EXTRACTED]
+- [[dot-tick()_13]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]

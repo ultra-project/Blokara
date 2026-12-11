@@ -12,8 +12,8 @@ tags:
 # overlayTrimIcon()
 
 ## Connections
-- [[hexRGB()_1]] - `calls` [EXTRACTED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[hexRGB()_3]] - `calls` [EXTRACTED]
+- [[mul()_4]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]

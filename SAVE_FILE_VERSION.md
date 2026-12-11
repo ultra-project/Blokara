@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/saveFormat.js"
 type: "code"
-community: "WorldStorage.js"
+community: "world.test.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/worldtestjs
 ---
 
 # SAVE_FILE_VERSION
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[saveFormat.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

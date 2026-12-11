@@ -15,10 +15,10 @@ tags:
 - [[dot-contact()]] - `calls` [EXTRACTED]
 - [[dot-groundBelow()]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-spark()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_58]] - `calls` [EXTRACTED]
+- [[dot-spark()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_20]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 - [[sparkRate()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

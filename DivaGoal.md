@@ -12,9 +12,9 @@ tags:
 # DivaGoal
 
 ## Connections
-- [[dot-canStart()_12]] - `method` [EXTRACTED]
-- [[dot-constructor()_14]] - `method` [EXTRACTED]
-- [[dot-tick()_15]] - `method` [EXTRACTED]
+- [[dot-canStart()_9]] - `method` [EXTRACTED]
+- [[dot-constructor()_10]] - `method` [EXTRACTED]
+- [[dot-tick()_10]] - `method` [EXTRACTED]
 - [[dot-whistle()]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

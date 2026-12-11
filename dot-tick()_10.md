@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-ioanna.js"
 type: "code"
 community: "Mob.js"
-location: "L191"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[dot-whistle()]] - `calls` [EXTRACTED]
+- [[DivaGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

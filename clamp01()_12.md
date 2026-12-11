@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L31"
+community: "IoannaGenerator.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/IoannaGeneratorjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
-- [[phase()_2]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_1]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

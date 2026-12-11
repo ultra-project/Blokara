@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "buildHeldItem"
+community: "frame"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/frame
 ---
 
 # updateGlint()
 
 ## Connections
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/frame

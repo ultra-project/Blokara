@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "EliseGenerator"
-location: "L240"
+community: "BannerCloth"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/BannerCloth
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

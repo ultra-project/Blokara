@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: "GoHomeGoal"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/GoHomeGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[dot-go()]] - `calls` [EXTRACTED]
+- [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/GoHomeGoal

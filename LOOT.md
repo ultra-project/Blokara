@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "three"
+community: "ref_node_assert"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # LOOT
@@ -29,4 +29,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

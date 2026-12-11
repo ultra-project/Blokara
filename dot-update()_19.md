@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "ParticleSystem"
-location: "L2168"
+community: "Blast.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/Blastjs
 ---
 
 # .update()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-advance()]] - `calls` [EXTRACTED]
+- [[Blast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/Blastjs

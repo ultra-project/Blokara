@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "CopperGolemGoal"
-location: "L141"
+community: "leashes.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CopperGolemGoal
+  - community/leashesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal
+#graphify/code #graphify/EXTRACTED #community/leashesjs

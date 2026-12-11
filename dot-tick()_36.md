@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
 community: "ai-profondeurs.js"
-location: "L518"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[StumpGoal]] - `method` [EXTRACTED]
+- [[isWatched()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

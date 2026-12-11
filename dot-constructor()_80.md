@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "survie.test.js"
-location: "L62"
+community: "NetherGenerator.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

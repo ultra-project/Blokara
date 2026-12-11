@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "crafting.js"
+community: "asie.test.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/asietestjs
 ---
 
 # NEW_BLOCKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "blocks.js"
+community: "stationAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/stationAnimationsjs
 ---
 
 # postes.test.js
@@ -18,7 +18,7 @@ tags:
 - [[FORGE]] - `imports` [EXTRACTED]
 - [[KEYS]] - `contains` [EXTRACTED]
 - [[KEYS2]] - `contains` [EXTRACTED]
-- [[PAD]] - `imports` [EXTRACTED]
+- [[PAD_1]] - `imports` [EXTRACTED]
 - [[STATION_MODELS]] - `imports` [EXTRACTED]
 - [[STATION_VARIANT]] - `imports` [EXTRACTED]
 - [[StationAnimations]] - `imports` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[mesh()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()]] - `contains` [EXTRACTED]
+- [[num()_3]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[pixelDisc()]] - `calls` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
+community: "mix"
 location: "L2182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/mix
 ---
 
 # sstep()
@@ -15,4 +15,4 @@ tags:
 - [[cheval()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/mix

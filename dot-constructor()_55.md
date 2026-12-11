@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "TrialFX"
-location: "L128"
+community: "FollowOwnerGoal"
+location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/FollowOwnerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

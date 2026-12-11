@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L19"
+community: "IoannaGenerator.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/IoannaGeneratorjs
 ---
 
 # SCENE_Y
@@ -17,4 +17,4 @@ tags:
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

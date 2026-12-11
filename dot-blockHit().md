@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".lightAt"
+community: "ParticleSystem"
 location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lightAt
+  - community/ParticleSystem
 ---
 
 # .blockHit()
 
 ## Connections
 - [[dot-chip()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lightAt
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

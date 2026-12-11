@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "three"
+community: "ref_node_assert"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # LOT6B
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

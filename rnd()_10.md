@@ -1,25 +1,27 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "passage.js"
-location: "L21"
+community: "explosionFX.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/explosionFXjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onExplode()]] - `calls` [EXTRACTED]
-- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
-- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
-- [[dot-onGrow()]] - `calls` [EXTRACTED]
-- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
-- [[dot-onTeleport()]] - `calls` [EXTRACTED]
-- [[dot-onWilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[passageFX.js]] - `contains` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-core()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[dustRing()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[fireball()]] - `calls` [EXTRACTED]
+- [[mushroom()_1]] - `calls` [EXTRACTED]
+- [[rubble()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

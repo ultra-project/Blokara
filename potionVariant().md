@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "getItem"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/getItem
 ---
 
 # potionVariant()
 
 ## Connections
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/getItem

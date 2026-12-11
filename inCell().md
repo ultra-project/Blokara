@@ -12,7 +12,7 @@ tags:
 # inCell()
 
 ## Connections
-- [[P()_1]] - `calls` [EXTRACTED]
+- [[P()]] - `calls` [EXTRACTED]
 - [[blindBoxes()]] - `calls` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]
 

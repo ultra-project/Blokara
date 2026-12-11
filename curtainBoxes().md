@@ -12,8 +12,8 @@ tags:
 # curtainBoxes()
 
 ## Connections
-- [[P()_1]] - `calls` [EXTRACTED]
-- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[P()]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[lerp()_3]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]

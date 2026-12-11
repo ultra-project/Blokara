@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "Menus.js"
-location: "L137"
+community: "t"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_135]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[dot-constructor()_122]] - `calls` [EXTRACTED]
+- [[dot-onClose()_6]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/t

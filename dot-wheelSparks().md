@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".emitAmbient"
+community: "ParticleSystem"
 location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitAmbient
+  - community/ParticleSystem
 ---
 
 # .wheelSparks()
 
 ## Connections
-- [[dot-spark()]] - `calls` [EXTRACTED]
+- [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitAmbient
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

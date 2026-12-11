@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "discFX.js"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

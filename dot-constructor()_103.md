@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "behaviors.js"
-location: "L62"
+community: "explosionFX.js"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

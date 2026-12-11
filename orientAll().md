@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "world/fenetres.js"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/world/fenetresjs
 ---
 
 # orientAll()
@@ -16,4 +16,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[orientBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

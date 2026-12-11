@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-constructor()_62]] - `calls` [EXTRACTED]
-- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[Intro]] - `method` [EXTRACTED]
 - [[WaterSim]] - `calls` [EXTRACTED]

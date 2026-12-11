@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "rampesEscalier.js"
+community: "railing.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesEscalierjs
+  - community/railingjs
 ---
 
 # placeRailing()
 
 ## Connections
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[faceName()]] - `calls` [EXTRACTED]
 - [[free()]] - `calls` [EXTRACTED]
 - [[isSlopeStair()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[withEdge()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
+#graphify/code #graphify/EXTRACTED #community/railingjs

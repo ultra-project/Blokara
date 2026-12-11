@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "ioannaVoxels.js"
+location: "L507"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/ioannaVoxelsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

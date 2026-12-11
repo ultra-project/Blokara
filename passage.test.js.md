@@ -1,12 +1,12 @@
 ---
 source_file: "tests/passage.test.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # passage.test.js
@@ -36,7 +36,7 @@ tags:
 - [[fakeWorld()_3]] - `contains` [EXTRACTED]
 - [[fruitTeleport()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[growLyrette()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
+- [[run()_15]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[stationModels.js]] - `imports_from` [EXTRACTED]
 - [[tickPassage()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[vec()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

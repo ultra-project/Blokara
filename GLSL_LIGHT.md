@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderLib.js"
 type: "code"
-community: "WaterMaterial.js"
+community: "TerrainMaterial.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/TerrainMaterialjs
 ---
 
 # GLSL_LIGHT
@@ -16,4 +16,4 @@ tags:
 - [[WaterMaterial.js]] - `imports` [EXTRACTED]
 - [[shaderLib.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

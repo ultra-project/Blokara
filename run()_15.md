@@ -1,18 +1,18 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "EntityManager"
-location: "L47"
+community: "passage.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/passagejs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_51]] - `calls` [INFERRED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[tickPassage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/passagejs

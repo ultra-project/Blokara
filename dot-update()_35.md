@@ -1,25 +1,18 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "buildHeldItem"
-location: "L93"
+community: "audio.test.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[addGlint()]] - `calls` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[applyArmor()]] - `calls` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[isEnchanted()]] - `calls` [EXTRACTED]
-- [[placeInHand()]] - `calls` [EXTRACTED]
+- [[dot-sweep()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

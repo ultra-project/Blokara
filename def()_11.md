@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/fenetres.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
 community: "gameplay/fenetres.js"
-location: "L21"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,7 @@ tags:
 # def()
 
 ## Connections
-- [[fenetreGroup()]] - `calls` [EXTRACTED]
-- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
-- [[placeCurtain()]] - `calls` [EXTRACTED]
-- [[slideShape()]] - `calls` [EXTRACTED]
-- [[toggleFenetre()]] - `calls` [EXTRACTED]
-- [[wallFacing()]] - `calls` [EXTRACTED]
+- [[boxes()_1]] - `calls` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs

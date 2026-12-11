@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L114"
+community: "ChunkWriter"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
-- [[B()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

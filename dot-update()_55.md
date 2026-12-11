@@ -1,21 +1,28 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "Mannequins"
-location: "L421"
+community: "ioannaPortalOpening.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/ioannaPortalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_6]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-actor()]] - `calls` [EXTRACTED]
+- [[dot-after()_1]] - `calls` [EXTRACTED]
+- [[dot-beam()_1]] - `calls` [EXTRACTED]
+- [[dot-camera()]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[dot-update()_54]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

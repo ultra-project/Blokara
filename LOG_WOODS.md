@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "buildChunkMesh"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/buildChunkMesh
 ---
 
 # LOG_WOODS
@@ -16,4 +16,4 @@ tags:
 - [[logWoods.js]] - `contains` [EXTRACTED]
 - [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

@@ -1,17 +1,23 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "Achievements"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Achievements
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-collect()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Achievements

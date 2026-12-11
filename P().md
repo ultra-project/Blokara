@@ -1,17 +1,22 @@
 ---
-source_file: "src/ui/icons.js"
+source_file: "src/world/fenetres.js"
 type: "code"
-community: "Menus.js"
-location: "L3"
+community: "world/fenetres.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/world/fenetresjs
 ---
 
 # P()
 
 ## Connections
-- [[uiicons.js]] - `contains` [EXTRACTED]
+- [[curtainBoxes()]] - `calls` [EXTRACTED]
+- [[inCell()]] - `calls` [EXTRACTED]
+- [[planterBoxes()]] - `calls` [EXTRACTED]
+- [[pleats()]] - `calls` [EXTRACTED]
+- [[sillBoxes()]] - `calls` [EXTRACTED]
+- [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

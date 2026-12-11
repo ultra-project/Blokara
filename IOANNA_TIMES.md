@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ioanna.test.js"
+community: "ioannaPortalOpening.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # IOANNA_TIMES
@@ -15,4 +15,4 @@ tags:
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

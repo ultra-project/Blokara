@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-chestsInChunk()_3]] - `calls` [EXTRACTED]
-- [[dot-find()_2]] - `calls` [EXTRACTED]
+- [[dot-find()_1]] - `calls` [EXTRACTED]
 - [[dot-overlapsKind()]] - `calls` [EXTRACTED]
-- [[dot-place()_4]] - `calls` [EXTRACTED]
-- [[dot-plan()_2]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [EXTRACTED]
+- [[dot-plan()_1]] - `calls` [EXTRACTED]
 - [[NetherStructures]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

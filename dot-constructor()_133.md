@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "TreeFalls"
-location: "L163"
+community: "AvatarPreview.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/AvatarPreviewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "sweepOsc"
+community: "synth.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sweepOsc
+  - community/synthjs
 ---
 
 # sweepOsc()
@@ -131,4 +131,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sweepOsc
+#graphify/code #graphify/EXTRACTED #community/synthjs

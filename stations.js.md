@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "Player.js"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/stationsjs
 ---
 
 # stations.js
@@ -22,7 +22,7 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[ITEM_PATTERNS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
-- [[MATERIALS]] - `contains` [EXTRACTED]
+- [[MATERIALS_1]] - `contains` [EXTRACTED]
 - [[MAX_LAYERS]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[elytres.test.js]] - `dynamic_import` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[grindstoneResult()]] - `contains` [EXTRACTED]
 - [[isSmithingTemplate()]] - `contains` [EXTRACTED]
 - [[isStone()]] - `contains` [EXTRACTED]
@@ -66,4 +66,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

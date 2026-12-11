@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "minimap.test.js"
+community: "constants.js"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/constantsjs
 ---
 
 # .drawTarget()
 
 ## Connections
-- [[dot-update()_37]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

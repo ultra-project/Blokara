@@ -2,7 +2,7 @@
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
 community: "IoannaGenerator"
-location: "L47"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[dot-onYellowRoad()]] - `calls` [EXTRACTED]
+- [[dot-placeEcrins()]] - `calls` [EXTRACTED]
 - [[dot-sceneColumn()]] - `calls` [EXTRACTED]
 - [[dot-sectorAt()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator.js]] - `contains` [EXTRACTED]

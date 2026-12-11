@@ -15,7 +15,7 @@ tags:
 - [[dot-once()]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
 - [[dot-squareRing()]] - `calls` [EXTRACTED]
-- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

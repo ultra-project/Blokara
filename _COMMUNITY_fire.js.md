@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # fire.js
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[AGES]] - code - src/gameplay/fire.js
@@ -20,7 +20,7 @@ members: 29
 - [[catchAt()]] - code - src/gameplay/fire.js
 - [[chainFuse()]] - code - src/entity/explosives.js
 - [[consume()_4]] - code - src/gameplay/fire.js
-- [[def()_10]] - code - src/gameplay/fire.js
+- [[def()_9]] - code - src/gameplay/fire.js
 - [[explosiveKey()]] - code - src/gameplay/voltite.js
 - [[fire.js]] - code - src/gameplay/fire.js
 - [[fireAge()]] - code - src/gameplay/fire.js
@@ -28,7 +28,6 @@ members: 29
 - [[fireTick()]] - code - src/gameplay/fire.js
 - [[flammability.js]] - code - src/world/flammability.js
 - [[flammabilityOf()]] - code - src/world/flammability.js
-- [[ignite()]] - code - src/gameplay/voltite.js
 - [[isFlammable()]] - code - src/world/flammability.js
 - [[isWater()_3]] - code - src/gameplay/fire.js
 - [[lavaTick()]] - code - src/gameplay/fire.js
@@ -46,29 +45,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_voltite.js]]
+- 14 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 7 edges to [[_COMMUNITY_voltite.js]]
 - 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_voltite-machines.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_Weather.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_blocs.test.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_explosives.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_Blast.js]]
+- 2 edges to [[_COMMUNITY_gameplayfenetres.js]]
 - 1 edge to [[_COMMUNITY_Quality.js]]
 - 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_simulation.test.js]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_dynamite.test.js]]
-- 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_gameplayfenetres.js]]
+- 1 edge to [[_COMMUNITY_mobilier.js]]
 
 ## Top bridge nodes
-- [[fire.js]] - degree 48, connects to 16 communities
-- [[ignite()]] - degree 12, connects to 5 communities
+- [[fire.js]] - degree 48, connects to 14 communities
+- [[flammability.js]] - degree 13, connects to 4 communities
 - [[fireTick()]] - degree 13, connects to 3 communities
-- [[flammability.js]] - degree 13, connects to 3 communities
 - [[chainFuse()]] - degree 5, connects to 3 communities
+- [[explosiveKey()]] - degree 8, connects to 2 communities

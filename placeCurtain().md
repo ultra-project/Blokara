@@ -12,9 +12,9 @@ tags:
 # placeCurtain()
 
 ## Connections
-- [[def()_11]] - `calls` [EXTRACTED]
+- [[def()_10]] - `calls` [EXTRACTED]
 - [[gameplayfenetres.js]] - `indirect_call` [INFERRED]
-- [[one()_5]] - `calls` [EXTRACTED]
+- [[one()_4]] - `calls` [EXTRACTED]
 - [[wallFacing()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-precipCell()]] - `calls` [EXTRACTED]
 - [[dot-splash()]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weather

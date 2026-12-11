@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "ElytraFX"
-location: "L29"
+community: "introWater.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/introWaterjs
 ---
 
 # .frame()
 
 ## Connections
-- [[dot-onBoost()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[dot-animateStage()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-start()_18]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[easeInOut()]] - `calls` [EXTRACTED]
+- [[introGate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

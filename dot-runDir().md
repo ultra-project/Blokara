@@ -12,7 +12,7 @@ tags:
 # .runDir()
 
 ## Connections
-- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[dot-toggle()_1]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

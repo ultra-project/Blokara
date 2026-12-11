@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Throwables

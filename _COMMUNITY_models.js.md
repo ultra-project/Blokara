@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 47
 ---
 
 # models.js
 
-**Members:** 45 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[AXOLOTL_SKINS]] - code - src/entity/models.js
@@ -17,8 +17,7 @@ members: 45
 - [[CHICKEN_PAL]] - code - src/entity/models.js
 - [[DEFS_1]] - code - src/entity/models.js
 - [[DUCK_PLUMES]] - code - src/entity/models.js
-- [[Dragons]] - document - README.md
-- [[FACES]] - code - src/entity/models.js
+- [[FACES_1]] - code - src/entity/models.js
 - [[FROG_SKINS]] - code - src/entity/models.js
 - [[HORSE_COATS]] - code - src/entity/models.js
 - [[HORSE_GAITS]] - code - src/entity/models.js
@@ -35,6 +34,7 @@ members: 45
 - [[animateHorse()]] - code - src/entity/models.js
 - [[animateIoanna()]] - code - src/entity/ioannaModels.js
 - [[cache_8]] - code - src/entity/models.js
+- [[cloudModel()]] - code - src/entity/models.js
 - [[dragonModel()]] - code - src/entity/models.js
 - [[dragon_braise()]] - code - src/entity/models.js
 - [[dragon_givre()]] - code - src/entity/models.js
@@ -44,10 +44,12 @@ members: 45
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_10]] - code - src/entity/models.js
+- [[hash()_8]] - code - src/entity/models.js
 - [[ioannaModels.js]] - code - src/entity/ioannaModels.js
 - [[lerp()_1]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
+- [[nuageon()]] - code - src/entity/models.js
+- [[nuageonnet()]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
 - [[saumon()]] - code - src/entity/models.js
@@ -62,37 +64,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_rgb]]
-- 34 edges to [[_COMMUNITY_vnoise]]
-- 21 edges to [[_COMMUNITY_retintAll]]
-- 20 edges to [[_COMMUNITY_mul]]
+- 49 edges to [[_COMMUNITY_rgb]]
+- 36 edges to [[_COMMUNITY_mix]]
+- 33 edges to [[_COMMUNITY_vnoise]]
+- 25 edges to [[_COMMUNITY_mul]]
+- 23 edges to [[_COMMUNITY_ref_node_assert]]
 - 19 edges to [[_COMMUNITY_headPainter]]
-- 18 edges to [[_COMMUNITY_mix]]
-- 16 edges to [[_COMMUNITY_three]]
-- 14 edges to [[_COMMUNITY_glow]]
-- 4 edges to [[_COMMUNITY_buildHeldItem]]
-- 3 edges to [[_COMMUNITY_Atlas]]
-- 3 edges to [[_COMMUNITY_frissons.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_grain]]
+- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 2 edges to [[_COMMUNITY_ioannaModels]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_blockReader.js]]
+- 2 edges to [[_COMMUNITY_frissons.js]]
+- 1 edge to [[_COMMUNITY_Blokara]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_armorModel.js]]
+- 1 edge to [[_COMMUNITY_envASR]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_TrialFX]]
+- 1 edge to [[_COMMUNITY_Fireball.js]]
 - 1 edge to [[_COMMUNITY_Vehicle.js]]
 - 1 edge to [[_COMMUNITY_merveilles.js]]
 - 1 edge to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 1 edge to [[_COMMUNITY_sweepOsc]]
-- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 1 edge to [[_COMMUNITY_Blokara]]
+- 1 edge to [[_COMMUNITY_TrialFX]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 234, connects to 26 communities
+- [[models.js]] - degree 234, connects to 21 communities
+- [[cloudModel()]] - degree 8, connects to 5 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities
 - [[saumon()]] - degree 5, connects to 3 communities
-- [[veilleurModel()]] - degree 5, connects to 2 communities

@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L9"
+community: "railing.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/railingjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()_1]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[free()]] - `calls` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `contains` [EXTRACTED]
+- [[sameRailing()]] - `calls` [EXTRACTED]
+- [[strips()]] - `calls` [EXTRACTED]
+- [[withEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/railingjs

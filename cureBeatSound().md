@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "sweepOsc"
+community: "envASR"
 location: "L1224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sweepOsc
+  - community/envASR
 ---
 
 # cureBeatSound()
@@ -19,4 +19,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sweepOsc
+#graphify/code #graphify/EXTRACTED #community/envASR

@@ -12,7 +12,7 @@ tags:
 # load()
 
 ## Connections
-- [[dot-constructor()_48]] - `calls` [EXTRACTED]
+- [[dot-constructor()_34]] - `calls` [EXTRACTED]
 - [[defaultBindings()]] - `calls` [EXTRACTED]
 - [[keybinds.js]] - `contains` [EXTRACTED]
 

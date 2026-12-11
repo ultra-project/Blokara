@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/profondeurs.js"
+source_file: "src/gameplay/passage.js"
 type: "code"
-community: "creatures-lot6d.test.js"
-location: "L34"
+community: "passage.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/passagejs
 ---
 
 # solidAt()
 
 ## Connections
-- [[profondeurs.js]] - `contains` [EXTRACTED]
-- [[tickShots()]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
+- [[fruitTeleport()]] - `calls` [EXTRACTED]
+- [[landingSpot()]] - `calls` [EXTRACTED]
+- [[passage.js]] - `contains` [EXTRACTED]
+- [[stepPearl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator"
+community: "NetherGenerator.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/NetherGeneratorjs
 ---
 
 # NetherGenerator
@@ -17,14 +17,14 @@ tags:
 - [[dot-biomeIndex()]] - `method` [EXTRACTED]
 - [[dot-ceilingAt()]] - `method` [EXTRACTED]
 - [[dot-columnDensity()]] - `method` [EXTRACTED]
-- [[dot-constructor()_137]] - `method` [EXTRACTED]
+- [[dot-constructor()_79]] - `method` [EXTRACTED]
 - [[dot-decorateColumn()]] - `method` [EXTRACTED]
-- [[dot-fillChunk()_3]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `method` [EXTRACTED]
 - [[dot-floorAt()]] - `method` [EXTRACTED]
 - [[dot-fungusAt()]] - `method` [EXTRACTED]
-- [[dot-getBiome()_3]] - `method` [EXTRACTED]
-- [[dot-getBiome3D()_3]] - `method` [EXTRACTED]
-- [[dot-getHeight()_3]] - `method` [EXTRACTED]
+- [[dot-getBiome()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome3D()_2]] - `method` [EXTRACTED]
+- [[dot-getHeight()_2]] - `method` [EXTRACTED]
 - [[dot-glowstone()]] - `method` [EXTRACTED]
 - [[dot-gridColumn()]] - `method` [EXTRACTED]
 - [[dot-growFungus()]] - `method` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Mob.js"
+community: "FugitiveGoal"
 location: "L416"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Mobjs
+  - community/FugitiveGoal
 ---
 
 # Ελίζ : des raisons d'y aller
@@ -16,4 +16,4 @@ tags:
 - [[BossGoal]] - `references` [INFERRED]
 - [[FugitiveGoal]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Mobjs
+#graphify/document #graphify/INFERRED #community/FugitiveGoal

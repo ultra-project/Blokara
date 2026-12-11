@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L381"
+community: "IoannaGenerator.js"
+location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/IoannaGeneratorjs
 ---
 
 # FEATURES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

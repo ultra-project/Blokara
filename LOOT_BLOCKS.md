@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "iconURL"
+community: "survie.test.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/survietestjs
 ---
 
 # LOOT_BLOCKS
@@ -17,4 +17,4 @@ tags:
 - [[passage.test.js]] - `imports` [EXTRACTED]
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/survietestjs

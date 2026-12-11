@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L30"
+community: "ai-inventees.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/ai-inventeesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

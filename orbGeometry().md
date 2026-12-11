@@ -12,7 +12,7 @@ tags:
 # orbGeometry()
 
 ## Connections
-- [[dot-constructor()_106]] - `calls` [EXTRACTED]
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
 - [[passageFX.js]] - `contains` [EXTRACTED]
 

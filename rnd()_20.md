@@ -1,24 +1,27 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L27"
+community: "bubble-columns.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/bubble-columnstestjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
-- [[dot-release()_2]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[dot-spark()_2]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[dot-baseDetail()]] - `calls` [EXTRACTED]
+- [[dot-bloop()]] - `calls` [EXTRACTED]
+- [[dot-carried()]] - `calls` [EXTRACTED]
+- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
+- [[dot-columnBubble()]] - `calls` [EXTRACTED]
+- [[dot-refresh()_1]] - `calls` [EXTRACTED]
+- [[dot-soulBubble()]] - `calls` [EXTRACTED]
+- [[dot-soulWisp()]] - `calls` [EXTRACTED]
+- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
+- [[dot-update()_58]] - `calls` [EXTRACTED]
+- [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

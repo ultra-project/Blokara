@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "particles.js"
-location: "L63"
+community: "hammerSmash.js"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/hammerSmashjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()_1]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-finish()_8]] - `calls` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[tileGlow()]] - `calls` [EXTRACTED]
+- [[waveShape()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

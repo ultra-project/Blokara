@@ -12,7 +12,7 @@ tags:
 # .begin()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[ConjureGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/bubbleColumns.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # VENT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[worldbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

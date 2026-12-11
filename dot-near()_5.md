@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.js"
+community: "blockAnimations.test.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/blockAnimationstestjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onPlace()_1]] - `calls` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onPlace()_2]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

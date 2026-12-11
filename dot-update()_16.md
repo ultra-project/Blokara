@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "WaterMaterial.js"
-location: "L110"
+community: "Minimap"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/Minimap
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Minimap

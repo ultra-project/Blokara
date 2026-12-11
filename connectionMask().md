@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "mesher.js"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/mesherjs
 ---
 
 # connectionMask()
@@ -19,4 +19,4 @@ tags:
 - [[paneFaceMask()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

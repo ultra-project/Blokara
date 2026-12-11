@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "particles.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/particlesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

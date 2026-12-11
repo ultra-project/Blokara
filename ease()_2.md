@@ -1,22 +1,22 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "weaponAnim.js"
+community: "PlayerView"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/PlayerView
 ---
 
 # ease()
 
 ## Connections
 - [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-update()_53]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updatePose()]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

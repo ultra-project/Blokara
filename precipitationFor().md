@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Weather"
+community: "Weather.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Weatherjs
 ---
 
 # precipitationFor()
@@ -20,4 +20,4 @@ tags:
 - [[weather.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

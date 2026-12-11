@@ -12,7 +12,7 @@ tags:
 # MusicDirector
 
 ## Connections
-- [[dot-constructor()_121]] - `method` [EXTRACTED]
+- [[dot-constructor()_111]] - `method` [EXTRACTED]
 - [[dot-endTrack()]] - `method` [EXTRACTED]
 - [[dot-ensureBus()]] - `method` [EXTRACTED]
 - [[dot-ensureTrack()]] - `method` [EXTRACTED]
@@ -21,8 +21,8 @@ tags:
 - [[dot-play()_3]] - `method` [EXTRACTED]
 - [[dot-playTrack()]] - `method` [EXTRACTED]
 - [[dot-spectrum()]] - `method` [EXTRACTED]
-- [[dot-stop()_31]] - `method` [EXTRACTED]
-- [[dot-update()_41]] - `method` [EXTRACTED]
+- [[dot-stop()_30]] - `method` [EXTRACTED]
+- [[dot-update()_36]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]

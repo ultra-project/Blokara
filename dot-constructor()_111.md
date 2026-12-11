@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L120"
+community: "audio.test.js"
+location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

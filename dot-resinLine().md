@@ -12,7 +12,7 @@ tags:
 # .resinLine()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

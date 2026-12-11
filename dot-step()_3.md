@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "survie.test.js"
-location: "L163"
+community: "introWater.js"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/introWaterjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[dot-surface()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[clamp01()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

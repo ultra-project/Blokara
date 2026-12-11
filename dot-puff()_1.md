@@ -12,9 +12,9 @@ tags:
 # .puff()
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-frame()_3]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 - [[project()]] - `calls` [EXTRACTED]
-- [[rng()_4]] - `calls` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "crafting.js"
+community: "simulation-hooks.js"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/simulation-hooksjs
 ---
 
 # MAX_BAMBOO_HEIGHT
@@ -15,4 +15,4 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -2,7 +2,7 @@
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
 community: "IoannaGenerator"
-location: "L250"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED

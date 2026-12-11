@@ -12,7 +12,7 @@ tags:
 # .dropOnDeath()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Experience

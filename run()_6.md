@@ -1,18 +1,18 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: ".update"
-location: "L18"
+community: "EntityManager"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_18]] - `calls` [INFERRED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/EntityManager

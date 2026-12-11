@@ -1,20 +1,22 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "fire.js"
-location: "L39"
+community: "gameplay/fenetres.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/gameplay/fenetresjs
 ---
 
 # def()
 
 ## Connections
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[isWater()_3]] - `calls` [EXTRACTED]
-- [[lavaTick()]] - `calls` [EXTRACTED]
+- [[fenetreGroup()]] - `calls` [EXTRACTED]
+- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
+- [[placeCurtain()]] - `calls` [EXTRACTED]
+- [[slideShape()]] - `calls` [EXTRACTED]
+- [[toggleFenetre()]] - `calls` [EXTRACTED]
+- [[wallFacing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs

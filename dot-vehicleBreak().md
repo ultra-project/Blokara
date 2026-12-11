@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".lightAt"
+community: "ParticleSystem"
 location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lightAt
+  - community/ParticleSystem
 ---
 
 # .vehicleBreak()
@@ -15,4 +15,4 @@ tags:
 - [[dot-blockBreak()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lightAt
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

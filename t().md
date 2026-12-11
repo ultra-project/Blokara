@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-constructor()_43]] - `calls` [EXTRACTED]
-- [[dot-constructor()_125]] - `calls` [EXTRACTED]
-- [[dot-constructor()_126]] - `calls` [EXTRACTED]
-- [[dot-constructor()_127]] - `calls` [EXTRACTED]
-- [[dot-render()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_33]] - `calls` [EXTRACTED]
+- [[dot-constructor()_120]] - `calls` [EXTRACTED]
+- [[dot-constructor()_121]] - `calls` [EXTRACTED]
+- [[dot-constructor()_122]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
 - [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
 - [[dot-trade()]] - `calls` [EXTRACTED]

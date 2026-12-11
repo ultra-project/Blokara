@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".lightAt"
+community: "ParticleSystem"
 location: "L1387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lightAt
+  - community/ParticleSystem
 ---
 
 # .hydrate()
 
 ## Connections
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lightAt
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

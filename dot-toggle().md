@@ -1,25 +1,18 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L345"
+community: "Options.js"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/Optionsjs
 ---
 
 # .toggle()
 
 ## Connections
-- [[dot-buildCell()]] - `calls` [EXTRACTED]
-- [[dot-finishCell()]] - `calls` [EXTRACTED]
-- [[dot-near()_3]] - `calls` [EXTRACTED]
-- [[dot-runDepth()]] - `calls` [EXTRACTED]
-- [[dot-runDir()]] - `calls` [EXTRACTED]
-- [[dot-sunDust()]] - `calls` [EXTRACTED]
-- [[FenetreAnimations]] - `method` [EXTRACTED]
-- [[blindKind()]] - `calls` [EXTRACTED]
-- [[fenetreConn()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

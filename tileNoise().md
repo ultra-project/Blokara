@@ -27,7 +27,7 @@ tags:
 - [[jelly()]] - `calls` [EXTRACTED]
 - [[kelpSide()]] - `calls` [EXTRACTED]
 - [[moss()]] - `calls` [EXTRACTED]
-- [[mushroom()_1]] - `calls` [EXTRACTED]
+- [[mushroom()]] - `calls` [EXTRACTED]
 - [[sponge()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]
 

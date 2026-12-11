@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "noise.js"
+community: "structures/index.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/structures/indexjs
 ---
 
 # DIRS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[citadelle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

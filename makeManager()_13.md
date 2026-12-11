@@ -1,20 +1,21 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L63"
+community: "blocks.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/blocksjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_8]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[makeWorld()_12]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

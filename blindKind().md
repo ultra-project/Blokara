@@ -12,7 +12,7 @@ tags:
 # blindKind()
 
 ## Connections
-- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[dot-toggle()_1]] - `calls` [EXTRACTED]
 - [[blindBoxes()]] - `calls` [EXTRACTED]
 - [[fenetrePart()]] - `calls` [EXTRACTED]
 - [[fenetresAnimations.js]] - `imports` [EXTRACTED]

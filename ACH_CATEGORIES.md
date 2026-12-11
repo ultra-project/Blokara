@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Achievements"
-location: "L9"
+community: "AchievementsView.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/AchievementsViewjs
 ---
 
 # ACH_CATEGORIES
@@ -16,4 +16,4 @@ tags:
 - [[achievements.js]] - `contains` [EXTRACTED]
 - [[succes.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

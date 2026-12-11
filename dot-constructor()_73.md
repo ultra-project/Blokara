@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Chat"
-location: "L5"
+community: "ai-profondeurs.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cheval-3d.test.js"
 type: "code"
-community: "three"
+community: "ref_node_assert"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # cheval-3d.test.js
@@ -26,4 +26,4 @@ tags:
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

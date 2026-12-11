@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "behaviors.js"
+community: "sleep.js"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/sleepjs
 ---
 
 # useBed()
@@ -17,7 +17,7 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[monsterNear()]] - `calls` [EXTRACTED]
 - [[nextMorning()]] - `calls` [EXTRACTED]
-- [[say()_1]] - `calls` [EXTRACTED]
+- [[say()_2]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

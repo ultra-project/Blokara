@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "Achievements"
-location: "L161"
+community: "sleep.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/sleepjs
 ---
 
 # .active()
 
 ## Connections
-- [[Achievements]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/sleepjs

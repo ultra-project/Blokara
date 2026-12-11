@@ -12,9 +12,9 @@ tags:
 # .savesHtml()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()_3]] - `calls` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[timeOf()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

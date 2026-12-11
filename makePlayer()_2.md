@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "Vitals"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Vitals
 ---
 
 # makePlayer()
@@ -15,4 +15,4 @@ tags:
 - [[Vitals]] - `calls` [EXTRACTED]
 - [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

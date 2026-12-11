@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L141"
+community: "audio.test.js"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/audiotestjs
 ---
 
 # .stop()
 
 ## Connections
-- [[StumpGoal]] - `method` [EXTRACTED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-playTrack()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

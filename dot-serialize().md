@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Experience"
-location: "L81"
+community: "enchantGlint.js"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/enchantGlintjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

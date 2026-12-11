@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "crafting.js"
+community: "asie.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/asietestjs
 ---
 
 # ref_node_fs
@@ -15,4 +15,4 @@ tags:
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/craftingjs
+#graphify/concept #graphify/EXTRACTED #community/asietestjs

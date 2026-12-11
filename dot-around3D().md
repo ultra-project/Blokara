@@ -12,8 +12,8 @@ tags:
 # .around3D()
 
 ## Connections
-- [[dot-update()_38]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
 - [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

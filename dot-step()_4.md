@@ -1,32 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "StationAnimations"
-location: "L1165"
+community: "PlayerView.js"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/PlayerViewjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
-- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
-- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
-- [[dot-stepBell()]] - `calls` [EXTRACTED]
-- [[dot-stepCartography()]] - `calls` [EXTRACTED]
-- [[dot-stepFletching()]] - `calls` [EXTRACTED]
-- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
-- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
-- [[dot-stepLoom()]] - `calls` [EXTRACTED]
-- [[dot-stepShatter()]] - `calls` [EXTRACTED]
-- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
-- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
-- [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

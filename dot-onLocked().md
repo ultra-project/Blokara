@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-doorFrame()]] - `calls` [EXTRACTED]
 - [[dot-onVaultEmpty()]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

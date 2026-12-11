@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "BubbleColumnFX"
+community: "particles.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BubbleColumnFX
+  - community/particlesjs
 ---
 
 # render/bubbleColumns.js
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[BubbleColumnFX]] - `contains` [EXTRACTED]
 - [[FLAG]] - `imports` [EXTRACTED]
-- [[SAND]] - `contains` [EXTRACTED]
+- [[SAND_1]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[SOUL]] - `contains` [EXTRACTED]
+- [[SOUL_2]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports_from` [EXTRACTED]
 - [[helix()]] - `contains` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[riseSpeed()]] - `contains` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_20]] - `contains` [EXTRACTED]
 - [[sign()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX
+#graphify/code #graphify/EXTRACTED #community/particlesjs

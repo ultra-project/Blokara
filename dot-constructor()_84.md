@@ -1,17 +1,24 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "Mob"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Mob

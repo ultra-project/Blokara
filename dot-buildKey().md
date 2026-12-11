@@ -2,7 +2,7 @@
 source_file: "src/render/ioannaFX.js"
 type: "code"
 community: "IoannaFX"
-location: "L172"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .buildKey()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[keyColors()]] - `calls` [EXTRACTED]
 - [[keyVoxelGeometry()]] - `calls` [EXTRACTED]

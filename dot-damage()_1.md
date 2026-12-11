@@ -1,22 +1,22 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L76"
+community: "Mob"
+location: "L844"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Mob
 ---
 
 # .damage()
 
 ## Connections
-- [[dot-addEffect()]] - `calls` [EXTRACTED]
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-effectLevel()]] - `calls` [EXTRACTED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-applyEffect()]] - `calls` [EXTRACTED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-lifeCycle()]] - `calls` [EXTRACTED]
+- [[dot-simulate()]] - `calls` [EXTRACTED]
+- [[dot-simulateSwim()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Mob

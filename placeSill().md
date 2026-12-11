@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[gameplayfenetres.js]] - `indirect_call` [INFERRED]
 - [[lookFacing()]] - `calls` [EXTRACTED]
-- [[one()_5]] - `calls` [EXTRACTED]
+- [[one()_4]] - `calls` [EXTRACTED]
 - [[sideOf()_2]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

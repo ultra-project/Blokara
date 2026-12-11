@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # mul
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[bateau()]] - code - src/entity/models.js
@@ -13,8 +13,12 @@ members: 17
 - [[canard()]] - code - src/entity/models.js
 - [[clapet()]] - code - src/entity/models.js
 - [[crane_fletrisseur()]] - code - src/entity/models.js
+- [[dromadaire()]] - code - src/entity/models.js
+- [[dromadaire_momie()]] - code - src/entity/models.js
 - [[earOf()]] - code - src/entity/models.js
 - [[guetteur()]] - code - src/entity/models.js
+- [[lama()]] - code - src/entity/models.js
+- [[lama_marchand()]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
 - [[mul()]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
@@ -34,19 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_rgb]]
-- 20 edges to [[_COMMUNITY_models.js]]
-- 14 edges to [[_COMMUNITY_vnoise]]
+- 32 edges to [[_COMMUNITY_rgb]]
+- 25 edges to [[_COMMUNITY_models.js]]
+- 17 edges to [[_COMMUNITY_mix]]
+- 16 edges to [[_COMMUNITY_vnoise]]
 - 12 edges to [[_COMMUNITY_headPainter]]
-- 10 edges to [[_COMMUNITY_retintAll]]
-- 9 edges to [[_COMMUNITY_mix]]
-- 5 edges to [[_COMMUNITY_glow]]
-- 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_frissons.js]]
+- 4 edges to [[_COMMUNITY_grain]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 68, connects to 9 communities
-- [[villageois_zombie()]] - degree 7, connects to 5 communities
+- [[mul()]] - degree 68, connects to 6 communities
+- [[dromadaire_momie()]] - degree 7, connects to 4 communities
+- [[villageois_zombie()]] - degree 7, connects to 4 communities
+- [[dromadaire()]] - degree 6, connects to 3 communities
 - [[bateau()]] - degree 4, connects to 3 communities
-- [[boulette_papier()]] - degree 4, connects to 3 communities
-- [[clapet()]] - degree 4, connects to 3 communities

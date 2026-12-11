@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "ai-profondeurs.js"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[ChaseGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

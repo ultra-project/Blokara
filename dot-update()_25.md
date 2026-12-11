@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "ParticlePool"
-location: "L102"
+community: "fenetresAnimations.js"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/fenetresAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-kill()]] - `calls` [EXTRACTED]
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-updateCell()]] - `calls` [EXTRACTED]
+- [[dot-updateDoor()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/passage.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "passage.js"
-location: "L35"
+community: "Throwables"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/Throwables
 ---
 
 # solidAt()
 
 ## Connections
-- [[def()_6]] - `calls` [EXTRACTED]
-- [[fruitTeleport()]] - `calls` [EXTRACTED]
-- [[landingSpot()]] - `calls` [EXTRACTED]
-- [[passage.js]] - `contains` [EXTRACTED]
-- [[stepPearl()]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [EXTRACTED]
+- [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/Throwables

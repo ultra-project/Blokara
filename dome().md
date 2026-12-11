@@ -12,7 +12,7 @@ tags:
 # dome()
 
 ## Connections
-- [[clamp()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
 - [[drawBlackRose()]] - `calls` [EXTRACTED]
 - [[drawFlowerSprite()]] - `calls` [EXTRACTED]
 - [[drawSunflowerHead()]] - `calls` [EXTRACTED]

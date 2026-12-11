@@ -1,23 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "getItem"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/getItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()_1]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "fenetresAnimations.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/fenetresAnimationsjs
 ---
 
 # HI_DIR
@@ -16,4 +16,4 @@ tags:
 - [[gameplayfenetres.js]] - `imports` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

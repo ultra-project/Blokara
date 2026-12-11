@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # emitPower
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[attachSide()]] - code - src/gameplay/voltite.js
@@ -22,6 +22,7 @@ members: 14
 - [[updateNetwork()]] - code - src/gameplay/voltite.js
 - [[wireInput()]] - code - src/gameplay/voltite.js
 - [[wireLinks()]] - code - src/gameplay/voltite.js
+- [[wirePointing()]] - code - src/world/mesher.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_voltite.js]]
+- 22 edges to [[_COMMUNITY_voltite.js]]
 - 11 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_gameplayfenetres.js]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_worldfenetres.js]]
 
 ## Top bridge nodes
-- [[emitPower()]] - degree 10, connects to 4 communities
+- [[emitPower()]] - degree 10, connects to 3 communities
 - [[isWire()]] - degree 9, connects to 3 communities
+- [[wirePointing()]] - degree 4, connects to 3 communities
 - [[neighbor()]] - degree 10, connects to 2 communities
 - [[powerFrom()]] - degree 8, connects to 2 communities
-- [[updateNetwork()]] - degree 8, connects to 2 communities

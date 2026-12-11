@@ -1,25 +1,17 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L154"
+community: "EliseGenerator"
+location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/EliseGenerator
 ---
 
 # .getHeight()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
-- [[dot-featureOf()]] - `calls` [EXTRACTED]
-- [[dot-noise2D()]] - `calls` [INFERRED]
-- [[dot-sectorAt()]] - `calls` [EXTRACTED]
-- [[dot-shrineBase()]] - `calls` [EXTRACTED]
-- [[dot-shrineNear()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

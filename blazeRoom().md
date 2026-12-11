@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "noise.js"
+community: "structures/index.js"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/structures/indexjs
 ---
 
 # blazeRoom()
@@ -18,4 +18,4 @@ tags:
 - [[planCitadelle()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

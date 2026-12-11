@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "world/fenetres.js"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/world/fenetresjs
 ---
 
 # rotateBox()
@@ -23,4 +23,4 @@ tags:
 - [[rot()]] - `calls` [EXTRACTED]
 - [[rotateAll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

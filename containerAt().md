@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "fonctionnels.js"
+community: "voltite-machines.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/voltite-machinesjs
 ---
 
 # containerAt()
@@ -23,4 +23,4 @@ tags:
 - [[showcase()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

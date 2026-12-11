@@ -12,7 +12,7 @@ tags:
 # wallFacing()
 
 ## Connections
-- [[def()_11]] - `calls` [EXTRACTED]
+- [[def()_10]] - `calls` [EXTRACTED]
 - [[gameplayfenetres.js]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `calls` [EXTRACTED]
 - [[placeCurtain()]] - `calls` [EXTRACTED]

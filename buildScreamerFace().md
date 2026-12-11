@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Screamer.js]] - `contains` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[clamp()]] - `calls` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 - [[showScreamer()]] - `calls` [EXTRACTED]
 

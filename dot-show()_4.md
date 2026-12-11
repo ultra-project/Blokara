@@ -1,19 +1,23 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "frame"
-location: "L202"
+community: "AvatarPreview.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/AvatarPreviewjs
 ---
 
 # .show()
 
 ## Connections
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[quitToTitle()]] - `calls` [INFERRED]
+- [[dot-hide()_2]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-loop()]] - `calls` [EXTRACTED]
+- [[dot-place()_4]] - `calls` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

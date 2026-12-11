@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/world/fenetres.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L133"
+community: "world/fenetres.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/world/fenetresjs
 ---
 
 # same()
 
 ## Connections
-- [[insertOne()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[fenetreConn()]] - `calls` [EXTRACTED]
+- [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

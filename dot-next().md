@@ -2,7 +2,7 @@
 source_file: "src/ui/AchievementsView.js"
 type: "code"
 community: "AchievementsView.js"
-location: "L127"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-burst()_4]] - `calls` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
 - [[dot-confetti()_1]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
 - [[dot-ensureDom()]] - `calls` [EXTRACTED]

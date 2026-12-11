@@ -16,6 +16,6 @@ tags:
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `calls` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]
-- [[rng()_4]] - `calls` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -12,7 +12,7 @@ tags:
 # planterBoxes()
 
 ## Connections
-- [[P()_1]] - `calls` [EXTRACTED]
+- [[P()]] - `calls` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[planterBase()]] - `calls` [EXTRACTED]

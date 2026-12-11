@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "introWater.js"
-location: "L47"
+community: "Sheet"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Sheet
 ---
 
 # .show()
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-nextTip()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[dot-confirm()]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Sheet

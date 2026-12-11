@@ -12,11 +12,11 @@ tags:
 # composeBanner()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[drawBannerIcon()]] - `calls` [EXTRACTED]
-- [[hexRGB()_1]] - `calls` [EXTRACTED]
+- [[hexRGB()_3]] - `calls` [EXTRACTED]
 - [[patternAt()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 

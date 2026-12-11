@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/sacs.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
 community: "InventoryScreen.js"
-location: "L37"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,14 +12,9 @@ tags:
 # insertInto()
 
 ## Connections
-- [[dot-bundleClick()]] - `calls` [EXTRACTED]
-- [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[bundleWeight()]] - `calls` [EXTRACTED]
-- [[isBundle()]] - `calls` [EXTRACTED]
+- [[dot-give()]] - `calls` [EXTRACTED]
+- [[ai-merveilles.js]] - `contains` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[plain()]] - `calls` [EXTRACTED]
-- [[sacs-livres.test.js]] - `imports` [EXTRACTED]
-- [[sacs.js]] - `contains` [EXTRACTED]
-- [[weightOf()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

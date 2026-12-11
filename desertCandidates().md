@@ -12,7 +12,7 @@ tags:
 # desertCandidates()
 
 ## Connections
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[planPyramid()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `contains` [EXTRACTED]
 

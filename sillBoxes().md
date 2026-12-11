@@ -12,7 +12,7 @@ tags:
 # sillBoxes()
 
 ## Connections
-- [[P()_1]] - `calls` [EXTRACTED]
+- [[P()]] - `calls` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[turn()]] - `calls` [EXTRACTED]

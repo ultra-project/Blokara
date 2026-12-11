@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "passage.js"
-location: "L299"
+community: "treeFall.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/treeFalljs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-prime()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[terrainGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

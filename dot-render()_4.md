@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "blockReader.js"
-location: "L127"
+community: "Blast.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Blastjs
 ---
 
 # .render()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-update()]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[ledOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

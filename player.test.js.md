@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "armorModel.js"
+community: "ref_node_assert"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/ref_node_assert
 ---
 
 # player.test.js
@@ -28,4 +28,4 @@ tags:
 - [[speed()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

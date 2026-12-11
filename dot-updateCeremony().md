@@ -2,7 +2,7 @@
 source_file: "src/render/ioannaFX.js"
 type: "code"
 community: "IoannaFX"
-location: "L234"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,10 +20,10 @@ tags:
 - [[dot-shake()]] - `calls` [EXTRACTED]
 - [[dot-sound()]] - `calls` [EXTRACTED]
 - [[dot-sq()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
 - [[keyColors()]] - `calls` [EXTRACTED]
-- [[rnd()_11]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

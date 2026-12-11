@@ -1,17 +1,17 @@
 ---
-source_file: "tests/weaponAnim.test.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "weaponAnim.js"
-location: "L9"
+community: "structures/index.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/structures/indexjs
 ---
 
 # KINDS
 
 ## Connections
-- [[weaponAnim.test.js]] - `contains` [EXTRACTED]
+- [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

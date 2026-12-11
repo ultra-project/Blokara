@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/getItem
 ---
 
 # SurvivalHud.js
@@ -18,4 +18,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/getItem

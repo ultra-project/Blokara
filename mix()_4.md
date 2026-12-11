@@ -1,26 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "blockTextures.js"
-location: "L30"
+community: "discFX.js"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/discFXjs
 ---
 
 # mix()
 
 ## Connections
-- [[baleSide()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[deadCoral()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[jelly()]] - `calls` [EXTRACTED]
-- [[marble()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[sponge()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

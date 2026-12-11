@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mannequin.test.js"
 type: "code"
-community: "fonctionnels.js"
+community: "BLOCK_DEFS"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/BLOCK_DEFS
 ---
 
 # UPPER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L478"
+community: "TrialFX"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateCell()]] - `calls` [EXTRACTED]
-- [[dot-updateDoor()]] - `calls` [EXTRACTED]
-- [[FenetreAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

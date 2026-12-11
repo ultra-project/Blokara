@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "structures/index.js"
+community: "asie.test.js"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/asietestjs
 ---
 
 # STRUCTURE_CHESTS
@@ -15,4 +15,4 @@ tags:
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

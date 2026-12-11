@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".lightAt"
+community: "ParticleSystem"
 location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lightAt
+  - community/ParticleSystem
 ---
 
 # .chip()
@@ -18,8 +18,8 @@ tags:
 - [[dot-dust()]] - `calls` [EXTRACTED]
 - [[dot-emerge()]] - `calls` [EXTRACTED]
 - [[dot-emerging()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lightAt
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,24 +1,25 @@
 ---
 type: community
-members: 45
+members: 32
 ---
 
 # IoannaFX
 
-**Members:** 45 nodes
+**Members:** 32 nodes
 
 ## Members
 - [[dot-addMesh()]] - code - src/render/ioannaFX.js
 - [[dot-beam()]] - code - src/render/ioannaFX.js
 - [[dot-buildKey()]] - code - src/render/ioannaFX.js
 - [[dot-column()_1]] - code - src/render/ioannaFX.js
-- [[dot-constructor()_110]] - code - src/render/ioannaFX.js
+- [[dot-constructor()_138]] - code - src/render/ioannaFX.js
 - [[dot-entrance()]] - code - src/render/ioannaFX.js
 - [[dot-flash()]] - code - src/render/ioannaFX.js
-- [[dot-inIoanna()]] - code - src/render/ioannaFX.js
-- [[dot-later()]] - code - src/render/ioannaFX.js
+- [[dot-inIoanna()_1]] - code - src/render/ioannaFX.js
+- [[dot-later()_1]] - code - src/render/ioannaFX.js
 - [[dot-material()]] - code - src/render/ioannaFX.js
 - [[dot-onBoss()]] - code - src/render/ioannaFX.js
+- [[dot-onCollector()]] - code - src/render/ioannaFX.js
 - [[dot-onKey()]] - code - src/render/ioannaFX.js
 - [[dot-onPop()]] - code - src/render/ioannaFX.js
 - [[dot-onSummon()]] - code - src/render/ioannaFX.js
@@ -26,33 +27,19 @@ members: 45
 - [[dot-onWhistle()]] - code - src/render/ioannaFX.js
 - [[dot-onWindup()]] - code - src/render/ioannaFX.js
 - [[dot-ring()_1]] - code - src/render/ioannaFX.js
-- [[dot-scan()_4]] - code - src/render/ioannaFX.js
+- [[dot-scan()_6]] - code - src/render/ioannaFX.js
 - [[dot-setFilled()]] - code - src/render/ioannaFX.js
 - [[dot-shake()]] - code - src/render/ioannaFX.js
 - [[dot-sound()]] - code - src/render/ioannaFX.js
 - [[dot-sq()_2]] - code - src/render/ioannaFX.js
-- [[dot-update()_33]] - code - src/render/ioannaFX.js
+- [[dot-update()_48]] - code - src/render/ioannaFX.js
 - [[dot-updateCeremony()]] - code - src/render/ioannaFX.js
 - [[dot-updateMeshes()]] - code - src/render/ioannaFX.js
 - [[dot-updateWaves()]] - code - src/render/ioannaFX.js
-- [[dot-warmObjects()_6]] - code - src/render/ioannaFX.js
-- [[BEAM_STEP]] - code - src/render/ioannaFX.js
-- [[FALL_TIME]] - code - src/render/ioannaFX.js
 - [[IoannaFX]] - code - src/render/ioannaFX.js
-- [[bindIoannaFX()]] - code - src/render/ioannaFX.js
-- [[cache_9]] - code - src/render/ioannaVoxels.js
-- [[hexRgb()_2]] - code - src/render/ioannaFX.js
-- [[hexRgb()_3]] - code - src/render/ioannaVoxels.js
-- [[ioannaFX.js]] - code - src/render/ioannaFX.js
-- [[ioannaItemGeometry()]] - code - src/render/ioannaVoxels.js
-- [[ioannaVoxels.js]] - code - src/render/ioannaVoxels.js
+- [[ioannaChimeSound()]] - code - src/audio/synth.js
 - [[keyColors()]] - code - src/render/ioannaFX.js
-- [[keyVoxelGeometry()]] - code - src/render/ioannaVoxels.js
-- [[mix()_5]] - code - src/render/ioannaVoxels.js
-- [[mul()_4]] - code - src/render/ioannaVoxels.js
-- [[rnd()_11]] - code - src/render/ioannaFX.js
-- [[voxelGeometry()]] - code - src/render/ioannaVoxels.js
-- [[wandVoxelGeometry()]] - code - src/render/ioannaVoxels.js
+- [[rnd()_15]] - code - src/render/ioannaFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,21 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_sweepOsc]]
-- 7 edges to [[_COMMUNITY_ioanna.test.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_TrialFX]]
-- 1 edge to [[_COMMUNITY_buildHeldItem]]
-- 1 edge to [[_COMMUNITY_synth.js]]
+- 7 edges to [[_COMMUNITY_IoannaGenerator.js]]
+- 6 edges to [[_COMMUNITY_envASR]]
+- 4 edges to [[_COMMUNITY_synth.js]]
+- 2 edges to [[_COMMUNITY_ioannaVoxels.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[ioannaFX.js]] - degree 25, connects to 8 communities
-- [[ioannaVoxels.js]] - degree 16, connects to 5 communities
-- [[ioannaItemGeometry()]] - degree 7, connects to 4 communities
-- [[IoannaFX]] - degree 30, connects to 1 community
-- [[dot-updateCeremony()]] - degree 13, connects to 1 community
+- [[ioannaChimeSound()]] - degree 13, connects to 4 communities
+- [[IoannaFX]] - degree 31, connects to 3 communities
+- [[dot-onCollector()]] - degree 14, connects to 2 communities
+- [[keyColors()]] - degree 9, connects to 2 communities
+- [[dot-onVictory()]] - degree 12, connects to 1 community

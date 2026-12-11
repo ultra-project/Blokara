@@ -1,17 +1,17 @@
 ---
-source_file: "tests/blocks.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "blocks.js"
-location: "L15"
+community: "ref_node_assert"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/ref_node_assert
 ---
 
 # makeWorld()
 
 ## Connections
-- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

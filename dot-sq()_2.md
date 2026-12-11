@@ -2,7 +2,7 @@
 source_file: "src/render/ioannaFX.js"
 type: "code"
 community: "IoannaFX"
-location: "L142"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,13 @@ tags:
 ## Connections
 - [[dot-entrance()]] - `calls` [EXTRACTED]
 - [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onCollector()]] - `calls` [EXTRACTED]
 - [[dot-onKey()]] - `calls` [EXTRACTED]
 - [[dot-onPop()]] - `calls` [EXTRACTED]
 - [[dot-onVictory()]] - `calls` [EXTRACTED]
 - [[dot-onWhistle()]] - `calls` [EXTRACTED]
 - [[dot-onWindup()]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[dot-updateCeremony()]] - `calls` [EXTRACTED]
 - [[dot-updateWaves()]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]

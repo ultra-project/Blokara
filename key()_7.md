@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L33"
+community: "gameplay/epreuves.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/gameplay/epreuvesjs
 ---
 
 # key()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onFall()]] - `calls` [EXTRACTED]
-- [[dot-onSettle()]] - `calls` [EXTRACTED]
-- [[blockAnimations.js]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
+- [[setTrialState()]] - `calls` [EXTRACTED]
+- [[tickTrials()]] - `calls` [EXTRACTED]
+- [[tickVaults()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "crafting.js"
+community: "asie.test.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/asietestjs
 ---
 
 # DISCS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[disques.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "noise.js"
+community: "structures/index.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/structures/indexjs
 ---
 
 # put()
@@ -27,4 +27,4 @@ tags:
 - [[underside()]] - `calls` [EXTRACTED]
 - [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

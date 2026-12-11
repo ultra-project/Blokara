@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/fenetres.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
 community: "gameplay/fenetres.js"
-location: "L24"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,6 @@ tags:
 # one()
 
 ## Connections
-- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
-- [[placeCurtain()]] - `calls` [EXTRACTED]
-- [[placeSill()]] - `calls` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs

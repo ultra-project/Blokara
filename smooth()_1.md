@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "introWater.js"
-location: "L41"
+community: "weatherSounds.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/weatherSoundsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[dot-thunder()]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

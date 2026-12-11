@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "StationAnimations"
-location: "L1427"
+community: "explosionFX.js"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "blockReader.js"
-location: "L28"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

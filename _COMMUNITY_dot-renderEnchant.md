@@ -1,16 +1,15 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # .renderEnchant
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
 - [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
 - [[dot-renderEnchant()]] - code - src/ui/InventoryScreen.js
-- [[bookCost()]] - code - src/gameplay/enchanting.js
 - [[build()]] - code - src/ui/enchantFX.js
 - [[describeEnchants()]] - code - src/gameplay/enchanting.js
 - [[drawGlyph()]] - code - src/ui/enchantFX.js
@@ -18,7 +17,7 @@ members: 12
 - [[enchantFX.js]] - code - src/ui/enchantFX.js
 - [[enchantLabel()]] - code - src/gameplay/enchanting.js
 - [[offerRunes()]] - code - src/ui/enchantFX.js
-- [[rng()_2]] - code - src/ui/enchantFX.js
+- [[rng()_3]] - code - src/ui/enchantFX.js
 - [[runeSheetURL()]] - code - src/ui/enchantFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -29,14 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_survie.test.js]]
+- 8 edges to [[_COMMUNITY_survie.test.js]]
 - 6 edges to [[_COMMUNITY_InventoryScreen]]
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
-- [[bookCost()]] - degree 6, connects to 3 communities
+- [[dot-renderEnchant()]] - degree 10, connects to 3 communities
 - [[describeEnchants()]] - degree 6, connects to 3 communities
-- [[dot-renderEnchant()]] - degree 10, connects to 2 communities
-- [[dot-clickEnchant()]] - degree 6, connects to 2 communities
+- [[dot-clickEnchant()]] - degree 6, connects to 3 communities
 - [[enchantLabel()]] - degree 4, connects to 2 communities
+- [[enchantFX.js]] - degree 7, connects to 1 community

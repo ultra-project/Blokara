@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/mobVoices.js"
+source_file: "src/gameplay/commands.js"
 type: "code"
-community: "filter"
-location: "L304"
+community: "asie.test.js"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/asietestjs
 ---
 
 # ALIASES
 
 ## Connections
-- [[mobVoices.js]] - `contains` [EXTRACTED]
+- [[commands.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/asietestjs

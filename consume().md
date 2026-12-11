@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "getItem"
-location: "L52"
+community: "mobilier.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/mobilierjs
 ---
 
 # consume()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
-- [[creative()_1]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

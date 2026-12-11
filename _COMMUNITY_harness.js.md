@@ -18,7 +18,7 @@ members: 36
 - [[PAINTERS]] - code - src/entity/mobArmorModel.js
 - [[RIDEABLE]] - code - src/entity/harness.js
 - [[WOLF_PIECES]] - code - src/entity/mobArmorModel.js
-- [[box()_4]] - code - src/entity/harness.js
+- [[box()_3]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildPieces()]] - code - src/entity/mobArmorModel.js
 - [[buildSaddle()]] - code - src/entity/harness.js
@@ -32,7 +32,7 @@ members: 36
 - [[leatherTexture()_1]] - code - src/entity/harness.js
 - [[lookOf()]] - code - src/entity/mobArmorModel.js
 - [[material()]] - code - src/entity/mobArmorModel.js
-- [[materials_1]] - code - src/entity/mobArmorModel.js
+- [[materials]] - code - src/entity/mobArmorModel.js
 - [[mobArmorModel.js]] - code - src/entity/mobArmorModel.js
 - [[nameTexture()]] - code - src/entity/harness.js
 - [[plate()]] - code - src/entity/mobArmorModel.js
@@ -40,7 +40,7 @@ members: 36
 - [[saddleDropOffset()]] - code - src/entity/harness.js
 - [[saddleTop()]] - code - src/entity/harness.js
 - [[scale()]] - code - src/entity/mobArmorModel.js
-- [[settle()_2]] - code - src/entity/mobArmorModel.js
+- [[settle()_1]] - code - src/entity/mobArmorModel.js
 - [[syncArmor()]] - code - src/entity/mobArmorModel.js
 - [[syncGear()]] - code - src/entity/harness.js
 - [[tile()]] - code - src/entity/mobArmorModel.js
@@ -53,10 +53,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_ref_node_assert]]
 - 6 edges to [[_COMMUNITY_Mob.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_Mob]]
-- 4 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[harness.js]] - degree 26, connects to 4 communities

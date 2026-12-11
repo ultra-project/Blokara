@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L372"
+community: "hammerSmash.js"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/hammerSmashjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-dispose()_3]] - `calls` [INFERRED]
-- [[dot-placePlayer()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_57]] - `calls` [EXTRACTED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
+- [[dot-clear()_14]] - `calls` [EXTRACTED]
+- [[dot-onSmash()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_56]] - `calls` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Blokara"
+community: "ai-inventees.js"
 location: "L331"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/ai-inventeesjs
 ---
 
 # Faune marine
@@ -15,4 +15,4 @@ tags:
 - [[Faune réelle]] - `contains` [EXTRACTED]
 - [[StingGoal]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Blokara
+#graphify/document #graphify/EXTRACTED #community/ai-inventeesjs

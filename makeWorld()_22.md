@@ -1,18 +1,23 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "blocs.test.js"
-location: "L18"
+community: "blockIndex"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/blockIndex
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_12]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

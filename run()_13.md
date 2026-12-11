@@ -1,18 +1,17 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "EntityManager"
-location: "L80"
+community: "portalOpening.test.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/portalOpeningtestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_51]] - `calls` [INFERRED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs

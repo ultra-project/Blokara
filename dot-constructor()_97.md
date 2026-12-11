@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L96"
+community: "InventoryScreen.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/InventoryScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GustGoal]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "noise.js"
+community: "structures/index.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/structures/indexjs
 ---
 
 # planCitadelle()
@@ -18,7 +18,7 @@ tags:
 - [[bridge()]] - `calls` [EXTRACTED]
 - [[citadelle.js]] - `contains` [EXTRACTED]
 - [[crossing()]] - `calls` [EXTRACTED]
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[netherindex.js]] - `indirect_call` [INFERRED]
 - [[overlaps()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[regionSeed()]] - `calls` [EXTRACTED]
 - [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

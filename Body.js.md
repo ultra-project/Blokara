@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "blockReader.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/getItem
 ---
 
 # Body.js
@@ -25,7 +25,7 @@ tags:
 - [[SOLID]] - `imports` [EXTRACTED]
 - [[TICK]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
-- [[WET_2]] - `imports` [EXTRACTED]
+- [[WET]] - `imports` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[trident.js]] - `imports_from` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/getItem

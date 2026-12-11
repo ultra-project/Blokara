@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "introWater.js"
+community: "LightEngine"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/LightEngine
 ---
 
 # .onResult()
 
 ## Connections
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
-- [[dot-pump()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_140]] - `calls` [EXTRACTED]
+- [[dot-pump()_1]] - `calls` [EXTRACTED]
 - [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

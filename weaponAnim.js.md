@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "weaponAnim.js"
+community: "PlayerView.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/PlayerViewjs
 ---
 
 # weaponAnim.js
@@ -36,4 +36,4 @@ tags:
 - [[trackName()]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

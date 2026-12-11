@@ -1,24 +1,24 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mix"
+community: "models.js"
 location: "L4733"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/modelsjs
 ---
 
 # cloudModel()
 
 ## Connections
 - [[grain()_1]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()_8]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[nuageon()]] - `calls` [EXTRACTED]
 - [[nuageonnet()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/modelsjs

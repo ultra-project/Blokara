@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "crafting.js"
+community: "asie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/asietestjs
 ---
 
 # disques.test.js
@@ -19,7 +19,7 @@ tags:
 - [[DiscFX]] - `imports` [EXTRACTED]
 - [[GLYPHS]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
 - [[MOODS]] - `imports` [EXTRACTED]
 - [[bandLevels()]] - `imports` [EXTRACTED]
 - [[bassLevel()]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

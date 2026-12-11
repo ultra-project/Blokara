@@ -1,21 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "blockReader.js"
-location: "L108"
+community: "Blast.js"
+location: "L89"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/blockReaderjs
+  - graphify/EXTRACTED
+  - community/Blastjs
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-dispenseArrow()]] - `calls` [INFERRED]
-- [[dot-shootArrow()]] - `calls` [INFERRED]
-- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
-- [[Arrow]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-primeDynamite()]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

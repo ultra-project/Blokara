@@ -1,8 +1,8 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
 community: "fonctionnels.js"
-location: "L32"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # makePlayer()
 
 ## Connections
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

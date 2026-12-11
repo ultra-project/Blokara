@@ -1,20 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "audio.test.js"
-location: "L45"
+community: "grain"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/grain
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
+- [[paintedBox()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/grain

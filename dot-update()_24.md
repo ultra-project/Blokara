@@ -1,20 +1,20 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: ".update"
-location: "L107"
+community: "passage.js"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/passagejs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
-- [[run()_6]] - `calls` [INFERRED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/passagejs

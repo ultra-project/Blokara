@@ -12,7 +12,7 @@ tags:
 # .puff()
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]

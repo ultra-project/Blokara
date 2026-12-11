@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L312"
+community: "AvatarPreview.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/AvatarPreviewjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

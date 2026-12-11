@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blindBoxes()]] - `calls` [EXTRACTED]
-- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 - [[lerp()_3]] - `calls` [EXTRACTED]
 - [[rollThickness()]] - `calls` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]

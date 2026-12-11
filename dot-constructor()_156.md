@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L78"
+community: "hammerSmash.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/hammerSmashjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
+- [[tileTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

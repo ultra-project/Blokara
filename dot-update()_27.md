@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L131"
+community: "ParticleSystem"
+location: "L2168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-dispose()_8]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[B()_6]] - `calls` [EXTRACTED]
-- [[def()_11]] - `calls` [EXTRACTED]
+- [[def()_10]] - `calls` [EXTRACTED]
 - [[gameplayfenetres.js]] - `indirect_call` [INFERRED]
 - [[rot()_2]] - `calls` [EXTRACTED]
 - [[slideBox()]] - `calls` [EXTRACTED]

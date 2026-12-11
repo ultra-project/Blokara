@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
+community: "world.test.js"
 location: "L691"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/worldtestjs
 ---
 
 # title
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[startWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

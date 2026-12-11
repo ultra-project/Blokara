@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "enchantTable.js"
-location: "L168"
+community: "stationAnimations.js"
+location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/stationAnimationsjs
 ---
 
 # haloTexture()
 
 ## Connections
-- [[canvasTexture()_1]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[sharedResources()]] - `indirect_call` [INFERRED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

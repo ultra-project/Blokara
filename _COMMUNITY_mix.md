@@ -1,28 +1,45 @@
 ---
 type: community
-members: 15
+members: 32
 ---
 
 # mix
 
-**Members:** 15 nodes
+**Members:** 32 nodes
 
 ## Members
+- [[araignee()]] - code - src/entity/models.js
+- [[araignee_venimeuse()]] - code - src/entity/models.js
+- [[bump()]] - code - src/entity/models.js
 - [[calmar_luisant()]] - code - src/entity/models.js
-- [[cloudModel()]] - code - src/entity/models.js
-- [[fletrisseur()]] - code - src/entity/models.js
-- [[gelisoufre()]] - code - src/entity/models.js
-- [[golem_cuivre()]] - code - src/entity/models.js
-- [[grain()_1]] - code - src/entity/models.js
+- [[cheval()]] - code - src/entity/models.js
+- [[cheval_squelette()]] - code - src/entity/models.js
+- [[cheval_zombie()]] - code - src/entity/models.js
+- [[groinard()]] - code - src/entity/models.js
+- [[groinard_barbare()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
+- [[horseEye()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[mix()_1]] - code - src/entity/models.js
-- [[nuageon()]] - code - src/entity/models.js
-- [[nuageonnet()]] - code - src/entity/models.js
+- [[lepisme()]] - code - src/entity/models.js
+- [[lum()_1]] - code - src/entity/models.js
+- [[mite_ombre()]] - code - src/entity/models.js
+- [[mix()_8]] - code - src/entity/models.js
+- [[momie()]] - code - src/entity/models.js
+- [[noye()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
+- [[retint()]] - code - src/entity/models.js
+- [[retintAll()]] - code - src/entity/models.js
+- [[sanglier_ardent()]] - code - src/entity/models.js
+- [[sanglier_zombifie()]] - code - src/entity/models.js
 - [[slime()]] - code - src/entity/models.js
+- [[squelette()]] - code - src/entity/models.js
+- [[squelette_givre()]] - code - src/entity/models.js
+- [[squelette_marais()]] - code - src/entity/models.js
+- [[squelette_sables()]] - code - src/entity/models.js
+- [[sstep()]] - code - src/entity/models.js
 - [[vice_de_procedure()]] - code - src/entity/models.js
 - [[wagonnet()]] - code - src/entity/models.js
+- [[zombie()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,20 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_models.js]]
-- 17 edges to [[_COMMUNITY_rgb]]
-- 13 edges to [[_COMMUNITY_vnoise]]
-- 9 edges to [[_COMMUNITY_mul]]
-- 7 edges to [[_COMMUNITY_retintAll]]
+- 36 edges to [[_COMMUNITY_models.js]]
+- 31 edges to [[_COMMUNITY_rgb]]
+- 23 edges to [[_COMMUNITY_vnoise]]
+- 17 edges to [[_COMMUNITY_mul]]
+- 2 edges to [[_COMMUNITY_ref_node_assert]]
 - 2 edges to [[_COMMUNITY_headPainter]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_frissons.js]]
-- 1 edge to [[_COMMUNITY_glow]]
+- 2 edges to [[_COMMUNITY_grain]]
 
 ## Top bridge nodes
-- [[mix()_1]] - degree 36, connects to 8 communities
-- [[cloudModel()]] - degree 8, connects to 4 communities
-- [[gelisoufre()]] - degree 6, connects to 4 communities
-- [[golem_cuivre()]] - degree 6, connects to 4 communities
-- [[pile_de_dossiers()]] - degree 5, connects to 4 communities
+- [[mix()_8]] - degree 36, connects to 7 communities
+- [[cheval()]] - degree 10, connects to 4 communities
+- [[cheval_zombie()]] - degree 9, connects to 4 communities
+- [[sanglier_zombifie()]] - degree 8, connects to 4 communities
+- [[squelette_marais()]] - degree 8, connects to 4 communities

@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L134"
+community: "workbenchAnimations.js"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/workbenchAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-plateMaterial()]] - `calls` [EXTRACTED]
-- [[dot-waveMaterial()]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

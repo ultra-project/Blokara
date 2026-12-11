@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "voltite-machines.js"
+community: "gameplay/fenetres.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/gameplay/fenetresjs
 ---
 
 # lookFacing()
@@ -28,4 +28,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[wallFacing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs

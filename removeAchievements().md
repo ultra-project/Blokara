@@ -2,7 +2,7 @@
 source_file: "src/gameplay/achievements.js"
 type: "code"
 community: "main.js"
-location: "L253"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED

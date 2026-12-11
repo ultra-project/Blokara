@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-camera()]] - `calls` [EXTRACTED]
-- [[dot-finish()_8]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

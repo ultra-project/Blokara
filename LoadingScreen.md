@@ -13,15 +13,15 @@ tags:
 
 ## Connections
 - [[dot-constructor()_64]] - `method` [EXTRACTED]
-- [[dot-frame()_1]] - `method` [EXTRACTED]
-- [[dot-hide()]] - `method` [EXTRACTED]
+- [[dot-frame()_3]] - `method` [EXTRACTED]
+- [[dot-hide()_1]] - `method` [EXTRACTED]
 - [[dot-nextTip()]] - `method` [EXTRACTED]
 - [[dot-onResize()]] - `method` [EXTRACTED]
 - [[dot-puff()_1]] - `method` [EXTRACTED]
 - [[dot-resize()]] - `method` [EXTRACTED]
 - [[dot-setProgress()_1]] - `method` [EXTRACTED]
 - [[dot-setReady()]] - `method` [EXTRACTED]
-- [[dot-show()]] - `method` [EXTRACTED]
+- [[dot-show()_1]] - `method` [EXTRACTED]
 - [[dot-sprite()]] - `method` [EXTRACTED]
 - [[LoadingScreen.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

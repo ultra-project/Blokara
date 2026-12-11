@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-onSmash()_1]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_13]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_15]] - `calls` [EXTRACTED]
 - [[HammerSmashes]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hammerSmashjs

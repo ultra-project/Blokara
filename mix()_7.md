@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[SkyClock.js]] - `contains` [EXTRACTED]
 - [[hex()_3]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[lerp()_4]] - `calls` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

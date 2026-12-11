@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[isEnchantable()]] - `calls` [EXTRACTED]
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 - [[rollEnchants()]] - `calls` [EXTRACTED]

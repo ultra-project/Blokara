@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "Weather.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/Weatherjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-animateStage()]] - `method` [EXTRACTED]
 - [[dot-constructor()_62]] - `method` [EXTRACTED]
-- [[dot-finish()]] - `method` [EXTRACTED]
-- [[dot-frame()]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `method` [EXTRACTED]
+- [[dot-frame()_2]] - `method` [EXTRACTED]
 - [[dot-place()_1]] - `method` [EXTRACTED]
 - [[dot-released()]] - `method` [EXTRACTED]
 - [[dot-setProgress()]] - `method` [EXTRACTED]

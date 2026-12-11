@@ -1,20 +1,26 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L277"
+community: "PortalOpening"
+location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/PortalOpening
 ---
 
 # .update()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
-- [[tileGlow()]] - `calls` [EXTRACTED]
-- [[waveShape()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-once()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [INFERRED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

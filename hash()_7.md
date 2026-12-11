@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/bannerPatterns.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L238"
+community: "fenetresAnimations.js"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/fenetresAnimationsjs
 ---
 
 # hash()
 
 ## Connections
-- [[bannerPatterns.js]] - `contains` [EXTRACTED]
+- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

@@ -12,7 +12,7 @@ tags:
 # chainFuse()
 
 ## Connections
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[consume()_4]] - `calls` [EXTRACTED]
 - [[explosives.js]] - `contains` [EXTRACTED]

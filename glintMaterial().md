@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L100"
+community: "enchantGlint.js"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/enchantGlintjs
 ---
 
 # glintMaterial()
 
 ## Connections
-- [[dot-buildDoor()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
-- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
-- [[glint()]] - `calls` [EXTRACTED]
+- [[addGlint()]] - `calls` [EXTRACTED]
+- [[enchantGlint.js]] - `contains` [EXTRACTED]
+- [[glintWarmObject()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

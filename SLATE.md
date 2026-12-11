@@ -2,7 +2,7 @@
 source_file: "src/ui/AchievementsView.js"
 type: "code"
 community: "AchievementsView.js"
-location: "L86"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED

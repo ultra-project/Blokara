@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "texTile"
+community: "items/icons.js"
 location: "L2571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/items/iconsjs
 ---
 
 # fenetrePixel()
@@ -18,4 +18,4 @@ tags:
 - [[texAlpha()]] - `calls` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

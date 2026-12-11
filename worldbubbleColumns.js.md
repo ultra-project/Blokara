@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/bubbleColumns.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # world/bubbleColumns.js
@@ -18,7 +18,7 @@ tags:
 - [[COLUMN_RISE]] - `contains` [EXTRACTED]
 - [[COLUMN_RISE_SNEAK]] - `contains` [EXTRACTED]
 - [[MAX_COLUMN]] - `contains` [EXTRACTED]
-- [[POOL]] - `contains` [EXTRACTED]
+- [[POOL_1]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[VENT]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[columnLift()]] - `contains` [EXTRACTED]
 - [[soulColumnDepth()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

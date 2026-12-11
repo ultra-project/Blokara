@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cheval-3d.test.js"
 type: "code"
-community: "three"
+community: "ref_node_assert"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ref_node_assert
 ---
 
 # pose()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cheval-3d.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

@@ -1,19 +1,27 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "LightEngine"
-location: "L36"
+community: "blockIndex"
+location: "L106"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/LightEngine
+  - graphify/INFERRED
+  - community/blockIndex
 ---
 
 # .setBlock()
 
 ## Connections
+- [[dot-flushLight()]] - `calls` [EXTRACTED]
+- [[dot-getChunk()]] - `calls` [EXTRACTED]
+- [[dot-invalidateCache()]] - `calls` [INFERRED]
 - [[dot-onBlockChanged()]] - `calls` [INFERRED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [INFERRED]
+- [[dot-setLocal()]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [INFERRED]
+- [[place()_1]] - `calls` [INFERRED]
+- [[place()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/INFERRED #community/blockIndex

@@ -22,9 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_dot-step]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_dot-applyPhysics]]
 - 1 edge to [[_COMMUNITY_dot-constructor]]
 
 ## Top bridge nodes

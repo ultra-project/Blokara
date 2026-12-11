@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L105"
+community: "FugitiveGoal"
+location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[HammerSmashes]] - `method` [EXTRACTED]
-- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
-- [[tileTexture()]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[fenetresAnimations.js]] - `contains` [EXTRACTED]
-- [[glintMaterial()]] - `calls` [EXTRACTED]
+- [[glintMaterial()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

@@ -16,7 +16,7 @@ tags:
 - [[FenetreAnimations]] - `method` [EXTRACTED]
 - [[geometryFrom()_1]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[glintMaterial()]] - `calls` [EXTRACTED]
+- [[glintMaterial()_1]] - `calls` [EXTRACTED]
 - [[meshBlockAlone()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

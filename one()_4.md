@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L801"
+community: "gameplay/fenetres.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/gameplay/fenetresjs
 ---
 
 # one()
 
 ## Connections
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
+- [[placeCurtain()]] - `calls` [EXTRACTED]
+- [[placeSill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs

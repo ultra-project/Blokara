@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "world/fenetres.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/world/fenetresjs
 ---
 
 # rot()
@@ -15,4 +15,4 @@ tags:
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[rotateBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

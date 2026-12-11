@@ -12,11 +12,11 @@ tags:
 # ShellBoxes
 
 ## Connections
-- [[dot-close()]] - `method` [EXTRACTED]
-- [[dot-constructor()_42]] - `method` [EXTRACTED]
+- [[dot-close()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `method` [EXTRACTED]
 - [[dot-drop()]] - `method` [EXTRACTED]
 - [[dot-lidMaterials()]] - `method` [EXTRACTED]
-- [[dot-open()]] - `method` [EXTRACTED]
+- [[dot-open()_1]] - `method` [EXTRACTED]
 - [[dot-puff()]] - `method` [EXTRACTED]
 - [[dot-update()_5]] - `method` [EXTRACTED]
 - [[dot-warmObjects()_2]] - `method` [EXTRACTED]

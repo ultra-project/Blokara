@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/features/trees.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "trees.js"
-location: "L12"
+community: "Fireball.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/Fireballjs
 ---
 
 # SOFT
 
 ## Connections
-- [[saplings.js]] - `imports` [EXTRACTED]
-- [[trees.js]] - `contains` [EXTRACTED]
+- [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

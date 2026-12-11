@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "introWater.js"
-location: "L70"
+community: "frame"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/frame
 ---
 
 # .hide()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[startWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/frame

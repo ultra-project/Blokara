@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L157"
+community: "blockAnimations.test.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/blockAnimationstestjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-burst()_3]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

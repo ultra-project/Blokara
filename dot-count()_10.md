@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L125"
+community: "workbenchAnimations.js"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/workbenchAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

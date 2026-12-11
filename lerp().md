@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: ".update"
+community: "PoleSlideFX"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/PoleSlideFX
 ---
 
 # lerp()
 
 ## Connections
-- [[dot-update()_21]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[heatColor()]] - `calls` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

@@ -1,20 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "spritePixels"
-location: "L268"
+community: "Achievements"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/Achievements
 ---
 
 # .has()
 
 ## Connections
-- [[dot-outline()]] - `calls` [EXTRACTED]
-- [[Px]] - `method` [EXTRACTED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/Achievements

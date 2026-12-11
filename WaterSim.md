@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-constructor()_63]] - `method` [EXTRACTED]
 - [[dot-level()_1]] - `method` [EXTRACTED]
-- [[dot-paint()]] - `method` [EXTRACTED]
+- [[dot-paint()_1]] - `method` [EXTRACTED]
 - [[dot-start()_18]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `method` [EXTRACTED]
+- [[dot-step()_3]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
 - [[Intro.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `imports` [EXTRACTED]

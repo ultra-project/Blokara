@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[dayTicks()]] - `imports` [EXTRACTED]
-- [[def()_7]] - `contains` [EXTRACTED]
+- [[def()_6]] - `contains` [EXTRACTED]
 - [[detonate()]] - `contains` [EXTRACTED]
 - [[doorTick()]] - `indirect_call` [INFERRED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
@@ -84,7 +84,7 @@ tags:
 - [[networkDone]] - `contains` [EXTRACTED]
 - [[occludes()]] - `imports` [EXTRACTED]
 - [[onVoltiteFrame()]] - `contains` [EXTRACTED]
-- [[one()_4]] - `contains` [EXTRACTED]
+- [[one()_3]] - `contains` [EXTRACTED]
 - [[pistonTick()]] - `indirect_call` [INFERRED]
 - [[plateSeen]] - `contains` [EXTRACTED]
 - [[plateTick()]] - `indirect_call` [INFERRED]

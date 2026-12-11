@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "getItem"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/structures/indexjs
 ---
 
 # cartes-exploration.test.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MAPS]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_7]] - `contains` [EXTRACTED]
+- [[addEventListener()_9]] - `contains` [EXTRACTED]
 - [[cartes.js]] - `dynamic_import` [EXTRACTED]
 - [[commerce.js]] - `dynamic_import` [EXTRACTED]
 - [[constants.js]] - `dynamic_import` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[tresor.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs
