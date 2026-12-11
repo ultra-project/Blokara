@@ -1,22 +1,25 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L312"
+community: "discFX.js"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/discFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()_1]] - `calls` [INFERRED]
+- [[dot-wave()_1]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

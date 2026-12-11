@@ -1,11 +1,11 @@
 ---
 type: community
-members: 87
+members: 88
 ---
 
 # audio.test.js
 
-**Members:** 87 nodes
+**Members:** 88 nodes
 
 ## Members
 - [[dot-acquire()]] - code - src/audio/pools.js
@@ -15,12 +15,12 @@ members: 87
 - [[dot-applyVolume()]] - code - src/audio/AudioEngine.js
 - [[dot-bus()]] - code - src/audio/AudioEngine.js
 - [[dot-categories()]] - code - src/audio/AudioEngine.js
-- [[dot-clear()]] - code - src/audio/pools.js
-- [[dot-constructor()_10]] - code - src/audio/AudioEngine.js
-- [[dot-constructor()_11]] - code - src/audio/pools.js
-- [[dot-constructor()_12]] - code - src/audio/pools.js
-- [[dot-constructor()_13]] - code - src/audio/settings.js
-- [[dot-constructor()_14]] - code - src/audio/surroundings.js
+- [[dot-clear()_1]] - code - src/audio/pools.js
+- [[dot-constructor()_37]] - code - src/audio/AudioEngine.js
+- [[dot-constructor()_38]] - code - src/audio/pools.js
+- [[dot-constructor()_39]] - code - src/audio/pools.js
+- [[dot-constructor()_40]] - code - src/audio/settings.js
+- [[dot-constructor()_41]] - code - src/audio/surroundings.js
 - [[dot-free()]] - code - src/audio/pools.js
 - [[dot-get()_1]] - code - src/audio/settings.js
 - [[dot-getSkyLight()_2]] - code - tests/audio.test.js
@@ -29,21 +29,22 @@ members: 87
 - [[dot-now()]] - code - src/audio/AudioEngine.js
 - [[dot-onChange()]] - code - src/audio/settings.js
 - [[dot-onStart()]] - code - src/audio/AudioEngine.js
+- [[dot-pauseTrack()]] - code - src/audio/music.js
 - [[dot-play()]] - code - src/audio/AudioEngine.js
 - [[dot-resume()]] - code - src/audio/AudioEngine.js
 - [[dot-running()]] - code - src/audio/AudioEngine.js
 - [[dot-save()]] - code - src/audio/settings.js
 - [[dot-scan()]] - code - src/audio/surroundings.js
-- [[dot-set()_3]] - code - src/audio/settings.js
+- [[dot-set()_1]] - code - src/audio/settings.js
 - [[dot-setListener()]] - code - src/audio/AudioEngine.js
 - [[dot-setUnderwater()]] - code - src/audio/AudioEngine.js
 - [[dot-setVolume()]] - code - src/audio/AudioEngine.js
-- [[dot-start()_1]] - code - src/audio/AudioEngine.js
+- [[dot-start()_15]] - code - src/audio/AudioEngine.js
 - [[dot-started()]] - code - src/audio/AudioEngine.js
 - [[dot-suspend()]] - code - src/audio/AudioEngine.js
-- [[dot-sweep()]] - code - src/audio/pools.js
-- [[dot-update()_5]] - code - src/audio/AudioEngine.js
-- [[dot-update()_6]] - code - src/audio/surroundings.js
+- [[dot-sweep()_1]] - code - src/audio/pools.js
+- [[dot-update()_4]] - code - src/audio/AudioEngine.js
+- [[dot-update()_5]] - code - src/audio/surroundings.js
 - [[dot-updateContext()]] - code - src/audio/surroundings.js
 - [[AudioEngine]] - code - src/audio/AudioEngine.js
 - [[AudioEngine.js]] - code - src/audio/AudioEngine.js
@@ -57,6 +58,7 @@ members: 87
 - [[FACING_INDEX]] - code - src/audio/surroundings.js
 - [[FURNACE_KIND]] - code - src/audio/surroundings.js
 - [[HEARING_DISTANCE]] - code - src/audio/AudioEngine.js
+- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[MATERIAL_SOUNDS]] - code - src/audio/synth.js
 - [[MAX_CONDUITS]] - code - src/audio/surroundings.js
 - [[MAX_FIRES]] - code - src/audio/surroundings.js
@@ -76,13 +78,12 @@ members: 87
 - [[buildKindTable()]] - code - src/audio/surroundings.js
 - [[buildMaterialTable()]] - code - src/audio/materials.js
 - [[buildOutputChain()]] - code - src/audio/AudioEngine.js
-- [[clamp01()_3]] - code - src/audio/settings.js
-- [[clickSound()]] - code - src/audio/synth.js
+- [[clamp01()_1]] - code - src/audio/settings.js
 - [[dispose()]] - code - src/audio/index.js
 - [[emit()]] - code - tests/audio.test.js
 - [[fakeStorage()]] - code - tests/audio.test.js
 - [[furnaceInfo()]] - code - src/audio/surroundings.js
-- [[getItem()]] - code - tests/audio.test.js
+- [[getItem()_1]] - code - tests/audio.test.js
 - [[initAudioAndParticles()]] - code - src/audio/index.js
 - [[materials.js]] - code - src/audio/materials.js
 - [[on()]] - code - tests/audio.test.js
@@ -94,7 +95,7 @@ members: 87
 - [[soundMaterialOf()]] - code - src/audio/materials.js
 - [[surroundings.js]] - code - src/audio/surroundings.js
 - [[update()]] - code - src/audio/index.js
-- [[world_1]] - code - tests/audio.test.js
+- [[world_2]] - code - tests/audio.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -104,24 +105,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_music.js]]
-- 15 edges to [[_COMMUNITY_offline.js]]
-- 12 edges to [[_COMMUNITY_synth.js]]
+- 22 edges to [[_COMMUNITY_offline.js]]
+- 8 edges to [[_COMMUNITY_synth.js]]
 - 6 edges to [[_COMMUNITY_particles.js]]
 - 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_TrialFX]]
-- 3 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_mobVoices.js]]
+- 3 edges to [[_COMMUNITY_discFX.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
 - 3 edges to [[_COMMUNITY_ParticleSystem]]
-- 3 edges to [[_COMMUNITY_water.test.js]]
-- 3 edges to [[_COMMUNITY_bubble-columns.test.js]]
+- 3 edges to [[_COMMUNITY_BubbleColumnFX]]
+- 3 edges to [[_COMMUNITY_WaterfallFX]]
+- 3 edges to [[_COMMUNITY_rand]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_FLAG]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_SHAPE]]
 
 ## Top bridge nodes
-- [[audioindex.js]] - degree 34, connects to 11 communities
+- [[audioindex.js]] - degree 34, connects to 12 communities
 - [[audio.test.js]] - degree 44, connects to 9 communities
 - [[initAudioAndParticles()]] - degree 28, connects to 9 communities
-- [[VolumeSettings]] - degree 12, connects to 2 communities
-- [[clickSound()]] - degree 9, connects to 2 communities
+- [[AudioEngine.js]] - degree 15, connects to 1 community
+- [[surroundings.js]] - degree 14, connects to 1 community

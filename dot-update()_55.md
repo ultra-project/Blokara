@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "survie.test.js"
-location: "L90"
+community: "PoleSlideFX"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/PoleSlideFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[heatColor()_1]] - `calls` [EXTRACTED]
+- [[lerp()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

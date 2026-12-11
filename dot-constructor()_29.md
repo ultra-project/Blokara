@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "FLAG"
-location: "L17"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/LightEngine

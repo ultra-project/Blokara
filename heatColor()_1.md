@@ -12,8 +12,8 @@ tags:
 # heatColor()
 
 ## Connections
-- [[dot-update()_53]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [EXTRACTED]
+- [[lerp()_3]] - `calls` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

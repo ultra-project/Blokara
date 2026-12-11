@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-biomeKey()]] - `calls` [EXTRACTED]
-- [[dot-column()_1]] - `calls` [EXTRACTED]
-- [[dot-getBiome()_3]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
+- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 - [[biomeAngle()]] - `calls` [EXTRACTED]

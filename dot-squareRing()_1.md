@@ -15,7 +15,7 @@ tags:
 - [[dot-brewLonger()]] - `calls` [EXTRACTED]
 - [[dot-brewStronger()]] - `calls` [EXTRACTED]
 - [[dot-onGust()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [EXTRACTED]
+- [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "offline.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/offlinejs
 ---
 
 # LENGTHS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[music.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

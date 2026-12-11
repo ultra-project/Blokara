@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "crafting.js"
+community: "voltite-machines.js"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/voltite-machinesjs
 ---
 
 # swapHeld()
 
 ## Connections
-- [[drop()_2]] - `calls` [EXTRACTED]
+- [[drop()]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[held()_1]] - `calls` [EXTRACTED]
+- [[held()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

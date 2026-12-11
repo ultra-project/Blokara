@@ -1,20 +1,24 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "keybinds.js"
-location: "L109"
+community: "WorldStorage.js"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/WorldStoragejs
 ---
 
 # .write()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-afterSave()]] - `calls` [EXTRACTED]
+- [[dot-allow()_1]] - `calls` [EXTRACTED]
+- [[dot-choose()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-fail()]] - `calls` [EXTRACTED]
+- [[dot-queue()]] - `calls` [EXTRACTED]
+- [[dot-writeOnce()]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

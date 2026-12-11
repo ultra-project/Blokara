@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-updateFournaise()]] - `indirect_call` [INFERRED]
-- [[echo()_1]] - `calls` [EXTRACTED]
+- [[echo()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]

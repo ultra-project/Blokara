@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "rampes.js"
+community: "Player"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesjs
+  - community/Player
 ---
 
 # .updatePole()
@@ -19,4 +19,4 @@ tags:
 - [[poleGrip()]] - `calls` [EXTRACTED]
 - [[slideVelocity()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesjs
+#graphify/code #graphify/EXTRACTED #community/Player

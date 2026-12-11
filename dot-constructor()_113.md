@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "offline.js"
-location: "L169"
+community: "Weather"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/Weather
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/Weather

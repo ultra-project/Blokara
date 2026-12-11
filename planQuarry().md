@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # planQuarry()
 
 ## Connections
 - [[hash2D()]] - `calls` [EXTRACTED]
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[nearVillage()]] - `calls` [EXTRACTED]
 - [[oreAt()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[structuresindex.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

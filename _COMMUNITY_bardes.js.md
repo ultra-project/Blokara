@@ -31,14 +31,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_stations.js]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_potionEffects.js]]
 - 1 edge to [[_COMMUNITY_dot-hurt]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
 - 1 edge to [[_COMMUNITY_morts-vivants.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_commerce.js]]
 - 1 edge to [[_COMMUNITY_faune.js]]
 - 1 edge to [[_COMMUNITY_ioanna.test.js]]

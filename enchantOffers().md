@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "stations.js"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/stationsjs
 ---
 
 # enchantOffers()
@@ -22,4 +22,4 @@ tags:
 - [[rollEnchants()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

@@ -12,7 +12,7 @@ tags:
 # blocks-behaviors.js
 
 ## Connections
-- [[B()_5]] - `contains` [EXTRACTED]
+- [[B()_6]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -26,9 +26,9 @@ tags:
 - [[NETHER_SOIL]] - `contains` [EXTRACTED]
 - [[NONE_1]] - `contains` [EXTRACTED]
 - [[OPPOSITE]] - `imports` [EXTRACTED]
-- [[SAND]] - `contains` [EXTRACTED]
+- [[SAND_1]] - `contains` [EXTRACTED]
 - [[SOIL]] - `contains` [EXTRACTED]
-- [[SOUL]] - `contains` [EXTRACTED]
+- [[SOUL_1]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `re_exports` [EXTRACTED]
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[connectedState()]] - `contains` [EXTRACTED]
 - [[connectionMask()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()_1]] - `contains` [EXTRACTED]
+- [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[currentWorld()]] - `contains` [EXTRACTED]
 - [[def()_7]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]

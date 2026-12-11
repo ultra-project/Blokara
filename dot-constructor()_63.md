@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L79"
+community: "Tutorial"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Tutorial
 ---
 
 # .constructor()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

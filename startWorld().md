@@ -12,8 +12,8 @@ tags:
 # startWorld()
 
 ## Connections
-- [[dot-hide()]] - `calls` [INFERRED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[dot-hide()_2]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[showLoading()]] - `calls` [EXTRACTED]
 - [[title]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
-location: "L3712"
+community: "mix"
+location: "L3995"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/mix
 ---
 
 # cheval_squelette()
@@ -18,4 +18,4 @@ tags:
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/mix

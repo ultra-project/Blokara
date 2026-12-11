@@ -12,7 +12,7 @@ tags:
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

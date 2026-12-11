@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PortalOpening"
+community: "portalOpening.js"
 location: "L758"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portalOpeningjs
 ---
 
 # .burnGold()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
-- [[smooth()_7]] - `calls` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

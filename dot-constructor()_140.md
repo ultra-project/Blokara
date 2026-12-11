@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "ItemEntity.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/ItemEntityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

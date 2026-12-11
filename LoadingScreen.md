@@ -12,9 +12,9 @@ tags:
 # LoadingScreen
 
 ## Connections
-- [[dot-constructor()_41]] - `method` [EXTRACTED]
-- [[dot-frame()_2]] - `method` [EXTRACTED]
-- [[dot-hide()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_61]] - `method` [EXTRACTED]
+- [[dot-frame()_1]] - `method` [EXTRACTED]
+- [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-nextTip()]] - `method` [EXTRACTED]
 - [[dot-onResize()]] - `method` [EXTRACTED]
 - [[dot-puff()_1]] - `method` [EXTRACTED]

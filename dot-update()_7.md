@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "DayCycle.js"
-location: "L61"
+community: "elytres.js"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/elytresjs
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/elytresjs

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-itemArc()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/itemArc

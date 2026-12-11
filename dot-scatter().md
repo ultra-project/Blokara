@@ -12,7 +12,7 @@ tags:
 # .scatter()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]

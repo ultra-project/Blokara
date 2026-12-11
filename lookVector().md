@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "Player.js"
+community: "elytres.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/elytresjs
 ---
 
 # lookVector()
@@ -15,4 +15,4 @@ tags:
 - [[elytres.js]] - `contains` [EXTRACTED]
 - [[glideStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/elytresjs

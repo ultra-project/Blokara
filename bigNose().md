@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "headPainter"
-location: "L3996"
+location: "L4301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[conjureur()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[pourfendeur()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 

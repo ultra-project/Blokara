@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "Throwables"
-location: "L43"
+community: "BeaconBeams"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/BeaconBeams
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

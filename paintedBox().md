@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "sampleFace"
+community: "grain"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/grain
 ---
 
 # paintedBox()
 
 ## Connections
 - [[dot-alloc()]] - `calls` [INFERRED]
-- [[dot-set()_6]] - `calls` [INFERRED]
-- [[grain()_2]] - `calls` [EXTRACTED]
+- [[dot-set()_5]] - `calls` [INFERRED]
+- [[grain()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/grain

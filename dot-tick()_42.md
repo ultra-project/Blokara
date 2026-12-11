@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Vehicle.js"
-location: "L56"
+community: "LucineGoal"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_50]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-pickIdle()]] - `calls` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
-location: "L3810"
+community: "mix"
+location: "L4115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/mix
 ---
 
 # lepisme()
@@ -17,4 +17,4 @@ tags:
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/mix

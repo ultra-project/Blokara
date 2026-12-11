@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-entrance()]] - `indirect_call` [INFERRED]
-- [[dot-impact()_3]] - `indirect_call` [INFERRED]
+- [[dot-impact()]] - `indirect_call` [INFERRED]
 - [[dot-onVictory()]] - `indirect_call` [INFERRED]
-- [[echo()_1]] - `calls` [EXTRACTED]
+- [[echo()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]

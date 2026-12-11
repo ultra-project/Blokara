@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-ville.test.js"
 type: "code"
-community: "EliseGenerator"
+community: "EliseGenerator.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/EliseGeneratorjs
 ---
 
 # plotsOf()
@@ -15,4 +15,4 @@ tags:
 - [[dot-plotOf()]] - `calls` [INFERRED]
 - [[elise-ville.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

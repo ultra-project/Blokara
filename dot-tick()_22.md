@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "LucineGoal"
-location: "L43"
+community: "Mob.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-roam()]] - `calls` [EXTRACTED]
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[StumpGoal]] - `method` [EXTRACTED]
+- [[isWatched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

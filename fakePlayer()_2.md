@@ -1,17 +1,18 @@
 ---
-source_file: "tests/abattage.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "treeFall.js"
-location: "L40"
+community: "BLOCK_DEFS"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/BLOCK_DEFS
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[abattage.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

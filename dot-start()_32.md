@@ -1,23 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L209"
+community: "fishing.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/fishingjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-close()_7]] - `calls` [EXTRACTED]
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-near()_6]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[hammerFrame()]] - `calls` [EXTRACTED]
-- [[timeline()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
+community: "drawBlockIcon"
 location: "L2355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/drawBlockIcon
 ---
 
 # drawBlock()
@@ -20,4 +20,4 @@ tags:
 - [[rgbArr()]] - `calls` [EXTRACTED]
 - [[texPixelA()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/drawBlockIcon

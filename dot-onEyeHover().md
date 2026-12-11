@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "passage.js"
+community: "PassageFX"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/PassageFX
 ---
 
 # .onEyeHover()
 
 ## Connections
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()]] - `calls` [EXTRACTED]
 - [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/PassageFX

@@ -12,7 +12,7 @@ tags:
 # leafBlade()
 
 ## Connections
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[beetSprite()]] - `calls` [EXTRACTED]
 - [[gourdSprite()]] - `calls` [EXTRACTED]
 - [[itemSprite()]] - `calls` [EXTRACTED]

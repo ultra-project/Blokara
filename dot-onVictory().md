@@ -12,17 +12,17 @@ tags:
 # .onVictory()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
-- [[dot-flash()]] - `calls` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-flash()_1]] - `calls` [EXTRACTED]
 - [[dot-later()_1]] - `calls` [EXTRACTED]
 - [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[dot-shake()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-sound()_1]] - `calls` [EXTRACTED]
 - [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
 - [[ioannaImpactSound()]] - `indirect_call` [INFERRED]
 - [[keyColors()]] - `calls` [EXTRACTED]
-- [[rnd()_16]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

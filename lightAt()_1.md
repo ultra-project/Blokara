@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nature.js"
 type: "code"
-community: "BLOCK"
+community: "simulation-hooks.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/simulation-hooksjs
 ---
 
 # lightAt()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nature.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

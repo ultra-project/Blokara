@@ -1,26 +1,26 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "SleepController"
+community: "fishing.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/fishingjs
 ---
 
 # SleepController
 
 ## Connections
-- [[dot-active()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_52]] - `method` [EXTRACTED]
+- [[dot-active()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_117]] - `method` [EXTRACTED]
 - [[dot-monsterNear()]] - `method` [EXTRACTED]
 - [[dot-say()]] - `method` [EXTRACTED]
-- [[dot-start()_8]] - `method` [EXTRACTED]
-- [[dot-update()_24]] - `method` [EXTRACTED]
+- [[dot-start()_32]] - `method` [EXTRACTED]
+- [[dot-update()_39]] - `method` [EXTRACTED]
 - [[dot-wake()]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/fishingjs

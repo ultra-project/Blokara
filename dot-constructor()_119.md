@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "discFX.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

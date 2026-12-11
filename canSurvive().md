@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "portal.js"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/portaljs
 ---
 
 # canSurvive()
@@ -36,4 +36,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

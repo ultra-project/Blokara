@@ -15,6 +15,6 @@ tags:
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[hexRgb()_1]] - `calls` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/particlesjs

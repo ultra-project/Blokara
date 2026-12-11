@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "BeaconBeams"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/BeaconBeams
 ---
 
 # .deactivate()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-shard()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

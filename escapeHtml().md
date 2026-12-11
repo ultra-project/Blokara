@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "commands.js"
+community: "itemName"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/itemName
 ---
 
 # escapeHtml()
@@ -17,4 +17,4 @@ tags:
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/itemName

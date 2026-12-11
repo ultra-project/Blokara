@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "water.test.js"
-location: "L23"
+community: "Mob.js"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watertestjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watertestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

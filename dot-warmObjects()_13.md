@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "PortalOpening"
-location: "L192"
+community: "WorkbenchAnimations"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/WorkbenchAnimations
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "buildModel"
-location: "L4830"
+location: "L5135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # warmModelTypes()
 
 ## Connections
-- [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]

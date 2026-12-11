@@ -12,7 +12,7 @@ tags:
 # .applyShape()
 
 ## Connections
-- [[dot-constructor()_111]] - `calls` [EXTRACTED]
+- [[dot-constructor()_72]] - `calls` [EXTRACTED]
 - [[dot-growUp()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 

@@ -1,24 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: ".get"
-location: "L22"
+community: "blockIndex"
+location: "L78"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/get
+  - graphify/EXTRACTED
+  - community/blockIndex
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-selectedStack()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[selectedStack()]] - `calls` [INFERRED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/get
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
+community: "elytres.js"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/elytresjs
 ---
 
 # .step()
@@ -16,7 +16,7 @@ tags:
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-ride()]] - `calls` [EXTRACTED]
 - [[dot-stopGliding()]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/elytresjs

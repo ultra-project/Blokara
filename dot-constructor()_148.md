@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "ChunkWriter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/saveFormat.js"
 type: "code"
-community: "SaveFile.js"
+community: "WorldStorage.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/WorldStoragejs
 ---
 
 # flatten()
@@ -16,4 +16,4 @@ tags:
 - [[packSave()]] - `calls` [EXTRACTED]
 - [[saveFormat.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "asie.test.js"
+community: "TerrainGenerator.js"
 location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/TerrainGeneratorjs
 ---
 
 # worldIO()
@@ -16,4 +16,4 @@ tags:
 - [[saplings.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

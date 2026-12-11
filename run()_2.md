@@ -1,18 +1,18 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "Throwables"
-location: "L20"
+community: "EntityManager"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [INFERRED]
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_28]] - `calls` [INFERRED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/EntityManager

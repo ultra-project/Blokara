@@ -1,18 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: ".constructor"
-location: "L13"
+community: "WorldStorage.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/WorldStoragejs
 ---
 
 # .onChange()
 
 ## Connections
-- [[dot-constructor()_53]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

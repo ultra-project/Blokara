@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "portal.js"
+community: "main.js"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/mainjs
 ---
 
 # completeArrival()
@@ -17,8 +17,8 @@ tags:
 - [[findNearbyPortal()]] - `calls` [EXTRACTED]
 - [[findPortalSite()]] - `calls` [EXTRACTED]
 - [[floorFrameAround()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[portalTypeOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/mainjs

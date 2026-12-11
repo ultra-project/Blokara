@@ -22,7 +22,7 @@ tags:
 - [[mobArmorModel.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[setup()_3]] - `contains` [EXTRACTED]
+- [[setup()]] - `contains` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 

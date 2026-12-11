@@ -1,12 +1,12 @@
 ---
 source_file: "tests/epreuves.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "withState"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/withState
 ---
 
 # fakePlayer()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[epreuves.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/withState

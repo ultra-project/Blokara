@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "disposeHeldItem"
-location: "L43"
+community: "trialFX.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/disposeHeldItem
+  - community/trialFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[stackExtra()]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/disposeHeldItem
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

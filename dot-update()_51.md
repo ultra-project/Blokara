@@ -1,26 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "PortalOpening"
-location: "L380"
+community: "TerrainMaterial.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-once()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [INFERRED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

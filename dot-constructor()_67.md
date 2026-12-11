@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L149"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

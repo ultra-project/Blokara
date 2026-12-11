@@ -1,8 +1,8 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
 community: "audio.test.js"
-location: "L213"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-sweep()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ioannaPortalOpening.js"
+community: "portalOpening.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/portalOpeningjs
 ---
 
 # ORB_COLORS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

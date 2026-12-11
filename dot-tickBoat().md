@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
-- [[dot-tick()_43]] - `calls` [EXTRACTED]
+- [[dot-tick()_48]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
-- [[clamp()_4]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "Weather.js"
+community: "simulation-hooks.js"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/simulation-hooksjs
 ---
 
 # isRainWatered()
@@ -17,4 +17,4 @@ tags:
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

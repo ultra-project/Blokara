@@ -1,20 +1,20 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "survie.test.js"
-location: "L37"
+community: "ioanna.test.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/ioannatestjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[makeWorld()_24]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[seeded()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

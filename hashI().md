@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "ramp"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ramp
 ---
 
 # hashI()
@@ -17,4 +17,4 @@ tags:
 - [[kelpSide()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ramp

@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "BeaconBeams"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/BeaconBeams
 ---
 
 # BeaconBeams
 
 ## Connections
 - [[dot-activate()]] - `method` [EXTRACTED]
-- [[dot-ambient()_1]] - `method` [EXTRACTED]
-- [[dot-buildRig()_1]] - `method` [EXTRACTED]
-- [[dot-burst()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_119]] - `method` [EXTRACTED]
+- [[dot-ambient()]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `method` [EXTRACTED]
+- [[dot-burst()]] - `method` [EXTRACTED]
+- [[dot-constructor()_31]] - `method` [EXTRACTED]
 - [[dot-deactivate()]] - `method` [EXTRACTED]
 - [[dot-launchRing()]] - `method` [EXTRACTED]
 - [[dot-powerUp()]] - `method` [EXTRACTED]
@@ -25,11 +25,11 @@ tags:
 - [[dot-shard()]] - `method` [EXTRACTED]
 - [[dot-suck()]] - `method` [EXTRACTED]
 - [[dot-tierSparks()]] - `method` [EXTRACTED]
-- [[dot-update()_41]] - `method` [EXTRACTED]
-- [[dot-updateRig()_1]] - `method` [EXTRACTED]
+- [[dot-update()_1]] - `method` [EXTRACTED]
+- [[dot-updateRig()]] - `method` [EXTRACTED]
 - [[dot-updateShards()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_11]] - `method` [EXTRACTED]
+- [[dot-warmObjects()]] - `method` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

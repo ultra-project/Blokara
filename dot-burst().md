@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L152"
+community: "BeaconBeams"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/BeaconBeams
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-update()_30]] - `calls` [EXTRACTED]
-- [[dot-worldDir()]] - `calls` [EXTRACTED]
-- [[dot-worldPoint()]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-powerUp()]] - `calls` [EXTRACTED]
+- [[dot-shard()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

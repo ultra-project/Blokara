@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "explosifs.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/blocksjs
 ---
 
 # Blast.js
@@ -22,7 +22,7 @@ tags:
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[RING_CACHE]] - `contains` [EXTRACTED]
-- [[SOLID_1]] - `imports` [EXTRACTED]
+- [[SOLID]] - `imports` [EXTRACTED]
 - [[VITRIFY]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -31,10 +31,10 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[explosives.js]] - `imports_from` [EXTRACTED]
-- [[keyOf()]] - `contains` [EXTRACTED]
-- [[now()]] - `contains` [EXTRACTED]
+- [[keyOf()_1]] - `contains` [EXTRACTED]
+- [[now()_1]] - `contains` [EXTRACTED]
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ringColumns()]] - `contains` [EXTRACTED]
 - [[vitrified()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

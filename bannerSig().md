@@ -12,7 +12,7 @@ tags:
 # bannerSig()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]

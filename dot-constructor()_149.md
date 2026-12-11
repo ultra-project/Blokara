@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "ExplosionFX"
-location: "L45"
+community: "ChunkWriter"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,22 +1,19 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "Throwables"
-location: "L162"
+community: "WeaponFX"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/WeaponFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

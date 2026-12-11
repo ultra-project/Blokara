@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "asie.test.js"
+community: "TerrainGenerator.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/TerrainGeneratorjs
 ---
 
 # SOILS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

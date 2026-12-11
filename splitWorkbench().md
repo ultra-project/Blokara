@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "blocks.js"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/blocksjs
 ---
 
 # splitWorkbench()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[buffer()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
+- [[buffer()_1]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[hammerBoxes()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

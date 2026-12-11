@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "water.test.js"
+community: "WaterfallFX"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watertestjs
+  - community/WaterfallFX
 ---
 
 # .emitWater()
 
 ## Connections
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watertestjs
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

@@ -12,7 +12,7 @@ tags:
 # ticks()
 
 ## Connections
-- [[dot-tick()_50]] - `calls` [INFERRED]
+- [[dot-tick()_28]] - `calls` [INFERRED]
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

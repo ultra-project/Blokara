@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/underground.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # room()
@@ -15,4 +15,4 @@ tags:
 - [[growGalleries()]] - `calls` [EXTRACTED]
 - [[underground.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

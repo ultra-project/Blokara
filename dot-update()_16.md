@@ -1,25 +1,35 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "TrialFX"
-location: "L219"
+community: ".update"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-glyph()]] - `calls` [EXTRACTED]
-- [[dot-push()]] - `calls` [INFERRED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[bassLevel()]] - `calls` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-drawVignette()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[breathSound()]] - `indirect_call` [INFERRED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[creepStepsSound()]] - `indirect_call` [INFERRED]
+- [[distantScreamSound()]] - `indirect_call` [INFERRED]
+- [[fearHeartSound()]] - `indirect_call` [INFERRED]
+- [[isScary()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[scratchSound()]] - `indirect_call` [INFERRED]
+- [[screamerAllowed()]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[stingerSound()]] - `indirect_call` [INFERRED]
+- [[threatLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/update

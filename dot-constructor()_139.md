@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "PortalOpening"
-location: "L178"
+community: "BlockReader"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ai.js"
-location: "L214"
+community: "portalOpening.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/portalOpeningjs
 ---
 
 # .start()
 
 ## Connections
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[dot-start()_24]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[floorRingOrder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -28,12 +28,12 @@ tags:
 - [[WaterSim]] - `contains` [EXTRACTED]
 - [[buildCells()]] - `contains` [EXTRACTED]
 - [[chargement.test.js]] - `imports_from` [EXTRACTED]
-- [[clamp01()_6]] - `contains` [EXTRACTED]
+- [[clamp01()_5]] - `contains` [EXTRACTED]
 - [[easeInOut()_1]] - `contains` [EXTRACTED]
 - [[intro.test.js]] - `imports_from` [EXTRACTED]
 - [[introGate()]] - `contains` [EXTRACTED]
 - [[phase()]] - `contains` [EXTRACTED]
 - [[rng()_3]] - `contains` [EXTRACTED]
-- [[smooth()_3]] - `contains` [EXTRACTED]
+- [[smooth()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

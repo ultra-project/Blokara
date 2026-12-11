@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "crafting.js"
+community: "voltite-machines.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/voltite-machinesjs
 ---
 
 # CAMPFIRE_COOK_TICKS
@@ -15,4 +15,4 @@ tags:
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

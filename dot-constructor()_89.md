@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "ai.js"
-location: "L180"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

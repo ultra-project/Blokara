@@ -1,21 +1,24 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L33"
+community: "TreeFalls"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/TreeFalls
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-after()_1]] - `calls` [EXTRACTED]
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
 - [[dot-impact()_3]] - `calls` [EXTRACTED]
-- [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

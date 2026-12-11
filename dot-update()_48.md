@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "keybinds.js"
-location: "L130"
+community: "BlockReader"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-advance()]] - `calls` [EXTRACTED]
+- [[Blast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

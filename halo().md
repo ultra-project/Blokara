@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "WorkbenchAnimations"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/WorkbenchAnimations
 ---
 
 # halo()
@@ -15,4 +15,4 @@ tags:
 - [[haloMaterial()_1]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

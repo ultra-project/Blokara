@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "survie.test.js"
-location: "L62"
+community: "frame"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/frame
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/frame

@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "Weather"
-location: "L584"
+community: "portalOpening.js"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/portalOpeningjs
 ---
 
 # .impact()
 
 ## Connections
-- [[dot-update()_2]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[ioannaImpactSound()]] - `indirect_call` [INFERRED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

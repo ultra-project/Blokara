@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "ItemPreview"
-location: "L14"
+community: "blockDecor.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/blockDecorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -12,7 +12,7 @@ tags:
 # .detach()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [INFERRED]
+- [[dot-clear()_4]] - `calls` [INFERRED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "BeaconBeams"
 location: "L529"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/BeaconBeams
 ---
 
 # .updateShards()
 
 ## Connections
-- [[dot-update()_41]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[easeIn()_1]] - `calls` [EXTRACTED]
+- [[easeIn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

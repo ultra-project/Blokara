@@ -1,12 +1,12 @@
 ---
 source_file: "tests/attelage.test.js"
 type: "code"
-community: "BLOCK"
+community: "BLOCK_DEFS"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/BLOCK_DEFS
 ---
 
 # makeManager()
@@ -15,7 +15,7 @@ tags:
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_18]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[makeWorld()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

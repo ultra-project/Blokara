@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "constants.js"
-location: "L52"
+community: "EntityManager"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_28]] - `calls` [INFERRED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

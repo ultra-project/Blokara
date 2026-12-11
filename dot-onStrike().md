@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "WeatherState"
+community: "Weather"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/Weather
 ---
 
 # .onStrike()
 
 ## Connections
-- [[dot-constructor()_9]] - `calls` [INFERRED]
+- [[dot-constructor()_115]] - `calls` [INFERRED]
 - [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/Weather

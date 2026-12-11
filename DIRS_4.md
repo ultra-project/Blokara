@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/railing.js"
+source_file: "src/world/structures/underground.js"
 type: "code"
-community: "railing.js"
-location: "L26"
+community: "mulberry32"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/mulberry32
 ---
 
 # DIRS
 
 ## Connections
-- [[railing.js]] - `contains` [EXTRACTED]
+- [[underground.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

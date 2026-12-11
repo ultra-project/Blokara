@@ -12,9 +12,9 @@ tags:
 # .throwPotion()
 
 ## Connections
-- [[dot-constructor()_31]] - `calls` [EXTRACTED]
+- [[dot-constructor()_58]] - `calls` [EXTRACTED]
 - [[dot-mesh()]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

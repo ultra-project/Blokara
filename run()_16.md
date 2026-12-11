@@ -1,18 +1,18 @@
 ---
-source_file: "tests/quality.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "Quality.js"
-location: "L35"
+community: "passage.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/passagejs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_58]] - `calls` [INFERRED]
-- [[quality.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[tickPassage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

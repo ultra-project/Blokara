@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player.js"
+community: "Vitals"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Vitals
 ---
 
 # .effectLevel()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

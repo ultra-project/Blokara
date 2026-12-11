@@ -12,7 +12,7 @@ tags:
 # growFruit()
 
 ## Connections
-- [[keyAt()_1]] - `calls` [EXTRACTED]
+- [[keyAt()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 

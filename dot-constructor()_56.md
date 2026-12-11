@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "texTile"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/texTile
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/texTile

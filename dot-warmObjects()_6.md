@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "passage.js"
-location: "L299"
+community: "portalOpening.js"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/portalOpeningjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

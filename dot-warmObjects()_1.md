@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L166"
+community: "treeFall.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/treeFalljs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[dot-prime()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[terrainGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

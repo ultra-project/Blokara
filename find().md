@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "BLOCK"
+community: "TerrainGenerator.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/TerrainGeneratorjs
 ---
 
 # find()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

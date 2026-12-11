@@ -1,25 +1,25 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # .onFell()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[dot-near()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[buildTreeMesh()]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[isTreeLog()]] - `calls` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_18]] - `calls` [EXTRACTED]
 - [[tipModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

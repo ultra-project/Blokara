@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "TrialFX"
-location: "L401"
+community: "Throwables"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/Throwables
 ---
 
 # .dispose()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/Throwables

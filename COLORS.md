@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "SHAPE"
-location: "L12"
+community: "BLOCK_DEFS"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/BLOCK_DEFS
 ---
 
 # COLORS
 
 ## Connections
-- [[mobArmorFX.js]] - `contains` [EXTRACTED]
+- [[sacs-livres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

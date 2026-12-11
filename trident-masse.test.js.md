@@ -1,19 +1,19 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "Player.js"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/TerrainGeneratorjs
 ---
 
 # trident-masse.test.js
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_8]] - `contains` [EXTRACTED]
+- [[addEventListener()_7]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `dynamic_import` [EXTRACTED]
 - [[enchanting.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
@@ -31,6 +31,6 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tick()]] - `contains` [EXTRACTED]
 - [[trident.js]] - `dynamic_import` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

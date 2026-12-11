@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "TerrainMaterial.js"
 location: "L745"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/TerrainMaterialjs
 ---
 
 # texAlpha()
@@ -17,4 +17,4 @@ tags:
 - [[texPixelA()]] - `calls` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

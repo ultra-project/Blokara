@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
-location: "L2764"
+community: "rgb"
+location: "L3047"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/rgb
 ---
 
 # engoulevent()
@@ -17,4 +17,4 @@ tags:
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/rgb

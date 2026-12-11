@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "music.js"
+community: "offline.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/offlinejs
 ---
 
 # wave()
@@ -18,4 +18,4 @@ tags:
 - [[shared()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

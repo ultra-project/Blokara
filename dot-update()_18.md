@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "WaterMaterial.js"
-location: "L66"
+community: "Tutorial"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/Tutorial
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ioannaPortalOpening.js"
+community: "portalOpening.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/portalOpeningjs
 ---
 
 # orbPosition()
@@ -15,7 +15,7 @@ tags:
 - [[dot-orbs()]] - `calls` [EXTRACTED]
 - [[igniteTime()]] - `calls` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
-- [[phase()_2]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

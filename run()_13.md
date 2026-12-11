@@ -1,18 +1,17 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "EntityManager"
-location: "L73"
+community: "portal.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/portaljs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_50]] - `calls` [INFERRED]
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/portaljs

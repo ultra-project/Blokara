@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L516"
+community: "Weather"
+location: "L828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/Weather
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Weather

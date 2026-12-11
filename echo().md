@@ -1,20 +1,24 @@
 ---
-source_file: "src/audio/fearSounds.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "frissons.js"
-location: "L62"
+community: "offline.js"
+location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/offlinejs
 ---
 
 # echo()
 
 ## Connections
-- [[distantScreamSound()]] - `calls` [EXTRACTED]
-- [[fearSounds.js]] - `contains` [EXTRACTED]
-- [[filter()]] - `calls` [EXTRACTED]
-- [[screamSound()]] - `calls` [EXTRACTED]
+- [[bigExplosionSound()]] - `calls` [EXTRACTED]
+- [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[gavelSlamSound()]] - `calls` [EXTRACTED]
+- [[ioannaChimeSound()]] - `calls` [EXTRACTED]
+- [[ioannaImpactSound()]] - `calls` [EXTRACTED]
+- [[portalBlastSound()]] - `calls` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
+- [[whistleNoteSound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

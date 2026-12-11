@@ -1,25 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Weather"
-location: "L643"
+community: "ChestAnimations"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
-- [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[dot-measureOpen()]] - `calls` [EXTRACTED]
-- [[dot-precipAt()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[dot-updateHeights()]] - `calls` [EXTRACTED]
-- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: ".respawnPosition"
-location: "L9"
+community: "BannerCloth"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/respawnPosition
+  - community/BannerCloth
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/respawnPosition
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

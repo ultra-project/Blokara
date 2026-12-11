@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/rle.js"
 type: "code"
-community: "blocks.js"
+community: "WorldStorage.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/WorldStoragejs
 ---
 
 # rleEncode()
@@ -17,4 +17,4 @@ tags:
 - [[rle.js]] - `contains` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

@@ -12,7 +12,7 @@ tags:
 # withEdge()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[placeRailing()]] - `calls` [EXTRACTED]
 - [[railingEdges()]] - `calls` [EXTRACTED]
 - [[rampes-escalier.test.js]] - `calls` [EXTRACTED]

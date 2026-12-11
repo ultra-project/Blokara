@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L240"
+community: "explosionFX.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

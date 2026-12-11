@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/weaponFX.js"
 type: "code"
-community: "WeaponFX"
+community: "SHAPE"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/SHAPE
 ---
 
 # STEEL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/SHAPE

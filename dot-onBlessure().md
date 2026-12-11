@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-later()]] - `calls` [EXTRACTED]
-- [[dot-near()_4]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

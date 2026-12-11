@@ -1,27 +1,23 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L101"
+community: "blockIndex"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/blockIndex
 ---
 
 # .update()
 
 ## Connections
-- [[dot-baseDetail()]] - `calls` [EXTRACTED]
-- [[dot-bloop()]] - `calls` [EXTRACTED]
-- [[dot-carried()]] - `calls` [EXTRACTED]
-- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
-- [[dot-columnBubble()]] - `calls` [EXTRACTED]
-- [[dot-refresh()_1]] - `calls` [EXTRACTED]
-- [[dot-soulBubble()]] - `calls` [EXTRACTED]
-- [[dot-soulWisp()]] - `calls` [EXTRACTED]
-- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
-- [[BubbleColumnFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

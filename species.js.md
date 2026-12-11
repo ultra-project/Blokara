@@ -39,6 +39,7 @@ tags:
 - [[VARIANTS]] - `contains` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[canMate()]] - `contains` [EXTRACTED]
+- [[cheval-3d.test.js]] - `imports_from` [EXTRACTED]
 - [[climateOf()]] - `contains` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # .die()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-hurt()]] - `calls` [EXTRACTED]
 - [[dot-stopAll()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]

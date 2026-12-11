@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Menus.js"
+community: "frame"
 location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/frame
 ---
 
 # .setProgress()
 
 ## Connections
 - [[TitleScreen]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/frame

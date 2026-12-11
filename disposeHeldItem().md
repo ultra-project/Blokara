@@ -1,29 +1,29 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "disposeHeldItem"
+community: "ItemEntity.js"
 location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/disposeHeldItem
+  - community/ItemEntityjs
 ---
 
 # disposeHeldItem()
 
 ## Connections
 - [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-clear()_2]] - `calls` [EXTRACTED]
-- [[dot-dispose()_9]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
+- [[dot-clear()_9]] - `calls` [EXTRACTED]
+- [[dot-dispose()]] - `calls` [EXTRACTED]
 - [[dot-dispose()_5]] - `calls` [EXTRACTED]
-- [[dot-dispose()_12]] - `calls` [EXTRACTED]
-- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-dispose()_14]] - `calls` [EXTRACTED]
+- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/disposeHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

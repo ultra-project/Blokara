@@ -1,34 +1,39 @@
 ---
 type: community
-members: 34
+members: 42
 ---
 
 # rgb
 
-**Members:** 34 nodes
+**Members:** 42 nodes
 
 ## Members
 - [[abeille()]] - code - src/entity/models.js
 - [[ane()]] - code - src/entity/models.js
 - [[axolotl()]] - code - src/entity/models.js
+- [[baudroie()]] - code - src/entity/models.js
+- [[biped()]] - code - src/entity/models.js
+- [[bonhomme_givre()]] - code - src/entity/models.js
+- [[boule_feu()]] - code - src/entity/models.js
 - [[cerf()]] - code - src/entity/models.js
 - [[chat()]] - code - src/entity/models.js
 - [[chauve_souris()]] - code - src/entity/models.js
 - [[chevre()]] - code - src/entity/models.js
 - [[dauphin()]] - code - src/entity/models.js
+- [[engoulevent()]] - code - src/entity/models.js
 - [[eyes()]] - code - src/entity/models.js
+- [[flambeur()]] - code - src/entity/models.js
 - [[fleche()]] - code - src/entity/models.js
 - [[fouisseur()]] - code - src/entity/models.js
+- [[glow()]] - code - src/entity/models.js
 - [[grenouille()]] - code - src/entity/models.js
+- [[groinard_zombifie()]] - code - src/entity/models.js
 - [[herisson()]] - code - src/entity/models.js
-- [[lama()]] - code - src/entity/models.js
-- [[lama_marchand()]] - code - src/entity/models.js
 - [[lapin()]] - code - src/entity/models.js
 - [[loup()]] - code - src/entity/models.js
+- [[lucine()]] - code - src/entity/models.js
+- [[meduse()]] - code - src/entity/models.js
 - [[mule()]] - code - src/entity/models.js
-- [[nautile()]] - code - src/entity/models.js
-- [[nautileModel()]] - code - src/entity/models.js
-- [[nautile_zombie()]] - code - src/entity/models.js
 - [[ocelot()]] - code - src/entity/models.js
 - [[orque()]] - code - src/entity/models.js
 - [[ours_polaire()]] - code - src/entity/models.js
@@ -40,6 +45,9 @@ members: 34
 - [[renard()]] - code - src/entity/models.js
 - [[requin()]] - code - src/entity/models.js
 - [[rgb()_1]] - code - src/entity/models.js
+- [[rodeur()]] - code - src/entity/models.js
+- [[sentinelle()]] - code - src/entity/models.js
+- [[squelette_fletri()]] - code - src/entity/models.js
 - [[tatou()]] - code - src/entity/models.js
 - [[tetard()]] - code - src/entity/models.js
 
@@ -51,17 +59,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_models.js]]
-- 39 edges to [[_COMMUNITY_vnoise]]
-- 28 edges to [[_COMMUNITY_mul]]
-- 20 edges to [[_COMMUNITY_mix]]
-- 17 edges to [[_COMMUNITY_headPainter]]
-- 15 edges to [[_COMMUNITY_retintAll]]
-- 1 edge to [[_COMMUNITY_ai.js]]
+- 49 edges to [[_COMMUNITY_models.js]]
+- 42 edges to [[_COMMUNITY_vnoise]]
+- 32 edges to [[_COMMUNITY_mul]]
+- 31 edges to [[_COMMUNITY_mix]]
+- 18 edges to [[_COMMUNITY_headPainter]]
+- 3 edges to [[_COMMUNITY_grain]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
 - [[rgb()_1]] - degree 129, connects to 6 communities
 - [[cerf()]] - degree 6, connects to 4 communities
 - [[chevre()]] - degree 6, connects to 4 communities
 - [[mule()]] - degree 6, connects to 4 communities
-- [[quadAnimal()]] - degree 16, connects to 3 communities
+- [[quadAnimal()]] - degree 15, connects to 3 communities

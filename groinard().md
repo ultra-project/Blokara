@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "mix"
 location: "L1158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/mix
 ---
 
 # groinard()
@@ -18,4 +18,4 @@ tags:
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/mix

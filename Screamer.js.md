@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[buildScreamerFace()]] - `contains` [EXTRACTED]
-- [[clamp()_3]] - `contains` [EXTRACTED]
+- [[clamp()_4]] - `contains` [EXTRACTED]
 - [[composeScreamer()]] - `contains` [EXTRACTED]
-- [[easeOut()_1]] - `contains` [EXTRACTED]
+- [[easeOut()_3]] - `contains` [EXTRACTED]
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
-- [[hash()_8]] - `contains` [EXTRACTED]
+- [[hash()_11]] - `contains` [EXTRACTED]
 - [[showScreamer()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

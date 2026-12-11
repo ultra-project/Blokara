@@ -1,18 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/player.test.js"
 type: "code"
-community: "survie.test.js"
-location: "L38"
+community: "armorModel.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/armorModeljs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[platform()_1]] - `calls` [EXTRACTED]
+- [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

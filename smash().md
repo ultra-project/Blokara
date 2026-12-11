@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "Player.js"
+community: "trident.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/tridentjs
 ---
 
 # smash()
@@ -19,4 +19,4 @@ tags:
 - [[smashBonus()]] - `calls` [EXTRACTED]
 - [[windBurstHeight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

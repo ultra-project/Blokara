@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
-location: "L2624"
+community: "rgb"
+location: "L2907"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/rgb
 ---
 
 # sentinelle()
@@ -15,8 +15,8 @@ tags:
 - [[biped()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/rgb

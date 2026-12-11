@@ -12,7 +12,7 @@ tags:
 # ease()
 
 ## Connections
-- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-pose()_1]] - `calls` [EXTRACTED]
 - [[dot-poseItems()]] - `calls` [EXTRACTED]
 - [[dot-poseWorkItem()]] - `calls` [EXTRACTED]
 - [[dot-stepGrindstone()]] - `calls` [EXTRACTED]

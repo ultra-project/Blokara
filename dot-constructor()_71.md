@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "SaveFile.js"
-location: "L30"
+community: ".constructor"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/constructor
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/constructor

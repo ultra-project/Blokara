@@ -8,8 +8,8 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-constructor()_55]] - code - src/ui/SurvivalHud.js
-- [[dot-update()_27]] - code - src/ui/SurvivalHud.js
+- [[dot-constructor()_84]] - code - src/ui/SurvivalHud.js
+- [[dot-update()_24]] - code - src/ui/SurvivalHud.js
 - [[ROMAN]] - code - src/gameplay/potions.js
 - [[SurvivalHud]] - code - src/ui/SurvivalHud.js
 - [[SurvivalHud.js]] - code - src/ui/SurvivalHud.js
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 

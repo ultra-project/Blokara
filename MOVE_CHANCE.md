@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "profondeurs.js"
+community: "specials.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/specialsjs
 ---
 
 # MOVE_CHANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/specialsjs

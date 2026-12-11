@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "BlockReader"
-location: "L88"
+community: "blockIndex"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/blockIndex
 ---
 
 # .ready()
 
 ## Connections
-- [[dot-_load()]] - `calls` [EXTRACTED]
-- [[dot-issueWarrant()]] - `calls` [INFERRED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -9,16 +9,16 @@ members: 17
 
 ## Members
 - [[dot-active()_1]] - code - src/gameplay/achievements.js
-- [[dot-add()_1]] - code - src/gameplay/achievements.js
+- [[dot-add()_2]] - code - src/gameplay/achievements.js
 - [[dot-checkItem()]] - code - src/gameplay/achievements.js
-- [[dot-constructor()_19]] - code - src/gameplay/achievements.js
-- [[dot-count()]] - code - src/gameplay/achievements.js
+- [[dot-constructor()_44]] - code - src/gameplay/achievements.js
+- [[dot-count()_3]] - code - src/gameplay/achievements.js
 - [[dot-has()]] - code - src/gameplay/achievements.js
 - [[dot-onUnlock()_1]] - code - src/gameplay/achievements.js
 - [[dot-ratio()]] - code - src/gameplay/achievements.js
 - [[dot-save()_1]] - code - src/gameplay/achievements.js
-- [[dot-set()_4]] - code - src/gameplay/achievements.js
-- [[dot-tick()]] - code - src/gameplay/achievements.js
+- [[dot-set()_2]] - code - src/gameplay/achievements.js
+- [[dot-tick()_31]] - code - src/gameplay/achievements.js
 - [[dot-total()]] - code - src/gameplay/achievements.js
 - [[dot-unlock()]] - code - src/gameplay/achievements.js
 - [[dot-value()]] - code - src/gameplay/achievements.js

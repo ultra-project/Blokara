@@ -1,19 +1,23 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "PotionFX"
-location: "L356"
+community: "fishing.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/fishingjs

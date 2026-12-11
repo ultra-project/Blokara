@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "TrialFX"
-location: "L194"
+community: "explosionFX.js"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/explosionFXjs
 ---
 
 # .wave()
 
 ## Connections
-- [[dot-start()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

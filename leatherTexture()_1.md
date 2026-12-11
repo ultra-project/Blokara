@@ -12,8 +12,8 @@ tags:
 # leatherTexture()
 
 ## Connections
-- [[dot-constructor()_20]] - `calls` [EXTRACTED]
+- [[dot-constructor()_45]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_1]] - `calls` [EXTRACTED]
+- [[rng()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

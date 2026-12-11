@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "portalOpening.js"
-location: "L46"
+community: "shellBoxes.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/shellBoxesjs
 ---
 
 # easeOutBack()
 
 ## Connections
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
-- [[portalOpening.test.js]] - `imports` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

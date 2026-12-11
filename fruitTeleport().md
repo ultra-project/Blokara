@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[passage.js]] - `contains` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
-- [[solidAt()_1]] - `calls` [EXTRACTED]
+- [[solidAt()_2]] - `calls` [EXTRACTED]
 - [[teleport()]] - `calls` [EXTRACTED]
 - [[tickPassage()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/recipeBook.js"
 type: "code"
-community: "commands.js"
+community: "itemName"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/itemName
 ---
 
 # craftingSteps()
@@ -19,4 +19,4 @@ tags:
 - [[recipeBook.test.js]] - `imports` [EXTRACTED]
 - [[recipesFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/itemName

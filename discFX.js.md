@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/discFX.js"
 type: "code"
-community: "TrialFX"
+community: "discFX.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/discFXjs
 ---
 
 # discFX.js
@@ -27,18 +27,18 @@ tags:
 - [[PALE]] - `contains` [EXTRACTED]
 - [[PINK]] - `contains` [EXTRACTED]
 - [[UP]] - `contains` [EXTRACTED]
-- [[WHITE_1]] - `contains` [EXTRACTED]
+- [[WHITE]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[bandLevels()]] - `contains` [EXTRACTED]
 - [[bassLevel()]] - `contains` [EXTRACTED]
-- [[clamp01()_4]] - `contains` [EXTRACTED]
+- [[clamp01()_11]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[iconMasks.js]] - `imports_from` [EXTRACTED]
-- [[mix()_3]] - `contains` [EXTRACTED]
+- [[mix()_4]] - `contains` [EXTRACTED]
 - [[popIn()]] - `contains` [EXTRACTED]
-- [[rnd()_5]] - `contains` [EXTRACTED]
-- [[shadedCube()]] - `contains` [EXTRACTED]
+- [[rnd()_14]] - `contains` [EXTRACTED]
+- [[shadedCube()_1]] - `contains` [EXTRACTED]
 - [[squarePath()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

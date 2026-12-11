@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L299"
+community: "IoannaFX"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/IoannaFX
 ---
 
 # .beam()
 
 ## Connections
-- [[dot-update()_52]] - `calls` [EXTRACTED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[phase()_2]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[dot-addMesh()]] - `calls` [EXTRACTED]
+- [[dot-material()]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

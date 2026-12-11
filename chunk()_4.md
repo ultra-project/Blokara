@@ -1,12 +1,12 @@
 ---
 source_file: "tests/pyramides.test.js"
 type: "code"
-community: "asie.test.js"
+community: "TerrainGenerator.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/TerrainGeneratorjs
 ---
 
 # chunk()
@@ -16,4 +16,4 @@ tags:
 - [[at()_2]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

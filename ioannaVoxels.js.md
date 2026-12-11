@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[MASKS_OBJETS]] - `imports` [EXTRACTED]
-- [[cache_5]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[cache_1]] - `contains` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[hexRgb()_2]] - `contains` [EXTRACTED]
 - [[iconMasks.js]] - `imports_from` [EXTRACTED]
@@ -23,8 +23,8 @@ tags:
 - [[ioannaItemGeometry()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[keyVoxelGeometry()]] - `contains` [EXTRACTED]
-- [[mix()_4]] - `contains` [EXTRACTED]
-- [[mul()_3]] - `contains` [EXTRACTED]
+- [[mix()_1]] - `contains` [EXTRACTED]
+- [[mul()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelGeometry()]] - `contains` [EXTRACTED]
 - [[wandVoxelGeometry()]] - `contains` [EXTRACTED]

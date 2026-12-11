@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L209"
+community: "LucineGoal"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-give()]] - `calls` [EXTRACTED]
-- [[dot-plan()]] - `calls` [EXTRACTED]
-- [[dot-speed()]] - `calls` [EXTRACTED]
-- [[dot-take()]] - `calls` [EXTRACTED]
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

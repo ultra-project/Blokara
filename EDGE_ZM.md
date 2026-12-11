@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "constants.js"
+community: "blockIndex"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blockIndex
 ---
 
 # EDGE_ZM
@@ -15,4 +15,4 @@ tags:
 - [[World.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

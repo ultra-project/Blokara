@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "buildModel"
-location: "L4841"
+location: "L5146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,9 +16,9 @@ tags:
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
 - [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_135]] - `calls` [EXTRACTED]
-- [[dot-constructor()_126]] - `calls` [EXTRACTED]
-- [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_144]] - `calls` [EXTRACTED]
+- [[dot-constructor()_140]] - `calls` [EXTRACTED]
+- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[dot-syncMini()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
@@ -28,6 +28,7 @@ tags:
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[Vehicle.js]] - `imports` [EXTRACTED]
+- [[cheval-3d.test.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]

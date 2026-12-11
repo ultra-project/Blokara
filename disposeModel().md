@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "getItem"
-location: "L4877"
+location: "L5182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # disposeModel()
 
 ## Connections
-- [[dot-clear()_2]] - `calls` [EXTRACTED]
+- [[dot-clear()_9]] - `calls` [EXTRACTED]
 - [[dot-detach()_3]] - `calls` [EXTRACTED]
 - [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[dot-detach()]] - `calls` [EXTRACTED]
@@ -22,6 +22,7 @@ tags:
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[Vehicle.js]] - `imports` [EXTRACTED]
+- [[cheval-3d.test.js]] - `imports` [EXTRACTED]
 - [[clearSkulls()]] - `calls` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]

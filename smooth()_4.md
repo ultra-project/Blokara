@@ -1,20 +1,23 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "frissons.js"
-location: "L33"
+community: "portalOpening.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/portalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-update()_34]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
+- [[dot-actor()]] - `calls` [EXTRACTED]
+- [[dot-beam()]] - `calls` [EXTRACTED]
+- [[dot-camera()]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[orbPosition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

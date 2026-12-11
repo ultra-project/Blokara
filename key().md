@@ -1,18 +1,20 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "constants.js"
-location: "L41"
+community: "withState"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/withState
 ---
 
 # key()
 
 ## Connections
-- [[count()]] - `calls` [EXTRACTED]
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
+- [[setTrialState()]] - `calls` [EXTRACTED]
+- [[tickTrials()]] - `calls` [EXTRACTED]
+- [[tickVaults()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/withState

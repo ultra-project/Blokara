@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L277"
+community: "PotionFX"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/PotionFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-playerEffects()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

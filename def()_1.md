@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "mobilier.js"
-location: "L20"
+community: "rampesEscalier.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/rampesEscalierjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()]] - `calls` [EXTRACTED]
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[free()]] - `calls` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `contains` [EXTRACTED]
+- [[sameRailing()]] - `calls` [EXTRACTED]
+- [[strips()]] - `calls` [EXTRACTED]
+- [[withEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "constants.js"
-location: "L83"
+community: "portalOpening.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/portalOpeningjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [INFERRED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[setPortalOpener()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[hexRGB()_3]] - `calls` [EXTRACTED]
-- [[mul()_4]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]

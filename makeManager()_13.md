@@ -1,20 +1,18 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L63"
+community: "EntityManager.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/EntityManagerjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_10]] - `calls` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

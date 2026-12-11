@@ -12,7 +12,7 @@ tags:
 # .features()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
 - [[dot-featureOf()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # sameRailing()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[placeRailing()]] - `calls` [EXTRACTED]
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]
 

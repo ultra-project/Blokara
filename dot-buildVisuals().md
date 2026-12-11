@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "PortalOpening"
-location: "L253"
+community: "portalOpening.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portalOpeningjs
 ---
 
 # .buildVisuals()
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_13]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-start()_23]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: ".step"
-location: "L288"
+community: "ParticleSystem"
+location: "L2168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

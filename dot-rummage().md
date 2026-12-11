@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "chestAnimations.js"
+community: "ChestAnimations"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/ChestAnimations
 ---
 
 # .rummage()
@@ -15,4 +15,4 @@ tags:
 - [[dot-sparkle()]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "crafting.js"
-location: "L21"
+community: "voltite-machines.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/voltite-machinesjs
 ---
 
 # def()
 
 ## Connections
-- [[cauldronUse()]] - `calls` [EXTRACTED]
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[isCampfire()]] - `calls` [EXTRACTED]
-- [[solidBoxes()]] - `calls` [EXTRACTED]
+- [[boxes()_1]] - `calls` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

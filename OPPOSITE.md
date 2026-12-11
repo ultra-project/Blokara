@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mobilier.js"
+community: "voltite-machines.js"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/voltite-machinesjs
 ---
 
 # OPPOSITE
@@ -21,4 +21,4 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[rampesEscalier.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

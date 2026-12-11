@@ -15,10 +15,10 @@ tags:
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[hexRGB()_3]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
-- [[mul()_4]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
-- [[px()]] - `calls` [EXTRACTED]
+- [[px()_1]] - `calls` [EXTRACTED]
 - [[trimAt()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

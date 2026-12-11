@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()_4]] - `contains` [EXTRACTED]
+- [[B()_5]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -89,7 +89,7 @@ tags:
 - [[plateSeen]] - `contains` [EXTRACTED]
 - [[plateTick()]] - `indirect_call` [INFERRED]
 - [[playNote()]] - `contains` [EXTRACTED]
-- [[posKey()]] - `contains` [EXTRACTED]
+- [[posKey()_1]] - `contains` [EXTRACTED]
 - [[powerFrom()]] - `contains` [EXTRACTED]
 - [[pressPlate()]] - `contains` [EXTRACTED]
 - [[pushEntities()]] - `contains` [EXTRACTED]

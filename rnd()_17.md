@@ -1,25 +1,27 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "PortalOpening"
-location: "L47"
+community: "IoannaFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/IoannaFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-burnFrame()]] - `calls` [EXTRACTED]
-- [[dot-burnGold()]] - `calls` [EXTRACTED]
-- [[dot-geyser()]] - `calls` [EXTRACTED]
-- [[dot-impactElise()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-entrance()]] - `calls` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onKey()]] - `calls` [EXTRACTED]
+- [[dot-onPop()]] - `calls` [EXTRACTED]
+- [[dot-onVictory()]] - `calls` [EXTRACTED]
+- [[dot-onWhistle()]] - `calls` [EXTRACTED]
+- [[dot-onWindup()]] - `calls` [EXTRACTED]
+- [[dot-update()_53]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[ioannaFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

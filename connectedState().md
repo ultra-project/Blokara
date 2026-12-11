@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "mesher.js"
+community: "blocks-behaviors.js"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocks-behaviorsjs
 ---
 
 # connectedState()
@@ -18,4 +18,4 @@ tags:
 - [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

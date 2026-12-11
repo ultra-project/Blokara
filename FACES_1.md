@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "models.js"
-location: "L87"
+community: "mesher.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/mesherjs
 ---
 
 # FACES
 
 ## Connections
-- [[models.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

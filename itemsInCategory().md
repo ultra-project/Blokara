@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "getItem"
+community: "explosifs.test.js"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/explosifstestjs
 ---
 
 # itemsInCategory()
@@ -19,4 +19,4 @@ tags:
 - [[itemCategory()]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

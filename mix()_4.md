@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/ioannaVoxels.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "ioannaVoxels.js"
-location: "L24"
+community: "discFX.js"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/discFXjs
 ---
 
 # mix()
 
 ## Connections
-- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
-- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

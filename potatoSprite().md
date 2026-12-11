@@ -12,11 +12,11 @@ tags:
 # potatoSprite()
 
 ## Connections
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[WORKBENCH_ROLE]] - `calls` [EXTRACTED]
 - [[cropSprite()]] - `calls` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
-- [[hex()_3]] - `calls` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[leafBlade()_1]] - `calls` [EXTRACTED]
 - [[mixc()]] - `calls` [EXTRACTED]

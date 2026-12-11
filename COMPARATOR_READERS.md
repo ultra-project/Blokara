@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "crafting.js"
+community: "voltite-machines.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/voltite-machinesjs
 ---
 
 # COMPARATOR_READERS
@@ -15,4 +15,4 @@ tags:
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

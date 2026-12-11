@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "disposeHeldItem"
+community: "ItemEntity.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/disposeHeldItem
+  - community/ItemEntityjs
 ---
 
 # round2()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [EXTRACTED]
+- [[dot-serialize()_10]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/disposeHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

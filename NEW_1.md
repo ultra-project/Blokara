@@ -1,8 +1,8 @@
 ---
-source_file: "tests/deco.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
 community: "getItem"
-location: "L19"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # NEW
 
 ## Connections
-- [[deco.test.js]] - `contains` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

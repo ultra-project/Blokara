@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ioannaPortalOpening.js"
+community: "portalOpening.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/portalOpeningjs
 ---
 
 # ioannaPortalOpening.js
@@ -20,7 +20,7 @@ tags:
 - [[ORB_COLORS]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
 - [[animateModel()]] - `imports` [EXTRACTED]
-- [[clamp01()_10]] - `contains` [EXTRACTED]
+- [[clamp01()_6]] - `contains` [EXTRACTED]
 - [[floorRingOrder()]] - `contains` [EXTRACTED]
 - [[igniteTime()]] - `contains` [EXTRACTED]
 - [[ioanna.test.js]] - `imports_from` [EXTRACTED]
@@ -30,13 +30,13 @@ tags:
 - [[openFrame()]] - `imports` [EXTRACTED]
 - [[orbPosition()]] - `contains` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[phase()_2]] - `contains` [EXTRACTED]
+- [[phase()_1]] - `contains` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_18]] - `contains` [EXTRACTED]
-- [[smooth()_8]] - `contains` [EXTRACTED]
+- [[rnd()_9]] - `contains` [EXTRACTED]
+- [[smooth()_4]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[whistleNoteSound()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

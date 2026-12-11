@@ -15,8 +15,8 @@ tags:
 - [[dot-blastHit()]] - `calls` [EXTRACTED]
 - [[dot-explodeKind()]] - `calls` [EXTRACTED]
 - [[dot-explodeMob()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_1]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

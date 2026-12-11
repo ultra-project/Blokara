@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "crafting.js"
-location: "L101"
+community: "leashes.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/leashesjs
 ---
 
 # drop()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[swapHeld()]] - `calls` [EXTRACTED]
+- [[attelage.js]] - `contains` [EXTRACTED]
+- [[snapLeash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/leashesjs

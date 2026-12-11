@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "ai.js"
-location: "L286"
+community: "StriderGoal"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/StriderGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[DivaGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

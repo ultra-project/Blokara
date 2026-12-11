@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "TrialFX"
-location: "L408"
+community: "mannequins.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/mannequinsjs
 ---
 
 # mix()
 
 ## Connections
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

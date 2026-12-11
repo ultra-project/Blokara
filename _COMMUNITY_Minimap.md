@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-constructor()_48]] - code - src/ui/Minimap.js
+- [[dot-constructor()_76]] - code - src/ui/Minimap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-setEnabled()]] - code - src/ui/Minimap.js
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_minimap.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes

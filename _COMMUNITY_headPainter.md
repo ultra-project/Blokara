@@ -37,9 +37,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 19 edges to [[_COMMUNITY_models.js]]
-- 17 edges to [[_COMMUNITY_rgb]]
+- 18 edges to [[_COMMUNITY_rgb]]
 - 12 edges to [[_COMMUNITY_mul]]
-- 11 edges to [[_COMMUNITY_vnoise]]
+- 10 edges to [[_COMMUNITY_vnoise]]
 - 2 edges to [[_COMMUNITY_mix]]
 
 ## Top bridge nodes

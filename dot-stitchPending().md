@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "constants.js"
+community: "blockIndex"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blockIndex
 ---
 
 # .stitchPending()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-kick()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [INFERRED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

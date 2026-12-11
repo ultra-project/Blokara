@@ -15,9 +15,9 @@ tags:
 - [[dot-buildKey()]] - `calls` [EXTRACTED]
 - [[dot-onKey()]] - `calls` [EXTRACTED]
 - [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-update()_50]] - `calls` [EXTRACTED]
+- [[dot-update()_53]] - `calls` [EXTRACTED]
 - [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[hexRgb()]] - `calls` [EXTRACTED]
 - [[ioannaFX.js]] - `contains` [EXTRACTED]
 

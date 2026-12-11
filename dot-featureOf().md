@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-biomeKey()]] - `calls` [EXTRACTED]
 - [[dot-features()]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[dot-shrineNear()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]

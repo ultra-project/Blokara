@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "crafting.js"
-location: "L22"
+community: "voltite-machines.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/voltite-machinesjs
 ---
 
 # one()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

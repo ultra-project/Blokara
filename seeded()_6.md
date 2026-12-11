@@ -1,17 +1,21 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "getItem"
-location: "L43"
+community: "enchantTable.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/enchantTablejs
 ---
 
 # seeded()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[sigilTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

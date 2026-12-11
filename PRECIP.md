@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Weather.js"
+community: "TerrainGenerator.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/TerrainGeneratorjs
 ---
 
 # PRECIP
 
 ## Connections
-- [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[Weather.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[weather.js_1]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

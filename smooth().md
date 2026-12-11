@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L15"
+community: "IoannaGenerator"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/IoannaGenerator
 ---
 
 # smooth()
 
 ## Connections
-- [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[water.js]] - `contains` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

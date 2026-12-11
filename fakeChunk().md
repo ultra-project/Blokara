@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fichier-sauvegarde.test.js"
 type: "code"
-community: "blocks.js"
+community: "WorldStorage.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/WorldStoragejs
 ---
 
 # fakeChunk()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fichier-sauvegarde.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

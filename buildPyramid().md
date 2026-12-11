@@ -1,18 +1,18 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "survie.test.js"
+community: "getItem"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/getItem
 ---
 
 # buildPyramid()
 
 ## Connections
 - [[balise.test.js]] - `contains` [EXTRACTED]
-- [[num()_4]] - `calls` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

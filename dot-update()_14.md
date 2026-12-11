@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Blast"
-location: "L111"
+community: "BannerCloth"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/BannerCloth
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
+- [[dot-fibers()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[rowsAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

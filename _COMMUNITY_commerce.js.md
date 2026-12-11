@@ -43,13 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_obtention.test.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_potionEffects.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_bardes.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_bardes.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
-- [[commerce.js]] - degree 37, connects to 6 communities
+- [[commerce.js]] - degree 37, connects to 7 communities
 - [[JOB_TRADES]] - degree 3, connects to 1 community

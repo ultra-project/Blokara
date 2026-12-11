@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast"
+community: "BlockReader"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/BlockReader
 ---
 
 # .hurtRing()
@@ -15,4 +15,4 @@ tags:
 - [[dot-advance()]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/BlockReader

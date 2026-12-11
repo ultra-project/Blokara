@@ -1,18 +1,18 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "passage.js"
-location: "L44"
+community: "EntityManager"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[dot-tick()_28]] - `calls` [INFERRED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

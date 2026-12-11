@@ -1,21 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "music.js"
-location: "L445"
+community: "discFX.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/discFXjs
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[dot-playTrack()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ioannaPortalOpening.js"
+community: "portalOpening.js"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/portalOpeningjs
 ---
 
 # .camera()
 
 ## Connections
-- [[dot-placePlayer()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[dot-placePlayer()]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
-- [[phase()_2]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

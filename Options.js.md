@@ -12,7 +12,7 @@ tags:
 # Options.js
 
 ## Connections
-- [[ACTIONS_1]] - `imports` [EXTRACTED]
+- [[ACTIONS]] - `imports` [EXTRACTED]
 - [[DEFAULT_OPTIONS]] - `contains` [EXTRACTED]
 - [[DIFFICULTIES_1]] - `contains` [EXTRACTED]
 - [[FORMATS]] - `contains` [EXTRACTED]

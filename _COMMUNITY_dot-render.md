@@ -24,12 +24,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Mob]]
-- 2 edges to [[_COMMUNITY_harness.js]]
 - 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_harness.js]]
+- 2 edges to [[_COMMUNITY_buildModel]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_mobArmorModel.js]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_buildModel]]
 
 ## Top bridge nodes
 - [[dot-detach()]] - degree 6, connects to 4 communities

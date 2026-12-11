@@ -1,63 +1,38 @@
 ---
 type: community
-members: 50
+members: 25
 ---
 
 # frissons.js
 
-**Members:** 50 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-behind()]] - code - src/gameplay/frissons.js
-- [[dot-constructor()_102]] - code - src/gameplay/frissons.js
-- [[dot-darkAt()]] - code - src/gameplay/frissons.js
-- [[dot-drawVignette()]] - code - src/gameplay/frissons.js
-- [[dot-play()_2]] - code - src/gameplay/frissons.js
-- [[dot-scream()]] - code - src/gameplay/frissons.js
-- [[dot-setOptions()]] - code - src/gameplay/frissons.js
-- [[dot-update()_34]] - code - src/gameplay/frissons.js
 - [[BEHIND_COS]] - code - src/gameplay/frissons.js
 - [[DEFAULT_OPTIONS]] - code - src/ui/Options.js
 - [[FACING_COS]] - code - src/gameplay/frissons.js
-- [[Frissons]] - code - src/gameplay/frissons.js
 - [[PITCH]] - code - src/gameplay/frissons.js
 - [[SCREAMER_CHANCE]] - code - src/gameplay/frissons.js
 - [[SCREAMER_COOLDOWN]] - code - src/gameplay/frissons.js
 - [[SCREAMER_WARMUP]] - code - src/gameplay/frissons.js
 - [[Screamer.js]] - code - src/ui/Screamer.js
-- [[breathSound()]] - code - src/audio/fearSounds.js
 - [[buildEyes()]] - code - src/gameplay/frissons.js
 - [[buildScreamerFace()]] - code - src/ui/Screamer.js
 - [[cellNoise()]] - code - src/gameplay/frissons.js
-- [[clamp()_2]] - code - src/gameplay/frissons.js
-- [[clamp()_3]] - code - src/ui/Screamer.js
+- [[clamp()_4]] - code - src/ui/Screamer.js
 - [[composeScreamer()]] - code - src/ui/Screamer.js
-- [[creepStepsSound()]] - code - src/audio/fearSounds.js
-- [[curves]] - code - src/audio/fearSounds.js
-- [[distantScreamSound()]] - code - src/audio/fearSounds.js
-- [[distortion()]] - code - src/audio/fearSounds.js
-- [[easeOut()_1]] - code - src/ui/Screamer.js
-- [[echo()]] - code - src/audio/fearSounds.js
+- [[easeOut()_3]] - code - src/ui/Screamer.js
 - [[eyeClusters()]] - code - src/gameplay/frissons.js
 - [[faceCache]] - code - src/gameplay/frissons.js
 - [[faceOf()]] - code - src/gameplay/frissons.js
-- [[fearHeartSound()]] - code - src/audio/fearSounds.js
-- [[fearSounds.js]] - code - src/audio/fearSounds.js
 - [[frissons.js]] - code - src/gameplay/frissons.js
 - [[frissons.test.js]] - code - tests/frissons.test.js
 - [[haloTexture()_2]] - code - src/gameplay/frissons.js
-- [[hash()_8]] - code - src/ui/Screamer.js
+- [[hash()_11]] - code - src/ui/Screamer.js
 - [[isScary()]] - code - src/gameplay/frissons.js
 - [[plane]] - code - src/gameplay/frissons.js
-- [[rand()_1]] - code - src/gameplay/frissons.js
-- [[scratchSound()]] - code - src/audio/fearSounds.js
-- [[screamSound()]] - code - src/audio/fearSounds.js
-- [[screamVoice()]] - code - src/audio/fearSounds.js
 - [[screamerAllowed()]] - code - src/gameplay/frissons.js
 - [[showScreamer()]] - code - src/ui/Screamer.js
-- [[smooth()_4]] - code - src/gameplay/frissons.js
-- [[stingerSound()]] - code - src/audio/fearSounds.js
-- [[threatLevel()]] - code - src/gameplay/frissons.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,19 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_synth.js]]
-- 10 edges to [[_COMMUNITY_offline.js]]
+- 13 edges to [[_COMMUNITY_dot-update]]
+- 9 edges to [[_COMMUNITY_rand]]
 - 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_sampleFace]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_grain]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_models.js]]
 - 2 edges to [[_COMMUNITY_Options.js]]
 - 1 edge to [[_COMMUNITY_buildModel]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[frissons.test.js]] - degree 23, connects to 6 communities
-- [[frissons.js]] - degree 37, connects to 5 communities
-- [[fearSounds.js]] - degree 20, connects to 2 communities
-- [[screamSound()]] - degree 11, connects to 2 communities
-- [[stingerSound()]] - degree 10, connects to 2 communities
+- [[frissons.test.js]] - degree 23, connects to 8 communities
+- [[frissons.js]] - degree 37, connects to 7 communities
+- [[faceOf()]] - degree 5, connects to 2 communities
+- [[showScreamer()]] - degree 7, connects to 1 community
+- [[buildEyes()]] - degree 5, connects to 1 community

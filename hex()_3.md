@@ -1,24 +1,29 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "spritePixels"
-location: "L220"
+community: "ramp"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/ramp
 ---
 
 # hex()
 
 ## Connections
-- [[beetSprite()]] - `calls` [EXTRACTED]
-- [[drawVegetation()]] - `calls` [EXTRACTED]
-- [[gourdSprite()]] - `calls` [EXTRACTED]
-- [[itemSprite()]] - `calls` [EXTRACTED]
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[potatoSprite()]] - `calls` [EXTRACTED]
-- [[riceSprite()]] - `calls` [EXTRACTED]
-- [[wheatSprite()]] - `calls` [EXTRACTED]
+- [[bee()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
+- [[comb()]] - `calls` [EXTRACTED]
+- [[hiveBody()]] - `calls` [EXTRACTED]
+- [[hiveBottom()]] - `calls` [EXTRACTED]
+- [[hiveTop()]] - `calls` [EXTRACTED]
+- [[kelpEnd()]] - `calls` [EXTRACTED]
+- [[kelpSide()]] - `calls` [EXTRACTED]
+- [[nestBottom()]] - `calls` [EXTRACTED]
+- [[nestFront()]] - `calls` [EXTRACTED]
+- [[nestPaper()]] - `calls` [EXTRACTED]
+- [[nestTop()]] - `calls` [EXTRACTED]
+- [[reefStone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/ramp

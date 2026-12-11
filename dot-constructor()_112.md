@@ -1,17 +1,19 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "NetherGenerator"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

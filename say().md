@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/elise.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L42"
+community: "BLOCK_DEFS"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/BLOCK_DEFS
 ---
 
 # say()
 
 ## Connections
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
-- [[useBed()]] - `calls` [EXTRACTED]
+- [[elise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

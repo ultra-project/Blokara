@@ -1,20 +1,19 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # pyramid.js
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[B]] - code - src/world/features/biomes.js
 - [[CRYPT]] - code - src/world/structures/pyramid.js
 - [[LOOSE]] - code - src/world/structures/common.js
 - [[PYRAMID_EXTENT]] - code - src/world/structures/pyramid.js
 - [[PYRAMID_REGION]] - code - src/world/structures/pyramid.js
 - [[STAIR_B]] - code - src/world/structures/pyramid.js
-- [[WET]] - code - src/world/structures/pyramid.js
+- [[WET_1]] - code - src/world/structures/pyramid.js
 - [[crowded()]] - code - src/world/structures/pyramid.js
 - [[desertCandidates()]] - code - src/world/structures/pyramid.js
 - [[desertSite()]] - code - src/world/structures/pyramid.js
@@ -36,19 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_structuresindex.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_asie.js]]
-- 1 edge to [[_COMMUNITY_minimap.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_constants.js]]
+- 7 edges to [[_COMMUNITY_mulberry32]]
+- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
-- [[pyramid.js]] - degree 28, connects to 6 communities
-- [[B]] - degree 10, connects to 6 communities
-- [[planPyramid()]] - degree 10, connects to 1 community
+- [[pyramid.js]] - degree 28, connects to 5 communities
+- [[planPyramid()]] - degree 10, connects to 2 communities
 - [[mainPiece()]] - degree 5, connects to 1 community
 - [[desertCandidates()]] - degree 3, connects to 1 community
+- [[interior()]] - degree 2, connects to 1 community

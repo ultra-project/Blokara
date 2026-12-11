@@ -1,22 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "blockTextures.js"
-location: "L517"
+community: "explosionFX.js"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/explosionFXjs
 ---
 
 # mushroom()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[fbm()]] - `calls` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[seeds()]] - `calls` [EXTRACTED]
-- [[tileNoise()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

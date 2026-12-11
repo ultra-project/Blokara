@@ -12,16 +12,16 @@ tags:
 # Options
 
 ## Connections
-- [[dot-build()_10]] - `method` [EXTRACTED]
-- [[dot-close()_11]] - `method` [EXTRACTED]
-- [[dot-constructor()_144]] - `method` [EXTRACTED]
+- [[dot-build()_9]] - `method` [EXTRACTED]
+- [[dot-close()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_155]] - `method` [EXTRACTED]
 - [[dot-importFile()]] - `method` [EXTRACTED]
 - [[dot-isOpen()_9]] - `method` [EXTRACTED]
 - [[dot-keysHtml()]] - `method` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `method` [EXTRACTED]
 - [[dot-onInput()]] - `method` [EXTRACTED]
 - [[dot-onSaveFile()]] - `method` [EXTRACTED]
-- [[dot-open()_11]] - `method` [EXTRACTED]
+- [[dot-open()_10]] - `method` [EXTRACTED]
 - [[dot-savesHtml()]] - `method` [EXTRACTED]
 - [[dot-set()_10]] - `method` [EXTRACTED]
 - [[dot-slider()]] - `method` [EXTRACTED]

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-brewBubble()]] - `calls` [EXTRACTED]
-- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
 - [[center()]] - `calls` [EXTRACTED]

@@ -1,22 +1,25 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "FLAG"
-location: "L12"
+community: "PassageFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/PassageFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onBoost()]] - `calls` [EXTRACTED]
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-onCrash()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
-- [[elytraFX.js]] - `contains` [EXTRACTED]
+- [[dot-onExplode()]] - `calls` [EXTRACTED]
+- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
+- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
+- [[dot-onGrow()]] - `calls` [EXTRACTED]
+- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
+- [[dot-onTeleport()]] - `calls` [EXTRACTED]
+- [[dot-onWilt()]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/PassageFX

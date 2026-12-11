@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "getItem"
+community: "simulation-hooks.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/simulation-hooksjs
 ---
 
 # BASES
@@ -41,4 +41,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Options.js"
-location: "L231"
+community: "WorkbenchAnimations"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/WorkbenchAnimations
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_144]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-start()_37]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

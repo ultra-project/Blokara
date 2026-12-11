@@ -12,8 +12,8 @@ tags:
 # warmUp()
 
 ## Connections
-- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[linkProgram()]] - `calls` [EXTRACTED]

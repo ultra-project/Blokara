@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "disposeHeldItem"
-location: "L125"
+community: "Tutorial"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/disposeHeldItem
+  - community/Tutorial
 ---
 
 # .render()
 
 ## Connections
-- [[dot-applyLight()]] - `calls` [EXTRACTED]
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_63]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-start()_17]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/disposeHeldItem
+#graphify/code #graphify/EXTRACTED #community/Tutorial

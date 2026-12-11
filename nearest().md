@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "blockTextures.js"
-location: "L92"
+community: "TerrainGenerator.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/TerrainGeneratorjs
 ---
 
 # nearest()
 
 ## Connections
-- [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[crystalline()]] - `calls` [EXTRACTED]
-- [[facets()]] - `calls` [EXTRACTED]
-- [[nuggets()]] - `calls` [EXTRACTED]
-- [[reefStone()]] - `calls` [EXTRACTED]
-- [[torus()]] - `calls` [EXTRACTED]
-- [[wrapV()]] - `calls` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

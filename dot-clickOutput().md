@@ -20,7 +20,7 @@ tags:
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[keepContents()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 - [[takeFurnaceXp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

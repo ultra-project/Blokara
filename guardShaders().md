@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[lightStamp()]] - `calls` [EXTRACTED]

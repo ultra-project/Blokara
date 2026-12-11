@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-runeTo()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[rnd()_11]] - `calls` [EXTRACTED]
 

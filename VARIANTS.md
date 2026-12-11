@@ -12,6 +12,7 @@ tags:
 # VARIANTS
 
 ## Connections
+- [[cheval-3d.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]

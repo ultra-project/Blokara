@@ -1,12 +1,12 @@
 ---
 source_file: "tests/minimap.test.js"
 type: "code"
-community: "minimap.test.js"
+community: "blocks.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/blocksjs
 ---
 
 # chunkWith()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[minimap.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

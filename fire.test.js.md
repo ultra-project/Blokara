@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fire.test.js"
 type: "code"
-community: "constants.js"
+community: "blockIndex"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blockIndex
 ---
 
 # fire.test.js
@@ -43,20 +43,20 @@ tags:
 - [[fireTick()]] - `imports` [EXTRACTED]
 - [[flammability.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[key()]] - `contains` [EXTRACTED]
+- [[key()_1]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `imports` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_5]] - `contains` [EXTRACTED]
+- [[makeWorld()_15]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_4]] - `contains` [EXTRACTED]
+- [[seeded()_7]] - `contains` [EXTRACTED]
 - [[setFireSpread()]] - `imports` [EXTRACTED]
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[surroundings.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

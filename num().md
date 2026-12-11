@@ -1,18 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "blocks.js"
-location: "L52"
+community: "getItem"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # num()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[buildPyramid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

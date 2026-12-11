@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "passage.js"
-location: "L227"
+community: "explosionFX.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

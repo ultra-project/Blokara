@@ -2,7 +2,7 @@
 source_file: "src/entity/mobArmorModel.js"
 type: "code"
 community: "mobArmorModel.js"
-location: "L259"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED

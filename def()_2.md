@@ -1,22 +1,20 @@
 ---
-source_file: "src/gameplay/rampesEscalier.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "rampesEscalier.js"
-location: "L16"
+community: "voltite-machines.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesEscalierjs
+  - community/voltite-machinesjs
 ---
 
 # def()
 
 ## Connections
-- [[free()]] - `calls` [EXTRACTED]
-- [[placeRailing()]] - `calls` [EXTRACTED]
-- [[rampesEscalier.js]] - `contains` [EXTRACTED]
-- [[sameRailing()]] - `calls` [EXTRACTED]
-- [[strips()]] - `calls` [EXTRACTED]
-- [[withEdge()]] - `calls` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

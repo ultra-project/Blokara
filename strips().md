@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[B()_2]] - `calls` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[railingEdges()]] - `calls` [EXTRACTED]
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]
 - [[rot()]] - `calls` [EXTRACTED]

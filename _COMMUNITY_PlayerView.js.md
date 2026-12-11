@@ -8,9 +8,10 @@ members: 59
 **Members:** 59 nodes
 
 ## Members
-- [[dot-constructor()_72]] - code - src/player/weaponAnim.js
-- [[dot-kick()_1]] - code - src/player/weaponAnim.js
-- [[dot-step()_3]] - code - src/player/weaponAnim.js
+- [[dot-constructor()_89]] - code - src/player/weaponAnim.js
+- [[dot-kick()]] - code - src/player/weaponAnim.js
+- [[dot-sampleSwing()]] - code - src/player/PlayerView.js
+- [[dot-step()_5]] - code - src/player/weaponAnim.js
 - [[BOW3_AIM_Q]] - code - src/player/PlayerView.js
 - [[BOW3_REST_Q]] - code - src/player/PlayerView.js
 - [[BOW_FULL]] - code - src/gameplay/tir.js
@@ -57,7 +58,6 @@ members: 59
 - [[placeStrand()]] - code - src/player/bowModel.js
 - [[q1]] - code - src/player/PlayerView.js
 - [[q2]] - code - src/player/PlayerView.js
-- [[releaseFollow()]] - code - src/player/weaponAnim.js
 - [[sampleTrack()]] - code - src/player/weaponAnim.js
 - [[stringVibration()]] - code - src/player/weaponAnim.js
 - [[swingBody()]] - code - src/player/weaponAnim.js
@@ -76,21 +76,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_PlayerView]]
-- 7 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_buildModel]]
-- 5 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_armorModel.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_disposeHeldItem]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_constants.js]]
+- 18 edges to [[_COMMUNITY_PlayerView]]
+- 8 edges to [[_COMMUNITY_ItemEntity.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_armorModel.js]]
+- 2 edges to [[_COMMUNITY_buildModel]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
 - [[PlayerView.js]] - degree 71, connects to 11 communities
-- [[weaponAnim.test.js]] - degree 19, connects to 1 community
+- [[weaponAnim.test.js]] - degree 19, connects to 2 communities
+- [[weaponAnim.js]] - degree 22, connects to 1 community
 - [[bowModel.js]] - degree 11, connects to 1 community
 - [[buildBow()]] - degree 10, connects to 1 community
-- [[Spring]] - degree 7, connects to 1 community

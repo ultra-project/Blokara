@@ -12,7 +12,7 @@ tags:
 # tridentDamage()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[dot-tick()_51]] - `calls` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[isAquatic()]] - `calls` [EXTRACTED]
 - [[trident.js]] - `contains` [EXTRACTED]

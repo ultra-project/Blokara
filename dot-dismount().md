@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".respawnPosition"
+community: ".restore"
 location: "L390"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/respawnPosition
+  - community/restore
 ---
 
 # .dismount()
@@ -17,4 +17,4 @@ tags:
 - [[dot-spawnAt()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/respawnPosition
+#graphify/code #graphify/EXTRACTED #community/restore

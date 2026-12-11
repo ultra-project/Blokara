@@ -1,19 +1,19 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "main.js"
+community: "frame"
 location: "L951"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/frame
 ---
 
 # save()
 
 ## Connections
-- [[dot-serialize()_7]] - `calls` [INFERRED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_4]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[openWorld()]] - `calls` [EXTRACTED]
 - [[options_1]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[t()]] - `calls` [EXTRACTED]
 - [[travel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/frame

@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[dot-applyEffect()]] - code - src/entity/Mob.js
 - [[dot-applyShape()]] - code - src/entity/Mob.js
-- [[dot-damage()]] - code - src/entity/Mob.js
+- [[dot-damage()_2]] - code - src/entity/Mob.js
 - [[dot-growUp()]] - code - src/entity/Mob.js
 - [[dot-lifeCycle()]] - code - src/entity/Mob.js
 - [[dot-simulate()]] - code - src/entity/Mob.js
@@ -29,12 +29,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 1 edge to [[_COMMUNITY_dot-constructor]]
 - 1 edge to [[_COMMUNITY_dot-hurt]]
 
 ## Top bridge nodes
-- [[dot-damage()]] - degree 6, connects to 2 communities
+- [[dot-damage()_2]] - degree 6, connects to 2 communities
 - [[sulfurAfterStep()]] - degree 3, connects to 2 communities
 - [[sulfurPhysics()]] - degree 3, connects to 2 communities
 - [[dot-applyShape()]] - degree 3, connects to 2 communities

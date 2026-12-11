@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "frissons.js"
-location: "L12"
+community: "TerrainGenerator.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/TerrainGeneratorjs
 ---
 
 # hash()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

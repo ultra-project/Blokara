@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "treeFall.js"
-location: "L355"
+community: "stationAnimations.js"
+location: "L1192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/stationAnimationsjs
 ---
 
 # .pose()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[dot-updateFall()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[dot-light()_3]] - `calls` [EXTRACTED]
+- [[dot-poseItems()]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[heatColor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

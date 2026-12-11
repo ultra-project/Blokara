@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "disposeHeldItem"
+community: "ItemEntity.js"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/disposeHeldItem
+  - community/ItemEntityjs
 ---
 
 # .applyLight()
 
 ## Connections
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[dot-render()_1]] - `calls` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [EXTRACTED]
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/disposeHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

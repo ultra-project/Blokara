@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "prepareIcons"
+community: "items/icons.js"
 location: "L2665"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prepareIcons
+  - community/items/iconsjs
 ---
 
 # unpackIcons()
@@ -16,4 +16,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[readIconCache()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prepareIcons
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

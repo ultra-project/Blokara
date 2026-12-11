@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Achievements"
-location: "L199"
+community: "texTile"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/texTile
 ---
 
 # .set()
 
 ## Connections
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/texTile

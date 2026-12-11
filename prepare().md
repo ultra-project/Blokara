@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "sampleFace"
-location: "L4741"
+community: "grain"
+location: "L5046"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/grain
 ---
 
 # prepare()
@@ -19,4 +19,4 @@ tags:
 - [[paintedBox()]] - `calls` [EXTRACTED]
 - [[sampleFace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/grain

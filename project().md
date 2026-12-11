@@ -12,7 +12,7 @@ tags:
 # project()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[dot-puff()_1]] - `calls` [EXTRACTED]
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]

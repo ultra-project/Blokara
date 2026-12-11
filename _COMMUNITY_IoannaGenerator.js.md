@@ -8,9 +8,9 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_3]] - code - src/world/IoannaGenerator.js
+- [[dot-constructor()_33]] - code - src/world/IoannaGenerator.js
 - [[ARRIVAL_PORTAL]] - code - src/world/IoannaGenerator.js
-- [[B()]] - code - src/world/IoannaGenerator.js
+- [[B()_1]] - code - src/world/IoannaGenerator.js
 - [[BEAM_STEP]] - code - src/render/ioannaFX.js
 - [[FALL_TIME]] - code - src/render/ioannaFX.js
 - [[FEATURES]] - code - src/world/IoannaGenerator.js
@@ -40,26 +40,25 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_IoannaGenerator]]
 - 7 edges to [[_COMMUNITY_IoannaFX]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_ioanna.test.js]]
-- 6 edges to [[_COMMUNITY_constants.js]]
 - 5 edges to [[_COMMUNITY_main.js]]
 - 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_synth.js]]
 - 2 edges to [[_COMMUNITY_NetherGenerator]]
 - 2 edges to [[_COMMUNITY_ioannaVoxels.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_SHAPE]]
+- 1 edge to [[_COMMUNITY_hash2D]]
 - 1 edge to [[_COMMUNITY_offline.js]]
-- 1 edge to [[_COMMUNITY_FLAG]]
-- 1 edge to [[_COMMUNITY_SHAPE]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
 - [[ioannaFX.js]] - degree 25, connects to 11 communities
-- [[IoannaGenerator.js]] - degree 37, connects to 10 communities
+- [[IoannaGenerator.js]] - degree 37, connects to 9 communities
 - [[IOANNA_LOOT_TABLES]] - degree 4, connects to 3 communities
 - [[keyColors()]] - degree 8, connects to 2 communities
-- [[dot-constructor()_3]] - degree 5, connects to 2 communities
+- [[dot-constructor()_33]] - degree 5, connects to 2 communities

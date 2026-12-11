@@ -28,6 +28,7 @@ tags:
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
 - [[cartes-exploration.test.js]] - `imports_from` [EXTRACTED]
 - [[chargement.test.js]] - `imports_from` [EXTRACTED]
+- [[cheval-3d.test.js]] - `imports_from` [EXTRACTED]
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]

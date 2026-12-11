@@ -1,20 +1,24 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L9"
+community: "spritePixels"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/spritePixels
 ---
 
 # hex()
 
 ## Connections
-- [[drawBlackRose()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[beetSprite()]] - `calls` [EXTRACTED]
+- [[drawVegetation()]] - `calls` [EXTRACTED]
+- [[gourdSprite()]] - `calls` [EXTRACTED]
+- [[itemSprite()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[potatoSprite()]] - `calls` [EXTRACTED]
+- [[riceSprite()]] - `calls` [EXTRACTED]
+- [[wheatSprite()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

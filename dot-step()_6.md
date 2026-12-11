@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "keybinds.js"
-location: "L113"
+community: "Vehicle.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/Vehiclejs
 ---
 
 # .step()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[columnLift()]] - `calls` [EXTRACTED]
+- [[soulColumnDepth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

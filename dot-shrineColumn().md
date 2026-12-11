@@ -12,7 +12,7 @@ tags:
 # .shrineColumn()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
 - [[dot-shrineBase()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]

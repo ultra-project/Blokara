@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "SleepController"
+community: "fishing.js"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/fishingjs
 ---
 
 # .say()
 
 ## Connections
-- [[dot-start()_8]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-start()_32]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[dot-wake()]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/fishingjs

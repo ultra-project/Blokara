@@ -1,24 +1,20 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "Blast"
-location: "L202"
+community: "portalOpening.js"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/portalOpeningjs
 ---
 
 # .after()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[dot-burnColumn()]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[keyOf()]] - `calls` [EXTRACTED]
-- [[now()]] - `calls` [EXTRACTED]
-- [[ringColumns()]] - `calls` [EXTRACTED]
-- [[vitrified()]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

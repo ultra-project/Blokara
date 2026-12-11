@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "disposeHeldItem"
-location: "L134"
+community: "Experience"
+location: "L1250"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/disposeHeldItem
+  - graphify/INFERRED
+  - community/Experience
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[dot-serialize()]] - `calls` [INFERRED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/disposeHeldItem
+#graphify/code #graphify/INFERRED #community/Experience

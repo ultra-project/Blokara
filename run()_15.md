@@ -1,18 +1,17 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "EntityManager"
-location: "L59"
+community: "blockIndex"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/blockIndex
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_50]] - `calls` [INFERRED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/blockIndex

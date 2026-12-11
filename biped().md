@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "rgb"
 location: "L1126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/rgb
 ---
 
 # biped()
@@ -17,9 +17,9 @@ tags:
 - [[groinard()]] - `calls` [EXTRACTED]
 - [[groinard_zombifie()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[rodeur()]] - `calls` [EXTRACTED]
 - [[sentinelle()]] - `calls` [EXTRACTED]
 - [[squelette_fletri()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/rgb

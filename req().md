@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/idbDump.js"
 type: "code"
-community: "SaveFile.js"
+community: "WorldStorage.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SaveFilejs
+  - community/WorldStoragejs
 ---
 
 # req()
@@ -15,4 +15,4 @@ tags:
 - [[dumpWorlds()]] - `calls` [EXTRACTED]
 - [[idbDump.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SaveFilejs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "constants.js"
+community: "Player.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/Playerjs
 ---
 
 # collisionBoxes()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-boxesIn()]] - `calls` [EXTRACTED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Body.js]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

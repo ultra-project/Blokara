@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L89"
+community: "frissons.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/frissonsjs
 ---
 
 # easeOut()
 
 ## Connections
-- [[dot-draw()_1]] - `calls` [EXTRACTED]
-- [[AchievementsView.js]] - `contains` [EXTRACTED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[showScreamer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

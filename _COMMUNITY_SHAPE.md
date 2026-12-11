@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-constructor()_30]] - code - src/render/mobArmorFX.js
-- [[dot-light()_2]] - code - src/render/mobArmorFX.js
-- [[dot-onBrush()]] - code - src/render/mobArmorFX.js
-- [[dot-onEquip()]] - code - src/render/mobArmorFX.js
-- [[dot-onRemove()]] - code - src/render/mobArmorFX.js
-- [[dot-onWolfBreak()]] - code - src/render/mobArmorFX.js
-- [[dot-onWolfHit()]] - code - src/render/mobArmorFX.js
-- [[dot-onWolfRepair()]] - code - src/render/mobArmorFX.js
-- [[COLORS]] - code - src/render/mobArmorFX.js
-- [[MobArmorFX]] - code - src/render/mobArmorFX.js
+- [[COLORS_1]] - code - src/render/mobArmorFX.js
+- [[FLAG]] - code - src/render/particles.js
+- [[FOAM]] - code - src/render/weaponFX.js
+- [[LOYAL]] - code - src/render/weaponFX.js
 - [[SHAPE]] - code - src/render/particles.js
+- [[SHELL]] - code - src/render/elytraFX.js
+- [[STEEL]] - code - src/render/weaponFX.js
+- [[bindElytraFX()]] - code - src/render/elytraFX.js
 - [[bindMobArmorFX()]] - code - src/render/mobArmorFX.js
+- [[bindWeaponFX()]] - code - src/render/weaponFX.js
+- [[elytraFX.js]] - code - src/render/elytraFX.js
 - [[mobArmorFX.js]] - code - src/render/mobArmorFX.js
-- [[rnd()_4]] - code - src/render/mobArmorFX.js
+- [[thrown]] - code - src/gameplay/trident.js
+- [[weaponFX.js]] - code - src/render/weaponFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,31 +31,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_FLAG]]
-- 2 edges to [[_COMMUNITY_bubble-columns.test.js]]
-- 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 1 edge to [[_COMMUNITY_Weather.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_IoannaGenerator.js]]
-- 1 edge to [[_COMMUNITY_WeaponFX]]
-- 1 edge to [[_COMMUNITY_shellBoxes.js]]
-- 1 edge to [[_COMMUNITY_water.test.js]]
-- 1 edge to [[_COMMUNITY_bannerPatterns.js]]
-- 1 edge to [[_COMMUNITY_beaconBeams.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 1 edge to [[_COMMUNITY_mannequins.js]]
-- 1 edge to [[_COMMUNITY_passage.js]]
-- 1 edge to [[_COMMUNITY_PotionFX]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_TrialFX]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 6 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_particles.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_trialFX.js]]
+- 4 edges to [[_COMMUNITY_portalOpening.js]]
+- 3 edges to [[_COMMUNITY_enchantTable.js]]
+- 2 edges to [[_COMMUNITY_WeaponFX]]
+- 2 edges to [[_COMMUNITY_ElytraFX]]
+- 2 edges to [[_COMMUNITY_MobArmorFX]]
+- 2 edges to [[_COMMUNITY_IoannaGenerator.js]]
+- 2 edges to [[_COMMUNITY_BubbleColumnFX]]
+- 2 edges to [[_COMMUNITY_treeFall.js]]
+- 2 edges to [[_COMMUNITY_shellBoxes.js]]
+- 2 edges to [[_COMMUNITY_beaconBeams.js]]
+- 2 edges to [[_COMMUNITY_trident.js]]
+- 2 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 2 edges to [[_COMMUNITY_chestAnimations.js]]
+- 2 edges to [[_COMMUNITY_mannequins.js]]
+- 2 edges to [[_COMMUNITY_PotionFX]]
+- 2 edges to [[_COMMUNITY_stationAnimations.js]]
+- 2 edges to [[_COMMUNITY_WaterfallFX]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
-- [[SHAPE]] - degree 24, connects to 21 communities
+- [[FLAG]] - degree 23, connects to 17 communities
+- [[SHAPE]] - degree 24, connects to 16 communities
+- [[weaponFX.js]] - degree 12, connects to 4 communities
+- [[elytraFX.js]] - degree 8, connects to 3 communities
 - [[mobArmorFX.js]] - degree 8, connects to 3 communities
-- [[MobArmorFX]] - degree 10, connects to 1 community
-- [[bindMobArmorFX()]] - degree 2, connects to 1 community

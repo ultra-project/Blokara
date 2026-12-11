@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "bubble-columns.test.js"
+community: "BubbleColumnFX"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/BubbleColumnFX
 ---
 
 # .ceilingBubble()
 
 ## Connections
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[BubbleColumnFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX

@@ -12,9 +12,9 @@ tags:
 # .shrineNear()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
 - [[dot-featureOf()]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaGenerator

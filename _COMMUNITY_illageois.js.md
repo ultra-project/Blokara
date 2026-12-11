@@ -40,7 +40,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_potionEffects.js]]
 

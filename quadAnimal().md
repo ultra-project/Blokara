@@ -16,7 +16,6 @@ tags:
 - [[ane()]] - `calls` [EXTRACTED]
 - [[axolotl()]] - `calls` [EXTRACTED]
 - [[chat()]] - `calls` [EXTRACTED]
-- [[cheval()]] - `calls` [EXTRACTED]
 - [[dromadaire()]] - `calls` [EXTRACTED]
 - [[eyes()]] - `calls` [EXTRACTED]
 - [[fouisseur()]] - `calls` [EXTRACTED]

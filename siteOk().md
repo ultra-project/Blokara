@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # siteOk()
@@ -16,4 +16,4 @@ tags:
 - [[planShaft()]] - `calls` [EXTRACTED]
 - [[quarries.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

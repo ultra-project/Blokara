@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".get"
+community: "elytres.js"
 location: "L611"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get
+  - community/elytresjs
 ---
 
 # .stopGliding()
@@ -17,4 +17,4 @@ tags:
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get
+#graphify/code #graphify/EXTRACTED #community/elytresjs

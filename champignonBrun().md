@@ -12,7 +12,7 @@ tags:
 # champignonBrun()
 
 ## Connections
-- [[leaf()_1]] - `calls` [EXTRACTED]
+- [[leaf()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[trees.js]] - `indirect_call` [INFERRED]
 

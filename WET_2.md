@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "Mob.js"
-location: "L13"
+community: "mulberry32"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/mulberry32
 ---
 
 # WET
 
 ## Connections
-- [[Body.js]] - `imports` [EXTRACTED]
-- [[Mob.js]] - `imports` [EXTRACTED]
-- [[ai.js]] - `imports` [EXTRACTED]
-- [[blockReader.js]] - `contains` [EXTRACTED]
+- [[quarries.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

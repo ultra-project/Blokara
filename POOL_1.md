@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/bubbleColumns.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L16"
+community: "mesher.js"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/mesherjs
 ---
 
 # POOL
 
 ## Connections
-- [[worldbubbleColumns.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

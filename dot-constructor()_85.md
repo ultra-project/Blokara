@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "ai.js"
-location: "L871"
+community: "stationAnimations.js"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/stationAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

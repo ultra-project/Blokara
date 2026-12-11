@@ -1,21 +1,35 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L9"
+community: "ramp"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/ramp
 ---
 
 # mul()
 
 ## Connections
-- [[drawBannerIcon()]] - `calls` [EXTRACTED]
-- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
-- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
-- [[overlayTrimIcon()]] - `calls` [EXTRACTED]
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[dot-shade()]] - `calls` [EXTRACTED]
+- [[baleEnd()]] - `calls` [EXTRACTED]
+- [[baleSide()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
+- [[comb()]] - `calls` [EXTRACTED]
+- [[crystalline()]] - `calls` [EXTRACTED]
+- [[deadCoral()]] - `calls` [EXTRACTED]
+- [[fineRock()]] - `calls` [EXTRACTED]
+- [[hiveBody()]] - `calls` [EXTRACTED]
+- [[hiveTop()]] - `calls` [EXTRACTED]
+- [[kelpEnd()]] - `calls` [EXTRACTED]
+- [[kelpSide()]] - `calls` [EXTRACTED]
+- [[marble()]] - `calls` [EXTRACTED]
+- [[moss()]] - `calls` [EXTRACTED]
+- [[mushroom()_1]] - `calls` [EXTRACTED]
+- [[nestFront()]] - `calls` [EXTRACTED]
+- [[nestPaper()]] - `calls` [EXTRACTED]
+- [[nestTop()]] - `calls` [EXTRACTED]
+- [[nuggets()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/ramp

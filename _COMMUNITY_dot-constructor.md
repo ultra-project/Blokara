@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # .constructor
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-constructor()_53]] - code - src/player/Player.js
-- [[dot-onChange()_2]] - code - src/items/Inventory.js
-- [[dot-updateTarget()]] - code - src/player/Player.js
-- [[createCrack()]] - code - src/player/Player.js
-- [[createHighlight()]] - code - src/player/Player.js
-- [[outlineBoxes()]] - code - src/player/Player.js
-- [[outlineGeometry()]] - code - src/player/Player.js
-- [[unionBox()]] - code - src/player/Player.js
+- [[dot-active()_3]] - code - src/entity/ai.js
+- [[dot-constructor()_71]] - code - src/entity/ai.js
+- [[dot-constructor()_72]] - code - src/entity/Mob.js
+- [[dot-tick()_35]] - code - src/entity/ai.js
+- [[GoalSelector]] - code - src/entity/ai.js
+- [[climateOf()]] - code - src/entity/species.js
+- [[pickVariant()]] - code - src/entity/species.js
+- [[sizesOf()]] - code - src/entity/species.js
+- [[validVariant()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +26,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_Player]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
-- 1 edge to [[_COMMUNITY_dot-step]]
+- 6 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_Mob]]
+- 2 edges to [[_COMMUNITY_faune.js]]
+- 1 edge to [[_COMMUNITY_dot-hurt]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
+- 1 edge to [[_COMMUNITY_dot-simulate]]
 
 ## Top bridge nodes
-- [[dot-constructor()_53]] - degree 9, connects to 4 communities
-- [[dot-updateTarget()]] - degree 5, connects to 3 communities
-- [[outlineGeometry()]] - degree 4, connects to 1 community
-- [[createHighlight()]] - degree 3, connects to 1 community
-- [[outlineBoxes()]] - degree 3, connects to 1 community
+- [[dot-constructor()_72]] - degree 8, connects to 4 communities
+- [[climateOf()]] - degree 5, connects to 3 communities
+- [[pickVariant()]] - degree 5, connects to 3 communities
+- [[validVariant()]] - degree 4, connects to 3 communities
+- [[GoalSelector]] - degree 7, connects to 2 communities

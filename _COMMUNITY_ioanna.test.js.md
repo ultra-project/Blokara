@@ -27,8 +27,8 @@ members: 30
 - [[ioanna.js]] - code - src/gameplay/ioanna.js
 - [[ioanna.test.js]] - code - tests/ioanna.test.js
 - [[listen()_4]] - code - tests/ioanna.test.js
-- [[makeManager()_13]] - code - tests/ioanna.test.js
-- [[makeWorld()_22]] - code - tests/ioanna.test.js
+- [[makeManager()_14]] - code - tests/ioanna.test.js
+- [[makeWorld()_24]] - code - tests/ioanna.test.js
 - [[placeKey()]] - code - src/gameplay/ioanna.js
 - [[resetIoanna()]] - code - src/gameplay/ioanna.js
 - [[say()_2]] - code - src/gameplay/ioanna.js
@@ -47,32 +47,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_BLOCK]]
+- 12 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 10 edges to [[_COMMUNITY_getItem]]
-- 9 edges to [[_COMMUNITY_EntityManager.js]]
-- 7 edges to [[_COMMUNITY_constants.js]]
+- 8 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_IoannaGenerator.js]]
-- 5 edges to [[_COMMUNITY_portal.js]]
 - 4 edges to [[_COMMUNITY_ioannaVoxels.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 4 edges to [[_COMMUNITY_portalOpening.js]]
+- 4 edges to [[_COMMUNITY_portal.js]]
 - 3 edges to [[_COMMUNITY_EntityManager]]
-- 3 edges to [[_COMMUNITY_ai.js]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_t]]
+- 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_IoannaGenerator]]
 - 2 edges to [[_COMMUNITY_Experience]]
-- 2 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_potionEffects.js]]
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_StriderGoal]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_bardes.js]]
-- 1 edge to [[_COMMUNITY_Options.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_Fireball.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[ioanna.test.js]] - degree 75, connects to 16 communities
-- [[ioanna.js]] - degree 31, connects to 8 communities
+- [[ioanna.test.js]] - degree 75, connects to 18 communities
+- [[ioanna.js]] - degree 31, connects to 7 communities
 - [[ai-ioanna.js]] - degree 13, connects to 4 communities
-- [[makeManager()_13]] - degree 4, connects to 2 communities
+- [[makeManager()_14]] - degree 4, connects to 2 communities
 - [[DIMENSIONS]] - degree 3, connects to 2 communities

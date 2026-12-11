@@ -25,7 +25,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Mob]]
 - 2 edges to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_dot-constructor]]
 - 1 edge to [[_COMMUNITY_bardes.js]]
 - 1 edge to [[_COMMUNITY_dot-simulate]]
 

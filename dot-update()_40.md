@@ -1,21 +1,19 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "music.js"
-location: "L470"
+community: "fishing.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

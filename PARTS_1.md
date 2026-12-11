@@ -1,17 +1,17 @@
 ---
-source_file: "tests/bois.test.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "getItem"
-location: "L18"
+community: "stationAnimations.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/stationAnimationsjs
 ---
 
 # PARTS
 
 ## Connections
-- [[bois.test.js]] - `contains` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -12,7 +12,7 @@ tags:
 # .drop()
 
 ## Connections
-- [[dot-update()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/shellBoxesjs
