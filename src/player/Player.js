@@ -21,6 +21,7 @@ import { updateDrawing } from '../gameplay/tir.js';
 import { updateTrident, thrown as thrownTridents } from '../gameplay/trident.js';
 import { isSmash, smash } from '../gameplay/masse.js';
 import { fellTree } from '../gameplay/abattage.js';
+import { hammerTargets, isHammer } from '../gameplay/marteau.js';
 import { drinkPotion, DRINK_TIME, speedFactor, hasteFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 import { SPECIES } from '../entity/species.js';
@@ -121,6 +122,9 @@ export class Player {
     this.highlight = createHighlight();
     this.crack = createCrack();
     this.crackCenter = new THREE.Vector3();
+    // Marteau : le voile de casse s'étend aux huit blocs que le coup emportera (gameplay/marteau.js).
+    this.crackArea = createCrackArea(this.crack);
+    this.crackSquare = { key: null, cells: [] };
     this.targetBounds = null;
     this.inventory.onChange(() => this.onHotbarChange());
     this.armor.onChange(() => this.onHotbarChange());
@@ -850,6 +854,7 @@ export class Player {
   updateActions(dt) {
     this.actionCooldown -= dt;
     this.crack.visible = false;
+    this.crackArea.visible = false;
     updateDrawing(this, dt);
     updateTrident(this, dt);
 
@@ -902,7 +907,7 @@ export class Player {
 
     // Survie : temps de minage selon dureté et outil (§4.3).
     const held = this.heldItem;
-    const rightTool = !!held?.tool && held.tool.type === BLOCK_DEFS[this.target.id]?.tool;
+    const rightTool = !!held?.tool && (held.tool.mines ?? held.tool.type) === BLOCK_DEFS[this.target.id]?.tool;
     const time = breakTime(this.target.id, held) / miningMultiplier(this.selectedStack, rightTool)
       * (this.vitals.hasEffect('fatigue') ? 3.3 : 1) // malédiction du grand veilleur
       / hasteFactor(this.vitals); // célérité de la balise
@@ -922,6 +927,7 @@ export class Player {
     this.crack.position.copy(this.crackCenter);
     this.crack.material.opacity = 0.15 + 0.5 * Math.min(1, this.mining.progress);
     this.crack.scale.set((u[3] - u[0]) * 1.004, (u[4] - u[1]) * 1.004, (u[5] - u[2]) * 1.004);
+    if (isHammer(held)) this.showCrackSquare(key, held);
     if (this.mining.progress >= 1) {
       this.breakTarget();
       this.mining = { key: null, progress: 0 };
@@ -929,16 +935,61 @@ export class Player {
     }
   }
 
+  /** Voisins que le marteau tenu emporterait avec le bloc visé (vide sans marteau). */
+  hammerSquare() {
+    const tg = this.target;
+    if (!tg) return [];
+    return hammerTargets(this.world, tg.pos, tg.normal, this.world.getBlock(tg.pos.x, tg.pos.y, tg.pos.z), this.heldItem, { sneaking: this.sneaking });
+  }
+
+  /** Voile de casse sur les voisins du carré (recalculé quand la cible ou la posture change). */
+  showCrackSquare(key, held) {
+    const sq = this.crackSquare;
+    const k = `${key}|${this.target.normal.x},${this.target.normal.y},${this.target.normal.z}|${this.sneaking ? 1 : 0}|${held.key}`;
+    if (sq.key !== k) { sq.key = k; sq.cells = this.hammerSquare(); }
+    const kids = this.crackArea.children;
+    for (let i = 0; i < kids.length; i++) {
+      const c = sq.cells[i];
+      kids[i].visible = !!c;
+      if (c) kids[i].position.set(c.x + 0.5, c.y + 0.5, c.z + 0.5);
+    }
+    this.crackArea.visible = sq.cells.length > 0;
+  }
+
   breakTarget() {
     if (!this.target) return;
     const p = this.target.pos;
     const id = this.world.getBlock(p.x, p.y, p.z);
-    if (!this.creative && BLOCK_DEFS[id].hardness < 0) return;
-    events.emit('player:swing', {});
-    if (p.y === MIN_Y) return; // on garde le fond du monde intact
-    if (!this.world.setBlock(p.x, p.y, p.z, BLOCK.AIR)) return;
+    // Marteau : le carré autour est lu avant que le bloc visé ne disparaisse.
+    const held = this.heldItem;
+    const square = this.hammerSquare();
+    const normal = { x: this.target.normal.x, y: this.target.normal.y, z: this.target.normal.z };
+    if (!this.breakBlockAt(p, id)) return;
+    if (!square.length) return;
+    // Les voisins partent un par un ; le marteau peut se briser en route (plus d'outil, plus de casse).
+    const broken = [];
+    for (const c of square) {
+      if (this.heldItem !== held) break;
+      if (this.world.getBlock(c.x, c.y, c.z) !== c.num) continue; // déjà parti (chute, réaction…)
+      if (this.breakBlockAt(c, c.num, { hammer: true })) broken.push(c);
+    }
+    events.emit('hammer:smash', {
+      x: p.x, y: p.y, z: p.z, num: id, normal, blocks: broken, tier: held.tool.tier,
+      color: held.icon?.color, world: this.world,
+    });
+  }
+
+  /**
+   * Casse le bloc `id` en `p` comme un coup du joueur : butin, contenu, usure de l'outil. Retourne
+   * false si rien n'a cassé. `hammer` : voisin emporté par un marteau (pas de geste en plus).
+   */
+  breakBlockAt(p, id, { hammer = false } = {}) {
+    if (!this.creative && BLOCK_DEFS[id].hardness < 0) return false;
+    if (!hammer) events.emit('player:swing', {});
+    if (p.y === MIN_Y) return false; // on garde le fond du monde intact
+    if (!this.world.setBlock(p.x, p.y, p.z, BLOCK.AIR)) return false;
     this.actionCooldown = CREATIVE_REPEAT;
-    events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
+    events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world, ...(hammer ? { hammer: true } : {}) });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
     // Bûche d'un tronc cassée à la hache : tout ce qui est au-dessus tombe (gameplay/abattage.js, render/treeFall.js).
     fellTree(this, p.x, p.y, p.z, id);
@@ -949,7 +1000,7 @@ export class Player {
       if (!this.creative || contents.length) {
         this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, { id: BLOCK_DEFS[id].key, count: 1, ...(contents.length ? { contents } : {}) });
       }
-      return;
+      return true;
     }
     // Bannière à motifs : ses couches suivent l'objet lâché.
     const layers = CONTAINER_TYPES[id] === 'banniere' ? this.blockEntities?.get(p.x, p.y, p.z)?.banner : null;
@@ -957,7 +1008,7 @@ export class Player {
     if (this.blockEntities && CONTAINER_TYPES[id]) {
       for (const stack of this.blockEntities.remove(p.x, p.y, p.z, id)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
     }
-    if (this.creative) return;
+    if (this.creative) return true;
 
     const held = this.heldItem;
     const drops = fortuneDrops(harvestDrops(id, held, this.selectedStack), BLOCK_DEFS[id].key, this.selectedStack);
@@ -966,6 +1017,7 @@ export class Player {
     if (drops.length) events.emit('block:harvested', { x: p.x, y: p.y, z: p.z, num: id, key: BLOCK_DEFS[id].key });
     this.vitals.addExhaustion(0.005);
     if (held?.tool && BLOCK_DEFS[id].hardness > 0) this.useDurability(this.selected, held.tool.type === 'epee' ? 2 : 1);
+    return true;
   }
 
   /** Pose le bloc tenu (ou `block`) contre la face visée, selon les règles de pose du bloc. */
@@ -1326,6 +1378,18 @@ function outlineGeometry(id, boxes) {
   geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
   outlineCache.set(id, geo);
   return geo;
+}
+
+/** Voiles de casse des huit voisins du marteau : même matériau que le voile du bloc visé. */
+function createCrackArea(crack) {
+  const group = new THREE.Group();
+  for (let i = 0; i < 8; i++) {
+    const m = new THREE.Mesh(crack.geometry, crack.material);
+    m.scale.setScalar(1.004);
+    group.add(m);
+  }
+  group.visible = false;
+  return group;
 }
 
 function createCrack() {

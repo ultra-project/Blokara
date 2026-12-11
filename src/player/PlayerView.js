@@ -237,6 +237,13 @@ export class PlayerView {
       this.springs.fall.kick(-1.4 - 2 * k);
       this.springs.impact.kick(2.6);
     });
+    // Marteau : le carré de 3 × 3 cède d'un bloc, la vue encaisse le choc (render/hammerSmash.js).
+    events.on('hammer:smash', (e) => {
+      const n = 1 + (e.blocks?.length ?? 0);
+      this.blastShake = Math.min(1.4, this.blastShake + 0.12 + 0.03 * n);
+      this.springs.impact.kick(1.6 + 0.12 * n);
+      this.springs.fall.kick(-0.5);
+    });
     events.on('trident:throw', () => { this.kick = 1; this.springs.impact.kick(-1.8); });
     events.on('trident:riptide', () => { this.springs.shake.kick(2.2); this.blastShake = Math.min(1.4, this.blastShake + 0.4); });
     events.on('player:jump', () => this.springs.fall.kick(0.9));

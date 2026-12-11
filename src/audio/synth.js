@@ -1561,6 +1561,39 @@ export function treeCrashSound(ctx, out, t, p = {}) {
   return 1;
 }
 
+/**
+ * Coup de marteau qui emporte un carré de roche : choc sourd très grave, éclatement de la pierre
+ * (grêle de petits craquements qui s'étale avec le nombre de blocs), éboulis qui roule, et pour un
+ * marteau de métal le « tang » de l'acier sur la roche (partiels inharmoniques, court).
+ */
+export function hammerSmashSound(ctx, out, t, p = {}) {
+  const n = Math.max(1, Math.min(9, p.count ?? 9));
+  const k = 0.55 + n * 0.06;
+  // Choc : sinus qui plonge, et corps de bruit brun étouffé.
+  sweepOsc(ctx, t, 'sine', rand(120, 140), 38, 0.32).connect(envAD(ctx, t, 0.002, 0.3, 1.0 * k)).connect(out);
+  const lp = filter(ctx, 'lowpass', 1400, 0.9);
+  lp.frequency.setValueAtTime(1600, t);
+  lp.frequency.exponentialRampToValueAtTime(120, t + 0.45);
+  noise(ctx, t, 0.5, 'brown').connect(lp).connect(envAD(ctx, t, 0.002, 0.42, 1.2 * k)).connect(out);
+  // La roche éclate : des craquements secs, du centre vers les coins.
+  for (let i = 0; i < 4 + n * 2; i++) {
+    const at = t + 0.005 + (i / (4 + n * 2)) * 0.14 + rand(0, 0.02);
+    noise(ctx, at, 0.04).connect(filter(ctx, 'bandpass', rand(900, 3200), 1.4)).connect(envAD(ctx, at, 0.001, rand(0.02, 0.05), rand(0.12, 0.28) * k)).connect(out);
+  }
+  // Éboulis : les éclats retombent et roulent.
+  for (let i = 0; i < 3 + n; i++) {
+    const at = t + rand(0.18, 0.6);
+    noise(ctx, at, 0.06, 'pink').connect(filter(ctx, 'bandpass', rand(400, 1400), 1.1)).connect(envAD(ctx, at, 0.002, 0.05, rand(0.05, 0.12))).connect(out);
+  }
+  if (p.metal) {
+    const f = rand(1500, 1900);
+    for (const [r, g, d] of [[1, 0.16, 0.35], [2.76, 0.08, 0.22], [5.4, 0.05, 0.12]]) {
+      ping(ctx, out, t + 0.003, f * r, d, g, 'sine');
+    }
+  }
+  return 0.9;
+}
+
 // --- Lot 6e : nuageons, automate de cuivre, gélisoufre, flétrisseur ------------------------------------------------
 
 /** Spectre desséché qui boit : glouglous de bulles qui montent, de plus en plus aigus avec le stade. */
