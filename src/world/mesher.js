@@ -30,6 +30,7 @@ import { TEX_SET, TEX_ROLE, texVariant, texRoleVariant } from './blockTextures.j
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
+import { logVariant } from './logWoods.js';
 
 export const PAD = S + 2;
 
@@ -71,6 +72,8 @@ const FALLING = new Uint8Array(BLOCK_COUNT);    // liquide qui tombe (colonne pl
 const WOOD = new Uint8Array(BLOCK_COUNT);       // essence de bois (motifs planches et portes), 0 = chêne
 const FRONT = new Uint8Array(BLOCK_COUNT).fill(255); // face avant (bouche des fourneaux), 255 = aucune
 const BARREL_AXIS = new Uint8Array(BLOCK_COUNT).fill(255); // tonneau : axe 0 = y, 1 = x, 2 = z ; 255 = pas un tonneau
+const GLASS_FAMILY = new Int16Array(BLOCK_COUNT).fill(-1); // verres et vitres raccordables : n° de famille (bloc de base), −1 = non
+const FLAT_TINT = new Uint8Array(BLOCK_COUNT);  // pas de nuance par colonne (verre, bûches : la texture continue d'un bloc à l'autre)
 /** Essences de bois, dans l'ordre des variantes du shader (TerrainMaterial.js). */
 export const ESSENCES = ['chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'chene_noir', 'cerisier'];
 const essenceOf = (key) => {
@@ -108,6 +111,11 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
     BARREL_AXIS[i] = d.state.facing === 'up' || d.state.facing === 'down' ? 0 : d.state.facing === 'e' || d.state.facing === 'w' ? 1 : 2;
     FRONT[i] = { up: 0, down: 1, e: 2, w: 3, s: 4, n: 5 }[d.state.facing] ?? 0;
   }
+  // Verre et vitres (« verre… », « vitre… ») : leurs faces se raccordent à celles des blocs identiques voisins.
+  if (d.pattern === 'glass' && /^(verre|vitre)/.test(d.key) && (d.fullCube || d.model === 'pane')) GLASS_FAMILY[i] = d.base.first;
+  // Bûches et bois : variante = 4 × n° de bois (palette et écorce, logWoods.js) + 2 × tout écorce + fil tourné.
+  if (d.pattern === 'log') WOOD[i] = logVariant(d);
+  if (GLASS_FAMILY[i] >= 0 || d.pattern === 'log') FLAT_TINT[i] = 1;
   if (d.pattern === 'furnace') {
     WOOD[i] = 4 * Math.max(0, ['fourneau', 'haut_fourneau', 'fumoir'].indexOf(d.key)) + (d.state.lit ? 2 : 0);
     FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 5;
@@ -609,6 +617,66 @@ function lightAt(x, y, z) {
   return gLight ? gLight[paddedIndex(x, y, z)] : 0xf0;
 }
 
+// --- Verre raccordé ---------------------------------------------------------------------------
+/**
+ * Faces de verre raccordées : info.y = type + 8 × (GLASS_CONNECTED + masque). Le masque dit, dans le plan
+ * de la face (axes u, v de facePlane, TerrainMaterial.js), quels voisins sont du même verre : bit 0 −u,
+ * 1 +u, 2 −v, 3 +v, puis les diagonales 4 (−u −v), 5 (+u −v), 6 (−u +v), 7 (+u +v). Le shader n'y dessine
+ * le cadre que sur les bords libres : plusieurs blocs forment une seule grande vitre.
+ */
+export const GLASS_CONNECTED = 256;
+const GLASS_STEPS = [[-1, 0], [1, 0], [0, -1], [0, 1], [-1, -1], [1, -1], [-1, 1], [1, 1]];
+/** Axes (u, v) du plan d'une face de normale (dx, dy, dz), comme facePlane dans le shader. */
+export function faceAxes(dx, dy) {
+  if (dy !== 0) return [[1, 0, 0], [0, 0, 1]];
+  if (dx !== 0) return [[0, 0, 1], [0, 1, 0]];
+  return [[1, 0, 0], [0, 1, 0]];
+}
+/**
+ * Masque d'une face de verre plein : le voisin dans le plan est le même verre et sa propre face, du même
+ * côté, est visible (ni le même verre ni un cube opaque devant elle).
+ */
+export function glassFaceMask(id, x, y, z, dx, dy, dz) {
+  const fam = GLASS_FAMILY[id];
+  const [u, v] = faceAxes(dx, dy);
+  let m = 0;
+  for (let k = 0; k < 8; k++) {
+    const su = GLASS_STEPS[k][0], sv = GLASS_STEPS[k][1];
+    const nx = x + su * u[0] + sv * v[0], ny = y + su * u[1] + sv * v[1], nz = z + su * u[2] + sv * v[2];
+    const n = at(nx, ny, nz);
+    if (n !== id) continue;
+    const front = at(nx + dx, ny + dy, nz + dz);
+    if (GLASS_FAMILY[front] === fam || OCCLUDES[front] === 1) continue;
+    m |= 1 << k;
+  }
+  return m;
+}
+/**
+ * Masque d'une grande face de vitre (boîte b, normale le long de `nAxis` : 0 = x, 2 = z). Côtés : la boîte
+ * touche le bord de la case et le voisin est la même vitre ; haut et bas : même vitre, mêmes raccords.
+ */
+function paneFaceMask(def, x, y, z, b, nAxis, conn) {
+  const fam = GLASS_FAMILY[def.num];
+  const same = (n) => GLASS_FAMILY[n] === fam && BLOCK_DEFS[n].model === 'pane';
+  const ux = nAxis === 2 ? 1 : 0, uz = nAxis === 2 ? 0 : 1; // u : x (face ±z) ou z (face ±x)
+  const lo = nAxis === 2 ? b[0] : b[2], hi = nAxis === 2 ? b[3] : b[5];
+  const connOf = (yy) => connectionMask(def, (dx, dy, dz) => at(x + dx, yy + dy, z + dz));
+  const vert = (yy) => same(at(x, yy, z)) && connOf(yy) === conn;
+  let m = 0;
+  const left = lo <= 0 && same(at(x - ux, y, z - uz));
+  const right = hi >= 1 && same(at(x + ux, y, z + uz));
+  const down = vert(y - 1), up = vert(y + 1);
+  if (left) m |= 1;
+  if (right) m |= 2;
+  if (down) m |= 4;
+  if (up) m |= 8;
+  if (left && down && same(at(x - ux, y - 1, z - uz))) m |= 16;
+  if (right && down && same(at(x + ux, y - 1, z + uz))) m |= 32;
+  if (left && up && same(at(x - ux, y + 1, z - uz))) m |= 64;
+  if (right && up && same(at(x + ux, y + 1, z + uz))) m |= 128;
+  return m;
+}
+
 function makeBuffer() {
   return { pos: [], nor: [], col: [], info: [], lit: [], idx: [] };
 }
@@ -664,12 +732,13 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
   for (let x = 0; x < S; x++) {
     for (let z = 0; z < S; z++) {
       const column = paddedIndex(x, MIN_Y, z);
-      const tint = 0.94 + hash2D(ox + x, oz + z, 7) * 0.12;
+      const colTint = 0.94 + hash2D(ox + x, oz + z, 7) * 0.12;
       for (let yi = 0; yi < H; yi++) {
         const id = padded[column + yi];
         if (id === 0) continue;
         const y = yi + MIN_Y;
         const def = BLOCK_DEFS[id];
+        const tint = FLAT_TINT[id] === 1 ? 1 : colTint;
         if (def.model !== 'cube') {
           const light = paddedLight ? paddedLight[column + yi] : 0xf0;
           if (LIQ[id] !== 0) {
@@ -686,6 +755,7 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
         }
         const axis = AXIS[id];
         const leafy = LEAFY[id] === 1;
+        const glassy = GLASS_FAMILY[id] >= 0;
 
         for (let f = 0; f < 6; f++) {
           const face = FACES[f];
@@ -717,7 +787,10 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             const rot = axis !== 0 && which === 'side' && (axis === 1 || dx !== 0);
             pat = VARIANT * texVariant(id, f, rot, axis !== 0 ? which : null);
           } else pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
-          const base = def[which];
+          // Bûche debout : les deux bouts montrent les cernes (couleur du dessus).
+          const base = def[which === 'bottom' && def.pattern === 'log' ? 'top' : which];
+          // Verre : bords raccordés aux blocs identiques voisins (une grande vitre sans cadre entre les blocs).
+          if (glassy) type += 8 * (GLASS_CONNECTED + glassFaceMask(id, x, y, z, dx, dy, dz));
           const start = solid.pos.length / 3;
           const bx = x + dx, by = y + dy, bz = z + dz;
           // Lumière de la cellule devant la face : c'est elle qui éclaire la face.
@@ -751,7 +824,8 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
  * Ajoute les faces d'une boîte. Une face posée sur le bord de la case est masquée par un voisin
  * cube opaque (ou par `o.cull(voisin, face)`) et éclairée par la case voisine ; les autres le sont
  * par la case du bloc. Options : color, pattern, variant (nombre ou fonction de la face), type
- * (force le type de face), skip (masque de faces à ne pas dessiner).
+ * (force le type de face), skip (masque de faces à ne pas dessiner), glass (masque de verre raccordé
+ * d'une face, −1 = aucun ; voir GLASS_CONNECTED).
  */
 function pushBox(t, def, x, y, z, b, tint, o) {
   const tex = o?.pattern === undefined && o?.variant === undefined && TEX_SET[def.num] >= 0; // escaliers, dalles, tapis…
@@ -773,7 +847,8 @@ function pushBox(t, def, x, y, z, b, tint, o) {
     const color = o?.color ?? def[face.which];
     const variant = tex ? texVariant(def.num, f) : o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
     const infoX = pattern + VARIANT * variant;
-    const type = o?.type ?? face.type;
+    const glassMask = o?.glass ? o.glass(f) : -1;
+    const type = (o?.type ?? face.type) + (glassMask >= 0 ? 8 * (GLASS_CONNECTED + glassMask) : 0);
     const start = t.pos.length / 3;
     for (let ci = 0; ci < 4; ci++) {
       const c = face.corners[ci];
@@ -1039,13 +1114,17 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       const conn = connectionMask(def, (dx, dy, dz) => at(x + dx, y + dy, z + dz));
       for (const b of modelBoxes(def, conn)) {
         const big = b[6] === 'z' ? 2 : 4;
+        // Grandes faces : raccordées aux vitres identiques voisines (une seule grande vitre).
+        const gm = GLASS_FAMILY[def.num] >= 0 ? paneFaceMask(def, x, y, z, b, b[6] === 'z' ? 0 : 2, conn) : -1;
         pushBox(t, def, x, y, z, b, tint, tex ? {
           pattern: 0,
           variant: (f) => texRoleVariant(def.num, f === big || f === big + 1 ? TEX_ROLE.side : TEX_ROLE.front),
           cull: SAME_MODEL(def),
+          glass: (f) => (f === big || f === big + 1 ? gm : -1),
         } : {
           variant: (f) => (f === big || f === big + 1 ? (bars ? 1 : 0) : (bars ? 2 : 1)),
           cull: SAME_MODEL(def),
+          glass: (f) => (f === big || f === big + 1 ? gm : -1),
         });
       }
       return;
