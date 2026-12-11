@@ -2,7 +2,7 @@
 // Chaque but réserve des « canaux » (déplacement, regard) ; le but le plus prioritaire (petit nombre) qui peut
 // démarrer prend le canal et interrompt les buts moins prioritaires qui l'occupaient.
 import { canStandAt } from './spawning.js';
-import { IS_WATER, IS_LAVA, OPAQUE, SOLID } from './blockReader.js';
+import { IS_WATER, IS_LAVA, OPAQUE, SOLID, WET } from './blockReader.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 
@@ -580,9 +580,9 @@ export class SwimGoal extends Goal {
       }
       const y = p.y + (ctx.rng() - 0.5) * 4;
       const bx = Math.floor(x), by = Math.floor(y), bz = Math.floor(z);
-      if (!IS_WATER[r.get(bx, by, bz)] || !IS_WATER[r.get(bx, by + 1, bz)]) continue;
+      if (!WET[r.get(bx, by, bz)] || !WET[r.get(bx, by + 1, bz)]) continue;
       // Pas à travers un mur : le milieu du trajet doit être dans l'eau lui aussi.
-      if (!IS_WATER[r.get(Math.floor((x + p.x) / 2), Math.floor((y + p.y) / 2), Math.floor((z + p.z) / 2))]) continue;
+      if (!WET[r.get(Math.floor((x + p.x) / 2), Math.floor((y + p.y) / 2), Math.floor((z + p.z) / 2))]) continue;
       m.swimTarget = { x, y: by + 0.3, z };
       return;
     }
