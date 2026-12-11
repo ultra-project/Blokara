@@ -31,7 +31,7 @@ const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
 import { logVariant } from './logWoods.js';
-import { railingShape, railingBoxes, railingStyle, railingEdges, partGrain, LED_COLOR } from './railing.js';
+import { railingShape, railingBoxes, railingStyle, cellEdges, partGrain, LED_COLOR } from './railing.js';
 
 export const PAD = S + 2;
 
@@ -1215,11 +1215,12 @@ export function railingFaceVariant(def, part, f, runAxis) {
 }
 
 function pushRailing(t, def, x, y, z, tint) {
-  for (const edge of railingEdges(def)) {
+  const get = (dx, dy, dz) => at(x + dx, y + dy, z + dz);
+  const edges = cellEdges(def, get);
+  for (const edge of edges) {
     // Chaque bord a sa forme ; les boîtes sont celles de la rampe simple posée sur ce bord.
-    const one = BLOCK_DEFS[withState(def.num, { facing: edge, double: false })];
-    const code = railingShape(one, (dx, dy, dz) => at(x + dx, y + dy, z + dz));
-    pushRailingBoxes(t, one, x, y, z, tint, code);
+    const one = BLOCK_DEFS[withState(def.num, { facing: edge, double: false, angle: false })];
+    pushRailingBoxes(t, one, x, y, z, tint, railingShape(one, get, edge, edges, def.state.facing));
   }
 }
 function pushRailingBoxes(t, def, x, y, z, tint, code) {

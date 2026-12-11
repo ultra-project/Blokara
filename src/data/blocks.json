@@ -31174,6 +31174,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31202,6 +31206,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31234,6 +31242,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31262,6 +31274,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31294,6 +31310,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31322,6 +31342,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31354,6 +31378,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31382,6 +31410,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31414,6 +31446,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31442,6 +31478,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31474,6 +31514,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31502,6 +31546,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31534,6 +31582,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31562,6 +31614,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]
@@ -31594,6 +31650,10 @@
     "double": [
      false,
      true
+    ],
+    "angle": [
+     false,
+     true
     ]
    }
   },
@@ -31622,6 +31682,10 @@
      "w"
     ],
     "double": [
+     false,
+     true
+    ],
+    "angle": [
      false,
      true
     ]

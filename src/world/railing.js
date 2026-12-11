@@ -2,7 +2,9 @@
 //
 // Une rampe occupe la case au-dessus d'une marche (ou d'un sol) et court le long d'un de ses bords :
 // l'état `facing` (n, e, s, w) nomme ce bord ; `double` en ajoute une seconde sur le bord opposé
-// (escalier d'un bloc de large, tenu des deux côtés). Rien d'autre n'est stocké : sa forme se déduit des voisins
+// (escalier d'un bloc de large, tenu des deux côtés), `angle` une sur le bord suivant dans le sens des
+// aiguilles d'une montre (n → e → s → w) : un coin de balcon. Un coin se forme aussi tout seul quand
+// deux rampes droites se rejoignent à angle droit (voir cellEdges) : poteau d'angle, main courante continue. Rien d'autre n'est stocké : sa forme se déduit des voisins
 // au moment du maillage (comme la rampe de fer) :
 //
 //   · au-dessus d'un escalier dont la montée longe ce bord → RAMPANTE : la main courante monte à 45°
@@ -77,10 +79,39 @@ export const RAIL = {
 export const END = { cont: 0, joined: 1, post: 2, newel: 3 };
 
 const perpendicular = (a, b) => (a === 'n' || a === 's') !== (b === 'n' || b === 's');
-/** Le bloc `n` porte-t-il une rampe sur le bord `edge` ? (une rampe double tient les deux bords opposés) */
-const isRailing = (n, edge) => n?.model === 'railing' && (n.state.facing === edge || (!!n.state.double && OPP[n.state.facing] === edge));
-/** Bords tenus par une rampe : le sien, et l'opposé si elle est double (escalier d'un bloc de large). */
-export const railingEdges = (def) => (def.state.double ? [def.state.facing, OPP[def.state.facing]] : [def.state.facing]);
+/** Bord suivant dans le sens des aiguilles d'une montre (vu de dessus). */
+export const NEXT_EDGE = { n: 'e', e: 's', s: 'w', w: 'n' };
+/** Bords tenus par une rampe : le sien, l'opposé si elle est double, le suivant si elle fait un angle. */
+export function railingEdges(def) {
+  const f = def.state.facing, out = [f];
+  if (def.state.double) out.push(OPP[f]);
+  if (def.state.angle) out.push(NEXT_EDGE[f]);
+  return out;
+}
+/** Le bloc `n` porte-t-il une rampe sur le bord `edge` ? */
+const isRailing = (n, edge) => n?.model === 'railing' && railingEdges(n).includes(edge);
+
+/**
+ * Bords dessinés dans la case d'une rampe `def` : les siens, plus les coins qui se forment seuls. Une
+ * rampe droite sur le bord E dont la case voisine vers l'intérieur porte une rampe sur un bord k
+ * perpendiculaire (la rampe d'à côté qui part à angle droit) prolonge cette rampe jusqu'à elle : la case
+ * prend aussi le bord k et devient un coin.
+ */
+export function cellEdges(def, get) {
+  const at = (dx, dy, dz) => BLOCK_DEFS[get(dx, dy, dz)];
+  const own = railingEdges(def), out = [...own];
+  const below = at(0, -1, 0);
+  for (const e of own) {
+    if (slopeStair(below, e)) continue;
+    const [ix, , iz] = DIRS[OPP[e]];
+    const inner = at(ix, 0, iz);
+    for (const k of DIR_LIST) {
+      if (!perpendicular(k, e) || out.includes(k)) continue;
+      if (isRailing(inner, k) && !slopeStair(at(ix, -1, iz), k)) out.push(k);
+    }
+  }
+  return out;
+}
 /** Escalier (posé à l'endroit) dont la montée longe le bord `edge`. */
 const slopeStair = (n, edge) => n?.model === 'stairs' && n.state.half === 'bottom' && perpendicular(n.state.facing, edge);
 
@@ -89,7 +120,7 @@ const slopeStair = (n, edge) => n?.model === 'stairs' && n.state.half === 'botto
  * Rampante : 1 | montée << 1 | miroir << 3 | haut << 4 | bas << 6.
  * Droite :   0 | bout bas << 1 | bout haut << 3 | sol abaissé << 5.
  */
-export function railingShape(def, get, edge = def.state.facing) {
+export function railingShape(def, get, edge = def.state.facing, edges = [edge], primary = edge) {
   const at = (dx, dy, dz) => BLOCK_DEFS[get(dx, dy, dz)];
   const below = at(0, -1, 0);
   if (slopeStair(below, edge)) {
@@ -112,8 +143,13 @@ export function railingShape(def, get, edge = def.state.facing) {
   // Droite : la volée canonique (+p) va vers le nord tourné de FLAT_ROT[edge].
   const run = rotDir('n', FLAT_ROT[edge]);
   const end = (k) => {
+    // Coin dans la case : un seul poteau d'angle (porté par le bord principal), l'autre main courante
+    // court jusqu'au bord et s'y raccorde.
+    if (edges.includes(k)) return edge === primary ? END.post : END.cont;
     const [dx, , dz] = DIRS[k];
     const side = at(dx, 0, dz);
+    // La case voisine porte une rampe sur le bord k : son coin (cellEdges) vient jusqu'à nous.
+    if (isRailing(side, k) && !slopeStair(at(dx, -1, dz), k)) return END.cont;
     if (isRailing(side, edge)) {
       const under = at(dx, -1, dz);
       if (!slopeStair(under, edge)) return END.cont;
