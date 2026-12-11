@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ai-illageois.js"
-location: "L17"
+community: "disposeHeldItem"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-illageoisjs
+  - community/disposeHeldItem
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-begin()]] - `calls` [EXTRACTED]
-- [[dot-release()]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-illageoisjs
+#graphify/code #graphify/EXTRACTED #community/disposeHeldItem

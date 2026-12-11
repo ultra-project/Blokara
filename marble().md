@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
+community: "blockTextures.js"
 location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # marble()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[fbm()]] - `calls` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

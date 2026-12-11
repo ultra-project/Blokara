@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "iconURL"
+community: "commands.js"
 location: "L2635"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/commandsjs
 ---
 
 # iconURL()
@@ -17,7 +17,7 @@ tags:
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[AchievementsView.js]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[stackIconURL()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/commandsjs

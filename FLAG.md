@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "SHAPE"
+community: "FLAG"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/FLAG
 ---
 
 # FLAG
@@ -36,4 +36,4 @@ tags:
 - [[weaponFX.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/FLAG

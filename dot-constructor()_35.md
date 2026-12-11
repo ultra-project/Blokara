@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "BannerCloth"
-location: "L31"
+community: "disposeHeldItem"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/disposeHeldItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/disposeHeldItem

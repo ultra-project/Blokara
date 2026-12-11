@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
+community: "blockTextures.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # tileNoise()
@@ -31,4 +31,4 @@ tags:
 - [[sponge()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

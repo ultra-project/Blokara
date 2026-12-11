@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L80"
+community: "ai.js"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/aijs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L284"
+community: "ExplosionFX"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/ExplosionFX
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dropMesh()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-clear()_9]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

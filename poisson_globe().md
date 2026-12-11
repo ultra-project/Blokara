@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[fishModel()]] - `calls` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]

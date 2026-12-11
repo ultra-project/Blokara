@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "getItem"
+community: "InventoryScreen.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # CONTAINER_TITLES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

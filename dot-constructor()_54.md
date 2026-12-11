@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L200"
+community: ".respawnPosition"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/respawnPosition
 ---
 
 # .constructor()
 
 ## Connections
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/respawnPosition

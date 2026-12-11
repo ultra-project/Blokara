@@ -1,18 +1,28 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "Player"
-location: "L288"
+community: "ioannaPortalOpening.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/ioannaPortalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-actor()]] - `calls` [EXTRACTED]
+- [[dot-after()_1]] - `calls` [EXTRACTED]
+- [[dot-beam()_1]] - `calls` [EXTRACTED]
+- [[dot-camera()]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

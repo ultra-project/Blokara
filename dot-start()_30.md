@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Keybinds"
-location: "L123"
+community: "ai-merveilles.js"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/ai-merveillesjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

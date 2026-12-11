@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "merveilles.js"
+community: "profondeurs.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/profondeursjs
 ---
 
 # canStandAt()
@@ -29,4 +29,4 @@ tags:
 - [[teleportAway()]] - `calls` [EXTRACTED]
 - [[tickSulfur()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

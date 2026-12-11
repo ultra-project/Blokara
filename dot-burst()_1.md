@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "BannerCloth"
-location: "L152"
+community: "treeFall.js"
+location: "L552"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/treeFalljs
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [EXTRACTED]
-- [[dot-worldDir()]] - `calls` [EXTRACTED]
-- [[dot-worldPoint()]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-crush()]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-worldPos()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
+- [[octant()]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

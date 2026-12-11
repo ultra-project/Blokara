@@ -12,10 +12,10 @@ tags:
 # .surface()
 
 ## Connections
-- [[dot-level()_1]] - `calls` [EXTRACTED]
+- [[dot-level()]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

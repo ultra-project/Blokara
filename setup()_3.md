@@ -1,20 +1,17 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L42"
+community: "getItem"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/getItem
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_19]] - `calls` [EXTRACTED]
-- [[seeded()_7]] - `calls` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-acquire()]] - `method` [EXTRACTED]
 - [[dot-active()]] - `method` [EXTRACTED]
-- [[dot-clear()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_6]] - `method` [EXTRACTED]
+- [[dot-clear()]] - `method` [EXTRACTED]
+- [[dot-constructor()_10]] - `calls` [EXTRACTED]
+- [[dot-constructor()_12]] - `method` [EXTRACTED]
 - [[dot-free()]] - `method` [EXTRACTED]
 - [[dot-sweep()]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]

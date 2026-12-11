@@ -12,8 +12,8 @@ tags:
 # .moveAxis()
 
 ## Connections
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

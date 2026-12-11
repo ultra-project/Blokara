@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[clamp()_2]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 

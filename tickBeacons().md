@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "balise.js"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/balisejs
 ---
 
 # tickBeacons()
@@ -15,10 +15,10 @@ tags:
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[beamColor()]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
-- [[keyOf()]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
+- [[keyOf()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[pulseBeacon()]] - `calls` [EXTRACTED]
 - [[refreshBeacon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

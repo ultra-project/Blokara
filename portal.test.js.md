@@ -1,12 +1,12 @@
 ---
 source_file: "tests/portal.test.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # portal.test.js
@@ -17,14 +17,14 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildPortal()]] - `imports` [EXTRACTED]
-- [[fakeWorld()_5]] - `contains` [EXTRACTED]
+- [[fakeWorld()_3]] - `contains` [EXTRACTED]
 - [[findFrame()]] - `imports` [EXTRACTED]
 - [[findNearbyPortal()]] - `imports` [EXTRACTED]
-- [[frame()]] - `contains` [EXTRACTED]
+- [[frame()_1]] - `contains` [EXTRACTED]
 - [[neighborChanged()]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[tryLight()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

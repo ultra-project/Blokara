@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L191"
+community: "asie.test.js"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/asietestjs
 ---
 
 # SCRATCH
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

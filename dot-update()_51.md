@@ -1,18 +1,26 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "crafting.js"
-location: "L135"
+community: "PortalOpening"
+location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/PortalOpening
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-once()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [INFERRED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

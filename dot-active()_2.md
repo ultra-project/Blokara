@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "world.test.js"
-location: "L62"
+community: "TrialFX"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/TrialFX
 ---
 
 # .active()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

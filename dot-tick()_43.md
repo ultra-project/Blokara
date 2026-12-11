@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L105"
+community: "Vehicle.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-drop()_2]] - `calls` [EXTRACTED]
-- [[dot-findItem()]] - `calls` [EXTRACTED]
-- [[dot-wander()]] - `calls` [EXTRACTED]
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-tick()_50]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

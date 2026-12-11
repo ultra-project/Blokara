@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: ".tick"
-location: "L56"
+community: "trident.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/tridentjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_55]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-giveBack()]] - `calls` [EXTRACTED]
+- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[canChannel()]] - `calls` [EXTRACTED]
+- [[tridentDamage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/tridentjs

@@ -12,7 +12,7 @@ tags:
 # meshOne()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/fire.js"
 type: "code"
 community: "fire.js"
-location: "L41"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED

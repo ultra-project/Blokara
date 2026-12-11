@@ -12,7 +12,7 @@ tags:
 # with
 
 ## Connections
-- [[cache_4]] - `contains` [EXTRACTED]
+- [[cache_3]] - `contains` [EXTRACTED]
 - [[node-version]] - `contains` [EXTRACTED]
 - [[steps]] - `contains` [EXTRACTED]
 

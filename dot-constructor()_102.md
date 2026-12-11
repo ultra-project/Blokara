@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "enchantTable.js"
-location: "L320"
+community: "frissons.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/frissonsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

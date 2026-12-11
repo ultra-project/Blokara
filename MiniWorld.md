@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add()]] - `method` [EXTRACTED]
 - [[dot-block()]] - `method` [EXTRACTED]
-- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_2]] - `method` [EXTRACTED]
 - [[dot-getBlock()]] - `method` [EXTRACTED]
 - [[dot-setBlock()]] - `method` [EXTRACTED]
 - [[dot-sky()]] - `method` [EXTRACTED]

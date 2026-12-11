@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast.js"
+community: "Blast"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Blast
 ---
 
 # .after()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-advance()]] - `calls` [EXTRACTED]
 - [[dot-burnColumn()]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-get()_2]] - `calls` [INFERRED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[keyOf()_2]] - `calls` [EXTRACTED]
+- [[keyOf()]] - `calls` [EXTRACTED]
 - [[now()]] - `calls` [EXTRACTED]
 - [[ringColumns()]] - `calls` [EXTRACTED]
 - [[vitrified()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Blast

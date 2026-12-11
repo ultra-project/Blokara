@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "BeaconBeams"
-location: "L148"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/LightEngine

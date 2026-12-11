@@ -1,27 +1,27 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "PotionFX"
-location: "L22"
+community: "IoannaFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/IoannaFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[dot-brewLonger()]] - `calls` [EXTRACTED]
-- [[dot-brewStronger()]] - `calls` [EXTRACTED]
-- [[dot-omen()]] - `calls` [EXTRACTED]
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[dot-playerEffects()]] - `calls` [EXTRACTED]
-- [[dot-show()_2]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-entrance()]] - `calls` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onKey()]] - `calls` [EXTRACTED]
+- [[dot-onPop()]] - `calls` [EXTRACTED]
+- [[dot-onVictory()]] - `calls` [EXTRACTED]
+- [[dot-onWhistle()]] - `calls` [EXTRACTED]
+- [[dot-onWindup()]] - `calls` [EXTRACTED]
+- [[dot-update()_50]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[ioannaFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

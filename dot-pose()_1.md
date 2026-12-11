@@ -12,9 +12,9 @@ tags:
 # .pose()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

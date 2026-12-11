@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "hex"
+community: "blockTextures.js"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hex
+  - community/blockTexturesjs
 ---
 
 # nestTop()
 
 ## Connections
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[nestPaper()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hex
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

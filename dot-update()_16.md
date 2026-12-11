@@ -1,19 +1,25 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "TrialFX"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()]] - `calls` [INFERRED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/TrialFX

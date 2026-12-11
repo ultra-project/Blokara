@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: ".get"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/get
 ---
 
 # .onDeath()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-die()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/get

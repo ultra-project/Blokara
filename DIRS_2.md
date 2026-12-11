@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/railing.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "railing.js"
-location: "L26"
+community: "blocks-behaviors.js"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/blocks-behaviorsjs
 ---
 
 # DIRS
 
 ## Connections
-- [[railing.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

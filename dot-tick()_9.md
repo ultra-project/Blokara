@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "FletriGoal"
-location: "L406"
+community: "ai-profondeurs.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FletriGoal
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-shoot()]] - `calls` [EXTRACTED]
-- [[dot-sideTarget()]] - `calls` [EXTRACTED]
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FletriGoal
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

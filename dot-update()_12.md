@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "WorldMap"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/WorldMap
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-dispose()_3]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-drawTarget()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

@@ -8,7 +8,7 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[B()_1]] - code - src/gameplay/rampesEscalier.js
+- [[B()_2]] - code - src/gameplay/rampesEscalier.js
 - [[def()_2]] - code - src/gameplay/rampesEscalier.js
 - [[faceName()]] - code - src/gameplay/rampesEscalier.js
 - [[free()]] - code - src/gameplay/rampesEscalier.js
@@ -33,16 +33,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_railing.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_rampes.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_rampes.js]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
+- 2 edges to [[_COMMUNITY_computeBoxes]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_mobilier.js]]
 - 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[rampesEscalier.js]] - degree 29, connects to 8 communities
+- [[rampesEscalier.js]] - degree 29, connects to 10 communities
 - [[placeRailing()]] - degree 12, connects to 2 communities
 - [[withEdge()]] - degree 6, connects to 2 communities
 - [[railingEdges()]] - degree 6, connects to 1 community

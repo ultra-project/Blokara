@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "Keybinds"
-location: "L113"
+community: "PlayerView.js"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/PlayerViewjs
 ---
 
 # .step()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

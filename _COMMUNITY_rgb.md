@@ -57,7 +57,7 @@ SORT file.name ASC
 - 20 edges to [[_COMMUNITY_mix]]
 - 17 edges to [[_COMMUNITY_headPainter]]
 - 15 edges to [[_COMMUNITY_retintAll]]
-- 1 edge to [[_COMMUNITY_ai-inventees.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
 - [[rgb()_1]] - degree 129, connects to 6 communities

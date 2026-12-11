@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "rand"
+community: "frissons.js"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/frissonsjs
 ---
 
 # breathSound()
 
 ## Connections
-- [[dot-update()_45]] - `indirect_call` [INFERRED]
+- [[dot-update()_34]] - `indirect_call` [INFERRED]
 - [[distortion()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[rand()]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

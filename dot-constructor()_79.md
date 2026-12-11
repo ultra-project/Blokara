@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "LucineGoal"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

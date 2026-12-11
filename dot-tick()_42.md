@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L742"
+community: "Vehicle.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()]] - `calls` [EXTRACTED]
-- [[HoverGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_50]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

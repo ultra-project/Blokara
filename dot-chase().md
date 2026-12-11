@@ -12,9 +12,9 @@ tags:
 # .chase()
 
 ## Connections
-- [[dot-tick()_30]] - `calls` [EXTRACTED]
-- [[dot-tick()_32]] - `calls` [EXTRACTED]
-- [[dot-tick()_38]] - `calls` [EXTRACTED]
+- [[dot-tick()_7]] - `calls` [EXTRACTED]
+- [[dot-tick()_10]] - `calls` [EXTRACTED]
+- [[dot-tick()_16]] - `calls` [EXTRACTED]
 - [[ChaseGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

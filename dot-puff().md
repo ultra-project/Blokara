@@ -12,9 +12,9 @@ tags:
 # .puff()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/shellBoxesjs

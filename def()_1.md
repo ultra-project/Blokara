@@ -1,24 +1,18 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "blocs.js"
-location: "L28"
+community: "mobilier.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/mobilierjs
 ---
 
 # def()
 
 ## Connections
-- [[absorbWater()]] - `calls` [EXTRACTED]
-- [[axeResult()]] - `calls` [EXTRACTED]
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[chainBox()]] - `calls` [EXTRACTED]
-- [[isWater()]] - `calls` [EXTRACTED]
-- [[phareActive()]] - `calls` [EXTRACTED]
-- [[swapBase()]] - `calls` [EXTRACTED]
-- [[waxResult()]] - `calls` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

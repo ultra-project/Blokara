@@ -18,12 +18,12 @@ members: 28
 - [[N6_3]] - code - src/gameplay/fire.js
 - [[agesOf()]] - code - src/gameplay/fire.js
 - [[catchAt()]] - code - src/gameplay/fire.js
-- [[chainFuse()]] - code - src/entity/explosives.js
 - [[consume()_4]] - code - src/gameplay/fire.js
 - [[def()_10]] - code - src/gameplay/fire.js
 - [[explosiveKey()]] - code - src/gameplay/voltite.js
 - [[fire.js]] - code - src/gameplay/fire.js
 - [[fireAge()]] - code - src/gameplay/fire.js
+- [[fireSpreadEnabled()]] - code - src/gameplay/fire.js
 - [[fireTick()]] - code - src/gameplay/fire.js
 - [[flammability.js]] - code - src/world/flammability.js
 - [[flammabilityOf()]] - code - src/world/flammability.js
@@ -45,24 +45,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_blocks.js]]
 - 9 edges to [[_COMMUNITY_voltite.js]]
+- 8 edges to [[_COMMUNITY_constants.js]]
 - 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 5 edges to [[_COMMUNITY_bubble-columns.test.js]]
-- 4 edges to [[_COMMUNITY_mobilier.js]]
-- 3 edges to [[_COMMUNITY_Weather.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_explosifs.test.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_trident.js]]
 - 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_blocs.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_Quality.js]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[fire.js]] - degree 45, connects to 11 communities
-- [[flammability.js]] - degree 13, connects to 4 communities
+- [[fire.js]] - degree 48, connects to 16 communities
+- [[flammability.js]] - degree 13, connects to 5 communities
 - [[ignite()]] - degree 12, connects to 4 communities
-- [[fireTick()]] - degree 12, connects to 3 communities
-- [[chainFuse()]] - degree 5, connects to 3 communities
+- [[fireTick()]] - degree 13, connects to 3 communities
+- [[explosiveKey()]] - degree 8, connects to 2 communities

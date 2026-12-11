@@ -12,9 +12,9 @@ tags:
 # .updateShatter()
 
 ## Connections
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

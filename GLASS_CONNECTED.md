@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "vitres-troncs.test.js"
+community: "mesher.js"
 location: "L633"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vitres-troncstestjs
+  - community/mesherjs
 ---
 
 # GLASS_CONNECTED
@@ -15,4 +15,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vitres-troncstestjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

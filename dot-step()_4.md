@@ -1,32 +1,20 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "StationAnimations"
-location: "L1165"
+community: "Vehicle.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/Vehiclejs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
-- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
-- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
-- [[dot-stepBell()]] - `calls` [EXTRACTED]
-- [[dot-stepCartography()]] - `calls` [EXTRACTED]
-- [[dot-stepFletching()]] - `calls` [EXTRACTED]
-- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
-- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
-- [[dot-stepLoom()]] - `calls` [EXTRACTED]
-- [[dot-stepShatter()]] - `calls` [EXTRACTED]
-- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
-- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
-- [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[columnLift()]] - `calls` [EXTRACTED]
+- [[soulColumnDepth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

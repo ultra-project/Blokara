@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "buildModel"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/buildModel
 ---
 
 # ItemPreview.js
@@ -32,4 +32,4 @@ tags:
 - [[warmModelTypes()]] - `imports` [EXTRACTED]
 - [[warmUp()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

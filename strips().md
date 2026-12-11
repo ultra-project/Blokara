@@ -12,7 +12,7 @@ tags:
 # strips()
 
 ## Connections
-- [[B()_1]] - `calls` [EXTRACTED]
+- [[B()_2]] - `calls` [EXTRACTED]
 - [[def()_2]] - `calls` [EXTRACTED]
 - [[railingEdges()]] - `calls` [EXTRACTED]
 - [[rampesEscalier.js]] - `contains` [EXTRACTED]

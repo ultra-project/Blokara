@@ -12,7 +12,7 @@ tags:
 # .acquire()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[dot-syncRigs()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[shelfPositions()]] - `calls` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # .heatBand()
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
 - [[dot-grab()]] - `calls` [EXTRACTED]
 - [[dot-land()_1]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]

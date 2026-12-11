@@ -1,28 +1,17 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "PlayerView.js"
-location: "L324"
+community: "SurvivalHud.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/SurvivalHudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[dot-updatePose()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[impactTime()]] - `calls` [EXTRACTED]
-- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs

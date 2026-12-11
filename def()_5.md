@@ -1,18 +1,23 @@
 ---
-source_file: "src/gameplay/objets.js"
+source_file: "src/gameplay/passage.js"
 type: "code"
-community: "events.js"
-location: "L13"
+community: "passage.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/passagejs
 ---
 
 # def()
 
 ## Connections
-- [[brush()]] - `calls` [EXTRACTED]
-- [[objets.js]] - `contains` [EXTRACTED]
+- [[ground()]] - `calls` [EXTRACTED]
+- [[growLyrette()]] - `calls` [EXTRACTED]
+- [[isLyrette()]] - `calls` [EXTRACTED]
+- [[isStem()]] - `calls` [EXTRACTED]
+- [[passage.js]] - `contains` [EXTRACTED]
+- [[solidAt()_1]] - `calls` [EXTRACTED]
+- [[tickCrystals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

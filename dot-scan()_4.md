@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "IoannaFX"
-location: "L158"
+community: "Vehicle.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/Vehiclejs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-buildKey()]] - `calls` [EXTRACTED]
-- [[dot-inIoanna()_1]] - `calls` [EXTRACTED]
-- [[dot-setFilled()]] - `calls` [EXTRACTED]
-- [[dot-update()_36]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

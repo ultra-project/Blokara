@@ -1,23 +1,23 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # withState()
 
 ## Connections
 - [[dot-buildingColumn()]] - `calls` [EXTRACTED]
-- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
 - [[dot-scatter()]] - `calls` [EXTRACTED]
 - [[dot-sceneColumn()]] - `calls` [EXTRACTED]
 - [[dot-shrineColumn()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[IoannaGenerator.js]] - `imports` [EXTRACTED]
@@ -88,9 +88,9 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 - [[num()_2]] - `calls` [EXTRACTED]
-- [[num()_3]] - `calls` [EXTRACTED]
-- [[num()_4]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
 - [[openVault()]] - `calls` [EXTRACTED]
@@ -151,4 +151,4 @@ tags:
 - [[withEdge()]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

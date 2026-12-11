@@ -12,7 +12,7 @@ tags:
 # .crush()
 
 ## Connections
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-hard()]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[dot-worldPos()]] - `calls` [EXTRACTED]

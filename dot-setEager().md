@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "constants.js"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/constantsjs
 ---
 
 # .setEager()
 
 ## Connections
-- [[dot-kick()_1]] - `calls` [EXTRACTED]
+- [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-prefetch()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/constantsjs

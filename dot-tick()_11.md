@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "FlyGoal"
-location: "L647"
+community: "ai-profondeurs.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_3]] - `calls` [EXTRACTED]
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

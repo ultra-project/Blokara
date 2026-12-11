@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "species.js"
+community: "EntityManager.js"
 location: "L564"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/EntityManagerjs
 ---
 
 # MAGMA_SIZES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

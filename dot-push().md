@@ -12,7 +12,7 @@ tags:
 # .push()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [INFERRED]
+- [[dot-update()_16]] - `calls` [INFERRED]
 - [[BeatDetector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

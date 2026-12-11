@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[touchesWater()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocsjs

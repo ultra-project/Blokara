@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "merveilles.js"
-location: "L36"
+community: "bubble-columns.test.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/bubble-columnstestjs
 ---
 
 # SOUL
 
 ## Connections
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

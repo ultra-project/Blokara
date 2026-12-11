@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-light()]] - `calls` [EXTRACTED]
 - [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeaponFX

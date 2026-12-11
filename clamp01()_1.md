@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "WeatherState"
-location: "L52"
+community: "portalOpening.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/portalOpeningjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-restore()]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

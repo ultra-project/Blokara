@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "PotionFX"
+community: "NetherGenerator"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

@@ -24,13 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_Player]]
+- 1 edge to [[_COMMUNITY_isLiquid]]
+- 1 edge to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[dot-aabb()]] - degree 5, connects to 2 communities
 - [[dot-boxesIn()]] - degree 5, connects to 2 communities
+- [[dot-moveAxis()]] - degree 4, connects to 2 communities
 - [[dot-collides()]] - degree 4, connects to 1 community
 - [[dot-hasGroundBelow()]] - degree 4, connects to 1 community
-- [[dot-moveAxis()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "getItem"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # InventoryScreen.js
@@ -20,7 +20,7 @@ tags:
 - [[BREW_SECONDS]] - `imports` [EXTRACTED]
 - [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
-- [[CATEGORIES]] - `imports` [EXTRACTED]
+- [[CATEGORIES_1]] - `imports` [EXTRACTED]
 - [[CONTAINER_TITLES]] - `contains` [EXTRACTED]
 - [[DYE_NAMES]] - `imports` [EXTRACTED]
 - [[EFFECT_INFO]] - `imports` [EXTRACTED]
@@ -83,7 +83,7 @@ tags:
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[ingredientItems()]] - `imports` [EXTRACTED]
-- [[insertInto()]] - `imports` [EXTRACTED]
+- [[insertInto()_1]] - `imports` [EXTRACTED]
 - [[isBundle()]] - `imports` [EXTRACTED]
 - [[isEnchantable()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
@@ -122,4 +122,4 @@ tags:
 - [[trimLabel()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

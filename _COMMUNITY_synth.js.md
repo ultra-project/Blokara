@@ -1,11 +1,11 @@
 ---
 type: community
-members: 137
+members: 145
 ---
 
 # synth.js
 
-**Members:** 137 nodes
+**Members:** 145 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -30,6 +30,7 @@ members: 137
 - [[brewPopSound()]] - code - src/audio/synth.js
 - [[brewSparkleSound()]] - code - src/audio/synth.js
 - [[brushSound()]] - code - src/audio/synth.js
+- [[bubble()]] - code - src/audio/synth.js
 - [[bubblingSound()]] - code - src/audio/synth.js
 - [[bundleEmptySound()]] - code - src/audio/synth.js
 - [[bundleSound()]] - code - src/audio/synth.js
@@ -65,6 +66,7 @@ members: 137
 - [[forgeDunkSound()]] - code - src/audio/synth.js
 - [[forgeHitSound()]] - code - src/audio/synth.js
 - [[forgeQuenchSound()]] - code - src/audio/synth.js
+- [[fuseSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
@@ -73,9 +75,10 @@ members: 137
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
-- [[hiss()]] - code - src/audio/mobVoices.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
+- [[inkSound()]] - code - src/audio/synth.js
+- [[ioannaChimeSound()]] - code - src/audio/synth.js
 - [[ioannaImpactSound()]] - code - src/audio/synth.js
 - [[jellySound()]] - code - src/audio/synth.js
 - [[jumpSound()]] - code - src/audio/synth.js
@@ -102,7 +105,10 @@ members: 137
 - [[poleGrabSound()]] - code - src/audio/synth.js
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
+- [[portalFlameSound()]] - code - src/audio/synth.js
+- [[puffSound()]] - code - src/audio/synth.js
 - [[quillSound()]] - code - src/audio/synth.js
+- [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[roarSound()]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
@@ -123,6 +129,8 @@ members: 137
 - [[sonicBoomSound()]] - code - src/audio/synth.js
 - [[sonicChargeSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
+- [[spawnLaidSound()]] - code - src/audio/synth.js
+- [[splashSound()]] - code - src/audio/synth.js
 - [[sporeSound()]] - code - src/audio/synth.js
 - [[steelRing()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
@@ -140,11 +148,11 @@ members: 137
 - [[vanishSound()]] - code - src/audio/synth.js
 - [[vexSound()]] - code - src/audio/synth.js
 - [[vibrationSound()]] - code - src/audio/synth.js
-- [[whistleNoteSound()]] - code - src/audio/synth.js
 - [[windSound()]] - code - src/audio/synth.js
 - [[witherSound()]] - code - src/audio/synth.js
 - [[workbenchCraftSound()]] - code - src/audio/synth.js
 - [[workbenchHitSound()]] - code - src/audio/synth.js
+- [[zombifySound()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -154,15 +162,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 163 edges to [[_COMMUNITY_rand]]
-- 59 edges to [[_COMMUNITY_offline.js]]
-- 24 edges to [[_COMMUNITY_audio.test.js]]
-- 8 edges to [[_COMMUNITY_IoannaFX]]
+- 112 edges to [[_COMMUNITY_offline.js]]
+- 33 edges to [[_COMMUNITY_frissons.js]]
+- 12 edges to [[_COMMUNITY_audio.test.js]]
+- 12 edges to [[_COMMUNITY_weatherSounds.js]]
+- 6 edges to [[_COMMUNITY_IoannaFX]]
 - 5 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 3 edges to [[_COMMUNITY_IoannaGenerator.js]]
+- 3 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 165, connects to 5 communities
-- [[noise()]] - degree 133, connects to 3 communities
-- [[sounds.js]] - degree 132, connects to 3 communities
-- [[bindSoundEvents()]] - degree 124, connects to 3 communities
-- [[envAD()]] - degree 119, connects to 3 communities
+- [[synth.js]] - degree 165, connects to 8 communities
+- [[noise()]] - degree 133, connects to 4 communities
+- [[envAD()]] - degree 119, connects to 4 communities
+- [[sweepOsc()]] - degree 113, connects to 4 communities
+- [[ioannaChimeSound()]] - degree 12, connects to 4 communities

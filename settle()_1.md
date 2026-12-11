@@ -1,17 +1,17 @@
 ---
-source_file: "tests/simulation.test.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L59"
+community: "constants.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/constantsjs
 ---
 
 # settle()
 
 ## Connections
-- [[simulation.test.js]] - `contains` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

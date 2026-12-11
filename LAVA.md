@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ai.js"
+community: "Mob.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # LAVA
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockReader.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

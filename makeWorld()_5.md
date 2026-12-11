@@ -1,17 +1,23 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "species.js"
-location: "L28"
+community: "constants.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/constantsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

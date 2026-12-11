@@ -1,25 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "TrialFX"
-location: "L219"
+community: "audio.test.js"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-glyph()]] - `calls` [EXTRACTED]
-- [[dot-push()]] - `calls` [INFERRED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[bassLevel()]] - `calls` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

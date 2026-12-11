@@ -1,18 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "EntityManager"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [INFERRED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_50]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/EntityManager

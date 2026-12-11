@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "TrialFX"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/TrialFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "sleep.js"
+community: "blocks.js"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/blocksjs
 ---
 
 # MONSTER_RANGE
@@ -15,4 +15,4 @@ tags:
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

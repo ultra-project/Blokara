@@ -1,18 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "events.js"
-location: "L26"
+community: "explosifs.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/explosifstestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_8]] - `calls` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

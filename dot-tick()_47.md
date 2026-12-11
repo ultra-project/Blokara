@@ -1,19 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L933"
+community: "profondeurs.js"
+location: "L893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
-- [[PaperGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

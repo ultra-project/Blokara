@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "getItem"
+community: "EntityManager.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/EntityManagerjs
 ---
 
 # ItemEntity.js
@@ -41,4 +41,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintHeldItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L78"
+community: "offline.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

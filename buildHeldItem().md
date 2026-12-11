@@ -12,8 +12,8 @@ tags:
 # buildHeldItem()
 
 ## Connections
-- [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[dot-ensureArrow()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[dot-startElise()]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
-- [[dot-update()_30]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]

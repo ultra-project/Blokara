@@ -12,7 +12,7 @@ tags:
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_33]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

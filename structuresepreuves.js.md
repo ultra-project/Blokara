@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/epreuves.js"
 type: "code"
-community: "mulberry32"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/structures/indexjs
 ---
 
 # structures/epreuves.js
@@ -29,4 +29,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

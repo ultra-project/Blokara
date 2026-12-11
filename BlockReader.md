@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Blast.js"
+community: "BlockReader"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/BlockReader
 ---
 
 # BlockReader
@@ -15,16 +15,16 @@ tags:
 - [[dot-_load()]] - `method` [EXTRACTED]
 - [[dot-blockLight()]] - `method` [EXTRACTED]
 - [[dot-columnSky()]] - `method` [EXTRACTED]
-- [[dot-constructor()_133]] - `calls` [EXTRACTED]
-- [[dot-constructor()_119]] - `calls` [EXTRACTED]
-- [[dot-constructor()_134]] - `method` [EXTRACTED]
+- [[dot-constructor()_15]] - `calls` [EXTRACTED]
+- [[dot-constructor()_150]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `method` [EXTRACTED]
 - [[dot-exposedToSky()]] - `method` [EXTRACTED]
 - [[dot-fallbackSkyLight()]] - `method` [EXTRACTED]
-- [[dot-get()_5]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-liquid()]] - `method` [EXTRACTED]
 - [[dot-lookup()]] - `method` [EXTRACTED]
-- [[dot-ready()_1]] - `method` [EXTRACTED]
-- [[dot-reset()_5]] - `method` [EXTRACTED]
+- [[dot-ready()]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `method` [EXTRACTED]
 - [[dot-skyLight()]] - `method` [EXTRACTED]
 - [[dot-solid()]] - `method` [EXTRACTED]
 - [[dot-top()]] - `method` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "buildGoals"
-location: "L135"
+community: "SaveFile.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/SaveFilejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

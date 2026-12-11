@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L25"
+community: "ai.js"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/aijs

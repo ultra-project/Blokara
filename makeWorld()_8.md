@@ -1,18 +1,24 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "Vitals"
-location: "L28"
+community: "constants.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/constantsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/constantsjs

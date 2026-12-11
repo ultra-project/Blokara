@@ -22,9 +22,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_Experience]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[dot-serialize()_5]] - degree 4, connects to 1 community

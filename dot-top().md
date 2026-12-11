@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ai.js"
+community: "BlockReader"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/BlockReader
 ---
 
 # .top()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 - [[blockTop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

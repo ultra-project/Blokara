@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "getItem"
+community: "InventoryScreen.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # slotInner()
@@ -23,4 +23,4 @@ tags:
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stackIconURL()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

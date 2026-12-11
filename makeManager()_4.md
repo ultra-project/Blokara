@@ -1,18 +1,20 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "species.js"
-location: "L56"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -12,8 +12,8 @@ tags:
 # widthOf()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [EXTRACTED]
-- [[dot-tick()_39]] - `calls` [EXTRACTED]
+- [[dot-tick()_10]] - `calls` [EXTRACTED]
+- [[dot-tick()_17]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

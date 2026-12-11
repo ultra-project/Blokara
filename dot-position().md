@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "disposeHeldItem"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/disposeHeldItem
 ---
 
 # .position()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/disposeHeldItem

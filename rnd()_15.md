@@ -1,27 +1,27 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "explosionFX.js"
-location: "L27"
+community: "bubble-columns.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/bubble-columnstestjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-core()]] - `calls` [EXTRACTED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[cubeDir()]] - `calls` [EXTRACTED]
-- [[dustRing()]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireball()]] - `calls` [EXTRACTED]
-- [[mushroom()_1]] - `calls` [EXTRACTED]
-- [[rubble()]] - `calls` [EXTRACTED]
+- [[dot-baseDetail()]] - `calls` [EXTRACTED]
+- [[dot-bloop()]] - `calls` [EXTRACTED]
+- [[dot-carried()]] - `calls` [EXTRACTED]
+- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
+- [[dot-columnBubble()]] - `calls` [EXTRACTED]
+- [[dot-refresh()_1]] - `calls` [EXTRACTED]
+- [[dot-soulBubble()]] - `calls` [EXTRACTED]
+- [[dot-soulWisp()]] - `calls` [EXTRACTED]
+- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

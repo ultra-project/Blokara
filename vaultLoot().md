@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "gameplay/epreuves.js"
+community: "obtention.test.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/obtentiontestjs
 ---
 
 # vaultLoot()
@@ -15,6 +15,6 @@ tags:
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
 - [[openVault()]] - `calls` [EXTRACTED]
-- [[rollTable()_1]] - `calls` [EXTRACTED]
+- [[rollTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

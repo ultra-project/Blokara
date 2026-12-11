@@ -39,12 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_potionEffects.js]]
 
 ## Top bridge nodes
-- [[illageois.js]] - degree 30, connects to 3 communities
+- [[illageois.js]] - degree 30, connects to 4 communities
 - [[tickIllageois()]] - degree 7, connects to 1 community
 - [[trample()]] - degree 3, connects to 1 community
 - [[clearFangs()]] - degree 2, connects to 1 community

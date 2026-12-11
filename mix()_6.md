@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/ioannaVoxels.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "IoannaFX"
-location: "L24"
+community: "bannerPatterns.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/bannerPatternsjs
 ---
 
 # mix()
 
 ## Connections
-- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
-- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
+- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

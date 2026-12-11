@@ -1,19 +1,21 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Mannequins"
-location: "L264"
+community: "blockAnimations.js"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/blockAnimationsjs
 ---
 
 # .onPlace()
 
 ## Connections
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-mesh()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
+- [[dot-pushPop()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[animatable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

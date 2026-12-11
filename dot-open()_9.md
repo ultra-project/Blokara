@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
 community: "t"
-location: "L93"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .open()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

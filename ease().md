@@ -1,22 +1,24 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "PlayerView.js"
-location: "L56"
+community: "stationAnimations.js"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/stationAnimationsjs
 ---
 
 # ease()
 
 ## Connections
-- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updatePose()]] - `calls` [EXTRACTED]
-- [[PlayerView.js]] - `contains` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-poseItems()]] - `calls` [EXTRACTED]
+- [[dot-poseWorkItem()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

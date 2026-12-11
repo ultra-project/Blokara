@@ -13,9 +13,10 @@ tags:
 
 ## Connections
 - [[consume()_4]] - `calls` [EXTRACTED]
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[detonate()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
 - [[ignite()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]

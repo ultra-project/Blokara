@@ -2,7 +2,7 @@
 source_file: "src/gameplay/fire.js"
 type: "code"
 community: "fire.js"
-location: "L87"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,6 +16,7 @@ tags:
 - [[catchAt()]] - `calls` [EXTRACTED]
 - [[consume()_4]] - `calls` [EXTRACTED]
 - [[def()_10]] - `calls` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `indirect_call` [INFERRED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fireAge()]] - `calls` [EXTRACTED]

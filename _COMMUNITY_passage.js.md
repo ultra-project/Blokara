@@ -9,7 +9,7 @@ members: 51
 
 ## Members
 - [[dot-buildCrystal()]] - code - src/render/passageFX.js
-- [[dot-constructor()_101]] - code - src/render/passageFX.js
+- [[dot-constructor()_81]] - code - src/render/passageFX.js
 - [[dot-onExplode()]] - code - src/render/passageFX.js
 - [[dot-onEyeDrop()]] - code - src/render/passageFX.js
 - [[dot-onEyeHover()]] - code - src/render/passageFX.js
@@ -21,8 +21,8 @@ members: 51
 - [[dot-onWilt()]] - code - src/render/passageFX.js
 - [[dot-scan()_3]] - code - src/render/passageFX.js
 - [[dot-sq()_1]] - code - src/render/passageFX.js
-- [[dot-update()_31]] - code - src/render/passageFX.js
-- [[dot-warmObjects()_5]] - code - src/render/passageFX.js
+- [[dot-update()_32]] - code - src/render/passageFX.js
+- [[dot-warmObjects()_6]] - code - src/render/passageFX.js
 - [[CRYSTAL]] - code - src/gameplay/passage.js
 - [[CRYSTAL_BASES]] - code - src/gameplay/passage.js
 - [[ELISE_BAR]] - code - src/gameplay/passage.js
@@ -35,7 +35,7 @@ members: 51
 - [[PassageFX]] - code - src/render/passageFX.js
 - [[TINTS_1]] - code - src/render/passageFX.js
 - [[bindPassageFX()]] - code - src/render/passageFX.js
-- [[def()_4]] - code - src/gameplay/passage.js
+- [[def()_5]] - code - src/gameplay/passage.js
 - [[destroy()]] - code - src/gameplay/passage.js
 - [[eyeTarget()]] - code - src/gameplay/passage.js
 - [[freeAround()]] - code - src/gameplay/passage.js
@@ -49,9 +49,9 @@ members: 51
 - [[orbGeometry()]] - code - src/render/passageFX.js
 - [[passage.js]] - code - src/gameplay/passage.js
 - [[passageFX.js]] - code - src/render/passageFX.js
-- [[rnd()_11]] - code - src/render/passageFX.js
+- [[rnd()_10]] - code - src/render/passageFX.js
 - [[run()_5]] - code - tests/passage.test.js
-- [[solidAt()_2]] - code - src/gameplay/passage.js
+- [[solidAt()_1]] - code - src/gameplay/passage.js
 - [[stepEye()]] - code - src/gameplay/passage.js
 - [[stepPearl()]] - code - src/gameplay/passage.js
 - [[teleport()]] - code - src/gameplay/passage.js
@@ -68,23 +68,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_crafting.js]]
-- 6 edges to [[_COMMUNITY_main.js]]
+- 21 edges to [[_COMMUNITY_BLOCK]]
 - 6 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_rampes.js]]
 - 2 edges to [[_COMMUNITY_TrialFX]]
-- 2 edges to [[_COMMUNITY_SHAPE]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_rampes.js]]
+- 1 edge to [[_COMMUNITY_mobilier.js]]
+- 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 - 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_SHAPE]]
 - 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[passage.js]] - degree 48, connects to 10 communities
-- [[passageFX.js]] - degree 18, connects to 7 communities
-- [[tickPassage()]] - degree 9, connects to 2 communities
+- [[passage.js]] - degree 48, connects to 9 communities
+- [[passageFX.js]] - degree 18, connects to 8 communities
+- [[tickPassage()]] - degree 9, connects to 3 communities
 - [[growLyrette()]] - degree 7, connects to 2 communities
 - [[ELISE_CRYSTALS]] - degree 3, connects to 2 communities

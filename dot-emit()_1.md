@@ -1,20 +1,22 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "Keybinds"
-location: "L71"
+community: "SaveFile.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/SaveFilejs
 ---
 
 # .emit()
 
 ## Connections
-- [[dot-constructor()_108]] - `calls` [EXTRACTED]
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[dot-set()_6]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-fail()]] - `calls` [EXTRACTED]
+- [[dot-forget()]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

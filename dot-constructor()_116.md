@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L24"
+community: "spritePixels"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

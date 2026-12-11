@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[chunk()]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/watertestjs

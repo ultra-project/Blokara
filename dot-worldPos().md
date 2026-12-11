@@ -12,7 +12,7 @@ tags:
 # .worldPos()
 
 ## Connections
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-centerOf()]] - `calls` [EXTRACTED]
 - [[dot-crush()]] - `calls` [EXTRACTED]
 - [[dot-finish()_2]] - `calls` [EXTRACTED]

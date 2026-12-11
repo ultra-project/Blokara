@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "EntityManager"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_50]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

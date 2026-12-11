@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "heldItem.js"
-location: "L9"
+community: "models.js"
+location: "L13"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/heldItemjs
+  - graphify/INFERRED
+  - community/modelsjs
 ---
 
 # hash()
 
 ## Connections
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/INFERRED #community/modelsjs

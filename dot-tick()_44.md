@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L158"
+community: "ai-merveilles.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/ai-merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-give()]] - `calls` [EXTRACTED]
+- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-speed()]] - `calls` [EXTRACTED]
+- [[dot-take()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

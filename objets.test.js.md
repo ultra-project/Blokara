@@ -1,19 +1,19 @@
 ---
 source_file: "tests/objets.test.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # objets.test.js
 
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
-- [[NEW_3]] - `contains` [EXTRACTED]
+- [[NEW_2]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[Vitals]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `imports_from` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

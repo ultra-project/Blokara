@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "events.js"
+community: "BLOCK"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK
 ---
 
 # MAPS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

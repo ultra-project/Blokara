@@ -1,17 +1,25 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "mannequin.test.js"
-location: "L22"
+community: "constants.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/constantsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `calls` [EXTRACTED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

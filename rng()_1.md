@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[leatherTexture()]] - `calls` [EXTRACTED]
+- [[leatherTexture()_1]] - `calls` [EXTRACTED]
 - [[paperTexture()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

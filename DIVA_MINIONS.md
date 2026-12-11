@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "ai-ioanna.js"
+community: "ioanna.test.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/ioannatestjs
 ---
 
 # DIVA_MINIONS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ai-ioanna.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

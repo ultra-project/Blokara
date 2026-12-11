@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Simulation"
-location: "L548"
+community: "Mob"
+location: "L1174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Mob

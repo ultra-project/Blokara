@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Mannequins"
-location: "L559"
+community: "PortalOpening"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/PortalOpening
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

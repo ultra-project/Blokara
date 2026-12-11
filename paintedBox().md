@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-alloc()]] - `calls` [INFERRED]
-- [[dot-set()_4]] - `calls` [INFERRED]
+- [[dot-set()_6]] - `calls` [INFERRED]
 - [[grain()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sampleFace

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "particles.js"
-location: "L249"
+community: "frame"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/frame
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/frame

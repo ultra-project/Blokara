@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "Fireball.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "TrialFX"
-location: "L168"
+community: "audio.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/audiotestjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

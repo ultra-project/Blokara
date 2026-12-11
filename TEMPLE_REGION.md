@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "structures/index.js"
+community: "asie.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/asiejs
 ---
 
 # TEMPLE_REGION
@@ -15,4 +15,4 @@ tags:
 - [[asie.js]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/asiejs

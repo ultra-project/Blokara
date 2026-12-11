@@ -15,7 +15,7 @@ tags:
 - [[blocs.js]] - `contains` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocsjs

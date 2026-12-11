@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "audio.test.js"
-location: "L40"
+community: "blockTextures.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/blockTexturesjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-getVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[dot-each()]] - `calls` [EXTRACTED]
+- [[dot-shade()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

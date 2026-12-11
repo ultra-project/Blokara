@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Quality.js"
-location: "L83"
+community: "BlockReader"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/BlockReader
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_9]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[dot-advance()]] - `calls` [INFERRED]
+- [[dot-constructor()_16]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

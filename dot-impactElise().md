@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-flash()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-flash()_1]] - `calls` [EXTRACTED]
+- [[dot-sound()_1]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[gavelSlamSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

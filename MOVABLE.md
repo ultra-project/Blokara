@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "merveilles.js"
+community: "profondeurs.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/profondeursjs
 ---
 
 # MOVABLE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

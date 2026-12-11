@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "bubble-columns.test.js"
+community: "behaviors.js"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/behaviorsjs
 ---
 
 # BLOCK_COUNT
@@ -26,4 +26,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

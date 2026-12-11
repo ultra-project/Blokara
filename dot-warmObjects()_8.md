@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "IoannaFX"
-location: "L431"
+community: "chestAnimations.js"
+location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/chestAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

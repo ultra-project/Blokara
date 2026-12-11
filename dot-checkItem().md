@@ -12,8 +12,8 @@ tags:
 # .checkItem()
 
 ## Connections
-- [[dot-constructor()_154]] - `calls` [EXTRACTED]
-- [[dot-tick()_57]] - `calls` [EXTRACTED]
+- [[dot-constructor()_19]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
 - [[dot-unlock()]] - `calls` [EXTRACTED]
 - [[Achievements]] - `method` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "blocks.js"
-location: "L62"
+community: "getItem"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # WOODS
 
 ## Connections
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

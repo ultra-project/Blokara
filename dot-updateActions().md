@@ -1,26 +1,26 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "isLiquid"
 location: "L850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/isLiquid
 ---
 
 # .updateActions()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [INFERRED]
+- [[dot-add()_4]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-eat()]] - `calls` [INFERRED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_5]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
-- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[breakTime()]] - `calls` [EXTRACTED]
 - [[drinkPotion()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 - [[updateTrident()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/isLiquid

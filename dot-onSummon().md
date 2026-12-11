@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-column()]] - `calls` [EXTRACTED]
-- [[dot-sound()_1]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 

@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L31"
+community: "ai-profondeurs.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-whistle()]] - `calls` [EXTRACTED]
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-begin()]] - `calls` [EXTRACTED]
+- [[dot-release()]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

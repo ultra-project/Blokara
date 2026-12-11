@@ -1,18 +1,22 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PotionFX"
-location: "L27"
+community: "PlayerView"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/PlayerView
 ---
 
 # ease()
 
 ## Connections
-- [[dot-update()_46]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updatePose()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView.js"
+community: "PlayerView"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/PlayerView
 ---
 
 # .updatePose()
 
 ## Connections
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[drawCurve()]] - `calls` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[ease()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

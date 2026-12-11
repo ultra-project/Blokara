@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "BannerCloth"
+community: "bannerPatterns.js"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/bannerPatternsjs
 ---
 
 # .onPlace()
@@ -15,6 +15,6 @@ tags:
 - [[dot-paint()_1]] - `calls` [EXTRACTED]
 - [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
-- [[hexRGB()]] - `calls` [EXTRACTED]
+- [[hexRGB()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

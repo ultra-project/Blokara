@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "BeaconBeams"
-location: "L516"
+community: "TrialFX"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/TrialFX
 ---
 
 # .ambient()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[dot-doorFrame()]] - `calls` [EXTRACTED]
+- [[dot-sq()]] - `calls` [EXTRACTED]
+- [[dot-tint()]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/TrialFX

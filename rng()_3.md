@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/loadingIsland.js"
+source_file: "src/ui/introWater.js"
 type: "code"
 community: "introWater.js"
-location: "L6"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,7 @@ tags:
 # rng()
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-puff()_1]] - `calls` [EXTRACTED]
-- [[dot-sprite()]] - `calls` [EXTRACTED]
-- [[LoadingScreen.js]] - `imports` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[loadingIsland.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

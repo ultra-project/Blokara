@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaGenerator.js"
+community: "IoannaGenerator"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/IoannaGenerator
 ---
 
 # .sectorAt()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-biomeKey()]] - `calls` [EXTRACTED]
 - [[dot-column()_1]] - `calls` [EXTRACTED]
-- [[dot-getBiome()_2]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_2]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_3]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 - [[biomeAngle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGenerator

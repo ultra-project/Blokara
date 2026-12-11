@@ -1,20 +1,21 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "rand"
-location: "L104"
+community: "bannerPatterns.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/bannerPatternsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
-- [[patterBuffer()]] - `calls` [EXTRACTED]
+- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
+- [[clothRect()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

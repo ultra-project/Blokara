@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "patternIcons.js"
-location: "L17"
+community: "items/icons.js"
+location: "L1165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/items/iconsjs
 ---
 
 # OUTLINE
 
 ## Connections
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "computeBoxes"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/computeBoxes
 ---
 
 # computeBoxes()
 
 ## Connections
-- [[B()_6]] - `calls` [EXTRACTED]
+- [[B()_3]] - `calls` [EXTRACTED]
 - [[lanternBoxes()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[stationBoxes()]] - `calls` [EXTRACTED]
 - [[wirePointing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/computeBoxes

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L29"
+community: "TemptGoal"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/TemptGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-tempted()]] - `calls` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L919"
+community: "ioannaPortalOpening.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .start()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[floorRingOrder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

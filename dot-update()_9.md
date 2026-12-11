@@ -1,25 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "Weather"
-location: "L643"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
-- [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[dot-measureOpen()]] - `calls` [EXTRACTED]
-- [[dot-precipAt()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[dot-updateHeights()]] - `calls` [EXTRACTED]
-- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-dispose()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

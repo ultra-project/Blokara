@@ -1,17 +1,17 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # addEventListener()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

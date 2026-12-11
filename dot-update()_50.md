@@ -1,19 +1,24 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "IoannaFX"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/IoannaFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateMeshes()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyColors()]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/rampes.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "rampes.js"
-location: "L29"
+community: "IoannaGenerator.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesjs
+  - community/IoannaGeneratorjs
 ---
 
 # B()
 
 ## Connections
-- [[rampes.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

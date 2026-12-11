@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "BookScreen"
-location: "L166"
+community: "WorldMap"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/WorldMap
 ---
 
 # .close()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/WorldMap

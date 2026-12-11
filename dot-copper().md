@@ -12,7 +12,7 @@ tags:
 # .copper()
 
 ## Connections
-- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_8]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "SHAPE"
-location: "L12"
+community: "constants.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SHAPE
+  - community/constantsjs
 ---
 
 # COLORS
 
 ## Connections
-- [[mobArmorFX.js]] - `contains` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SHAPE
+#graphify/code #graphify/EXTRACTED #community/constantsjs

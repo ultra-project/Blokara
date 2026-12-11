@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "blockAnimations.js"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/blockAnimationsjs
 ---
 
 # .updateFalling()
@@ -16,7 +16,7 @@ tags:
 - [[dot-land()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_5]] - `calls` [EXTRACTED]
 - [[dot-place()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

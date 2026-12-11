@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "enchantTable.js"
-location: "L37"
+community: "frissons.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/frissonsjs
 ---
 
 # easeOut()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[showScreamer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "PortalOpening"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/PortalOpening
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

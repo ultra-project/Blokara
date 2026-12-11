@@ -1,29 +1,54 @@
 ---
 type: community
-members: 18
+members: 43
 ---
 
 # mannequins.js
 
-**Members:** 18 nodes
+**Members:** 43 nodes
 
 ## Members
 - [[dot-animate()]] - code - src/render/mannequins.js
-- [[dot-constructor()_20]] - code - src/render/mannequins.js
+- [[dot-applyPose()]] - code - src/render/mannequins.js
+- [[dot-build()_8]] - code - src/render/mannequins.js
+- [[dot-capture()]] - code - src/render/mannequins.js
+- [[dot-clank()]] - code - src/render/mannequins.js
+- [[dot-constructor()_115]] - code - src/render/mannequins.js
+- [[dot-dispose()_10]] - code - src/render/mannequins.js
+- [[dot-dustRing()]] - code - src/render/mannequins.js
+- [[dot-geo()]] - code - src/render/mannequins.js
+- [[dot-lightAt()_4]] - code - src/render/mannequins.js
+- [[dot-onBreak()]] - code - src/render/mannequins.js
+- [[dot-onDress()]] - code - src/render/mannequins.js
+- [[dot-onHit()_1]] - code - src/render/mannequins.js
+- [[dot-onPlace()_1]] - code - src/render/mannequins.js
+- [[dot-onPose()]] - code - src/render/mannequins.js
+- [[dot-onUndress()]] - code - src/render/mannequins.js
+- [[dot-rigAt()]] - code - src/render/mannequins.js
+- [[dot-sawdust()]] - code - src/render/mannequins.js
+- [[dot-scan()_5]] - code - src/render/mannequins.js
+- [[dot-splinters()]] - code - src/render/mannequins.js
+- [[dot-update()_38]] - code - src/render/mannequins.js
+- [[dot-updateDebris()]] - code - src/render/mannequins.js
+- [[dot-updateGhosts()]] - code - src/render/mannequins.js
+- [[dot-warmObjects()_9]] - code - src/render/mannequins.js
 - [[BONES]] - code - src/render/mannequins.js
-- [[OAK]] - code - src/render/mannequins.js
+- [[Mannequins]] - code - src/render/mannequins.js
+- [[OAK_1]] - code - src/render/mannequins.js
 - [[OAK_DARK]] - code - src/render/mannequins.js
 - [[OAK_LIGHT]] - code - src/render/mannequins.js
 - [[PIVOTS]] - code - src/render/mannequins.js
+- [[POSES]] - code - src/gameplay/mannequin.js
 - [[bindMannequins()]] - code - src/render/mannequins.js
-- [[canvasTexture()]] - code - src/render/mannequins.js
-- [[clamp01()_3]] - code - src/render/mannequins.js
-- [[easeOutBack()]] - code - src/render/mannequins.js
+- [[canvasTexture()_1]] - code - src/render/mannequins.js
+- [[clamp01()_8]] - code - src/render/mannequins.js
+- [[easeOutBack()_2]] - code - src/render/mannequins.js
 - [[easeOutCubic()]] - code - src/render/mannequins.js
-- [[hash()_6]] - code - src/render/mannequins.js
+- [[hash()_11]] - code - src/render/mannequins.js
+- [[isMannequin()_1]] - code - src/render/mannequins.js
 - [[mannequins.js]] - code - src/render/mannequins.js
-- [[mix()_5]] - code - src/render/mannequins.js
-- [[tintArmor()]] - code - src/player/armorModel.js
+- [[mix()_7]] - code - src/render/mannequins.js
+- [[rnd()_12]] - code - src/render/mannequins.js
 - [[woodCanvas()]] - code - src/render/mannequins.js
 - [[woodMaterials()]] - code - src/render/mannequins.js
 
@@ -35,21 +60,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Mannequins]]
-- 4 edges to [[_COMMUNITY_armorModel.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_armorModel.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_PlayerView]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_mannequin.test.js]]
-- 2 edges to [[_COMMUNITY_SHAPE]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_SHAPE]]
 
 ## Top bridge nodes
 - [[mannequins.js]] - degree 31, connects to 9 communities
-- [[tintArmor()]] - degree 5, connects to 3 communities
 - [[dot-animate()]] - degree 11, connects to 2 communities
-- [[mix()_5]] - degree 5, connects to 1 community
-- [[bindMannequins()]] - degree 2, connects to 1 community
+- [[Mannequins]] - degree 26, connects to 1 community
+- [[dot-onDress()]] - degree 3, connects to 1 community
+- [[POSES]] - degree 3, connects to 1 community

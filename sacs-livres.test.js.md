@@ -1,12 +1,12 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "getItem"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK
 ---
 
 # sacs-livres.test.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BOOK_PAGES]] - `imports` [EXTRACTED]
 - [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
-- [[COLORS_2]] - `contains` [EXTRACTED]
+- [[COLORS_3]] - `contains` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
 - [[ItemEntity]] - `imports` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
-- [[insertInto()]] - `imports` [EXTRACTED]
+- [[insertInto()_1]] - `imports` [EXTRACTED]
 - [[isBundle()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BLOCK

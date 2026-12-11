@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/stackIcons.js"
+source_file: ".github/workflows/tests.yml"
 type: "code"
-community: "patternIcons.js"
-location: "L9"
+community: "steps"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/steps
 ---
 
 # cache
 
 ## Connections
-- [[stackIcons.js]] - `contains` [EXTRACTED]
+- [[with]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/steps

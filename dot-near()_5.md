@@ -1,25 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "StationAnimations"
-location: "L386"
+community: "blockAnimations.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/blockAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-brewBubble()]] - `calls` [EXTRACTED]
-- [[dot-campfireFx()]] - `calls` [EXTRACTED]
-- [[dot-cauldronFx()]] - `calls` [EXTRACTED]
-- [[dot-emptied()]] - `calls` [EXTRACTED]
-- [[dot-lecternFx()]] - `calls` [EXTRACTED]
-- [[dot-play()_2]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
-- [[dot-toss()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onPlace()_2]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

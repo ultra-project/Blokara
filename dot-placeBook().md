@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-constructor()_107]] - `calls` [EXTRACTED]
+- [[dot-constructor()_106]] - `calls` [EXTRACTED]
 - [[dot-open()_5]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 

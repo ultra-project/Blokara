@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "treeFall.js"
-location: "L163"
+community: "passage.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/passagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/passagejs

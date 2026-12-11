@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # buildChunkMesh
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[at()_3]] - code - src/world/mesher.js
@@ -29,7 +29,6 @@ members: 24
 - [[pushBox()]] - code - src/world/mesher.js
 - [[pushLiquid()]] - code - src/world/mesher.js
 - [[setChestOpenMeshing()]] - code - src/world/mesher.js
-- [[terrainGeometry()]] - code - src/player/heldItem.js
 - [[texVariant()]] - code - src/world/blockTextures.js
 - [[toTyped()]] - code - src/world/mesher.js
 
@@ -41,29 +40,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_mesher.js]]
-- 21 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_treeFall.js]]
+- 24 edges to [[_COMMUNITY_mesher.js]]
+- 15 edges to [[_COMMUNITY_constants.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_stationAnimations.js]]
 - 5 edges to [[_COMMUNITY_chestAnimations.js]]
+- 4 edges to [[_COMMUNITY_treeFall.js]]
 - 4 edges to [[_COMMUNITY_heldItem.js]]
 - 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 4 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_vitres-troncs.test.js]]
-- 2 edges to [[_COMMUNITY_stationModels.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
 - 2 edges to [[_COMMUNITY_railing.js]]
 - 2 edges to [[_COMMUNITY_bubble-columns.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_water.test.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_StationAnimations]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_world.test.js]]
-- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
 - [[buildChunkMesh()]] - degree 39, connects to 13 communities
 - [[paddedIndex()]] - degree 32, connects to 12 communities
-- [[pushBox()]] - degree 12, connects to 3 communities
 - [[texVariant()]] - degree 5, connects to 3 communities
 - [[setChestOpenMeshing()]] - degree 5, connects to 3 communities
+- [[at()_3]] - degree 12, connects to 2 communities

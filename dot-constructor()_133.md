@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "Blast.js"
-location: "L56"
+community: "NetherGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

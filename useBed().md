@@ -17,7 +17,7 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[monsterNear()]] - `calls` [EXTRACTED]
 - [[nextMorning()]] - `calls` [EXTRACTED]
-- [[say()_2]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

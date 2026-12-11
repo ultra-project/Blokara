@@ -12,10 +12,10 @@ tags:
 # bowModel.js
 
 ## Connections
-- [[COLORS_3]] - `contains` [EXTRACTED]
+- [[COLORS_2]] - `contains` [EXTRACTED]
 - [[DRAW_LENGTH]] - `contains` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
-- [[box()_1]] - `contains` [EXTRACTED]
+- [[box()_4]] - `contains` [EXTRACTED]
 - [[buildBow()]] - `contains` [EXTRACTED]
 - [[limbBend()]] - `imports` [EXTRACTED]
 - [[limbPoints()]] - `contains` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L166"
+community: "ioannaVoxels.js"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/ioannaVoxelsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

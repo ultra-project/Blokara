@@ -12,24 +12,24 @@ members: 78
 - [[dot-averageGenMs()]] - code - src/world/WorkerPool.js
 - [[dot-averageLightMs()]] - code - src/world/WorkerPool.js
 - [[dot-busy()]] - code - src/world/WorkerPool.js
-- [[dot-constructor()_28]] - code - src/ui/Intro.js
-- [[dot-constructor()_29]] - code - src/ui/introWater.js
-- [[dot-constructor()_30]] - code - src/ui/LoadingScreen.js
-- [[dot-constructor()_31]] - code - src/world/WorkerPool.js
-- [[dot-finish()_1]] - code - src/ui/Intro.js
-- [[dot-frame()]] - code - src/ui/Intro.js
-- [[dot-frame()_1]] - code - src/ui/LoadingScreen.js
-- [[dot-hide()]] - code - src/ui/LoadingScreen.js
-- [[dot-level()_1]] - code - src/ui/introWater.js
+- [[dot-constructor()_39]] - code - src/ui/Intro.js
+- [[dot-constructor()_40]] - code - src/ui/introWater.js
+- [[dot-constructor()_41]] - code - src/ui/LoadingScreen.js
+- [[dot-constructor()_42]] - code - src/world/WorkerPool.js
+- [[dot-finish()]] - code - src/ui/Intro.js
+- [[dot-frame()_1]] - code - src/ui/Intro.js
+- [[dot-frame()_2]] - code - src/ui/LoadingScreen.js
+- [[dot-hide()_1]] - code - src/ui/LoadingScreen.js
+- [[dot-level()]] - code - src/ui/introWater.js
 - [[dot-nextTip()]] - code - src/ui/LoadingScreen.js
 - [[dot-onResize()]] - code - src/ui/LoadingScreen.js
 - [[dot-onResult()]] - code - src/world/WorkerPool.js
 - [[dot-paint()]] - code - src/ui/introWater.js
 - [[dot-place()]] - code - src/ui/Intro.js
 - [[dot-puff()_1]] - code - src/ui/LoadingScreen.js
-- [[dot-pump()]] - code - src/world/WorkerPool.js
+- [[dot-pump()_1]] - code - src/world/WorkerPool.js
 - [[dot-released()]] - code - src/ui/Intro.js
-- [[dot-resize()]] - code - src/ui/LoadingScreen.js
+- [[dot-resize()_1]] - code - src/ui/LoadingScreen.js
 - [[dot-run()]] - code - src/world/WorkerPool.js
 - [[dot-setProgress()]] - code - src/ui/Intro.js
 - [[dot-setProgress()_1]] - code - src/ui/LoadingScreen.js
@@ -37,16 +37,16 @@ members: 78
 - [[dot-show()]] - code - src/ui/LoadingScreen.js
 - [[dot-skip()_1]] - code - src/ui/Intro.js
 - [[dot-sprite()]] - code - src/ui/LoadingScreen.js
-- [[dot-start()_2]] - code - src/ui/Intro.js
-- [[dot-step()_1]] - code - src/ui/introWater.js
+- [[dot-start()_3]] - code - src/ui/Intro.js
+- [[dot-step()]] - code - src/ui/introWater.js
 - [[dot-surface()]] - code - src/ui/introWater.js
 - [[BASE]] - code - src/ui/loadingIsland.js
 - [[CELL_EMPTY]] - code - src/ui/introWater.js
 - [[CELL_FILL]] - code - src/ui/introWater.js
 - [[CELL_OUTLINE]] - code - src/ui/introWater.js
 - [[FACE_SHADE]] - code - src/ui/loadingIsland.js
-- [[FOAM]] - code - src/ui/introWater.js
-- [[GLASS_1]] - code - src/ui/introWater.js
+- [[FOAM_1]] - code - src/ui/introWater.js
+- [[GLASS]] - code - src/ui/introWater.js
 - [[HOLD_AT]] - code - src/ui/introWater.js
 - [[HOLD_T]] - code - src/ui/introWater.js
 - [[INTRO_DURATION]] - code - src/ui/introWater.js
@@ -57,7 +57,7 @@ members: 78
 - [[LoadingScreen]] - code - src/ui/LoadingScreen.js
 - [[LoadingScreen.js]] - code - src/ui/LoadingScreen.js
 - [[ORE]] - code - src/ui/loadingIsland.js
-- [[PAD_1]] - code - src/ui/Intro.js
+- [[PAD]] - code - src/ui/Intro.js
 - [[RIM]] - code - src/ui/introWater.js
 - [[SHALLOW]] - code - src/ui/introWater.js
 - [[TIPS]] - code - src/ui/LoadingScreen.js
@@ -67,8 +67,8 @@ members: 78
 - [[buildCells()]] - code - src/ui/introWater.js
 - [[buildIsland()]] - code - src/ui/loadingIsland.js
 - [[chargement.test.js]] - code - tests/chargement.test.js
-- [[clamp01()_4]] - code - src/ui/Intro.js
-- [[clamp01()_5]] - code - src/ui/introWater.js
+- [[clamp01()_5]] - code - src/ui/Intro.js
+- [[clamp01()_6]] - code - src/ui/introWater.js
 - [[depthOf()]] - code - src/ui/loadingIsland.js
 - [[dropOffset()]] - code - src/ui/loadingIsland.js
 - [[easeInOut()]] - code - src/ui/Intro.js
@@ -82,9 +82,9 @@ members: 78
 - [[phase()]] - code - src/ui/introWater.js
 - [[project()]] - code - src/ui/loadingIsland.js
 - [[ref_node_fs]] - concept
-- [[rng()_2]] - code - src/ui/introWater.js
-- [[rng()_3]] - code - src/ui/loadingIsland.js
-- [[smooth()]] - code - src/ui/introWater.js
+- [[rng()_3]] - code - src/ui/introWater.js
+- [[rng()_4]] - code - src/ui/loadingIsland.js
+- [[smooth()_3]] - code - src/ui/introWater.js
 - [[workerCount()]] - code - src/world/WorkerPool.js
 
 ## Live Query (requires Dataview plugin)
@@ -95,15 +95,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
+- 3 edges to [[_COMMUNITY_prepareIcons]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
-- [[chargement.test.js]] - degree 20, connects to 2 communities
-- [[WorkerPool]] - degree 10, connects to 2 communities
+- [[chargement.test.js]] - degree 20, connects to 3 communities
 - [[ref_node_fs]] - degree 3, connects to 2 communities
 - [[LoadingScreen]] - degree 13, connects to 1 community
 - [[Intro.js]] - degree 13, connects to 1 community
+- [[Intro]] - degree 11, connects to 1 community

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/player.test.js"
 type: "code"
-community: "events.js"
-location: "L32"
+community: "getItem"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # makePlayer()
 
 ## Connections
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[platform()]] - `calls` [EXTRACTED]
+- [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

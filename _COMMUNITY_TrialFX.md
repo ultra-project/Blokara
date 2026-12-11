@@ -8,20 +8,20 @@ members: 81
 **Members:** 81 nodes
 
 ## Members
-- [[dot-active()_1]] - code - src/render/discFX.js
-- [[dot-ambient()_1]] - code - src/render/trialFX.js
+- [[dot-active()_2]] - code - src/render/discFX.js
+- [[dot-ambient()]] - code - src/render/trialFX.js
 - [[dot-burstCage()]] - code - src/render/trialFX.js
 - [[dot-cagePoint()]] - code - src/render/trialFX.js
 - [[dot-comet()]] - code - src/render/trialFX.js
 - [[dot-confetti()]] - code - src/render/discFX.js
-- [[dot-constructor()_16]] - code - src/render/discFX.js
-- [[dot-constructor()_17]] - code - src/render/discFX.js
-- [[dot-constructor()_18]] - code - src/render/trialFX.js
+- [[dot-constructor()_32]] - code - src/render/discFX.js
+- [[dot-constructor()_33]] - code - src/render/discFX.js
+- [[dot-constructor()_34]] - code - src/render/trialFX.js
 - [[dot-cube()]] - code - src/render/discFX.js
-- [[dot-dispose()_1]] - code - src/render/discFX.js
+- [[dot-dispose()_3]] - code - src/render/discFX.js
 - [[dot-doorFrame()]] - code - src/render/trialFX.js
 - [[dot-draw()]] - code - src/render/discFX.js
-- [[dot-drop()]] - code - src/render/trialFX.js
+- [[dot-drop()_1]] - code - src/render/trialFX.js
 - [[dot-glyph()]] - code - src/render/discFX.js
 - [[dot-onEgg()]] - code - src/render/trialFX.js
 - [[dot-onLocked()]] - code - src/render/trialFX.js
@@ -38,10 +38,10 @@ members: 81
 - [[dot-pool()]] - code - src/render/trialFX.js
 - [[dot-pop()]] - code - src/render/trialFX.js
 - [[dot-push()]] - code - src/render/discFX.js
-- [[dot-scan()]] - code - src/render/trialFX.js
+- [[dot-scan()_1]] - code - src/render/trialFX.js
 - [[dot-sq()]] - code - src/render/trialFX.js
 - [[dot-squareWave()]] - code - src/render/trialFX.js
-- [[dot-start()_1]] - code - src/render/discFX.js
+- [[dot-start()_2]] - code - src/render/discFX.js
 - [[dot-stepComet()]] - code - src/render/trialFX.js
 - [[dot-stepUnlock()]] - code - src/render/trialFX.js
 - [[dot-stop()]] - code - src/render/discFX.js
@@ -49,9 +49,9 @@ members: 81
 - [[dot-syncGlow()]] - code - src/render/trialFX.js
 - [[dot-syncMini()]] - code - src/render/trialFX.js
 - [[dot-tint()]] - code - src/render/trialFX.js
-- [[dot-update()_6]] - code - src/render/discFX.js
-- [[dot-update()_7]] - code - src/render/trialFX.js
-- [[dot-warmObjects()_1]] - code - src/render/trialFX.js
+- [[dot-update()_16]] - code - src/render/discFX.js
+- [[dot-update()_17]] - code - src/render/trialFX.js
+- [[dot-warmObjects()_2]] - code - src/render/trialFX.js
 - [[dot-wave()]] - code - src/render/discFX.js
 - [[BANDS]] - code - src/render/discFX.js
 - [[BeatDetector]] - code - src/render/discFX.js
@@ -73,19 +73,19 @@ members: 81
 - [[TrialFX]] - code - src/render/trialFX.js
 - [[UNLOCK]] - code - src/render/trialFX.js
 - [[UP]] - code - src/render/discFX.js
-- [[WHITE]] - code - src/render/discFX.js
+- [[WHITE_1]] - code - src/render/discFX.js
 - [[bandLevels()]] - code - src/render/discFX.js
 - [[bassLevel()]] - code - src/render/discFX.js
 - [[bindTrialFX()]] - code - src/render/trialFX.js
-- [[clamp01()_2]] - code - src/render/discFX.js
+- [[clamp01()_4]] - code - src/render/discFX.js
 - [[discFX.js]] - code - src/render/discFX.js
 - [[iconMasks.js]] - code - src/items/iconMasks.js
 - [[keyPalette()]] - code - src/render/trialFX.js
 - [[keyVoxels()]] - code - src/render/trialFX.js
-- [[mix()_4]] - code - src/render/discFX.js
+- [[mix()_3]] - code - src/render/discFX.js
 - [[popIn()]] - code - src/render/discFX.js
-- [[rnd()_1]] - code - src/render/discFX.js
-- [[rnd()_2]] - code - src/render/trialFX.js
+- [[rnd()_5]] - code - src/render/discFX.js
+- [[rnd()_6]] - code - src/render/trialFX.js
 - [[shadedCube()]] - code - src/render/discFX.js
 - [[squarePath()]] - code - src/render/discFX.js
 - [[trialFX.js]] - code - src/render/trialFX.js
@@ -98,22 +98,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_audio.test.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_gameplayepreuves.js]]
-- 2 edges to [[_COMMUNITY_species.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_buildModel]]
 - 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_IoannaFX]]
+- 2 edges to [[_COMMUNITY_ioannaVoxels.js]]
 - 2 edges to [[_COMMUNITY_passage.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_SHAPE]]
-- 1 edge to [[_COMMUNITY_models.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_SHAPE]]
+- 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[trialFX.js]] - degree 20, connects to 8 communities
-- [[discFX.js]] - degree 28, connects to 3 communities
+- [[trialFX.js]] - degree 20, connects to 9 communities
 - [[iconMasks.js]] - degree 7, connects to 3 communities
 - [[MASKS_OBJETS]] - degree 6, connects to 3 communities
+- [[discFX.js]] - degree 28, connects to 2 communities
 - [[DiscFX]] - degree 15, connects to 2 communities

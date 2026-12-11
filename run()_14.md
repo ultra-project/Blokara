@@ -1,18 +1,18 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: ".tick"
-location: "L73"
+community: "EntityManager"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [INFERRED]
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_50]] - `calls` [INFERRED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,19 +1,27 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L23"
+community: "IoannaFX"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/IoannaFX
 ---
 
 # .ring()
 
 ## Connections
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
-- [[SwoopGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-addMesh()]] - `calls` [EXTRACTED]
+- [[dot-entrance()]] - `calls` [EXTRACTED]
+- [[dot-material()]] - `calls` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onKey()]] - `calls` [EXTRACTED]
+- [[dot-onPop()]] - `calls` [EXTRACTED]
+- [[dot-onVictory()]] - `calls` [EXTRACTED]
+- [[dot-onWhistle()]] - `calls` [EXTRACTED]
+- [[dot-onWindup()]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

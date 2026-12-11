@@ -1,20 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "FlyGoal"
-location: "L626"
+community: "ai.js"
+location: "L570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/aijs
 ---
 
 # .pick()
 
 ## Connections
-- [[dot-airAt()]] - `calls` [EXTRACTED]
-- [[dot-tick()_11]] - `calls` [EXTRACTED]
-- [[FlyGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[dot-tick()_40]] - `calls` [EXTRACTED]
+- [[SwimGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

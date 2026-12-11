@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "TrialFX"
-location: "L56"
+community: "BlockReader"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/BlockReader

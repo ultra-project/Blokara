@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "models.js"
-location: "L13"
+community: "frissons.js"
+location: "L12"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/modelsjs
+  - graphify/EXTRACTED
+  - community/frissonsjs
 ---
 
 # hash()
 
 ## Connections
-- [[models.js]] - `indirect_call` [INFERRED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

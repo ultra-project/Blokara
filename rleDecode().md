@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/rle.js"
 type: "code"
-community: "world.test.js"
+community: "blocks.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/blocksjs
 ---
 
 # rleDecode()
@@ -18,4 +18,4 @@ tags:
 - [[rle.js]] - `contains` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -12,9 +12,9 @@ tags:
 # Vehicle
 
 ## Connections
-- [[dot-alive()_1]] - `method` [EXTRACTED]
+- [[dot-alive()]] - `method` [EXTRACTED]
 - [[dot-attach()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_123]] - `method` [EXTRACTED]
+- [[dot-constructor()_105]] - `method` [EXTRACTED]
 - [[dot-detach()_2]] - `method` [EXTRACTED]
 - [[dot-exitSpot()]] - `method` [EXTRACTED]
 - [[dot-hit()]] - `method` [EXTRACTED]
@@ -22,11 +22,11 @@ tags:
 - [[dot-nextRail()]] - `method` [EXTRACTED]
 - [[dot-position()_2]] - `method` [EXTRACTED]
 - [[dot-railAt()]] - `method` [EXTRACTED]
-- [[dot-render()_7]] - `method` [EXTRACTED]
-- [[dot-seat()]] - `method` [EXTRACTED]
-- [[dot-serialize()_10]] - `method` [EXTRACTED]
+- [[dot-render()_4]] - `method` [EXTRACTED]
+- [[dot-seat()_1]] - `method` [EXTRACTED]
+- [[dot-serialize()_8]] - `method` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[dot-tick()_50]] - `method` [EXTRACTED]
+- [[dot-tick()_43]] - `method` [EXTRACTED]
 - [[dot-tickBoat()]] - `method` [EXTRACTED]
 - [[dot-tickCart()]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]

@@ -9,10 +9,10 @@ members: 9
 
 ## Members
 - [[dot-close()_3]] - code - src/ui/Chat.js
-- [[dot-constructor()_53]] - code - src/ui/Chat.js
-- [[dot-isOpen()_1]] - code - src/ui/Chat.js
+- [[dot-constructor()_46]] - code - src/ui/Chat.js
+- [[dot-isOpen()_2]] - code - src/ui/Chat.js
 - [[dot-onClose()_2]] - code - src/ui/Chat.js
-- [[dot-open()_4]] - code - src/ui/Chat.js
+- [[dot-open()_3]] - code - src/ui/Chat.js
 - [[dot-print()]] - code - src/ui/Chat.js
 - [[dot-submit()]] - code - src/ui/Chat.js
 - [[Chat]] - code - src/ui/Chat.js
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L109"
+community: "EliseGenerator"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/EliseGenerator
 ---
 
 # .getBiome3D()
 
 ## Connections
 - [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

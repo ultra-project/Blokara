@@ -1,17 +1,22 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "Chat"
-location: "L30"
+community: "SaveFile.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/SaveFilejs
 ---
 
 # .open()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-allMetas()]] - `calls` [EXTRACTED]
+- [[dot-importWorlds()]] - `calls` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

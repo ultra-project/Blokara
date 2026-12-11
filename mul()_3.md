@@ -1,18 +1,19 @@
 ---
-source_file: "src/items/explosiveTexture.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "explosiveTexture.js"
-location: "L26"
+community: "ioannaVoxels.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosiveTexturejs
+  - community/ioannaVoxelsjs
 ---
 
 # mul()
 
 ## Connections
-- [[explosivePixel()]] - `calls` [EXTRACTED]
-- [[explosiveTexture.js]] - `contains` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

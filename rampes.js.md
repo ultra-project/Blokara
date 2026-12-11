@@ -12,7 +12,7 @@ tags:
 # rampes.js
 
 ## Connections
-- [[B()]] - `contains` [EXTRACTED]
+- [[B()_1]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[POLE_ACCEL]] - `contains` [EXTRACTED]
 - [[POLE_BRAKE_SPEED]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "PlayerView"
+community: "disposeHeldItem"
 location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/disposeHeldItem
 ---
 
 # tintHeldItem()
@@ -15,7 +15,7 @@ tags:
 - [[dot-applyLight()]] - `calls` [EXTRACTED]
 - [[dot-light()_3]] - `calls` [EXTRACTED]
 - [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/disposeHeldItem

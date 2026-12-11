@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: "Achievements"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/Achievements
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

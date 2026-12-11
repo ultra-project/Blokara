@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "crafting.js"
+community: "survie.test.js"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/survietestjs
 ---
 
 # .reel()
@@ -16,4 +16,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "ai-illageois.js"
-location: "L119"
+community: "audio.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-illageoisjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-illageoisjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "EliseGenerator"
-location: "L240"
+community: "survie.test.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_3]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/survietestjs

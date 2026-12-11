@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
+community: "blockTextures.js"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # ramp()
@@ -15,7 +15,7 @@ tags:
 - [[baleEnd()]] - `calls` [EXTRACTED]
 - [[baleSide()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 - [[comb()]] - `calls` [EXTRACTED]
 - [[coral()]] - `calls` [EXTRACTED]
 - [[facets()]] - `calls` [EXTRACTED]
@@ -27,11 +27,11 @@ tags:
 - [[kelpEnd()]] - `calls` [EXTRACTED]
 - [[kelpSide()]] - `calls` [EXTRACTED]
 - [[marble()]] - `calls` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[moss()]] - `calls` [EXTRACTED]
 - [[mushroom()]] - `calls` [EXTRACTED]
 - [[nuggets()]] - `calls` [EXTRACTED]
 - [[reefStone()]] - `calls` [EXTRACTED]
 - [[sponge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "bubble-columns.test.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/Mobjs
 ---
 
 # Body.js
@@ -48,4 +48,4 @@ tags:
 - [[trident.js]] - `imports_from` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

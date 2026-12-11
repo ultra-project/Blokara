@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "offline.js"
+community: "music.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/musicjs
 ---
 
 # music.js
@@ -40,4 +40,4 @@ tags:
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[wave()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/musicjs

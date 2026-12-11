@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "crafting.js"
-location: "L15"
+community: "survie.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/survietestjs
 ---
 
 # NEW
 
 ## Connections
-- [[objets.test.js]] - `contains` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "BubbleColumnFX"
+community: "bubble-columns.test.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BubbleColumnFX
+  - community/bubble-columnstestjs
 ---
 
 # helix()
@@ -20,4 +20,4 @@ tags:
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

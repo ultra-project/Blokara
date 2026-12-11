@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "rand"
+community: "weatherSounds.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/weatherSoundsjs
 ---
 
 # weatherSounds.js
@@ -27,4 +27,4 @@ tags:
 - [[thunderSound()]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

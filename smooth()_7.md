@@ -1,18 +1,21 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L110"
+community: "PortalOpening"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/PortalOpening
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-getHeight()_2]] - `calls` [EXTRACTED]
-- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

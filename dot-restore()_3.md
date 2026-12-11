@@ -1,17 +1,23 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L152"
+community: "Experience"
+location: "L1261"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - graphify/INFERRED
+  - community/Experience
 ---
 
 # .restore()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [INFERRED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [INFERRED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-restore()_4]] - `calls` [INFERRED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/INFERRED #community/Experience

@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: ".update"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/update

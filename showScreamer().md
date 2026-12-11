@@ -17,7 +17,7 @@ tags:
 - [[buildScreamerFace()]] - `calls` [EXTRACTED]
 - [[clamp()_3]] - `calls` [EXTRACTED]
 - [[composeScreamer()]] - `calls` [EXTRACTED]
-- [[easeOut()_2]] - `calls` [EXTRACTED]
+- [[easeOut()_1]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

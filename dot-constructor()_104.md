@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "rand"
-location: "L96"
+community: "Vehicle.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

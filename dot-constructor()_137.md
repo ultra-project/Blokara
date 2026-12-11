@@ -1,23 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "Fireball.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()_1]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

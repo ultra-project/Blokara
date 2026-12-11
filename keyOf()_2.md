@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/balise.js"
 type: "code"
-community: "Blast.js"
-location: "L28"
+community: "balise.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/balisejs
 ---
 
 # keyOf()
 
 ## Connections
-- [[dot-after()]] - `calls` [EXTRACTED]
-- [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[Blast.js]] - `contains` [EXTRACTED]
+- [[balise.js]] - `contains` [EXTRACTED]
+- [[pyramidLevel()]] - `calls` [EXTRACTED]
+- [[tickBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

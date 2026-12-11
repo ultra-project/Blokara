@@ -12,9 +12,9 @@ tags:
 # .onOoze()
 
 ## Connections
-- [[dot-near()_7]] - `calls` [EXTRACTED]
-- [[dot-spawn()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_16]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

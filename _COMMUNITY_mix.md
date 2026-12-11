@@ -16,7 +16,7 @@ members: 20
 - [[grain()_2]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[mix()_3]] - code - src/entity/models.js
+- [[mix()_2]] - code - src/entity/models.js
 - [[momie()]] - code - src/entity/models.js
 - [[noye()]] - code - src/entity/models.js
 - [[nuageon()]] - code - src/entity/models.js
@@ -44,10 +44,10 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_retintAll]]
 - 2 edges to [[_COMMUNITY_sampleFace]]
 - 2 edges to [[_COMMUNITY_headPainter]]
-- 1 edge to [[_COMMUNITY_species.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[mix()_3]] - degree 34, connects to 7 communities
+- [[mix()_2]] - degree 34, connects to 7 communities
 - [[momie()]] - degree 7, connects to 5 communities
 - [[cloudModel()]] - degree 8, connects to 4 communities
 - [[gelisoufre()]] - degree 6, connects to 4 communities

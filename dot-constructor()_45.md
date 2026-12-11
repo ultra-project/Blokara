@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "ai-ioanna.js"
-location: "L21"
+community: "PostFX"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-ioannajs
+  - community/PostFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
+#graphify/code #graphify/EXTRACTED #community/PostFX

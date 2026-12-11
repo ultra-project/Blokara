@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [INFERRED]
+- [[dot-restore()_3]] - `calls` [INFERRED]
 - [[Experience]] - `method` [EXTRACTED]
 - [[pointsToNext()]] - `calls` [EXTRACTED]
 

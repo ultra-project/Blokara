@@ -10,7 +10,7 @@ members: 37
 ## Members
 - [[CF]] - code - src/world/railing.js
 - [[CF_DIRS]] - code - src/world/railing.js
-- [[DIRS_2]] - code - src/world/railing.js
+- [[DIRS_4]] - code - src/world/railing.js
 - [[DIR_LIST]] - code - src/world/railing.js
 - [[END]] - code - src/world/railing.js
 - [[FLAT_ROT]] - code - src/world/railing.js
@@ -54,11 +54,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_mesher.js]]
-- 8 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_mesher.js]]
+- 9 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_rampesEscalier.js]]
-- 3 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_buildChunkMesh]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_computeBoxes]]
 - 1 edge to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes
@@ -66,4 +67,4 @@ SORT file.name ASC
 - [[rampes-escalier.test.js]] - degree 18, connects to 3 communities
 - [[pushRailing()]] - degree 7, connects to 3 communities
 - [[pushRailingBoxes()]] - degree 5, connects to 3 communities
-- [[cellEdges()]] - degree 8, connects to 2 communities
+- [[railingBoxes()]] - degree 10, connects to 2 communities

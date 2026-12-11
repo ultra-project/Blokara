@@ -32,20 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_potions-lot10.test.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_attelage.js]]
+- 5 edges to [[_COMMUNITY_survie.test.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 3 edges to [[_COMMUNITY_merveilles.js]]
 - 3 edges to [[_COMMUNITY_trident.js]]
 - 2 edges to [[_COMMUNITY_illageois.js]]
-- 2 edges to [[_COMMUNITY_profondeurs.js]]
-- 2 edges to [[_COMMUNITY_ioanna.test.js]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
 - 2 edges to [[_COMMUNITY_morts-vivants.js]]
+- 2 edges to [[_COMMUNITY_bardes.js]]
 - 2 edges to [[_COMMUNITY_commerce.js]]
 - 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_bardes.js]]
+- 2 edges to [[_COMMUNITY_ioanna.test.js]]
+- 2 edges to [[_COMMUNITY_profondeurs.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[hooks.js]] - degree 15, connects to 11 communities

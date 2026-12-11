@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".simulate"
 location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/simulate
 ---
 
 # .simulate()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-lifeCycle()]] - `calls` [EXTRACTED]
 - [[dot-simulateFly()]] - `calls` [EXTRACTED]
 - [[dot-simulateSwim()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[sulfurAfterStep()]] - `calls` [EXTRACTED]
 - [[sulfurPhysics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/simulate

@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-behind()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_131]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-constructor()_102]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

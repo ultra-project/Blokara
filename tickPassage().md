@@ -12,7 +12,7 @@ tags:
 # tickPassage()
 
 ## Connections
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[fruitTeleport()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]

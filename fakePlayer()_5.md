@@ -1,18 +1,20 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "crafting.js"
-location: "L32"
+community: "Player.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[dot-set()_8]] - `calls` [INFERRED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

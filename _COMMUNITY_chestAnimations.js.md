@@ -1,20 +1,40 @@
 ---
 type: community
-members: 26
+members: 48
 ---
 
 # chestAnimations.js
 
-**Members:** 26 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[dot-build()_7]] - code - src/render/chestAnimations.js
-- [[dot-warmObjects()_11]] - code - src/render/chestAnimations.js
+- [[dot-build()_6]] - code - src/render/chestAnimations.js
+- [[dot-burstOpen()]] - code - src/render/chestAnimations.js
+- [[dot-clear()_6]] - code - src/render/chestAnimations.js
+- [[dot-close()_5]] - code - src/render/chestAnimations.js
+- [[dot-constructor()_107]] - code - src/render/chestAnimations.js
+- [[dot-count()_5]] - code - src/render/chestAnimations.js
+- [[dot-dispose()_9]] - code - src/render/chestAnimations.js
+- [[dot-find()]] - code - src/render/chestAnimations.js
+- [[dot-finish()_3]] - code - src/render/chestAnimations.js
+- [[dot-layout()]] - code - src/render/chestAnimations.js
+- [[dot-near()_3]] - code - src/render/chestAnimations.js
+- [[dot-open()_6]] - code - src/render/chestAnimations.js
+- [[dot-pose()_2]] - code - src/render/chestAnimations.js
+- [[dot-refreshItems()]] - code - src/render/chestAnimations.js
+- [[dot-rummage()]] - code - src/render/chestAnimations.js
+- [[dot-slam()]] - code - src/render/chestAnimations.js
+- [[dot-sparkle()]] - code - src/render/chestAnimations.js
+- [[dot-stepLid()]] - code - src/render/chestAnimations.js
+- [[dot-update()_36]] - code - src/render/chestAnimations.js
+- [[dot-updateChest()]] - code - src/render/chestAnimations.js
+- [[dot-warmObjects()_8]] - code - src/render/chestAnimations.js
 - [[BARREL_GLOW]] - code - src/render/chestAnimations.js
 - [[CHEST_DISTANCE]] - code - src/render/chestAnimations.js
 - [[CHEST_ROLE]] - code - src/world/mesher.js
 - [[CLOSE_SPRING]] - code - src/render/chestAnimations.js
-- [[DIR]] - code - src/render/chestAnimations.js
+- [[ChestAnimations]] - code - src/render/chestAnimations.js
+- [[DIR_1]] - code - src/render/chestAnimations.js
 - [[GLOWS]] - code - src/render/chestAnimations.js
 - [[HINGE_STOP]] - code - src/render/chestAnimations.js
 - [[LATCH_TIME]] - code - src/render/chestAnimations.js
@@ -22,13 +42,15 @@ members: 26
 - [[OPEN_ANGLE]] - code - src/render/chestAnimations.js
 - [[OPEN_SPRING]] - code - src/render/chestAnimations.js
 - [[_axis_1]] - code - src/render/chestAnimations.js
+- [[animatedContainer()]] - code - src/render/chestAnimations.js
+- [[barrelFrame()]] - code - src/render/chestAnimations.js
 - [[bindChestAnimations()]] - code - src/render/chestAnimations.js
 - [[buffer()_1]] - code - src/render/chestAnimations.js
 - [[chestAnimations.js]] - code - src/render/chestAnimations.js
 - [[geometryFrom()_1]] - code - src/render/chestAnimations.js
 - [[glowMaterial()]] - code - src/render/chestAnimations.js
-- [[hash()_11]] - code - src/render/chestAnimations.js
-- [[pixelTexture()_1]] - code - src/render/chestAnimations.js
+- [[hash()_9]] - code - src/render/chestAnimations.js
+- [[pixelTexture()]] - code - src/render/chestAnimations.js
 - [[quad()]] - code - src/render/chestAnimations.js
 - [[roleOf()]] - code - src/render/chestAnimations.js
 - [[splitBarrel()]] - code - src/render/chestAnimations.js
@@ -44,21 +66,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_ChestAnimations]]
+- 5 edges to [[_COMMUNITY_disposeHeldItem]]
 - 5 edges to [[_COMMUNITY_buildChunkMesh]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
 - 2 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_SHAPE]]
-- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_SHAPE]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[chestAnimations.js]] - degree 48, connects to 12 communities
-- [[dot-build()_7]] - degree 9, connects to 3 communities
-- [[splitBarrel()]] - degree 6, connects to 2 communities
+- [[ChestAnimations]] - degree 24, connects to 2 communities
+- [[dot-build()_6]] - degree 9, connects to 2 communities
+- [[dot-refreshItems()]] - degree 5, connects to 2 communities
 - [[CHEST_ROLE]] - degree 3, connects to 2 communities
-- [[splitChest()]] - degree 5, connects to 1 community

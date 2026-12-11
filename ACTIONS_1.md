@@ -1,12 +1,12 @@
 ---
 source_file: "src/input/keybinds.js"
 type: "code"
-community: "Keybinds"
+community: "keybinds.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/keybindsjs
 ---
 
 # ACTIONS
@@ -16,4 +16,4 @@ tags:
 - [[keybinds.js]] - `contains` [EXTRACTED]
 - [[keybinds.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

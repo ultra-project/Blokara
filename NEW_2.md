@@ -1,17 +1,17 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/objets.test.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L26"
+community: "getItem"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/getItem
 ---
 
 # NEW
 
 ## Connections
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[objets.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/getItem

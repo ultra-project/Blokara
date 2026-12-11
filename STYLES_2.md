@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/structures/village.js"
 type: "code"
-community: "explosionFX.js"
-location: "L520"
+community: "asie.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/asiejs
 ---
 
 # STYLES
 
 ## Connections
-- [[explosifs.test.js]] - `imports` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[village.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/asiejs

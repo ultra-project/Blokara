@@ -1,27 +1,28 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # BookScreen
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-close()_2]] - code - src/ui/BookScreen.js
-- [[dot-constructor()_25]] - code - src/ui/BookScreen.js
+- [[dot-close()_1]] - code - src/ui/BookScreen.js
+- [[dot-constructor()_20]] - code - src/ui/BookScreen.js
 - [[dot-done()]] - code - src/ui/BookScreen.js
 - [[dot-isOpen()]] - code - src/ui/BookScreen.js
 - [[dot-onClose()_1]] - code - src/ui/BookScreen.js
-- [[dot-open()_2]] - code - src/ui/BookScreen.js
+- [[dot-open()_1]] - code - src/ui/BookScreen.js
 - [[dot-render()]] - code - src/ui/BookScreen.js
 - [[dot-showSign()]] - code - src/ui/BookScreen.js
 - [[dot-startSign()]] - code - src/ui/BookScreen.js
 - [[dot-turn()]] - code - src/ui/BookScreen.js
 - [[BookScreen]] - code - src/ui/BookScreen.js
 - [[BookScreen.js]] - code - src/ui/BookScreen.js
+- [[PAGE_CHARS]] - code - src/gameplay/livres.js
 - [[TITLE_CHARS]] - code - src/gameplay/livres.js
-- [[leatherTexture()]] - code - src/ui/BookScreen.js
+- [[leatherTexture()_1]] - code - src/ui/BookScreen.js
 - [[paperTexture()]] - code - src/ui/BookScreen.js
 - [[rng()_1]] - code - src/ui/BookScreen.js
 
@@ -33,14 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_Options.js]]
 
 ## Top bridge nodes
 - [[BookScreen.js]] - degree 12, connects to 4 communities
 - [[BookScreen]] - degree 14, connects to 1 community
-- [[dot-constructor()_25]] - degree 8, connects to 1 community
+- [[dot-constructor()_20]] - degree 8, connects to 1 community
 - [[dot-showSign()]] - degree 5, connects to 1 community
 - [[dot-render()]] - degree 4, connects to 1 community

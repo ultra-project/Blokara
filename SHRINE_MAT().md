@@ -12,7 +12,7 @@ tags:
 # SHRINE_MAT()
 
 ## Connections
-- [[dot-constructor()_135]] - `calls` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
 - [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

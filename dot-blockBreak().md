@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-chip()]] - `calls` [EXTRACTED]
 - [[dot-lepismeOut()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
 - [[dot-vehicleBreak()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_8]] - `calls` [EXTRACTED]

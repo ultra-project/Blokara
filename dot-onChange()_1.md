@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "world.test.js"
-location: "L64"
+community: "Keybinds"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/Keybinds
 ---
 
 # .onChange()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

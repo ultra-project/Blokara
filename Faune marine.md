@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "ai-inventees.js"
+community: "ai.js"
 location: "L331"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/aijs
 ---
 
 # Faune marine
@@ -15,4 +15,4 @@ tags:
 - [[Faune réelle]] - `contains` [EXTRACTED]
 - [[StingGoal]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/document #graphify/EXTRACTED #community/aijs

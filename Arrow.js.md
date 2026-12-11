@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "ai.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # Arrow.js
@@ -17,7 +17,7 @@ tags:
 - [[Arrow]] - `contains` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
-- [[FORWARD_1]] - `contains` [EXTRACTED]
+- [[FORWARD]] - `contains` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[SOLID_1]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

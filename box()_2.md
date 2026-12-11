@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/harness.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "harness.js"
-location: "L93"
+community: "blocks.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/blocksjs
 ---
 
 # box()
 
 ## Connections
-- [[buildSaddle()]] - `calls` [EXTRACTED]
-- [[harness.js]] - `contains` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

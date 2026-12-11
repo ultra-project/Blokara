@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "MobArmorFX"
-location: "L21"
+community: "Minimap"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/Minimap
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/Minimap

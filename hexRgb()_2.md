@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "IoannaFX"
-location: "L24"
+community: "ioannaVoxels.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/ioannaVoxelsjs
 ---
 
 # hexRgb()
 
 ## Connections
-- [[ioannaFX.js]] - `contains` [EXTRACTED]
-- [[keyColors()]] - `calls` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

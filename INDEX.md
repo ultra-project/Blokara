@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "vitres-troncs.test.js"
+community: "TerrainMaterial.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vitres-troncstestjs
+  - community/TerrainMaterialjs
 ---
 
 # INDEX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[logWoods.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vitres-troncstestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

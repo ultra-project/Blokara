@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-attach()_2]] - `calls` [INFERRED]
-- [[dot-restore()_7]] - `calls` [EXTRACTED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Vehicle]] - `calls` [EXTRACTED]
 

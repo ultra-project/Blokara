@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "iconURL"
+community: "commands.js"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/commandsjs
 ---
 
 # .pickup()
@@ -16,4 +16,4 @@ tags:
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/commandsjs

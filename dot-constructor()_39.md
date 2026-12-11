@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "texTile"
-location: "L103"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()_3]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

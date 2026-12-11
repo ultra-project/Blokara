@@ -1,23 +1,20 @@
 ---
-source_file: "src/gameplay/passage.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "passage.js"
-location: "L32"
+community: "crafting.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/craftingjs
 ---
 
 # def()
 
 ## Connections
-- [[ground()]] - `calls` [EXTRACTED]
-- [[growLyrette()]] - `calls` [EXTRACTED]
-- [[isLyrette()]] - `calls` [EXTRACTED]
-- [[isStem()]] - `calls` [EXTRACTED]
-- [[passage.js]] - `contains` [EXTRACTED]
-- [[solidAt()_2]] - `calls` [EXTRACTED]
-- [[tickCrystals()]] - `calls` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

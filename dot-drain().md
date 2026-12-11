@@ -12,7 +12,7 @@ tags:
 # .drain()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [EXTRACTED]
 - [[dot-reset()_1]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 

@@ -1,20 +1,18 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L47"
+community: "Player.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/Playerjs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_20]] - `calls` [EXTRACTED]
-- [[seeded()_8]] - `calls` [EXTRACTED]
+- [[solid()]] - `indirect_call` [INFERRED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

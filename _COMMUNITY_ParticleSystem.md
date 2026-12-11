@@ -16,12 +16,12 @@ members: 76
 - [[dot-castStart()]] - code - src/render/particles.js
 - [[dot-casting()]] - code - src/render/particles.js
 - [[dot-cloudFeed()]] - code - src/render/particles.js
-- [[dot-count()_3]] - code - src/render/particles.js
+- [[dot-count()_1]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
 - [[dot-curse()]] - code - src/render/particles.js
-- [[dot-dispose()_6]] - code - src/render/particles.js
+- [[dot-dispose()_4]] - code - src/render/particles.js
 - [[dot-explosion()]] - code - src/render/particles.js
 - [[dot-fangSnap()]] - code - src/render/particles.js
 - [[dot-fireworkBurst()]] - code - src/render/particles.js
@@ -38,7 +38,7 @@ members: 76
 - [[dot-leashAttach()]] - code - src/render/particles.js
 - [[dot-leashKnot()]] - code - src/render/particles.js
 - [[dot-leashSnap()]] - code - src/render/particles.js
-- [[dot-mount()_1]] - code - src/render/particles.js
+- [[dot-mount()]] - code - src/render/particles.js
 - [[dot-mountJump()]] - code - src/render/particles.js
 - [[dot-named()]] - code - src/render/particles.js
 - [[dot-nautileDash()]] - code - src/render/particles.js
@@ -65,7 +65,7 @@ members: 76
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_21]] - code - src/render/particles.js
+- [[dot-update()_23]] - code - src/render/particles.js
 - [[dot-vexFade()]] - code - src/render/particles.js
 - [[dot-vexSummoned()]] - code - src/render/particles.js
 - [[dot-vexTrail()]] - code - src/render/particles.js
@@ -100,7 +100,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_dot-itemArc]]
 - 3 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_PortalOpening]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
 
 ## Top bridge nodes
 - [[ParticleSystem]] - degree 129, connects to 8 communities

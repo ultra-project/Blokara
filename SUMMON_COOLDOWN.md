@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ai-illageois.js"
+community: "ai.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-illageoisjs
+  - community/aijs
 ---
 
 # SUMMON_COOLDOWN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ai-illageois.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-illageoisjs
+#graphify/code #graphify/EXTRACTED #community/aijs

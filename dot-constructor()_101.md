@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "enchantTable.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

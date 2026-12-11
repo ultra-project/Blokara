@@ -18,8 +18,8 @@ tags:
 - [[dot-camera()]] - `calls` [EXTRACTED]
 - [[dot-ignite()_2]] - `calls` [EXTRACTED]
 - [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[dot-update()_53]] - `calls` [EXTRACTED]
-- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[clamp01()_10]] - `calls` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 - [[orbPosition()]] - `calls` [EXTRACTED]
 

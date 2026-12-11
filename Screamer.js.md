@@ -15,10 +15,10 @@ tags:
 - [[buildScreamerFace()]] - `contains` [EXTRACTED]
 - [[clamp()_3]] - `contains` [EXTRACTED]
 - [[composeScreamer()]] - `contains` [EXTRACTED]
-- [[easeOut()_2]] - `contains` [EXTRACTED]
+- [[easeOut()_1]] - `contains` [EXTRACTED]
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
-- [[hash()_9]] - `contains` [EXTRACTED]
+- [[hash()_8]] - `contains` [EXTRACTED]
 - [[showScreamer()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs
