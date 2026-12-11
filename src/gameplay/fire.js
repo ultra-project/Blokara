@@ -12,6 +12,8 @@
 //  - Il saute dans les cases d'air voisines qui touchent du combustible, plus volontiers vers le haut
 //    (la chaleur monte) : un arbre s'embrase de bas en haut, une maison de bois brûle pièce par pièce.
 //  - L'eau l'éteint (vapeur).
+//  - Option « Propagation du feu » (Options > Partie) : coupée, le feu brûle sur place puis s'éteint,
+//    sans sauter de case en case ni dévorer de bloc ; la lave n'allume plus rien (la dynamite s'allume toujours).
 // LAVE : de temps en temps, la chaleur allume un feu dans l'air au-dessus ou à côté, près d'un
 //  combustible (une forêt au bord d'une coulée finit par flamber).
 // FOURNEAUX : posés face au joueur ; l'état `lit` suit la combustion (BlockEntities.tick).
@@ -35,6 +37,12 @@ const ETERNAL = new Set(['roche_ardente', 'magma']);
 const N6 = [[0, -1, 0], [0, 1, 0], [1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1]];
 
 const def = (n) => BLOCK_DEFS[n];
+
+// Réglage du joueur (Options > Partie > Propagation du feu).
+let spreadEnabled = true;
+/** Active ou coupe la propagation du feu (et la combustion des blocs). */
+export function setFireSpread(on) { spreadEnabled = on !== false; }
+export const fireSpreadEnabled = () => spreadEnabled;
 
 // Âge des feux, par monde et par case. Il n'est pas sauvegardé : un feu rechargé repart de 0.
 const AGES = new WeakMap();
@@ -108,11 +116,12 @@ export function fireTick({ world, x, y, z, num, rng = Math.random }) {
     const nx = x + dx, ny = y + dy, nz = z + dz;
     const n = world.getBlock(nx, ny, nz);
     if (n <= 0 || BURN[n] === 0) continue;
+    if (!spreadEnabled && !explosiveKey(n)) continue; // propagation coupée : seule la dynamite réagit
     if (rng() * (dy !== 0 ? 170 : 220) < BURN[n]) consume(world, nx, ny, nz, n, age, rng);
   }
 
   // Propagation : quelques cases d'air au hasard autour, la chaleur monte.
-  if (fuel || eternal) {
+  if (spreadEnabled && (fuel || eternal)) {
     for (let i = 0; i < SPREAD_SAMPLES; i++) {
       const dx = Math.floor(rng() * 3) - 1, dz = Math.floor(rng() * 3) - 1, dy = Math.floor(rng() * 5) - 1;
       if (!dx && !dy && !dz) continue;
@@ -135,6 +144,7 @@ registerRandomTick('feu', ({ world, x, y, z }) => { world.scheduleTick?.(x, y, z
 
 /** Chaleur de la lave : un feu naît parfois au-dessus ou à côté, près d'un combustible. Exporté pour les tests. */
 export function lavaTick({ world, x, y, z, rng = Math.random }) {
+  if (!spreadEnabled) return;
   const tries = Math.floor(rng() * 3);
   let cx = x, cy = y, cz = z;
   if (tries > 0) {
