@@ -1,4 +1,4 @@
-// Citadelle de la Fournaise (cahier des charges §3.5) : ponts et couloirs en briques ardentes
+// Citadelle d’ᾍδης (cahier des charges §3.5) : ponts et couloirs en briques ardentes
 // suspendus au-dessus de la lave, carrefours, salles des verrues (verrue ardente sur sable des
 // âmes), salles des flambeurs et coffres. Le plan est une fonction pure de la seed et de la région.
 //

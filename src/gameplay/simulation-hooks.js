@@ -405,7 +405,7 @@ export function nextMorning(time) {
  */
 export function useBed({ world, player, x, y, z, num }) {
   const entities = player?.entities ?? context.entities;
-  // Dans la Fournaise, les lits explosent (cahier des charges §3.6).
+  // Dans ᾍδης, les lits explosent (cahier des charges §3.6).
   if (world?.dimension?.bedsExplode) {
     if (entities?.explode) entities.explode(x + 0.5, y + 0.5, z + 0.5, 5, { source: 'lit', breakBlocks: true });
     else world.setBlock(x, y, z, 0);

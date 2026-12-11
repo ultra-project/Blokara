@@ -1,4 +1,4 @@
-// Générateur de la Fournaise (cahier des charges §3.6) : Y 0 à 127, sol et plafond de roche-mère,
+// Générateur d’ᾍδης (cahier des charges §3.6) : Y 0 à 127, sol et plafond de roche-mère,
 // grandes cavernes et falaises par bruit 3D, océan de lave à Y = 31, cinq biomes, minerais (§3.4),
 // pierre lumineuse sous les plafonds, chutes de lave, champignons géants et structures.
 //
@@ -25,10 +25,10 @@ export const NETHER_FLOOR = 0;
 export const NETHER_CEILING = 127;
 export const LAVA_LEVEL = 31;
 
-/** Identifiants des biomes de la Fournaise et leurs noms (écran de débogage F3). */
+/** Identifiants des biomes d’ᾍδης et leurs noms (écran de débogage F3). */
 export const NETHER_BIOMES = ['desert_fournaise', 'vallee_ames', 'foret_carmin', 'foret_biscornue', 'deltas_basalte'];
 export const NETHER_BIOME_NAMES_FR = {
-  desert_fournaise: 'Désert de la Fournaise',
+  desert_fournaise: 'Désert d’ᾍδης',
   vallee_ames: 'Vallée des âmes',
   foret_carmin: 'Forêt carmin',
   foret_biscornue: 'Forêt biscornue',

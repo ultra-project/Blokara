@@ -39,7 +39,7 @@ function makePlayer(world, bes) {
   return { world, blockEntities: bes, vitals: new Vitals(), position: { x: 3, y: 65, z: 2 }, creative: false, opened: null, onOpenScreen(kind, be) { this.opened = { kind, be }; } };
 }
 
-test('balise : bloc, modèle, recette avec l\'étoile de la Fournaise, noms', () => {
+test('balise : bloc, modèle, recette avec l\'étoile d’ᾍδης, noms', () => {
   const d = BLOCK_DEFS[num('balise')];
   assert.equal(d.model, 'beacon');
   assert.equal(d.light, 15);

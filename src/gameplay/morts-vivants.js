@@ -3,7 +3,7 @@
 //    par à-coups, dans un soulèvement de terre et une brume froide (`emerge`, 1 → 0 en EMERGE_TICKS).
 //  - Guérison : un villageois zombie affaibli (potion ou flèche de faiblesse) qu'on nourrit d'une pomme dorée
 //    tremble dix secondes dans un tourbillon d'or et de rouge, puis redevient un villageois du même métier.
-//  - Zombification : hors de la Fournaise, le groinard et le sanglier ardent pourrissent ; au bout de 15 s ils
+//  - Zombification : hors d’ᾍδης, le groinard et le sanglier ardent pourrissent ; au bout de 15 s ils
 //    deviennent groinard zombifié et sanglier zombifié.
 //  - Lépismes : cachés dans la roche infestée (qui se casse vite et en libère un) ; blessé, un lépisme réveille
 //    ceux des blocs infestés voisins.
@@ -13,7 +13,7 @@ import { events } from '../events.js';
 
 export const EMERGE_TICKS = 36;      // 1,8 s pour sortir de terre
 export const CURE_TICKS = 200;       // 10 s de guérison
-export const ZOMBIFY_TICKS = 300;    // 15 s hors de la Fournaise
+export const ZOMBIFY_TICKS = 300;    // 15 s hors d’ᾍδης
 export const SWARM_RADIUS = 5;       // blocs : portée du réveil des lépismes
 export const SWARM_MAX = 4;          // lépismes réveillés au plus par coup
 

@@ -1,4 +1,4 @@
-// Fournaise : générateur (biomes, roche-mère, lave, déterminisme, performance), structures,
+// ᾍδης : générateur (biomes, roche-mère, lave, déterminisme, performance), structures,
 // recettes et comportements de ses blocs.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -17,7 +17,7 @@ const SEED = 7;
 const gen = new NetherGenerator(SEED);
 const chunk = (g, cx, cz) => { const d = new Uint16Array(SIZE); g.fillChunk(cx, cz, d); return d; };
 
-test('Fournaise : les 5 biomes existent, avec leurs noms', () => {
+test('ᾍδης : les 5 biomes existent, avec leurs noms', () => {
   const found = new Set();
   for (let x = -1500; x <= 1500; x += 24) for (let z = -1500; z <= 1500; z += 24) found.add(gen.getBiome(x, z));
   assert.deepEqual([...found].sort(), [...NETHER_BIOMES].sort());
@@ -26,7 +26,7 @@ test('Fournaise : les 5 biomes existent, avec leurs noms', () => {
   assert.equal(gen.getBiome3D(10, 60, 10), gen.getBiome(10, 10));
 });
 
-test('Fournaise : roche-mère au sol (Y 0) et au plafond (Y 127), rien au-dessus', () => {
+test('ᾍδης : roche-mère au sol (Y 0) et au plafond (Y 127), rien au-dessus', () => {
   for (const [cx, cz] of [[0, 0], [5, -3], [-8, 12]]) {
     const d = chunk(gen, cx, cz);
     for (let x = 0; x < S; x++) for (let z = 0; z < S; z++) {
@@ -38,7 +38,7 @@ test('Fournaise : roche-mère au sol (Y 0) et au plafond (Y 127), rien au-dessus
   }
 });
 
-test('Fournaise : océan de lave sous Y 31, jamais d\'eau', () => {
+test('ᾍδης : océan de lave sous Y 31, jamais d\'eau', () => {
   let lava = 0;
   for (let i = 0; i < 12; i++) {
     const d = chunk(gen, i * 5 - 20, i * 3 - 10);
@@ -54,7 +54,7 @@ test('Fournaise : océan de lave sous Y 31, jamais d\'eau', () => {
   assert.ok(lava > 1000, `lave : ${lava}`);
 });
 
-test('Fournaise : déterministe et indépendant de l\'ordre de génération (bords de chunks)', () => {
+test('ᾍδης : déterministe et indépendant de l\'ordre de génération (bords de chunks)', () => {
   // Autour de la première citadelle : ponts, champignons et structures débordent d'un chunk à l'autre.
   const cit = gen.structures.find('citadelle', -600, -600, 600, 600)[0];
   const ccx = Math.floor(cit.cx / S), ccz = Math.floor(cit.cz / S);
@@ -74,7 +74,7 @@ test('Fournaise : déterministe et indépendant de l\'ordre de génération (bor
   assert.notDeepEqual(chunk(new NetherGenerator(SEED + 1), ccx, ccz), fromA.get(`${ccx},${ccz}`));
 });
 
-test('Fournaise : citadelle et vestige de bastion trouvables, avec coffres et butin', () => {
+test('ᾍδης : citadelle et vestige de bastion trouvables, avec coffres et butin', () => {
   for (const name of ['citadelle', 'vestige_bastion', 'ruines_portail']) {
     const all = gen.structures.find(name, -700, -700, 700, 700);
     assert.ok(all.length > 0, `aucun(e) ${name}`);
@@ -104,7 +104,7 @@ test('Fournaise : citadelle et vestige de bastion trouvables, avec coffres et bu
   }
 });
 
-test('Fournaise : minerais, végétation et blocs des biomes présents', () => {
+test('ᾍδης : minerais, végétation et blocs des biomes présents', () => {
   const counts = {};
   for (let i = 0; i < 40; i++) {
     const d = chunk(gen, i * 9 - 180, (i % 7) * 11 - 40);
@@ -118,7 +118,7 @@ test('Fournaise : minerais, végétation et blocs des biomes présents', () => {
   assert.ok(counts.scories_anciennes < counts.minerai_or_ardent / 5, 'scories anciennes rares');
 });
 
-test('performance : génération d\'un chunk de la Fournaise (≤ 8 ms en moyenne, temps CPU)', () => {
+test('performance : génération d\'un chunk d’ᾍδης (≤ 8 ms en moyenne, temps CPU)', () => {
   const g = new NetherGenerator(11);
   const d = new Uint16Array(SIZE);
   for (let i = 0; i < 16; i++) g.fillChunk(-100 - i * 5, 50 + i * 7, d);
@@ -128,16 +128,16 @@ test('performance : génération d\'un chunk de la Fournaise (≤ 8 ms en moyenn
   for (let x = 0; x < 6; x++) for (let z = 0; z < 5; z++, n++) g.fillChunk(200 + x, 40 + z, d);
   const c1 = process.cpuUsage(c0);
   const ms = (c1.user + c1.system) / 1000 / n;
-  console.log(`  Fournaise : ${ms.toFixed(1)} ms/chunk (temps CPU)`);
+  console.log(`  ᾍδης : ${ms.toFixed(1)} ms/chunk (temps CPU)`);
   assert.ok(ms < 8, `${ms.toFixed(1)} ms/chunk`);
 });
 
 const g3 = (...cells) => cells.map((c) => c ?? null);
 
-test('Fournaise : recettes et cuissons clés', () => {
+test('ᾍδης : recettes et cuissons clés', () => {
   assert.deepEqual(findRecipe(g3('tige_carmin', null, null, null), 2, 2), { id: 'planches_carmin', count: 4 });
   assert.deepEqual(findRecipe(g3('tige_biscornue', null, null, null), 2, 2), { id: 'planches_biscornues', count: 4 });
-  // Les planches de la Fournaise comptent comme planches (bâtons, établi).
+  // Les planches d’ᾍδης comptent comme planches (bâtons, établi).
   assert.deepEqual(findRecipe(g3(null, 'planches_carmin', null, 'planches_biscornues'), 2, 2), { id: 'baton', count: 4 });
   const b = 'brique_ardente';
   assert.deepEqual(findRecipe(g3(b, b, b, b), 2, 2), { id: 'briques_ardentes', count: 1 });
@@ -153,7 +153,7 @@ test('Fournaise : recettes et cuissons clés', () => {
   assert.equal(smeltResult('scories_anciennes'), 'fragment_scories');
 });
 
-test('Fournaise : butin des blocs', () => {
+test('ᾍδης : butin des blocs', () => {
   const pick = getItem('pioche_bois');
   assert.deepEqual(blockDrops(BLOCK.MINERAI_QUARTZ_ARDENT, pick), [{ id: 'quartz_ardent', count: 1 }]);
   const gold = blockDrops(BLOCK.MINERAI_OR_ARDENT, pick, () => 0.99)[0];
@@ -172,7 +172,7 @@ function fakeWorld() {
   };
 }
 
-test('Fournaise : verrue ardente (sable des âmes, pousse), champignons, feu', () => {
+test('ᾍδης : verrue ardente (sable des âmes, pousse), champignons, feu', () => {
   const w = fakeWorld();
   const wart = BLOCK.CULTURE_VERRUE_ARDENTE;
   w.setBlock(0, 0, 0, BLOCK.SABLE_AMES);

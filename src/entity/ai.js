@@ -675,7 +675,7 @@ export class FlyGoal extends Goal {
   }
 }
 
-// --- Fournaise ----------------------------------------------------------------------------------
+// --- ᾍδης ----------------------------------------------------------------------------------
 
 /** Le volume (largeur `w`, hauteur `h`) centré en (x, y, z) est-il libre ? (quelques points sondés) */
 export function airBox(reader, x, y, z, w, h) {

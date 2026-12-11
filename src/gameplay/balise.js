@@ -1,4 +1,4 @@
-// Balise (bloc) : l'étoile de la Fournaise enchâssée dans du verre et de l'obsidienne.
+// Balise (bloc) : l'étoile d’ᾍδης enchâssée dans du verre et de l'obsidienne.
 //  - Posée au sommet d'une pyramide de blocs précieux (fer, or, émeraude, diamant, équitine), elle s'allume
 //    si rien d'opaque ne la sépare du ciel. Pyramide de 1 à 4 étages : le niveau fixe la portée
 //    (20 à 50 blocs) et les pouvoirs offerts.

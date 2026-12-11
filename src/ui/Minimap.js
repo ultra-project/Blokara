@@ -89,7 +89,7 @@ export class Minimap {
    * @param {object} o.world      monde (chunks)
    * @param {object} o.player     joueur (position, yaw)
    * @param {() => object[]} [o.getMobs]  créatures à afficher
-   * @param {boolean} [o.ceiling] dimension à plafond (Fournaise) : la carte part de la tête du joueur
+   * @param {boolean} [o.ceiling] dimension à plafond (ᾍδης) : la carte part de la tête du joueur
    */
   constructor({ root, world, player, getMobs = () => [], ceiling = false }) {
     this.root = root;
@@ -154,7 +154,7 @@ export class Minimap {
 
   /** Hauteur de départ du balayage : tout en haut, ou au-dessus du joueur sous un plafond. */
   startYFor(y) {
-    // Fournaise : on part juste au-dessus du joueur pour voir sous le plafond (par paliers de 4).
+    // ᾍδης : on part juste au-dessus du joueur pour voir sous le plafond (par paliers de 4).
     return this.ceiling ? Math.min(MAX_Y, Math.floor(y / 4) * 4 + 6) : MAX_Y;
   }
 

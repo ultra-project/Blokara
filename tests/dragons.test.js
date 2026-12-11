@@ -1,5 +1,5 @@
 // Dragons : cinq créatures hostiles réservées à une dimension à venir. Pour l'instant aucune apparition
-// naturelle (ni surface, ni Fournaise, ni Élise) : seulement l'œuf d'apparition du Créatif.
+// naturelle (ni surface, ni ᾍδης, ni Élise) : seulement l'œuf d'apparition du Créatif.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as THREE from 'three';

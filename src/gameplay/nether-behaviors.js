@@ -1,4 +1,4 @@
-// Comportements des blocs de la Fournaise : pousse de la verrue ardente, récolte de la verrue mûre,
+// Comportements des blocs d’ᾍδης : pousse de la verrue ardente, récolte de la verrue mûre,
 // feu (allumage au briquet), briquet sur l'obsidienne (portail,
 // sinon du feu). Les conditions de support (verrue sur sable des âmes, champignons sur champylium,
 // feu sur bloc plein) sont dans canSurvive (blocks-behaviors.js).

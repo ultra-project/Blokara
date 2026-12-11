@@ -73,7 +73,7 @@ export function topSupport(num) {
 
 const SOIL = new Set(['bloc_herbe', 'terre', 'podzol', 'terre_labouree', 'mycelium', 'herbe_seche', 'boue', 'terre_sterile', 'bloc_mousse', 'mousse_pale']);
 const SAND = new Set(['sable', 'sable_rouge']);
-// Fournaise : champylium et terre des âmes portent les champignons et les racines.
+// ᾍδης : champylium et terre des âmes portent les champignons et les racines.
 const NETHER_SOIL = new Set(['champylium_carmin', 'champylium_biscornu', 'terre_ames']);
 const SOUL = new Set(['sable_ames', 'terre_ames']);
 
@@ -257,7 +257,7 @@ export function canSurvive(world, num, x, y, z) {
       // de bois) ; feu des âmes : sur le sable ou la terre des âmes.
       if (d.key === 'feu') return sturdy(below) || neighbourCatch(world, x, y, z) > 0;
       if (d.key === 'feu_ames') return SOUL.has(bd?.key);
-      // Champignons et racines de la Fournaise : sur champylium (ou terre des âmes, ou une terre).
+      // Champignons et racines d’ᾍδης : sur champylium (ou terre des âmes, ou une terre).
       if (d.key === 'champignon_carmin' || d.key === 'champignon_biscornu' || d.key.startsWith('racines_')) {
         return NETHER_SOIL.has(bd?.key) || SOIL.has(bd?.key);
       }

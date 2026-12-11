@@ -327,7 +327,7 @@ test('potion de faiblesse : œil fermenté, alambic, effet sur le joueur et sur 
   assert.deepEqual(effects[0], ['faiblesse', 8]);
 });
 
-test('zombification : hors de la Fournaise, le groinard et le sanglier ardent pourrissent en 15 s', async () => {
+test('zombification : hors d’ᾍδης, le groinard et le sanglier ardent pourrissent en 15 s', async () => {
   const { tickMortsVivants, ZOMBIFY_TICKS } = await import('../src/gameplay/morts-vivants.js');
   const { entities } = makeManager();
   const g = entities.spawnMob('groinard', 2.5, 1, 0.5), s = entities.spawnMob('sanglier_ardent', 5.5, 1, 0.5, { baby: true });
@@ -338,7 +338,7 @@ test('zombification : hors de la Fournaise, le groinard et le sanglier ardent po
   assert.ok(g.removed && s.removed);
   assert.deepEqual(out.map((m) => m.type).sort(), ['groinard_zombifie', 'sanglier_zombifie']);
   assert.ok(out.find((m) => m.type === 'sanglier_zombifie').baby, 'le petit reste petit');
-  // Dans la Fournaise, rien ne se passe.
+  // Dans ᾍδης, rien ne se passe.
   entities.world.dimension = { id: 'fournaise' };
   const g2 = entities.spawnMob('groinard', 8.5, 1, 0.5);
   for (let i = 0; i < ZOMBIFY_TICKS + 5; i++) tickMortsVivants(entities);

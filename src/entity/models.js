@@ -1113,14 +1113,14 @@ function fleche() {
   };
 }
 
-// --- Créatures de la Fournaise -------------------------------------------------------
+// --- Créatures d’ᾍδης -------------------------------------------------------
 // Designs originaux : peuple-sanglier aux crêtes tressées, sanglier à crinière de braises, flambeur en
 // cage de basalte entourée d'éclats de flamme, spectre-lanterne aux longs filaments, arpenteur échassier.
 
 const glow = (hex, k = 1) => [...mul(rgb(hex), k), 1];
 
 /**
- * Bipède de la Fournaise (groinard, groinard zombifié, squelette flétri) : jambes, torse, bras, tête,
+ * Bipède d’ᾍδης (groinard, groinard zombifié, squelette flétri) : jambes, torse, bras, tête,
  * une épée dans la main droite, un lingot d'or (troc) dans la main gauche, masqué au repos.
  */
 function biped({ legH, legW, torso, armW, armL, head, legPaint, torsoPaint, armPaint, headPaint, extras = [], sword, ingot = false }) {
