@@ -12,6 +12,8 @@ import { BLOCK, BLOCK_DEFS, BASES, stateOf, withState, isSolid } from '../world/
 import { isWater } from '../world/simulation.js';
 import { blockDrops } from './crafting.js';
 import { DAY_LENGTH } from '../render/DayCycle.js';
+import { weatherRef, precipitationFor, PRECIP } from './weather.js';
+import { BIOMES } from '../world/features/biomes.js';
 import { events } from '../events.js';
 import lootAgriculture from '../data/loot-agriculture.json' with { type: 'json' };
 
@@ -69,16 +71,20 @@ function destroy(world, x, y, z, cause = 'support') {
 
 // --- Cultures (§10.3) --------------------------------------------------------------------------
 
-/** Cultures : âge de maturité et probabilité de pousser par tick aléatoire sur terre humide. */
+/**
+ * Cultures : âge de maturité et probabilité de pousser par tick aléatoire sur terre humide.
+ * Il pleut moins souvent qu'avant (gameplay/weather.js) : en compensation, les cultures poussent
+ * une fois et demie plus vite, et la pluie arrose les champs à ciel ouvert (voir `isWatered`).
+ */
 export const CROPS = {
-  culture_ble: { chance: 1 / 3 },
-  culture_carottes: { chance: 1 / 3 },
-  culture_pommes_de_terre: { chance: 1 / 3 },
-  culture_betteraves: { chance: 1 / 6 },
-  culture_riz: { chance: 1 / 4 },
+  culture_ble: { chance: 1 / 2 },
+  culture_carottes: { chance: 1 / 2 },
+  culture_pommes_de_terre: { chance: 1 / 2 },
+  culture_betteraves: { chance: 1 / 4 },
+  culture_riz: { chance: 3 / 8 },
   // Pieds de citrouille et de pastèque : une fois mûrs, ils font pousser un fruit à côté d'eux.
-  pied_citrouille: { chance: 1 / 4, fruit: 'citrouille' },
-  pied_pasteque: { chance: 1 / 4, fruit: 'pasteque' },
+  pied_citrouille: { chance: 3 / 8, fruit: 'citrouille' },
+  pied_pasteque: { chance: 3 / 8, fruit: 'pasteque' },
 };
 for (const key of Object.keys(CROPS)) if (!BASES[key]) delete CROPS[key];
 for (const [key, crop] of Object.entries(CROPS)) crop.maxAge = Math.max(...BASES[key].states.age);
@@ -94,6 +100,29 @@ export function isMoist(world, x, y, z) {
     }
   }
   return false;
+}
+
+/** Humidité du sol (WeatherState.wet) à partir de laquelle la pluie arrose un champ à ciel ouvert. */
+export const RAIN_WATERING = 0.3;
+
+/**
+ * La terre labourée en (x, y, z) a-t-elle été arrosée par la pluie ? Il faut un sol mouillé par
+ * l'averse (il le reste un moment après, le temps de sécher), que la culture au-dessus voie le ciel
+ * et que l'endroit reçoive de la pluie (pas de neige, pas de sable).
+ */
+export function isRainWatered(world, x, y, z) {
+  const w = weatherRef.current;
+  if (!w || !(w.wet >= RAIN_WATERING) || !world) return false;
+  if ((world.getSkyLight?.(x, y + 1, z) ?? 0) < 15) return false;
+  const g = world.generator;
+  if (!g?.sample) return true;
+  const o = g.sample(x, z);
+  return precipitationFor(BIOMES[o.b], o.t, y + 1) === PRECIP.RAIN;
+}
+
+/** Terre labourée humide : de l'eau à côté, ou la pluie qui l'a arrosée. */
+export function isWatered(world, x, y, z) {
+  return isMoist(world, x, y, z) || isRainWatered(world, x, y, z);
 }
 
 export function isMature(num) {
@@ -136,15 +165,15 @@ for (const [key, crop] of Object.entries(CROPS)) {
   registerPlacement(key, (ctx) => (ctx.world.getBlock(ctx.x, ctx.y - 1, ctx.z) === BLOCK.TERRE_LABOUREE
     ? [{ x: ctx.x, y: ctx.y, z: ctx.z, num: ctx.num }] : null));
 
-  // Croissance : lumière ≥ 9, deux fois plus vite sur terre humide.
+  // Croissance : lumière ≥ 9, deux fois plus vite sur terre humide (eau proche ou pluie).
   registerRandomTick(key, ({ world, x, y, z, num, rng }) => {
     if (world.getBlock(x, y - 1, z) !== BLOCK.TERRE_LABOUREE) return;
     if (plantLight(world, x, y, z) < 9) return;
     if (stateOf(num).age >= crop.maxAge) {
-      if (crop.fruit && rng() < (isMoist(world, x, y - 1, z) ? 1 / 3 : 1 / 6)) growFruit(world, x, y, z, crop.fruit, rng);
+      if (crop.fruit && rng() < (isWatered(world, x, y - 1, z) ? 1 / 2 : 1 / 4)) growFruit(world, x, y, z, crop.fruit, rng);
       return;
     }
-    const chance = isMoist(world, x, y - 1, z) ? crop.chance : crop.chance / 2;
+    const chance = isWatered(world, x, y - 1, z) ? crop.chance : crop.chance / 2;
     if (rng() < chance) growCrop(world, x, y, z, 1);
   });
 
@@ -187,7 +216,7 @@ function isCrop(num) {
 
 // Sèche et sans culture, elle redevient de la terre.
 registerRandomTick('terre_labouree', ({ world, x, y, z, rng }) => {
-  if (isCrop(world.getBlock(x, y + 1, z)) || isMoist(world, x, y, z)) return;
+  if (isCrop(world.getBlock(x, y + 1, z)) || isWatered(world, x, y, z)) return;
   if (rng() < 0.5) world.setBlock(x, y, z, BLOCK.TERRE);
 });
 
