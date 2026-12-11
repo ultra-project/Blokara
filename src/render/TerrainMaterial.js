@@ -2095,6 +2095,19 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           }
         } else {
           if (patternHole(bPat, bVar, bFace, vWorldPos, vFaceNormal)) discard;
+          // Verre teinté des rampes (railingTextures.js) : opacité 0,52 à 0,74 = voile en trame d'écran
+          // ordonnée (Bayer 4 × 4 : 3, 8 ou 12 pixels d'écran sur 16 gardés) : une teinte transparente
+          // régulière, sans fondu.
+          if (bPat == P_NONE && bVar >= ${TEX_VARIANT}.0) {
+            float va = blockTexA(bVar, blockTexDraw(vWorldPos, vFaceNormal), floor(fract(facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal)) * 16.0));
+            if (va > 0.51 && va < 0.75) {
+              vec2 q = mod(floor(gl_FragCoord.xy), 4.0);
+              vec2 q1 = mod(q, 2.0), q2 = floor(q / 2.0);
+              float bayer = (4.0 * mod(2.0 * q1.x + 3.0 * q1.y, 4.0) + mod(2.0 * q2.x + 3.0 * q2.y, 4.0)) / 16.0;
+              float keep = va < 0.58 ? 0.1875 : va < 0.66 ? 0.5 : 0.75;
+              if (bayer >= keep) discard;
+            }
+          }
           vec2 plane = facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal);
           vec2 texel = floor(plane * 16.0) / 16.0;
           vec2 cell = floor(plane);

@@ -16,6 +16,7 @@
 import { BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
 import { buildingTextures } from './buildingTextures.js';
 import { ioannaTextures } from './ioannaTextures.js';
+import { railingTextures } from './railingTextures.js';
 
 export const TEX_VARIANT = 512;
 export const TEX_ROLE = { top: 0, bottom: 1, side: 2, front: 3, sideRot: 4 };
@@ -665,6 +666,12 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   TEX_SET[i] = s;
   if (DEFS[k].front && !DEFS[k].door && d.state.facing) TEX_FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 255;
 }
+// Matières des rampes d'escalier (railingTextures.js) : jeux sans bloc propre, choisis pièce par pièce
+// par le mailleur (texSetOf).
+const EXTRA = railingTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest, marble, fineRock }).defs;
+for (const k of Object.keys(EXTRA)) SET_KEYS.push(k);
+/** Jeu de textures d'une matière nommée (rampes : « rampe_inox »…), −1 si inconnue. */
+export function texSetOf(key) { return SET_KEYS.indexOf(key); }
 export const TEX_SET_COUNT = SET_KEYS.length;
 /** Couleurs de référence de chaque jeu (celles du bloc de base dans blocks.json). */
 const REF = SET_KEYS.map((k) => BLOCK_DEFS.find((d) => d.key === k) ?? {});
@@ -693,7 +700,7 @@ export function texTile(set, role, draw = 0) {
   const id = (set * TEX_ROLES + role) * TEX_DRAWS + draw;
   let t = cache.get(id);
   if (t) return t;
-  const def = DEFS[SET_KEYS[set]];
+  const def = DEFS[SET_KEYS[set]] ?? EXTRA[SET_KEYS[set]];
   const tile = new Tile();
   const painterOf = (r) => (r === TEX_ROLE.front ? def.front ?? def.side : r === TEX_ROLE.bottom ? def.bottom ?? def.top : r === TEX_ROLE.top ? def.top : def.side);
   // Deux rôles peints par la même fonction (dessus = côté…) partagent le tirage brut : seul l'éclairage
@@ -716,7 +723,7 @@ export function texTile(set, role, draw = 0) {
   }
   // Même luminosité moyenne que la couleur du bloc (blocks.json) : les motifs du shader assombrissent
   // un peu leur couleur de base (grain ~0,92) et le rendu (ACES) délave les tons trop clairs.
-  const ref = def.norm === false ? null : REF[set][def.norm ?? (role === TEX_ROLE.top ? 'top' : role === TEX_ROLE.bottom ? 'bottom' : 'side')];
+  const ref = def.norm === false ? null : REF[set]?.[def.norm ?? (role === TEX_ROLE.top ? 'top' : role === TEX_ROLE.bottom ? 'bottom' : 'side')];
   if (ref) {
     // Moyenne sur les pixels visibles seulement (verre, grilles : le reste est ajouré).
     let sum = 0, n = 0;

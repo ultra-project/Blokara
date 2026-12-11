@@ -381,10 +381,10 @@ const onBroken = (ctx) => {
   remember(ctx);
   settleAround(ctx.world, ctx.x, ctx.y, ctx.z, ctx.num);
   // Butin qui dépend de l'état (les tables de butin ne voient que la clé) : dalle double = 2 dalles,
-  // couche de neige = une boule par couche.
+  // rampe d'escalier double = 2 rampes, couche de neige = une boule par couche.
   const d = def(ctx.num), p = ctx.player;
   if (!p || p.creative || typeof p.spawnDrop !== 'function') return;
-  const extra = d.model === 'slab' && d.state.type === 'double' ? blockDrops(ctx.num, p.heldItem)
+  const extra = (d.model === 'slab' && d.state.type === 'double') || (d.model === 'railing' && d.state.double) ? blockDrops(ctx.num, p.heldItem)
     : d.model === 'layer' && d.state.layers > 1 && blockDrops(ctx.num, p.heldItem).length
       ? [{ id: 'boule_neige', count: d.state.layers - 1 }] : [];
   for (const stack of extra) p.spawnDrop(ctx.x + 0.5, ctx.y + 0.5, ctx.z + 0.5, stack);

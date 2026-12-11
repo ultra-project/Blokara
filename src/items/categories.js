@@ -43,6 +43,7 @@ export function itemCategory(key) {
   const it = ITEMS[key];
   if (!it) return null;
   if (it.kind === 'block') {
+    if (key.startsWith('rampe_escalier_')) return 'construction'; // toutes les rampes ensemble, bois compris
     if (FUNCTIONAL.has(key) || FUNCTIONAL_BLOCKS.test(key)) return 'fonctionnels';
     if (MECHANISMS.has(key) || MECHANISM_MODELS.has(blockDef(it)?.model) || key.startsWith('ampoule_cuivre')) return 'mecanismes';
     if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude|equitine)$/.test(key)) return 'minerais';
