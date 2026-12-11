@@ -3,6 +3,7 @@
 import { TerrainGenerator } from './TerrainGenerator.js';
 import { NetherGenerator } from './NetherGenerator.js';
 import { EliseGenerator } from './EliseGenerator.js';
+import { IoannaGenerator } from './IoannaGenerator.js';
 
 export const DIMENSIONS = {
   surface: {
@@ -22,6 +23,13 @@ export const DIMENSIONS = {
     // On arrive toujours au bord du grand parc, face à la maison.
     fixedArrival: { x: 0.5, z: -40.5 },
   },
+  ioanna: {
+    // Dimension « Ιωάννα » : neuf biomes en couronne autour de la Scène, sous un éternel soir rose.
+    id: 'ioanna', name: 'Ιωάννα', scale: 1, hasSky: false, fixedDay: true, minY: -64, maxY: 319,
+    ambient: [0.2, 0.16, 0.21], fogFloor: 1, fogColor: 0xeab4d8, fogNear: 0.62, fogFar: 1.12,
+    // On arrive sur la Scène, au portail du sud, face aux socles des clés.
+    fixedArrival: { x: 0.5, z: 22.5 },
+  },
 };
 
 export function getDimension(id) {
@@ -32,5 +40,6 @@ export function getDimension(id) {
 export function createGenerator(dimensionId, seed) {
   if (dimensionId === 'fournaise') return new NetherGenerator(seed);
   if (dimensionId === 'elise') return new EliseGenerator(seed);
+  if (dimensionId === 'ioanna') return new IoannaGenerator(seed);
   return new TerrainGenerator(seed);
 }

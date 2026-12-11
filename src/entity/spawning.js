@@ -394,3 +394,49 @@ export function canSpawnEliseAt(reader, x, y, z, spec, daylight = 1) {
   if (!canStandAt(reader, x, y, z, spec.height)) return false;
   return !!OPAQUE[reader.get(x, y - 1, z)];
 }
+
+// --- Ιωάννα ------------------------------------------------------------------------------------
+// Dimension des neuf biomes : jour éternel, donc les hostiles sortent aussi en pleine lumière (moins
+// nombreux qu'ailleurs, c'est un voyage de contemplation). Personne n'apparaît sur la Scène centrale.
+export const IOANNA_CIVIL_CAP = 16;
+export const IOANNA_HOSTILE_CAP = 8;
+export const IOANNA_MIN_DIST = 18;
+export const IOANNA_MAX_DIST = 56;
+export const IOANNA_HOSTILE_MIN_DIST = 24;
+export const IOANNA_ANCHOR_RADIUS = 20;
+
+export const IOANNA_SPAWNS = {
+  ioanna_yours_truly: { civil: [['chat_velours', 40], ['nonna', 25], ['phalene_rose', 10]], hostile: [['disque_raye', 1]] },
+  ioanna_my_everything: { civil: [['toulouse', 1]], hostile: [['comete_errante', 1]] },
+  ioanna_dangerous_woman: { civil: [['phalene_rose', 1]], hostile: [['lapin_masque', 1]] },
+  ioanna_sweetener: { civil: [['cochonnet_smallz', 70], ['phalene_rose', 10]], hostile: [['nuage_en_pleurs', 1]] },
+  ioanna_thank_u_next: { civil: [['ancien_amour', 50], ['chat_velours', 10]], hostile: [['livre_rancunier', 1]] },
+  ioanna_positions: { civil: [['myron', 50], ['garde_du_cabinet', 30]], hostile: [] },
+  ioanna_eternal_sunshine: { civil: [['clementine', 1]], hostile: [['effaceur_lacuna', 1]] },
+  ioanna_glinda: { civil: [['bulle_glinda', 1]], hostile: [['singe_aile', 1]] },
+  ioanna_petal: { civil: [['lapin_bunny_hop', 1]], hostile: [['epine_froide', 1]] },
+};
+
+/** Espèce d'Ιωάννα qui apparaît dans `biome` (null sur la Scène ou sans hostile). */
+export function pickIoannaType(biome, hostile = false, rng = Math.random) {
+  const t = IOANNA_SPAWNS[biome];
+  if (!t) return null;
+  const list = hostile ? t.hostile : t.civil;
+  return list.length ? weighted(list, rng) : null;
+}
+
+/** Taille d'un groupe d'Ιωάννα : [min, max]. */
+export function ioannaGroupSize(type) {
+  switch (type) {
+    case 'cochonnet_smallz': case 'lapin_bunny_hop': case 'phalene_rose': return [2, 4];
+    case 'chat_velours': case 'toulouse': case 'myron': return [1, 2];
+    case 'bulle_glinda': return [2, 3];
+    default: return [1, 1];
+  }
+}
+
+/** Une créature d'Ιωάννα peut-elle apparaître en (x, y, z) ? Sol solide et opaque, place pour se tenir. */
+export function canSpawnIoannaAt(reader, x, y, z, spec) {
+  if (!canStandAt(reader, x, y, z, Math.min(spec.height, 4))) return false;
+  return !!OPAQUE[reader.get(x, y - 1, z)];
+}

@@ -46,6 +46,8 @@ import {
   pickNetherType, netherGroupSize, canSpawnNetherAt, lavaSurfaceY,
   ELISE_CIVIL_CAP, ELISE_HOSTILE_CAP, ELISE_AGENT_CAP, ELISE_MIN_DIST, ELISE_MAX_DIST, ELISE_HOSTILE_MIN_DIST,
   ELISE_ANCHOR_RADIUS, pickEliseType, eliseGroupSize, canSpawnEliseAt,
+  IOANNA_CIVIL_CAP, IOANNA_HOSTILE_CAP, IOANNA_MIN_DIST, IOANNA_MAX_DIST, IOANNA_HOSTILE_MIN_DIST,
+  IOANNA_ANCHOR_RADIUS, pickIoannaType, ioannaGroupSize, canSpawnIoannaAt,
 } from './spawning.js';
 import { findGround } from './ai.js';
 import { carryItems } from './ai-inventees.js';
@@ -149,6 +151,11 @@ export class EntityManager {
   /** Le monde est-il Ελίζ (dimension du droit) ? */
   get inElise() {
     return this.world?.dimension?.id === 'elise';
+  }
+
+  /** Le monde est-il Ιωάννα (dimension des neuf biomes) ? */
+  get inIoanna() {
+    return this.world?.dimension?.id === 'ioanna';
   }
 
   countCategory(category) {
@@ -578,6 +585,15 @@ export class EntityManager {
         target.onGround = false;
       }
       if (hit && s?.withers) this.applyWither(s.withers);
+      if (hit && s?.erases && target.xp?.drain && !target.creative) {
+        // Effaceur (Ιωάννα) : chaque coup efface des souvenirs, qui s'envolent en éclats bleutés.
+        const lost = target.xp.drain(s.erases);
+        if (lost > 0) {
+          const p = target.position;
+          this.particles('erase', p.x, p.y + 1.2, p.z, 14, { speed: 1.6, size: 0.12 });
+          events.emit('ioanna:erase', { lost, x: p.x, y: p.y, z: p.z });
+        }
+      }
       return hit;
     }
     if (target instanceof Mob) {
@@ -687,7 +703,7 @@ export class EntityManager {
 
   /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre, 'boulette' : papier). */
   shootFireball(mob, target, kind = 'petite') {
-    const big = kind === 'grosse', paper = kind === 'boulette';
+    const big = kind === 'grosse', paper = kind === 'boulette' || kind === 'larme' || kind === 'note';
     const p = mob.position;
     const th = target.height ?? target.spec?.height ?? 1.8;
     const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.5, target.position.z);
@@ -698,7 +714,7 @@ export class EntityManager {
     // Elle naît devant la créature (la bouche du spectre), pas en son centre ni dans son dos.
     const reach = mob.spec.width / 2 + 0.4;
     const from = new THREE.Vector3(p.x + fx * reach, p.y + mob.spec.eye - (big ? 0.4 : 0.2), p.z + fz * reach);
-    const speed = big ? 11 : paper ? 12 : 14, spread = big ? 0.02 : paper ? 0.05 : 0.07;
+    const speed = big ? 11 : kind === 'note' ? 15 : paper ? 12 : 14, spread = big ? 0.02 : paper ? 0.05 : 0.07;
     const ball = new Fireball(kind, from, aimFireball(from, to, speed, this.rng, spread), { shooter: mob });
     if (this.scene) ball.attach(this.group);
     this.fireballs.push(ball);
@@ -1518,6 +1534,13 @@ export class EntityManager {
       if (t % 40 === 30) this.spawnElise(true);
       return;
     }
+    if (this.inIoanna) {
+      // Ιωάννα : chaque biome a ses créatures ; jour éternel, les hostiles sortent en pleine lumière.
+      if (t % 20 === 0) this.despawn();
+      if (t % 20 === 10) this.spawnIoanna(false);
+      if (t % 60 === 30) this.spawnIoanna(true);
+      return;
+    }
     if (t % 20 === 0) {
       this.populateChunks();
       this.despawn();
@@ -1853,6 +1876,51 @@ export class EntityManager {
     return 0;
   }
 
+  /**
+   * Apparitions dans Ιωάννα : un groupe de l'espèce du biome (gentille, ou hostile si `hostile`) entre
+   * 18 et 56 blocs du joueur, sur un sol opaque proche de sa hauteur. Rien sur la Scène centrale.
+   * @returns nombre de créatures apparues
+   */
+  spawnIoanna(hostile) {
+    const rng = this.rng, p = this.player.position, reader = this.reader;
+    let civils = 0, hostiles = 0;
+    for (const m of this.mobs) {
+      if (!m.alive || m.base.boss) continue;
+      if (m.hostile) hostiles++;
+      else civils++;
+    }
+    if (hostile ? hostiles >= IOANNA_HOSTILE_CAP : civils >= IOANNA_CIVIL_CAP) return 0;
+    const minDist = hostile ? IOANNA_HOSTILE_MIN_DIST : IOANNA_MIN_DIST;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const a = rng() * Math.PI * 2, d = minDist + rng() * (IOANNA_MAX_DIST - minDist);
+      const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
+      if (!reader.ready(x, z)) continue;
+      const biome = this.biomeAt(x, z);
+      const type = pickIoannaType(biome, hostile, rng);
+      if (!type) continue;
+      const spec = SPECIES[type];
+      const h = Math.min(spec.height, 4);
+      const y = findGround(reader, x, Math.floor(p.y), z, h, 10, 14);
+      if (y === null || !canSpawnIoannaAt(reader, x, y, z, spec)) continue;
+      const [min, max] = ioannaGroupSize(type);
+      const n = min + Math.floor(rng() * (max - min + 1));
+      let count = 0;
+      for (let i = 0; i < n * 3 && count < n; i++) {
+        const mx = i === 0 ? x : x + Math.floor((rng() - 0.5) * 5), mz = i === 0 ? z : z + Math.floor((rng() - 0.5) * 5);
+        const my = i === 0 ? y : findGround(reader, mx, y, mz, h, 1, 2);
+        if (my === null || !canSpawnIoannaAt(reader, mx, my, mz, spec)) continue;
+        if (this.occupied(mx + 0.5, my, mz + 0.5)) continue;
+        const fly = spec.paper || spec.flies || spec.swoops;
+        const mob = this.trySpawn(type, mx + 0.5, my + (fly ? 1.5 : 0), mz + 0.5, { biome });
+        if (!mob) continue;
+        if (!hostile && !spec.flies) mob.anchor = { x: x + 0.5, z: z + 0.5, radius: IOANNA_ANCHOR_RADIUS };
+        count++;
+      }
+      if (count > 0) return count;
+    }
+    return 0;
+  }
+
   occupied(x, y, z) {
     for (const m of this.mobs) {
       if (Math.abs(m.position.x - x) < 0.9 && Math.abs(m.position.z - z) < 0.9 && Math.abs(m.position.y - y) < 2) return true;
@@ -1869,7 +1937,7 @@ export class EntityManager {
       if (m.base.persists) { if (dist > 256) m.removed = true; continue; } // prévenu, boss : seulement très loin
       if (m.category === 'hostile') {
         if (shouldDespawnHostile(dist, this.rng)) m.removed = true;
-      } else if (m.category === 'water' || m.category === 'ambient' || m.base.elise) {
+      } else if (m.category === 'water' || m.category === 'ambient' || m.base.elise || (m.base.ioanna && !m.hostile)) {
         // Poissons, chauves-souris et foule d'Ελίζ vont et viennent comme les hostiles, de plus près.
         if (dist > 96 || (dist > 48 && this.rng() < 0.03)) m.removed = true;
       } else if (dist > SAVE_RADIUS && chunks instanceof Map) {

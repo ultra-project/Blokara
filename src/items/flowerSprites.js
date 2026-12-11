@@ -164,6 +164,17 @@ export function drawFlowerSprite(p, key, c, r) {
       soften(p, 0, 9);
       return true;
     }
+    case 'fleur_fissure': { // Ιωάννα, biome petal : fleur vive sortie d'une fente du béton, tige tordue
+      leafBlade(p, 8, 15, up - 1.15, 4.5, 1.2, LEAF, { bend: 0.6 });
+      leafBlade(p, 8, 15, up + 1.05, 3.5, 1.0, LEAF_D, { bend: -0.5 });
+      stalk(p, 8, 15, 7, 6, -1.4, STEM_L);
+      // Huit pétales larges, cœur plus sombre, pointe claire (cosmos rose).
+      rosette(p, 7, 5.5, 8, 4.2, 1.5, c, { sq: 0.88, round: 0.9, base: 0.7, tip: 1.22, rim: 0.3, r, jitter: 0.2 });
+      dome(p, 7, 5.4, 1.2, hex('#f6c43a'), { sq: 0.9, lo: 0.7, hi: 1.2 });
+      p.set(7, 5, hex('#c8781a'));
+      soften(p, 0, 10);
+      return true;
+    }
     case 'orchidee_bleue': { // trois fleurs étoilées à cinq pétales sur des tiges arquées
       leafBlade(p, 8, 15, up - 0.6, 6, 1.1, LEAF, { bend: 0.66 }); leafBlade(p, 8, 15, up + 0.7, 5, 1, LEAF, { bend: -0.55 });
       stalk(p, 8, 15, 8, 6, 0.6); stalk(p, 8, 12, 4, 8, -0.4); stalk(p, 8, 11, 12, 7, 0.4);

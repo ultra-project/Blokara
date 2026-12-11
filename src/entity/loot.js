@@ -139,6 +139,23 @@ export const LOOT = {
     { id: 'sceau_justice', min: 1, max: 1 }, { id: 'eclat_equitine', min: 3, max: 6 }, { id: 'emeraude', min: 3, max: 7 },
     { id: 'dossier', min: 2, max: 5 }, { id: 'livre', min: 1, max: 3 }, { id: 'code_penal', min: 1, max: 1, chance: 0.5 },
   ],
+  // --- Ιωάννα : les hostiles gardent parfois la clé de leur biome (une seconde chance si le sanctuaire est pillé).
+  toulouse: [], myron: [], chat_velours: [], phalene_rose: [], ancien_amour: [], clementine: [], nonna: [], bulle_glinda: [],
+  cochonnet_smallz: [{ id: 'porc_cru', min: 1, max: 1 }],
+  lapin_bunny_hop: [{ id: 'peau_lapin', min: 0, max: 1 }, { id: 'colorant_rose', min: 0, max: 1, chance: 0.3 }],
+  garde_du_cabinet: [{ id: 'lingot_or', min: 0, max: 1, chance: 0.3 }],
+  lapin_masque: [{ id: 'cuir', min: 0, max: 2 }, { id: 'cle_dangerous_woman', min: 1, max: 1, chance: 0.04 }],
+  livre_rancunier: [{ id: 'papier', min: 1, max: 3 }, { id: 'livre', min: 0, max: 1, chance: 0.25 }, { id: 'cle_thank_u_next', min: 1, max: 1, chance: 0.04 }],
+  nuage_en_pleurs: [{ id: 'sucre', min: 1, max: 3 }, { id: 'cle_sweetener', min: 1, max: 1, chance: 0.04 }],
+  disque_raye: [{ id: 'fragment_disque', min: 0, max: 2 }, { id: 'cle_yours_truly', min: 1, max: 1, chance: 0.04 }],
+  comete_errante: [{ id: 'poudre_lumineuse', min: 1, max: 2 }, { id: 'cle_my_everything', min: 1, max: 1, chance: 0.04 }],
+  effaceur_lacuna: [{ id: 'fragment_souvenir', min: 0, max: 1, chance: 0.5 }, { id: 'cle_eternal_sunshine', min: 1, max: 1, chance: 0.04 }],
+  singe_aile: [{ id: 'plume', min: 1, max: 3 }, { id: 'cle_glinda', min: 1, max: 1, chance: 0.04 }],
+  epine_froide: [{ id: 'ficelle', min: 0, max: 2 }, { id: 'fleur_fissure', min: 0, max: 1, chance: 0.4 }, { id: 'cle_petal', min: 1, max: 1, chance: 0.04 }],
+  grande_diva: [
+    { id: 'ruban_diva', min: 1, max: 1 }, { id: 'note_sifflee', min: 4, max: 8 }, { id: 'diamant', min: 2, max: 5 },
+    { id: 'diamant_taille', min: 2, max: 4 }, { id: 'lingot_or', min: 3, max: 6 },
+  ],
 };
 
 /**

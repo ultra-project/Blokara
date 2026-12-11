@@ -3,6 +3,7 @@
 // Repère d'un modèle : origine aux pieds, +Y vers le haut, +Z vers l'avant.
 import * as THREE from 'three';
 import { BLOCK_DEFS } from '../world/blocks.js';
+import { ioannaModels, animateIoanna } from './ioannaModels.js';
 
 // --- Outils de peinture --------------------------------------------------------
 const rgb = (hex) => [(hex >> 16) & 255, (hex >> 8) & 255, hex & 255];
@@ -4729,6 +4730,8 @@ const DEFS = {
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
   prevenu_en_fuite, grand_contentieux: pile_de_dossiers,
 };
+// Ιωάννα : créatures et projectiles (src/entity/ioannaModels.js).
+Object.assign(DEFS, ioannaModels({ rgb, mix, mul, hash, vnoise, eyes, glow, headPainter, legPainter, armPainter, person, quadAnimal, SKINS }));
 const cache = new Map();
 
 /** Espèces qui ont un modèle (tests). */
@@ -5480,5 +5483,6 @@ export function animateModel(model, s) {
       break;
     }
     default:
+      animateIoanna(model, s, P, swing, hit);
   }
 }

@@ -951,7 +951,7 @@ export class PaperGoal extends Goal {
     }
     if (m.attackCooldown <= 0 && m.canSeeTarget && dist < 16) {
       if (++m.chargeTicks >= 10) {
-        ctx.shootFireball(m, t, 'boulette');
+        ctx.shootFireball(m, t, m.base.projectile ?? 'boulette');
         m.chargeTicks = 0;
         m.attackAnim = 1;
         m.attackCooldown = m.spec.attackInterval * (0.8 + ctx.rng() * 0.4);

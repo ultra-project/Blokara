@@ -13,9 +13,12 @@ export const MIN_W = 2, MIN_H = 3, MAX_INNER = 21;
 export const PORTAL_TYPES = {
   fournaise: { key: 'portail_fournaise', frame: BLOCK.OBSIDIENNE, portal: BLOCK.PORTAIL_FOURNAISE, dimension: 'fournaise' },
   elise: { key: 'portail_elise', frame: BLOCK.BIBLIOTHEQUE, portal: BLOCK.PORTAIL_ELISE, dimension: 'elise' },
+  // Ιωάννα : portail au sol (comme celui de la fin d'un monde), 12 blocs de cadre autour d'un trou de 3×3,
+  // ouvert d'un coup de baguette à bulle.
+  ioanna: { key: 'portail_ioanna', frame: BLOCK.CADRE_IOANNA, portal: BLOCK.PORTAIL_IOANNA, dimension: 'ioanna', floor: true },
 };
 const FOURNAISE = PORTAL_TYPES.fournaise;
-const isAnyPortal = (n) => BLOCK_DEFS[n]?.model === 'portal';
+const isAnyPortal = (n) => BLOCK_DEFS[n]?.model === 'portal' || BLOCK_DEFS[n]?.model === 'portal_floor';
 const isFillable = (n) => n === BLOCK.AIR || BLOCK_DEFS[n]?.key === 'feu' || isAnyPortal(n);
 /** Type de portail d'un bloc (ou null). */
 export function portalTypeOf(num) {
@@ -84,6 +87,12 @@ export function setPortalOpener(fn) { opener = fn; }
 
 /** Remplit un cadre après son animation, s'il est encore entier (le joueur a pu le casser entre-temps). */
 export function openFrame(world, f, T = FOURNAISE) {
+  if (f.floor) {
+    const now = floorFrameAt(world, f.x0 + 1, f.y0, f.z0 + 1, T);
+    if (!now) return null;
+    fillFloor(world, now, T);
+    return now;
+  }
   const dx = f.axis === 'x' ? 1 : 0, dz = f.axis === 'z' ? 1 : 0;
   const cx = f.x0 + dx * Math.floor(f.w / 2), cz = f.z0 + dz * Math.floor(f.w / 2);
   const now = findFrame(world, cx, f.y0, cz, f.axis, T);
@@ -97,6 +106,7 @@ export function openFrame(world, f, T = FOURNAISE) {
  * charger si elle est branchée (sinon remplissage immédiat). Rend le cadre ou null.
  */
 export function lightByPlayer(world, x, y, z, T, player) {
+  if (T.floor) return lightFloorByPlayer(world, x, y, z, T, player);
   const f = findFrame(world, x, y, z, 'x', T) ?? findFrame(world, x, y, z, 'z', T);
   if (!f) return null;
   if (!opener?.({ world, frame: f, type: T, player, at: { x, y, z } })) fillFrame(world, f, T);
@@ -149,7 +159,7 @@ function buildPortalInner(world, x, y, z, axis, T) {
  * Rend { x, y, z } du bloc de portail le plus bas et le plus proche, ou null.
  */
 export function findNearbyPortal(world, x, z, radius, minY, maxY, T = FOURNAISE) {
-  const isPortal = (n) => n >= T.portal && n < T.portal + 2;
+  const isPortal = (n) => BLOCK_DEFS[n]?.key === T.key;
   let best = null, bestD = Infinity;
   for (let bx = Math.floor(x - radius); bx <= x + radius; bx++) {
     for (let bz = Math.floor(z - radius); bz <= z + radius; bz++) {
@@ -190,6 +200,102 @@ export function findPortalSite(world, x, z, minY, maxY, radius = 16) {
   return null;
 }
 
+
+// --- Portail au sol (Ιωάννα) ----------------------------------------------------------------------
+// Douze blocs de cadre posés à plat autour d'un trou de 3×3 (coins vides), à la même hauteur. Le portail
+// remplit le trou ; on y tombe pour voyager. Repère : { floor: true, x0, y0, z0, w: 3, h: 3 } (coin de l'intérieur).
+
+/** Les 12 cases du cadre autour de l'intérieur centré en (cx, cz) : [dx, dz]. */
+export const FLOOR_RING = (() => {
+  const out = [];
+  for (const i of [-1, 0, 1]) out.push([i, -2], [2, i], [-i, 2], [-2, -i]);
+  return out;
+})();
+
+/** Cadre au sol valide dont l'intérieur est centré en (cx, y, cz), ou null. */
+export function floorFrameAt(world, cx, y, cz, T = PORTAL_TYPES.ioanna) {
+  for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) if (!isFillable(world.getBlock(cx + dx, y, cz + dz))) return null;
+  for (const [dx, dz] of FLOOR_RING) if (world.getBlock(cx + dx, y, cz + dz) !== T.frame) return null;
+  return { floor: true, x0: cx - 1, y0: y, z0: cz - 1, w: 3, h: 3 };
+}
+
+/** Cadre au sol dont fait partie le bloc de cadre (x, y, z), ou null. */
+export function findFloorFrameFromBlock(world, x, y, z, T = PORTAL_TYPES.ioanna) {
+  if (world.getBlock(x, y, z) !== T.frame) return null;
+  for (const [dx, dz] of FLOOR_RING) {
+    const f = floorFrameAt(world, x - dx, y, z - dz, T);
+    if (f) return f;
+  }
+  return null;
+}
+
+/** Centre du portail au sol dont la case (x, y, z) fait partie (bloc de portail ou de l'intérieur), ou null. */
+export function floorFrameAround(world, x, y, z, T = PORTAL_TYPES.ioanna) {
+  for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) {
+    const f = floorFrameAt(world, x + dx, y, z + dz, T);
+    if (f) return f;
+  }
+  return null;
+}
+
+export function fillFloor(world, f, T = PORTAL_TYPES.ioanna) {
+  filling = true;
+  try {
+    for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) world.setBlock(f.x0 + i, f.y0, f.z0 + j, T.portal);
+  } finally {
+    filling = false;
+  }
+}
+
+function lightFloorByPlayer(world, x, y, z, T, player) {
+  const f = findFloorFrameFromBlock(world, x, y, z, T);
+  if (!f) return null;
+  // Déjà ouvert : rien à faire.
+  if (world.getBlock(f.x0 + 1, f.y0, f.z0 + 1) === T.portal) return null;
+  if (!opener?.({ world, frame: f, type: T, player, at: { x: x + 0.5, y: y + 1, z: z + 0.5 } })) fillFloor(world, f, T);
+  return f;
+}
+
+/**
+ * Construit un portail au sol ouvert dont l'intérieur est centré en (cx, y, cz) : cadre, dalle de marbre
+ * dessous (7×7), air au-dessus. Rend le repère du cadre.
+ */
+export function buildFloorPortal(world, cx, y, cz, T = PORTAL_TYPES.ioanna, base = BLOCK.MARBRE_SCENE ?? BLOCK.PIERRE) {
+  filling = true;
+  try {
+    for (let dx = -3; dx <= 3; dx++) for (let dz = -3; dz <= 3; dz++) {
+      world.setBlock(cx + dx, y - 1, cz + dz, base);
+      for (let dy = 0; dy <= 3; dy++) world.setBlock(cx + dx, y + dy, cz + dz, BLOCK.AIR);
+    }
+    for (const [dx, dz] of FLOOR_RING) world.setBlock(cx + dx, y, cz + dz, T.frame);
+  } finally {
+    filling = false;
+  }
+  const f = { floor: true, x0: cx - 1, y0: y, z0: cz - 1, w: 3, h: 3 };
+  fillFloor(world, f, T);
+  return f;
+}
+
+// Un voisin a changé : le portail au sol s'éteint si son cadre n'est plus entier.
+registerNeighborUpdate('portail_ioanna', ({ world, x, y, z }) => {
+  if (filling) return;
+  if (!floorFrameAround(world, x, y, z)) world.setBlock(x, y, z, BLOCK.AIR);
+});
+registerShape('portal_floor', {
+  collision: () => [],
+  selection: () => [[0, 0.7, 0, 1, 0.8, 1]],
+});
+
+// Clic droit sur un bloc de cadre avec la baguette à bulle : ouvre le portail de Ιωάννα.
+registerUse('cadre_ioanna', ({ world, player }) => {
+  const item = player?.heldItem;
+  if (item?.key !== 'baguette_bulle' || !player.target) return false;
+  const p = player.target.pos;
+  if (!lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.ioanna, player)) return false;
+  player.useDurability?.(player.selected, 1);
+  return true;
+});
+
 // --- Comportement des blocs ----------------------------------------------------------------
 
 // Plan vertical mince au milieu du bloc, orienté selon l'axe.
@@ -200,7 +306,7 @@ registerShape('portal', {
 
 // Un voisin a changé : si le portail n'est plus fermé dans son plan, il s'éteint (et ses voisins
 // de portail suivent par notifications successives).
-for (const T of Object.values(PORTAL_TYPES)) {
+for (const T of Object.values(PORTAL_TYPES).filter((t) => !t.floor)) {
   registerNeighborUpdate(T.key, ({ world, x, y, z, num }) => {
     if (filling) return;
     const axis = stateOf(num).axis;

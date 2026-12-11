@@ -454,6 +454,71 @@ export const SPECIES = {
     boss: true, persists: true, model: 'pile_de_dossiers', modelScale: 2.15, knockbackResist: 0.85,
     melee: 9, attackInterval: 1.5, charges: true, shoves: true, followRange: 40, xp: 150, safeFall: 12,
   },
+  // --- Ιωάννα -----------------------------------------------------------------------------------
+  // Dimension des neuf biomes (src/world/IoannaGenerator.js) : chaque biome a ses créatures, gentilles
+  // ou non, avec des références cachées à la chanteuse. `ioanna` : n'apparaissent que là-bas.
+  //   exLover     ancien amour : clic droit, il remercie (« thank u, next ») et laisse un souvenir
+  //   memory      Clémentine : clic droit, elle confie un fragment de souvenir
+  //   nonna       la grand-mère : clic droit, elle nourrit le joueur (une fois par jour)
+  //   bubble      bulle de Glinda : clic droit, elle éclate et fait flotter le joueur (Plume)
+  //   erases      effaceur : chaque coup efface des souvenirs (points d'expérience)
+  //   projectile  projectile tiré par un volant (paper) ou un tireur (ranged) : 'larme', 'note', 'petite'…
+  //   diva        Grande Diva (boss) : note sifflée, volées de croches, renforts des neuf biomes
+  toulouse: { hp: 10, width: 0.45, height: 0.6, speed: 1.2, runSpeed: 3.6, eye: 0.48, ioanna: true, food: 'os', babyChance: 0.2 },
+  myron: { hp: 10, width: 0.45, height: 0.55, speed: 1.1, runSpeed: 3.4, eye: 0.44, ioanna: true, food: 'os', babyChance: 0.2 },
+  cochonnet_smallz: { hp: 8, width: 0.5, height: 0.45, speed: 0.9, runSpeed: 2.8, eye: 0.33, ioanna: true, food: 'carotte', babyChance: 0.3 },
+  chat_velours: { hp: 10, width: 0.4, height: 0.55, speed: 1.1, runSpeed: 3.8, eye: 0.44, ioanna: true, food: 'morue_crue', shy: 5 },
+  lapin_bunny_hop: { hp: 4, width: 0.4, height: 0.5, speed: 1.4, runSpeed: 3.8, eye: 0.38, ioanna: true, hops: true, food: 'carotte' },
+  phalene_rose: {
+    hp: 2, width: 0.4, height: 0.3, speed: 1.0, runSpeed: 2.0, eye: 0.15, ioanna: true, flutters: true,
+    flutterChance: 0.05, silent: true, safeFall: Infinity,
+  },
+  bulle_glinda: { hp: 6, width: 0.9, height: 0.9, speed: 0.7, runSpeed: 1.4, eye: 0.45, ioanna: true, flies: true, safeFall: Infinity, bubble: true },
+  ancien_amour: { hp: 20, width: 0.6, height: 1.9, speed: 1.0, runSpeed: 3.0, eye: 1.6, ioanna: true, exLover: true },
+  clementine: { hp: 20, width: 0.6, height: 1.85, speed: 1.0, runSpeed: 3.0, eye: 1.56, ioanna: true, memory: true },
+  nonna: { hp: 16, width: 0.6, height: 1.72, speed: 0.7, runSpeed: 2.0, eye: 1.45, ioanna: true, nonna: true },
+  garde_du_cabinet: {
+    hp: 30, width: 0.6, height: 1.95, speed: 1.1, runSpeed: 4.0, eye: 1.62, ioanna: true,
+    neutral: true, guard: 16, melee: 6, attackInterval: 1.0,
+  },
+  lapin_masque: {
+    hp: 22, width: 0.6, height: 2.1, speed: 1.3, runSpeed: 4.6, eye: 1.62, ioanna: true, hostile: true,
+    melee: 4, attackInterval: 0.9, xp: 8,
+  },
+  livre_rancunier: {
+    hp: 10, width: 0.8, height: 0.7, speed: 1.0, runSpeed: 2.6, eye: 0.4, ioanna: true, hostile: true,
+    paper: true, projectile: 'boulette', flySpeed: 3.0, attackInterval: 2.0, safeFall: Infinity, xp: 6,
+  },
+  nuage_en_pleurs: {
+    hp: 14, width: 1.2, height: 0.9, speed: 0.8, runSpeed: 2.0, eye: 0.5, ioanna: true, hostile: true,
+    paper: true, projectile: 'larme', flySpeed: 2.2, attackInterval: 1.5, safeFall: Infinity, xp: 6,
+  },
+  disque_raye: {
+    hp: 16, width: 0.9, height: 1.0, speed: 1.3, runSpeed: 5.0, eye: 0.6, ioanna: true, hostile: true,
+    melee: 4, attackInterval: 1.1, xp: 6,
+  },
+  comete_errante: {
+    hp: 12, width: 0.8, height: 0.8, speed: 1.2, runSpeed: 3.0, eye: 0.4, ioanna: true, hostile: true, fireImmune: true,
+    paper: true, projectile: 'petite', flySpeed: 3.4, attackInterval: 2.4, safeFall: Infinity, xp: 7,
+  },
+  effaceur_lacuna: {
+    hp: 24, width: 0.6, height: 1.95, speed: 1.0, runSpeed: 3.6, eye: 1.62, ioanna: true, hostile: true,
+    melee: 3, attackInterval: 1.0, erases: 10, xp: 8,
+  },
+  singe_aile: {
+    hp: 14, width: 0.7, height: 1.0, speed: 1.4, runSpeed: 3.0, eye: 0.8, ioanna: true, hostile: true,
+    swoops: true, flySpeed: 6.5, melee: 4, attackInterval: 1.1, safeFall: Infinity, followRange: 40, xp: 7,
+  },
+  epine_froide: {
+    hp: 28, width: 0.9, height: 0.85, speed: 0.7, runSpeed: 2.4, eye: 0.5, ioanna: true, hostile: true,
+    melee: 5, attackInterval: 1.3, knockbackResist: 0.5, xp: 8,
+  },
+  // Grande Diva : jamais d'apparition naturelle (les neuf clés sur les socles de la Scène).
+  grande_diva: {
+    hp: 420, width: 1.3, height: 5.0, speed: 1.0, runSpeed: 2.8, eye: 4.4, ioanna: true, hostile: true,
+    boss: true, diva: true, persists: true, modelScale: 2.55, knockbackResist: 0.9, melee: 8, attackInterval: 1.4,
+    followRange: 48, xp: 260, safeFall: Infinity, fireImmune: true,
+  },
   // --- Dragons (dimension à venir) ---------------------------------------------------------------
   // Dragon de braise : il plane à quelques blocs du sol et crache des rafales de boules de feu.
   dragon_braise: {
@@ -592,7 +657,8 @@ export const ALL_TYPES = Object.keys(SPECIES);
 export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
 export const ELISE_TYPES = ALL_TYPES.filter((t) => SPECIES[t].elise);
 export const DRAGON_TYPES = ALL_TYPES.filter((t) => SPECIES[t].dragon);
-export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise && !SPECIES[t].dragon);
+export const IOANNA_TYPES = ALL_TYPES.filter((t) => SPECIES[t].ioanna);
+export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise && !SPECIES[t].dragon && !SPECIES[t].ioanna);
 /** Pièces d'armure en or : le groinard laisse en paix qui en porte au moins une. */
 export const GOLD_ARMOR = new Set(['casque_or', 'plastron_or', 'jambieres_or', 'bottes_or']);
 

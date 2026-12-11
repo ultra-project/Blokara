@@ -1,0 +1,55 @@
+{
+ "_comment": "Recettes de la dimension Ιωάννα : cadre du portail au sol et baguette à bulle qui l'ouvre.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "QAQ",
+    "ADA",
+    "QAQ"
+   ],
+   "key": {
+    "Q": "bloc_quartz",
+    "A": "eclat_amethyste",
+    "D": "diamant"
+   },
+   "result": {
+    "id": "cadre_ioanna",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "V",
+    "O",
+    "|"
+   ],
+   "key": {
+    "V": "verre_rose",
+    "O": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "baguette_bulle",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "NNN",
+    "NRN",
+    "NNN"
+   ],
+   "key": {
+    "N": "note_sifflee",
+    "R": "diamant"
+   },
+   "result": {
+    "id": "diamant_taille",
+    "count": 4
+   }
+  }
+ ],
+ "shapeless": [],
+ "smelting": []
+}

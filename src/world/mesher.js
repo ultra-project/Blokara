@@ -577,6 +577,21 @@ function computeBoxes(def, conn) {
       return orientAll(st.extended ? [B(0, 0, 0, 16, 12, 16)] : [B(0, 0, 0, 16, 12, 16), B(0, 12, 0, 16, 16, 16, 'face')], st.facing);
     case 'piston_head':
       return orientAll([B(0, 12, 0, 16, 16, 16, 'face'), B(6, -4, 6, 10, 12, 10, 'rod')], st.facing);
+    case 'socle':
+      // Socle de clé (Ιωάννα) : plinthe, marche, fût, chapiteau, plateau, berceau de la clé et quatre pinacles.
+      return [
+        B(0, 0, 0, 16, 3, 16), B(1, 3, 1, 15, 5, 15), B(3, 5, 3, 13, 11, 13), B(2, 11, 2, 14, 13, 14), B(1, 13, 1, 15, 15, 15),
+        B(5.5, 15, 5.5, 10.5, 16, 10.5),
+        B(1, 15, 1, 3, 16.5, 3), B(13, 15, 1, 15, 16.5, 3), B(1, 15, 13, 3, 16.5, 15), B(13, 15, 13, 15, 16.5, 15),
+      ];
+    case 'cadre_etoile':
+      // Cadre d'Ιωάννα : dalle de marbre et étoile à quatre branches serties en relief, rivets aux coins.
+      return [
+        B(0, 0, 0, 16, 13, 16),
+        B(6, 13, 6, 10, 16, 10), B(7, 13, 2, 9, 15, 14), B(2, 13, 7, 14, 15, 9), B(7.5, 13, 0.5, 8.5, 14, 15.5), B(0.5, 13, 7.5, 15.5, 14, 8.5),
+        B(4.5, 13, 4.5, 6, 14, 6), B(10, 13, 4.5, 11.5, 14, 6), B(4.5, 13, 10, 6, 14, 11.5), B(10, 13, 10, 11.5, 14, 11.5),
+        B(0, 13, 0, 1.5, 14, 1.5), B(14.5, 13, 0, 16, 14, 1.5), B(0, 13, 14.5, 1.5, 14, 16), B(14.5, 13, 14.5, 16, 14, 16),
+      ];
     default:
       return [B(0, 0, 0, 16, 16, 16)];
   }
@@ -918,6 +933,12 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
         : [x, y, z + k, x + 1, y, z + k, x + 1, y + 1, z + k, x, y + 1, z + k];
       const n = st.axis === 'z' ? [1, 0, 0] : [0, 0, 1];
       pushQuad(t, p, n[0], n[1], n[2], def.side, def.patternId, FACE_SIDE, null, 1, sky, blk, true);
+      return;
+    }
+    case 'portal_floor': {
+      // Portail au sol (Ιωάννα) : un plan horizontal aux trois quarts de la case, visible des deux côtés.
+      const yy = y + 0.75;
+      pushQuad(t, [x, yy, z + 1, x + 1, yy, z + 1, x + 1, yy, z, x, yy, z], 0, 1, 0, def.top, def.patternId, FACE_TOP, null, 1, sky, blk, true);
       return;
     }
     case 'cross': {
