@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { ioannaModels, animateIoanna } from './ioannaModels.js';
+import { abyssModels, animateAbyss } from './abyssModels.js';
 
 // --- Outils de peinture --------------------------------------------------------
 const rgb = (hex) => [(hex >> 16) & 255, (hex >> 8) & 255, hex & 255];
@@ -4732,6 +4733,8 @@ const DEFS = {
 };
 // Ιωάννα : créatures et projectiles (src/entity/ioannaModels.js).
 Object.assign(DEFS, ioannaModels({ rgb, mix, mul, hash, vnoise, eyes, glow, headPainter, legPainter, armPainter, person, quadAnimal, SKINS }));
+// Άβυσσος : créatures, corps du Léviathan et jet de pression (src/entity/abyssModels.js).
+Object.assign(DEFS, abyssModels({ rgb, mix, mul, hash, vnoise }));
 const cache = new Map();
 
 /** Espèces qui ont un modèle (tests). */
@@ -5483,6 +5486,6 @@ export function animateModel(model, s) {
       break;
     }
     default:
-      animateIoanna(model, s, P, swing, hit);
+      if (!animateIoanna(model, s, P, swing, hit)) animateAbyss(model, s, P, swing, hit);
   }
 }

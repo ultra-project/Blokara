@@ -19,11 +19,12 @@ import { SPECIES, SHEEP_COLORS, woolItem } from '../src/entity/species.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from '../src/world/structures/index.js';
 import { ELISE_LOOT_TABLES } from '../src/world/EliseGenerator.js';
 import { IOANNA_LOOT_TABLES } from '../src/world/IoannaGenerator.js';
+import { ABYSS_LOOT_TABLES } from '../src/world/AbyssGenerator.js';
 import { NETHER_LOOT_TABLES } from '../src/world/structures/nether/index.js';
 import { JOB_TRADES } from '../src/gameplay/commerce.js';
 import { TRIAL_REWARDS, TRIAL_REWARDS_FUNESTE, VAULT_LOOT, VAULT_LOOT_FUNESTE } from '../src/gameplay/epreuves.js';
 
-const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...IOANNA_LOOT_TABLES };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...IOANNA_LOOT_TABLES, ...ABYSS_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
 import { BREWING } from '../src/gameplay/potions.js';
 import { ARCHEO } from '../src/gameplay/objets.js';
@@ -91,7 +92,7 @@ function generatedBlocks() {
     }
   }
   const data = new Uint16Array(CHUNK_SIZE * CHUNK_SIZE * CHUNK_HEIGHT);
-  for (const [dim, n, spread] of [['surface', 400, 31], ['fournaise', 150, 19], ['elise', 100, 5], ['ioanna', 160, 4]]) {
+  for (const [dim, n, spread] of [['surface', 400, 31], ['fournaise', 150, 19], ['elise', 100, 5], ['ioanna', 160, 4], ['abysses', 220, 23]]) {
     const gen = createGenerator(dim, 12345);
     const side = Math.ceil(Math.sqrt(n));
     for (let i = 0; i < n; i++) {

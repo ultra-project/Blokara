@@ -440,3 +440,55 @@ export function canSpawnIoannaAt(reader, x, y, z, spec) {
   if (!canStandAt(reader, x, y, z, Math.min(spec.height, 4))) return false;
   return !!OPAQUE[reader.get(x, y - 1, z)];
 }
+
+// --- Άβυσσος ------------------------------------------------------------------------------------
+// Tout est sous l'eau : les créatures apparaissent en pleine eau (deux cases d'eau), à distance du joueur,
+// jamais dans la Cloche d'arrivée ni dans la Fosse du Léviathan. Le colosse dort au fond, la sirène
+// garde une ruine, le traqueur rôde surtout dans les eaux noires et les grottes.
+export const ABYSS_CIVIL_CAP = 10;
+export const ABYSS_HOSTILE_CAP = 6;
+export const ABYSS_COLOSSUS_CAP = 2;
+export const ABYSS_MIN_DIST = 20;
+export const ABYSS_MAX_DIST = 56;
+
+export const ABYSS_SPAWNS = {
+  abysses_cloche: { civil: [], hostile: [] },
+  abysses_plaine: { civil: [['meduse_royale', 30], ['raie', 20], ['calmar_luisant', 25]], hostile: [['traqueur', 30], ['colosse', 8], ['baudroie', 20]] },
+  abysses_coraux: { civil: [['meduse_royale', 45], ['poisson_tropical', 30], ['hippocampe', 10], ['calmar_luisant', 15]], hostile: [['baudroie', 1]] },
+  abysses_volcans: { civil: [['calmar_luisant', 1]], hostile: [['colosse', 10], ['baudroie', 20], ['traqueur', 10]] },
+  abysses_noir: { civil: [['calmar_luisant', 1]], hostile: [['traqueur', 60], ['colosse', 12], ['baudroie', 15]] },
+  abysses_cite: { civil: [['meduse_royale', 40], ['poisson_tropical', 20]], hostile: [['traqueur', 20], ['sirene_dechue', 6]] },
+  abysses_grottes: { civil: [['calmar_luisant', 1]], hostile: [['traqueur', 1]] },
+  abysses_fosse: { civil: [], hostile: [] },
+  abysses_ruines: { civil: [['meduse_royale', 1]], hostile: [['sirene_dechue', 60], ['traqueur', 15]] },
+};
+
+/** Espèce des abysses qui apparaît dans `biome` (null s'il n'y en a pas). */
+export function pickAbyssType(biome, hostile = false, rng = Math.random) {
+  const t = ABYSS_SPAWNS[biome];
+  if (!t) return null;
+  const list = hostile ? t.hostile : t.civil;
+  return list.length ? weighted(list, rng) : null;
+}
+
+/** Taille d'un groupe des abysses : [min, max]. */
+export function abyssGroupSize(type) {
+  switch (type) {
+    case 'poisson_tropical': return [3, 6];
+    case 'meduse_royale': return [1, 3];
+    case 'calmar_luisant': return [1, 2];
+    default: return [1, 1];
+  }
+}
+
+/** Une créature des abysses peut-elle apparaître en (x, y, z) ? De l'eau sur toute sa hauteur et sa largeur. */
+export function canSpawnAbyssAt(reader, x, y, z, spec) {
+  if (!reader.ready(x, z)) return false;
+  const h = Math.ceil(spec.height), r = Math.floor(spec.width / 2);
+  for (let dx = -r; dx <= r; dx++) {
+    for (let dz = -r; dz <= r; dz++) {
+      for (let dy = 0; dy <= h; dy++) if (IS_WATER[reader.get(x + dx, y + dy, z + dz)] !== 1) return false;
+    }
+  }
+  return true;
+}

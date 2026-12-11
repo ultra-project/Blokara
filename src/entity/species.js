@@ -519,6 +519,34 @@ export const SPECIES = {
     boss: true, diva: true, persists: true, modelScale: 2.55, knockbackResist: 0.9, melee: 8, attackInterval: 1.4,
     followRange: 48, xp: 260, safeFall: Infinity, fireImmune: true,
   },
+  // --- Άβυσσος : les abysses (src/world/AbyssGenerator.js, IA dans ai-abysses.js) ------------------
+  // `abysses` : n'apparaissent que là-bas. Toutes nagent (le monde est entièrement sous l'eau).
+  // Traqueur : il suit le joueur dans le noir, toujours dans son dos ; regardé, il recule et s'efface.
+  traqueur: {
+    hp: 36, width: 1.1, height: 0.9, speed: 1.6, runSpeed: 7.0, eye: 0.5, swims: true, category: 'water', hostile: true,
+    abysses: true, stalker: true, melee: 7, attackInterval: 1.6, followRange: 40, xp: 12,
+  },
+  // Méduse royale : immense cloche lumineuse qui dérive en pulsant ; ses filaments piquent et empoisonnent.
+  meduse_royale: {
+    hp: 14, width: 1.3, height: 1.9, speed: 0.35, runSpeed: 0.8, eye: 1.2, swims: true, category: 'water',
+    abysses: true, royalJelly: true, melee: 2, poisons: 4, attackInterval: 1.5,
+  },
+  // Colosse : monstre gigantesque endormi au fond ; on le réveille en l'approchant de trop près ou en le frappant.
+  colosse: {
+    hp: 220, width: 3.6, height: 2.6, speed: 0.9, runSpeed: 3.2, eye: 1.6, swims: true, category: 'water', hostile: true,
+    abysses: true, colossus: true, melee: 14, attackInterval: 2.2, knockbackResist: 0.95, persists: true, xp: 60, modelScale: 2,
+  },
+  // Sirène déchue : son chant attire le nageur vers les ruines piégées, puis elle montre son vrai visage.
+  sirene_dechue: {
+    hp: 26, width: 0.7, height: 1.9, speed: 1.4, runSpeed: 3.6, eye: 1.6, swims: true, category: 'water', hostile: true,
+    abysses: true, siren: true, melee: 5, attackInterval: 1.2, xp: 16,
+  },
+  // Le Léviathan : jamais d'apparition naturelle (Conque du Léviathan sur l'autel de la Fosse).
+  leviathan: {
+    hp: 640, width: 3.2, height: 2.6, speed: 3.0, runSpeed: 9.0, eye: 1.4, swims: true, category: 'water', hostile: true,
+    abysses: true, boss: true, leviathan: true, persists: true, knockbackResist: 1, melee: 12, attackInterval: 1.4,
+    followRange: 96, xp: 400, modelScale: 2.4,
+  },
   // --- Dragons (dimension à venir) ---------------------------------------------------------------
   // Dragon de braise : il plane à quelques blocs du sol et crache des rafales de boules de feu.
   dragon_braise: {
@@ -658,7 +686,8 @@ export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
 export const ELISE_TYPES = ALL_TYPES.filter((t) => SPECIES[t].elise);
 export const DRAGON_TYPES = ALL_TYPES.filter((t) => SPECIES[t].dragon);
 export const IOANNA_TYPES = ALL_TYPES.filter((t) => SPECIES[t].ioanna);
-export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise && !SPECIES[t].dragon && !SPECIES[t].ioanna);
+export const ABYSS_TYPES = ALL_TYPES.filter((t) => SPECIES[t].abysses);
+export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise && !SPECIES[t].dragon && !SPECIES[t].ioanna && !SPECIES[t].abysses);
 /** Pièces d'armure en or : le groinard laisse en paix qui en porte au moins une. */
 export const GOLD_ARMOR = new Set(['casque_or', 'plastron_or', 'jambieres_or', 'bottes_or']);
 

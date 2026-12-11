@@ -15,9 +15,11 @@ export const PAPER_BALL = { speed: 12, damage: 2, radius: 0.2 };
 /** Ιωάννα : larme du nuage en pleurs, croche de la Grande Diva (sans feu, comme la boulette). */
 export const TEAR = { speed: 13, damage: 3, radius: 0.2 };
 export const MUSIC_NOTE = { speed: 15, damage: 4, radius: 0.28 };
-const SOFT = { boulette: PAPER_BALL, larme: TEAR, note: MUSIC_NOTE };
-const SOFT_MODEL = { boulette: 'boulette_papier', larme: 'larme', note: 'note_musique' };
-const SOFT_PUFF = { boulette: 'paper', larme: 'larme', note: 'croche' };
+/** Άβυσσος : jet de pression craché par le Léviathan (eau comprimée, sans feu). */
+export const PRESSURE_JET = { speed: 16, damage: 6, radius: 0.4 };
+const SOFT = { boulette: PAPER_BALL, larme: TEAR, note: MUSIC_NOTE, jet: PRESSURE_JET };
+const SOFT_MODEL = { boulette: 'boulette_papier', larme: 'larme', note: 'note_musique', jet: 'jet_pression' };
+const SOFT_PUFF = { boulette: 'paper', larme: 'larme', note: 'croche', jet: 'bulle' };
 const LIFETIME = 6; // s
 
 export class Fireball {

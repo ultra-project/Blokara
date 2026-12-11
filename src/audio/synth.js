@@ -2176,3 +2176,86 @@ export function ioannaImpactSound(ctx, out, t) {
   }
   return 4;
 }
+
+// --- Άβυσσος (src/render/abyssFX.js) -------------------------------------------------------------
+
+/**
+ * Rugissement du Léviathan : un chant de baleine monstrueux (deux plaintes graves qui glissent l'une
+ * contre l'autre), un râle de bulles et un écho de cathédrale engloutie. `big` : celui de l'émergence.
+ */
+export function leviathanRoarSound(ctx, out, t, p = {}) {
+  const dur = p.big ? 3.4 : 2.2;
+  const tail = echo(ctx, out, t, 0.38, 0.55, dur + 2.5);
+  for (const [f0, fm, f1, type, q] of [[48, 96, 38, 'sawtooth', 3], [72, 128, 55, 'square', 4], [140, 240, 110, 'triangle', 6]]) {
+    const o = ctx.createOscillator();
+    o.type = type;
+    o.frequency.setValueAtTime(f0, t);
+    o.frequency.exponentialRampToValueAtTime(fm, t + dur * 0.35);
+    o.frequency.exponentialRampToValueAtTime(f1, t + dur);
+    o.start(t); o.stop(t + dur + 0.05);
+    const env = envASR(ctx, t, dur * 0.2, dur * 0.5, dur * 0.3, 0.32);
+    o.connect(filter(ctx, 'bandpass', f0 * 6, q)).connect(env);
+    o.connect(filter(ctx, 'lowpass', 420, 1)).connect(env);
+    env.connect(out); env.connect(tail);
+  }
+  const bp = filter(ctx, 'bandpass', 500, 2);
+  bp.frequency.setValueAtTime(260, t);
+  bp.frequency.linearRampToValueAtTime(900, t + dur * 0.4);
+  bp.frequency.linearRampToValueAtTime(200, t + dur);
+  noise(ctx, t, dur, 'brown').connect(bp).connect(envASR(ctx, t, 0.3, dur * 0.5, dur * 0.4, 0.5)).connect(tail);
+  for (let i = 0; i < 14; i++) {
+    const s = t + rand(0, dur), f = rand(300, 900);
+    sweepOsc(ctx, s, 'sine', f, f * 2.2, 0.08).connect(envAD(ctx, s, 0.004, 0.07, 0.1)).connect(out);
+  }
+  sweepOsc(ctx, t, 'sine', 55, 22, dur).connect(envAD(ctx, t, 0.01, dur, 0.9)).connect(out);
+  return dur + 2.5;
+}
+
+/** Chant d'une sirène déchue : voix pure, vibrato lent, trois notes qui descendent et se perdent dans l'écho. */
+export function sirenSongSound(ctx, out, t, p = {}) {
+  const base = 440 * Math.pow(2, ((p.step ?? 0) % 5) / 12);
+  const tail = echo(ctx, out, t, 0.31, 0.6, 3.2);
+  const notes = [1, 0.84, 0.75, 0.67];
+  notes.forEach((k, i) => {
+    const s = t + i * 0.42, f = base * k;
+    const o = ctx.createOscillator();
+    o.type = 'sine';
+    o.frequency.setValueAtTime(f * 1.01, s);
+    o.frequency.linearRampToValueAtTime(f, s + 0.12);
+    const lfo = ctx.createOscillator();
+    lfo.frequency.value = 5.2;
+    const depth = ctx.createGain();
+    depth.gain.value = f * 0.012;
+    lfo.connect(depth).connect(o.frequency);
+    o.start(s); o.stop(s + 0.6); lfo.start(s); lfo.stop(s + 0.6);
+    const env = envASR(ctx, s, 0.08, 0.3, 0.2, 0.22);
+    o.connect(env);
+    // Souffle de voix (formant « a »).
+    noise(ctx, s, 0.5).connect(filter(ctx, 'bandpass', f * 2, 12)).connect(envASR(ctx, s, 0.08, 0.25, 0.15, 0.05)).connect(env);
+    env.connect(out); env.connect(tail);
+  });
+  return 3.6;
+}
+
+/** Cri de la sirène qui se dévoile : glissando strident qui se brise en grésillement. */
+export function sirenScreamSound(ctx, out, t) {
+  const o = sweepOsc(ctx, t, 'sawtooth', 900, 2400, 0.25);
+  const o2 = sweepOsc(ctx, t + 0.2, 'sawtooth', 2400, 300, 0.7);
+  const env = envASR(ctx, t, 0.02, 0.6, 0.3, 0.22);
+  for (const [f, q] of [[1200, 4], [2600, 6]]) { o.connect(filter(ctx, 'bandpass', f, q)).connect(env); o2.connect(filter(ctx, 'bandpass', f, q)).connect(env); }
+  env.connect(out);
+  noise(ctx, t + 0.15, 0.8).connect(filter(ctx, 'highpass', 1800, 1)).connect(envAD(ctx, t + 0.15, 0.02, 0.7, 0.25)).connect(out);
+  return 1;
+}
+
+/** Grondement des abysses : la fosse qui tremble (émergence), le colosse qui s'éveille. */
+export function abyssRumbleSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 2.5;
+  noise(ctx, t, dur, 'brown').connect(filter(ctx, 'lowpass', 140, 1.5)).connect(envASR(ctx, t, dur * 0.4, dur * 0.3, dur * 0.3, 0.9)).connect(out);
+  sweepOsc(ctx, t, 'sine', 38, 26, dur).connect(envASR(ctx, t, dur * 0.3, dur * 0.4, dur * 0.3, 0.6)).connect(out);
+  for (let i = 0; i < 10; i++) {
+    const s = t + rand(0, dur), f = rand(150, 500);
+    sweepOsc(ctx, s, 'sine', f, f * 1.9, 0.1).connect(envAD(ctx, s, 0.005, 0.09, 0.08)).connect(out);
+  }
+  return dur + 0.1;
+}

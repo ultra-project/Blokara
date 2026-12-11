@@ -589,6 +589,7 @@ const DEATH_MESSAGES = {
   mob: ['Une créature t\'a eu', () => 'Les monstres sortent la nuit et dans le noir.'],
   projectile: ['Abattu par une flèche', () => 'Les squelettes tirent de loin : abrite-toi.'],
   foudre: ['Foudroyé', () => 'Pendant l\'orage, mieux vaut s\'abriter.'],
+  oursin: ['Piqué à mort par un oursin', () => 'Leurs piquants ne pardonnent pas : contourne-les.'],
 };
 const deathEl = document.getElementById('death');
 const pauseEl = document.getElementById('pause');
