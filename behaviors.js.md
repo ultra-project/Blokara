@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # behaviors.js
@@ -91,7 +91,7 @@ tags:
 - [[selectionBoxes()]] - `contains` [EXTRACTED]
 - [[selectionCache]] - `contains` [EXTRACTED]
 - [[setTicks]] - `contains` [EXTRACTED]
-- [[shapes_1]] - `contains` [EXTRACTED]
+- [[shapes]] - `contains` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -106,4 +106,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

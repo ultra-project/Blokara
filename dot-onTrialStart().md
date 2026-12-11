@@ -15,10 +15,10 @@ tags:
 - [[dot-burstCage()]] - `calls` [EXTRACTED]
 - [[dot-cagePoint()]] - `calls` [EXTRACTED]
 - [[dot-pop()_1]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[dot-squareWave()]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_11]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

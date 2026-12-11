@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "crafting.js"
+community: "bardes.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/bardesjs
 ---
 
 # SCUTE_REPAIR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bardes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

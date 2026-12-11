@@ -1,18 +1,24 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "survie.test.js"
-location: "L135"
+community: "shellBoxes.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/shellBoxesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[easeIn()]] - `calls` [EXTRACTED]
+- [[easeOutBack()_1]] - `calls` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

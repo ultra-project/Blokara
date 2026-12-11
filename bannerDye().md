@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "crafting.js"
+community: "stations.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/stationsjs
 ---
 
 # bannerDye()
@@ -16,4 +16,4 @@ tags:
 - [[loomOptions()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

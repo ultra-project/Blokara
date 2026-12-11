@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Throwables"
-location: "L43"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

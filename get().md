@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-ville.test.js"
 type: "code"
-community: "elise-ville.test.js"
+community: "EliseGenerator.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/EliseGeneratorjs
 ---
 
 # get()
@@ -17,4 +17,4 @@ tags:
 - [[elise-ville.test.js]] - `contains` [EXTRACTED]
 - [[topY()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

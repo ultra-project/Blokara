@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "survie.test.js"
-location: "L762"
+community: "InventoryScreen.js"
+location: "L773"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/InventoryScreenjs
 ---
 
 # .renderEnchant()
 
 ## Connections
-- [[dot-render()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[bookCost()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[isEnchantable()]] - `calls` [EXTRACTED]
 - [[offerRunes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

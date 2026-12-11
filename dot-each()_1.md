@@ -12,7 +12,7 @@ tags:
 # .each()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/texTile

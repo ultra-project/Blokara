@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "EnchantTables"
-location: "L320"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/Experience

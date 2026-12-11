@@ -1,23 +1,21 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "Hud.js"
-location: "L114"
+community: "mannequins.js"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/mannequinsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-setBar()]] - `calls` [EXTRACTED]
-- [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

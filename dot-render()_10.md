@@ -1,21 +1,34 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "keybinds.js"
-location: "L171"
+community: "InventoryScreen.js"
+location: "L651"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/InventoryScreenjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_140]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-start()_36]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-clickBeacon()]] - `calls` [EXTRACTED]
+- [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-renderBeacon()]] - `calls` [EXTRACTED]
+- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
+- [[dot-renderCursor()]] - `calls` [EXTRACTED]
+- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
+- [[dot-stationOptions()]] - `calls` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
+- [[slotInner()]] - `calls` [EXTRACTED]
+- [[stackSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -12,7 +12,7 @@ tags:
 # .surfaceBlock()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-isSnowyColumn()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]

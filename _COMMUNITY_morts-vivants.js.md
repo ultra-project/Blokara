@@ -36,9 +36,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_BLOCK]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[morts-vivants.js]] - degree 27, connects to 4 communities

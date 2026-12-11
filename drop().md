@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L101"
+community: "withState"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/withState
 ---
 
 # drop()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[swapHeld()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/withState

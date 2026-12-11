@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "portal.js"
+community: "ioanna.test.js"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/ioannatestjs
 ---
 
 # completeArrival()
@@ -21,4 +21,4 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[portalTypeOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

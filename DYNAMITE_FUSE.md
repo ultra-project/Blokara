@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "transport.test.js"
+community: "explosifs.test.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/explosifstestjs
 ---
 
 # DYNAMITE_FUSE
@@ -16,4 +16,4 @@ tags:
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

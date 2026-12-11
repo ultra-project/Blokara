@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-forget()]] - `calls` [EXTRACTED]
 - [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-remember()_1]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-remember()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SaveFilejs

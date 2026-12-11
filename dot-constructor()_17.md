@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "DiscFX"
-location: "L128"
+community: "introWater.js"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[shadedCube()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

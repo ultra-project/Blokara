@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-queue()]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SaveFilejs

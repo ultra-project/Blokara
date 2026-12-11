@@ -36,7 +36,7 @@ tags:
 - [[biomeAngle()]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[clamp01()_3]] - `contains` [EXTRACTED]
+- [[clamp01()]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[dimensions.js]] - `imports_from` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 - [[shrineTable()]] - `contains` [EXTRACTED]
-- [[smooth()_1]] - `contains` [EXTRACTED]
+- [[smooth()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

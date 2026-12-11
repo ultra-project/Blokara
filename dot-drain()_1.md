@@ -12,8 +12,8 @@ tags:
 # .drain()
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Experience

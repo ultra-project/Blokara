@@ -1,18 +1,18 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/weather.test.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "weather.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/weatherjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_2]] - `calls` [INFERRED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [INFERRED]
+- [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/weatherjs

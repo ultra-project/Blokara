@@ -8,15 +8,15 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-build()_3]] - code - src/audio/weatherSounds.js
-- [[dot-constructor()_46]] - code - src/audio/weatherSounds.js
+- [[dot-build()_5]] - code - src/audio/weatherSounds.js
+- [[dot-constructor()_45]] - code - src/audio/weatherSounds.js
 - [[dot-thunder()]] - code - src/audio/weatherSounds.js
-- [[dot-update()_14]] - code - src/audio/weatherSounds.js
+- [[dot-update()_21]] - code - src/audio/weatherSounds.js
 - [[WeatherAudio]] - code - src/audio/weatherSounds.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[patterBuffer()]] - code - src/audio/weatherSounds.js
 - [[shared()]] - code - src/audio/synth.js
-- [[smooth()_2]] - code - src/audio/weatherSounds.js
+- [[smooth()_6]] - code - src/audio/weatherSounds.js
 - [[thunderSound()]] - code - src/audio/weatherSounds.js
 - [[weatherSounds.js]] - code - src/audio/weatherSounds.js
 
@@ -29,10 +29,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_synth.js]]
-- 3 edges to [[_COMMUNITY_offline.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_frissons.js]]
-- 2 edges to [[_COMMUNITY_featuresvegetation.js]]
+- 2 edges to [[_COMMUNITY_offline.js]]
+- 2 edges to [[_COMMUNITY_filter]]
+- 2 edges to [[_COMMUNITY_weather.js]]
+- 1 edge to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
 - [[weatherSounds.js]] - degree 14, connects to 4 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "crafting.js"
-location: "L5"
+community: "blocs.test.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blocstestjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

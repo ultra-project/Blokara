@@ -1,21 +1,19 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Keybinds"
-location: "L115"
+community: "Blast.js"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Blastjs
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[dot-save()_1]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
-- [[defaultBindings()]] - `calls` [EXTRACTED]
+- [[dot-advance()]] - `calls` [INFERRED]
+- [[dot-constructor()_123]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Blastjs

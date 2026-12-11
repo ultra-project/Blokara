@@ -1,36 +1,26 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "spritePixels"
-location: "L256"
+community: "Player"
+location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/spritePixels
+  - community/Player
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[beetSprite()]] - `calls` [INFERRED]
-- [[blob()_1]] - `calls` [INFERRED]
-- [[carrotFrond()]] - `calls` [INFERRED]
-- [[carrotSprite()]] - `calls` [INFERRED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[curve()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[gourdLeaf()]] - `calls` [INFERRED]
-- [[gourdSprite()]] - `calls` [INFERRED]
-- [[itemSprite()]] - `calls` [INFERRED]
-- [[leaf()_1]] - `calls` [INFERRED]
-- [[leafBlade()_1]] - `calls` [INFERRED]
-- [[potatoSprite()]] - `calls` [INFERRED]
-- [[riceSprite()]] - `calls` [INFERRED]
-- [[sownSeeds()]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
-- [[wheatSprite()]] - `calls` [INFERRED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/INFERRED #community/Player

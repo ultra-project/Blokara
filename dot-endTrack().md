@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-playTrack()]] - `calls` [EXTRACTED]
-- [[dot-stop()_34]] - `calls` [EXTRACTED]
-- [[dot-update()_41]] - `calls` [EXTRACTED]
+- [[dot-stop()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

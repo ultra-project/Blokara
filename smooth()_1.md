@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L110"
+community: "offline.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/offlinejs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-getHeight()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[ambience.js]] - `contains` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

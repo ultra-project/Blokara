@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6c.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # creatures-lot6c.test.js
@@ -43,7 +43,7 @@ tags:
 - [[illageois.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_3]] - `contains` [EXTRACTED]
+- [[makeManager()_1]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
 - [[pendingFangs()]] - `imports` [EXTRACTED]
@@ -57,6 +57,6 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tickIllageois()]] - `imports` [EXTRACTED]
-- [[trample()_1]] - `imports` [EXTRACTED]
+- [[trample()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

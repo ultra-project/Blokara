@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "EntityManager.js"
+community: "findGround"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/findGround
 ---
 
 # canSpawnIoannaAt()
@@ -17,4 +17,4 @@ tags:
 - [[canStandAt()]] - `calls` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/findGround

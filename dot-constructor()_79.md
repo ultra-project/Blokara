@@ -1,17 +1,25 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "ai.js"
-location: "L784"
+community: "Player.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Playerjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_2]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

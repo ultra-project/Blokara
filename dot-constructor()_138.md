@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "audio.test.js"
-location: "L10"
+community: "ioannaPortalOpening.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

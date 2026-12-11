@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/recipeBook.js"
 type: "code"
-community: "InventoryScreen"
+community: "InventoryScreen.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/InventoryScreenjs
 ---
 
 # dropsItself()
@@ -17,4 +17,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[recipeBook.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "StationAnimations"
-location: "L1436"
+community: "ParticlePool"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/ParticlePool
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

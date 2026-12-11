@@ -1,12 +1,12 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/BLOCK
 ---
 
 # sacs-livres.test.js
@@ -52,4 +52,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

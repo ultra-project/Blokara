@@ -1,23 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Vehicle.js"
-location: "L1968"
+community: "Simulation"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Simulation
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[setAbsorbed()]] - `calls` [EXTRACTED]
+- [[dot-park()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Simulation

@@ -1,21 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "ai.js"
+location: "L539"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[heightOf()]] - `calls` [EXTRACTED]
+- [[widthOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/aijs

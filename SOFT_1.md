@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "Fireball.js"
-location: "L18"
+community: "blockIndex"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireballjs
+  - community/blockIndex
 ---
 
 # SOFT
 
 ## Connections
-- [[Fireball.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

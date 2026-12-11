@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mul"
+community: "blockTextures.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/blockTexturesjs
 ---
 
 # wrapV()
@@ -16,4 +16,4 @@ tags:
 - [[comb()]] - `calls` [EXTRACTED]
 - [[nearest()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

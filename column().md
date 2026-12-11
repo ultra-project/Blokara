@@ -1,12 +1,12 @@
 ---
 source_file: "tests/rampes.test.js"
 type: "code"
-community: "items.js"
+community: "blocs.test.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/blocstestjs
 ---
 
 # column()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

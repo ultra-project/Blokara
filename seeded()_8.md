@@ -1,18 +1,17 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "transport.test.js"
-location: "L36"
+community: "fire.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/firejs
 ---
 
 # seeded()
 
 ## Connections
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/firejs

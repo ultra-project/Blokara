@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "survie.test.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/survietestjs

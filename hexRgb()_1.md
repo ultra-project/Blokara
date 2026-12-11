@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "ioannaFX.js"
+community: "IoannaGenerator.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaFXjs
+  - community/IoannaGeneratorjs
 ---
 
 # hexRgb()
@@ -16,4 +16,4 @@ tags:
 - [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 - [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaFXjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.js"
+community: "passage.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/passagetestjs
 ---
 
 # passage.js
@@ -26,7 +26,7 @@ tags:
 - [[PEARL]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[def()_9]] - `contains` [EXTRACTED]
+- [[def()_6]] - `contains` [EXTRACTED]
 - [[destroy()_1]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[solidAt()_2]] - `contains` [EXTRACTED]
+- [[solidAt()_1]] - `contains` [EXTRACTED]
 - [[stepEye()]] - `contains` [EXTRACTED]
 - [[stepPearl()]] - `contains` [EXTRACTED]
 - [[teleport()]] - `contains` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickPassage()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

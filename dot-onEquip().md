@@ -12,7 +12,7 @@ tags:
 # .onEquip()
 
 ## Connections
-- [[dot-light()_2]] - `calls` [EXTRACTED]
+- [[dot-light()_3]] - `calls` [EXTRACTED]
 - [[MobArmorFX]] - `method` [EXTRACTED]
 - [[rnd()_7]] - `calls` [EXTRACTED]
 

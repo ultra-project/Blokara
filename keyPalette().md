@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/trialFX.js"
 type: "code"
-community: "trialFX.js"
+community: "particles.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/particlesjs
 ---
 
 # keyPalette()
@@ -15,4 +15,4 @@ tags:
 - [[keyVoxels()]] - `calls` [EXTRACTED]
 - [[trialFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

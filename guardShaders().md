@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "ItemEntity.js"
+community: "heldItem.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/heldItemjs
 ---
 
 # guardShaders()
 
 ## Connections
 - [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
-- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-init()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[lightStamp()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[ready()]] - `contains` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

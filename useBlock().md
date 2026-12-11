@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "useBlock"
+community: "crafting.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useBlock
+  - community/craftingjs
 ---
 
 # useBlock()
@@ -40,4 +40,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useBlock
+#graphify/code #graphify/EXTRACTED #community/craftingjs

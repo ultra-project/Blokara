@@ -1,28 +1,28 @@
 ---
 type: community
-members: 64
+members: 63
 ---
 
 # SaveFile.js
 
-**Members:** 64 nodes
+**Members:** 63 nodes
 
 ## Members
-- [[dot-active()_4]] - code - src/storage/SaveFile.js
+- [[dot-active()_2]] - code - src/storage/SaveFile.js
 - [[dot-afterSave()]] - code - src/storage/SaveFile.js
 - [[dot-allMetas()]] - code - src/storage/WorldStorage.js
 - [[dot-allow()]] - code - src/storage/SaveFile.js
 - [[dot-choose()]] - code - src/storage/SaveFile.js
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_75]] - code - src/storage/SaveFile.js
-- [[dot-constructor()_76]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_77]] - code - src/storage/SaveFile.js
+- [[dot-constructor()_78]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
-- [[dot-emit()_2]] - code - src/storage/SaveFile.js
+- [[dot-emit()_1]] - code - src/storage/SaveFile.js
 - [[dot-exportAll()]] - code - src/storage/WorldStorage.js
 - [[dot-fail()]] - code - src/storage/SaveFile.js
 - [[dot-forget()]] - code - src/storage/SaveFile.js
 - [[dot-importWorlds()]] - code - src/storage/WorldStorage.js
-- [[dot-init()]] - code - src/storage/SaveFile.js
+- [[dot-init()_1]] - code - src/storage/SaveFile.js
 - [[dot-linked()]] - code - src/storage/SaveFile.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js
@@ -30,13 +30,13 @@ members: 64
 - [[dot-loadChunk()]] - code - src/storage/WorldStorage.js
 - [[dot-loadMeta()]] - code - src/storage/WorldStorage.js
 - [[dot-name()]] - code - src/storage/SaveFile.js
-- [[dot-onChange()_2]] - code - src/storage/SaveFile.js
-- [[dot-open()_4]] - code - src/storage/WorldStorage.js
+- [[dot-onChange()_1]] - code - src/storage/SaveFile.js
+- [[dot-open()_5]] - code - src/storage/WorldStorage.js
 - [[dot-queue()]] - code - src/storage/SaveFile.js
 - [[dot-range()]] - code - src/storage/WorldStorage.js
-- [[dot-remember()_1]] - code - src/storage/SaveFile.js
-- [[dot-save()_3]] - code - src/storage/WorldStorage.js
-- [[dot-write()]] - code - src/storage/SaveFile.js
+- [[dot-remember()]] - code - src/storage/SaveFile.js
+- [[dot-save()_2]] - code - src/storage/WorldStorage.js
+- [[dot-write()_1]] - code - src/storage/SaveFile.js
 - [[dot-writeOnce()]] - code - src/storage/SaveFile.js
 - [[PICKER_TYPES]] - code - src/storage/SaveFile.js
 - [[SAVE_FILE_EXTENSION]] - code - src/storage/saveFormat.js
@@ -68,7 +68,6 @@ members: 64
 - [[saveFile_1]] - code - src/storage/SaveFile.js
 - [[saveFileWorker.js]] - code - src/storage/saveFileWorker.js
 - [[saveFormat.js]] - code - src/storage/saveFormat.js
-- [[title]] - code - src/main.js
 - [[unpackSave()]] - code - src/storage/saveFormat.js
 - [[worldStamp()]] - code - src/storage/saveFormat.js
 - [[worldsToImport()]] - code - src/storage/saveFormat.js
@@ -81,16 +80,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_world.test.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
 - 8 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_frame]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
 
 ## Top bridge nodes
-- [[fichier-sauvegarde.test.js]] - degree 16, connects to 3 communities
 - [[SaveFile.js]] - degree 19, connects to 2 communities
 - [[WorldStorage]] - degree 16, connects to 2 communities
-- [[title]] - degree 3, connects to 2 communities
+- [[fichier-sauvegarde.test.js]] - degree 16, connects to 2 communities
 - [[SaveFile]] - degree 19, connects to 1 community
+- [[mergeIntoBrowser()]] - degree 9, connects to 1 community

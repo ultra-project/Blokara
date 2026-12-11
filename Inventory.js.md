@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "transport.test.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/itemsjs
 ---
 
 # Inventory.js
@@ -31,4 +31,4 @@ tags:
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

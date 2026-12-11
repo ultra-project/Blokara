@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "BannerCloth"
-location: "L175"
+community: "WorkbenchAnimations"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/WorkbenchAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-fibers()]] - `calls` [EXTRACTED]
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[rowsAt()]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

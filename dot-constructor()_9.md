@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "introWater.js"
-location: "L20"
+community: "frame"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/frame
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/frame

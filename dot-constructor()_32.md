@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "survie.test.js"
-location: "L62"
+community: "heldItem.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/heldItemjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

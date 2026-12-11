@@ -1,17 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L21"
+community: "BLOCK"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/BLOCK
 ---
 
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_13]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

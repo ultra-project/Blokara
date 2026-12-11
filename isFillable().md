@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portal.js"
+community: "ioanna.test.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/ioannatestjs
 ---
 
 # isFillable()
@@ -17,4 +17,4 @@ tags:
 - [[isAnyPortal()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

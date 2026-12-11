@@ -1,21 +1,19 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L8"
+community: "IoannaGenerator.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/IoannaGeneratorjs
 ---
 
 # mix()
 
 ## Connections
-- [[clamp()]] - `calls` [EXTRACTED]
-- [[drawBlackRose()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

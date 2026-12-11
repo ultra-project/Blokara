@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Body"
-location: "L20"
+community: "WorkbenchAnimations"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/WorkbenchAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

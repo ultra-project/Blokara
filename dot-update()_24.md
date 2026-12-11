@@ -1,23 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/survietestjs

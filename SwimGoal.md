@@ -12,11 +12,11 @@ tags:
 # SwimGoal
 
 ## Connections
-- [[dot-canContinue()_26]] - `method` [EXTRACTED]
-- [[dot-canStart()_32]] - `method` [EXTRACTED]
-- [[dot-constructor()_114]] - `method` [EXTRACTED]
+- [[dot-canContinue()_24]] - `method` [EXTRACTED]
+- [[dot-canStart()_31]] - `method` [EXTRACTED]
+- [[dot-constructor()_117]] - `method` [EXTRACTED]
 - [[dot-pick()_6]] - `method` [EXTRACTED]
-- [[dot-tick()_46]] - `method` [EXTRACTED]
+- [[dot-tick()_47]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[LaserGoal]] - `inherits` [EXTRACTED]
 - [[LurkGoal]] - `inherits` [EXTRACTED]

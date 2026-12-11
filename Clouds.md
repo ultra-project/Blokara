@@ -12,8 +12,8 @@ tags:
 # Clouds
 
 ## Connections
-- [[dot-constructor()_143]] - `method` [EXTRACTED]
-- [[dot-update()_46]] - `method` [EXTRACTED]
+- [[dot-constructor()_118]] - `method` [EXTRACTED]
+- [[dot-update()_40]] - `method` [EXTRACTED]
 - [[Clouds.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

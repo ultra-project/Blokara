@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L304"
+community: "getItem"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/getItem
 ---
 
 # .tick()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

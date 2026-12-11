@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L78"
+community: "AchievementsView.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/AchievementsViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

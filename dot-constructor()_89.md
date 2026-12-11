@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "StationAnimations"
-location: "L351"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

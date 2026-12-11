@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "blocks.js"
+community: "illageois.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/illageoisjs
 ---
 
 # MAX_VEXES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[illageois.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/illageoisjs

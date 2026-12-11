@@ -1,17 +1,17 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "crafting.js"
-location: "L6"
+community: "BLOCK"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/BLOCK
 ---
 
 # addEventListener()
 
 ## Connections
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

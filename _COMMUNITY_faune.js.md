@@ -33,8 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_items.js]]
 - 4 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_merveilles.js]]
 - 3 edges to [[_COMMUNITY_morts-vivants.js]]
@@ -42,8 +41,10 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_commerce.js]]
 - 3 edges to [[_COMMUNITY_ioanna.test.js]]
 - 3 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_potions-lot10.test.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_illageois.js]]
+- 2 edges to [[_COMMUNITY_bardes.js]]
+- 2 edges to [[_COMMUNITY_potionEffects.js]]
 - 2 edges to [[_COMMUNITY_profondeurs.js]]
 
 ## Top bridge nodes

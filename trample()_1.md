@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/illageois.js"
+source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "blocks.js"
-location: "L126"
+community: "simulation-hooks.js"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/simulation-hooksjs
 ---
 
 # trample()
 
 ## Connections
-- [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
-- [[illageois.js]] - `contains` [EXTRACTED]
-- [[tickIllageois()]] - `calls` [EXTRACTED]
+- [[simulation-hooks.js]] - `contains` [EXTRACTED]
+- [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

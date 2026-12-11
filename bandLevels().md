@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/discFX.js"
 type: "code"
-community: "DiscFX"
+community: "discFX.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/discFXjs
 ---
 
 # bandLevels()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_37]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

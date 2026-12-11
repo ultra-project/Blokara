@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "survie.test.js"
-location: "L792"
+community: "InventoryScreen.js"
+location: "L803"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/InventoryScreenjs
 ---
 
 # .clickEnchant()
@@ -19,4 +19,4 @@ tags:
 - [[bookCost()]] - `calls` [EXTRACTED]
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

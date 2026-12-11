@@ -12,14 +12,14 @@ tags:
 # Structures
 
 ## Connections
-- [[dot-blocksTree()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_117]] - `calls` [EXTRACTED]
-- [[dot-constructor()_30]] - `method` [EXTRACTED]
-- [[dot-find()]] - `method` [EXTRACTED]
-- [[dot-place()_1]] - `method` [EXTRACTED]
-- [[dot-plan()]] - `method` [EXTRACTED]
-- [[dot-plansIn()]] - `method` [EXTRACTED]
+- [[dot-blocksTree()_1]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_137]] - `calls` [EXTRACTED]
+- [[dot-constructor()_26]] - `method` [EXTRACTED]
+- [[dot-find()_1]] - `method` [EXTRACTED]
+- [[dot-place()_3]] - `method` [EXTRACTED]
+- [[dot-plan()_1]] - `method` [EXTRACTED]
+- [[dot-plansIn()_1]] - `method` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]
 

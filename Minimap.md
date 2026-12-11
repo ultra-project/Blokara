@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-applySize()]] - `method` [EXTRACTED]
-- [[dot-constructor()_61]] - `method` [EXTRACTED]
+- [[dot-constructor()_55]] - `method` [EXTRACTED]
 - [[dot-prune()]] - `method` [EXTRACTED]
 - [[dot-setEnabled()]] - `method` [EXTRACTED]
 - [[dot-startYFor()]] - `method` [EXTRACTED]
 - [[dot-tile()]] - `method` [EXTRACTED]
 - [[dot-toggleSize()]] - `method` [EXTRACTED]
-- [[dot-update()_16]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[Minimap.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

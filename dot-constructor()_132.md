@@ -1,17 +1,24 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "t"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[leatherTexture()_1]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/t

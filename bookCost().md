@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "crafting.js"
+community: "InventoryScreen.js"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/InventoryScreenjs
 ---
 
 # bookCost()
@@ -19,4 +19,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

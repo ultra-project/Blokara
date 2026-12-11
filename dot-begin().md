@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ChaseGoal"
+community: "buildGoals"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/buildGoals
 ---
 
 # .begin()
 
 ## Connections
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-tick()_42]] - `calls` [EXTRACTED]
 - [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

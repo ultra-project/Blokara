@@ -12,7 +12,7 @@ tags:
 # slotInner()
 
 ## Connections
-- [[dot-render()_1]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
 - [[dot-renderCursor()]] - `calls` [EXTRACTED]
 - [[dot-renderHotbar()]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]

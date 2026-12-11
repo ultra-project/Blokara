@@ -1,12 +1,12 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "BLOCK"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/BLOCK
 ---
 
 # COLORS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sacs-livres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

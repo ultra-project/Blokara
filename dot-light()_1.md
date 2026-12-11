@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "ElytraFX"
-location: "L24"
+community: "WeaponFX"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/WeaponFX
 ---
 
 # .light()
 
 ## Connections
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[dot-onHit()]] - `calls` [EXTRACTED]
+- [[dot-onRiptide()]] - `calls` [EXTRACTED]
+- [[dot-onSmash()]] - `calls` [EXTRACTED]
+- [[dot-onThrow()]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

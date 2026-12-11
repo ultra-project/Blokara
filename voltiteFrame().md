@@ -12,7 +12,7 @@ tags:
 # voltiteFrame()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]

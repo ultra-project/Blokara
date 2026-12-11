@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Fireball.js"
-location: "L122"
+community: "Fireball"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireballjs
+  - community/Fireball
 ---
 
 # .detach()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

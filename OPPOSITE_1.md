@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "mobilier.js"
-location: "L133"
+community: "simulation.js"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/simulationjs
 ---
 
 # OPPOSITE
 
 ## Connections
-- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
-- [[fire.js]] - `imports` [EXTRACTED]
-- [[fonctionnels.js]] - `imports` [EXTRACTED]
-- [[gameplayepreuves.js]] - `imports` [EXTRACTED]
-- [[gameplayvegetation.js]] - `imports` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[mobilier.js]] - `imports` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/simulationjs

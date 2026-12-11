@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "transport.test.js"
+community: "explosifs.test.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/explosifstestjs
 ---
 
 # setup()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_13]] - `calls` [EXTRACTED]
-- [[seeded()_8]] - `calls` [EXTRACTED]
+- [[makeWorld()_9]] - `calls` [EXTRACTED]
+- [[seeded()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

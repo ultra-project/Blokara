@@ -1,21 +1,20 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "trident.js"
-location: "L85"
+community: "Achievements"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Achievements
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-giveBack()]] - `calls` [EXTRACTED]
-- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[canChannel()]] - `calls` [EXTRACTED]
-- [[tridentDamage()]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()_4]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

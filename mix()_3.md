@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/ioannaVoxels.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "ioannaFX.js"
-location: "L24"
+community: "tridentModel.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaFXjs
+  - community/tridentModeljs
 ---
 
 # mix()
 
 ## Connections
-- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
-- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
-- [[wandVoxelGeometry()]] - `calls` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaFXjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

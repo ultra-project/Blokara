@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L301"
+community: "bannerPatterns.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/bannerPatternsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

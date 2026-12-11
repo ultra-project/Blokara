@@ -12,7 +12,7 @@ tags:
 # ropePoints()
 
 ## Connections
-- [[dot-update()_48]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[leashes.js]] - `contains` [EXTRACTED]
 

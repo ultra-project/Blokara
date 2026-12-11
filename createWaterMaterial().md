@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/WaterMaterial.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "TerrainMaterial.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/TerrainMaterialjs
 ---
 
 # createWaterMaterial()
 
 ## Connections
-- [[dot-constructor()_51]] - `calls` [EXTRACTED]
+- [[dot-constructor()_131]] - `calls` [EXTRACTED]
 - [[WaterMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[water.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

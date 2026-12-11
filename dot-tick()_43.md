@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
 community: "buildGoals"
-location: "L158"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/buildGoals

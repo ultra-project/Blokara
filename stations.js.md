@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "crafting.js"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/stationsjs
 ---
 
 # stations.js
@@ -22,10 +22,10 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[ITEM_PATTERNS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
-- [[MATERIALS_1]] - `contains` [EXTRACTED]
+- [[MATERIALS]] - `contains` [EXTRACTED]
 - [[MAX_LAYERS]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES]] - `imports` [EXTRACTED]
+- [[RECIPES_1]] - `imports` [EXTRACTED]
 - [[STATIONS]] - `contains` [EXTRACTED]
 - [[TRIMS]] - `imports` [EXTRACTED]
 - [[TRIM_MATERIALS]] - `imports` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

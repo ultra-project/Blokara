@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "DiscFX"
-location: "L23"
+community: "weather.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/weatherjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-restore()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[weather.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/weatherjs

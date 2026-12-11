@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "asie.test.js"
+community: "treePlacement.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/treePlacementjs
 ---
 
 # placeTrees()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[growTree()]] - `calls` [EXTRACTED]
 - [[treeAt()]] - `calls` [EXTRACTED]
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/treePlacementjs

@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portal.js"
+community: "ioanna.test.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/ioannatestjs
 ---
 
 # openFrame()
 
 ## Connections
 - [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_52]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
 - [[fillFloor()]] - `calls` [EXTRACTED]
 - [[fillFrame()]] - `calls` [EXTRACTED]
 - [[findFrame()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

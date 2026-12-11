@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/armorTrims.js"
 type: "code"
-community: "armorModel.js"
+community: "stations.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/stationsjs
 ---
 
 # TRIM_MATERIALS
@@ -17,4 +17,4 @@ tags:
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

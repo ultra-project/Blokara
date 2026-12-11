@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[EntityManager.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_6]] - `contains` [EXTRACTED]
+- [[addEventListener()_5]] - `contains` [EXTRACTED]
 - [[bardes.js]] - `dynamic_import` [EXTRACTED]
 - [[crafting.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[mobArmorModel.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[setup()_5]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `contains` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 

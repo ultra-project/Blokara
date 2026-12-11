@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/treePlacement.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "asie.test.js"
-location: "L87"
+community: "blockIndex"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blockIndex
 ---
 
 # SCRATCH
 
 ## Connections
-- [[treePlacement.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ensureRenderer()]] - `indirect_call` [INFERRED]
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[dot-getA()]] - `calls` [EXTRACTED]
 - [[dot-set()_4]] - `calls` [EXTRACTED]
 - [[dot-setA()]] - `calls` [EXTRACTED]

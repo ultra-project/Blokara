@@ -17,7 +17,7 @@ tags:
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 - [[grain()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sampleFace

@@ -1,19 +1,21 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "Experience"
-location: "L46"
+community: "PoleSlideFX"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/PoleSlideFX
 ---
 
 # .add()
 
 ## Connections
-- [[dot-drain()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-heatBand()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-spark()_2]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_18]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

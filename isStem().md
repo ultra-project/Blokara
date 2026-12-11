@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.js"
+community: "passage.test.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/passagetestjs
 ---
 
 # isStem()
 
 ## Connections
-- [[def()_9]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[growLyrette()]] - `calls` [EXTRACTED]
 - [[lyretteHolds()]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

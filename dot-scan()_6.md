@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "Mannequins"
-location: "L220"
+community: "TrialFX"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/TrialFX
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-dispose()_12]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_50]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[isMannequin()_1]] - `calls` [EXTRACTED]
+- [[dot-drop()_2]] - `calls` [EXTRACTED]
+- [[dot-syncGlow()]] - `calls` [EXTRACTED]
+- [[dot-syncMini()]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/TrialFX

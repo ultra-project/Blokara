@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "BannerCloth"
-location: "L44"
+community: "EnchantTables"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/EnchantTables
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

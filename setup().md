@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "transport.test.js"
+community: "explosifs.test.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/explosifstestjs
 ---
 
 # setup()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_12]] - `calls` [EXTRACTED]
-- [[seeded()_7]] - `calls` [EXTRACTED]
+- [[makeWorld()_8]] - `calls` [EXTRACTED]
+- [[seeded()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

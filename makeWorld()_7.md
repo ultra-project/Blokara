@@ -1,17 +1,17 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "mannequin.test.js"
-location: "L22"
+community: "items.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/itemsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

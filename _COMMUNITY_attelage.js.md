@@ -9,13 +9,13 @@ members: 28
 
 ## Members
 - [[dot-close()_10]] - code - src/ui/NameTagEditor.js
-- [[dot-constructor()_145]] - code - src/render/leashes.js
-- [[dot-constructor()_146]] - code - src/ui/NameTagEditor.js
+- [[dot-constructor()_144]] - code - src/render/leashes.js
+- [[dot-constructor()_145]] - code - src/ui/NameTagEditor.js
 - [[dot-isOpen()_8]] - code - src/ui/NameTagEditor.js
 - [[dot-onClose()_6]] - code - src/ui/NameTagEditor.js
 - [[dot-open()_10]] - code - src/ui/NameTagEditor.js
 - [[dot-put()]] - code - src/render/leashes.js
-- [[dot-update()_48]] - code - src/render/leashes.js
+- [[dot-update()_52]] - code - src/render/leashes.js
 - [[KNOT]] - code - src/render/leashes.js
 - [[LEASH_BREAK]] - code - src/gameplay/attelage.js
 - [[LEASH_SLACK]] - code - src/gameplay/attelage.js
@@ -28,9 +28,9 @@ members: 28
 - [[attelage.js]] - code - src/gameplay/attelage.js
 - [[canLeash()]] - code - src/gameplay/attelage.js
 - [[collarPoint()]] - code - src/gameplay/attelage.js
-- [[consume()_3]] - code - src/gameplay/attelage.js
-- [[creative()_1]] - code - src/gameplay/attelage.js
-- [[drop()_1]] - code - src/gameplay/attelage.js
+- [[consume()_4]] - code - src/gameplay/attelage.js
+- [[creative()_2]] - code - src/gameplay/attelage.js
+- [[drop()_2]] - code - src/gameplay/attelage.js
 - [[holderPoint()]] - code - src/gameplay/attelage.js
 - [[leashes.js]] - code - src/render/leashes.js
 - [[ropePoints()]] - code - src/render/leashes.js
@@ -45,20 +45,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_transport.test.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_BLOCK]]
 - 4 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_t]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_harness.js]]
 
 ## Top bridge nodes
-- [[attelage.js]] - degree 26, connects to 7 communities
+- [[attelage.js]] - degree 26, connects to 6 communities
 - [[leashes.js]] - degree 12, connects to 3 communities
 - [[NameTagEditor.js]] - degree 6, connects to 2 communities
 - [[NameTagEditor]] - degree 7, connects to 1 community
-- [[dot-update()_48]] - degree 6, connects to 1 community
+- [[dot-update()_52]] - degree 6, connects to 1 community

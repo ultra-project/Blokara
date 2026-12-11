@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHostiles"
+community: "findGround"
 location: "L1663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHostiles
+  - community/findGround
 ---
 
 # .spawnShoal()
@@ -22,4 +22,4 @@ tags:
 - [[herdSize()]] - `calls` [EXTRACTED]
 - [[pickWaterType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHostiles
+#graphify/code #graphify/EXTRACTED #community/findGround

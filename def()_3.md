@@ -1,18 +1,24 @@
 ---
-source_file: "src/gameplay/objets.js"
+source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocks.js"
-location: "L13"
+community: "blocs.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blocstestjs
 ---
 
 # def()
 
 ## Connections
-- [[brush()]] - `calls` [EXTRACTED]
-- [[objets.js]] - `contains` [EXTRACTED]
+- [[absorbWater()]] - `calls` [EXTRACTED]
+- [[axeResult()]] - `calls` [EXTRACTED]
+- [[blocs.js]] - `contains` [EXTRACTED]
+- [[chainBox()]] - `calls` [EXTRACTED]
+- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[phareActive()]] - `calls` [EXTRACTED]
+- [[swapBase()]] - `calls` [EXTRACTED]
+- [[waxResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

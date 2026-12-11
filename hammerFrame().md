@@ -12,7 +12,7 @@ tags:
 # hammerFrame()
 
 ## Connections
-- [[dot-start()_26]] - `calls` [EXTRACTED]
+- [[dot-start()_3]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[hammerBoxes()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]

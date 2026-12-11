@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "AchievementToast"
-location: "L93"
+community: "BarterGoal"
+location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementToast
+  - community/BarterGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[BarterGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementToast
+#graphify/code #graphify/EXTRACTED #community/BarterGoal

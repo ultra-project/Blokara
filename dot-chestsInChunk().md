@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaGenerator"
+community: "IoannaGenerator.js"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/IoannaGeneratorjs
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
 - [[dot-shrineBase()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

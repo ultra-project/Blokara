@@ -1,22 +1,22 @@
 ---
 source_file: "src/items/patternIcons.js"
 type: "code"
-community: "patternIcons.js"
+community: "bannerPatterns.js"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patternIconsjs
+  - community/bannerPatternsjs
 ---
 
 # overlayTrimIcon()
 
 ## Connections
-- [[hexRGB()_2]] - `calls` [EXTRACTED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[hexRGB()_3]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]
 - [[trimAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patternIconsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

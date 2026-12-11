@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "DiscFX"
-location: "L179"
+community: "Tutorial"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/Tutorial
 ---
 
 # .active()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/Tutorial

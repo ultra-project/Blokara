@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "gameplay/epreuves.js"
+community: "obtention.test.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/obtentiontestjs
 ---
 
 # trialReward()
@@ -17,4 +17,4 @@ tags:
 - [[rollTable()_1]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

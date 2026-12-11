@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "trees.js"
+community: "blocks.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/blocksjs
 ---
 
 # SOFT
@@ -15,4 +15,4 @@ tags:
 - [[saplings.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

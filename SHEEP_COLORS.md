@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "survie.test.js"
+community: "obtention.test.js"
 location: "L576"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/obtentiontestjs
 ---
 
 # SHEEP_COLORS
@@ -15,4 +15,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

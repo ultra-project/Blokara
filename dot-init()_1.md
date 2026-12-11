@@ -1,20 +1,22 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L25"
+community: "SaveFile.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/SaveFilejs
 ---
 
 # .init()
 
 ## Connections
-- [[dot-prepare()_1]] - `calls` [EXTRACTED]
-- [[dot-show()_2]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[guardShaders()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-fail()]] - `calls` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[dot-queue()]] - `calls` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
+- [[idb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

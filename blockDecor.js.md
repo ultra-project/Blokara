@@ -27,7 +27,7 @@ tags:
 - [[rng()_2]] - `contains` [EXTRACTED]
 - [[signCanvas()]] - `contains` [EXTRACTED]
 - [[texCache]] - `contains` [EXTRACTED]
-- [[texture()_1]] - `contains` [EXTRACTED]
+- [[texture()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

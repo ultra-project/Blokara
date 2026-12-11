@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "ioannaFX.js"
+community: "IoannaGenerator.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaFXjs
+  - community/IoannaGeneratorjs
 ---
 
 # cache
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ioannaVoxels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaFXjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

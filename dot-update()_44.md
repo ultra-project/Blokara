@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "Player"
-location: "L287"
+community: "Blast.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Blastjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-advance()]] - `calls` [EXTRACTED]
+- [[Blast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Blastjs

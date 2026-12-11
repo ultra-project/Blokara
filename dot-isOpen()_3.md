@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Menus.js"
+community: "Sheet"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Sheet
 ---
 
 # .isOpen()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Sheet

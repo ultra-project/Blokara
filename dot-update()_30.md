@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "Weather"
-location: "L294"
+community: "balise.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/balisejs
 ---
 
 # .update()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/balisejs

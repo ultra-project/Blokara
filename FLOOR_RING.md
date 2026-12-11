@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "ioannaPortalOpening.js"
+community: "ioanna.test.js"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/ioannatestjs
 ---
 
 # FLOOR_RING
@@ -16,4 +16,4 @@ tags:
 - [[ioannaPortalOpening.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

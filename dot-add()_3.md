@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "frame"
-location: "L15"
+community: "LightEngine"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/LightEngine
 ---
 
 # .add()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-stitch()]] - `calls` [INFERRED]
+- [[MiniWorld]] - `method` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[tunnelWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/LightEngine

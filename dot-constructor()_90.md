@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "portalOpening.js"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/portalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

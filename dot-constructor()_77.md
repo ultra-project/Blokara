@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/storage/SaveFile.js"
 type: "code"
-community: "balise.js"
-location: "L148"
+community: "SaveFile.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/SaveFilejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[SaveFile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/SaveFilejs

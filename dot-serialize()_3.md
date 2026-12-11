@@ -1,20 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: ".serialize"
-location: "L1240"
+community: "Mob"
+location: "L1174"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/serialize
+  - graphify/EXTRACTED
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[dot-serialize()_1]] - `calls` [INFERRED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/serialize
+#graphify/code #graphify/EXTRACTED #community/Mob

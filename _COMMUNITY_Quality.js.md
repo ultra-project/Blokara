@@ -1,20 +1,19 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Quality.js
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_7]] - code - src/render/Quality.js
+- [[dot-constructor()_15]] - code - src/render/Quality.js
 - [[dot-level()]] - code - src/render/Quality.js
 - [[dot-reset()]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
 - [[dot-step()_1]] - code - src/render/Quality.js
-- [[dot-tick()]] - code - src/render/Quality.js
-- [[QUALITY_IDS]] - code - src/render/Quality.js
+- [[dot-tick()_4]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js
 - [[QualityGovernor]] - code - src/render/Quality.js
@@ -28,7 +27,7 @@ members: 21
 - [[quality.test.js]] - code - tests/quality.test.js
 - [[qualityLevel()]] - code - src/main.js
 - [[renderDistanceFor()]] - code - src/render/Quality.js
-- [[run()]] - code - tests/quality.test.js
+- [[run()_11]] - code - tests/quality.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_frame]]
+- 12 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_frame]]
 - 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_featuresvegetation.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_weather.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
-- [[options_1]] - degree 8, connects to 3 communities
 - [[Quality.js]] - degree 11, connects to 2 communities
+- [[options_1]] - degree 8, connects to 2 communities
 - [[applyQuality()]] - degree 6, connects to 2 communities
 - [[qualityLevel()]] - degree 6, connects to 2 communities
 - [[levelById()]] - degree 6, connects to 2 communities

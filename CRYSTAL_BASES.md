@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.js"
+community: "passage.test.js"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/passagetestjs
 ---
 
 # CRYSTAL_BASES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[passage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

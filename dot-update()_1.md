@@ -1,22 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: ".tick"
-location: "L182"
+community: "BlockAnimations"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/BlockAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-tick()_2]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 - [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

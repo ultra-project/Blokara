@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "chestAnimations.js"
+community: "Spring"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/Spring
 ---
 
 # isRummaged()
 
 ## Connections
-- [[dot-constructor()_141]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Spring

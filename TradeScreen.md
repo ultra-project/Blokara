@@ -12,12 +12,12 @@ tags:
 # TradeScreen
 
 ## Connections
-- [[dot-close()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_39]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_34]] - `method` [EXTRACTED]
 - [[dot-isOpen()_1]] - `method` [EXTRACTED]
-- [[dot-onClose()_2]] - `method` [EXTRACTED]
-- [[dot-open()_2]] - `method` [EXTRACTED]
-- [[dot-render()_2]] - `method` [EXTRACTED]
+- [[dot-onClose()_1]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `method` [EXTRACTED]
+- [[dot-render()_4]] - `method` [EXTRACTED]
 - [[dot-trade()]] - `method` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

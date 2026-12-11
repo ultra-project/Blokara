@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-chip()]] - `calls` [EXTRACTED]
 - [[dot-lepismeOut()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
 - [[dot-vehicleBreak()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lightAt

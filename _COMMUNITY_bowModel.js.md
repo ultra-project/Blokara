@@ -8,10 +8,10 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[COLORS_1]] - code - src/player/bowModel.js
+- [[COLORS]] - code - src/player/bowModel.js
 - [[DRAW_LENGTH]] - code - src/player/bowModel.js
 - [[bowModel.js]] - code - src/player/bowModel.js
-- [[box()_1]] - code - src/player/bowModel.js
+- [[box()]] - code - src/player/bowModel.js
 - [[buildBow()]] - code - src/player/bowModel.js
 - [[limbBend()]] - code - src/player/weaponAnim.js
 - [[limbPoints()]] - code - src/player/bowModel.js
@@ -30,8 +30,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_weaponAnim.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[bowModel.js]] - degree 11, connects to 3 communities

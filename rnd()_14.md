@@ -1,24 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Mannequins"
-location: "L31"
+community: "discFX.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/discFXjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-clank()]] - `calls` [EXTRACTED]
-- [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
-- [[dot-onUndress()]] - `calls` [EXTRACTED]
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/discFXjs

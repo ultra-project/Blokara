@@ -1,12 +1,12 @@
 ---
 source_file: "tests/motifs-ornements.test.js"
 type: "code"
-community: "crafting.js"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/stationsjs
 ---
 
 # motifs-ornements.test.js
@@ -27,4 +27,4 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

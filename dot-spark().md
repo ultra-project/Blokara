@@ -12,14 +12,14 @@ tags:
 # .spark()
 
 ## Connections
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
 - [[dot-fireSpread()]] - `calls` [EXTRACTED]
 - [[dot-furnaceTick()]] - `calls` [EXTRACTED]
-- [[dot-ignite()]] - `calls` [EXTRACTED]
+- [[dot-ignite()_1]] - `calls` [EXTRACTED]
 - [[dot-rocketTrail()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[dot-wheelSparks()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

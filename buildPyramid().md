@@ -1,18 +1,18 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "crafting.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/craftingjs
 ---
 
 # buildPyramid()
 
 ## Connections
 - [[balise.test.js]] - `contains` [EXTRACTED]
-- [[num()_4]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

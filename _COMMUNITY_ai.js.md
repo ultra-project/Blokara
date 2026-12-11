@@ -1,63 +1,39 @@
 ---
 type: community
-members: 51
+members: 27
 ---
 
 # ai.js
 
-**Members:** 51 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-canContinue()_12]] - code - src/entity/ai.js
-- [[dot-canContinue()_13]] - code - src/entity/ai.js
-- [[dot-canContinue()_14]] - code - src/entity/ai-inventees.js
-- [[dot-canContinue()_15]] - code - src/entity/ai.js
-- [[dot-canContinue()_16]] - code - src/entity/ai.js
-- [[dot-canStart()_15]] - code - src/entity/ai.js
-- [[dot-canStart()_16]] - code - src/entity/ai.js
-- [[dot-canStart()_17]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_18]] - code - src/entity/ai.js
-- [[dot-canStart()_19]] - code - src/entity/ai.js
-- [[dot-constructor()_79]] - code - src/entity/ai.js
-- [[dot-constructor()_80]] - code - src/entity/ai.js
-- [[dot-constructor()_81]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_82]] - code - src/entity/ai.js
-- [[dot-constructor()_83]] - code - src/entity/ai.js
-- [[dot-pick()_5]] - code - src/entity/ai.js
-- [[dot-pickIdle()]] - code - src/entity/ai.js
-- [[dot-pickIdle()_1]] - code - src/entity/ai.js
-- [[dot-ring()]] - code - src/entity/ai-inventees.js
-- [[dot-start()_16]] - code - src/entity/ai.js
-- [[dot-start()_17]] - code - src/entity/ai.js
-- [[dot-start()_18]] - code - src/entity/ai-inventees.js
-- [[dot-start()_19]] - code - src/entity/ai.js
-- [[dot-stop()_14]] - code - src/entity/ai.js
-- [[dot-stop()_15]] - code - src/entity/ai.js
-- [[dot-stop()_16]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_17]] - code - src/entity/ai.js
-- [[dot-stop()_18]] - code - src/entity/ai.js
-- [[dot-tick()_24]] - code - src/entity/ai.js
-- [[dot-tick()_25]] - code - src/entity/ai.js
-- [[dot-tick()_26]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_27]] - code - src/entity/ai.js
-- [[dot-tick()_28]] - code - src/entity/ai.js
-- [[dot-tick()_29]] - code - src/entity/ai.js
+- [[dot-canContinue()_29]] - code - src/entity/ai.js
+- [[dot-canStart()_36]] - code - src/entity/ai.js
+- [[dot-constructor()_148]] - code - src/entity/ai.js
+- [[dot-stop()_34]] - code - src/entity/ai.js
+- [[dot-tick()_55]] - code - src/entity/ai.js
+- [[dot-tick()_56]] - code - src/entity/ai.js
+- [[DIRS_3]] - code - src/entity/pathfinding.js
+- [[DIRS4_1]] - code - src/entity/blockReader.js
 - [[FUGITIVE_REST]] - code - src/entity/ai.js
 - [[FUGITIVE_RUN]] - code - src/entity/ai.js
-- [[GhastGoal]] - code - src/entity/ai.js
-- [[HoverGoal]] - code - src/entity/ai.js
-- [[LOOK]] - code - src/entity/ai.js
-- [[MOVE]] - code - src/entity/ai.js
+- [[IS_LAVA]] - code - src/entity/blockReader.js
+- [[IS_WATER_1]] - code - src/entity/blockReader.js
+- [[LAVA]] - code - src/entity/blockReader.js
+- [[LIQUID]] - code - src/entity/blockReader.js
 - [[OPAQUE]] - code - src/entity/blockReader.js
-- [[PaperGoal]] - code - src/entity/ai.js
+- [[SOLID_1]] - code - src/entity/blockReader.js
 - [[SlimeGoal]] - code - src/entity/ai.js
-- [[SwoopGoal]] - code - src/entity/ai-inventees.js
-- [[ai-inventees.js]] - code - src/entity/ai-inventees.js
+- [[WATER_1]] - code - src/entity/blockReader.js
 - [[ai.js]] - code - src/entity/ai.js
-- [[airBox()]] - code - src/entity/ai.js
-- [[carryItems()]] - code - src/entity/ai-inventees.js
-- [[floorBelow()]] - code - src/entity/ai.js
+- [[blockReader.js]] - code - src/entity/blockReader.js
+- [[blockTop()]] - code - src/entity/blockReader.js
+- [[classify()]] - code - src/entity/pathfinding.js
+- [[findPath()]] - code - src/entity/pathfinding.js
+- [[floorOffset()]] - code - src/entity/pathfinding.js
 - [[heightOf()]] - code - src/entity/ai.js
+- [[pathfinding.js]] - code - src/entity/pathfinding.js
 - [[widthOf()]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -68,34 +44,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_buildGoals]]
-- 13 edges to [[_COMMUNITY_Mob.js]]
-- 12 edges to [[_COMMUNITY_Goal]]
-- 7 edges to [[_COMMUNITY_ChaseGoal]]
-- 7 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 5 edges to [[_COMMUNITY_ai-profondeurs.js]]
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 16 edges to [[_COMMUNITY_Mob.js]]
+- 15 edges to [[_COMMUNITY_EntityManager.js]]
+- 14 edges to [[_COMMUNITY_items.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_Goal]]
+- 6 edges to [[_COMMUNITY_buildGoals]]
+- 5 edges to [[_COMMUNITY_Blast.js]]
+- 4 edges to [[_COMMUNITY_airBox]]
 - 4 edges to [[_COMMUNITY_profondeurs.js]]
+- 4 edges to [[_COMMUNITY_Vehicle.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_Mob]]
 - 3 edges to [[_COMMUNITY_AvoidPlayerGoal]]
-- 3 edges to [[_COMMUNITY_LucineGoal]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_FugitiveGoal]]
+- 2 edges to [[_COMMUNITY_BarterGoal]]
+- 2 edges to [[_COMMUNITY_trident.js]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
+- 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
 - 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
+- 1 edge to [[_COMMUNITY_GhastGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
-- 1 edge to [[_COMMUNITY_IdleLookGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_CounselGoal]]
+- 1 edge to [[_COMMUNITY_findGround]]
 - 1 edge to [[_COMMUNITY_ai-ioanna.js]]
+- 1 edge to [[_COMMUNITY_ai-merveilles.js]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_merveilles.js]]
 
 ## Top bridge nodes
-- [[ai.js]] - degree 63, connects to 22 communities
-- [[ai-inventees.js]] - degree 15, connects to 5 communities
-- [[GhastGoal]] - degree 11, connects to 3 communities
-- [[HoverGoal]] - degree 11, connects to 3 communities
-- [[SwoopGoal]] - degree 11, connects to 3 communities
+- [[ai.js]] - degree 63, connects to 27 communities
+- [[blockReader.js]] - degree 36, connects to 11 communities
+- [[SOLID_1]] - degree 13, connects to 7 communities
+- [[blockTop()]] - degree 9, connects to 5 communities
+- [[LIQUID]] - degree 7, connects to 4 communities

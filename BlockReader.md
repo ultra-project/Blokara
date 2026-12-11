@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "BlockReader"
+community: "Blast.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Blastjs
 ---
 
 # BlockReader
@@ -15,15 +15,15 @@ tags:
 - [[dot-_load()]] - `method` [EXTRACTED]
 - [[dot-blockLight()]] - `method` [EXTRACTED]
 - [[dot-columnSky()]] - `method` [EXTRACTED]
-- [[dot-constructor()_21]] - `calls` [EXTRACTED]
-- [[dot-constructor()_5]] - `calls` [EXTRACTED]
-- [[dot-constructor()_22]] - `method` [EXTRACTED]
+- [[dot-constructor()_122]] - `calls` [EXTRACTED]
+- [[dot-constructor()_102]] - `calls` [EXTRACTED]
+- [[dot-constructor()_123]] - `method` [EXTRACTED]
 - [[dot-exposedToSky()]] - `method` [EXTRACTED]
 - [[dot-fallbackSkyLight()]] - `method` [EXTRACTED]
-- [[dot-get()]] - `method` [EXTRACTED]
+- [[dot-get()_4]] - `method` [EXTRACTED]
 - [[dot-liquid()]] - `method` [EXTRACTED]
 - [[dot-ready()]] - `method` [EXTRACTED]
-- [[dot-reset()_2]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `method` [EXTRACTED]
 - [[dot-skyLight()]] - `method` [EXTRACTED]
 - [[dot-solid()]] - `method` [EXTRACTED]
 - [[dot-top()]] - `method` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[blockReader.js]] - `contains` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Blastjs

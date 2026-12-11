@@ -1,24 +1,18 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "World"
-location: "L22"
+community: "getItem"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
+- [[makeManager()_12]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/getItem

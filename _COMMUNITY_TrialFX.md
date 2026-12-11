@@ -28,8 +28,8 @@ members: 33
 - [[dot-onWake()]] - code - src/render/trialFX.js
 - [[dot-pool()_1]] - code - src/render/trialFX.js
 - [[dot-pop()_1]] - code - src/render/trialFX.js
-- [[dot-scan()_4]] - code - src/render/trialFX.js
-- [[dot-sq()_1]] - code - src/render/trialFX.js
+- [[dot-scan()_6]] - code - src/render/trialFX.js
+- [[dot-sq()_2]] - code - src/render/trialFX.js
 - [[dot-squareWave()]] - code - src/render/trialFX.js
 - [[dot-stepComet()]] - code - src/render/trialFX.js
 - [[dot-stepUnlock()]] - code - src/render/trialFX.js
@@ -37,10 +37,10 @@ members: 33
 - [[dot-syncGlow()]] - code - src/render/trialFX.js
 - [[dot-syncMini()]] - code - src/render/trialFX.js
 - [[dot-tint()]] - code - src/render/trialFX.js
-- [[dot-update()_37]] - code - src/render/trialFX.js
-- [[dot-warmObjects()_10]] - code - src/render/trialFX.js
+- [[dot-update()_47]] - code - src/render/trialFX.js
+- [[dot-warmObjects()_12]] - code - src/render/trialFX.js
 - [[TrialFX]] - code - src/render/trialFX.js
-- [[rnd()_11]] - code - src/render/trialFX.js
+- [[rnd()_16]] - code - src/render/trialFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,11 +50,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_trialFX.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[TrialFX]] - degree 34, connects to 2 communities
-- [[rnd()_11]] - degree 12, connects to 1 community
+- [[rnd()_16]] - degree 12, connects to 1 community
 - [[dot-syncMini()]] - degree 3, connects to 1 community

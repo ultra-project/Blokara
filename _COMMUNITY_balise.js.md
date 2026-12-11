@@ -10,9 +10,9 @@ members: 63
 ## Members
 - [[dot-activate()]] - code - src/render/beaconBeams.js
 - [[dot-ambient()]] - code - src/render/beaconBeams.js
-- [[dot-buildRig()]] - code - src/render/beaconBeams.js
-- [[dot-burst()_3]] - code - src/render/beaconBeams.js
-- [[dot-constructor()_77]] - code - src/render/beaconBeams.js
+- [[dot-buildRig()_1]] - code - src/render/beaconBeams.js
+- [[dot-burst()_1]] - code - src/render/beaconBeams.js
+- [[dot-constructor()_76]] - code - src/render/beaconBeams.js
 - [[dot-deactivate()]] - code - src/render/beaconBeams.js
 - [[dot-launchRing()]] - code - src/render/beaconBeams.js
 - [[dot-powerUp()]] - code - src/render/beaconBeams.js
@@ -21,10 +21,10 @@ members: 63
 - [[dot-shard()]] - code - src/render/beaconBeams.js
 - [[dot-suck()]] - code - src/render/beaconBeams.js
 - [[dot-tierSparks()]] - code - src/render/beaconBeams.js
-- [[dot-update()_22]] - code - src/render/beaconBeams.js
-- [[dot-updateRig()]] - code - src/render/beaconBeams.js
+- [[dot-update()_30]] - code - src/render/beaconBeams.js
+- [[dot-updateRig()_1]] - code - src/render/beaconBeams.js
 - [[dot-updateShards()]] - code - src/render/beaconBeams.js
-- [[dot-warmObjects()_4]] - code - src/render/beaconBeams.js
+- [[dot-warmObjects()_7]] - code - src/render/beaconBeams.js
 - [[BeaconBeams]] - code - src/render/beaconBeams.js
 - [[COLLAPSE_TIME]] - code - src/render/beaconBeams.js
 - [[COLUMN]] - code - src/render/beaconBeams.js
@@ -42,7 +42,7 @@ members: 63
 - [[SCAN_SECONDS]] - code - src/gameplay/balise.js
 - [[SECONDARY]] - code - src/gameplay/balise.js
 - [[TRACK_DISTANCE]] - code - src/gameplay/balise.js
-- [[WHITE_1]] - code - src/gameplay/balise.js
+- [[WHITE]] - code - src/gameplay/balise.js
 - [[balise.js]] - code - src/gameplay/balise.js
 - [[beaconBeams.js]] - code - src/render/beaconBeams.js
 - [[beaconEffects()]] - code - src/gameplay/balise.js
@@ -58,14 +58,14 @@ members: 63
 - [[effectSeconds()]] - code - src/gameplay/balise.js
 - [[frameMaterial()]] - code - src/render/beaconBeams.js
 - [[inRange()]] - code - src/gameplay/balise.js
-- [[keyOf()_1]] - code - src/gameplay/balise.js
+- [[keyOf()]] - code - src/gameplay/balise.js
 - [[letsBeamThrough()]] - code - src/gameplay/balise.js
 - [[litBeacons()]] - code - src/gameplay/balise.js
 - [[powersFor()]] - code - src/gameplay/balise.js
 - [[pulseBeacon()]] - code - src/gameplay/balise.js
 - [[pyramidLevel()]] - code - src/gameplay/balise.js
 - [[refreshBeacon()]] - code - src/gameplay/balise.js
-- [[rnd()_9]] - code - src/render/beaconBeams.js
+- [[rnd()_10]] - code - src/render/beaconBeams.js
 - [[tickBeacons()]] - code - src/gameplay/balise.js
 - [[tintOf()]] - code - src/gameplay/balise.js
 - [[tracked]] - code - src/gameplay/balise.js
@@ -80,20 +80,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_potions-lot10.test.js]]
-- 8 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 11 edges to [[_COMMUNITY_crafting.js]]
+- 11 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[balise.js]] - degree 40, connects to 6 communities
 - [[beaconBeams.js]] - degree 26, connects to 4 communities
 - [[tickBeacons()]] - degree 8, connects to 3 communities
-- [[chooseBeaconPowers()]] - degree 7, connects to 3 communities
-- [[beaconRange()]] - degree 5, connects to 3 communities
+- [[chooseBeaconPowers()]] - degree 7, connects to 2 communities
+- [[beaconRange()]] - degree 5, connects to 2 communities

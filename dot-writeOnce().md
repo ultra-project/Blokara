@@ -12,7 +12,7 @@ tags:
 # .writeOnce()
 
 ## Connections
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 - [[localSnapshot()]] - `calls` [EXTRACTED]
 - [[packBrowserSaves()]] - `calls` [EXTRACTED]

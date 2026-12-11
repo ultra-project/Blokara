@@ -46,8 +46,8 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_keybinds.js]]
 - 2 edges to [[_COMMUNITY_Keybinds]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_frissons.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_frissons.js]]
 
 ## Top bridge nodes
 - [[Options.js]] - degree 22, connects to 6 communities

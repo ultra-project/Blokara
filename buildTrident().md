@@ -15,7 +15,7 @@ tags:
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `indirect_call` [INFERRED]
-- [[material()_1]] - `calls` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/heldItemjs

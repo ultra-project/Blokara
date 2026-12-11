@@ -12,7 +12,7 @@ tags:
 # paperTexture()
 
 ## Connections
-- [[dot-constructor()_133]] - `calls` [EXTRACTED]
+- [[dot-constructor()_132]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `contains` [EXTRACTED]
 - [[rng()_7]] - `calls` [EXTRACTED]
 

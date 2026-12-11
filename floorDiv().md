@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: ".cityColumn"
+community: "EliseCity.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cityColumn
+  - community/EliseCityjs
 ---
 
 # floorDiv()
@@ -16,4 +16,4 @@ tags:
 - [[districtOf()]] - `calls` [EXTRACTED]
 - [[streetColumn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cityColumn
+#graphify/code #graphify/EXTRACTED #community/EliseCityjs

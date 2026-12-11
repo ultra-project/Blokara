@@ -12,8 +12,8 @@ tags:
 # .mixLava()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_6]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ChaseGoal"
+community: "buildGoals"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/buildGoals
 ---
 
 # FANG_COOLDOWN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ai-illageois.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

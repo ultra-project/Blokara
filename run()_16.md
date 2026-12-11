@@ -1,12 +1,12 @@
 ---
 source_file: "tests/passage.test.js"
 type: "code"
-community: "passage.js"
+community: "passage.test.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/passagetestjs
 ---
 
 # run()
@@ -15,4 +15,4 @@ tags:
 - [[passage.test.js]] - `contains` [EXTRACTED]
 - [[tickPassage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

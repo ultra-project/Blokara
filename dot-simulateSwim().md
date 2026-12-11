@@ -12,7 +12,7 @@ tags:
 # .simulateSwim()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-simulate()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 

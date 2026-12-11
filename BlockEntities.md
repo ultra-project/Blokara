@@ -1,25 +1,25 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "Chunk"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Chunk
 ---
 
 # BlockEntities
 
 ## Connections
-- [[dot-constructor()_149]] - `method` [EXTRACTED]
+- [[dot-constructor()_139]] - `method` [EXTRACTED]
 - [[dot-ensure()]] - `method` [EXTRACTED]
 - [[dot-get()_7]] - `method` [EXTRACTED]
-- [[dot-key()_1]] - `method` [EXTRACTED]
-- [[dot-remove()]] - `method` [EXTRACTED]
-- [[dot-restore()_8]] - `method` [EXTRACTED]
-- [[dot-serialize()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_57]] - `method` [EXTRACTED]
+- [[dot-key()]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `method` [EXTRACTED]
+- [[dot-restore()_7]] - `method` [EXTRACTED]
+- [[dot-serialize()_7]] - `method` [EXTRACTED]
+- [[dot-tick()_33]] - `method` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[alambic-events.test.js]] - `imports` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
@@ -29,10 +29,10 @@ tags:
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeWorld()_17]] - `calls` [EXTRACTED]
+- [[makeManager()_3]] - `calls` [EXTRACTED]
 - [[makeWorld()_18]] - `calls` [EXTRACTED]
-- [[makeWorld()_21]] - `calls` [EXTRACTED]
+- [[makeWorld()_19]] - `calls` [EXTRACTED]
+- [[makeWorld()_22]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Chunk

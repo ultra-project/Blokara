@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.js"
+community: "passage.test.js"
 location: "L207"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/passagejs
+  - community/passagetestjs
 ---
 
 # FULL()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[passage.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/passagejs
+#graphify/code #graphify/INFERRED #community/passagetestjs

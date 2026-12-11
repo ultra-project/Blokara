@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
+community: "findGround"
 location: "L1765"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/findGround
 ---
 
 # .spawnNether()
@@ -15,7 +15,7 @@ tags:
 - [[dot-biomeAt()]] - `calls` [EXTRACTED]
 - [[dot-countCategory()]] - `calls` [EXTRACTED]
 - [[dot-occupied()]] - `calls` [EXTRACTED]
-- [[dot-structuresAt()]] - `calls` [EXTRACTED]
+- [[dot-structuresAt()_1]] - `calls` [EXTRACTED]
 - [[dot-trySpawn()]] - `calls` [EXTRACTED]
 - [[dot-updateSpawning()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[netherGroupSize()]] - `calls` [EXTRACTED]
 - [[pickNetherType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/findGround

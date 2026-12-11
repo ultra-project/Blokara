@@ -12,8 +12,8 @@ tags:
 # .shade()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/texTile

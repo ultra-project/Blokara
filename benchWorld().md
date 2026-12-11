@@ -1,12 +1,12 @@
 ---
 source_file: "tests/etabli.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "withState"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/withState
 ---
 
 # benchWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[etabli.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/withState

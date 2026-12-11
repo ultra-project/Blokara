@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "DiscFX"
-location: "L105"
+community: "explosionFX.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/explosionFXjs
 ---
 
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_103]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

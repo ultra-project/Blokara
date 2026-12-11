@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mul"
+community: "blockTextures.js"
 location: "L581"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/blockTexturesjs
 ---
 
 # deadCoral()
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mix()_5]] - `calls` [EXTRACTED]
+- [[mul()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

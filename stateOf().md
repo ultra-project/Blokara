@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # stateOf()
 
 ## Connections
-- [[dot-start()_15]] - `calls` [EXTRACTED]
+- [[dot-start()_37]] - `calls` [EXTRACTED]
 - [[addCompost()]] - `calls` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

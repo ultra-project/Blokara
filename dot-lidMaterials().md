@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 - [[shellPixel()]] - `calls` [EXTRACTED]
 - [[tex()]] - `calls` [EXTRACTED]

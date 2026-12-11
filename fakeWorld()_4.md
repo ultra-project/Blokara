@@ -1,17 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/coffres.test.js"
 type: "code"
-community: "blocks.js"
-location: "L23"
+community: "chestAnimations.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/chestAnimationsjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[coffres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

@@ -1,21 +1,23 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "TrialFX"
-location: "L113"
+community: "bannerPatterns.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/bannerPatternsjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-drop()_2]] - `calls` [EXTRACTED]
-- [[dot-syncGlow()]] - `calls` [EXTRACTED]
-- [[dot-syncMini()]] - `calls` [EXTRACTED]
-- [[dot-update()_37]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-dispose()_6]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[dot-onPlace()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

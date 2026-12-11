@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-faceTo()]] - `calls` [EXTRACTED]
-- [[dot-later()]] - `calls` [EXTRACTED]
+- [[dot-later()_1]] - `calls` [EXTRACTED]
 - [[dot-onBrew()]] - `calls` [EXTRACTED]
-- [[dot-show()_5]] - `calls` [EXTRACTED]
-- [[dot-spawn()_2]] - `calls` [EXTRACTED]
+- [[dot-show()_3]] - `calls` [EXTRACTED]
+- [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
 - [[glyphCubes()]] - `calls` [EXTRACTED]
 - [[hexRgb()_4]] - `calls` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

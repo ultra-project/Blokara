@@ -1,23 +1,23 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "features/vegetation.js"
+community: "asie.js"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/asiejs
 ---
 
 # BIOMES
 
 ## Connections
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
-- [[Weather.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[biomes.js]] - `contains` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
-- [[weather.js_1]] - `imports` [EXTRACTED]
+- [[weather.js]] - `imports` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/asiejs

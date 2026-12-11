@@ -12,7 +12,7 @@ tags:
 # cheneGrand()
 
 ## Connections
-- [[blob()]] - `calls` [EXTRACTED]
+- [[blob()_1]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[trees.js]] - `indirect_call` [INFERRED]
 

@@ -1,40 +1,66 @@
 ---
 type: community
-members: 27
+members: 53
 ---
 
 # ioanna.test.js
 
-**Members:** 27 nodes
+**Members:** 53 nodes
 
 ## Members
 - [[BRIGHT_2]] - code - tests/ioanna.test.js
 - [[DIMENSIONS]] - code - src/world/dimensions.js
 - [[EX_LESSONS]] - code - src/gameplay/ioanna.js
+- [[F]] - code - tests/portalOpening.test.js
 - [[FILLED]] - code - src/gameplay/ioanna.js
+- [[FLOOR_RING]] - code - src/gameplay/portal.js
 - [[IOANNA_BIOMES]] - code - src/world/IoannaGenerator.js
-- [[IOANNA_SPAWNS]] - code - src/entity/spawning.js
-- [[IOANNA_TIMES]] - code - src/render/ioannaPortalOpening.js
-- [[SCENE_Y]] - code - src/world/IoannaGenerator.js
-- [[SOCLES]] - code - src/world/IoannaGenerator.js
+- [[MAX_INNER]] - code - src/gameplay/portal.js
+- [[MIN_H]] - code - src/gameplay/portal.js
+- [[MIN_W]] - code - src/gameplay/portal.js
+- [[PORTAL_TYPES]] - code - src/gameplay/portal.js
 - [[STAGE_CENTER]] - code - src/gameplay/ioanna.js
 - [[SUMMON_TICKS]] - code - src/gameplay/ioanna.js
+- [[buildFloorPortal()]] - code - src/gameplay/portal.js
+- [[buildPortal()]] - code - src/gameplay/portal.js
+- [[buildPortalInner()]] - code - src/gameplay/portal.js
 - [[clearSocles()]] - code - src/gameplay/ioanna.js
+- [[completeArrival()]] - code - src/main.js
+- [[fakeWorld()_1]] - code - tests/portalOpening.test.js
+- [[fillFloor()]] - code - src/gameplay/portal.js
+- [[fillFrame()]] - code - src/gameplay/portal.js
 - [[filledSocles()]] - code - src/gameplay/ioanna.js
+- [[findFloorFrameFromBlock()]] - code - src/gameplay/portal.js
+- [[findFrame()]] - code - src/gameplay/portal.js
+- [[findNearbyPortal()]] - code - src/gameplay/portal.js
+- [[findPortalSite()]] - code - src/gameplay/portal.js
+- [[floorFrameAround()]] - code - src/gameplay/portal.js
+- [[floorFrameAt()]] - code - src/gameplay/portal.js
 - [[ioanna.js]] - code - src/gameplay/ioanna.js
 - [[ioanna.test.js]] - code - tests/ioanna.test.js
+- [[isAnyPortal()]] - code - src/gameplay/portal.js
+- [[isFillable()]] - code - src/gameplay/portal.js
+- [[lightByPlayer()]] - code - src/gameplay/portal.js
+- [[lightFloorByPlayer()]] - code - src/gameplay/portal.js
 - [[listen()_4]] - code - tests/ioanna.test.js
-- [[makeManager()_14]] - code - tests/ioanna.test.js
-- [[makeWorld()_23]] - code - tests/ioanna.test.js
+- [[makeWorld()_11]] - code - tests/ioanna.test.js
+- [[openFrame()]] - code - src/gameplay/portal.js
 - [[placeKey()]] - code - src/gameplay/ioanna.js
+- [[portal.js]] - code - src/gameplay/portal.js
+- [[portalOpening.test.js]] - code - tests/portalOpening.test.js
+- [[portalTypeOf()]] - code - src/gameplay/portal.js
+- [[registerNeighborUpdate()]] - code - src/world/behaviors.js
 - [[resetIoanna()]] - code - src/gameplay/ioanna.js
-- [[say()_2]] - code - src/gameplay/ioanna.js
-- [[seeded()_10]] - code - tests/ioanna.test.js
+- [[run()_15]] - code - tests/portalOpening.test.js
+- [[say()]] - code - src/gameplay/ioanna.js
+- [[scene()]] - code - tests/portalOpening.test.js
+- [[setPortalOpener()]] - code - src/gameplay/portal.js
 - [[socleAt()]] - code - src/gameplay/ioanna.js
 - [[socleNum()]] - code - src/gameplay/ioanna.js
 - [[summonState()]] - code - src/gameplay/ioanna.js
 - [[tickIoanna()]] - code - src/gameplay/ioanna.js
 - [[tickLeaving()]] - code - src/gameplay/ioanna.js
+- [[tryLight()]] - code - src/gameplay/portal.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,33 +70,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_BLOCK]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 8 edges to [[_COMMUNITY_IoannaGenerator.js]]
-- 6 edges to [[_COMMUNITY_ioannaFX.js]]
-- 5 edges to [[_COMMUNITY_portal.js]]
+- 19 edges to [[_COMMUNITY_withState]]
+- 17 edges to [[_COMMUNITY_portalOpening.js]]
+- 17 edges to [[_COMMUNITY_items.js]]
+- 14 edges to [[_COMMUNITY_IoannaGenerator.js]]
+- 14 edges to [[_COMMUNITY_BLOCK]]
+- 13 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_main.js]]
+- 8 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 4 edges to [[_COMMUNITY_Experience]]
 - 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 4 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 3 edges to [[_COMMUNITY_transport.test.js]]
 - 3 edges to [[_COMMUNITY_t]]
 - 3 edges to [[_COMMUNITY_faune.js]]
 - 3 edges to [[_COMMUNITY_ai-ioanna.js]]
 - 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_IoannaGenerator]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_ParticleSystem]]
+- 1 edge to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_passage.test.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_potions-lot10.test.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
 
 ## Top bridge nodes
-- [[ioanna.test.js]] - degree 75, connects to 19 communities
+- [[ioanna.test.js]] - degree 75, connects to 13 communities
+- [[portalOpening.test.js]] - degree 29, connects to 7 communities
+- [[portal.js]] - degree 41, connects to 6 communities
 - [[ioanna.js]] - degree 31, connects to 5 communities
-- [[SOCLES]] - degree 5, connects to 3 communities
-- [[makeManager()_14]] - degree 4, connects to 2 communities
-- [[SCENE_Y]] - degree 4, connects to 2 communities
+- [[registerNeighborUpdate()]] - degree 6, connects to 5 communities

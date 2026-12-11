@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-groundAt()]] - `calls` [EXTRACTED]
-- [[dot-light()]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
 - [[WeaponFX]] - `method` [EXTRACTED]
 - [[rnd()_5]] - `calls` [EXTRACTED]
 

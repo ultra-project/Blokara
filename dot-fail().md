@@ -12,9 +12,9 @@ tags:
 # .fail()
 
 ## Connections
-- [[dot-emit()_2]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SaveFilejs

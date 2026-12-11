@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "items.js"
+community: "blocs.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/blocstestjs
 ---
 
 # categories.js
@@ -20,7 +20,7 @@ tags:
 - [[MECHANISMS]] - `contains` [EXTRACTED]
 - [[MECHANISM_MODELS]] - `contains` [EXTRACTED]
 - [[MINERAL]] - `contains` [EXTRACTED]
-- [[WOODS]] - `contains` [EXTRACTED]
+- [[WOODS_2]] - `contains` [EXTRACTED]
 - [[blockDef()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

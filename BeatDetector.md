@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/discFX.js"
 type: "code"
-community: "DiscFX"
+community: "discFX.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DiscFX
+  - community/discFXjs
 ---
 
 # BeatDetector
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
-- [[dot-constructor()_16]] - `method` [EXTRACTED]
-- [[dot-push()]] - `method` [EXTRACTED]
+- [[dot-constructor()_106]] - `calls` [EXTRACTED]
+- [[dot-constructor()_105]] - `method` [EXTRACTED]
+- [[dot-push()_1]] - `method` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DiscFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

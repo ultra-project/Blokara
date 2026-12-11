@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/trees.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "trees.js"
-location: "L19"
+community: "tridentModel.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/tridentModeljs
 ---
 
 # WOOD
 
 ## Connections
-- [[trees.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "blockIndex"
-location: "L39"
+community: "weatherSounds.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/weatherSoundsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-thunder()]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "frame"
-location: "L7"
+community: "Fireball"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Fireball
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Fireball

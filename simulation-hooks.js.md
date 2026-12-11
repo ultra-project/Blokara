@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "behaviors.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/simulation-hooksjs
 ---
 
 # simulation-hooks.js
@@ -61,7 +61,7 @@ tags:
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isRainWatered()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
-- [[isWater()_1]] - `imports` [EXTRACTED]
+- [[isWater()]] - `imports` [EXTRACTED]
 - [[isWatered()]] - `contains` [EXTRACTED]
 - [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -78,7 +78,7 @@ tags:
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
 - [[rollTable()]] - `contains` [EXTRACTED]
-- [[say()]] - `contains` [EXTRACTED]
+- [[say()_2]] - `contains` [EXTRACTED]
 - [[setSimulationContext()]] - `contains` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -88,13 +88,13 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[survival.js]] - `imports_from` [EXTRACTED]
-- [[trample()]] - `contains` [EXTRACTED]
+- [[trample()_1]] - `contains` [EXTRACTED]
 - [[useBed()]] - `contains` [EXTRACTED]
 - [[useBoneMeal()]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[waterBeside()]] - `contains` [EXTRACTED]
-- [[weather.js_1]] - `imports_from` [EXTRACTED]
+- [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

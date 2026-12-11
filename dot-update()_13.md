@@ -1,22 +1,20 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "Throwables"
-location: "L162"
+community: "PassageFX"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/PassageFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_12]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/PassageFX

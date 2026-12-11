@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "NetherStructures"
-location: "L63"
+community: "passageFX.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherStructures
+  - community/passageFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherStructures
+#graphify/code #graphify/EXTRACTED #community/passageFXjs

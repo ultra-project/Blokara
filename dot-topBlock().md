@@ -12,7 +12,7 @@ tags:
 # .topBlock()
 
 ## Connections
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weather

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "blockIndex"
-location: "L15"
+community: "models.js"
+location: "L4735"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/modelsjs
 ---
 
 # cache
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/modelsjs

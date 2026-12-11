@@ -1,0 +1,36 @@
+---
+type: community
+members: 5
+---
+
+# explosives.js
+
+**Members:** 5 nodes
+
+## Members
+- [[CREATIVE_EXPLOSIVES]] - code - src/entity/explosives.js
+- [[EXPLOSIVES]] - code - src/entity/explosives.js
+- [[EXPLOSIVE_BLOCKS]] - code - src/entity/explosives.js
+- [[explosiveOf()]] - code - src/entity/explosives.js
+- [[explosives.js]] - code - src/entity/explosives.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/explosivesjs
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_explosifs.test.js]]
+- 3 edges to [[_COMMUNITY_Blast.js]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
+- 2 edges to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+
+## Top bridge nodes
+- [[explosives.js]] - degree 13, connects to 6 communities
+- [[EXPLOSIVES]] - degree 6, connects to 4 communities
+- [[CREATIVE_EXPLOSIVES]] - degree 3, connects to 2 communities
+- [[EXPLOSIVE_BLOCKS]] - degree 2, connects to 1 community

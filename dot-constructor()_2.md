@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "IoannaGenerator.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/IoannaGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

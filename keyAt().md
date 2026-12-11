@@ -1,18 +1,18 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "useBlock"
+community: "crafting.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useBlock
+  - community/craftingjs
 ---
 
 # keyAt()
 
 ## Connections
-- [[dot-getBlock()_1]] - `calls` [INFERRED]
+- [[dot-getBlock()]] - `calls` [INFERRED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useBlock
+#graphify/code #graphify/EXTRACTED #community/craftingjs

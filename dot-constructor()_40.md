@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: ".update"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/update
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/update

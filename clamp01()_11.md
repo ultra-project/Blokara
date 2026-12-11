@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "EnchantTables"
-location: "L36"
+community: "ioannaPortalOpening.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/ioannaPortalOpeningjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-enchant()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

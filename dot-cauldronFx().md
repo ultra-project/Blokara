@@ -12,8 +12,8 @@ tags:
 # .cauldronFx()
 
 ## Connections
-- [[dot-near()_5]] - `calls` [EXTRACTED]
-- [[dot-squareRing()]] - `calls` [EXTRACTED]
+- [[dot-near()_8]] - `calls` [EXTRACTED]
+- [[dot-squareRing()_1]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

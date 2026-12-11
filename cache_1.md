@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/tests.yml"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "steps"
-location: "L15"
+community: "tridentModel.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/steps
+  - community/tridentModeljs
 ---
 
 # cache
 
 ## Connections
-- [[with]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/steps
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

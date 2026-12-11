@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "asie.test.js"
+community: "models.js"
 location: "L13"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/asietestjs
+  - graphify/INFERRED
+  - community/modelsjs
 ---
 
 # hash()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/INFERRED #community/modelsjs

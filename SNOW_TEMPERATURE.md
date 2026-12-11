@@ -1,17 +1,17 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "features/vegetation.js"
+community: "weather.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/weatherjs
 ---
 
 # SNOW_TEMPERATURE
 
 ## Connections
-- [[weather.js_1]] - `contains` [EXTRACTED]
+- [[weather.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/weatherjs

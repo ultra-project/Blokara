@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "IoannaFX"
-location: "L42"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/LightEngine

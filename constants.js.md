@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # constants.js
@@ -31,7 +31,7 @@ tags:
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
 - [[SEA_LEVEL]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
-- [[Weather.js]] - `imports_from` [EXTRACTED]
+- [[Weather.js_1]] - `imports_from` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
 - [[WorldMap.js]] - `imports_from` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
@@ -98,4 +98,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

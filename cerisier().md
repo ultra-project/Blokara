@@ -12,8 +12,8 @@ tags:
 # cerisier()
 
 ## Connections
-- [[blob()]] - `calls` [EXTRACTED]
-- [[leaf()]] - `calls` [EXTRACTED]
+- [[blob()_1]] - `calls` [EXTRACTED]
+- [[leaf()_1]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[trees.js]] - `indirect_call` [INFERRED]
 

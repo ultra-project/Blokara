@@ -1,21 +1,27 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L33"
+community: "PotionFX"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/PotionFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-after()_1]] - `calls` [EXTRACTED]
-- [[dot-ignite()_2]] - `calls` [EXTRACTED]
-- [[dot-impact()_3]] - `calls` [EXTRACTED]
-- [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
+- [[dot-brewLonger()]] - `calls` [EXTRACTED]
+- [[dot-brewStronger()]] - `calls` [EXTRACTED]
+- [[dot-omen()]] - `calls` [EXTRACTED]
+- [[dot-onBlessure()]] - `calls` [EXTRACTED]
+- [[dot-onOoze()]] - `calls` [EXTRACTED]
+- [[dot-onVermin()]] - `calls` [EXTRACTED]
+- [[dot-onWebs()]] - `calls` [EXTRACTED]
+- [[dot-playerEffects()]] - `calls` [EXTRACTED]
+- [[dot-show()_3]] - `calls` [EXTRACTED]
+- [[potionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PotionFX

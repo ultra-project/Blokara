@@ -18,12 +18,12 @@ members: 16
 - [[dot-onRefused()]] - code - src/render/passageFX.js
 - [[dot-onTeleport()]] - code - src/render/passageFX.js
 - [[dot-onWilt()]] - code - src/render/passageFX.js
-- [[dot-scan()_2]] - code - src/render/passageFX.js
-- [[dot-sq()]] - code - src/render/passageFX.js
-- [[dot-update()_9]] - code - src/render/passageFX.js
-- [[dot-warmObjects()_2]] - code - src/render/passageFX.js
+- [[dot-scan()_3]] - code - src/render/passageFX.js
+- [[dot-sq()_1]] - code - src/render/passageFX.js
+- [[dot-update()_13]] - code - src/render/passageFX.js
+- [[dot-warmObjects()_5]] - code - src/render/passageFX.js
 - [[PassageFX]] - code - src/render/passageFX.js
-- [[rnd()_3]] - code - src/render/passageFX.js
+- [[rnd()_4]] - code - src/render/passageFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,4 +38,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[PassageFX]] - degree 17, connects to 2 communities
-- [[rnd()_3]] - degree 9, connects to 1 community
+- [[rnd()_4]] - degree 9, connects to 1 community

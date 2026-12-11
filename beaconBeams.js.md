@@ -35,7 +35,7 @@ tags:
 - [[litBeacons()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_9]] - `contains` [EXTRACTED]
+- [[rnd()_10]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[vivid()]] - `contains` [EXTRACTED]
 

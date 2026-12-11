@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/harness.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "harness.js"
-location: "L88"
+community: "tridentModel.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/tridentModeljs
 ---
 
 # LEATHER
 
 ## Connections
-- [[harness.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

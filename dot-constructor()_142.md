@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "PortalOpening"
-location: "L178"
+community: "InventoryScreen.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/InventoryScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

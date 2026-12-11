@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "gameplay/epreuves.js"
+community: "obtention.test.js"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/obtentiontestjs
 ---
 
 # setTrialState()
 
 ## Connections
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[key()_7]] - `calls` [EXTRACTED]
+- [[key()_6]] - `calls` [EXTRACTED]
 - [[tickTrial()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

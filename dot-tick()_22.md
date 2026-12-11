@@ -12,7 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[dot-pick()_5]] - `calls` [EXTRACTED]
 - [[StriderGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StriderGoal

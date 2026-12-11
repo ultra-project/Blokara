@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potionEffects.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "potionEffects.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/potionEffectsjs
 ---
 
 # ooze()
@@ -15,4 +15,4 @@ tags:
 - [[deathEffect()]] - `calls` [EXTRACTED]
 - [[potionEffects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/potionEffectsjs

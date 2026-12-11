@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "survie.test.js"
+community: "obtention.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/obtentiontestjs
 ---
 
 # obtention.test.js
@@ -26,7 +26,7 @@ tags:
 - [[ENCHANTMENTS]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports_from` [EXTRACTED]
 - [[FISH_1]] - `imports` [EXTRACTED]
-- [[HAVE_1]] - `contains` [EXTRACTED]
+- [[HAVE]] - `contains` [EXTRACTED]
 - [[IOANNA_LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[IoannaGenerator.js]] - `imports_from` [EXTRACTED]
@@ -34,15 +34,15 @@ tags:
 - [[JUNK]] - `imports` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
 - [[LOOT_BLOCKS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `contains` [EXTRACTED]
 - [[NETHER_LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[RECIPES]] - `imports` [EXTRACTED]
+- [[RECIPES_1]] - `imports` [EXTRACTED]
 - [[SEEDS]] - `imports` [EXTRACTED]
 - [[SHEEP_COLORS]] - `imports` [EXTRACTED]
 - [[SPECIAL]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
-- [[TIER_LEVEL]] - `contains` [EXTRACTED]
+- [[TIER_LEVEL_1]] - `contains` [EXTRACTED]
 - [[TREASURE]] - `imports` [EXTRACTED]
 - [[TRIAL_REWARDS]] - `imports` [EXTRACTED]
 - [[TRIAL_REWARDS_FUNESTE]] - `imports` [EXTRACTED]
@@ -80,4 +80,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

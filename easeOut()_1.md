@@ -12,7 +12,7 @@ tags:
 # easeOut()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/balisejs

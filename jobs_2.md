@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[obsidian.yml]] - `contains` [EXTRACTED]
-- [[vault]] - `contains` [EXTRACTED]
+- [[vault_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps
