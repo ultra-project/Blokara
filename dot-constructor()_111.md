@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "explosionFX.js"
-location: "L102"
+community: "fenetresAnimations.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/fenetresAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

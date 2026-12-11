@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/ioanna.js"
 type: "code"
-community: "ioanna.js"
+community: "ioanna.test.js"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannajs
+  - community/ioannatestjs
 ---
 
 # placeKey()
@@ -18,4 +18,4 @@ tags:
 - [[socleAt()]] - `calls` [EXTRACTED]
 - [[socleNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannajs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

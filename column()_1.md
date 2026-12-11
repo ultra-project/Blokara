@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "citadelle.js"
+community: "noise.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/noisejs
 ---
 
 # column()
@@ -19,4 +19,4 @@ tags:
 - [[put()]] - `calls` [EXTRACTED]
 - [[wallBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/noisejs

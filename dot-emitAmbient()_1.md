@@ -1,20 +1,27 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "enchantTable.js"
-location: "L491"
+community: ".emitAmbient"
+location: "L2098"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/emitAmbient
 ---
 
 # .emitAmbient()
 
 ## Connections
-- [[dot-runeTo()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-bubble()]] - `calls` [EXTRACTED]
+- [[dot-ember()]] - `calls` [EXTRACTED]
+- [[dot-fireSmoke()]] - `calls` [EXTRACTED]
+- [[dot-fireSpread()]] - `calls` [EXTRACTED]
+- [[dot-furnaceTick()]] - `calls` [EXTRACTED]
+- [[dot-lavaPop()]] - `calls` [EXTRACTED]
+- [[dot-smoke()]] - `calls` [EXTRACTED]
+- [[dot-spark()]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/emitAmbient

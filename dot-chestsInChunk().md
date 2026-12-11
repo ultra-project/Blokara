@@ -12,7 +12,7 @@ tags:
 # .chestsInChunk()
 
 ## Connections
-- [[dot-constructor()_42]] - `calls` [EXTRACTED]
+- [[dot-constructor()_32]] - `calls` [EXTRACTED]
 - [[dot-shrineBase()]] - `calls` [EXTRACTED]
 - [[IoannaGenerator]] - `method` [EXTRACTED]
 

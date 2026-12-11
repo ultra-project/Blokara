@@ -1,21 +1,24 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "StationAnimations"
-location: "L1393"
+community: "PortalOpening"
+location: "L854"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/PortalOpening
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [EXTRACTED]
-- [[dot-dispose()_10]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-dispose()_3]] - `calls` [EXTRACTED]
+- [[dot-dread()]] - `calls` [EXTRACTED]
+- [[dot-placePlayer()]] - `calls` [EXTRACTED]
+- [[dot-update()_52]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

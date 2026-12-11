@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "attelage.js"
-location: "L40"
+community: "t"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_140]] - `calls` [EXTRACTED]
-- [[dot-onClose()_4]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-constructor()_127]] - `calls` [EXTRACTED]
+- [[dot-onClose()_6]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/t

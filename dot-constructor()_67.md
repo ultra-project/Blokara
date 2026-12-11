@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "MobArmorFX"
-location: "L21"
+community: "LucineGoal"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

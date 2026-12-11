@@ -12,7 +12,7 @@ tags:
 # StumpGoal
 
 ## Connections
-- [[dot-stop()_26]] - `method` [EXTRACTED]
+- [[dot-stop()_30]] - `method` [EXTRACTED]
 - [[dot-tick()_44]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

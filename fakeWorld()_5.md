@@ -1,17 +1,17 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/epreuves.test.js"
 type: "code"
-community: "crafting.js"
-location: "L23"
+community: "withState"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/withState
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[epreuves.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/withState

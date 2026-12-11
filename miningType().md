@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "Player.js"
-location: "L60"
+community: "crafting.js"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # miningType()
@@ -19,4 +19,4 @@ tags:
 - [[hammerTargets()]] - `calls` [EXTRACTED]
 - [[marteau.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

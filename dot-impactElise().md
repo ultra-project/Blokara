@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "PortalOpening"
 location: "L770"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/PortalOpening
 ---
 
 # .impactElise()
 
 ## Connections
 - [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-flash()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-flash()_1]] - `calls` [EXTRACTED]
+- [[dot-sound()_1]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[gavelSlamSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

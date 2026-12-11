@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_7]] - `calls` [EXTRACTED]
+- [[makeManager()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

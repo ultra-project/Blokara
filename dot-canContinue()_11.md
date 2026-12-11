@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
 community: "Mob.js"
-location: "L321"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

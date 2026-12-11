@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[canSurvive()]] - `calls` [EXTRACTED]
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[consume()_1]] - `calls` [EXTRACTED]
+- [[consume()_4]] - `calls` [EXTRACTED]
 - [[def()_10]] - `calls` [EXTRACTED]
 - [[explosiveKey()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `indirect_call` [INFERRED]

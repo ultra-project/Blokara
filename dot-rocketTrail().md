@@ -15,6 +15,6 @@ tags:
 - [[dot-smoke()]] - `calls` [EXTRACTED]
 - [[dot-spark()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

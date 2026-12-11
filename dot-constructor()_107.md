@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Vehicle.js"
-location: "L20"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "explosionFX.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

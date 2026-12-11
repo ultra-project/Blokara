@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
+community: ".updateTarget"
 location: "L1335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/updateTarget
 ---
 
 # createHighlight()
 
 ## Connections
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
+- [[dot-constructor()_66]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/updateTarget

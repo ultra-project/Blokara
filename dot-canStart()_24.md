@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "FollowOwnerGoal"
-location: "L388"
+community: "LucineGoal"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowOwnerGoal
+  - community/LucineGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-far()]] - `calls` [EXTRACTED]
-- [[FollowOwnerGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

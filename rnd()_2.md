@@ -1,25 +1,19 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "PassageFX"
-location: "L21"
+community: "shellBoxes.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/shellBoxesjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onExplode()]] - `calls` [EXTRACTED]
-- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
-- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
-- [[dot-onGrow()]] - `calls` [EXTRACTED]
-- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
-- [[dot-onTeleport()]] - `calls` [EXTRACTED]
-- [[dot-onWilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_8]] - `calls` [EXTRACTED]
-- [[passageFX.js]] - `contains` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

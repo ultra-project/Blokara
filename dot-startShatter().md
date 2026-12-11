@@ -12,8 +12,8 @@ tags:
 # .startShatter()
 
 ## Connections
-- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
+- [[rnd()_14]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TreeFalls

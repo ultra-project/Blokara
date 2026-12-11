@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "mesher.js"
+community: "gameplay/fenetres.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/gameplay/fenetresjs
 ---
 
 # rot()
@@ -15,4 +15,4 @@ tags:
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[rotateBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs

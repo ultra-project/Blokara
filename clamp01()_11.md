@@ -1,19 +1,22 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/world/fenetres.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "world/fenetres.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/world/fenetresjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[dot-set()_8]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[blindBoxes()]] - `calls` [EXTRACTED]
+- [[curtainBoxes()]] - `calls` [EXTRACTED]
+- [[rollThickness()]] - `calls` [EXTRACTED]
+- [[rollerBar()]] - `calls` [EXTRACTED]
+- [[venetianLayout()]] - `calls` [EXTRACTED]
+- [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

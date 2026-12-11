@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "main.js"
+community: "frame"
 location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/frame
 ---
 
 # .hide()
@@ -15,4 +15,4 @@ tags:
 - [[TitleScreen]] - `method` [EXTRACTED]
 - [[startWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/frame

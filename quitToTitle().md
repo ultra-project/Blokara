@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "frame"
-location: "L736"
+location: "L740"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-setReady()_1]] - `calls` [INFERRED]
-- [[dot-show()_5]] - `calls` [INFERRED]
+- [[dot-show()_4]] - `calls` [INFERRED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]

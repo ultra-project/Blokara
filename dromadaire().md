@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "retintAll"
 location: "L2500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/retintAll
 ---
 
 # dromadaire()
@@ -16,7 +16,7 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[quadAnimal()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/retintAll

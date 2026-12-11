@@ -24,6 +24,6 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[pourfendeur()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

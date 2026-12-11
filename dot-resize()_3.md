@@ -1,17 +1,18 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "PlayerView"
-location: "L325"
+community: "AchievementsView.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/AchievementsViewjs
 ---
 
 # .resize()
 
 ## Connections
-- [[PlayerView]] - `method` [EXTRACTED]
+- [[dot-ensureDom()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -12,7 +12,7 @@ tags:
 # .sampleCaveGrids()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[dot-noise3D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 

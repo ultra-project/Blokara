@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Vehicle.js"
-location: "L65"
+community: "StationAnimations"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

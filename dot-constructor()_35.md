@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "introWater.js"
-location: "L108"
+community: "CopperGolemGoal"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/CopperGolemGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal

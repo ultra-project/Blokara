@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blockTextures.js"
-location: "L693"
+community: "items/icons.js"
+location: "L2615"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/items/iconsjs
 ---
 
 # cache
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

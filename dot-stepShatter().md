@@ -12,7 +12,7 @@ tags:
 # .stepShatter()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

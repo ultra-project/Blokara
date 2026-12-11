@@ -15,6 +15,6 @@ tags:
 - [[dot-frame()_2]] - `calls` [EXTRACTED]
 - [[dot-light()_1]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ElytraFX

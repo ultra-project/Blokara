@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L114"
+community: "shellBoxes.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/shellBoxesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
-- [[B()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "enchantTable.js"
-location: "L705"
+community: "bannerPatterns.js"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/bannerPatternsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

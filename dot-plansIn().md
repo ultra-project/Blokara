@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-chestsInChunk()_2]] - `calls` [EXTRACTED]
-- [[dot-find()_1]] - `calls` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [EXTRACTED]
+- [[dot-find()]] - `calls` [EXTRACTED]
+- [[dot-place()]] - `calls` [EXTRACTED]
 - [[dot-plan()_1]] - `calls` [EXTRACTED]
 - [[Structures]] - `method` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
-location: "L1935"
+community: "items/icons.js"
+location: "L1936"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/items/iconsjs
 ---
 
 # drawStationIcon()
@@ -23,4 +23,4 @@ tags:
 - [[stationRole()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[balise.test.js]] - `contains` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

@@ -12,11 +12,11 @@ tags:
 # birdSong()
 
 ## Connections
-- [[dot-update()_30]] - `indirect_call` [INFERRED]
+- [[dot-update()_38]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

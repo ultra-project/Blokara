@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[key()_7]] - `calls` [EXTRACTED]
+- [[key()_6]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[tickSpawner()]] - `calls` [EXTRACTED]

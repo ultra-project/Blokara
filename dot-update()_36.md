@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
 community: "minimap.test.js"
-location: "L317"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,9 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-drawTarget()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()_1]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/minimaptestjs

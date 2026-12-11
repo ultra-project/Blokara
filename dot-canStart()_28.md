@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L80"
+community: "LookAtPlayerGoal"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/LookAtPlayerGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-near()]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

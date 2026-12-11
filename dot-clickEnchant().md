@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "events.js"
+community: ".renderEnchant"
 location: "L803"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/renderEnchant
 ---
 
 # .clickEnchant()
@@ -19,4 +19,4 @@ tags:
 - [[bookCost()]] - `calls` [EXTRACTED]
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/renderEnchant

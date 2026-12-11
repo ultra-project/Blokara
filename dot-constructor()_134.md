@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L6"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

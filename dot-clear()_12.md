@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L312"
+community: "dynamite.test.js"
+location: "L2022"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/dynamitetestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_8]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [INFERRED]
+- [[dot-detach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_7]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

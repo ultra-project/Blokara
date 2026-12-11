@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/stackIcons.js"
 type: "code"
-community: "iconURL"
+community: "bannerPatterns.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/bannerPatternsjs
 ---
 
 # canvas32()
@@ -15,4 +15,4 @@ tags:
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

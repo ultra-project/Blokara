@@ -12,7 +12,7 @@ tags:
 # tileGlow()
 
 ## Connections
-- [[dot-update()_56]] - `calls` [EXTRACTED]
+- [[dot-update()_54]] - `calls` [EXTRACTED]
 - [[hammerSmash.js]] - `contains` [EXTRACTED]
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 

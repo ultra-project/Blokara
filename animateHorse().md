@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[animateModel()]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/modelsjs

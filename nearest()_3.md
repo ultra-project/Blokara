@@ -1,17 +1,23 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "asie.test.js"
-location: "L25"
+community: "blockTextures.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blockTexturesjs
 ---
 
 # nearest()
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
+- [[crystalline()]] - `calls` [EXTRACTED]
+- [[facets()]] - `calls` [EXTRACTED]
+- [[nuggets()]] - `calls` [EXTRACTED]
+- [[reefStone()]] - `calls` [EXTRACTED]
+- [[torus()]] - `calls` [EXTRACTED]
+- [[wrapV()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

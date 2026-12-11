@@ -12,7 +12,7 @@ tags:
 # MeleeGoal
 
 ## Connections
-- [[dot-constructor()_89]] - `method` [EXTRACTED]
+- [[dot-constructor()_95]] - `method` [EXTRACTED]
 - [[dot-tick()_39]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[GuetteurGoal]] - `inherits` [EXTRACTED]

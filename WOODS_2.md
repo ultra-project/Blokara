@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "blocs.test.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blocstestjs
 ---
 
 # WOODS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[categories.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

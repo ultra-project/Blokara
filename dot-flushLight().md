@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # .flushLight()
@@ -17,4 +17,4 @@ tags:
 - [[dot-stitchPending()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

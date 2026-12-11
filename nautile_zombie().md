@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "rgb"
 location: "L4713"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/rgb
 ---
 
 # nautile_zombie()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[nautileModel()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/rgb

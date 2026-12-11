@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ChestAnimations"
-location: "L240"
+community: "BlockReader"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/BlockReader

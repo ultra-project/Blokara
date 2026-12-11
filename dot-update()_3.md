@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "ChestAnimations"
-location: "L616"
+community: "DayCycle.js"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

@@ -12,7 +12,7 @@ tags:
 # .detach()
 
 ## Connections
-- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[dot-trySpawn()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 - [[disposeArmor()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L837"
+location: "L838"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[beetSprite()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[potatoSprite()]] - `calls` [EXTRACTED]

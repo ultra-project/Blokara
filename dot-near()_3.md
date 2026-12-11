@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L202"
+community: "fenetresAnimations.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/fenetresAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-start()_32]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-door()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

@@ -16,7 +16,7 @@ tags:
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 

@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "PassageFX"
+community: "passage.js"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/passagejs
 ---
 
 # PassageFX
 
 ## Connections
 - [[dot-buildCrystal()]] - `method` [EXTRACTED]
-- [[dot-constructor()_45]] - `method` [EXTRACTED]
+- [[dot-constructor()_106]] - `method` [EXTRACTED]
 - [[dot-onExplode()]] - `method` [EXTRACTED]
 - [[dot-onEyeDrop()]] - `method` [EXTRACTED]
 - [[dot-onEyeHover()]] - `method` [EXTRACTED]
@@ -23,11 +23,11 @@ tags:
 - [[dot-onRefused()]] - `method` [EXTRACTED]
 - [[dot-onTeleport()]] - `method` [EXTRACTED]
 - [[dot-onWilt()]] - `method` [EXTRACTED]
-- [[dot-scan()]] - `method` [EXTRACTED]
-- [[dot-sq()]] - `method` [EXTRACTED]
-- [[dot-update()_8]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `method` [EXTRACTED]
+- [[dot-scan()_3]] - `method` [EXTRACTED]
+- [[dot-sq()_1]] - `method` [EXTRACTED]
+- [[dot-update()_29]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_4]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/passagejs

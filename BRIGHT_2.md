@@ -1,12 +1,12 @@
 ---
 source_file: "tests/ioanna.test.js"
 type: "code"
-community: "getItem"
+community: "ioanna.test.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ioannatestjs
 ---
 
 # BRIGHT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

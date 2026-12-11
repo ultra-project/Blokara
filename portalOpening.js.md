@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "sweepOsc"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/sweepOsc
 ---
 
 # portalOpening.js
@@ -20,15 +20,15 @@ tags:
 - [[IoannaOpening]] - `imports` [EXTRACTED]
 - [[PortalOpening]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[STYLES_1]] - `contains` [EXTRACTED]
+- [[STYLES_2]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildHeldItem()]] - `imports` [EXTRACTED]
-- [[clamp01()_5]] - `contains` [EXTRACTED]
+- [[clamp01()_10]] - `contains` [EXTRACTED]
 - [[demonGrowlSound()]] - `imports` [EXTRACTED]
 - [[demonRoarSound()]] - `imports` [EXTRACTED]
 - [[disposeHeldItem()]] - `imports` [EXTRACTED]
-- [[easeOutBack()_1]] - `contains` [EXTRACTED]
+- [[easeOutBack()_3]] - `contains` [EXTRACTED]
 - [[frameBasis()]] - `contains` [EXTRACTED]
 - [[frameRing()]] - `contains` [EXTRACTED]
 - [[gavelSlamSound()]] - `imports` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[openFrame()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[phase()_2]] - `contains` [EXTRACTED]
+- [[phase()_1]] - `contains` [EXTRACTED]
 - [[planeDistance()]] - `contains` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
 - [[portalBlastSound()]] - `imports` [EXTRACTED]
@@ -49,10 +49,10 @@ tags:
 - [[portalFlameSound()]] - `imports` [EXTRACTED]
 - [[portalOpenSound()]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_4]] - `contains` [EXTRACTED]
+- [[rnd()_15]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[smooth()_5]] - `contains` [EXTRACTED]
+- [[smooth()_7]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

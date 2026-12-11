@@ -1,17 +1,13 @@
 ---
 type: community
-members: 23
+members: 15
 ---
 
 # commands.js
 
-**Members:** 23 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-bookCell()]] - code - src/ui/InventoryScreen.js
-- [[dot-recipeHtml()]] - code - src/ui/InventoryScreen.js
-- [[dot-renderBook()]] - code - src/ui/InventoryScreen.js
-- [[dot-renderBookList()]] - code - src/ui/InventoryScreen.js
 - [[ALIASES]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
 - [[CommandError]] - code - src/gameplay/commands.js
@@ -27,10 +23,6 @@ members: 23
 - [[commandNames()]] - code - src/gameplay/commands.js
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
-- [[escapeHtml()]] - code - src/ui/InventoryScreen.js
-- [[findItem()]] - code - src/gameplay/commands.js
-- [[itemName()]] - code - src/ui/InventoryScreen.js
-- [[normalize()]] - code - src/items/categories.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,21 +32,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 13 edges to [[_COMMUNITY_InventoryScreen]]
-- 5 edges to [[_COMMUNITY_asie.test.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_Hud.js]]
-- 3 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_iconURL]]
-- 2 edges to [[_COMMUNITY_Menus.js]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_iconURL]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_blocs.test.js]]
 - 1 edge to [[_COMMUNITY_Chat]]
-- 1 edge to [[_COMMUNITY_weather.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 30, connects to 7 communities
-- [[itemName()]] - degree 17, connects to 5 communities
-- [[dot-renderBook()]] - degree 15, connects to 5 communities
-- [[dot-bookCell()]] - degree 8, connects to 3 communities
-- [[normalize()]] - degree 7, connects to 3 communities
+- [[commands.js]] - degree 30, connects to 9 communities
+- [[CommandError]] - degree 3, connects to 1 community
+- [[LANGS]] - degree 2, connects to 1 community

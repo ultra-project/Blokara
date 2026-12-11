@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "asie.test.js"
-location: "L16"
+community: "IoannaFX"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/IoannaFX
 ---
 
 # cache
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

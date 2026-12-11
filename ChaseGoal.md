@@ -12,11 +12,11 @@ tags:
 # ChaseGoal
 
 ## Connections
-- [[dot-canStart()_27]] - `method` [EXTRACTED]
+- [[dot-canStart()_30]] - `method` [EXTRACTED]
 - [[dot-chase()]] - `method` [EXTRACTED]
-- [[dot-constructor()_85]] - `method` [EXTRACTED]
+- [[dot-constructor()_91]] - `method` [EXTRACTED]
 - [[dot-start()_25]] - `method` [EXTRACTED]
-- [[dot-stop()_22]] - `method` [EXTRACTED]
+- [[dot-stop()_26]] - `method` [EXTRACTED]
 - [[ConjureGoal]] - `inherits` [EXTRACTED]
 - [[ExplodeGoal]] - `inherits` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-impact()_2]] - `calls` [EXTRACTED]
 - [[dot-touching()]] - `calls` [EXTRACTED]
 - [[dot-updateFrags()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]

@@ -12,9 +12,9 @@ tags:
 # .onSmash()
 
 ## Connections
-- [[dot-burst()_4]] - `calls` [EXTRACTED]
-- [[dot-finish()_8]] - `calls` [EXTRACTED]
-- [[dot-near()_7]] - `calls` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
+- [[dot-near()_8]] - `calls` [EXTRACTED]
 - [[dot-plateMaterial()]] - `calls` [EXTRACTED]
 - [[dot-waveMaterial()]] - `calls` [EXTRACTED]
 - [[HammerSmashes]] - `method` [EXTRACTED]

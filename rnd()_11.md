@@ -1,27 +1,27 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "explosionFX.js"
-location: "L27"
+community: "IoannaFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/IoannaFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-core()]] - `calls` [EXTRACTED]
-- [[dot-explode()]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[cubeDir()]] - `calls` [EXTRACTED]
-- [[dustRing()]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireball()]] - `calls` [EXTRACTED]
-- [[mushroom()]] - `calls` [EXTRACTED]
-- [[rubble()]] - `calls` [EXTRACTED]
+- [[dot-entrance()]] - `calls` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onKey()]] - `calls` [EXTRACTED]
+- [[dot-onPop()]] - `calls` [EXTRACTED]
+- [[dot-onVictory()]] - `calls` [EXTRACTED]
+- [[dot-onWhistle()]] - `calls` [EXTRACTED]
+- [[dot-onWindup()]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
+- [[dot-updateWaves()]] - `calls` [EXTRACTED]
+- [[ioannaFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

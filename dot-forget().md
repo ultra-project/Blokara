@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-choose()]] - `calls` [EXTRACTED]
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-emit()_2]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 - [[idb()]] - `calls` [EXTRACTED]
 

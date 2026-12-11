@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
-location: "L1971"
+community: "items/icons.js"
+location: "L1972"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/items/iconsjs
 ---
 
 # drawSprite()
@@ -16,4 +16,4 @@ tags:
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

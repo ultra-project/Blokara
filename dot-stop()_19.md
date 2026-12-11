@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "FollowOwnerGoal"
-location: "L410"
+community: "TrialFX"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowOwnerGoal
+  - community/TrialFX
 ---
 
 # .stop()
 
 ## Connections
-- [[FollowOwnerGoal]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal
+#graphify/code #graphify/EXTRACTED #community/TrialFX

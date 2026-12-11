@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/objets.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "attelage.test.js"
-location: "L13"
+community: "fonctionnels.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/fonctionnelsjs
 ---
 
 # def()
 
 ## Connections
-- [[brush()]] - `calls` [EXTRACTED]
-- [[objets.js]] - `contains` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

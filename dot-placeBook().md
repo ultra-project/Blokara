@@ -12,8 +12,8 @@ tags:
 # .placeBook()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_103]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-constructor()_109]] - `calls` [EXTRACTED]
 - [[dot-open()_5]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 

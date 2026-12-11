@@ -1,26 +1,33 @@
 ---
 type: community
-members: 13
+members: 20
 ---
 
 # texTile
 
-**Members:** 13 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_60]] - code - src/world/blockTextures.js
+- [[dot-constructor()_33]] - code - src/world/blockTextures.js
 - [[dot-each()]] - code - src/world/blockTextures.js
-- [[dot-get()_3]] - code - src/world/blockTextures.js
+- [[dot-get()]] - code - src/world/blockTextures.js
 - [[dot-getA()]] - code - src/world/blockTextures.js
-- [[dot-set()_5]] - code - src/world/blockTextures.js
+- [[dot-set()_1]] - code - src/world/blockTextures.js
 - [[dot-setA()]] - code - src/world/blockTextures.js
 - [[dot-shade()]] - code - src/world/blockTextures.js
 - [[Tile]] - code - src/world/blockTextures.js
 - [[W()]] - code - src/world/blockTextures.js
-- [[clamp01()_6]] - code - src/world/blockTextures.js
-- [[lum()]] - code - src/world/blockTextures.js
-- [[rng()_4]] - code - src/world/blockTextures.js
+- [[createBlockTexAtlas()]] - code - src/render/TerrainMaterial.js
+- [[fenetrePixel()]] - code - src/items/icons.js
+- [[lum()_1]] - code - src/world/blockTextures.js
+- [[rng()]] - code - src/world/blockTextures.js
+- [[texAlpha()]] - code - src/world/blockTextures.js
+- [[texAtlasPixels()]] - code - src/world/blockTextures.js
+- [[texAtlasSize()]] - code - src/world/blockTextures.js
+- [[texAtlasWorker.js]] - code - src/world/texAtlasWorker.js
+- [[texPixel()]] - code - src/world/blockTextures.js
 - [[texTile()]] - code - src/world/blockTextures.js
+- [[{ data }]] - code - src/world/texAtlasWorker.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_blockTextures.js]]
-- 5 edges to [[_COMMUNITY_ramp]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_drawBlockIcon]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
+- 15 edges to [[_COMMUNITY_blockTextures.js]]
+- 8 edges to [[_COMMUNITY_itemsicons.js]]
+- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_worldfenetres.js]]
+- 1 edge to [[_COMMUNITY_buildHeldItem]]
 
 ## Top bridge nodes
-- [[texTile()]] - degree 13, connects to 4 communities
-- [[W()]] - degree 9, connects to 3 communities
-- [[clamp01()_6]] - degree 3, connects to 2 communities
-- [[Tile]] - degree 9, connects to 1 community
-- [[dot-shade()]] - degree 3, connects to 1 community
+- [[texTile()]] - degree 15, connects to 3 communities
+- [[texAtlasPixels()]] - degree 8, connects to 3 communities
+- [[W()]] - degree 9, connects to 2 communities
+- [[texAlpha()]] - degree 6, connects to 2 communities
+- [[fenetrePixel()]] - degree 5, connects to 2 communities

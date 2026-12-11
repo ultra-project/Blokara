@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "attelage.test.js"
+community: "getItem"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/getItem
 ---
 
 # DEATH_SAVERS
@@ -17,4 +17,4 @@ tags:
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

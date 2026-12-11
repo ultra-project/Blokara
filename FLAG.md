@@ -19,6 +19,7 @@ tags:
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[elytraFX.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]
+- [[fenetresAnimations.js]] - `imports` [EXTRACTED]
 - [[hammerSmash.js]] - `imports` [EXTRACTED]
 - [[ioannaFX.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `imports` [EXTRACTED]

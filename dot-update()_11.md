@@ -1,28 +1,25 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "portalOpening.js"
-location: "L148"
+community: "TrialFX"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-actor()]] - `calls` [EXTRACTED]
-- [[dot-after()]] - `calls` [EXTRACTED]
-- [[dot-beam()]] - `calls` [EXTRACTED]
-- [[dot-camera()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-ignite()]] - `calls` [EXTRACTED]
-- [[dot-impact()_2]] - `calls` [EXTRACTED]
-- [[dot-orbs()]] - `calls` [EXTRACTED]
-- [[dot-update()_12]] - `calls` [INFERRED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()]] - `calls` [INFERRED]
+- [[dot-wave()_1]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

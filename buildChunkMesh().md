@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L729"
+community: "blocks.js"
+location: "L737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocksjs
 ---
 
 # buildChunkMesh()
 
 ## Connections
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]
 - [[buildTreeMesh()]] - `calls` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
-- [[lightAt()_1]] - `calls` [EXTRACTED]
+- [[lightAt()_2]] - `calls` [EXTRACTED]
 - [[makeBuffer()]] - `calls` [EXTRACTED]
 - [[mesh()]] - `calls` [EXTRACTED]
 - [[mesh()_1]] - `calls` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

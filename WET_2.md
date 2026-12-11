@@ -1,17 +1,20 @@
 ---
-source_file: "src/world/structures/quarries.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "structures/index.js"
-location: "L17"
+community: "blockReader.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/blockReaderjs
 ---
 
 # WET
 
 ## Connections
-- [[quarries.js]] - `contains` [EXTRACTED]
+- [[Body.js]] - `imports` [EXTRACTED]
+- [[Mob.js]] - `imports` [EXTRACTED]
+- [[ai.js]] - `imports` [EXTRACTED]
+- [[blockReader.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

@@ -1,21 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "attelage.test.js"
-location: "L36"
+community: "three"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/three
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[makeWorld()_7]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/three

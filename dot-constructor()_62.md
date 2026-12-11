@@ -1,17 +1,19 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L47"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SaveFile]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()_18]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

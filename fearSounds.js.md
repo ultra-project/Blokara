@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "rand"
+community: "sweepOsc"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/sweepOsc
 ---
 
 # fearSounds.js
@@ -25,7 +25,7 @@ tags:
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[noise()]] - `imports` [EXTRACTED]
-- [[rand()_1]] - `imports` [EXTRACTED]
+- [[rand()]] - `imports` [EXTRACTED]
 - [[scratchSound()]] - `contains` [EXTRACTED]
 - [[screamSound()]] - `contains` [EXTRACTED]
 - [[screamVoice()]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[sweepOsc()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

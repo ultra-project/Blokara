@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: ".damage"
+community: ".updateActions"
 location: "L22"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/damage
+  - community/updateActions
 ---
 
 # .get()
@@ -21,4 +21,4 @@ tags:
 - [[Inventory]] - `method` [EXTRACTED]
 - [[selectedStack()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/damage
+#graphify/code #graphify/INFERRED #community/updateActions

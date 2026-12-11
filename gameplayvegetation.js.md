@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "mobilier.js"
+community: "fonctionnels.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/fonctionnelsjs
 ---
 
 # gameplay/vegetation.js
@@ -23,7 +23,7 @@ tags:
 - [[box()_3]] - `contains` [EXTRACTED]
 - [[boxes()_1]] - `indirect_call` [INFERRED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
-- [[def()_7]] - `contains` [EXTRACTED]
+- [[def()_4]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `contains` [EXTRACTED]
+- [[one()_2]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "surroundings.js"
-location: "L44"
+community: "Keybinds"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

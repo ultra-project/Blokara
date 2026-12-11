@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "explosionFX.js"
-location: "L45"
+community: "IoannaFX"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/IoannaFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

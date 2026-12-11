@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1443"
+community: "hammerSmash.js"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/hammerSmashjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[dot-plateMaterial()]] - `calls` [EXTRACTED]
+- [[dot-waveMaterial()]] - `calls` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "crafting.js"
-location: "L34"
+community: "potions-lot10.test.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/potions-lot10testjs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

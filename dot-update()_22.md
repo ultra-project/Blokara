@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_7]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/enchantGlint.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L51"
+community: "fenetresAnimations.js"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/fenetresAnimationsjs
 ---
 
 # glintMaterial()
 
 ## Connections
-- [[addGlint()]] - `calls` [EXTRACTED]
-- [[enchantGlint.js]] - `contains` [EXTRACTED]
-- [[glintWarmObject()]] - `calls` [EXTRACTED]
+- [[dot-buildDoor()]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
+- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
+- [[glint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

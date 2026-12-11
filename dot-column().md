@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-features()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[dot-onYellowRoad()]] - `calls` [EXTRACTED]
 - [[dot-oreAt()]] - `calls` [EXTRACTED]

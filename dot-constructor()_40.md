@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "isSolid"
-location: "L53"
+community: "DayCycle.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

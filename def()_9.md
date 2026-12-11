@@ -1,23 +1,25 @@
 ---
-source_file: "src/gameplay/passage.js"
+source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "passage.js"
-location: "L32"
+community: "voltite-machines.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/voltite-machinesjs
 ---
 
 # def()
 
 ## Connections
-- [[ground()]] - `calls` [EXTRACTED]
-- [[growLyrette()]] - `calls` [EXTRACTED]
-- [[isLyrette()]] - `calls` [EXTRACTED]
-- [[isStem()]] - `calls` [EXTRACTED]
-- [[passage.js]] - `contains` [EXTRACTED]
-- [[solidAt()_2]] - `calls` [EXTRACTED]
-- [[tickCrystals()]] - `calls` [EXTRACTED]
+- [[bulbTick()]] - `calls` [EXTRACTED]
+- [[dispense()]] - `calls` [EXTRACTED]
+- [[hookLine()]] - `calls` [EXTRACTED]
+- [[hopperStep()]] - `calls` [EXTRACTED]
+- [[placeLiquid()]] - `calls` [EXTRACTED]
+- [[readBlock()]] - `calls` [EXTRACTED]
+- [[sideInput()]] - `calls` [EXTRACTED]
+- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[wakeHooks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

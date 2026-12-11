@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L52"
+community: "hammerSmash.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/hammerSmashjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
+- [[tileTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

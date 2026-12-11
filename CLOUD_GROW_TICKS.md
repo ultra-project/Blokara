@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-merveilles.js"
+community: "Mob.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/Mobjs
 ---
 
 # CLOUD_GROW_TICKS
@@ -16,4 +16,4 @@ tags:
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

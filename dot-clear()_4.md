@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Vehicle.js"
-location: "L2022"
+community: "chestAnimations.js"
+location: "L626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/chestAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()_3]] - `calls` [INFERRED]
-- [[dot-detach()_4]] - `calls` [INFERRED]
-- [[dot-restore()_7]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

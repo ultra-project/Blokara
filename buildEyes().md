@@ -12,10 +12,10 @@ tags:
 # buildEyes()
 
 ## Connections
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[eyeClusters()]] - `calls` [EXTRACTED]
 - [[faceOf()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
-- [[haloTexture()_2]] - `calls` [EXTRACTED]
+- [[haloTexture()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

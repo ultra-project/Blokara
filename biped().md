@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
+community: "glow"
 location: "L1126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/glow
 ---
 
 # biped()
@@ -22,4 +22,4 @@ tags:
 - [[sentinelle()]] - `calls` [EXTRACTED]
 - [[squelette_fletri()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/glow

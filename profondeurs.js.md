@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "profondeurs.js"
+community: "creatures-lot6d.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/creatures-lot6dtestjs
 ---
 
 # profondeurs.js
@@ -44,7 +44,7 @@ tags:
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[shoot()]] - `contains` [EXTRACTED]
 - [[shots]] - `contains` [EXTRACTED]
-- [[solidAt()_1]] - `contains` [EXTRACTED]
+- [[solidAt()_2]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[teleportAway()]] - `imports` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[vibrate()]] - `contains` [EXTRACTED]
 - [[windBurst()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

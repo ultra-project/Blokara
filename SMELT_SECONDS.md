@@ -2,7 +2,7 @@
 source_file: "src/gameplay/crafting.js"
 type: "code"
 community: "potions-lot10.test.js"
-location: "L135"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED

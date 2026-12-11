@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "sweepOsc"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/sweepOsc
 ---
 
 # envASR()
@@ -18,6 +18,7 @@ tags:
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[bigExplosionSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
+- [[blindSound()]] - `calls` [EXTRACTED]
 - [[breathSound()]] - `calls` [EXTRACTED]
 - [[brewPopSound()]] - `calls` [EXTRACTED]
 - [[brushSound()]] - `calls` [EXTRACTED]
@@ -35,13 +36,17 @@ tags:
 - [[cureBeatSound()]] - `calls` [EXTRACTED]
 - [[curedSound()]] - `calls` [EXTRACTED]
 - [[curseSound()]] - `calls` [EXTRACTED]
+- [[curtainSound()]] - `calls` [EXTRACTED]
 - [[demonGrowlSound()]] - `calls` [EXTRACTED]
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[doorSlideSound()]] - `calls` [EXTRACTED]
+- [[doorSwingSound()]] - `calls` [EXTRACTED]
 - [[elytraSound()]] - `calls` [EXTRACTED]
 - [[emergeSound()]] - `calls` [EXTRACTED]
 - [[enchantSound()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `imports` [EXTRACTED]
 - [[featherSound()]] - `calls` [EXTRACTED]
+- [[fenetresSounds.js]] - `imports` [EXTRACTED]
 - [[fireHissSound()]] - `calls` [EXTRACTED]
 - [[fireWhooshSound()]] - `calls` [EXTRACTED]
 - [[forgeQuenchSound()]] - `calls` [EXTRACTED]
@@ -87,4 +92,4 @@ tags:
 - [[workbenchCraftSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

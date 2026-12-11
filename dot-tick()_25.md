@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Fireball"
-location: "L49"
+community: "CopperGolemGoal"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/CopperGolemGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-give()]] - `calls` [EXTRACTED]
+- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-speed()]] - `calls` [EXTRACTED]
+- [[dot-take()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal

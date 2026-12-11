@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "enchantTable.js"
+community: "EnchantTables"
 location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/EnchantTables
 ---
 
 # .buildRig()
 
 ## Connections
 - [[dot-acquire()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_4]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[buildEnchantBook()]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

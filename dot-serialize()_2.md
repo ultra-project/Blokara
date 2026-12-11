@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/player/Player.js"
 type: "code"
 community: "Experience"
-location: "L81"
+location: "L1302"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Experience
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[dot-serialize()]] - `calls` [INFERRED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/INFERRED #community/Experience

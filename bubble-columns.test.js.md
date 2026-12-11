@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bubble-columns.test.js"
 type: "code"
-community: "bubble-columns.test.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/Playerjs
 ---
 
 # bubble-columns.test.js
@@ -41,7 +41,7 @@ tags:
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[pond()_1]] - `contains` [EXTRACTED]
+- [[pond()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[renderbubbleColumns.js]] - `imports_from` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[stop()]] - `contains` [EXTRACTED]
 - [[worldbubbleColumns.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

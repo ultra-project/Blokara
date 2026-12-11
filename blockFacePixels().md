@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
-location: "L2770"
+community: "items/icons.js"
+location: "L2810"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/items/iconsjs
 ---
 
 # blockFacePixels()
@@ -20,4 +20,4 @@ tags:
 - [[texPixelA()]] - `calls` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -12,15 +12,15 @@ tags:
 # WeatherState
 
 ## Connections
-- [[dot-constructor()_55]] - `calls` [EXTRACTED]
-- [[dot-constructor()_53]] - `method` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
+- [[dot-constructor()_51]] - `method` [EXTRACTED]
 - [[dot-onStrike()]] - `method` [EXTRACTED]
 - [[dot-raining()]] - `method` [EXTRACTED]
-- [[dot-restore()_1]] - `method` [EXTRACTED]
-- [[dot-serialize()_6]] - `method` [EXTRACTED]
-- [[dot-set()_4]] - `method` [EXTRACTED]
+- [[dot-restore()_3]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `method` [EXTRACTED]
+- [[dot-set()_5]] - `method` [EXTRACTED]
 - [[dot-targets()]] - `method` [EXTRACTED]
-- [[dot-update()_1]] - `method` [EXTRACTED]
+- [[dot-update()_24]] - `method` [EXTRACTED]
 - [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[weather.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]

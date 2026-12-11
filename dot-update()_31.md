@@ -1,24 +1,19 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "IoannaFX"
-location: "L394"
+community: "StationAnimations"
+location: "L1427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/StationAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[dot-updateMeshes()]] - `calls` [EXTRACTED]
-- [[dot-updateWaves()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[keyColors()]] - `calls` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

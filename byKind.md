@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "attelage.test.js"
+community: "getItem"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/getItem
 ---
 
 # byKind
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[itemUse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

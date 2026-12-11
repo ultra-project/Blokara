@@ -12,8 +12,8 @@ tags:
 # plankTexture()
 
 ## Connections
-- [[dot-constructor()_155]] - `calls` [EXTRACTED]
+- [[dot-constructor()_127]] - `calls` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_7]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: ".step"
 location: "L1234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/step
 ---
 
 # .updateVitals()
@@ -16,9 +16,9 @@ tags:
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-heal()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[dot-tick()_29]] - `calls` [INFERRED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_35]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/step

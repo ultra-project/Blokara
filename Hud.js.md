@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CARDINALS]] - `contains` [EXTRACTED]
 - [[Hud]] - `contains` [EXTRACTED]
-- [[ICONS_1]] - `contains` [EXTRACTED]
+- [[ICONS]] - `contains` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[MAX_AIR]] - `imports` [EXTRACTED]
 - [[MAX_HEALTH]] - `imports` [EXTRACTED]

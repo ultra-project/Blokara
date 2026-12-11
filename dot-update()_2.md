@@ -1,19 +1,27 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "BubbleColumnFX"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/BubbleColumnFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[dot-baseDetail()]] - `calls` [EXTRACTED]
+- [[dot-bloop()]] - `calls` [EXTRACTED]
+- [[dot-carried()]] - `calls` [EXTRACTED]
+- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
+- [[dot-columnBubble()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[dot-soulBubble()]] - `calls` [EXTRACTED]
+- [[dot-soulWisp()]] - `calls` [EXTRACTED]
+- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
+- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX

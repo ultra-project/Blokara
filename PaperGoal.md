@@ -12,13 +12,13 @@ tags:
 # PaperGoal
 
 ## Connections
-- [[dot-canContinue()_10]] - `method` [EXTRACTED]
-- [[dot-canStart()_14]] - `method` [EXTRACTED]
-- [[dot-constructor()_16]] - `method` [EXTRACTED]
+- [[dot-canContinue()_12]] - `method` [EXTRACTED]
+- [[dot-canStart()_16]] - `method` [EXTRACTED]
+- [[dot-constructor()_18]] - `method` [EXTRACTED]
 - [[dot-pickIdle()_1]] - `method` [EXTRACTED]
-- [[dot-start()_10]] - `method` [EXTRACTED]
-- [[dot-stop()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_17]] - `method` [EXTRACTED]
+- [[dot-start()_12]] - `method` [EXTRACTED]
+- [[dot-stop()_13]] - `method` [EXTRACTED]
+- [[dot-tick()_19]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

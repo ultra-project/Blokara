@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/marteau.js"
 type: "code"
-community: "Player.js"
+community: "crafting.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # HARDNESS_FACTOR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[marteau.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "isSolid"
+community: "blockIndex"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/blockIndex
 ---
 
 # st()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()_1]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/blockIndex

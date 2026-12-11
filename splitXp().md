@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "events.js"
+community: "survie.test.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/survietestjs
 ---
 
 # splitXp()
 
 ## Connections
-- [[dot-spawn()]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

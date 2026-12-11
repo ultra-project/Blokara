@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS_1]] - `contains` [EXTRACTED]
+- [[ACTIONS]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[anvilClangSound()]] - `contains` [EXTRACTED]
@@ -67,6 +67,7 @@ tags:
 - [[fangSound()]] - `contains` [EXTRACTED]
 - [[fearSounds.js]] - `imports_from` [EXTRACTED]
 - [[featherSound()]] - `contains` [EXTRACTED]
+- [[fenetresSounds.js]] - `imports_from` [EXTRACTED]
 - [[filter()]] - `contains` [EXTRACTED]
 - [[fireHissSound()]] - `contains` [EXTRACTED]
 - [[fireWhooshSound()]] - `contains` [EXTRACTED]
@@ -115,7 +116,7 @@ tags:
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[pageSound()]] - `contains` [EXTRACTED]
-- [[pick()_1]] - `contains` [EXTRACTED]
+- [[pick()_2]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[ping()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]
@@ -130,7 +131,7 @@ tags:
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[puffSound()]] - `contains` [EXTRACTED]
 - [[quillSound()]] - `contains` [EXTRACTED]
-- [[rand()_1]] - `contains` [EXTRACTED]
+- [[rand()]] - `contains` [EXTRACTED]
 - [[resources]] - `contains` [EXTRACTED]
 - [[roarSound()]] - `contains` [EXTRACTED]
 - [[rocketSound()]] - `contains` [EXTRACTED]

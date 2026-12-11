@@ -12,8 +12,8 @@ tags:
 # .toss()
 
 ## Connections
-- [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-light()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]

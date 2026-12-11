@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Fireball"
+community: "blockReader.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/blockReaderjs
 ---
 
 # .radius()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

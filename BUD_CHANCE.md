@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "mobilier.js"
+community: "fonctionnels.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/fonctionnelsjs
 ---
 
 # BUD_CHANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

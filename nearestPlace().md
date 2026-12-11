@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "attelage.test.js"
+community: "getItem"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/getItem
 ---
 
 # nearestPlace()
@@ -15,4 +15,4 @@ tags:
 - [[cartes.js]] - `contains` [EXTRACTED]
 - [[useExplorationMap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "iconURL"
-location: "L2625"
+community: "bannerPatterns.js"
+location: "L2665"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/bannerPatternsjs
 ---
 
 # iconCanvas()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

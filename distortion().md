@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "rand"
+community: "sweepOsc"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/sweepOsc
 ---
 
 # distortion()
@@ -17,4 +17,4 @@ tags:
 - [[screamVoice()]] - `calls` [EXTRACTED]
 - [[stingerSound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

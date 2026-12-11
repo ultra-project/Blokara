@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L154"
+community: "blocks-behaviors.js"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocks-behaviorsjs
 ---
 
 # connectsTo()
@@ -15,4 +15,4 @@ tags:
 - [[connectionMask()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

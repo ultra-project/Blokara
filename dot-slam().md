@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ChestAnimations"
+community: "chestAnimations.js"
 location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/chestAnimationsjs
 ---
 
 # .slam()
@@ -15,4 +15,4 @@ tags:
 - [[dot-stepLid()]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

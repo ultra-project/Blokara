@@ -1,18 +1,17 @@
 ---
-source_file: "tests/enchantFX.test.js"
+source_file: "tests/abattage.test.js"
 type: "code"
-community: "enchantTable.js"
-location: "L10"
+community: "treeFall.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/treeFalljs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[setup()_4]] - `calls` [EXTRACTED]
+- [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "Vehicle.js"
-location: "L22"
+community: "passage.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/passagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/passagejs

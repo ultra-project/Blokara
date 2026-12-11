@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "discFX.js"
-location: "L168"
+community: "keybinds.js"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/keybindsjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-wave()_1]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-restart()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "SleepController"
+community: "behaviors.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/behaviorsjs
 ---
 
 # .monsterNear()
 
 ## Connections
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

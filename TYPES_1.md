@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dragons.test.js"
 type: "code"
-community: "getItem"
+community: "three"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # TYPES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/three

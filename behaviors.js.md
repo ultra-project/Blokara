@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # behaviors.js
@@ -45,6 +45,7 @@ tags:
 - [[fonctionnels.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
+- [[gameplayfenetres.js]] - `imports_from` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
 - [[hasRandomTick()]] - `contains` [EXTRACTED]
 - [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
@@ -92,7 +93,7 @@ tags:
 - [[selectionBoxes()]] - `contains` [EXTRACTED]
 - [[selectionCache]] - `contains` [EXTRACTED]
 - [[setTicks]] - `contains` [EXTRACTED]
-- [[shapes]] - `contains` [EXTRACTED]
+- [[shapes_1]] - `contains` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -100,11 +101,11 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[tickOnSet()]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `contains` [EXTRACTED]
-- [[uses]] - `contains` [EXTRACTED]
+- [[uses_1]] - `contains` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

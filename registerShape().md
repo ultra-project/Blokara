@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "mobilier.js"
+community: "fonctionnels.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/fonctionnelsjs
 ---
 
 # registerShape()
@@ -18,6 +18,7 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports` [EXTRACTED]
+- [[gameplayfenetres.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

@@ -1,0 +1,18 @@
+---
+source_file: "src/ui/Options.js"
+type: "code"
+community: "Options.js"
+location: "L250"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Optionsjs
+---
+
+# .toggle()
+
+## Connections
+- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

@@ -1,18 +1,20 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "introWater.js"
-location: "L24"
+community: "BlockReader"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [INFERRED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[rayGrid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

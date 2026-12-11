@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "sweepOsc"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/sweepOsc
 ---
 
 # sweepOsc()
@@ -21,6 +21,7 @@ tags:
 - [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
 - [[bigExplosionSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
+- [[blindSound()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
 - [[bloopSound()]] - `calls` [EXTRACTED]
 - [[breathSound()]] - `calls` [EXTRACTED]
@@ -47,6 +48,8 @@ tags:
 - [[deathSound()]] - `calls` [EXTRACTED]
 - [[demonGrowlSound()]] - `calls` [EXTRACTED]
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[doorShutSound()]] - `calls` [EXTRACTED]
+- [[doorSwingSound()]] - `calls` [EXTRACTED]
 - [[dripSound()]] - `calls` [EXTRACTED]
 - [[eatSound()]] - `calls` [EXTRACTED]
 - [[elytraSound()]] - `calls` [EXTRACTED]
@@ -56,6 +59,7 @@ tags:
 - [[fangSound()]] - `calls` [EXTRACTED]
 - [[fearHeartSound()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `imports` [EXTRACTED]
+- [[fenetresSounds.js]] - `imports` [EXTRACTED]
 - [[fireworkSound()]] - `calls` [EXTRACTED]
 - [[forgeDunkSound()]] - `calls` [EXTRACTED]
 - [[forgeHitSound()]] - `calls` [EXTRACTED]
@@ -127,4 +131,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

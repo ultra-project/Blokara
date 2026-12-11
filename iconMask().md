@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "asie.test.js"
-location: "L2567"
+community: "crafting.js"
+location: "L2607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/craftingjs
 ---
 
 # iconMask()
@@ -21,4 +21,4 @@ tags:
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

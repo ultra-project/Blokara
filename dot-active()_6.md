@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "discFX.js"
-location: "L179"
+community: "keybinds.js"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/keybindsjs
 ---
 
 # .active()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

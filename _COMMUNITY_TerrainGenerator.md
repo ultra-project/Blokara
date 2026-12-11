@@ -10,9 +10,9 @@ members: 18
 ## Members
 - [[dot-blob()]] - code - src/world/TerrainGenerator.js
 - [[dot-classify()]] - code - src/world/TerrainGenerator.js
-- [[dot-getBiome()_1]] - code - src/world/TerrainGenerator.js
-- [[dot-getBiome3D()_1]] - code - src/world/TerrainGenerator.js
-- [[dot-getHeight()_1]] - code - src/world/TerrainGenerator.js
+- [[dot-getBiome()_2]] - code - src/world/TerrainGenerator.js
+- [[dot-getBiome3D()_2]] - code - src/world/TerrainGenerator.js
+- [[dot-getHeight()_2]] - code - src/world/TerrainGenerator.js
 - [[dot-inCaveBiomeRange()]] - code - src/world/TerrainGenerator.js
 - [[dot-isCave()]] - code - src/world/TerrainGenerator.js
 - [[dot-isSnowyColumn()]] - code - src/world/TerrainGenerator.js
@@ -22,9 +22,9 @@ members: 18
 - [[dot-subSurfaceBlock()]] - code - src/world/TerrainGenerator.js
 - [[dot-surfaceBlock()]] - code - src/world/TerrainGenerator.js
 - [[TerrainGenerator]] - code - src/world/TerrainGenerator.js
-- [[chunk()_1]] - code - tests/world.test.js
+- [[chunk()_3]] - code - tests/world.test.js
 - [[generator()]] - code - tests/biomes.test.js
-- [[smooth()_3]] - code - src/world/TerrainGenerator.js
+- [[smooth()]] - code - src/world/TerrainGenerator.js
 - [[spline()]] - code - src/world/TerrainGenerator.js
 
 ## Live Query (requires Dataview plugin)
@@ -35,18 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 11 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_NetherGenerator]]
-- 3 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_biomes.test.js]]
 - 1 edge to [[_COMMUNITY_minimap.test.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_weather.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[TerrainGenerator]] - degree 33, connects to 8 communities
+- [[TerrainGenerator]] - degree 33, connects to 6 communities
 - [[dot-sample()]] - degree 10, connects to 2 communities
 - [[dot-surfaceBlock()]] - degree 4, connects to 2 communities
 - [[dot-blob()]] - degree 3, connects to 1 community

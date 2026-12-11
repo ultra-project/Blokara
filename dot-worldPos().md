@@ -12,11 +12,11 @@ tags:
 # .worldPos()
 
 ## Connections
-- [[dot-burst()_3]] - `calls` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
 - [[dot-centerOf()]] - `calls` [EXTRACTED]
 - [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
-- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-impact()_2]] - `calls` [EXTRACTED]
 - [[dot-leafFlutter()]] - `calls` [EXTRACTED]
 - [[dot-touching()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "isSolid"
+community: "blockIndex"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/blockIndex
 ---
 
 # keyAt()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()_1]] - `calls` [INFERRED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/blockIndex

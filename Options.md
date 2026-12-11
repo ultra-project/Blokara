@@ -12,7 +12,7 @@ tags:
 # Options
 
 ## Connections
-- [[dot-build()_10]] - `method` [EXTRACTED]
+- [[dot-build()_9]] - `method` [EXTRACTED]
 - [[dot-close()_11]] - `method` [EXTRACTED]
 - [[dot-constructor()_158]] - `method` [EXTRACTED]
 - [[dot-importFile()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-savesHtml()]] - `method` [EXTRACTED]
 - [[dot-set()_10]] - `method` [EXTRACTED]
 - [[dot-slider()]] - `method` [EXTRACTED]
-- [[dot-toggle()]] - `method` [EXTRACTED]
+- [[dot-toggle()_1]] - `method` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

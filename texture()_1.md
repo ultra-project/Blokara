@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "explosionFX.js"
-location: "L21"
+community: "bannerPatterns.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/bannerPatternsjs
 ---
 
 # texture()
 
 ## Connections
-- [[dot-spawn()_2]] - `calls` [EXTRACTED]
-- [[effects.js]] - `contains` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

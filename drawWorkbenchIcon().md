@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "mesher.js"
-location: "L1549"
+community: "items/icons.js"
+location: "L1550"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/items/iconsjs
 ---
 
 # drawWorkbenchIcon()
@@ -21,4 +21,4 @@ tags:
 - [[withState()]] - `calls` [EXTRACTED]
 - [[workbenchPixel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

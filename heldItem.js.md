@@ -37,6 +37,7 @@ tags:
 - [[disposeTrident()]] - `imports` [EXTRACTED]
 - [[faceTexture()]] - `contains` [EXTRACTED]
 - [[faceTextures]] - `contains` [EXTRACTED]
+- [[fenetresAnimations.js]] - `imports_from` [EXTRACTED]
 - [[flatGeometry()]] - `contains` [EXTRACTED]
 - [[flatGeos]] - `contains` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]

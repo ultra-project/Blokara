@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mix"
+community: "vnoise"
 location: "L2878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/vnoise
 ---
 
 # momie()
 
 ## Connections
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[retint()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 - [[zombie()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/vnoise

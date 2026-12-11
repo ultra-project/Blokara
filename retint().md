@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mix"
+community: "vnoise"
 location: "L2867"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/vnoise
 ---
 
 # retint()
@@ -17,4 +17,4 @@ tags:
 - [[noye()]] - `calls` [EXTRACTED]
 - [[squelette_givre()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/vnoise

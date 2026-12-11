@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-biomeIndex()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]

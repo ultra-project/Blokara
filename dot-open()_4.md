@@ -1,17 +1,25 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Chat"
-location: "L30"
+community: "chestAnimations.js"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/chestAnimationsjs
 ---
 
 # .open()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-find()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-layout()]] - `calls` [EXTRACTED]
+- [[dot-near()_1]] - `calls` [EXTRACTED]
+- [[dot-refreshItems()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[animatedContainer()]] - `calls` [EXTRACTED]
+- [[chestStyle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

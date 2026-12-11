@@ -1,19 +1,15 @@
 ---
 type: community
-members: 31
+members: 24
 ---
 
 # stationAnimations.js
 
-**Members:** 31 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-brewed()]] - code - src/render/stationAnimations.js
-- [[dot-build()_9]] - code - src/render/stationAnimations.js
-- [[dot-closed()]] - code - src/render/stationAnimations.js
-- [[dot-play()_3]] - code - src/render/stationAnimations.js
-- [[dot-shatter()_1]] - code - src/render/stationAnimations.js
-- [[dot-warmObjects()_13]] - code - src/render/stationAnimations.js
+- [[dot-build()_10]] - code - src/render/stationAnimations.js
+- [[dot-warmObjects()_15]] - code - src/render/stationAnimations.js
 - [[ANVIL]] - code - src/render/stationAnimations.js
 - [[BELL]] - code - src/render/stationAnimations.js
 - [[BREW]] - code - src/render/stationAnimations.js
@@ -25,20 +21,17 @@ members: 31
 - [[SAW]] - code - src/render/stationAnimations.js
 - [[VIAL_COLORS]] - code - src/render/stationAnimations.js
 - [[_axis_2]] - code - src/render/stationAnimations.js
-- [[animatedStation()]] - code - src/render/stationAnimations.js
 - [[bellAngle()]] - code - src/render/stationAnimations.js
 - [[bindStationAnimations()]] - code - src/render/stationAnimations.js
-- [[boxesOf()_2]] - code - src/render/stationAnimations.js
 - [[buffer()_2]] - code - src/render/stationAnimations.js
-- [[center()]] - code - src/render/stationAnimations.js
-- [[geometryFrom()_2]] - code - src/render/stationAnimations.js
+- [[geometryFrom()_3]] - code - src/render/stationAnimations.js
 - [[haloMaterial()_1]] - code - src/render/stationAnimations.js
-- [[haloTexture()_1]] - code - src/render/stationAnimations.js
+- [[haloTexture()_2]] - code - src/render/stationAnimations.js
+- [[heatColor()_1]] - code - src/render/stationAnimations.js
 - [[hotMaterial()]] - code - src/render/stationAnimations.js
 - [[pixelDisc()]] - code - src/world/stationModels.js
 - [[splitStation()]] - code - src/render/stationAnimations.js
 - [[stationAnimations.js]] - code - src/render/stationAnimations.js
-- [[stationFrame()]] - code - src/render/stationAnimations.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,21 +41,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_StationAnimations]]
-- 14 edges to [[_COMMUNITY_mesher.js]]
-- 12 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_StationAnimations]]
+- 4 edges to [[_COMMUNITY_buildHeldItem]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_TreeFalls]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
 
 ## Top bridge nodes
-- [[stationAnimations.js]] - degree 56, connects to 11 communities
-- [[dot-build()_9]] - degree 11, connects to 5 communities
-- [[stationFrame()]] - degree 11, connects to 4 communities
-- [[dot-shatter()_1]] - degree 12, connects to 3 communities
-- [[splitStation()]] - degree 6, connects to 2 communities
+- [[stationAnimations.js]] - degree 56, connects to 14 communities
+- [[dot-build()_10]] - degree 11, connects to 4 communities
+- [[splitStation()]] - degree 6, connects to 3 communities
+- [[pixelDisc()]] - degree 4, connects to 2 communities
+- [[bellAngle()]] - degree 3, connects to 2 communities

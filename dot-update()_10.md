@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "surroundings.js"
-location: "L178"
+community: "WeatherState"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/WeatherState
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

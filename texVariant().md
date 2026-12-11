@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mesher.js"
-location: "L685"
+community: "blocks.js"
+location: "L691"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocksjs
 ---
 
 # texVariant()
@@ -18,4 +18,4 @@ tags:
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

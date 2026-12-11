@@ -22,7 +22,7 @@ tags:
 - [[livres.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paperTexture()]] - `contains` [EXTRACTED]
-- [[rng()_3]] - `contains` [EXTRACTED]
+- [[rng()_1]] - `contains` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

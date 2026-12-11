@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L378"
+community: "audio.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/audiotestjs
 ---
 
 # .start()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

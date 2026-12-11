@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "mannequins.js"
-location: "L239"
+community: "bannerPatterns.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/bannerPatternsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

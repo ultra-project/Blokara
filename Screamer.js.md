@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[buildScreamerFace()]] - `contains` [EXTRACTED]
-- [[clamp()_4]] - `contains` [EXTRACTED]
+- [[clamp()_2]] - `contains` [EXTRACTED]
 - [[composeScreamer()]] - `contains` [EXTRACTED]
-- [[easeOut()_3]] - `contains` [EXTRACTED]
+- [[easeOut()_1]] - `contains` [EXTRACTED]
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[hash()_12]] - `contains` [EXTRACTED]

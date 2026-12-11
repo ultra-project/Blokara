@@ -12,7 +12,7 @@ tags:
 # .allow()
 
 ## Connections
-- [[dot-play()_4]] - `calls` [INFERRED]
+- [[dot-play()_2]] - `calls` [INFERRED]
 - [[RateLimiter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

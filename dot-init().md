@@ -12,7 +12,7 @@ tags:
 # .init()
 
 ## Connections
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-emit()_2]] - `calls` [EXTRACTED]
 - [[dot-fail()]] - `calls` [EXTRACTED]
 - [[dot-load()]] - `calls` [EXTRACTED]
 - [[dot-queue()]] - `calls` [EXTRACTED]

@@ -1,23 +1,23 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "ramp"
-location: "L218"
+community: "blockTextures.js"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/blockTexturesjs
 ---
 
 # comb()
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[hex()_3]] - `calls` [EXTRACTED]
-- [[mix()_8]] - `calls` [EXTRACTED]
-- [[mul()_4]] - `calls` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
+- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[nestBottom()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[wrapV()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/railing.js"
 type: "code"
-community: "mesher.js"
+community: "railing.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/railingjs
 ---
 
 # railingStyle()
@@ -17,4 +17,4 @@ tags:
 - [[railingBoxes()]] - `calls` [EXTRACTED]
 - [[railingFaceVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/railingjs

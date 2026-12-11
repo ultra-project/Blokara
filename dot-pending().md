@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "isSolid"
+community: "survie.test.js"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/survietestjs
 ---
 
 # .pending()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,17 +1,20 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "stations.js"
-location: "L19"
+community: "enchantTable.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/enchantTablejs
 ---
 
 # setup()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

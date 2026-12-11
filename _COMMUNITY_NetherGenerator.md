@@ -13,17 +13,17 @@ members: 32
 - [[dot-biomeIndex()]] - code - src/world/NetherGenerator.js
 - [[dot-ceilingAt()]] - code - src/world/NetherGenerator.js
 - [[dot-columnDensity()]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_128]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_129]] - code - src/world/noise.js
-- [[dot-constructor()_130]] - code - src/world/TerrainGenerator.js
+- [[dot-constructor()_137]] - code - src/world/NetherGenerator.js
+- [[dot-constructor()_138]] - code - src/world/noise.js
+- [[dot-constructor()_139]] - code - src/world/TerrainGenerator.js
 - [[dot-decorateColumn()]] - code - src/world/NetherGenerator.js
 - [[dot-fbm2D()]] - code - src/world/noise.js
-- [[dot-fillChunk()_2]] - code - src/world/NetherGenerator.js
+- [[dot-fillChunk()_3]] - code - src/world/NetherGenerator.js
 - [[dot-floorAt()]] - code - src/world/NetherGenerator.js
 - [[dot-fungusAt()]] - code - src/world/NetherGenerator.js
-- [[dot-getBiome()_2]] - code - src/world/NetherGenerator.js
-- [[dot-getBiome3D()_2]] - code - src/world/NetherGenerator.js
-- [[dot-getHeight()_2]] - code - src/world/NetherGenerator.js
+- [[dot-getBiome()_3]] - code - src/world/NetherGenerator.js
+- [[dot-getBiome3D()_3]] - code - src/world/NetherGenerator.js
+- [[dot-getHeight()_3]] - code - src/world/NetherGenerator.js
 - [[dot-glowstone()]] - code - src/world/NetherGenerator.js
 - [[dot-gridColumn()]] - code - src/world/NetherGenerator.js
 - [[dot-growFungus()]] - code - src/world/NetherGenerator.js
@@ -51,17 +51,18 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 8 edges to [[_COMMUNITY_blockIndex]]
-- 5 edges to [[_COMMUNITY_ChunkWriter]]
+- 7 edges to [[_COMMUNITY_NetherGenerator.js]]
 - 5 edges to [[_COMMUNITY_TerrainGenerator]]
 - 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 3 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_IoannaGenerator.js]]
-- 2 edges to [[_COMMUNITY_IoannaGenerator]]
+- 3 edges to [[_COMMUNITY_IoannaGenerator]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_ChunkWriter]]
+- 1 edge to [[_COMMUNITY_ioanna.test.js]]
+- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
-- [[dot-fillChunk()_2]] - degree 15, connects to 4 communities
-- [[SimplexNoise]] - degree 11, connects to 4 communities
-- [[NetherGenerator]] - degree 27, connects to 3 communities
+- [[SimplexNoise]] - degree 11, connects to 5 communities
+- [[dot-fillChunk()_3]] - degree 15, connects to 4 communities
 - [[dot-noise2D()]] - degree 11, connects to 3 communities
+- [[NetherGenerator]] - degree 27, connects to 2 communities
 - [[dot-fungusAt()]] - degree 6, connects to 2 communities

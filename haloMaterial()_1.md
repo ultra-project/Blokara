@@ -12,9 +12,9 @@ tags:
 # haloMaterial()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_13]] - `calls` [EXTRACTED]
-- [[haloTexture()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_15]] - `calls` [EXTRACTED]
+- [[haloTexture()_2]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

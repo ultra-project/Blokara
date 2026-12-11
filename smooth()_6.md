@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/frissons.js"
 type: "code"
-community: ".update"
+community: "frissons.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/frissonsjs
 ---
 
 # smooth()
 
 ## Connections
 - [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[clamp()_1]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

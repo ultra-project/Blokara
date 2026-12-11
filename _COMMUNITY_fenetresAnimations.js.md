@@ -1,0 +1,82 @@
+---
+type: community
+members: 44
+---
+
+# fenetresAnimations.js
+
+**Members:** 44 nodes
+
+## Members
+- [[dot-buildCell()]] - code - src/render/fenetresAnimations.js
+- [[dot-buildDoor()]] - code - src/render/fenetresAnimations.js
+- [[dot-clear()_6]] - code - src/render/fenetresAnimations.js
+- [[dot-constructor()_111]] - code - src/render/fenetresAnimations.js
+- [[dot-count()_5]] - code - src/render/fenetresAnimations.js
+- [[dot-door()]] - code - src/render/fenetresAnimations.js
+- [[dot-finishCell()]] - code - src/render/fenetresAnimations.js
+- [[dot-finishDoor()]] - code - src/render/fenetresAnimations.js
+- [[dot-near()_3]] - code - src/render/fenetresAnimations.js
+- [[dot-pose()_2]] - code - src/render/fenetresAnimations.js
+- [[dot-reshape()]] - code - src/render/fenetresAnimations.js
+- [[dot-runDepth()]] - code - src/render/fenetresAnimations.js
+- [[dot-runDir()]] - code - src/render/fenetresAnimations.js
+- [[dot-slam()_1]] - code - src/render/fenetresAnimations.js
+- [[dot-sparkle()_1]] - code - src/render/fenetresAnimations.js
+- [[dot-stepDoor()]] - code - src/render/fenetresAnimations.js
+- [[dot-sunDust()]] - code - src/render/fenetresAnimations.js
+- [[dot-toggle()]] - code - src/render/fenetresAnimations.js
+- [[dot-update()_34]] - code - src/render/fenetresAnimations.js
+- [[dot-updateCell()]] - code - src/render/fenetresAnimations.js
+- [[dot-updateDoor()]] - code - src/render/fenetresAnimations.js
+- [[dot-warmObjects()_7]] - code - src/render/fenetresAnimations.js
+- [[CLOSE_SPRING_1]] - code - src/render/fenetresAnimations.js
+- [[FenetreAnimations]] - code - src/render/fenetresAnimations.js
+- [[LINK]] - code - src/world/fenetres.js
+- [[MAX_CELLS]] - code - src/render/fenetresAnimations.js
+- [[MAX_DOORS]] - code - src/render/fenetresAnimations.js
+- [[MOTION_DISTANCE]] - code - src/render/fenetresAnimations.js
+- [[MOTION_TIME]] - code - src/world/fenetres.js
+- [[OPEN_SPRING_1]] - code - src/render/fenetresAnimations.js
+- [[SLIDE_SPRING]] - code - src/render/fenetresAnimations.js
+- [[bindFenetreAnimations()]] - code - src/render/fenetresAnimations.js
+- [[doorKind()]] - code - src/render/fenetresAnimations.js
+- [[easeInOut()_2]] - code - src/render/fenetresAnimations.js
+- [[fenetresAnimations.js]] - code - src/render/fenetresAnimations.js
+- [[geometryFrom()_1]] - code - src/render/fenetresAnimations.js
+- [[glint()]] - code - src/render/fenetresAnimations.js
+- [[glintMaterial()]] - code - src/render/fenetresAnimations.js
+- [[hash()_11]] - code - src/render/fenetresAnimations.js
+- [[meshBlockAlone()]] - code - src/world/mesher.js
+- [[setLight()]] - code - src/render/fenetresAnimations.js
+- [[slideOffset()]] - code - src/world/fenetres.js
+- [[swingHinge()]] - code - src/world/fenetres.js
+- [[venetianMotion()]] - code - src/render/fenetresAnimations.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/fenetresAnimationsjs
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_worldfenetres.js]]
+- 6 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_TreeFalls]]
+- 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_gameplayfenetres.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+
+## Top bridge nodes
+- [[fenetresAnimations.js]] - degree 38, connects to 11 communities
+- [[dot-door()]] - degree 10, connects to 2 communities
+- [[dot-buildDoor()]] - degree 7, connects to 2 communities
+- [[FenetreAnimations]] - degree 24, connects to 1 community
+- [[dot-toggle()]] - degree 9, connects to 1 community

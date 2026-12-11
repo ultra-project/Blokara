@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "EliseGenerator"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

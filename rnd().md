@@ -1,26 +1,19 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "WeaponFX"
-location: "L20"
+community: "EnchantTables"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/EnchantTables
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onCatch()]] - `calls` [EXTRACTED]
-- [[dot-onHit()]] - `calls` [EXTRACTED]
-- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
-- [[dot-onReturn()]] - `calls` [EXTRACTED]
-- [[dot-onRiptide()]] - `calls` [EXTRACTED]
-- [[dot-onSmash()]] - `calls` [EXTRACTED]
-- [[dot-onStuck()]] - `calls` [EXTRACTED]
-- [[dot-onThrow()]] - `calls` [EXTRACTED]
-- [[dot-update()_2]] - `calls` [EXTRACTED]
-- [[weaponFX.js]] - `contains` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

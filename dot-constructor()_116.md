@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L162"
+community: "rand"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/rand
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/rand

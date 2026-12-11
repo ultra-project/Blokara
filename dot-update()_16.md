@@ -1,22 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "BannerCloth"
-location: "L175"
+community: "WaterMaterial.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/WaterMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-fibers()]] - `calls` [EXTRACTED]
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[rowsAt()]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

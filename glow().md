@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
+community: "glow"
 location: "L1120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/glow
 ---
 
 # glow()
@@ -23,8 +23,8 @@ tags:
 - [[meduse()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[rodeur()]] - `calls` [EXTRACTED]
 - [[sentinelle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/glow

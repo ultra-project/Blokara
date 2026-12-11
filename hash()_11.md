@@ -1,17 +1,17 @@
 ---
-source_file: "tests/biomes.test.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "biomes.test.js"
-location: "L15"
+community: "fenetresAnimations.js"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/fenetresAnimationsjs
 ---
 
 # hash()
 
 ## Connections
-- [[biomes.test.js]] - `contains` [EXTRACTED]
+- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

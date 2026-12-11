@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "events.js"
+community: "behaviors.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/behaviorsjs
 ---
 
 # isBed()
@@ -15,4 +15,4 @@ tags:
 - [[bedRespawnSpot()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

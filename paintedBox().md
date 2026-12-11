@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "grain"
+community: "Atlas"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/grain
+  - community/Atlas
 ---
 
 # paintedBox()
@@ -19,4 +19,4 @@ tags:
 - [[mul()]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/grain
+#graphify/code #graphify/EXTRACTED #community/Atlas

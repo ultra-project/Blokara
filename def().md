@@ -1,20 +1,22 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L21"
+community: "rampesEscalier.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/rampesEscalierjs
 ---
 
 # def()
 
 ## Connections
-- [[cauldronUse()]] - `calls` [EXTRACTED]
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[isCampfire()]] - `calls` [EXTRACTED]
-- [[solidBoxes()]] - `calls` [EXTRACTED]
+- [[free()]] - `calls` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `contains` [EXTRACTED]
+- [[sameRailing()]] - `calls` [EXTRACTED]
+- [[strips()]] - `calls` [EXTRACTED]
+- [[withEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

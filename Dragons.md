@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Blokara"
+community: "models.js"
 location: "L440"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/modelsjs
 ---
 
 # Dragons
@@ -15,4 +15,4 @@ tags:
 - [[Blokara]] - `contains` [EXTRACTED]
 - [[dragonModel()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Blokara
+#graphify/document #graphify/EXTRACTED #community/modelsjs

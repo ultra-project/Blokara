@@ -1,19 +1,23 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "spritePixels"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/spritePixels
 ---
 
 # rng()
 
 ## Connections
-- [[TradeScreen.js]] - `contains` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[carrotSprite()]] - `calls` [EXTRACTED]
+- [[itemSprite()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[potatoSprite()]] - `calls` [EXTRACTED]
+- [[riceSprite()]] - `calls` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
+- [[wheatSprite()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/spritePixels

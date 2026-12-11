@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "portalOpening.js"
-location: "L372"
+community: "StationAnimations"
+location: "L1393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/StationAnimations
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-dispose()_3]] - `calls` [INFERRED]
-- [[dot-placePlayer()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-dispose()_10]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

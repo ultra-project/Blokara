@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: ".github/workflows/tests.yml"
 type: "code"
-community: "items/icons.js"
-location: "L2575"
+community: "steps"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/steps
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[with]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/steps

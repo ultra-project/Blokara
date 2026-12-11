@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "mesher.js"
+community: "blocks.js"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocksjs
 ---
 
 # meshOne()
 
 ## Connections
-- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

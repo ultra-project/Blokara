@@ -1,24 +1,20 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "TreeFalls"
-location: "L552"
+community: "hammerSmash.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/hammerSmashjs
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
-- [[dot-updateShatter()]] - `calls` [EXTRACTED]
-- [[dot-worldPos()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[octant()]] - `calls` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
+- [[dot-onSmash()_1]] - `calls` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

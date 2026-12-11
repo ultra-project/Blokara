@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/enchantFX.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "enchantFX.js"
-location: "L10"
+community: "bannerPatterns.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXjs
+  - community/bannerPatternsjs
 ---
 
 # rng()
 
 ## Connections
-- [[build()]] - `calls` [EXTRACTED]
-- [[enchantFX.js]] - `contains` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
+- [[paintingCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

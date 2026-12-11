@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/stackIcons.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "iconURL"
-location: "L9"
+community: "crafting.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/craftingjs
 ---
 
 # cache
 
 ## Connections
-- [[stackIcons.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/craftingjs

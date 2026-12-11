@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/world/fenetres.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L28"
+community: "world/fenetres.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/world/fenetresjs
 ---
 
 # lerp()
 
 ## Connections
-- [[dot-update()_57]] - `calls` [EXTRACTED]
-- [[heatColor()_1]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[curtainBoxes()]] - `calls` [EXTRACTED]
+- [[rollerBar()]] - `calls` [EXTRACTED]
+- [[venetianLayout()]] - `calls` [EXTRACTED]
+- [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

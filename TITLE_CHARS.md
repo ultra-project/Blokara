@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "BookScreen"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/BookScreen
 ---
 
 # TITLE_CHARS
@@ -15,4 +15,4 @@ tags:
 - [[BookScreen.js]] - `imports` [EXTRACTED]
 - [[livres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

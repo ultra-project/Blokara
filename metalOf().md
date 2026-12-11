@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mobilier.js"
+community: "fonctionnels.js"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/fonctionnelsjs
 ---
 
 # metalOf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mannequin.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

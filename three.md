@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "getItem"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # three
@@ -60,6 +60,7 @@ tags:
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 - [[explosifs.test.js]] - `imports_from` [EXTRACTED]
 - [[explosionFX.js]] - `imports_from` [EXTRACTED]
+- [[fenetresAnimations.js]] - `imports_from` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[frissons.test.js]] - `imports_from` [EXTRACTED]
@@ -102,4 +103,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/three

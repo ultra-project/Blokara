@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-activate()]] - `calls` [EXTRACTED]
 - [[dot-update()_43]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_10]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_9]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 - [[beamMaterial()]] - `calls` [EXTRACTED]
 - [[vivid()]] - `calls` [EXTRACTED]

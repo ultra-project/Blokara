@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "events.js"
+community: "behaviors.js"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/behaviorsjs
 ---
 
 # isMature()
@@ -17,4 +17,4 @@ tags:
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

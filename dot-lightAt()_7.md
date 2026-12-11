@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L157"
+community: "Mannequins"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/Mannequins
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-burst()_4]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/Mannequins

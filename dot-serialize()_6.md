@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "WeatherState"
-location: "L163"
+community: "ItemEntity"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/ItemEntity
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_7]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

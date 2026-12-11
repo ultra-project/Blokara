@@ -12,10 +12,10 @@ tags:
 # Bolt
 
 ## Connections
-- [[dot-build()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_55]] - `calls` [EXTRACTED]
-- [[dot-constructor()_54]] - `method` [EXTRACTED]
-- [[dot-update()_14]] - `method` [EXTRACTED]
+- [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
+- [[dot-constructor()_52]] - `method` [EXTRACTED]
+- [[dot-update()_10]] - `method` [EXTRACTED]
 - [[Weather.js_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

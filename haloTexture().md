@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "enchantTable.js"
-location: "L168"
+community: "frissons.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/frissonsjs
 ---
 
 # haloTexture()
 
 ## Connections
-- [[canvasTexture()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[sharedResources()]] - `indirect_call` [INFERRED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

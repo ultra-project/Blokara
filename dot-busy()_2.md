@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "portalOpening.js"
-location: "L219"
+community: "ioannaPortalOpening.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .busy()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

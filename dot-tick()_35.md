@@ -1,18 +1,23 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "potions-lot10.test.js"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/potions-lot10testjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-hasEffect()]] - `calls` [EXTRACTED]
+- [[dot-heal()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

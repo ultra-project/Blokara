@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L204"
+community: "models.js"
+location: "L13"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - graphify/INFERRED
+  - community/modelsjs
 ---
 
 # hash()
 
 ## Connections
-- [[chestAnimations.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/INFERRED #community/modelsjs

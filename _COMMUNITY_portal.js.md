@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # portal.js
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[MAX_INNER]] - code - src/gameplay/portal.js
@@ -30,7 +30,6 @@ members: 24
 - [[openFrame()]] - code - src/gameplay/portal.js
 - [[portal.js]] - code - src/gameplay/portal.js
 - [[portalTypeOf()]] - code - src/gameplay/portal.js
-- [[registerNeighborUpdate()]] - code - src/world/behaviors.js
 - [[tryLight()]] - code - src/gameplay/portal.js
 
 ## Live Query (requires Dataview plugin)
@@ -41,22 +40,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_portalOpening.js]]
-- 11 edges to [[_COMMUNITY_blocks.js]]
 - 8 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_ioanna.test.js]]
+- 5 edges to [[_COMMUNITY_portalOpening.test.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_PortalOpening]]
+- 2 edges to [[_COMMUNITY_sweepOsc]]
 - 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
 - 1 edge to [[_COMMUNITY_passage.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_mobilier.js]]
 
 ## Top bridge nodes
-- [[portal.js]] - degree 41, connects to 8 communities
-- [[registerNeighborUpdate()]] - degree 6, connects to 5 communities
+- [[portal.js]] - degree 41, connects to 11 communities
+- [[openFrame()]] - degree 12, connects to 4 communities
 - [[lightByPlayer()]] - degree 7, connects to 3 communities
 - [[completeArrival()]] - degree 8, connects to 2 communities
 - [[buildFloorPortal()]] - degree 5, connects to 2 communities

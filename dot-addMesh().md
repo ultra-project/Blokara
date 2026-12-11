@@ -12,9 +12,9 @@ tags:
 # .addMesh()
 
 ## Connections
-- [[dot-beam()_1]] - `calls` [EXTRACTED]
+- [[dot-beam()]] - `calls` [EXTRACTED]
 - [[dot-column()_1]] - `calls` [EXTRACTED]
-- [[dot-flash()_1]] - `calls` [EXTRACTED]
+- [[dot-flash()]] - `calls` [EXTRACTED]
 - [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 

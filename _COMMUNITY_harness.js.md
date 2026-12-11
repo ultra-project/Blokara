@@ -22,7 +22,7 @@ members: 36
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildPieces()]] - code - src/entity/mobArmorModel.js
 - [[buildSaddle()]] - code - src/entity/harness.js
-- [[clamp()_3]] - code - src/entity/mobArmorModel.js
+- [[clamp()_4]] - code - src/entity/mobArmorModel.js
 - [[crackedScale()]] - code - src/entity/mobArmorModel.js
 - [[disposeArmor()]] - code - src/entity/mobArmorModel.js
 - [[disposePieces()]] - code - src/entity/mobArmorModel.js
@@ -32,7 +32,7 @@ members: 36
 - [[leatherTexture()_1]] - code - src/entity/harness.js
 - [[lookOf()]] - code - src/entity/mobArmorModel.js
 - [[material()]] - code - src/entity/mobArmorModel.js
-- [[materials]] - code - src/entity/mobArmorModel.js
+- [[materials_1]] - code - src/entity/mobArmorModel.js
 - [[mobArmorModel.js]] - code - src/entity/mobArmorModel.js
 - [[nameTexture()]] - code - src/entity/harness.js
 - [[plate()]] - code - src/entity/mobArmorModel.js
@@ -53,15 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_Mob.js]]
 - 4 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_attelage.test.js]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_stations.js]]
+- 4 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[harness.js]] - degree 26, connects to 5 communities
+- [[harness.js]] - degree 26, connects to 4 communities
 - [[mobArmorModel.js]] - degree 22, connects to 3 communities
 - [[syncGear()]] - degree 8, connects to 2 communities
 - [[disposeArmor()]] - degree 4, connects to 2 communities

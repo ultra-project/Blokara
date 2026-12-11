@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
-location: "L2544"
+community: "items/icons.js"
+location: "L2545"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/items/iconsjs
 ---
 
 # drawBlockIcon()
@@ -16,6 +16,7 @@ tags:
 - [[drawBlock()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawDoor()]] - `calls` [EXTRACTED]
+- [[drawFenetreIcon()]] - `calls` [EXTRACTED]
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[drawIsoBoxes()]] - `calls` [EXTRACTED]
 - [[drawLadder()]] - `calls` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[spritePixels()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

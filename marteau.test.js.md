@@ -1,12 +1,12 @@
 ---
 source_file: "tests/marteau.test.js"
 type: "code"
-community: "Player.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # marteau.test.js
@@ -21,7 +21,7 @@ tags:
 - [[RIPPLE]] - `imports` [EXTRACTED]
 - [[SWING_KIND]] - `imports` [EXTRACTED]
 - [[TIERS]] - `contains` [EXTRACTED]
-- [[addEventListener()_9]] - `contains` [EXTRACTED]
+- [[addEventListener()_4]] - `contains` [EXTRACTED]
 - [[applicableEnchants()]] - `imports` [EXTRACTED]
 - [[bindHammerSmashes()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[waveShape()]] - `imports` [EXTRACTED]
 - [[weaponAnim.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

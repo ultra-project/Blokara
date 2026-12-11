@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-clear()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
-- [[dot-constructor()_79]] - `method` [EXTRACTED]
+- [[dot-constructor()_83]] - `calls` [EXTRACTED]
+- [[dot-constructor()_82]] - `method` [EXTRACTED]
 - [[dot-kill()]] - `method` [EXTRACTED]
 - [[dot-spawn()_1]] - `method` [EXTRACTED]
 - [[dot-update()_25]] - `method` [EXTRACTED]

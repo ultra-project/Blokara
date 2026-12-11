@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "attelage.js"
-location: "L47"
+community: "fonctionnels.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/fonctionnelsjs
 ---
 
 # drop()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
-- [[snapLeash()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

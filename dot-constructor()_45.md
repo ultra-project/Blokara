@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "PassageFX"
-location: "L70"
+community: "ChunkWriter"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

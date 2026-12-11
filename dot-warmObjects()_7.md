@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L198"
+community: "fenetresAnimations.js"
+location: "L494"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/fenetresAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-prime()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[terrainGeometry()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[glintMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

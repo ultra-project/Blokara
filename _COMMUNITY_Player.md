@@ -1,17 +1,16 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Player
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[dot-aabb()]] - code - src/player/Player.js
 - [[dot-armorStats()]] - code - src/player/Player.js
 - [[dot-attackCharge()]] - code - src/player/Player.js
-- [[dot-attackEntity()]] - code - src/player/Player.js
 - [[dot-blocking()]] - code - src/player/Player.js
 - [[dot-boxesIn()]] - code - src/player/Player.js
 - [[dot-breakTarget()]] - code - src/player/Player.js
@@ -31,7 +30,6 @@ members: 24
 - [[dot-showCrackSquare()]] - code - src/player/Player.js
 - [[dot-sweep()]] - code - src/player/Player.js
 - [[Player]] - code - src/player/Player.js
-- [[isSmash()]] - code - src/gameplay/masse.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,26 +39,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_dot-damage]]
-- 11 edges to [[_COMMUNITY_dot-updateActions]]
-- 10 edges to [[_COMMUNITY_dot-step]]
+- 15 edges to [[_COMMUNITY_dot-updateActions]]
+- 13 edges to [[_COMMUNITY_dot-step]]
 - 9 edges to [[_COMMUNITY_dot-constructor]]
-- 5 edges to [[_COMMUNITY_Player.js]]
+- 7 edges to [[_COMMUNITY_Player.js]]
 - 4 edges to [[_COMMUNITY_dot-restore]]
-- 2 edges to [[_COMMUNITY_trident.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_rampes.js]]
+- 1 edge to [[_COMMUNITY_dot-updateTarget]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_potions-lot10.test.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[Player]] - degree 69, connects to 10 communities
-- [[dot-attackEntity()]] - degree 8, connects to 5 communities
 - [[dot-breakTarget()]] - degree 5, connects to 2 communities
-- [[isSmash()]] - degree 3, connects to 2 communities
+- [[dot-onLeftPress()]] - degree 4, connects to 2 communities
 - [[dot-aabb()]] - degree 5, connects to 1 community
+- [[dot-boxesIn()]] - degree 5, connects to 1 community

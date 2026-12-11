@@ -12,9 +12,9 @@ tags:
 # pointsToNext()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
 - [[dot-progress()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [EXTRACTED]
+- [[dot-restore()]] - `calls` [EXTRACTED]
 - [[dot-spend()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[totalForLevel()]] - `calls` [EXTRACTED]

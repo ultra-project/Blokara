@@ -1,12 +1,12 @@
 ---
 source_file: "tests/ioanna.test.js"
 type: "code"
-community: "getItem"
+community: "ioanna.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ioannatestjs
 ---
 
 # ioanna.test.js
@@ -30,7 +30,7 @@ tags:
 - [[IOANNA_TIMES]] - `imports` [EXTRACTED]
 - [[IOANNA_TYPES]] - `imports` [EXTRACTED]
 - [[IoannaGenerator.js]] - `imports_from` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[PORTAL_TYPES]] - `imports` [EXTRACTED]
 - [[SCENE_Y]] - `imports` [EXTRACTED]
 - [[SHRINES]] - `imports` [EXTRACTED]
@@ -63,10 +63,10 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[keyVoxelGeometry()]] - `imports` [EXTRACTED]
 - [[lightByPlayer()]] - `imports` [EXTRACTED]
-- [[listen()_2]] - `contains` [EXTRACTED]
+- [[listen()_4]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()]] - `contains` [EXTRACTED]
-- [[makeWorld()_12]] - `contains` [EXTRACTED]
+- [[makeManager()_13]] - `contains` [EXTRACTED]
+- [[makeWorld()_23]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[pickIoannaType()]] - `imports` [EXTRACTED]
@@ -75,8 +75,8 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[resetIoanna()]] - `imports` [EXTRACTED]
-- [[run()_12]] - `contains` [EXTRACTED]
-- [[seeded()_3]] - `contains` [EXTRACTED]
+- [[run()_13]] - `contains` [EXTRACTED]
+- [[seeded()_8]] - `contains` [EXTRACTED]
 - [[socleAt()]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[wandVoxelGeometry()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

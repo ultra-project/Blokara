@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "Mob"
+community: "EntityManager.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/EntityManagerjs
 ---
 
 # effectiveSkyLight()
@@ -21,4 +21,4 @@ tags:
 - [[frissons.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

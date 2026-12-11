@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "particles.js"
+community: "Weather.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/Weatherjs
 ---
 
 # STOPS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Weather.js_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

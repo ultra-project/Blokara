@@ -1,25 +1,25 @@
 ---
 source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "railing.js"
+community: "rampesEscalier.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/rampesEscalierjs
 ---
 
 # rampesEscalier.js
 
 ## Connections
-- [[B()_4]] - `contains` [EXTRACTED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[def()_5]] - `contains` [EXTRACTED]
-- [[faceName()_1]] - `contains` [EXTRACTED]
+- [[def()]] - `contains` [EXTRACTED]
+- [[faceName()]] - `contains` [EXTRACTED]
 - [[free()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[withEdge()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/rampesEscalierjs

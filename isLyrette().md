@@ -12,7 +12,7 @@ tags:
 # isLyrette()
 
 ## Connections
-- [[def()_9]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/passagejs

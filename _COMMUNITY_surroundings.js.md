@@ -8,9 +8,9 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-constructor()_48]] - code - src/audio/surroundings.js
-- [[dot-scan()_1]] - code - src/audio/surroundings.js
-- [[dot-update()_10]] - code - src/audio/surroundings.js
+- [[dot-constructor()_46]] - code - src/audio/surroundings.js
+- [[dot-scan()]] - code - src/audio/surroundings.js
+- [[dot-update()_7]] - code - src/audio/surroundings.js
 - [[dot-updateContext()]] - code - src/audio/surroundings.js
 - [[FACING_INDEX]] - code - src/audio/surroundings.js
 - [[FURNACE_KIND]] - code - src/audio/surroundings.js

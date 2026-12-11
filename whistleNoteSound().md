@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "sweepOsc"
 location: "L2172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/sweepOsc
 ---
 
 # whistleNoteSound()
 
 ## Connections
-- [[dot-ignite()]] - `indirect_call` [INFERRED]
+- [[dot-ignite()_2]] - `indirect_call` [INFERRED]
 - [[dot-onSummon()]] - `indirect_call` [INFERRED]
 - [[dot-onWhistle()]] - `indirect_call` [INFERRED]
 - [[dot-onWindup()]] - `indirect_call` [INFERRED]
@@ -24,4 +24,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

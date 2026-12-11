@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "explosionFX.js"
-location: "L76"
+community: "behaviors.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/behaviorsjs
 ---
 
 # KIND
 
 ## Connections
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

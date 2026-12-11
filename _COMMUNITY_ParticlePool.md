@@ -9,8 +9,8 @@ members: 6
 
 ## Members
 - [[dot-clear()_3]] - code - src/render/particles.js
-- [[dot-constructor()_79]] - code - src/render/particles.js
-- [[dot-constructor()_80]] - code - src/render/particles.js
+- [[dot-constructor()_82]] - code - src/render/particles.js
+- [[dot-constructor()_83]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
 - [[dot-update()_25]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
@@ -25,9 +25,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 1 edge to [[_COMMUNITY_audio.test.js]]
-- 1 edge to [[_COMMUNITY_bubble-columns.test.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_particles.js]]
 
 ## Top bridge nodes
 - [[ParticlePool]] - degree 9, connects to 4 communities
-- [[dot-constructor()_80]] - degree 2, connects to 1 community
+- [[dot-constructor()_83]] - degree 2, connects to 1 community

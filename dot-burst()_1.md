@@ -16,6 +16,6 @@ tags:
 - [[dot-shard()]] - `calls` [EXTRACTED]
 - [[dot-updateRig()_1]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

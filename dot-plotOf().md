@@ -1,23 +1,23 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
+community: ".cityColumn"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/cityColumn
 ---
 
 # .plotOf()
 
 ## Connections
 - [[dot-cityColumn()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()_3]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
 - [[dot-palaisChests()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 - [[districtOf()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[plotsOf()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/cityColumn

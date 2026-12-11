@@ -1,25 +1,24 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "StationAnimations"
-location: "L386"
+community: "PotionFX"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/PotionFX
 ---
 
 # .near()
 
 ## Connections
-- [[dot-brewBubble()]] - `calls` [EXTRACTED]
-- [[dot-campfireFx()]] - `calls` [EXTRACTED]
-- [[dot-cauldronFx()]] - `calls` [EXTRACTED]
-- [[dot-emptied()]] - `calls` [EXTRACTED]
-- [[dot-lecternFx()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
-- [[dot-toss()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-onBlessure()]] - `calls` [EXTRACTED]
+- [[dot-onBrew()]] - `calls` [EXTRACTED]
+- [[dot-onGust()]] - `calls` [EXTRACTED]
+- [[dot-onOoze()]] - `calls` [EXTRACTED]
+- [[dot-onTrialOmen()]] - `calls` [EXTRACTED]
+- [[dot-onVermin()]] - `calls` [EXTRACTED]
+- [[dot-onWebs()]] - `calls` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/PotionFX

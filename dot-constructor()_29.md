@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "BlockAnimations"
-location: "L73"
+community: "ExplosionFX"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

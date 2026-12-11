@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
 - [[LoadingScreen.js]] - `imports` [EXTRACTED]
 - [[loadingIsland.js]] - `contains` [EXTRACTED]
 

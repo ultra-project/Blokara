@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L112"
+community: "hammerSmash.js"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/hammerSmashjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_28]] - `calls` [EXTRACTED]
-- [[dot-canStart()_34]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-onSmash()_1]] - `calls` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

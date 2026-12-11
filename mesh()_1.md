@@ -1,12 +1,12 @@
 ---
 source_file: "tests/vitres-troncs.test.js"
 type: "code"
-community: "mesher.js"
+community: "blocks.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocksjs
 ---
 
 # mesh()
@@ -16,4 +16,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[vitres-troncs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

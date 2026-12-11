@@ -12,7 +12,7 @@ tags:
 # escapeHtml()
 
 ## Connections
-- [[dot-build()_10]] - `calls` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
 - [[dot-keysHtml()]] - `calls` [EXTRACTED]
 - [[dot-savesHtml()]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]

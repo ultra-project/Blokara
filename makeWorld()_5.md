@@ -1,18 +1,17 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "Vitals"
-location: "L28"
+community: "three"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/three
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/three

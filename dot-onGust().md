@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-later()_1]] - `calls` [EXTRACTED]
-- [[dot-near()_5]] - `calls` [EXTRACTED]
+- [[dot-near()_4]] - `calls` [EXTRACTED]
 - [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[dot-squareRing()_1]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]

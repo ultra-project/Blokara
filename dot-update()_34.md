@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "mannequins.js"
-location: "L421"
+community: "fenetresAnimations.js"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/fenetresAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-updateCell()]] - `calls` [EXTRACTED]
+- [[dot-updateDoor()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

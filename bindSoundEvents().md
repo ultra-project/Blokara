@@ -2,7 +2,7 @@
 source_file: "src/audio/sounds.js"
 type: "code"
 community: "synth.js"
-location: "L19"
+location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -22,6 +22,8 @@ tags:
 - [[beaconDeactivateSound()]] - `indirect_call` [INFERRED]
 - [[beaconPowerSound()]] - `indirect_call` [INFERRED]
 - [[beaconPulseSound()]] - `indirect_call` [INFERRED]
+- [[blindLandSound()]] - `indirect_call` [INFERRED]
+- [[blindSound()]] - `indirect_call` [INFERRED]
 - [[blockSound()]] - `indirect_call` [INFERRED]
 - [[brewDripSound()]] - `indirect_call` [INFERRED]
 - [[brewPopSound()]] - `indirect_call` [INFERRED]
@@ -45,9 +47,14 @@ tags:
 - [[cureBeatSound()]] - `indirect_call` [INFERRED]
 - [[curedSound()]] - `indirect_call` [INFERRED]
 - [[curseSound()]] - `indirect_call` [INFERRED]
+- [[curtainSound()]] - `indirect_call` [INFERRED]
 - [[dashSound()]] - `indirect_call` [INFERRED]
 - [[deathSound()]] - `indirect_call` [INFERRED]
 - [[disenchantSound()]] - `indirect_call` [INFERRED]
+- [[doorShutSound()]] - `indirect_call` [INFERRED]
+- [[doorSlideSound()]] - `indirect_call` [INFERRED]
+- [[doorSoftCloseSound()]] - `indirect_call` [INFERRED]
+- [[doorSwingSound()]] - `indirect_call` [INFERRED]
 - [[eatSound()]] - `indirect_call` [INFERRED]
 - [[elytraSound()]] - `indirect_call` [INFERRED]
 - [[emergeSound()]] - `indirect_call` [INFERRED]
@@ -92,6 +99,7 @@ tags:
 - [[pageSound()]] - `indirect_call` [INFERRED]
 - [[pickupSound()]] - `indirect_call` [INFERRED]
 - [[pistonSound()]] - `indirect_call` [INFERRED]
+- [[plantSound()]] - `indirect_call` [INFERRED]
 - [[poleGrabSound()]] - `indirect_call` [INFERRED]
 - [[poleLandSound()]] - `indirect_call` [INFERRED]
 - [[poleRubSound()]] - `indirect_call` [INFERRED]

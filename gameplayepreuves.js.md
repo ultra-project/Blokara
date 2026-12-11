@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[DUNGEON_MOBS]] - `contains` [EXTRACTED]
-- [[FULL()]] - `indirect_call` [INFERRED]
+- [[FULL()_1]] - `indirect_call` [INFERRED]
 - [[LIVE]] - `contains` [EXTRACTED]
 - [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SPAWNER]] - `contains` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[h()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_7]] - `contains` [EXTRACTED]
+- [[key()_6]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]

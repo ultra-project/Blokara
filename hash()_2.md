@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "models.js"
-location: "L13"
+community: "blocks.js"
+location: "L14"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/modelsjs
+  - graphify/EXTRACTED
+  - community/blocksjs
 ---
 
 # hash()
 
 ## Connections
-- [[models.js]] - `indirect_call` [INFERRED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

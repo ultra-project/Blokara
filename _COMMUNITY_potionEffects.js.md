@@ -30,13 +30,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_potions-lot10.test.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_faune.js]]
 
 ## Top bridge nodes
-- [[potionEffects.js]] - degree 19, connects to 5 communities
+- [[potionEffects.js]] - degree 19, connects to 4 communities
 - [[deathEffect()]] - degree 6, connects to 1 community
 - [[gust()]] - degree 3, connects to 1 community
 - [[weave()]] - degree 3, connects to 1 community

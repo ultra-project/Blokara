@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "getItem"
-location: "L71"
+community: "fenetresAnimations.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/fenetresAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

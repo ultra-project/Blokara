@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "texTile"
-location: "L107"
+community: "WeatherState"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/WeatherState
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/WeatherState

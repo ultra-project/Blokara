@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "t"
-location: "L91"
+community: "frame"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/frame
 ---
 
 # .isOpen()
 
 ## Connections
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/frame

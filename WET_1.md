@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/structures/pyramid.js"
+source_file: "src/world/structures/quarries.js"
 type: "code"
 community: "structures/index.js"
-location: "L14"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # WET
 
 ## Connections
-- [[pyramid.js]] - `contains` [EXTRACTED]
+- [[quarries.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/structures/indexjs

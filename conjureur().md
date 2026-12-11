@@ -18,7 +18,7 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[person()]] - `calls` [EXTRACTED]
 - [[pillardHead()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

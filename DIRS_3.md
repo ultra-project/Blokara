@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/railing.js"
+source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "railing.js"
-location: "L26"
+community: "noise.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/railingjs
+  - community/noisejs
 ---
 
 # DIRS
 
 ## Connections
-- [[railing.js]] - `contains` [EXTRACTED]
+- [[citadelle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/railingjs
+#graphify/code #graphify/EXTRACTED #community/noisejs

@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "frame"
-location: "L667"
+location: "L671"
 tags:
   - graphify/code
   - graphify/EXTRACTED

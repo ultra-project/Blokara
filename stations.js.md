@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/Playerjs
 ---
 
 # stations.js
@@ -22,7 +22,7 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[ITEM_PATTERNS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
-- [[MATERIALS_1]] - `contains` [EXTRACTED]
+- [[MATERIALS]] - `contains` [EXTRACTED]
 - [[MAX_LAYERS]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
@@ -66,4 +66,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

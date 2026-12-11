@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "events.js"
-location: "L65"
+community: "ExplosionFX"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/ExplosionFX
 ---
 
 # .spawn()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[initSurvival()]] - `calls` [INFERRED]
-- [[splitXp()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

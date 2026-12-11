@@ -10,14 +10,14 @@ members: 13
 ## Members
 - [[dot-affectMob()]] - code - src/gameplay/throwables.js
 - [[dot-constructor()_58]] - code - src/gameplay/throwables.js
-- [[dot-dispose()_6]] - code - src/gameplay/throwables.js
+- [[dot-dispose()_5]] - code - src/gameplay/throwables.js
 - [[dot-hitsMob()]] - code - src/gameplay/throwables.js
 - [[dot-launchRocket()]] - code - src/gameplay/throwables.js
-- [[dot-mesh()_1]] - code - src/gameplay/throwables.js
+- [[dot-mesh()]] - code - src/gameplay/throwables.js
 - [[dot-removeMesh()]] - code - src/gameplay/throwables.js
 - [[dot-splash()_2]] - code - src/gameplay/throwables.js
 - [[dot-throwPotion()]] - code - src/gameplay/throwables.js
-- [[dot-update()_18]] - code - src/gameplay/throwables.js
+- [[dot-update()_14]] - code - src/gameplay/throwables.js
 - [[Throwables]] - code - src/gameplay/throwables.js
 - [[run()_5]] - code - tests/throwables.test.js
 - [[solidAt()]] - code - src/gameplay/throwables.js
@@ -30,9 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_attelage.test.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[Throwables]] - degree 13, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "audio.test.js"
 location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/audiotestjs
 ---
 
 # .pauseTrack()
@@ -15,4 +15,4 @@ tags:
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

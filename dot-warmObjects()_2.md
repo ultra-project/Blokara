@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "PassageFX"
-location: "L299"
+community: "shellBoxes.js"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/shellBoxesjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

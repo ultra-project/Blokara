@@ -12,7 +12,7 @@ tags:
 # .start()
 
 ## Connections
-- [[dot-go()]] - `calls` [EXTRACTED]
+- [[dot-go()_1]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GoHomeGoal

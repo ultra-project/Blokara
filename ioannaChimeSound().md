@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "sweepOsc"
 location: "L2153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/sweepOsc
 ---
 
 # ioannaChimeSound()
 
 ## Connections
-- [[dot-ignite()]] - `indirect_call` [INFERRED]
+- [[dot-ignite()_2]] - `indirect_call` [INFERRED]
 - [[dot-onKey()]] - `indirect_call` [INFERRED]
 - [[dot-onPop()]] - `indirect_call` [INFERRED]
 - [[dot-onVictory()]] - `indirect_call` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

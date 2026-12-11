@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/balise.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L35"
+community: "Blast.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Blastjs
 ---
 
 # keyOf()
 
 ## Connections
-- [[balise.js]] - `contains` [EXTRACTED]
-- [[pyramidLevel()]] - `calls` [EXTRACTED]
-- [[tickBeacons()]] - `calls` [EXTRACTED]
+- [[dot-after()]] - `calls` [EXTRACTED]
+- [[dot-stepRays()]] - `calls` [EXTRACTED]
+- [[Blast.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "grain"
+community: "ItemEntity"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/grain
+  - community/ItemEntity
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/grain
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

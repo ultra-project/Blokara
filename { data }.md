@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/texAtlasWorker.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "texTile"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/texTile
 ---
 
 # { data }
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[texAtlasWorker.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/texTile

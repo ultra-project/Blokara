@@ -1,19 +1,20 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # IoannaGenerator
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[dot-biomeKey()]] - code - src/world/IoannaGenerator.js
 - [[dot-chestsInChunk()]] - code - src/world/IoannaGenerator.js
 - [[dot-column()]] - code - src/world/IoannaGenerator.js
+- [[dot-constructor()_32]] - code - src/world/IoannaGenerator.js
 - [[dot-featureOf()]] - code - src/world/IoannaGenerator.js
 - [[dot-features()]] - code - src/world/IoannaGenerator.js
-- [[dot-fillChunk()_1]] - code - src/world/IoannaGenerator.js
+- [[dot-fillChunk()]] - code - src/world/IoannaGenerator.js
 - [[dot-getBiome()]] - code - src/world/IoannaGenerator.js
 - [[dot-getBiome3D()]] - code - src/world/IoannaGenerator.js
 - [[dot-getHeight()]] - code - src/world/IoannaGenerator.js
@@ -25,7 +26,10 @@ members: 18
 - [[dot-shrineBase()]] - code - src/world/IoannaGenerator.js
 - [[dot-shrineColumn()]] - code - src/world/IoannaGenerator.js
 - [[dot-shrineNear()]] - code - src/world/IoannaGenerator.js
+- [[B()]] - code - src/world/IoannaGenerator.js
 - [[IoannaGenerator]] - code - src/world/IoannaGenerator.js
+- [[SHRINE_MAT()]] - code - src/world/IoannaGenerator.js
+- [[biomeAngle()]] - code - src/world/IoannaGenerator.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_IoannaGenerator.js]]
+- 8 edges to [[_COMMUNITY_ioanna.test.js]]
+- 3 edges to [[_COMMUNITY_NetherGenerator]]
 - 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 3 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
 - [[IoannaGenerator]] - degree 21, connects to 2 communities
 - [[dot-getHeight()]] - degree 9, connects to 2 communities
-- [[dot-sectorAt()]] - degree 7, connects to 2 communities
 - [[dot-scatter()]] - degree 4, connects to 2 communities
-- [[dot-sceneColumn()]] - degree 4, connects to 2 communities
+- [[dot-sectorAt()]] - degree 7, connects to 1 community
+- [[biomeAngle()]] - degree 6, connects to 1 community

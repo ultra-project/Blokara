@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "grain"
+community: "frissons.js"
 location: "L5083"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/grain
+  - community/frissonsjs
 ---
 
 # sampleFace()
@@ -20,4 +20,4 @@ tags:
 - [[mul()]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/grain
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

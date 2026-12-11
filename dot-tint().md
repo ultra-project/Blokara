@@ -12,7 +12,7 @@ tags:
 # .tint()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
+- [[dot-ambient()]] - `calls` [EXTRACTED]
 - [[dot-onSpawn()]] - `calls` [EXTRACTED]
 - [[dot-onTrialEject()]] - `calls` [EXTRACTED]
 - [[dot-onTrialSpawn()]] - `calls` [EXTRACTED]

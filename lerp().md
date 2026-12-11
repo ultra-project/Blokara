@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "models.js"
-location: "L5196"
+community: ".update"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/update
 ---
 
 # lerp()
 
 ## Connections
-- [[animateHorse()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/update

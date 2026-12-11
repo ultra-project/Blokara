@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/marteau.js"
 type: "code"
-community: "Player.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # marteau.js
@@ -33,4 +33,4 @@ tags:
 - [[marteau.test.js]] - `imports_from` [EXTRACTED]
 - [[miningType()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

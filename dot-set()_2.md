@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: ".damage"
+community: ".updateActions"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/damage
+  - community/updateActions
 ---
 
 # .set()
@@ -21,6 +21,6 @@ tags:
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 - [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_5]] - `calls` [INFERRED]
+- [[fakePlayer()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/damage
+#graphify/code #graphify/INFERRED #community/updateActions

@@ -12,7 +12,7 @@ tags:
 # .lecternFx()
 
 ## Connections
-- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
 - [[dot-runes()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 

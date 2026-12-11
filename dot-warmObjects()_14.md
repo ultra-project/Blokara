@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L134"
+community: "Mannequins"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/Mannequins
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-plateMaterial()]] - `calls` [EXTRACTED]
-- [[dot-waveMaterial()]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/Mannequins

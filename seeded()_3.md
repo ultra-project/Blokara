@@ -1,18 +1,17 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "Experience"
-location: "L52"
+community: "three"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/three
 ---
 
 # seeded()
 
 ## Connections
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/three

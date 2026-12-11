@@ -1,20 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Experience"
-location: "L1302"
+community: "WeatherState"
+location: "L163"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Experience
+  - graphify/EXTRACTED
+  - community/WeatherState
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_3]] - `calls` [INFERRED]
 - [[dot-serialize()_5]] - `calls` [INFERRED]
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Player]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/WeatherState

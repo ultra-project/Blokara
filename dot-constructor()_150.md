@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L105"
+community: "trident.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/tridentjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[HammerSmashes]] - `method` [EXTRACTED]
-- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
-- [[tileTexture()]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

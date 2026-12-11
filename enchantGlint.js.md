@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "ItemEntity.js"
+community: "buildHeldItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildHeldItem
 ---
 
 # enchantGlint.js
@@ -17,7 +17,7 @@ tags:
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
 - [[addGlint()]] - `contains` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
-- [[glintMaterial()]] - `contains` [EXTRACTED]
+- [[glintMaterial()_1]] - `contains` [EXTRACTED]
 - [[glintWarmObject()]] - `contains` [EXTRACTED]
 - [[isEnchanted()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[uniforms]] - `contains` [EXTRACTED]
 - [[updateGlint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

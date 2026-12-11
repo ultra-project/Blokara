@@ -25,7 +25,7 @@ tags:
 - [[mule()]] - `calls` [EXTRACTED]
 - [[ocelot()]] - `calls` [EXTRACTED]
 - [[panda()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[tatou()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rgb

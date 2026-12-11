@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "StationAnimations"
-location: "L1192"
+community: "fenetresAnimations.js"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/fenetresAnimationsjs
 ---
 
 # .pose()
 
 ## Connections
-- [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[dot-poseItems()]] - `calls` [EXTRACTED]
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
-- [[heatColor()]] - `calls` [EXTRACTED]
+- [[dot-updateDoor()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[setLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "particles.js"
+community: "Weather.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/Weatherjs
 ---
 
 # Weather.js
@@ -19,7 +19,7 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[FLAG]] - `imports` [EXTRACTED]
-- [[IS_WATER_1]] - `contains` [EXTRACTED]
+- [[IS_WATER]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[PRECIP]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

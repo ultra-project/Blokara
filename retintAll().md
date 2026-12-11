@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mix"
+community: "retintAll"
 location: "L3950"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/retintAll
 ---
 
 # retintAll()
@@ -24,4 +24,4 @@ tags:
 - [[squelette_sables()]] - `calls` [EXTRACTED]
 - [[villageois_zombie()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/retintAll

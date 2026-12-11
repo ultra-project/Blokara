@@ -12,7 +12,7 @@ tags:
 # .useBucket()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [INFERRED]
+- [[dot-add()_2]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
 - [[dot-set()_2]] - `calls` [INFERRED]

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "ParticlePool"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

@@ -1,13 +1,23 @@
 ---
 type: community
-members: 13
+members: 24
 ---
 
 # NetherGenerator.js
 
-**Members:** 13 nodes
+**Members:** 24 nodes
 
 ## Members
+- [[dot-blocksTree()_1]] - code - src/world/structures/nether/index.js
+- [[dot-chestsInChunk()_3]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_159]] - code - src/world/structures/nether/index.js
+- [[dot-find()_2]] - code - src/world/structures/nether/index.js
+- [[dot-namesAt()]] - code - src/world/structures/nether/index.js
+- [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
+- [[dot-place()_4]] - code - src/world/structures/nether/index.js
+- [[dot-plan()_2]] - code - src/world/structures/nether/index.js
+- [[dot-plansIn()_1]] - code - src/world/structures/nether/index.js
+- [[dot-structuresAt()_1]] - code - src/world/NetherGenerator.js
 - [[BIOME_POINTS]] - code - src/world/NetherGenerator.js
 - [[HOST]] - code - src/world/NetherGenerator.js
 - [[LAVA_FALL]] - code - src/world/NetherGenerator.js
@@ -18,9 +28,10 @@ members: 13
 - [[NETHER_CEILING]] - code - src/world/NetherGenerator.js
 - [[NETHER_FLOOR]] - code - src/world/NetherGenerator.js
 - [[NetherGenerator.js]] - code - src/world/NetherGenerator.js
+- [[NetherStructures]] - code - src/world/structures/nether/index.js
 - [[OPEN]] - code - src/world/NetherGenerator.js
-- [[SCRATCH_1]] - code - src/world/NetherGenerator.js
-- [[SOLID]] - code - src/world/NetherGenerator.js
+- [[SCRATCH_2]] - code - src/world/NetherGenerator.js
+- [[SOLID_1]] - code - src/world/NetherGenerator.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +42,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_NetherGenerator]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 7 edges to [[_COMMUNITY_NetherGenerator]]
+- 4 edges to [[_COMMUNITY_noise.js]]
+- 2 edges to [[_COMMUNITY_ChunkWriter]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_ChunkWriter]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[NetherGenerator.js]] - degree 30, connects to 9 communities
+- [[NetherGenerator.js]] - degree 30, connects to 8 communities
+- [[NetherStructures]] - degree 12, connects to 2 communities
+- [[dot-place()_4]] - degree 5, connects to 2 communities
 - [[NETHER_BIOME_NAMES_FR]] - degree 3, connects to 2 communities
-- [[LAVA_LEVEL]] - degree 2, connects to 1 community
-- [[NETHER_BIOMES]] - degree 2, connects to 1 community
+- [[dot-overlapsKind()]] - degree 5, connects to 1 community

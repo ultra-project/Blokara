@@ -12,7 +12,7 @@ tags:
 # .updateRig()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
 - [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-launchRing()]] - `calls` [EXTRACTED]
 - [[dot-shard()]] - `calls` [EXTRACTED]
@@ -20,9 +20,9 @@ tags:
 - [[dot-tierSparks()]] - `calls` [EXTRACTED]
 - [[dot-update()_43]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[clamp01()_10]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 - [[easeIn()_1]] - `calls` [EXTRACTED]
-- [[easeOut()_1]] - `calls` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[easeOut()_2]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

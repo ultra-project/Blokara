@@ -1,33 +1,33 @@
 ---
 source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "ioannaPortalOpening.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # IoannaOpening
 
 ## Connections
 - [[dot-actor()]] - `method` [EXTRACTED]
-- [[dot-after()]] - `method` [EXTRACTED]
-- [[dot-beam()]] - `method` [EXTRACTED]
-- [[dot-buildVisuals()]] - `method` [EXTRACTED]
-- [[dot-busy()_1]] - `method` [EXTRACTED]
+- [[dot-after()_1]] - `method` [EXTRACTED]
+- [[dot-beam()_1]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()_1]] - `method` [EXTRACTED]
+- [[dot-busy()_2]] - `method` [EXTRACTED]
 - [[dot-camera()]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `calls` [EXTRACTED]
-- [[dot-constructor()_49]] - `method` [EXTRACTED]
-- [[dot-finish()_2]] - `method` [EXTRACTED]
-- [[dot-ignite()]] - `method` [EXTRACTED]
-- [[dot-impact()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_143]] - `calls` [EXTRACTED]
+- [[dot-constructor()_156]] - `method` [EXTRACTED]
+- [[dot-finish()_8]] - `method` [EXTRACTED]
+- [[dot-ignite()_2]] - `method` [EXTRACTED]
+- [[dot-impact()_3]] - `method` [EXTRACTED]
 - [[dot-orbs()]] - `method` [EXTRACTED]
-- [[dot-placePlayer()]] - `method` [EXTRACTED]
-- [[dot-start()_16]] - `method` [EXTRACTED]
-- [[dot-update()_11]] - `method` [EXTRACTED]
+- [[dot-placePlayer()_1]] - `method` [EXTRACTED]
+- [[dot-start()_37]] - `method` [EXTRACTED]
+- [[dot-update()_57]] - `method` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
