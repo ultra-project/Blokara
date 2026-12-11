@@ -32,6 +32,7 @@ import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
 import { logVariant } from './logWoods.js';
 import { railingShape, railingBoxes, railingStyle, cellEdges, partGrain, LED_COLOR } from './railing.js';
+import { curtainBoxes, blindBoxes, sillBoxes, planterBoxes, planterSpots, fenetreConn, fenetrePart, slideBox } from './fenetres.js';
 
 export const PAD = S + 2;
 
@@ -327,6 +328,8 @@ function computeBoxes(def, conn) {
       return rotateAll([B(0, 0, 0, 16, 16, 8), step], st.facing);
     }
     case 'door': {
+      // Porte coulissante (fenetres.js) : ouverte, le vantail est rentré dans le mur.
+      if (def.slide) return rotateAll([B(...slideBox(st), 'z')], st.facing);
       if (!st.open) return rotateAll([B(0, 0, 13, 16, 16, 16, 'z')], st.facing);
       return rotateAll([st.hinge === 'right' ? B(13, 0, 0, 16, 16, 16, 'x') : B(0, 0, 0, 3, 16, 16, 'x')], st.facing);
     }
@@ -476,6 +479,11 @@ function computeBoxes(def, conn) {
       return out;
     }
     case 'railing': return railingBoxes(def, conn);
+    // Fenêtres (fenetres.js) : `conn` vient de fenetreConn (raccords, colonne de stores, appui).
+    case 'curtain': return curtainBoxes(def, conn);
+    case 'blind': return blindBoxes(def, conn);
+    case 'sill': return sillBoxes(def);
+    case 'planter': return planterBoxes(def, conn);
     case 'tripwire': {
       const y = st.powered ? 1 : 1.5;
       return [st.axis === 'x' ? B(0, y, 7.75, 16, y + 0.25, 8.25, 'string') : B(7.75, y, 0, 8.25, y + 0.25, 16, 'string')];
@@ -1107,9 +1115,11 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       const big = b[6] === 'z' ? [4, 5] : b[6] === 'x' ? [2, 3] : [0, 1];
       const panel = def.model === 'trapdoor' ? 3 : st.half === 'upper' ? 1 : 0;
       if (TEX_SET[def.num] >= 0) {
-        // Texture peinte (portes et trappes en cuivre) : rôle « dessus » = haut de porte ou trappe,
-        // « dessous » = bas de porte, « côté » = chant.
-        const role = panel === 0 ? TEX_ROLE.bottom : TEX_ROLE.top;
+        // Texture peinte (portes et trappes en cuivre, portes vitrées) : rôle « dessus » = haut de porte ou
+        // trappe, « dessous » = bas de porte, « côté » = chant. Porte coulissante : « dessous » a la poignée
+        // à gauche de la tuile, « face avant » (son miroir) à droite ; la poignée suit le bord d'attaque.
+        let role = panel === 0 ? TEX_ROLE.bottom : TEX_ROLE.top;
+        if (def.slide && panel === 0 && slideHandleRight(st)) role = TEX_ROLE.front;
         pushBox(t, def, x, y, z, b, tint, {
           pattern: 0,
           variant: (f) => texRoleVariant(def.num, f === big[0] || f === big[1] ? role : TEX_ROLE.side),
@@ -1146,6 +1156,9 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'railing': pushRailing(t, def, x, y, z, tint); return;
+    case 'curtain': case 'blind': case 'sill': case 'planter':
+      pushFenetre(t, def, x, y, z, tint, fenetreConn(def, (dx, dy, dz) => at(x + dx, y + dy, z + dz), BLOCK_DEFS), null, sky, blk);
+      return;
     case 'pole': {
       const conn = poleMask((dx, dy, dz) => at(x + dx, y + dy, z + dz));
       for (const b of modelBoxes(def, conn)) {
@@ -1191,6 +1204,68 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
 //           3 coffre en cuivre (tôles rivetées), 4 coffre d'Ελίζ (pierre sombre, gravures lumineuses)
 //   rôle  : 0 côté de la caisse, 1 façade de la caisse, 2 côté du couvercle, 3 façade du couvercle,
 //           4 moraillon, 5 intérieur (planches dans l'ombre), 6 tranche des parois (coffre ouvert)
+// --- Fenêtres : rideaux, stores, rebords, jardinières (fenetres.js) -------------------------------------
+
+/**
+ * Poignée d'une porte coulissante du côté droit de sa tuile (colonne 15) ? Le bord d'attaque est à
+ * l'opposé de `hinge` ; la tuile suit le monde (u = x ou z croissant), retournée pour les portes tournées
+ * vers s et w ; ouverte, seule la tranche du bord d'attaque dépasse du mur, à l'autre bout de la case.
+ */
+export function slideHandleRight(st) {
+  const flip = st.facing === 's' || st.facing === 'w';
+  return (st.hinge === 'right') === flip ? !st.open : st.open;
+}
+
+/** Variante de shader d'une face de pièce de fenêtre (matière et rôle : fenetrePart). */
+export function fenetreVariant(def, part, f) {
+  const m = fenetrePart(def, part, f);
+  const set = m.set ? texSetOf(m.set) : TEX_SET[def.num];
+  let role = TEX_ROLE[m.role];
+  const alongZ = def.state.facing === 'e' || def.state.facing === 'w';
+  if (m.grain && role === TEX_ROLE.side && f < 2 && alongZ) role = TEX_ROLE.sideRot;
+  return TEX_VARIANT + set * TEX_ROLES + role;
+}
+
+/**
+ * Rideau, store, rebord ou jardinière. `conn` : fenetreConn ; `anim` : état intermédiaire d'une
+ * animation (fenetresAnimations.js), null pour l'état posé.
+ */
+function pushFenetre(t, def, x, y, z, tint, conn, anim, sky, blk) {
+  const boxes = !anim ? modelBoxes(def, conn) : def.model === 'curtain' ? curtainBoxes(def, conn, anim) : blindBoxes(def, conn, anim);
+  for (const b of boxes) pushBox(t, def, x, y, z, b, tint, { pattern: 0, variant: (f) => fenetreVariant(def, b[6], f), skip: b[7] });
+  if (def.model !== 'planter' || !def.state.plante || def.state.plante === 'vide') return;
+  // Trois plants dans le terreau : la croix de la fleur, plus petite, qui ondule au vent.
+  const n = BLOCK_BY_KEY_NUM[def.state.plante];
+  if (n === undefined || SPRITE_TILE[n] < 0) return;
+  const infoX = BLOCK_DEFS[n].patternId + VARIANT * SPRITE_TILE[n];
+  planterSpots(def, conn).forEach(([px, py, pz], i) => {
+    const r = 0.16 + 0.02 * (i % 2), h = 0.52 + 0.06 * (i === 1 ? 1 : 0);
+    const cx = x + px, cz = z + pz, y0 = y + py, y1 = y0 + h;
+    pushQuad(t, [cx - r, y0, cz - r, cx + r, y0, cz + r, cx + r, y1, cz + r, cx - r, y1, cz - r], 0, 1, 0, WHITE, infoX, FACE_SPRITE_SWAY, UV_FULL, tint, sky, blk, true);
+    pushQuad(t, [cx - r, y0, cz + r, cx + r, y0, cz - r, cx + r, y1, cz - r, cx - r, y1, cz + r], 0, 1, 0, WHITE, infoX, FACE_SPRITE_SWAY, UV_FULL, tint, sky, blk, true);
+  });
+}
+
+// Maillage d'un bloc seul (animations : portes, rideaux, stores), sans voisins, en plein jour : la
+// lumière vraie est posée ensuite par l'animation. Positions dans la case (0..1).
+let emptyPadded = null;
+function meshAlone(fn) {
+  emptyPadded ??= new Uint16Array(PAD * PAD * H);
+  gPadded = emptyPadded;
+  gLight = null;
+  const t = makeBuffer();
+  try { fn(t); } finally { gPadded = null; }
+  return toTyped(t);
+}
+/** Un bloc tel que posé, seul dans le vide (vantail de porte…). */
+export function meshBlockAlone(num) {
+  return meshAlone((t) => pushModel(t, BLOCK_DEFS[num], 0, 0, 0, 0, 0, 1, 0xf0));
+}
+/** Un rideau ou un store dans un état intermédiaire (`anim` : { p, dir }), raccords `conn` donnés. */
+export function meshFenetreAt(num, conn, anim) {
+  return meshAlone((t) => pushFenetre(t, BLOCK_DEFS[num], 0, 0, 0, 1, conn, anim, 1, 0));
+}
+
 // + 40 × jointure d'un double coffre (côté de la moitié jumelle) : 0 aucune, 1 +x, 2 −x, 3 +z, 4 −z.
 export const CHEST_ROLE = { body: 0, front: 1, lid: 2, lidFront: 3, latch: 4, inside: 5, rim: 6 };
 /** Direction (dx, dz) de la moitié jumelle d'un double coffre, ou null. */

@@ -7,7 +7,8 @@ import { explosivePixel } from './explosiveTexture.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { STATION_MODELS, stationRole, stationOffset, stationEndsX } from '../world/stationModels.js';
 import { MASKS_OBJETS } from './iconMasks.js';
-import { TEX_SET, TEX_FRONT, TEX_ROLE, texPixel, texPixelA } from '../world/blockTextures.js';
+import { TEX_SET, TEX_FRONT, TEX_ROLE, TEX_ROLES, TEX_VARIANT, texPixel, texPixelA, texTile, texAlpha } from '../world/blockTextures.js';
+import { fenetreVariant } from '../world/mesher.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
@@ -2552,6 +2553,7 @@ function drawBlockIcon(ctx, def) {
       return;
     }
     case 'door': drawDoor(ctx, def); return;
+    case 'curtain': case 'blind': case 'sill': case 'planter': drawFenetreIcon(ctx, def); return;
     case 'ladder': drawLadder(ctx, def); return;
     case 'pane': drawPane(ctx, def); return;
     case 'lantern': drawLantern(ctx, def); return;
@@ -2560,6 +2562,44 @@ function drawBlockIcon(ctx, def) {
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
     case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': case 'spawner': case 'trial_spawner': case 'vault': case 'lyrette': case 'cristal': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
+  }
+}
+
+// --- Fenêtres (world/fenetres.js) : boîtes en perspective, peintes avec les vraies textures ---------------
+
+/** Pixel peint d'une face de pièce : variante du mailleur (fenetreVariant), colonne et ligne de tuile. */
+function fenetrePixel(def, part, f, col, row) {
+  const v = fenetreVariant(def, part, f) - TEX_VARIANT;
+  const set = Math.floor(v / TEX_ROLES), role = v % TEX_ROLES;
+  const a = texAlpha(set, role, 0)[row * 16 + col];
+  if (a < 0.5) return null;
+  const t = texTile(set, role, 0), o = (row * 16 + col) * 3;
+  return [t[o], t[o + 1], t[o + 2], a];
+}
+
+/** Rideau, store, rebord ou jardinière vus en perspective, face avant vers le spectateur. */
+function drawFenetreIcon(ctx, def) {
+  const st = { facing: 's' };
+  if (def.model === 'sill') st.half = 'bottom';
+  const d = BLOCK_DEFS[withState(def.num, st)];
+  const conn = def.model === 'blind' ? 1 << 4 : def.model === 'planter' ? 1 : 0;
+  // Rebord : la tablette agrandie et centrée ; les autres à leur taille réelle.
+  const fit = def.model === 'sill' ? (b) => [b[0] * 0.9 + 0.05, 0.3 + b[1] * 1.8, b[2] * 1.5 - 0.15, b[3] * 0.9 + 0.05, 0.3 + b[4] * 1.8, b[5] * 1.5 - 0.15, b[6]] : (b) => b;
+  const boxes = modelBoxes(d, conn).map(fit).sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const cell = (v) => Math.min(15, Math.max(0, Math.floor(((v * 16) % 16 + 16) % 16)));
+  for (const b of boxes) {
+    const [x0, y0, z0, x1, y1, z1, part] = b;
+    const paint = (f, shade, wx, wy, wz, horizontal) => {
+      const px = horizontal ? fenetrePixel(d, part, f, cell(wx), cell(wz)) : fenetrePixel(d, part, f, cell(f === 2 ? wz : wx), 15 - cell(wy));
+      return px ? [px[0] * shade, px[1] * shade, px[2] * shade] : null;
+    };
+    const o0 = iso(x0, y1, z0);
+    fillParallelogram(ctx, o0, sub(iso(x1, y1, z0), o0), sub(iso(x0, y1, z1), o0), (u, v) => paint(0, 1, x0 + u * (x1 - x0), y1, z0 + v * (z1 - z0), true));
+    const o1 = iso(x0, y1, z1);
+    fillParallelogram(ctx, o1, sub(iso(x1, y1, z1), o1), sub(iso(x0, y0, z1), o1), (u, v) => paint(4, 0.82, x0 + u * (x1 - x0), y1 - v * (y1 - y0) - 1e-4, z1, false));
+    const o2 = iso(x1, y1, z1);
+    fillParallelogram(ctx, o2, sub(iso(x1, y1, z0), o2), sub(iso(x1, y0, z1), o2), (u, v) => paint(2, 0.64, x1, y1 - v * (y1 - y0) - 1e-4, z1 - u * (z1 - z0), false));
   }
 }
 

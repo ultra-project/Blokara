@@ -41,6 +41,7 @@ import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.j
 import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
 import { HammerSmashes, bindHammerSmashes } from './render/hammerSmash.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
+import { FenetreAnimations, bindFenetreAnimations } from './render/fenetresAnimations.js';
 import { PoleSlideFX } from './render/poleSlideFX.js';
 import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
 import { StationAnimations, bindStationAnimations } from './render/stationAnimations.js';
@@ -405,6 +406,9 @@ bindShellBoxes(events, shellBoxes);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
+// Portes qui pivotent ou coulissent, rideaux et stores qui s'ouvrent (render/fenetresAnimations.js).
+const fenetreAnims = new FenetreAnimations({ scene, world, particles: fx.particles, events, cycle, eye: () => player.eye ?? camera.position });
+bindFenetreAnimations(events, fenetreAnims);
 // Rampes de fer : étincelles, acier chauffé, souffle et onde de choc à l'arrivée (render/poleSlideFX.js).
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
@@ -543,7 +547,7 @@ boot.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), ...hammerSmashes.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), potionFX.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...fenetreAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), ...hammerSmashes.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), potionFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -1098,6 +1102,7 @@ function frame() {
   weaponFX.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
+  fenetreAnims.update(dt);
   poleFX.update(dt);
   workbenchAnims.update(dt);
   stationAnims.update(dt);
@@ -1264,4 +1269,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, hammerSmashes, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, hammerSmashes, chestAnims, fenetreAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

@@ -44,6 +44,10 @@ export function itemCategory(key) {
   if (!it) return null;
   if (it.kind === 'block') {
     if (key.startsWith('rampe_escalier_')) return 'construction'; // toutes les rampes ensemble, bois compris
+    // Fenêtres et ouvertures (gameplay/fenetres.js) : portes vitrées et coulissantes avec la construction,
+    // rideaux, stores, rebords et jardinières avec la décoration.
+    if (/^porte_(vitree|verre|coulissante)_/.test(key)) return 'construction';
+    if (/^(rideau|store|rebord|jardiniere)_/.test(key)) return 'decoration';
     if (FUNCTIONAL.has(key) || FUNCTIONAL_BLOCKS.test(key)) return 'fonctionnels';
     if (MECHANISMS.has(key) || MECHANISM_MODELS.has(blockDef(it)?.model) || key.startsWith('ampoule_cuivre')) return 'mecanismes';
     if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude|equitine)$/.test(key)) return 'minerais';
