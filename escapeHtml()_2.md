@@ -12,7 +12,7 @@ tags:
 # escapeHtml()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
+- [[dot-next()_1]] - `calls` [EXTRACTED]
 - [[AchievementsView.js]] - `contains` [EXTRACTED]
 - [[achievementsHtml()]] - `calls` [EXTRACTED]
 - [[cardHtml()]] - `calls` [EXTRACTED]

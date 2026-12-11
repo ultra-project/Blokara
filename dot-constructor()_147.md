@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "FugitiveGoal"
-location: "L93"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[PanicGoal]] - `method` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "DayCycle.js"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-dispose()_4]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

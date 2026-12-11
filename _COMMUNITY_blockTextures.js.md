@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 65
 ---
 
 # blockTextures.js
 
-**Members:** 64 nodes
+**Members:** 65 nodes
 
 ## Members
 - [[ALL()]] - code - src/world/blockTextures.js
@@ -20,14 +20,15 @@ members: 64
 - [[STRAW_1]] - code - src/world/blockTextures.js
 - [[TEX_SET_COUNT]] - code - src/world/blockTextures.js
 - [[TEX_TILE_COUNT]] - code - src/world/blockTextures.js
+- [[abyssTextures()]] - code - src/world/abyssTextures.js
+- [[abyssTextures.js]] - code - src/world/abyssTextures.js
 - [[alphaCache]] - code - src/world/blockTextures.js
 - [[baleEnd()]] - code - src/world/blockTextures.js
 - [[baleSide()]] - code - src/world/blockTextures.js
 - [[baseKey()]] - code - src/world/blockTextures.js
 - [[bee()]] - code - src/world/blockTextures.js
 - [[blockTextures.js]] - code - src/world/blockTextures.js
-- [[cache_7]] - code - src/world/blockTextures.js
-- [[clamp01()_3]] - code - src/world/blockTextures.js
+- [[cache_6]] - code - src/world/blockTextures.js
 - [[comb()]] - code - src/world/blockTextures.js
 - [[coral()]] - code - src/world/blockTextures.js
 - [[coralTones]] - code - src/world/blockTextures.js
@@ -49,11 +50,11 @@ members: 64
 - [[kelpEnd()]] - code - src/world/blockTextures.js
 - [[kelpSide()]] - code - src/world/blockTextures.js
 - [[marble()]] - code - src/world/blockTextures.js
-- [[mix()_2]] - code - src/world/blockTextures.js
+- [[mix()_4]] - code - src/world/blockTextures.js
 - [[moss()]] - code - src/world/blockTextures.js
 - [[mul()_3]] - code - src/world/blockTextures.js
-- [[mushroom()]] - code - src/world/blockTextures.js
-- [[nearest()_2]] - code - src/world/blockTextures.js
+- [[mushroom()_1]] - code - src/world/blockTextures.js
+- [[nearest()_1]] - code - src/world/blockTextures.js
 - [[nestBottom()]] - code - src/world/blockTextures.js
 - [[nestFront()]] - code - src/world/blockTextures.js
 - [[nestPaper()]] - code - src/world/blockTextures.js
@@ -81,19 +82,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_texTile]]
-- 7 edges to [[_COMMUNITY_buildChunkMesh]]
-- 6 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 12 edges to [[_COMMUNITY_texTile]]
+- 12 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
 - 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_buildingTextures]]
-- 1 edge to [[_COMMUNITY_railing.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[blockTextures.js]] - degree 92, connects to 9 communities
+- [[blockTextures.js]] - degree 94, connects to 8 communities
+- [[ramp()]] - degree 21, connects to 1 community
 - [[mul()_3]] - degree 19, connects to 1 community
 - [[tileNoise()]] - degree 18, connects to 1 community
 - [[kelpSide()]] - degree 7, connects to 1 community
-- [[tileNoiseBase()]] - degree 5, connects to 1 community

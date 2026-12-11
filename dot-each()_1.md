@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "texTile"
-location: "L110"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .each()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/texTile

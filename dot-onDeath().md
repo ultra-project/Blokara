@@ -1,22 +1,31 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "EntityManager"
-location: "L383"
+community: "rnd"
+location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/rnd
 ---
 
 # .onDeath()
 
 ## Connections
-- [[dot-dropLoot()]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-tick()_18]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[rollLoot()]] - `calls` [EXTRACTED]
+- [[dot-bubble()]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-column()]] - `calls` [EXTRACTED]
+- [[dot-disposeBody()]] - `calls` [EXTRACTED]
+- [[dot-flash()]] - `calls` [EXTRACTED]
+- [[dot-later()]] - `calls` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[dot-shake()]] - `calls` [EXTRACTED]
+- [[dot-shard()]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
+- [[bigExplosionSound()]] - `indirect_call` [INFERRED]
+- [[leviathanRoarSound()]] - `indirect_call` [INFERRED]
+- [[rnd()]] - `calls` [EXTRACTED]
+- [[shockSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/rnd

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "Mob.js"
-location: "L163"
+community: "trialFX.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/trialFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

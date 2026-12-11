@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Blast.js"
-location: "L178"
+community: "survie.test.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/survietestjs
 ---
 
 # .drain()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[now()]] - `calls` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

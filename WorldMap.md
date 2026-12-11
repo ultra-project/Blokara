@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "constants.js"
+community: "minimap.test.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/minimaptestjs
 ---
 
 # WorldMap
 
 ## Connections
 - [[dot-close()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_96]] - `method` [EXTRACTED]
+- [[dot-constructor()_142]] - `method` [EXTRACTED]
 - [[dot-drawBase()]] - `method` [EXTRACTED]
 - [[dot-drawTarget()]] - `method` [EXTRACTED]
 - [[dot-fillPreviews()]] - `method` [EXTRACTED]
@@ -22,10 +22,10 @@ tags:
 - [[dot-open()_6]] - `method` [EXTRACTED]
 - [[dot-prunePreviews()]] - `method` [EXTRACTED]
 - [[dot-recenter()]] - `method` [EXTRACTED]
-- [[dot-resize()_1]] - `method` [EXTRACTED]
+- [[dot-resize()_2]] - `method` [EXTRACTED]
 - [[dot-showTarget()]] - `method` [EXTRACTED]
-- [[dot-update()_23]] - `method` [EXTRACTED]
+- [[dot-update()_53]] - `method` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

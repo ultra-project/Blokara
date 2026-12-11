@@ -12,12 +12,12 @@ tags:
 # PanicGoal
 
 ## Connections
-- [[dot-canStart()_36]] - `method` [EXTRACTED]
-- [[dot-constructor()_147]] - `method` [EXTRACTED]
+- [[dot-canStart()_38]] - `method` [EXTRACTED]
+- [[dot-constructor()_150]] - `method` [EXTRACTED]
 - [[dot-pick()_6]] - `method` [EXTRACTED]
-- [[dot-start()_35]] - `method` [EXTRACTED]
+- [[dot-start()_37]] - `method` [EXTRACTED]
 - [[dot-stop()_34]] - `method` [EXTRACTED]
-- [[dot-tick()_55]] - `method` [EXTRACTED]
+- [[dot-tick()_57]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

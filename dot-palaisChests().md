@@ -12,7 +12,7 @@ tags:
 # .palaisChests()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()_4]] - `calls` [EXTRACTED]
 - [[dot-plotOf()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/portal.js"
 type: "code"
 community: "portal.js"
-location: "L108"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # lightByPlayer()
 
 ## Connections
+- [[abysses.test.js]] - `imports` [EXTRACTED]
 - [[fillFrame()]] - `calls` [EXTRACTED]
 - [[findFrame()]] - `calls` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]

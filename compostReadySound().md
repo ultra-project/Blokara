@@ -15,7 +15,7 @@ tags:
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[ping()_1]] - `calls` [EXTRACTED]
+- [[ping()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-cube()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[popIn()]] - `calls` [EXTRACTED]
 - [[squarePath()]] - `calls` [EXTRACTED]
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
-- [[ping()_1]] - `calls` [EXTRACTED]
+- [[ping()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]

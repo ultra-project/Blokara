@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "world/fenetres.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/world/fenetresjs
 ---
 
 # rot()
@@ -16,4 +16,4 @@ tags:
 - [[rotateBox()]] - `calls` [EXTRACTED]
 - [[slideShape()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

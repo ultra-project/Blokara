@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "voltite-machines.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/voltite-machinesjs
 ---
 
 # toward()
@@ -15,4 +15,4 @@ tags:
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

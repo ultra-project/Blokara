@@ -12,7 +12,7 @@ tags:
 # .ceilingBubble()
 
 ## Connections
-- [[dot-update()_58]] - `calls` [EXTRACTED]
+- [[dot-update()_57]] - `calls` [EXTRACTED]
 - [[BubbleColumnFX]] - `method` [EXTRACTED]
 - [[rnd()_20]] - `calls` [EXTRACTED]
 

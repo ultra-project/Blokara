@@ -1,21 +1,19 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
 community: "Fireball.js"
-location: "L108"
+location: "L119"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Fireballjs
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-dispenseArrow()]] - `calls` [INFERRED]
-- [[dot-shootArrow()]] - `calls` [INFERRED]
-- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-shootFireball()]] - `calls` [INFERRED]
+- [[Fireball]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

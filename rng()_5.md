@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/loadingIsland.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "introWater.js"
-location: "L6"
+community: "bannerPatterns.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/bannerPatternsjs
 ---
 
 # rng()
 
 ## Connections
-- [[dot-frame()_3]] - `calls` [EXTRACTED]
-- [[dot-puff()_1]] - `calls` [EXTRACTED]
-- [[dot-sprite()]] - `calls` [EXTRACTED]
-- [[LoadingScreen.js]] - `imports` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[loadingIsland.js]] - `contains` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
+- [[paintingCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

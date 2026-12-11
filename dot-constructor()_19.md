@@ -1,26 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Options.js"
-location: "L54"
+community: "buildGoals"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-importFile()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onInput()]] - `calls` [EXTRACTED]
-- [[dot-onSaveFile()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
-- [[loadOptions()]] - `calls` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[MeleeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

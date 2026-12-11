@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/ioanna.js"
+source_file: "src/gameplay/abysses.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L35"
+community: "BLOCK"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/BLOCK
 ---
 
 # summonState()
 
 ## Connections
-- [[ioanna.js]] - `contains` [EXTRACTED]
-- [[ioanna.test.js]] - `imports` [EXTRACTED]
+- [[abysses.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

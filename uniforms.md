@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "enchantGlint.js"
+community: "buildHeldItem"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantGlintjs
+  - community/buildHeldItem
 ---
 
 # uniforms
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantGlintjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

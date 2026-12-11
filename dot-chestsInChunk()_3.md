@@ -1,18 +1,20 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L112"
+community: "IoannaGenerator.js"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/IoannaGeneratorjs
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-constructor()_117]] - `calls` [EXTRACTED]
+- [[dot-ecrinBase()]] - `calls` [EXTRACTED]
+- [[dot-shrineBase()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

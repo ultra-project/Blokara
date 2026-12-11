@@ -12,7 +12,7 @@ tags:
 # canChannel()
 
 ## Connections
-- [[dot-tick()_58]] - `calls` [EXTRACTED]
+- [[dot-tick()_59]] - `calls` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[isRainingAt()]] - `calls` [EXTRACTED]
 - [[trident.js]] - `contains` [EXTRACTED]

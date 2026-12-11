@@ -12,8 +12,8 @@ tags:
 # clamp01()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[easeInOut()_1]] - `calls` [EXTRACTED]
 - [[introGate()]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]

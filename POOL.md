@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/world/bubbleColumns.js"
 type: "code"
-community: "mesher.js"
-location: "L78"
+community: "getItem"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/getItem
 ---
 
 # POOL
 
 ## Connections
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[worldbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/getItem

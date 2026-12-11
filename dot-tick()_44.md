@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L158"
+community: "LucineGoal"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

@@ -1,17 +1,18 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # BLOCK
 
 ## Connections
+- [[AbyssGenerator.js]] - `imports` [EXTRACTED]
 - [[Blast.js]] - `imports` [EXTRACTED]
 - [[EliseCity.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
@@ -26,6 +27,8 @@ tags:
 - [[World.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `imports` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
+- [[abysses.js]] - `imports` [EXTRACTED]
+- [[abysses.test.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports` [EXTRACTED]
 - [[alambic-events.test.js]] - `imports` [EXTRACTED]
 - [[asie.js]] - `imports` [EXTRACTED]
@@ -134,4 +137,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

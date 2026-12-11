@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L79"
+community: "buildGoals"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[shadedCube()]] - `calls` [EXTRACTED]
+- [[LurkGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/buildGoals

@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # LOOT
 
 ## Connections
+- [[abysses.test.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
@@ -29,4 +30,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

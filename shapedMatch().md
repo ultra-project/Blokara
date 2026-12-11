@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L84"
+community: "crafting.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/craftingjs
 ---
 
 # shapedMatch()
@@ -16,4 +16,4 @@ tags:
 - [[findRecipe()]] - `calls` [EXTRACTED]
 - [[matches()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/craftingjs

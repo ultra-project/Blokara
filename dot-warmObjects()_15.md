@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L134"
+community: "TrialFX"
+location: "L547"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/TrialFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-plateMaterial()]] - `calls` [EXTRACTED]
-- [[dot-waveMaterial()]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

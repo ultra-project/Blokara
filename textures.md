@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "explosionFX.js"
-location: "L19"
+community: "ExplosionFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/ExplosionFX
 ---
 
 # textures
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[effects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

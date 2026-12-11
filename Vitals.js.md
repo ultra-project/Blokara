@@ -18,6 +18,7 @@ tags:
 - [[MAX_HUNGER]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[Vitals]] - `contains` [EXTRACTED]
+- [[abysses.test.js]] - `imports_from` [EXTRACTED]
 - [[balise.test.js]] - `imports_from` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]

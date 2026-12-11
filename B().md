@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "fonctionnels.js"
+community: "rampes.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/rampesjs
 ---
 
 # B()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/rampesjs

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/vitres-troncs.test.js"
+source_file: "tests/postes.test.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L9"
+community: "chestAnimations.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/chestAnimationsjs
 ---
 
 # mesh()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[vitres-troncs.test.js]] - `contains` [EXTRACTED]
+- [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "Inventory"
+community: "Player"
 location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Player
 ---
 
 # stationOf()
@@ -18,4 +18,4 @@ tags:
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Player

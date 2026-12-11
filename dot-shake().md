@@ -1,24 +1,27 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "IoannaFX"
-location: "L160"
+community: "rnd"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/rnd
 ---
 
 # .shake()
 
 ## Connections
-- [[dot-entrance()]] - `calls` [EXTRACTED]
 - [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onCollector()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-onWhistle()]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-onCharge()]] - `calls` [EXTRACTED]
+- [[dot-onColossusSlam()]] - `calls` [EXTRACTED]
+- [[dot-onColossusWake()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-onRoar()]] - `calls` [EXTRACTED]
+- [[dot-onSirenReveal()]] - `calls` [EXTRACTED]
+- [[dot-onTrap()]] - `calls` [EXTRACTED]
+- [[dot-updateSummon()]] - `calls` [EXTRACTED]
+- [[dot-updateVortices()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/rnd

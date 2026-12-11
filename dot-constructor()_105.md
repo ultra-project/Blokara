@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "explosionFX.js"
-location: "L79"
+community: "enchantTable.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

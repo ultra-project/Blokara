@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "discFX.js"
-location: "L56"
+community: "workbenchAnimations.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/workbenchAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

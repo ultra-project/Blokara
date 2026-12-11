@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
-location: "L254"
+community: "mul"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/mul
 ---
 
 # vacheChaude()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vache()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/mul

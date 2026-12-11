@@ -1,17 +1,18 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L27"
+community: "BLOCK"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # makeWorld()
 
 ## Connections
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

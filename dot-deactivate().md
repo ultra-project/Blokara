@@ -12,8 +12,8 @@ tags:
 # .deactivate()
 
 ## Connections
-- [[dot-shard()]] - `calls` [EXTRACTED]
+- [[dot-shard()_1]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

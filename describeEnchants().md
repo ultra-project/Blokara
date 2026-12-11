@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: ".renderEnchant"
+community: "InventoryScreen"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/renderEnchant
+  - community/InventoryScreen
 ---
 
 # describeEnchants()
@@ -19,4 +19,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/renderEnchant
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

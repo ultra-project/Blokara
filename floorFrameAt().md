@@ -2,7 +2,7 @@
 source_file: "src/gameplay/portal.js"
 type: "code"
 community: "portal.js"
-location: "L216"
+location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[findFloorFrameFromBlock()]] - `calls` [EXTRACTED]
 - [[floorFrameAround()]] - `calls` [EXTRACTED]
-- [[isFillable()]] - `calls` [EXTRACTED]
+- [[isFloorFillable()]] - `calls` [EXTRACTED]
 - [[openFrame()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 

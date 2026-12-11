@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L473"
+community: "bannerPatterns.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/bannerPatternsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

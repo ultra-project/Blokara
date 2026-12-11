@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "models.js"
-location: "L13"
+community: "fenetresAnimations.js"
+location: "L107"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/modelsjs
+  - graphify/EXTRACTED
+  - community/fenetresAnimationsjs
 ---
 
 # hash()
 
 ## Connections
-- [[models.js]] - `indirect_call` [INFERRED]
+- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

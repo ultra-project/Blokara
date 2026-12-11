@@ -12,7 +12,7 @@ tags:
 # sidewalkColumn()
 
 ## Connections
-- [[dot-cityColumn()]] - `calls` [EXTRACTED]
+- [[dot-cityColumn()_1]] - `calls` [EXTRACTED]
 - [[EliseCity.js]] - `contains` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[haussBuilding()]] - `calls` [EXTRACTED]

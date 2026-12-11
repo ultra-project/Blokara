@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "texTile"
-location: "L104"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/Throwables

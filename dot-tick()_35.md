@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L74"
+community: "Goal"
+location: "L893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Goal
 ---
 
 # .tick()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Goal

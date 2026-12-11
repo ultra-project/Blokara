@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L38"
+community: "stationAnimations.js"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/stationAnimationsjs
 ---
 
 # heatColor()
 
 ## Connections
-- [[dot-update()_1]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[postes.test.js]] - `imports` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

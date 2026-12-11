@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "faune.js"
-location: "L585"
+location: "L613"
 tags:
   - graphify/code
   - graphify/EXTRACTED

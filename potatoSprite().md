@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L960"
+location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,7 +20,7 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[leafBlade()_1]] - `calls` [EXTRACTED]
 - [[mixc()]] - `calls` [EXTRACTED]
-- [[rng()_7]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 - [[sownSeeds()]] - `calls` [EXTRACTED]
 

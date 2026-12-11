@@ -1,24 +1,24 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L1085"
+community: "Player"
+location: "L1086"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Player
 ---
 
 # .useBucket()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [INFERRED]
+- [[dot-add()_3]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_1]] - `calls` [INFERRED]
+- [[dot-set()_6]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Player

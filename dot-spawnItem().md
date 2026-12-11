@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L1467"
+location: "L1474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,11 +17,11 @@ tags:
 - [[dot-giveTo()]] - `calls` [EXTRACTED]
 - [[dot-hitVehicle()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
-- [[dot-onDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[dot-onDeath()_1]] - `calls` [EXTRACTED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[ItemEntity]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

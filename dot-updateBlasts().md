@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L1431"
+location: "L1438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .updateBlasts()
 
 ## Connections
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

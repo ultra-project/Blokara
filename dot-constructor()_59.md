@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Sheet"
-location: "L105"
+community: "StriderGoal"
+location: "L829"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/StriderGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

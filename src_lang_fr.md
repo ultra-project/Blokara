@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "concept"
-community: "ref_node_assert"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # src_lang_fr
 
 ## Connections
+- [[abysses.test.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[balise.test.js]] - `imports_from` [EXTRACTED]
@@ -51,4 +52,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ref_node_assert
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

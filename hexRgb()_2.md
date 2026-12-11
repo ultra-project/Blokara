@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "PotionFX"
-location: "L23"
+community: "IoannaFX"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/IoannaFX
 ---
 
 # hexRgb()
 
 ## Connections
-- [[dot-brewCorrupt()]] - `calls` [EXTRACTED]
-- [[potionFX.js]] - `contains` [EXTRACTED]
+- [[dot-onCollector()]] - `calls` [EXTRACTED]
+- [[ioannaFX.js]] - `contains` [EXTRACTED]
+- [[keyColors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

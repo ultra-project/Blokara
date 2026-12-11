@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "envASR"
+community: "noise"
 location: "L2197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/envASR
+  - community/noise
 ---
 
 # ioannaImpactSound()
@@ -24,4 +24,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/envASR
+#graphify/code #graphify/EXTRACTED #community/noise

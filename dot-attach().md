@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Blast.js"
-location: "L89"
+community: "Mob"
+location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Mob
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-primeDynamite()]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-modelKey()]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Mob

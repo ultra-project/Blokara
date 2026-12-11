@@ -1,18 +1,21 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L54"
+community: "enchantTable.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/enchantTablejs
 ---
 
 # seeded()
 
 ## Connections
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_14]] - `calls` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[sigilTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

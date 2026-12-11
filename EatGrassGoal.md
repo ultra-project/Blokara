@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
+community: "EatGrassGoal"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/EatGrassGoal
 ---
 
 # EatGrassGoal
 
 ## Connections
-- [[dot-canContinue()_1]] - `method` [EXTRACTED]
-- [[dot-canStart()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_3]] - `method` [EXTRACTED]
+- [[dot-canContinue()_7]] - `method` [EXTRACTED]
+- [[dot-canStart()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_54]] - `method` [EXTRACTED]
 - [[dot-grassAt()]] - `method` [EXTRACTED]
-- [[dot-start()_3]] - `method` [EXTRACTED]
-- [[dot-stop()_3]] - `method` [EXTRACTED]
-- [[dot-tick()_3]] - `method` [EXTRACTED]
+- [[dot-start()_10]] - `method` [EXTRACTED]
+- [[dot-stop()_7]] - `method` [EXTRACTED]
+- [[dot-tick()_19]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/crafting.js"
 type: "code"
 community: "getItem"
-location: "L186"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,7 +20,7 @@ tags:
 - [[crafting.js]] - `contains` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `calls` [EXTRACTED]
 - [[fellTree()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "stations.js"
-location: "L66"
+community: "InventoryScreen.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/InventoryScreenjs
 ---
 
 # matches()
@@ -20,4 +20,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

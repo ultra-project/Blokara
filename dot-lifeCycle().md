@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob"
-location: "L680"
+location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .lifeCycle()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-growUp()]] - `calls` [EXTRACTED]
 - [[dot-simulate()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]

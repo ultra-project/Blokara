@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "structures/index.js"
+community: "citadelle.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/citadellejs
 ---
 
 # overlaps()
@@ -19,4 +19,4 @@ tags:
 - [[netherindex.js]] - `imports` [EXTRACTED]
 - [[planCitadelle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

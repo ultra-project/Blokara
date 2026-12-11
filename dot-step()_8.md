@@ -12,11 +12,11 @@ tags:
 # .step()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
 - [[dot-hit()_1]] - `calls` [EXTRACTED]
-- [[dot-pop()_1]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
 - [[dot-pose()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[hammerAngle()]] - `calls` [EXTRACTED]
 

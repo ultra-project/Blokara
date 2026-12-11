@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # placements
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

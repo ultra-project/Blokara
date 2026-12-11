@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "Mob.js"
-location: "L180"
+community: "ItemPreview"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

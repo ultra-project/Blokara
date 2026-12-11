@@ -15,6 +15,6 @@ tags:
 - [[cubeDir()]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 - [[pick()]] - `calls` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

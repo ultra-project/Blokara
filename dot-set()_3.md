@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Weather"
-location: "L416"
+community: "Keybinds"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Keybinds

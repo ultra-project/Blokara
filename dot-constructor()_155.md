@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L78"
+community: "survie.test.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L105"
+community: "survie.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[HammerSmashes]] - `method` [EXTRACTED]
-- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
-- [[tileTexture()]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

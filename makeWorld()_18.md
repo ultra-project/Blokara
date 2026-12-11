@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "blockIndex"
-location: "L26"
+community: "World"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # makeWorld()
@@ -14,12 +14,11 @@ tags:
 ## Connections
 - [[dot-key()]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
-- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[Chunk]] - `calls` [EXTRACTED]
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
-- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

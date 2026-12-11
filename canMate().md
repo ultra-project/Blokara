@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "ref_node_assert"
-location: "L638"
+community: "EntityManager.js"
+location: "L666"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/EntityManagerjs
 ---
 
 # canMate()
@@ -18,4 +18,4 @@ tags:
 - [[hybridOf()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

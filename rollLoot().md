@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "ref_node_assert"
-location: "L236"
+community: "BLOCK"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # rollLoot()
 
 ## Connections
-- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()_1]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[woolItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

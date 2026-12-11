@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/rle.js"
 type: "code"
-community: "world.test.js"
+community: "constants.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/constantsjs
 ---
 
 # rleDecode8()
@@ -17,4 +17,4 @@ tags:
 - [[decodeChunk()]] - `calls` [EXTRACTED]
 - [[rle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

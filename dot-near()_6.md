@@ -1,24 +1,18 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "PotionFX"
-location: "L105"
+community: "workbenchAnimations.js"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/workbenchAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onBrew()]] - `calls` [EXTRACTED]
-- [[dot-onGust()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onTrialOmen()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[dot-start()_32]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

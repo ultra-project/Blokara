@@ -1,25 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "tests/obtention.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L20"
+community: "obtention.test.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/obtentiontestjs
 ---
 
 # LOOT_TABLES
 
 ## Connections
-- [[asie.test.js]] - `imports` [EXTRACTED]
-- [[biomes.test.js]] - `imports` [EXTRACTED]
-- [[carrieres.test.js]] - `imports` [EXTRACTED]
-- [[disques.test.js]] - `imports` [EXTRACTED]
-- [[epreuves.test.js]] - `imports` [EXTRACTED]
-- [[main.js]] - `imports` [EXTRACTED]
-- [[obtention.test.js]] - `imports` [EXTRACTED]
-- [[pyramides.test.js]] - `imports` [EXTRACTED]
-- [[structuresindex.js]] - `contains` [EXTRACTED]
+- [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

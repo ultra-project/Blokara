@@ -26,6 +26,7 @@ tags:
 - [[World.js]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `imports` [EXTRACTED]
+- [[abysses.test.js]] - `imports` [EXTRACTED]
 - [[achievements.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]

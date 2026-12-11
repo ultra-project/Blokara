@@ -1,23 +1,24 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob.js"
-location: "L49"
+community: "buildGoals"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/buildGoals
 ---
 
 # buildGoals()
 
 ## Connections
-- [[dot-constructor()_84]] - `calls` [EXTRACTED]
+- [[dot-constructor()_73]] - `calls` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `calls` [EXTRACTED]
 - [[BarterGoal]] - `calls` [EXTRACTED]
 - [[BossGoal]] - `calls` [EXTRACTED]
 - [[BreedGoal]] - `calls` [EXTRACTED]
 - [[CloudGoal]] - `calls` [EXTRACTED]
+- [[ColossusGoal]] - `calls` [EXTRACTED]
 - [[ConjureGoal]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `calls` [EXTRACTED]
 - [[CounselGoal]] - `calls` [EXTRACTED]
@@ -37,6 +38,7 @@ tags:
 - [[HoverGoal]] - `calls` [EXTRACTED]
 - [[IdleLookGoal]] - `calls` [EXTRACTED]
 - [[LaserGoal]] - `calls` [EXTRACTED]
+- [[LeviathanGoal]] - `calls` [EXTRACTED]
 - [[LookAtPlayerGoal]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `calls` [EXTRACTED]
 - [[LurkGoal]] - `calls` [EXTRACTED]
@@ -45,11 +47,14 @@ tags:
 - [[PanicGoal]] - `calls` [EXTRACTED]
 - [[PaperGoal]] - `calls` [EXTRACTED]
 - [[RangedGoal]] - `calls` [EXTRACTED]
+- [[RoyalJellyGoal]] - `calls` [EXTRACTED]
 - [[SeekShadeGoal]] - `calls` [EXTRACTED]
 - [[ShellGoal]] - `calls` [EXTRACTED]
+- [[SirenGoal]] - `calls` [EXTRACTED]
 - [[SitGoal]] - `calls` [EXTRACTED]
 - [[SlimeGoal]] - `calls` [EXTRACTED]
 - [[SniffGoal]] - `calls` [EXTRACTED]
+- [[StalkerGoal]] - `calls` [EXTRACTED]
 - [[StingGoal]] - `calls` [EXTRACTED]
 - [[StriderGoal]] - `calls` [EXTRACTED]
 - [[StumpGoal]] - `calls` [EXTRACTED]
@@ -60,4 +65,4 @@ tags:
 - [[VexGoal]] - `calls` [EXTRACTED]
 - [[WanderGoal]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

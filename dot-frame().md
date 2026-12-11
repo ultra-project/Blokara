@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L213"
+community: "introWater.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/introWaterjs
 ---
 
 # .frame()
 
 ## Connections
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-animateStage()]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()_6]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[easeInOut()]] - `calls` [EXTRACTED]
+- [[introGate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

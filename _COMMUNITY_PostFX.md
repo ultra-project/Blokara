@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_ref_node_assert]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[PostFX.js]] - degree 5, connects to 2 communities

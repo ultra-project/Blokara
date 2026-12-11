@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".applyPhysics"
+community: "Player"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/applyPhysics
+  - community/Player
 ---
 
 # .isAction()
@@ -17,4 +17,4 @@ tags:
 - [[dot-updatePole()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/applyPhysics
+#graphify/code #graphify/EXTRACTED #community/Player

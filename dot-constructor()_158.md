@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "commands.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/commandsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[dot-close()_10]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

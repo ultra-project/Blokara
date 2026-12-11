@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "asie.test.js"
+community: "simulation-hooks.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/simulation-hooksjs
 ---
 
 # key()
@@ -16,4 +16,4 @@ tags:
 - [[at()]] - `calls` [EXTRACTED]
 - [[census()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

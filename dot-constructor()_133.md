@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L14"
+community: "Fireball.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/Fireballjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

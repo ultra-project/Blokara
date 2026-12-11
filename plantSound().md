@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fenetresSounds.js"
 type: "code"
-community: "filter"
+community: "rand"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/rand
 ---
 
 # plantSound()
@@ -19,4 +19,4 @@ tags:
 - [[noise()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/rand

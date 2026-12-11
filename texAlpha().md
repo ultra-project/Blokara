@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "items/icons.js"
-location: "L751"
+community: "texTile"
+location: "L754"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/texTile
 ---
 
 # texAlpha()
@@ -19,4 +19,4 @@ tags:
 - [[texPixelA()]] - `calls` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/texTile

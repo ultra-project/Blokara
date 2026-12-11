@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "particles.js"
-location: "L34"
+community: "bubble-columns.test.js"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/bubble-columnstestjs
 ---
 
 # .refresh()
 
 ## Connections
-- [[dot-update()_50]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-update()_57]] - `calls` [EXTRACTED]
+- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[rnd()_20]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

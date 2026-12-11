@@ -22,6 +22,6 @@ tags:
 - [[loadingIsland.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[project()]] - `imports` [EXTRACTED]
-- [[rng()_5]] - `imports` [EXTRACTED]
+- [[rng()_3]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

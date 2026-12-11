@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "buildChunkMesh"
+community: "vitres-troncs.test.js"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/vitres-troncstestjs
 ---
 
 # logVariant()
@@ -18,4 +18,4 @@ tags:
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/vitres-troncstestjs

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/crafting.js"
 type: "code"
 community: "getItem"
-location: "L158"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -24,7 +24,7 @@ tags:
 - [[dropsOf()]] - `calls` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]

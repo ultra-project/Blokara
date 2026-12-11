@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L137"
+community: "treeFall.js"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/treeFalljs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-door()]] - `calls` [EXTRACTED]
-- [[dot-toggle()_1]] - `calls` [EXTRACTED]
-- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

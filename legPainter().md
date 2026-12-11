@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "headPainter"
-location: "L1523"
+location: "L1524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,6 +20,6 @@ tags:
 - [[juge()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[pourfendeur()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

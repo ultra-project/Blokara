@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L653"
+community: "mesher.js"
+location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/mesherjs
 ---
 
 # glassFaceMask()
 
 ## Connections
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[faceAxes()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/mesherjs

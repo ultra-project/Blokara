@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L60"
+community: "constants.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # count()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[key()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

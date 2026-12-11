@@ -1,19 +1,19 @@
 ---
 source_file: "tests/entity.test.js"
 type: "code"
-community: "Blast.js"
+community: "BlockReader"
 location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Blastjs
+  - community/BlockReader
 ---
 
 # assertValidPath()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[dot-solid()]] - `calls` [INFERRED]
 - [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Blastjs
+#graphify/code #graphify/INFERRED #community/BlockReader

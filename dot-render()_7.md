@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Vehicle.js"
-location: "L381"
+community: "explosifs.test.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/explosifstestjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[ledOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

@@ -1,23 +1,19 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "BannerCloth"
-location: "L101"
+community: "surroundings.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/surroundingsjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-dispose()_5]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[dot-onPlace()]] - `calls` [EXTRACTED]
 - [[dot-update()_9]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[bannerSig()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[furnaceInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

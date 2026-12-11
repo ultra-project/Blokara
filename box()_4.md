@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "gameplay/fenetres.js"
-location: "L38"
+community: "fonctionnels.test.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/fonctionnelstestjs
 ---
 
 # box()
 
 ## Connections
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

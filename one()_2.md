@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L422"
+community: "def"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/def
 ---
 
 # one()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[placed()]] - `calls` [EXTRACTED]
+- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
+- [[placeCurtain()]] - `calls` [EXTRACTED]
+- [[placeSill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/def

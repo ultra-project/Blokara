@@ -12,11 +12,11 @@ tags:
 # .onWindup()
 
 ## Connections
-- [[dot-ring()_1]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-ring()_2]] - `calls` [EXTRACTED]
+- [[dot-sound()_2]] - `calls` [EXTRACTED]
 - [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mix"
-location: "L2203"
+community: "retintAll"
+location: "L2204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/retintAll
 ---
 
 # cheval()
@@ -16,11 +16,11 @@ tags:
 - [[cheval_squelette()]] - `calls` [EXTRACTED]
 - [[cheval_zombie()]] - `calls` [EXTRACTED]
 - [[horseEye()]] - `calls` [EXTRACTED]
-- [[mix()_8]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[sstep()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/retintAll

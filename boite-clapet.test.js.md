@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boite-clapet.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # boite-clapet.test.js
@@ -33,4 +33,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

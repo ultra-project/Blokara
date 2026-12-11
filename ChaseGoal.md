@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-profondeurs.js"
+community: "buildGoals"
 location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/buildGoals
 ---
 
 # ChaseGoal
 
 ## Connections
-- [[dot-canStart()_21]] - `method` [EXTRACTED]
+- [[dot-canStart()]] - `method` [EXTRACTED]
 - [[dot-chase()]] - `method` [EXTRACTED]
-- [[dot-constructor()_68]] - `method` [EXTRACTED]
-- [[dot-start()_19]] - `method` [EXTRACTED]
-- [[dot-stop()_18]] - `method` [EXTRACTED]
+- [[dot-constructor()_13]] - `method` [EXTRACTED]
+- [[dot-start()_1]] - `method` [EXTRACTED]
+- [[dot-stop()]] - `method` [EXTRACTED]
 - [[ConjureGoal]] - `inherits` [EXTRACTED]
 - [[ExplodeGoal]] - `inherits` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[ai-profondeurs.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

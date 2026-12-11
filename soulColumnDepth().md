@@ -12,7 +12,7 @@ tags:
 # soulColumnDepth()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Body.js]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]

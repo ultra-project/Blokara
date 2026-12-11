@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "Weather.js"
-location: "L211"
+community: "Vehicle.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

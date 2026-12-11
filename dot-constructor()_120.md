@@ -1,19 +1,22 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "Weather"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Weather
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-onStrike()]] - `calls` [INFERRED]
+- [[dot-strike()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
+- [[WeatherState]] - `calls` [EXTRACTED]
+- [[createPrecipLayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Weather

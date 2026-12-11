@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # .disposeMeshes()
 
 ## Connections
 - [[dot-applyMesh()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_7]] - `calls` [EXTRACTED]
+- [[dot-dispose()_6]] - `calls` [EXTRACTED]
 - [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

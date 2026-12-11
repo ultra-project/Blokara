@@ -1,22 +1,28 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L312"
+community: "ioannaPortalOpening.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-actor()]] - `calls` [EXTRACTED]
+- [[dot-after()_2]] - `calls` [EXTRACTED]
+- [[dot-beam()_1]] - `calls` [EXTRACTED]
+- [[dot-camera()]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-orbs()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

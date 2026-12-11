@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "def"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/def
 ---
 
 # toggleFenetre()
 
 ## Connections
-- [[def()_10]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[fenetreGroup()]] - `calls` [EXTRACTED]
 - [[gameplayfenetres.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/def

@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-profondeurs.js"
+community: "buildGoals"
 location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/buildGoals
 ---
 
 # MeleeGoal
 
 ## Connections
-- [[dot-constructor()_72]] - `method` [EXTRACTED]
-- [[dot-tick()_12]] - `method` [EXTRACTED]
+- [[dot-constructor()_19]] - `method` [EXTRACTED]
+- [[dot-tick()_30]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[GuetteurGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.test.js"
-location: "L34"
+community: "portal.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningtestjs
+  - community/portaljs
 ---
 
 # ELISE_TIMES
@@ -15,4 +15,4 @@ tags:
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

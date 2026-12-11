@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob"
-location: "L269"
+location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .applyShape()
 
 ## Connections
-- [[dot-constructor()_84]] - `calls` [EXTRACTED]
+- [[dot-constructor()_73]] - `calls` [EXTRACTED]
 - [[dot-growUp()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 

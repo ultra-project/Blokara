@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/fenetres.js"
 type: "code"
-community: "explosionFX.js"
-location: "L28"
+community: "world/fenetres.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/world/fenetresjs
 ---
 
 # lerp()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
+- [[curtainBoxes()]] - `calls` [EXTRACTED]
+- [[rollerBar()]] - `calls` [EXTRACTED]
+- [[venetianLayout()]] - `calls` [EXTRACTED]
+- [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

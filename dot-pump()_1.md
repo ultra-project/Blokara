@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "LightEngine"
-location: "L56"
+community: "main.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/mainjs
 ---
 
 # .pump()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[dot-run()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/mainjs

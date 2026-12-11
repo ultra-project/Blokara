@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L149"
+community: "main.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/mainjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellGoal]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

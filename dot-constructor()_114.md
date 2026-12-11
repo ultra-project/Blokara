@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "Player"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Player
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Player

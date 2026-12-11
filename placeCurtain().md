@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "def"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/def
 ---
 
 # placeCurtain()
 
 ## Connections
-- [[def()_10]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[gameplayfenetres.js]] - `indirect_call` [INFERRED]
-- [[one()_4]] - `calls` [EXTRACTED]
+- [[one()_2]] - `calls` [EXTRACTED]
 - [[wallFacing()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/def

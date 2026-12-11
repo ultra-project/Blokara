@@ -1,20 +1,17 @@
 ---
-source_file: "tests/enchantFX.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "enchantTable.js"
-location: "L18"
+community: "crafting.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/craftingjs
 ---
 
 # setup()
 
 ## Connections
-- [[EnchantTables]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `calls` [EXTRACTED]
-- [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[fakeWorld()_6]] - `calls` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

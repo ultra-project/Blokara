@@ -13,17 +13,17 @@ tags:
 
 ## Connections
 - [[dot-beam()]] - `calls` [EXTRACTED]
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-column()_2]] - `calls` [EXTRACTED]
 - [[dot-entrance()]] - `calls` [EXTRACTED]
-- [[dot-flash()]] - `calls` [EXTRACTED]
-- [[dot-ring()_1]] - `calls` [EXTRACTED]
-- [[dot-shake()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-flash()_2]] - `calls` [EXTRACTED]
+- [[dot-ring()_2]] - `calls` [EXTRACTED]
+- [[dot-shake()_1]] - `calls` [EXTRACTED]
+- [[dot-sound()_2]] - `calls` [EXTRACTED]
 - [[dot-sq()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_48]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
 - [[keyColors()]] - `calls` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

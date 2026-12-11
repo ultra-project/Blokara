@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # creatures-lot6e.test.js
@@ -42,7 +42,7 @@ tags:
 - [[findWitherFrame()]] - `imports` [EXTRACTED]
 - [[freezeGolem()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[growCloud()]] - `indirect_call` [INFERRED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()]] - `contains` [EXTRACTED]
+- [[makeManager()_2]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

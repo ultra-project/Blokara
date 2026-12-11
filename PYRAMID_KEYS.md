@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "balise.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/balisetestjs
 ---
 
 # PYRAMID_KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[balise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

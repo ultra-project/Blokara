@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "passage.js"
+community: "PassageFX"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/PassageFX
 ---
 
 # .scan()
 
 ## Connections
 - [[dot-buildCrystal()]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[PassageFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/PassageFX

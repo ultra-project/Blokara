@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "emitPower"
+community: "world/fenetres.js"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/world/fenetresjs
 ---
 
 # wirePointing()
@@ -17,4 +17,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

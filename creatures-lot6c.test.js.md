@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6c.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # creatures-lot6c.test.js
@@ -38,12 +38,12 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_10]] - `contains` [EXTRACTED]
+- [[makeManager()_8]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
 - [[pendingFangs()]] - `imports` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[tickIllageois()]] - `imports` [EXTRACTED]
 - [[trample()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

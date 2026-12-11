@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # EliseCity.js
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[AWNINGS]] - code - src/world/EliseCity.js
@@ -15,6 +15,7 @@ members: 23
 - [[GLASS]] - code - src/world/EliseCity.js
 - [[HOUSES]] - code - src/world/EliseCity.js
 - [[STYLES]] - code - src/world/EliseCity.js
+- [[WALK]] - code - src/world/EliseCity.js
 - [[blockColumn()]] - code - src/world/EliseCity.js
 - [[boxColumn()]] - code - src/world/EliseCity.js
 - [[courtyard()]] - code - src/world/EliseCity.js
@@ -40,11 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 6 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 5 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 11 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 7 edges to [[_COMMUNITY_hash2D]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
 
 ## Top bridge nodes

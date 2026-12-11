@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "blockDecor.js"
-location: "L162"
+community: "stationAnimations.js"
+location: "L1415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/stationAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

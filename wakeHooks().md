@@ -12,7 +12,7 @@ tags:
 # wakeHooks()
 
 ## Connections
-- [[def()_8]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 

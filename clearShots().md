@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "Inventory"
+community: "BLOCK"
 location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/BLOCK
 ---
 
 # clearShots()
 
 ## Connections
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()_11]] - `calls` [EXTRACTED]
+- [[makeManager()_1]] - `calls` [EXTRACTED]
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/BLOCK

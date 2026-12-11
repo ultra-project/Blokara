@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PortalOpening"
-location: "L323"
+community: "portal.js"
+location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portaljs
 ---
 
 # .updateRings()
 
 ## Connections
 - [[dot-placeRing()]] - `calls` [EXTRACTED]
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[clamp01()_10]] - `calls` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portaljs

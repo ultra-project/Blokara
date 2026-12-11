@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "Mob"
-location: "L13"
+community: "World"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/World
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/World

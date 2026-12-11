@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-inventees.js"
+community: "buildGoals"
 location: "L566"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/buildGoals
 ---
 
 # SwimGoal
 
 ## Connections
-- [[dot-canContinue()_27]] - `method` [EXTRACTED]
-- [[dot-canStart()_32]] - `method` [EXTRACTED]
-- [[dot-constructor()_94]] - `method` [EXTRACTED]
-- [[dot-pick()_3]] - `method` [EXTRACTED]
-- [[dot-tick()_48]] - `method` [EXTRACTED]
+- [[dot-canContinue()_3]] - `method` [EXTRACTED]
+- [[dot-canStart()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_25]] - `method` [EXTRACTED]
+- [[dot-pick()]] - `method` [EXTRACTED]
+- [[dot-tick()_14]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[LaserGoal]] - `inherits` [EXTRACTED]
 - [[LurkGoal]] - `inherits` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

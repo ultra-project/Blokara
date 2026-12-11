@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "ref_node_assert"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # src_data_recipes_creatures
@@ -14,4 +14,4 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ref_node_assert
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-onSpawn()]] - `calls` [EXTRACTED]
 - [[dot-onTrialSpawn()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_3]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_11]] - `calls` [EXTRACTED]
+- [[rnd()_18]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

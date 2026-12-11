@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "ref_node_assert"
-location: "L636"
+community: "EntityManager.js"
+location: "L664"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/EntityManagerjs
 ---
 
 # hybridOf()
@@ -19,4 +19,4 @@ tags:
 - [[pairKey()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -12,7 +12,7 @@ tags:
 # placeRailing()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[faceName()]] - `calls` [EXTRACTED]
 - [[free()]] - `calls` [EXTRACTED]
 - [[isSlopeStair()]] - `calls` [EXTRACTED]

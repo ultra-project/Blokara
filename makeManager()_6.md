@@ -1,18 +1,20 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "EntityManager"
-location: "L340"
+community: "ioanna.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/ioannatestjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[seeded()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

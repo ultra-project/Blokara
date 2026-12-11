@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "survie.test.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/InventoryScreenjs
 ---
 
 # enchanting.js
@@ -37,7 +37,7 @@ tags:
 - [[enchantOffers()]] - `contains` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[fortuneDrops()]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hashKey()]] - `contains` [EXTRACTED]
 - [[ignoresWear()]] - `contains` [EXTRACTED]
 - [[isEnchantable()]] - `contains` [EXTRACTED]
@@ -56,4 +56,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

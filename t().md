@@ -12,13 +12,13 @@ tags:
 # t()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-constructor()_33]] - `calls` [EXTRACTED]
-- [[dot-constructor()_120]] - `calls` [EXTRACTED]
-- [[dot-constructor()_121]] - `calls` [EXTRACTED]
-- [[dot-constructor()_122]] - `calls` [EXTRACTED]
-- [[dot-render()_1]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_32]] - `calls` [EXTRACTED]
+- [[dot-constructor()_143]] - `calls` [EXTRACTED]
+- [[dot-constructor()_144]] - `calls` [EXTRACTED]
+- [[dot-constructor()_145]] - `calls` [EXTRACTED]
+- [[dot-render()]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
 - [[dot-trade()]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `imports` [EXTRACTED]
@@ -26,6 +26,7 @@ tags:
 - [[NameTagEditor.js]] - `imports` [EXTRACTED]
 - [[SignEditor.js]] - `imports` [EXTRACTED]
 - [[TradeScreen.js]] - `imports` [EXTRACTED]
+- [[abysses.js]] - `imports` [EXTRACTED]
 - [[blockName()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]
 - [[i18n.js]] - `contains` [EXTRACTED]
@@ -34,6 +35,8 @@ tags:
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[quitToTitle()]] - `calls` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
+- [[startSummon()]] - `calls` [EXTRACTED]
+- [[tickAbysses()]] - `calls` [EXTRACTED]
 - [[tickIoanna()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

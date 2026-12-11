@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "blocks.js"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/blocksjs
 ---
 
 # AMETHYST_STAGES
@@ -15,4 +15,4 @@ tags:
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

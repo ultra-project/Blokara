@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/blocksjs
 ---
 
 # gameplay/fenetres.js
 
 ## Connections
-- [[B()_6]] - `contains` [EXTRACTED]
+- [[B()_4]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[HI_DIR]] - `imports` [EXTRACTED]
@@ -20,17 +20,17 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[def()_10]] - `contains` [EXTRACTED]
-- [[drop()_3]] - `contains` [EXTRACTED]
+- [[def()_2]] - `contains` [EXTRACTED]
+- [[drop()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fenetreGroup()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[held()_2]] - `contains` [EXTRACTED]
+- [[held()]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `contains` [EXTRACTED]
+- [[one()_2]] - `contains` [EXTRACTED]
 - [[placeCurtain()]] - `indirect_call` [INFERRED]
 - [[placeSill()]] - `indirect_call` [INFERRED]
 - [[registerBreak()]] - `imports` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[rot()_2]] - `contains` [EXTRACTED]
 - [[rotateBox()]] - `imports` [EXTRACTED]
-- [[sideOf()_2]] - `contains` [EXTRACTED]
+- [[sideOf()_1]] - `contains` [EXTRACTED]
 - [[slideBox()]] - `imports` [EXTRACTED]
 - [[slideShape()]] - `indirect_call` [INFERRED]
 - [[toggleFenetre()]] - `contains` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[worldfenetres.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

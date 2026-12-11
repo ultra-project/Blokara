@@ -1,23 +1,19 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L249"
+community: "BlockAnimations"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/BlockAnimations
 ---
 
 # .land()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_18]] - `calls` [EXTRACTED]
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-spark()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[animatable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

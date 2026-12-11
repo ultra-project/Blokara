@@ -12,17 +12,17 @@ tags:
 # DiscFX
 
 ## Connections
-- [[dot-active()_5]] - `method` [EXTRACTED]
+- [[dot-active()_7]] - `method` [EXTRACTED]
 - [[dot-confetti()]] - `method` [EXTRACTED]
-- [[dot-constructor()_124]] - `method` [EXTRACTED]
+- [[dot-constructor()_130]] - `method` [EXTRACTED]
 - [[dot-cube()]] - `method` [EXTRACTED]
 - [[dot-dispose()_12]] - `method` [EXTRACTED]
 - [[dot-draw()]] - `method` [EXTRACTED]
 - [[dot-glyph()]] - `method` [EXTRACTED]
-- [[dot-start()_31]] - `method` [EXTRACTED]
+- [[dot-start()_34]] - `method` [EXTRACTED]
 - [[dot-stop()_31]] - `method` [EXTRACTED]
-- [[dot-update()_39]] - `method` [EXTRACTED]
-- [[dot-wave()_1]] - `method` [EXTRACTED]
+- [[dot-update()_45]] - `method` [EXTRACTED]
+- [[dot-wave()]] - `method` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]

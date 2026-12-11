@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.test.js"
-location: "L83"
+community: "portal.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningtestjs
+  - community/portaljs
 ---
 
 # ignitionDistances()
 
 ## Connections
-- [[dot-start()_12]] - `calls` [EXTRACTED]
+- [[dot-start()_18]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

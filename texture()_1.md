@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "explosionFX.js"
-location: "L21"
+community: "ExplosionFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/ExplosionFX
 ---
 
 # texture()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [EXTRACTED]
+- [[dot-spawn()_3]] - `calls` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

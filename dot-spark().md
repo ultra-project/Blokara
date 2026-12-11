@@ -1,23 +1,25 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L190"
+community: ".emitAmbient"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/emitAmbient
 ---
 
 # .spark()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-fireSpread()]] - `calls` [EXTRACTED]
+- [[dot-furnaceTick()]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
+- [[dot-rocketTrail()]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-wheelSparks()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/emitAmbient

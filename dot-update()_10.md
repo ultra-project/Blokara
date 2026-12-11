@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "PassageFX"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/PassageFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/PassageFX

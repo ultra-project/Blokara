@@ -12,9 +12,9 @@ tags:
 # .playerEffects()
 
 ## Connections
-- [[dot-spawn()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_46]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_16]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

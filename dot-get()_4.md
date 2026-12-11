@@ -1,29 +1,24 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Blast.js"
-location: "L73"
+community: "Player"
+location: "L22"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Blastjs
+  - graphify/INFERRED
+  - community/Player
 ---
 
 # .get()
 
 ## Connections
-- [[dot-_load()]] - `calls` [EXTRACTED]
-- [[dot-after()]] - `calls` [INFERRED]
-- [[dot-columnSky()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_65]] - `calls` [INFERRED]
-- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
-- [[dot-grassEaten()]] - `calls` [INFERRED]
-- [[dot-liquid()]] - `calls` [EXTRACTED]
-- [[dot-lookup()]] - `calls` [EXTRACTED]
-- [[dot-populateVillage()]] - `calls` [INFERRED]
-- [[dot-solid()]] - `calls` [EXTRACTED]
-- [[dot-top()]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
-- [[assertValidPath()]] - `calls` [INFERRED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-selectedStack()]] - `calls` [INFERRED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[selectedStack()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/INFERRED #community/Player

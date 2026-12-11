@@ -27,7 +27,7 @@ tags:
 - [[balise.js]] - `imports_from` [EXTRACTED]
 - [[beamMaterial()]] - `contains` [EXTRACTED]
 - [[bindBeaconBeams()]] - `contains` [EXTRACTED]
-- [[clamp01()_9]] - `contains` [EXTRACTED]
+- [[clamp01()_14]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[easeIn()_1]] - `contains` [EXTRACTED]
 - [[easeOut()_2]] - `contains` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[litBeacons()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_14]] - `contains` [EXTRACTED]
+- [[rnd()_17]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[vivid()]] - `contains` [EXTRACTED]
 

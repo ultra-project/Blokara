@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L70"
+community: "chestAnimations.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # geometryFrom()
 
 ## Connections
-- [[dot-buildDoor()]] - `calls` [EXTRACTED]
-- [[dot-reshape()]] - `calls` [EXTRACTED]
-- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

@@ -1,23 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Achievements"
-location: "L162"
+community: "shellBoxes.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/shellBoxesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-collect()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

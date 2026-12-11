@@ -1,26 +1,23 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "IoannaFX"
-location: "L127"
+community: "rnd"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/rnd
 ---
 
 # .flash()
 
 ## Connections
 - [[dot-addMesh()]] - `calls` [EXTRACTED]
-- [[dot-entrance()]] - `calls` [EXTRACTED]
 - [[dot-material()]] - `calls` [EXTRACTED]
 - [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onCollector()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-onWhistle()]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-onSirenReveal()]] - `calls` [EXTRACTED]
+- [[dot-onSummon()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/rnd

@@ -1,29 +1,21 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L281"
+community: "rnd"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/rnd
 ---
 
 # .column()
 
 ## Connections
-- [[dot-ecrinColumn()]] - `calls` [EXTRACTED]
-- [[dot-ecrinNear()]] - `calls` [EXTRACTED]
-- [[dot-features()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_1]] - `calls` [EXTRACTED]
-- [[dot-onYellowRoad()]] - `calls` [EXTRACTED]
-- [[dot-oreAt()_1]] - `calls` [EXTRACTED]
-- [[dot-scatter()]] - `calls` [EXTRACTED]
-- [[dot-sceneColumn()]] - `calls` [EXTRACTED]
-- [[dot-sectorAt()]] - `calls` [EXTRACTED]
-- [[dot-shrineColumn()]] - `calls` [EXTRACTED]
-- [[dot-shrineNear()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[dot-addMesh()]] - `calls` [EXTRACTED]
+- [[dot-material()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-onSummon()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/rnd

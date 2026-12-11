@@ -12,8 +12,8 @@ tags:
 # .beam()
 
 ## Connections
-- [[dot-addMesh()]] - `calls` [EXTRACTED]
-- [[dot-material()]] - `calls` [EXTRACTED]
+- [[dot-addMesh()_1]] - `calls` [EXTRACTED]
+- [[dot-material()_1]] - `calls` [EXTRACTED]
 - [[dot-updateCeremony()]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 

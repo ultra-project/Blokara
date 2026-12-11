@@ -2,7 +2,7 @@
 source_file: "src/gameplay/portal.js"
 type: "code"
 community: "portal.js"
-location: "L89"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,10 @@ tags:
 # openFrame()
 
 ## Connections
-- [[dot-finish()_7]] - `calls` [EXTRACTED]
 - [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_55]] - `calls` [EXTRACTED]
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[fillFloor()]] - `calls` [EXTRACTED]
 - [[fillFrame()]] - `calls` [EXTRACTED]
 - [[findFrame()]] - `calls` [EXTRACTED]

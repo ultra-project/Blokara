@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "mobilier.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/blocksjs
 ---
 
 # mobilier.js
@@ -21,15 +21,15 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[box()]] - `contains` [EXTRACTED]
 - [[boxes()]] - `indirect_call` [INFERRED]
-- [[consume()]] - `contains` [EXTRACTED]
+- [[consume()_1]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
 - [[def()]] - `contains` [EXTRACTED]
-- [[drop()]] - `contains` [EXTRACTED]
+- [[drop()_1]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[face6()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[held()]] - `contains` [EXTRACTED]
+- [[held()_1]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

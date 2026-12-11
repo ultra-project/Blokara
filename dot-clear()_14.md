@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/hammerSmash.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "hammerSmash.js"
-location: "L312"
+community: "ExplosionFX"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hammerSmashjs
+  - community/ExplosionFX
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_8]] - `calls` [EXTRACTED]
-- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[dot-clear()_13]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hammerSmashjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

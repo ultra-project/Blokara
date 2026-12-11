@@ -1,18 +1,22 @@
 ---
-source_file: "src/ui/enchantFX.js"
+source_file: "src/ui/loadingIsland.js"
 type: "code"
-community: ".renderEnchant"
-location: "L10"
+community: "introWater.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/renderEnchant
+  - community/introWaterjs
 ---
 
 # rng()
 
 ## Connections
-- [[build()]] - `calls` [EXTRACTED]
-- [[enchantFX.js]] - `contains` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[dot-sprite()]] - `calls` [EXTRACTED]
+- [[LoadingScreen.js]] - `imports` [EXTRACTED]
+- [[buildIsland()]] - `calls` [EXTRACTED]
+- [[loadingIsland.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/renderEnchant
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

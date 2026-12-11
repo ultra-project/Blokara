@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Blast.js"
-location: "L2022"
+community: "XpOrbs"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/XpOrbs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()]] - `calls` [INFERRED]
-- [[dot-detach()_1]] - `calls` [INFERRED]
-- [[dot-restore()_4]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

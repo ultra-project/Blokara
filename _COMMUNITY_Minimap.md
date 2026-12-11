@@ -9,13 +9,13 @@ members: 9
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-constructor()_54]] - code - src/ui/Minimap.js
+- [[dot-constructor()_53]] - code - src/ui/Minimap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-setEnabled()]] - code - src/ui/Minimap.js
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_16]] - code - src/ui/Minimap.js
+- [[dot-update()_20]] - code - src/ui/Minimap.js
 - [[Minimap]] - code - src/ui/Minimap.js
 
 ## Live Query (requires Dataview plugin)
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_minimap.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes

@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "introWater.js"
-location: "L23"
+community: "ParticlePool"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
-- [[buildIsland()]] - `calls` [EXTRACTED]
-- [[depthOf()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

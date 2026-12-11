@@ -12,9 +12,9 @@ tags:
 # .sprite()
 
 ## Connections
-- [[dot-frame()_3]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 - [[facePixel()]] - `calls` [EXTRACTED]
-- [[rng()_5]] - `calls` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

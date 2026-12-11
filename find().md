@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "structures/index.js"
+community: "BLOCK_DEFS"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/BLOCK_DEFS
 ---
 
 # find()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

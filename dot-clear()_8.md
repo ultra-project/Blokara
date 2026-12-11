@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "explosionFX.js"
-location: "L438"
+community: "fenetresAnimations.js"
+location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/fenetresAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_7]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[dot-finishCell()]] - `calls` [EXTRACTED]
+- [[dot-finishDoor()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

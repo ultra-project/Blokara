@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 - [[faceOf()]] - `calls` [EXTRACTED]
 - [[screamSound()]] - `indirect_call` [INFERRED]

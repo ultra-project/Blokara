@@ -12,6 +12,7 @@ tags:
 # sweepOsc()
 
 ## Connections
+- [[abyssRumbleSound()]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
@@ -80,6 +81,7 @@ tags:
 - [[laserFireSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[levelUpSound()]] - `calls` [EXTRACTED]
+- [[leviathanRoarSound()]] - `calls` [EXTRACTED]
 - [[loomBeatSound()]] - `calls` [EXTRACTED]
 - [[maceSound()]] - `calls` [EXTRACTED]
 - [[mannequinSound()]] - `calls` [EXTRACTED]
@@ -106,6 +108,7 @@ tags:
 - [[shellPopSound()]] - `calls` [EXTRACTED]
 - [[shellShotSound()]] - `calls` [EXTRACTED]
 - [[shockSound()]] - `calls` [EXTRACTED]
+- [[sirenScreamSound()]] - `calls` [EXTRACTED]
 - [[snapSound()]] - `calls` [EXTRACTED]
 - [[sonicBoomSound()]] - `calls` [EXTRACTED]
 - [[sonicChargeSound()]] - `calls` [EXTRACTED]

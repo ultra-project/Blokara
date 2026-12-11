@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L1041"
+community: "blocks.js"
+location: "L1042"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/blocksjs
 ---
 
 # .placeBlock()
@@ -21,4 +21,4 @@ tags:
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[placementFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/blocksjs

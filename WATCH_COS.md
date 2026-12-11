@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "ai-profondeurs.js"
+community: "buildGoals"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/buildGoals
 ---
 
 # WATCH_COS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

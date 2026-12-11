@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "fonctionnels.js"
+community: "blocks.js"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/blocksjs
 ---
 
 # modelBoxes()
@@ -20,8 +20,8 @@ tags:
 - [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()_2]] - `calls` [EXTRACTED]
-- [[boxesOf()]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

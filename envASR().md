@@ -1,17 +1,18 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "envASR"
+community: "noise"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/envASR
+  - community/noise
 ---
 
 # envASR()
 
 ## Connections
+- [[abyssRumbleSound()]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[armedSound()]] - `calls` [EXTRACTED]
 - [[arrowWhooshSound()]] - `calls` [EXTRACTED]
@@ -57,6 +58,7 @@ tags:
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[ioannaImpactSound()]] - `calls` [EXTRACTED]
 - [[laserChargeSound()]] - `calls` [EXTRACTED]
+- [[leviathanRoarSound()]] - `calls` [EXTRACTED]
 - [[maceSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]
 - [[pageSound()]] - `calls` [EXTRACTED]
@@ -76,6 +78,8 @@ tags:
 - [[screamVoice()]] - `calls` [EXTRACTED]
 - [[shellOpenSound()]] - `calls` [EXTRACTED]
 - [[shuttleSound()]] - `calls` [EXTRACTED]
+- [[sirenScreamSound()]] - `calls` [EXTRACTED]
+- [[sirenSongSound()]] - `calls` [EXTRACTED]
 - [[sirenSound()]] - `calls` [EXTRACTED]
 - [[sonicChargeSound()]] - `calls` [EXTRACTED]
 - [[sporeSound()]] - `calls` [EXTRACTED]
@@ -92,4 +96,4 @@ tags:
 - [[workbenchCraftSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/envASR
+#graphify/code #graphify/EXTRACTED #community/noise

@@ -1,19 +1,28 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L23"
+community: "rnd"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/rnd
 ---
 
 # .ring()
 
 ## Connections
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
-- [[SwoopGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-addMesh()]] - `calls` [EXTRACTED]
+- [[dot-material()]] - `calls` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onColossusSlam()]] - `calls` [EXTRACTED]
+- [[dot-onColossusWindup()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-onRoar()]] - `calls` [EXTRACTED]
+- [[dot-onSirenReveal()]] - `calls` [EXTRACTED]
+- [[dot-onSummon()]] - `calls` [EXTRACTED]
+- [[dot-onTrap()]] - `calls` [EXTRACTED]
+- [[dot-updateVortices()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/rnd

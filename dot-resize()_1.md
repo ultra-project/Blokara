@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "constants.js"
-location: "L231"
+community: "AchievementsView.js"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/AchievementsViewjs
 ---
 
 # .resize()
 
 ## Connections
-- [[dot-open()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-ensureDom()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

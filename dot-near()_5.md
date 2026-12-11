@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L89"
+community: "fenetresAnimations.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/fenetresAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
-- [[dot-onPlace()_2]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-door()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

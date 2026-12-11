@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "blockTextures.js"
-location: "L65"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -27,7 +27,7 @@ tags:
 - [[jelly()]] - `calls` [EXTRACTED]
 - [[kelpSide()]] - `calls` [EXTRACTED]
 - [[moss()]] - `calls` [EXTRACTED]
-- [[mushroom()]] - `calls` [EXTRACTED]
+- [[mushroom()_1]] - `calls` [EXTRACTED]
 - [[sponge()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]
 

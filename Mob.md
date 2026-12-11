@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob"
-location: "L116"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,14 +15,14 @@ tags:
 - [[dot-alive()]] - `method` [EXTRACTED]
 - [[dot-applyEffect()]] - `method` [EXTRACTED]
 - [[dot-applyShape()]] - `method` [EXTRACTED]
-- [[dot-attach()_1]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `method` [EXTRACTED]
 - [[dot-canHop()]] - `method` [EXTRACTED]
 - [[dot-computePath()]] - `method` [EXTRACTED]
-- [[dot-constructor()_84]] - `method` [EXTRACTED]
-- [[dot-damage()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_73]] - `method` [EXTRACTED]
+- [[dot-damage()]] - `method` [EXTRACTED]
 - [[dot-dash()]] - `method` [EXTRACTED]
-- [[dot-detach()_2]] - `method` [EXTRACTED]
-- [[dot-die()_1]] - `method` [EXTRACTED]
+- [[dot-detach()]] - `method` [EXTRACTED]
+- [[dot-die()]] - `method` [EXTRACTED]
 - [[dot-driveByRider()]] - `method` [EXTRACTED]
 - [[dot-faceToward()]] - `method` [EXTRACTED]
 - [[dot-facing()]] - `method` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[dot-lookAtTarget()]] - `method` [EXTRACTED]
 - [[dot-modelKey()]] - `method` [EXTRACTED]
 - [[dot-navigateTo()]] - `method` [EXTRACTED]
-- [[dot-position()_2]] - `method` [EXTRACTED]
+- [[dot-position()_1]] - `method` [EXTRACTED]
 - [[dot-provoke()]] - `method` [EXTRACTED]
 - [[dot-render()_5]] - `method` [EXTRACTED]
 - [[dot-renderFlames()]] - `method` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[dot-scale()]] - `method` [EXTRACTED]
 - [[dot-seat()_1]] - `method` [EXTRACTED]
 - [[dot-sense()]] - `method` [EXTRACTED]
-- [[dot-serialize()_5]] - `method` [EXTRACTED]
+- [[dot-serialize()_1]] - `method` [EXTRACTED]
 - [[dot-simulate()]] - `method` [EXTRACTED]
 - [[dot-simulateFly()]] - `method` [EXTRACTED]
 - [[dot-simulateSwim()]] - `method` [EXTRACTED]

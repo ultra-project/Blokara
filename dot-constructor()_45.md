@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "InventoryScreen.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/InventoryScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

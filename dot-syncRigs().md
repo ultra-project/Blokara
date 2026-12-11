@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "EnchantTables"
+community: "enchantTable.js"
 location: "L373"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/enchantTablejs
 ---
 
 # .syncRigs()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-acquire()]] - `calls` [EXTRACTED]
 - [[dot-enchant()]] - `calls` [EXTRACTED]
-- [[dot-note()]] - `calls` [EXTRACTED]
+- [[dot-note()_1]] - `calls` [EXTRACTED]
 - [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

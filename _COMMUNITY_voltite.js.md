@@ -1,32 +1,32 @@
 ---
 type: community
-members: 48
+members: 50
 ---
 
 # voltite.js
 
-**Members:** 48 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[AROUND]] - code - src/gameplay/voltite.js
-- [[B()_2]] - code - src/gameplay/voltite.js
+- [[B()_1]] - code - src/gameplay/voltite.js
 - [[BUTTONS]] - code - src/gameplay/voltite.js
 - [[BUTTON_TICKS]] - code - src/gameplay/voltite.js
 - [[FRAGILE_MODELS]] - code - src/gameplay/voltite.js
 - [[FUSE_TICKS]] - code - src/gameplay/voltite.js
 - [[IMMOVABLE]] - code - src/gameplay/voltite.js
 - [[IS_SOURCE]] - code - src/gameplay/voltite.js
+- [[OCCLUDES]] - code - src/world/mesher.js
 - [[PLATES]] - code - src/gameplay/voltite.js
 - [[PUSH_LIMIT]] - code - src/gameplay/voltite.js
 - [[SIDES]] - code - src/gameplay/voltite.js
 - [[SOURCE_KEYS]] - code - src/gameplay/voltite.js
-- [[boxesOf()]] - code - src/gameplay/voltite.js
+- [[boxesOf()_1]] - code - src/gameplay/voltite.js
 - [[breakWithDrops()]] - code - src/gameplay/voltite.js
 - [[bulbTick()]] - code - src/gameplay/voltite-machines.js
 - [[buttonTicks()]] - code - src/gameplay/voltite.js
 - [[clip()]] - code - src/gameplay/voltite.js
-- [[def()_6]] - code - src/gameplay/voltite.js
-- [[detonate()]] - code - src/gameplay/voltite.js
+- [[def()_4]] - code - src/gameplay/voltite.js
 - [[doorTick()]] - code - src/gameplay/voltite.js
 - [[explosiveTick()]] - code - src/gameplay/voltite.js
 - [[explosiveUse()]] - code - src/gameplay/voltite.js
@@ -51,7 +51,9 @@ members: 48
 - [[reactDelay()]] - code - src/gameplay/voltite.js
 - [[resolvePush()]] - code - src/gameplay/voltite.js
 - [[retract()]] - code - src/gameplay/voltite.js
+- [[schedule()]] - code - src/gameplay/voltite.js
 - [[setPowerState()]] - code - src/gameplay/voltite.js
+- [[updateNetwork()]] - code - src/gameplay/voltite.js
 - [[voltite.js]] - code - src/gameplay/voltite.js
 - [[voltiteFrame()]] - code - src/gameplay/voltite.js
 - [[wakeAround()]] - code - src/gameplay/voltite.js
@@ -65,29 +67,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_emitPower]]
+- 20 edges to [[_COMMUNITY_blocks.js]]
+- 20 edges to [[_COMMUNITY_emitPower]]
 - 15 edges to [[_COMMUNITY_voltite-machines.js]]
-- 13 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_fonctionnels.js]]
-- 8 edges to [[_COMMUNITY_withState]]
-- 7 edges to [[_COMMUNITY_fire.js]]
+- 11 edges to [[_COMMUNITY_fire.js]]
+- 9 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_getItem]]
 - 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 4 edges to [[_COMMUNITY_explosifs.test.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_gameplayfenetres.js]]
-- 3 edges to [[_COMMUNITY_Blast.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_sleep.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_rampes.js]]
+- 1 edge to [[_COMMUNITY_worldfenetres.js]]
+- 1 edge to [[_COMMUNITY_passage.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 
 ## Top bridge nodes
 - [[voltite.js]] - degree 109, connects to 18 communities
 - [[ignite()]] - degree 12, connects to 4 communities
-- [[voltiteFrame()]] - degree 8, connects to 3 communities
-- [[def()_6]] - degree 21, connects to 2 communities
+- [[def()_4]] - degree 21, connects to 2 communities
 - [[pressPlate()]] - degree 9, connects to 2 communities
+- [[resolvePush()]] - degree 8, connects to 2 communities

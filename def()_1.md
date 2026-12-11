@@ -1,24 +1,18 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L28"
+community: "blocks.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/blocksjs
 ---
 
 # def()
 
 ## Connections
-- [[absorbWater()]] - `calls` [EXTRACTED]
-- [[axeResult()]] - `calls` [EXTRACTED]
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[chainBox()]] - `calls` [EXTRACTED]
-- [[isWater()]] - `calls` [EXTRACTED]
-- [[phareActive()]] - `calls` [EXTRACTED]
-- [[swapBase()]] - `calls` [EXTRACTED]
-- [[waxResult()]] - `calls` [EXTRACTED]
+- [[boxes()_1]] - `calls` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

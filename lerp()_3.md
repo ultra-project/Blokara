@@ -1,20 +1,18 @@
 ---
-source_file: "src/world/fenetres.js"
+source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "world/fenetres.js"
-location: "L41"
+community: "Hud.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/world/fenetresjs
+  - community/Hudjs
 ---
 
 # lerp()
 
 ## Connections
-- [[curtainBoxes()]] - `calls` [EXTRACTED]
-- [[rollerBar()]] - `calls` [EXTRACTED]
-- [[venetianLayout()]] - `calls` [EXTRACTED]
-- [[worldfenetres.js]] - `contains` [EXTRACTED]
+- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[mix()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/world/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

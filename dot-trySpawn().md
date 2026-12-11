@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L355"
+location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # .trySpawn()
 
 ## Connections
-- [[dot-detach()_2]] - `calls` [INFERRED]
+- [[dot-detach()]] - `calls` [INFERRED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
+- [[dot-spawnAbysses()]] - `calls` [EXTRACTED]
 - [[dot-spawnBats()]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]
 - [[dot-spawnHerd()]] - `calls` [EXTRACTED]

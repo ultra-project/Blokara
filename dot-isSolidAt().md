@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # .isSolidAt()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

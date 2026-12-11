@@ -1,12 +1,12 @@
 ---
 source_file: "tests/marteau.test.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # MATERIAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[marteau.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

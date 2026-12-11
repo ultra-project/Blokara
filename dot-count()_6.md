@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L135"
+community: "chestAnimations.js"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

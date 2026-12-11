@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "InventoryScreen.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/InventoryScreenjs
 ---
 
 # smithingResult()
 
 ## Connections
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

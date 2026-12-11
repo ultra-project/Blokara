@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[blindBoxes()]] - `calls` [EXTRACTED]
-- [[clamp01()_6]] - `calls` [EXTRACTED]
-- [[lerp()_3]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
 - [[venetianSlats()]] - `calls` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]
 

@@ -12,10 +12,10 @@ tags:
 # .assemble()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
+- [[dot-next()_1]] - `calls` [EXTRACTED]
 - [[dot-play()_4]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[pick()_2]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[pick()_3]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

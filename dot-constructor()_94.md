@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/AbyssGenerator.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L567"
+community: "AbyssGenerator.js"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/AbyssGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwimGoal]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `calls` [EXTRACTED]
+- [[AbyssGenerator]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

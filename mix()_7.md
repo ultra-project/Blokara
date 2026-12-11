@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Hud.js"
-location: "L7"
+community: "discFX.js"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/discFXjs
 ---
 
 # mix()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()_3]] - `calls` [EXTRACTED]
-- [[lerp()_4]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

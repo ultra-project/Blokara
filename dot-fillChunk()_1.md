@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/world/AbyssGenerator.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L270"
+community: "AbyssGenerator.js"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/AbyssGeneratorjs
 ---
 
 # .fillChunk()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[dot-caveGrid()]] - `calls` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[AbyssGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

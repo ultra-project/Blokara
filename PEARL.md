@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/passage.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "passage.js"
-location: "L20"
+community: "ai-abysses.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/ai-abyssesjs
 ---
 
 # PEARL
 
 ## Connections
-- [[passage.js]] - `contains` [EXTRACTED]
-- [[passage.test.js]] - `imports` [EXTRACTED]
+- [[abyssFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/ai-abyssesjs

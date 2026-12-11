@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "Mob.js"
-location: "L13"
+community: "pyramid.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/pyramidjs
 ---
 
 # WET
 
 ## Connections
-- [[Body.js]] - `imports` [EXTRACTED]
-- [[Mob.js]] - `imports` [EXTRACTED]
-- [[ai.js]] - `imports` [EXTRACTED]
-- [[blockReader.js]] - `contains` [EXTRACTED]
+- [[pyramid.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/pyramidjs

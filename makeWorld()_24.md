@@ -1,17 +1,17 @@
 ---
-source_file: "tests/ioanna.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L36"
+community: "balise.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/balisetestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

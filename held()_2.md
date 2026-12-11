@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/fenetres.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "gameplay/fenetres.js"
-location: "L136"
+community: "fonctionnels.test.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/fonctionnelstestjs
 ---
 
 # held()
 
 ## Connections
-- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[heldItem()]] - `calls` [EXTRACTED]
+- [[swapHeld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

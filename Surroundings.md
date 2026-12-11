@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "audio.test.js"
+community: "surroundings.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/surroundingsjs
 ---
 
 # Surroundings
 
 ## Connections
-- [[dot-constructor()_115]] - `method` [EXTRACTED]
-- [[dot-scan()_4]] - `method` [EXTRACTED]
-- [[dot-update()_37]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `method` [EXTRACTED]
+- [[dot-update()_9]] - `method` [EXTRACTED]
 - [[dot-updateContext()]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

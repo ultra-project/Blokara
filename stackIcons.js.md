@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/stackIcons.js"
 type: "code"
-community: "iconURL"
+community: "bannerPatterns.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/bannerPatternsjs
 ---
 
 # stackIcons.js
@@ -17,10 +17,10 @@ tags:
 - [[bannerPatterns.js]] - `imports_from` [EXTRACTED]
 - [[bannerSig()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_4]] - `contains` [EXTRACTED]
+- [[cache_5]] - `contains` [EXTRACTED]
 - [[canvas32()]] - `contains` [EXTRACTED]
 - [[drawBannerIcon()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[iconCanvas()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[stackIconSig()]] - `contains` [EXTRACTED]
 - [[stackIconURL()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

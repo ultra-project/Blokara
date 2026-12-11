@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L1260"
+location: "L1267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-blastHit()]] - `calls` [EXTRACTED]
 - [[dot-explodeKind()]] - `calls` [EXTRACTED]
 - [[dot-explodeMob()]] - `calls` [EXTRACTED]
-- [[dot-ignite()]] - `calls` [EXTRACTED]
+- [[dot-ignite()_3]] - `calls` [EXTRACTED]
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 

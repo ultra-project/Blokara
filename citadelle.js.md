@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "structures/index.js"
+community: "citadelle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/citadellejs
 ---
 
 # citadelle.js
@@ -15,7 +15,7 @@ tags:
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[CITADELLE_EXTENT]] - `contains` [EXTRACTED]
 - [[CITADELLE_REGION]] - `contains` [EXTRACTED]
-- [[DIRS_3]] - `contains` [EXTRACTED]
+- [[DIRS_4]] - `contains` [EXTRACTED]
 - [[balcony()]] - `contains` [EXTRACTED]
 - [[blazeRoom()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[crossing()]] - `contains` [EXTRACTED]
 - [[fenceAlong()]] - `contains` [EXTRACTED]
 - [[frame()_2]] - `contains` [EXTRACTED]
-- [[int()_1]] - `imports` [EXTRACTED]
+- [[int()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nethercommon.js]] - `imports_from` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[wartRoom()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

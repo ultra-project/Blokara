@@ -1,21 +1,20 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "trident.js"
-location: "L85"
+community: "survie.test.js"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/survietestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-giveBack()]] - `calls` [EXTRACTED]
-- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[canChannel()]] - `calls` [EXTRACTED]
-- [[tridentDamage()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

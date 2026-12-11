@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[abyssFX.js]] - `imports` [EXTRACTED]
+- [[abyssPortalOpening.js]] - `imports` [EXTRACTED]
 - [[bannerCloth.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[bubble-columns.test.js]] - `imports` [EXTRACTED]

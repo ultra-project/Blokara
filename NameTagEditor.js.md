@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "t"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/blocksjs
 ---
 
 # NameTagEditor.js
@@ -19,4 +19,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/blocksjs

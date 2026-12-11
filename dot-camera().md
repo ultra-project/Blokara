@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-placePlayer()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_55]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[smooth()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

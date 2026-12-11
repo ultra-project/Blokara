@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L73"
+community: "crafting.js"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/craftingjs
 ---
 
 # trim()
@@ -15,4 +15,4 @@ tags:
 - [[crafting.js]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/craftingjs

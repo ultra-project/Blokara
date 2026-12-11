@@ -12,6 +12,7 @@ tags:
 # weighted()
 
 ## Connections
+- [[pickAbyssType()]] - `calls` [EXTRACTED]
 - [[pickEliseType()]] - `calls` [EXTRACTED]
 - [[pickHostileType()]] - `calls` [EXTRACTED]
 - [[pickIoannaType()]] - `calls` [EXTRACTED]

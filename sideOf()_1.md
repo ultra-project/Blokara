@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L800"
+community: "def"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/def
 ---
 
 # sideOf()
 
 ## Connections
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
+- [[placeSill()]] - `calls` [EXTRACTED]
+- [[wallFacing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/def

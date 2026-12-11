@@ -1,28 +1,20 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Options.js"
-location: "L255"
+community: "weatherSounds.js"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/weatherSoundsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_19]] - `calls` [EXTRACTED]
-- [[dot-importFile()]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onSaveFile()]] - `calls` [EXTRACTED]
-- [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-savesHtml()]] - `calls` [EXTRACTED]
-- [[dot-slider()]] - `calls` [EXTRACTED]
-- [[dot-toggle()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[patterBuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

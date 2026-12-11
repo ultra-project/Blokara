@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: "fenetresAnimations.js"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/fenetresAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()_2]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-updateCell()]] - `calls` [EXTRACTED]
+- [[dot-updateDoor()]] - `calls` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

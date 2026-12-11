@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "Mob.js"
+community: "Goal"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Goal
 ---
 
 # ai-ioanna.js
@@ -26,4 +26,4 @@ tags:
 - [[ioanna.test.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Goal

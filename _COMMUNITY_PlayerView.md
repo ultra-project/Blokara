@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # PlayerView
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[dot-applyBlastShake()]] - code - src/player/PlayerView.js
@@ -13,6 +13,7 @@ members: 29
 - [[dot-constructor()_151]] - code - src/player/PlayerView.js
 - [[dot-copyWorldLights()]] - code - src/player/PlayerView.js
 - [[dot-cyclePerspective()]] - code - src/player/PlayerView.js
+- [[dot-ensureArrow()]] - code - src/player/PlayerView.js
 - [[dot-firstPerson()]] - code - src/player/PlayerView.js
 - [[dot-glideTilt()]] - code - src/player/PlayerView.js
 - [[dot-gripPole()]] - code - src/player/PlayerView.js
@@ -22,7 +23,7 @@ members: 29
 - [[dot-reachIntoChest()]] - code - src/player/PlayerView.js
 - [[dot-resize()_3]] - code - src/player/PlayerView.js
 - [[dot-startSwing()]] - code - src/player/PlayerView.js
-- [[dot-update()_51]] - code - src/player/PlayerView.js
+- [[dot-update()_55]] - code - src/player/PlayerView.js
 - [[dot-updateBow1()]] - code - src/player/PlayerView.js
 - [[dot-updateBow3()]] - code - src/player/PlayerView.js
 - [[dot-updateCamera()_1]] - code - src/player/PlayerView.js
@@ -35,7 +36,7 @@ members: 29
 - [[isRummaged()]] - code - src/player/PlayerView.js
 - [[releaseFollow()]] - code - src/player/weaponAnim.js
 - [[rummageGrab()]] - code - src/player/PlayerView.js
-- [[smooth()_6]] - code - src/player/PlayerView.js
+- [[smooth()_11]] - code - src/player/PlayerView.js
 - [[stringVibration()]] - code - src/player/weaponAnim.js
 
 ## Live Query (requires Dataview plugin)
@@ -47,21 +48,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 20 edges to [[_COMMUNITY_PlayerView.js]]
-- 4 edges to [[_COMMUNITY_chestAnimations.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 2 edges to [[_COMMUNITY_frame]]
-- 2 edges to [[_COMMUNITY_ref_node_assert]]
+- 4 edges to [[_COMMUNITY_buildHeldItem]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_armorModel.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 2 edges to [[_COMMUNITY_chestAnimations.js]]
 - 1 edge to [[_COMMUNITY_Quality.js]]
-- 1 edge to [[_COMMUNITY_enchantGlint.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_mannequins.js]]
 
 ## Top bridge nodes
-- [[PlayerView]] - degree 28, connects to 6 communities
-- [[dot-update()_51]] - degree 12, connects to 4 communities
+- [[PlayerView]] - degree 28, connects to 4 communities
 - [[dot-updateModel()]] - degree 12, connects to 4 communities
-- [[dot-updateHand()]] - degree 13, connects to 3 communities
+- [[dot-update()_55]] - degree 12, connects to 3 communities
+- [[dot-updateHand()]] - degree 13, connects to 2 communities
 - [[dot-constructor()_151]] - degree 6, connects to 2 communities

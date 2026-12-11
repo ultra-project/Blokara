@@ -1,25 +1,23 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ParticleSystem"
-location: "L440"
+community: "PoleSlideFX"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/PoleSlideFX
 ---
 
 # .spark()
 
 ## Connections
-- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
-- [[dot-fireSpread()]] - `calls` [EXTRACTED]
-- [[dot-furnaceTick()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_1]] - `calls` [EXTRACTED]
-- [[dot-rocketTrail()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
-- [[dot-wheelSparks()]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_2]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_22]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

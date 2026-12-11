@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L59"
+community: "discFX.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/discFXjs
 ---
 
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_18]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_130]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "PortalOpening"
-location: "L178"
+community: "bubble-columns.test.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/bubble-columnstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IoannaOpening]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[BubbleColumnFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs

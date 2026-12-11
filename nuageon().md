@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "models.js"
-location: "L4832"
+community: "mix"
+location: "L4833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/mix
 ---
 
 # nuageon()
@@ -15,4 +15,4 @@ tags:
 - [[cloudModel()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/mix

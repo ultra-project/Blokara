@@ -33,7 +33,7 @@ tags:
 - [[intro.test.js]] - `imports_from` [EXTRACTED]
 - [[introGate()]] - `contains` [EXTRACTED]
 - [[phase()]] - `contains` [EXTRACTED]
-- [[rng()_4]] - `contains` [EXTRACTED]
+- [[rng()_2]] - `contains` [EXTRACTED]
 - [[smooth()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

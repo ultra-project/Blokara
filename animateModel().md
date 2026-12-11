@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "ref_node_assert"
-location: "L5273"
+community: "BLOCK"
+location: "L5276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # animateModel()
@@ -15,13 +15,15 @@ tags:
 - [[dot-actor()]] - `calls` [EXTRACTED]
 - [[dot-loop()]] - `calls` [EXTRACTED]
 - [[dot-render()_5]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
+- [[abysses.test.js]] - `imports` [EXTRACTED]
+- [[animateAbyss()]] - `calls` [EXTRACTED]
 - [[animateHorse()]] - `calls` [EXTRACTED]
 - [[animateIoanna()]] - `calls` [EXTRACTED]
 - [[cheval-3d.test.js]] - `imports` [EXTRACTED]
@@ -36,7 +38,7 @@ tags:
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[faune.test.js]] - `imports` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `imports` [EXTRACTED]
-- [[mix()_8]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
@@ -45,4 +47,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

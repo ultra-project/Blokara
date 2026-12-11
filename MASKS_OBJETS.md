@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconMasks.js"
 type: "code"
-community: "ioannaVoxels.js"
+community: "trialFX.js"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaVoxelsjs
+  - community/trialFXjs
 ---
 
 # MASKS_OBJETS
@@ -20,4 +20,4 @@ tags:
 - [[passageFX.js]] - `imports` [EXTRACTED]
 - [[trialFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

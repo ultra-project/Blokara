@@ -15,6 +15,6 @@ tags:
 - [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
 - [[drawTemplateIcon()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

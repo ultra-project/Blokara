@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # items.js
@@ -23,6 +23,7 @@ tags:
 - [[PLACEABLE]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
+- [[abysses.test.js]] - `imports_from` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
 - [[armor.js]] - `imports_from` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
@@ -63,7 +64,7 @@ tags:
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `contains` [EXTRACTED]
+- [[getItem()]] - `contains` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[icones.test.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
@@ -117,4 +118,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

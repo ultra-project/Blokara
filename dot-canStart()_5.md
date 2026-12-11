@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-abysses.js"
 type: "code"
-community: "Mob.js"
-location: "L890"
+community: "LeviathanGoal"
+location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/LeviathanGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-far()]] - `calls` [EXTRACTED]
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[LeviathanGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/LeviathanGoal

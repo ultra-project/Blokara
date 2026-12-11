@@ -12,6 +12,12 @@ tags:
 # shockSound()
 
 ## Connections
+- [[dot-impact()_2]] - `indirect_call` [INFERRED]
+- [[dot-onColossusSlam()]] - `indirect_call` [INFERRED]
+- [[dot-onDeath()]] - `indirect_call` [INFERRED]
+- [[dot-onTrap()]] - `indirect_call` [INFERRED]
+- [[abyssFX.js]] - `imports` [EXTRACTED]
+- [[abyssPortalOpening.js]] - `imports` [EXTRACTED]
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]

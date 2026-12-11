@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-buildDoor()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_9]] - `calls` [EXTRACTED]
 - [[fenetresAnimations.js]] - `contains` [EXTRACTED]
 - [[glint()]] - `calls` [EXTRACTED]
 

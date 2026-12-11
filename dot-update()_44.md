@@ -1,19 +1,21 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "audio.test.js"
+location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

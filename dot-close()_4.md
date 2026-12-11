@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Sheet"
-location: "L137"
+community: "workbenchAnimations.js"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/workbenchAnimationsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_59]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[dot-start()_32]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

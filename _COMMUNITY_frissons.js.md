@@ -42,11 +42,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_dot-update]]
-- 9 edges to [[_COMMUNITY_filter]]
-- 7 edges to [[_COMMUNITY_ref_node_assert]]
-- 3 edges to [[_COMMUNITY_grain]]
-- 2 edges to [[_COMMUNITY_Options.js]]
+- 9 edges to [[_COMMUNITY_rand]]
+- 7 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_sampleFace]]
 - 2 edges to [[_COMMUNITY_models.js]]
+- 2 edges to [[_COMMUNITY_Options.js]]
 - 1 edge to [[_COMMUNITY_Mob]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_main.js]]

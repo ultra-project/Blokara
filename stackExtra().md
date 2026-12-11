@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-close()_7]] - `calls` [EXTRACTED]
-- [[dot-constructor()_97]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_45]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[dot-updateItems()]] - `calls` [EXTRACTED]

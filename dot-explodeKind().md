@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Blast.js"
-location: "L1414"
+community: "Vehicle.js"
+location: "L1421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Vehiclejs
 ---
 
 # .explodeKind()
@@ -17,4 +17,4 @@ tags:
 - [[Blast]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

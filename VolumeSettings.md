@@ -12,8 +12,8 @@ tags:
 # VolumeSettings
 
 ## Connections
-- [[dot-constructor()_110]] - `calls` [EXTRACTED]
-- [[dot-constructor()_114]] - `method` [EXTRACTED]
+- [[dot-constructor()_124]] - `calls` [EXTRACTED]
+- [[dot-constructor()_128]] - `method` [EXTRACTED]
 - [[dot-get()_5]] - `method` [EXTRACTED]
 - [[dot-load()_1]] - `method` [EXTRACTED]
 - [[dot-onChange()_3]] - `method` [EXTRACTED]

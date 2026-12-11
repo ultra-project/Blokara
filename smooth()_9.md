@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/render/abyssPortalOpening.js"
 type: "code"
-community: "IoannaGenerator.js"
-location: "L136"
+community: "ioannaPortalOpening.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGeneratorjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-getHeight()_1]] - `calls` [EXTRACTED]
-- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-ignite()_1]] - `calls` [EXTRACTED]
+- [[abyssPortalOpening.js]] - `contains` [EXTRACTED]
+- [[vortexPosition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "mannequins.js"
-location: "L154"
+community: "LucineGoal"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[woodMaterials()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

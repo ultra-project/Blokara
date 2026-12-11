@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "world/fenetres.js"
 location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/world/fenetresjs
 ---
 
 # slideBox()
@@ -18,4 +18,4 @@ tags:
 - [[slideShape()]] - `calls` [EXTRACTED]
 - [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

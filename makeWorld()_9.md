@@ -1,17 +1,18 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L22"
+community: "blocks.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

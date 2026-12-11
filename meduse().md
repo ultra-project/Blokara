@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
-location: "L2747"
+community: "vnoise"
+location: "L2748"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/vnoise
 ---
 
 # meduse()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[glow()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/vnoise

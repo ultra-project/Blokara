@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Px]] - `method` [EXTRACTED]
 - [[beetSprite()]] - `calls` [INFERRED]
-- [[blob()]] - `calls` [INFERRED]
+- [[blob()_1]] - `calls` [INFERRED]
 - [[carrotFrond()]] - `calls` [INFERRED]
 - [[carrotSprite()]] - `calls` [INFERRED]
 - [[cropSprite()]] - `calls` [INFERRED]
@@ -24,7 +24,7 @@ tags:
 - [[gourdLeaf()]] - `calls` [INFERRED]
 - [[gourdSprite()]] - `calls` [INFERRED]
 - [[itemSprite()]] - `calls` [INFERRED]
-- [[leaf()]] - `calls` [INFERRED]
+- [[leaf()_1]] - `calls` [INFERRED]
 - [[leafBlade()_1]] - `calls` [INFERRED]
 - [[potatoSprite()]] - `calls` [INFERRED]
 - [[riceSprite()]] - `calls` [INFERRED]

@@ -1,26 +1,30 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/world/AbyssGenerator.js"
 type: "code"
-community: "IoannaFX"
-location: "L99"
+community: "AbyssGenerator.js"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/AbyssGeneratorjs
 ---
 
 # .column()
 
 ## Connections
-- [[dot-addMesh()]] - `calls` [EXTRACTED]
-- [[dot-entrance()]] - `calls` [EXTRACTED]
-- [[dot-material()]] - `calls` [EXTRACTED]
-- [[dot-onBoss()]] - `calls` [EXTRACTED]
-- [[dot-onCollector()]] - `calls` [EXTRACTED]
-- [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-onSummon()]] - `calls` [EXTRACTED]
-- [[dot-onVictory()]] - `calls` [EXTRACTED]
-- [[dot-updateCeremony()]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-caveAt()]] - `calls` [EXTRACTED]
+- [[dot-cityAt()]] - `calls` [EXTRACTED]
+- [[dot-cityColumn()]] - `calls` [EXTRACTED]
+- [[dot-clocheColumn()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fosseColumn()]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_1]] - `calls` [EXTRACTED]
+- [[dot-oreAt()]] - `calls` [EXTRACTED]
+- [[dot-scatter()]] - `calls` [EXTRACTED]
+- [[dot-stamps2()]] - `calls` [EXTRACTED]
+- [[dot-zones()]] - `calls` [EXTRACTED]
+- [[AbyssGenerator]] - `method` [EXTRACTED]
+- [[hash2D()]] - `calls` [EXTRACTED]
+- [[hash3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

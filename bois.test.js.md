@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bois.test.js"
 type: "code"
-community: "asie.test.js"
+community: "explosifs.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/explosifstestjs
 ---
 
 # bois.test.js
@@ -18,7 +18,7 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[PARTS]] - `contains` [EXTRACTED]
+- [[PARTS_2]] - `contains` [EXTRACTED]
 - [[TREES]] - `imports` [EXTRACTED]
 - [[WOODS_2]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[tinyWorld()_1]] - `contains` [EXTRACTED]
+- [[tinyWorld()_2]] - `contains` [EXTRACTED]
 - [[trees.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

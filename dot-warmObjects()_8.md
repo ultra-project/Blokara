@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "mannequins.js"
-location: "L559"
+community: "IoannaFX"
+location: "L507"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/IoannaFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
+- [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

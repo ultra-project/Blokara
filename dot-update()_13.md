@@ -1,19 +1,35 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "Tutorial"
-location: "L130"
+community: ".update"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-drawVignette()]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[breathSound()]] - `indirect_call` [INFERRED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[creepStepsSound()]] - `indirect_call` [INFERRED]
+- [[distantScreamSound()]] - `indirect_call` [INFERRED]
+- [[fearHeartSound()]] - `indirect_call` [INFERRED]
+- [[isScary()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[scratchSound()]] - `indirect_call` [INFERRED]
+- [[screamerAllowed()]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[stingerSound()]] - `indirect_call` [INFERRED]
+- [[threatLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/update

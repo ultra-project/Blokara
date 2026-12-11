@@ -12,8 +12,8 @@ tags:
 # .plotOf()
 
 ## Connections
-- [[dot-cityColumn()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-cityColumn()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_4]] - `calls` [EXTRACTED]
 - [[dot-palaisChests()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 - [[districtOf()]] - `calls` [EXTRACTED]

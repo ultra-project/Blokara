@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "EnchantTables"
-location: "L694"
+community: "AbyssFX"
+location: "L556"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/AbyssFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/AbyssFX

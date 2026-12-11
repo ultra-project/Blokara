@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "getItem"
+community: "Player"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Player
 ---
 
 # drinkPotion()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Player

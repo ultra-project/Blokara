@@ -19,6 +19,7 @@ tags:
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[MUSIC_NOTE]] - `contains` [EXTRACTED]
 - [[PAPER_BALL]] - `contains` [EXTRACTED]
+- [[PRESSURE_JET]] - `contains` [EXTRACTED]
 - [[SMALL_FIREBALL]] - `contains` [EXTRACTED]
 - [[SOFT_2]] - `contains` [EXTRACTED]
 - [[SOFT_MODEL]] - `contains` [EXTRACTED]

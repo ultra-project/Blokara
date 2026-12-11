@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L486"
+community: "treeFall.js"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/treeFalljs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finishCell()]] - `calls` [EXTRACTED]
-- [[dot-finishDoor()]] - `calls` [EXTRACTED]
-- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

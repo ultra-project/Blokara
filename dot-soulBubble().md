@@ -12,7 +12,7 @@ tags:
 # .soulBubble()
 
 ## Connections
-- [[dot-update()_58]] - `calls` [EXTRACTED]
+- [[dot-update()_57]] - `calls` [EXTRACTED]
 - [[BubbleColumnFX]] - `method` [EXTRACTED]
 - [[helix()]] - `calls` [EXTRACTED]
 - [[rnd()_20]] - `calls` [EXTRACTED]

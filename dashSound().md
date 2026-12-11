@@ -12,10 +12,12 @@ tags:
 # dashSound()
 
 ## Connections
+- [[dot-onCharge()]] - `indirect_call` [INFERRED]
+- [[abyssFX.js]] - `imports` [EXTRACTED]
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]

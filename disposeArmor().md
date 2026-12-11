@@ -12,7 +12,7 @@ tags:
 # disposeArmor()
 
 ## Connections
-- [[dot-detach()_2]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[disposePieces()]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]

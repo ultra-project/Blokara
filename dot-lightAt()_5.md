@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "mannequins.js"
-location: "L213"
+community: "enchantTable.js"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/enchantTablejs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

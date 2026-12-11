@@ -12,7 +12,7 @@ tags:
 # rnd()
 
 ## Connections
-- [[dot-burst()_4]] - `calls` [EXTRACTED]
+- [[dot-burst()_5]] - `calls` [EXTRACTED]
 - [[hammerSmash.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hammerSmashjs

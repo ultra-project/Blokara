@@ -1,18 +1,21 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/AbyssGenerator.js"
 type: "code"
-community: "ChunkWriter"
-location: "L248"
+community: "AbyssGenerator.js"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/AbyssGeneratorjs
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-cityLots()]] - `calls` [EXTRACTED]
+- [[dot-cityOf()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-ruinOf()]] - `calls` [EXTRACTED]
+- [[AbyssGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

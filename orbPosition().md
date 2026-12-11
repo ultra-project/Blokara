@@ -12,10 +12,10 @@ tags:
 # orbPosition()
 
 ## Connections
-- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[dot-orbs()_1]] - `calls` [EXTRACTED]
 - [[igniteTime()]] - `calls` [EXTRACTED]
 - [[ioannaPortalOpening.js]] - `contains` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[smooth()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

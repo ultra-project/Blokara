@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Inventory"
-location: "L8"
+community: "buildGoals"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/buildGoals

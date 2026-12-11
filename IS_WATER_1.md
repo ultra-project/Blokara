@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Weather.js"
-location: "L40"
+community: "Mob.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Mobjs
 ---
 
 # IS_WATER
 
 ## Connections
-- [[Weather.js_1]] - `contains` [EXTRACTED]
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[Mob.js]] - `imports` [EXTRACTED]
+- [[Vehicle.js]] - `imports` [EXTRACTED]
+- [[ai.js]] - `imports` [EXTRACTED]
+- [[blockReader.js]] - `contains` [EXTRACTED]
+- [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Blast.js"
+community: "explosifs.test.js"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/explosifstestjs
 ---
 
 # LED_GEO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

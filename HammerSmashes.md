@@ -12,9 +12,9 @@ tags:
 # HammerSmashes
 
 ## Connections
-- [[dot-burst()_4]] - `method` [EXTRACTED]
-- [[dot-clear()_14]] - `method` [EXTRACTED]
-- [[dot-constructor()_156]] - `method` [EXTRACTED]
+- [[dot-burst()_5]] - `method` [EXTRACTED]
+- [[dot-clear()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_153]] - `method` [EXTRACTED]
 - [[dot-count()_11]] - `method` [EXTRACTED]
 - [[dot-finish()_8]] - `method` [EXTRACTED]
 - [[dot-lightAt()_7]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-onSmash()_1]] - `method` [EXTRACTED]
 - [[dot-plateMaterial()]] - `method` [EXTRACTED]
 - [[dot-update()_56]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_15]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_16]] - `method` [EXTRACTED]
 - [[dot-waveMaterial()]] - `method` [EXTRACTED]
 - [[hammerSmash.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

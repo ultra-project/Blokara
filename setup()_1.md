@@ -1,17 +1,19 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "blocks.js"
-location: "L19"
+community: "portal.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/portaljs
 ---
 
 # setup()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `calls` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

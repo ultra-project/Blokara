@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: ".update"
-location: "L33"
+community: "hash2D"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/hash2D
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-darkAt()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
+- [[cavernBoost()]] - `calls` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/hash2D

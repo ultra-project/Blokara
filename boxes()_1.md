@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "blocks.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/blocksjs
 ---
 
 # boxes()
 
 ## Connections
-- [[def()_11]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

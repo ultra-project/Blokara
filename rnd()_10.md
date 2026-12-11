@@ -1,27 +1,19 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "explosionFX.js"
-location: "L27"
+community: "enchantTable.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/enchantTablejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-core()]] - `calls` [EXTRACTED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[cubeDir()]] - `calls` [EXTRACTED]
-- [[dustRing()]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireball()]] - `calls` [EXTRACTED]
-- [[mushroom()_1]] - `calls` [EXTRACTED]
-- [[rubble()]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

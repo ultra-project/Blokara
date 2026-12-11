@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "blockIndex"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/blockIndex
 ---
 
 # .columnDensity()
 
 ## Connections
 - [[dot-ceilingAt()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
 - [[dot-floorAt()]] - `calls` [EXTRACTED]
 - [[dot-gridColumn()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[bilerp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

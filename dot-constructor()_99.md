@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L120"
+community: "LucineGoal"
+location: "L784"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

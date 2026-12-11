@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-playTrack()]] - `calls` [EXTRACTED]
 - [[dot-stop()_30]] - `calls` [EXTRACTED]
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-update()_44]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

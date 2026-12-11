@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-buildDoor()]] - `calls` [EXTRACTED]
 - [[dot-finishDoor()]] - `calls` [EXTRACTED]
-- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[dot-sparkle()_1]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]
 - [[doorKind()]] - `calls` [EXTRACTED]

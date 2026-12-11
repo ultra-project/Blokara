@@ -1,22 +1,19 @@
 ---
-source_file: "tests/creatures-lot6e.test.js"
+source_file: "tests/abysses.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L29"
+community: "BLOCK"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # makeManager()
 
 ## Connections
-- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[clearSkulls()]] - `calls` [EXTRACTED]
-- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[abysses.test.js]] - `contains` [EXTRACTED]
+- [[seeded()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

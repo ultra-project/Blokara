@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L2123"
+location: "L2124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -25,7 +25,7 @@ tags:
 - [[mule()]] - `calls` [EXTRACTED]
 - [[ocelot()]] - `calls` [EXTRACTED]
 - [[panda()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[tatou()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rgb

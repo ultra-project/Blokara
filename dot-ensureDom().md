@@ -12,8 +12,8 @@ tags:
 # .ensureDom()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[dot-resize()_2]] - `calls` [EXTRACTED]
+- [[dot-next()_1]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

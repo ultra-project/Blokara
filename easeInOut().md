@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
 - [[Intro.js]] - `contains` [EXTRACTED]
 - [[clamp01()_1]] - `calls` [EXTRACTED]
 

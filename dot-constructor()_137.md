@@ -1,19 +1,23 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "rand"
+community: "Menus.js"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[dot-nextTip()_1]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[creditsHtml()]] - `calls` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/Menusjs

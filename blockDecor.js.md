@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "blockDecor.js"
+community: "bannerPatterns.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/bannerPatternsjs
 ---
 
 # blockDecor.js
@@ -24,10 +24,10 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paintingCanvas()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
-- [[rng()]] - `contains` [EXTRACTED]
+- [[rng()_5]] - `contains` [EXTRACTED]
 - [[signCanvas()]] - `contains` [EXTRACTED]
 - [[texCache]] - `contains` [EXTRACTED]
 - [[texture()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

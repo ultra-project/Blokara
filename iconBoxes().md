@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "heldItem.js"
-location: "L2433"
+location: "L2443"
 tags:
   - graphify/code
   - graphify/EXTRACTED

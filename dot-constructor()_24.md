@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "frame"
-location: "L22"
+community: "buildGoals"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/buildGoals

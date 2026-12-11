@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PortalOpening"
-location: "L461"
+community: "portal.js"
+location: "L466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portaljs
 ---
 
 # .updateFournaise()
@@ -19,17 +19,17 @@ tags:
 - [[dot-geyser()]] - `calls` [EXTRACTED]
 - [[dot-once()_1]] - `calls` [EXTRACTED]
 - [[dot-sound()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[demonGrowlSound()]] - `indirect_call` [INFERRED]
 - [[demonRoarSound()]] - `indirect_call` [INFERRED]
-- [[easeOutBack()_1]] - `calls` [EXTRACTED]
+- [[easeOutBack()_2]] - `calls` [EXTRACTED]
 - [[heartbeatSound()]] - `indirect_call` [INFERRED]
 - [[phase()_1]] - `calls` [EXTRACTED]
 - [[portalBlastSound()]] - `indirect_call` [INFERRED]
 - [[portalDroneSound()]] - `indirect_call` [INFERRED]
 - [[portalOpenSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
-- [[smooth()_7]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portaljs

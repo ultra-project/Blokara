@@ -12,7 +12,7 @@ tags:
 # .runDepth()
 
 ## Connections
-- [[dot-toggle()_1]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

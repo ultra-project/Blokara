@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # mobVoices.js
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[ALIASES]] - code - src/audio/mobVoices.js
@@ -14,11 +14,9 @@ members: 12
 - [[clack()]] - code - src/audio/mobVoices.js
 - [[defaultVoice()]] - code - src/audio/mobVoices.js
 - [[hash01()]] - code - src/audio/mobVoices.js
-- [[hiss()]] - code - src/audio/mobVoices.js
 - [[mobVoice()]] - code - src/audio/mobVoices.js
 - [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[shape()]] - code - src/audio/mobVoices.js
-- [[vocal()]] - code - src/audio/mobVoices.js
 - [[voiceKeyFor()]] - code - src/audio/mobVoices.js
 
 ## Live Query (requires Dataview plugin)
@@ -29,16 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_synth.js]]
-- 5 edges to [[_COMMUNITY_rand]]
-- 4 edges to [[_COMMUNITY_filter]]
+- 7 edges to [[_COMMUNITY_rand]]
+- 6 edges to [[_COMMUNITY_synth.js]]
+- 6 edges to [[_COMMUNITY_noise]]
 - 4 edges to [[_COMMUNITY_audio.test.js]]
-- 4 edges to [[_COMMUNITY_ref_node_assert]]
-- 3 edges to [[_COMMUNITY_envASR]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[mobVoices.js]] - degree 22, connects to 6 communities
-- [[vocal()]] - degree 5, connects to 3 communities
-- [[hiss()]] - degree 4, connects to 3 communities
+- [[mobVoices.js]] - degree 22, connects to 5 communities
+- [[clack()]] - degree 4, connects to 3 communities
 - [[mobVoice()]] - degree 7, connects to 2 communities
+- [[defaultVoice()]] - degree 6, connects to 2 communities
 - [[voiceKeyFor()]] - degree 5, connects to 2 communities

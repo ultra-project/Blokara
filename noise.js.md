@@ -12,6 +12,7 @@ tags:
 # noise.js
 
 ## Connections
+- [[AbyssGenerator.js]] - `imports_from` [EXTRACTED]
 - [[EliseCity.js]] - `imports_from` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports_from` [EXTRACTED]
 - [[GRAD3]] - `contains` [EXTRACTED]

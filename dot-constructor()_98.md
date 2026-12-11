@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "AbyssGenerator.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/AbyssGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

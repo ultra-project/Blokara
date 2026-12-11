@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/marteau.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # isHammer()
@@ -18,4 +18,4 @@ tags:
 - [[marteau.js]] - `contains` [EXTRACTED]
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

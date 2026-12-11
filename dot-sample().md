@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "hash2D"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/hash2D
 ---
 
 # .sample()
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-classify()]] - `calls` [EXTRACTED]
 - [[dot-fbm2D()]] - `calls` [INFERRED]
-- [[dot-fillChunk()_3]] - `calls` [EXTRACTED]
-- [[dot-getBiome()_3]] - `calls` [EXTRACTED]
-- [[dot-getBiome3D()_3]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_3]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-getBiome3D()]] - `calls` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 - [[spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

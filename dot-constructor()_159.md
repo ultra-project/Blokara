@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L52"
+community: "particles.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/particlesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

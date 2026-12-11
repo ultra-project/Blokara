@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blindKind()]] - `calls` [EXTRACTED]
-- [[clamp01()_6]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[inCell()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]

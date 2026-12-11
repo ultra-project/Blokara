@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "faune.js"
-location: "L621"
+location: "L649"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # pickVariant()
 
 ## Connections
-- [[dot-constructor()_84]] - `calls` [EXTRACTED]
+- [[dot-constructor()_73]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[climateOf()]] - `calls` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]

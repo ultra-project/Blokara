@@ -12,8 +12,8 @@ tags:
 # .touches()
 
 ## Connections
-- [[dot-place()]] - `calls` [INFERRED]
 - [[dot-place()_2]] - `calls` [INFERRED]
+- [[dot-place()_4]] - `calls` [INFERRED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/ChunkWriter

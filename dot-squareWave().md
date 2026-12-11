@@ -15,7 +15,7 @@ tags:
 - [[dot-onEgg()]] - `calls` [EXTRACTED]
 - [[dot-onTrialStart()]] - `calls` [EXTRACTED]
 - [[dot-onWake()]] - `calls` [EXTRACTED]
-- [[dot-sq()_1]] - `calls` [EXTRACTED]
+- [[dot-sq()_3]] - `calls` [EXTRACTED]
 - [[dot-stepUnlock()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
 

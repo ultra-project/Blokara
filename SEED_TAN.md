@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L792"
+location: "L802"
 tags:
   - graphify/code
   - graphify/EXTRACTED

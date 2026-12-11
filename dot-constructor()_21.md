@@ -1,22 +1,17 @@
 ---
-source_file: "src/world/IoannaGenerator.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "IoannaGenerator"
-location: "L140"
+community: "buildGoals"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
-- [[dot-placeEcrins()]] - `calls` [EXTRACTED]
-- [[B()_7]] - `calls` [EXTRACTED]
-- [[IoannaGenerator]] - `method` [EXTRACTED]
-- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/buildGoals

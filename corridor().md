@@ -15,7 +15,7 @@ tags:
 - [[deepEnough()]] - `calls` [EXTRACTED]
 - [[growGalleries()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[underground.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

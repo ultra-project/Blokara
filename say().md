@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/elise.js"
+source_file: "src/gameplay/abysses.js"
 type: "code"
-community: "blocks.js"
-location: "L9"
+community: "BLOCK"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # say()
 
 ## Connections
-- [[elise.js]] - `contains` [EXTRACTED]
+- [[abysses.js]] - `contains` [EXTRACTED]
+- [[startSummon()]] - `calls` [EXTRACTED]
+- [[tickAbysses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

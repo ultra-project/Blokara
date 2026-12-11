@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "envASR"
+community: "noise"
 location: "L2172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/envASR
+  - community/noise
 ---
 
 # whistleNoteSound()
 
 ## Connections
 - [[dot-ignite()_2]] - `indirect_call` [INFERRED]
-- [[dot-onSummon()]] - `indirect_call` [INFERRED]
+- [[dot-onSummon()_1]] - `indirect_call` [INFERRED]
 - [[dot-onWhistle()]] - `indirect_call` [INFERRED]
 - [[dot-onWindup()]] - `indirect_call` [INFERRED]
 - [[echo()_1]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/envASR
+#graphify/code #graphify/EXTRACTED #community/noise

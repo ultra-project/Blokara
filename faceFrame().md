@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "crafting.js"
+community: "hammerSmash.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/hammerSmashjs
 ---
 
 # faceFrame()
@@ -17,4 +17,4 @@ tags:
 - [[hammerSmash.js]] - `contains` [EXTRACTED]
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

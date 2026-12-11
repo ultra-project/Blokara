@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "BannerCloth"
-location: "L152"
+community: "rnd"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/rnd
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [EXTRACTED]
-- [[dot-worldDir()]] - `calls` [EXTRACTED]
-- [[dot-worldPoint()]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-onBoss()]] - `calls` [EXTRACTED]
+- [[dot-onColossusSlam()]] - `calls` [EXTRACTED]
+- [[dot-onColossusWake()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-onTrap()]] - `calls` [EXTRACTED]
+- [[dot-shard()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/rnd

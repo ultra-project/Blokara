@@ -18,7 +18,7 @@ members: 18
 - [[border()]] - code - src/items/armorTrims.js
 - [[buildWings()]] - code - src/player/armorModel.js
 - [[grainTexture()]] - code - src/player/armorModel.js
-- [[hash()_1]] - code - src/items/armorTrims.js
+- [[hash()_3]] - code - src/items/armorTrims.js
 - [[setWings()]] - code - src/player/armorModel.js
 - [[trimLabel()]] - code - src/items/armorTrims.js
 - [[trimMaterial()]] - code - src/player/armorModel.js
@@ -35,15 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_stations.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_buildHeldItem]]
 - 4 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_mannequins.js]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 3 edges to [[_COMMUNITY_ref_node_assert]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 2 edges to [[_COMMUNITY_PlayerView]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 

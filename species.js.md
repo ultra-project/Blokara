@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "ref_node_assert"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/BLOCK
 ---
 
 # species.js
 
 ## Connections
+- [[ABYSS_TYPES]] - `contains` [EXTRACTED]
 - [[ALL_TYPES]] - `contains` [EXTRACTED]
 - [[BREED_COOLDOWN]] - `contains` [EXTRACTED]
 - [[CLIMATE]] - `contains` [EXTRACTED]
@@ -37,7 +38,9 @@ tags:
 - [[SPECIES]] - `contains` [EXTRACTED]
 - [[SURFACE_TYPES]] - `contains` [EXTRACTED]
 - [[VARIANTS]] - `contains` [EXTRACTED]
+- [[abysses.test.js]] - `imports_from` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
+- [[ai-abysses.js]] - `imports_from` [EXTRACTED]
 - [[canMate()]] - `contains` [EXTRACTED]
 - [[cheval-3d.test.js]] - `imports_from` [EXTRACTED]
 - [[climateOf()]] - `contains` [EXTRACTED]
@@ -70,4 +73,4 @@ tags:
 - [[wearsGold()]] - `contains` [EXTRACTED]
 - [[woolItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/BLOCK

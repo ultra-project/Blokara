@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/render/abyssPortalOpening.js"
 type: "code"
-community: "particles.js"
-location: "L12"
+community: "ioannaPortalOpening.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # COLORS
 
 ## Connections
-- [[mobArmorFX.js]] - `contains` [EXTRACTED]
+- [[abyssPortalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

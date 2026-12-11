@@ -1,19 +1,19 @@
 ---
 source_file: "tests/rampes.test.js"
 type: "code"
-community: "fonctionnels.js"
+community: "rampes.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/rampesjs
 ---
 
 # rampes.test.js
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_3]] - `contains` [EXTRACTED]
+- [[addEventListener()_4]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks-behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks.js]] - `dynamic_import` [EXTRACTED]
@@ -23,8 +23,8 @@ tags:
 - [[events.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]
 - [[items.js]] - `dynamic_import` [EXTRACTED]
-- [[makePlayer()_3]] - `contains` [EXTRACTED]
-- [[makeWorld()_11]] - `contains` [EXTRACTED]
+- [[makePlayer()_1]] - `contains` [EXTRACTED]
+- [[makeWorld()_13]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `dynamic_import` [EXTRACTED]
 - [[rampes.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[setBlock()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/rampesjs

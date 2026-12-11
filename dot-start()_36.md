@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ioannaPortalOpening.js"
-location: "L85"
+community: "FugitiveGoal"
+location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannaPortalOpeningjs
+  - community/FugitiveGoal
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_12]] - `calls` [INFERRED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[floorRingOrder()]] - `calls` [EXTRACTED]
+- [[dot-pick()_5]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

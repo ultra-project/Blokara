@@ -1,19 +1,21 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "audio.test.js"
-location: "L92"
+community: "IoannaFX"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/IoannaFX
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-update()_37]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[furnaceInfo()]] - `calls` [EXTRACTED]
+- [[dot-buildKey()]] - `calls` [EXTRACTED]
+- [[dot-inIoanna()]] - `calls` [EXTRACTED]
+- [[dot-setFilled()]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

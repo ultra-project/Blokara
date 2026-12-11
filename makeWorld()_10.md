@@ -1,18 +1,17 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/blocks.test.js"
 type: "code"
-community: "Vitals"
-location: "L28"
+community: "blocks.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/blocksjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_12]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/blocksjs

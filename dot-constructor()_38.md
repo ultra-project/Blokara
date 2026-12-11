@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: ".update"
-location: "L149"
+community: "introWater.js"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

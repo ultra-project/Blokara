@@ -1,17 +1,18 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # registerItemUse()
 
 ## Connections
+- [[abysses.js]] - `imports` [EXTRACTED]
 - [[blocs.js]] - `imports` [EXTRACTED]
 - [[cartes.js]] - `imports` [EXTRACTED]
 - [[elise.js]] - `imports` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[trident.js]] - `imports` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

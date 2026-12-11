@@ -1,22 +1,19 @@
 ---
-source_file: "src/world/fenetres.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "world/fenetres.js"
-location: "L42"
+community: "enchantTable.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/world/fenetresjs
+  - community/enchantTablejs
 ---
 
 # clamp01()
 
 ## Connections
-- [[blindBoxes()]] - `calls` [EXTRACTED]
-- [[curtainBoxes()]] - `calls` [EXTRACTED]
-- [[rollThickness()]] - `calls` [EXTRACTED]
-- [[rollerBar()]] - `calls` [EXTRACTED]
-- [[venetianLayout()]] - `calls` [EXTRACTED]
-- [[worldfenetres.js]] - `contains` [EXTRACTED]
+- [[dot-enchant()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/world/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

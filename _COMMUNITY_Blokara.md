@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Blokara
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[Architecture]] - document - README.md
@@ -32,6 +32,7 @@ members: 25
 - [[Textures des blocs de construction]] - document - README.md
 - [[Transport et tir]] - document - README.md
 - [[État par rapport au cahier des charges]] - document - README.md
+- [[Άβυσσος  les Abysses]] - document - README.md
 - [[Ελίζ  la ville]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
@@ -43,9 +44,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_ai-inventees.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes
-- [[Blokara]] - degree 26, connects to 2 communities
+- [[Blokara]] - degree 27, connects to 2 communities
 - [[Dragons]] - degree 2, connects to 1 community

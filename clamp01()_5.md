@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/world/AbyssGenerator.js"
 type: "code"
-community: "Weather.js"
-location: "L52"
+community: "AbyssGenerator.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/AbyssGeneratorjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
-- [[dot-update()_32]] - `calls` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[AbyssGenerator.js]] - `contains` [EXTRACTED]
+- [[sstep()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/marteau.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # hammerTakes()
@@ -18,4 +18,4 @@ tags:
 - [[marteau.test.js]] - `imports` [EXTRACTED]
 - [[miningType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

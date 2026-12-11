@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fenetresSounds.js"
 type: "code"
-community: "filter"
+community: "rand"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/rand
 ---
 
 # fenetresSounds.js
@@ -23,11 +23,11 @@ tags:
 - [[envASR()]] - `imports` [EXTRACTED]
 - [[filter()]] - `imports` [EXTRACTED]
 - [[noise()]] - `imports` [EXTRACTED]
-- [[ping()]] - `contains` [EXTRACTED]
+- [[ping()_1]] - `contains` [EXTRACTED]
 - [[plantSound()]] - `contains` [EXTRACTED]
-- [[rand()_2]] - `imports` [EXTRACTED]
+- [[rand()_1]] - `imports` [EXTRACTED]
 - [[sounds.js]] - `imports_from` [EXTRACTED]
 - [[sweepOsc()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/rand

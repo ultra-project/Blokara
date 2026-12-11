@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "structures/index.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/BLOCK_DEFS
 ---
 
 # cartes-exploration.test.js
@@ -14,19 +14,19 @@ tags:
 ## Connections
 - [[MAPS]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_9]] - `contains` [EXTRACTED]
+- [[addEventListener()_7]] - `contains` [EXTRACTED]
 - [[cartes.js]] - `dynamic_import` [EXTRACTED]
 - [[commerce.js]] - `dynamic_import` [EXTRACTED]
 - [[constants.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
 - [[find()]] - `contains` [EXTRACTED]
-- [[g_4]] - `contains` [EXTRACTED]
+- [[g_2]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `dynamic_import` [EXTRACTED]
 - [[items.js]] - `dynamic_import` [EXTRACTED]
-- [[player()_1]] - `contains` [EXTRACTED]
+- [[player()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[tresor.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

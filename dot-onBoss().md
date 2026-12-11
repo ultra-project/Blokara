@@ -1,23 +1,26 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "IoannaFX"
-location: "L310"
+community: "rnd"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/rnd
 ---
 
 # .onBoss()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[dot-bubble()]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
 - [[dot-flash()]] - `calls` [EXTRACTED]
-- [[dot-ring()_1]] - `calls` [EXTRACTED]
+- [[dot-later()]] - `calls` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
 - [[dot-shake()]] - `calls` [EXTRACTED]
-- [[dot-sq()_2]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
+- [[leviathanRoarSound()]] - `indirect_call` [INFERRED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/rnd

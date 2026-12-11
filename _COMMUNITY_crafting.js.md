@@ -1,33 +1,23 @@
 ---
 type: community
-members: 54
+members: 45
 ---
 
 # crafting.js
 
-**Members:** 54 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[HARDNESS_FACTOR]] - code - src/gameplay/marteau.js
-- [[HARDNESS_MARGIN]] - code - src/gameplay/marteau.js
-- [[MATERIAL]] - code - tests/marteau.test.js
-- [[TIERS]] - code - tests/marteau.test.js
-- [[TIER_LEVEL]] - code - src/gameplay/crafting.js
-- [[addEventListener()_6]] - code - tests/marteau.test.js
-- [[breakTime()]] - code - src/gameplay/crafting.js
-- [[canHarvest()]] - code - src/gameplay/crafting.js
+- [[TIER_LEVEL_1]] - code - src/gameplay/crafting.js
+- [[addEventListener()_8]] - code - tests/bardes.test.js
+- [[bardes.test.js]] - code - tests/bardes.test.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[faceAxis()]] - code - src/gameplay/marteau.js
-- [[faceFrame()]] - code - src/render/hammerSmash.js
-- [[hammerSquare()]] - code - src/gameplay/marteau.js
-- [[hammerTakes()]] - code - src/gameplay/marteau.js
-- [[hammerTargets()]] - code - src/gameplay/marteau.js
-- [[isHammer()]] - code - src/gameplay/marteau.js
+- [[findRecipe()]] - code - src/gameplay/crafting.js
 - [[loot_1]] - code - src/gameplay/crafting.js
-- [[marteau.js]] - code - src/gameplay/marteau.js
-- [[marteau.test.js]] - code - tests/marteau.test.js
-- [[miningType()]] - code - src/gameplay/crafting.js
+- [[setup()_6]] - code - tests/bardes.test.js
+- [[shapedMatch()]] - code - src/gameplay/crafting.js
 - [[src_data_loot]] - concept
+- [[src_data_loot_abysses]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
 - [[src_data_loot_elise]] - concept
@@ -36,6 +26,7 @@ members: 54
 - [[src_data_loot_survie]] - concept
 - [[src_data_loot_voltite]] - concept
 - [[src_data_recipes]] - concept
+- [[src_data_recipes_abysses]] - concept
 - [[src_data_recipes_agriculture]] - concept
 - [[src_data_recipes_asie]] - concept
 - [[src_data_recipes_blocs]] - concept
@@ -61,7 +52,7 @@ members: 54
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
-- [[stoneWorld()]] - code - tests/marteau.test.js
+- [[trim()]] - code - src/gameplay/crafting.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,31 +62,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_getItem]]
-- 16 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 16 edges to [[_COMMUNITY_ref_node_assert]]
-- 16 edges to [[_COMMUNITY_blocks.js]]
-- 11 edges to [[_COMMUNITY_hammerSmash.js]]
-- 8 edges to [[_COMMUNITY_survie.test.js]]
-- 6 edges to [[_COMMUNITY_stations.js]]
-- 3 edges to [[_COMMUNITY_asie.test.js]]
-- 3 edges to [[_COMMUNITY_fonctionnels.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_constants.js]]
-- 2 edges to [[_COMMUNITY_Inventory]]
-- 2 edges to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 21 edges to [[_COMMUNITY_BLOCK]]
+- 15 edges to [[_COMMUNITY_getItem]]
+- 13 edges to [[_COMMUNITY_blocks.js]]
+- 11 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 9 edges to [[_COMMUNITY_survie.test.js]]
+- 7 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 5 edges to [[_COMMUNITY_blocs.js]]
+- 4 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 3 edges to [[_COMMUNITY_obtention.test.js]]
+- 3 edges to [[_COMMUNITY_explosifs.test.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_rampes.js]]
+- 1 edge to [[_COMMUNITY_bardes.js]]
+- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
+- 1 edge to [[_COMMUNITY_balise.test.js]]
+- 1 edge to [[_COMMUNITY_harness.js]]
 
 ## Top bridge nodes
-- [[crafting.js]] - degree 109, connects to 15 communities
-- [[marteau.test.js]] - degree 44, connects to 9 communities
-- [[marteau.js]] - degree 20, connects to 5 communities
-- [[canHarvest()]] - degree 11, connects to 2 communities
-- [[hammerTargets()]] - degree 8, connects to 2 communities
+- [[crafting.js]] - degree 112, connects to 20 communities
+- [[findRecipe()]] - degree 33, connects to 12 communities
+- [[bardes.test.js]] - degree 13, connects to 8 communities
+- [[shapedMatch()]] - degree 3, connects to 1 community
+- [[src_data_recipes_deco]] - degree 2, connects to 1 community

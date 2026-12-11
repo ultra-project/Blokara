@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "mesher.js"
-location: "L758"
+location: "L761"
 tags:
   - graphify/code
   - graphify/EXTRACTED

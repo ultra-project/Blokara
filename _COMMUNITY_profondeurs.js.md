@@ -39,18 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_ref_node_assert]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_potionEffects.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_Inventory]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
-- [[profondeurs.js]] - degree 42, connects to 9 communities
+- [[profondeurs.js]] - degree 42, connects to 7 communities
 - [[tickProfondeurs()]] - degree 5, connects to 1 community
 - [[vibrate()]] - degree 4, connects to 1 community
 - [[pendingShots()]] - degree 2, connects to 1 community

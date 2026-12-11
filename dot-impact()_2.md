@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/abyssPortalOpening.js"
 type: "code"
-community: "Fireball.js"
-location: "L94"
+community: "ioannaPortalOpening.js"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireballjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .impact()
 
 ## Connections
-- [[dot-tick()_57]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[AbyssOpening]] - `method` [EXTRACTED]
+- [[hornSound()]] - `indirect_call` [INFERRED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[shockSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireballjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

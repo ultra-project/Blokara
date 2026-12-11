@@ -1,22 +1,22 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L295"
+community: "rnd"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/rnd
 ---
 
 # .shard()
 
 ## Connections
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
-- [[dot-deactivate()]] - `calls` [EXTRACTED]
-- [[dot-suck()]] - `calls` [EXTRACTED]
-- [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-ensureDebris()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-updateSummon()]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/rnd

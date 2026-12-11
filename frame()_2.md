@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "structures/index.js"
+community: "citadelle.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/citadellejs
 ---
 
 # frame()
@@ -18,4 +18,4 @@ tags:
 - [[citadelle.js]] - `contains` [EXTRACTED]
 - [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

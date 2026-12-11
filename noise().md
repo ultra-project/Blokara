@@ -1,17 +1,18 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "noise"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/noise
 ---
 
 # noise()
 
 ## Connections
+- [[abyssRumbleSound()]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
@@ -94,6 +95,7 @@ tags:
 - [[laserFireSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[lepismeSound()]] - `calls` [EXTRACTED]
+- [[leviathanRoarSound()]] - `calls` [EXTRACTED]
 - [[loomBeatSound()]] - `calls` [EXTRACTED]
 - [[maceSound()]] - `calls` [EXTRACTED]
 - [[mannequinSound()]] - `calls` [EXTRACTED]
@@ -128,6 +130,8 @@ tags:
 - [[shockSound()]] - `calls` [EXTRACTED]
 - [[shuttleSound()]] - `calls` [EXTRACTED]
 - [[signSound()]] - `calls` [EXTRACTED]
+- [[sirenScreamSound()]] - `calls` [EXTRACTED]
+- [[sirenSongSound()]] - `calls` [EXTRACTED]
 - [[snapSound()]] - `calls` [EXTRACTED]
 - [[sniffSound()]] - `calls` [EXTRACTED]
 - [[sonicBoomSound()]] - `calls` [EXTRACTED]
@@ -156,4 +160,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/noise

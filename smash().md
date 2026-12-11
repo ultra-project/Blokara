@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "survie.test.js"
+community: "trident-masse.test.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/trident-massetestjs
 ---
 
 # smash()
@@ -19,4 +19,4 @@ tags:
 - [[smashBonus()]] - `calls` [EXTRACTED]
 - [[windBurstHeight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/trident-massetestjs

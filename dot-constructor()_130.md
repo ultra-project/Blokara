@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L96"
+community: "discFX.js"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

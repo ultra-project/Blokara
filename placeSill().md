@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fenetres.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "def"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/def
 ---
 
 # placeSill()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[gameplayfenetres.js]] - `indirect_call` [INFERRED]
 - [[lookFacing()]] - `calls` [EXTRACTED]
-- [[one()_4]] - `calls` [EXTRACTED]
-- [[sideOf()_2]] - `calls` [EXTRACTED]
+- [[one()_2]] - `calls` [EXTRACTED]
+- [[sideOf()_1]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/def

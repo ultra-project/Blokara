@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "fenetresAnimations.js"
+location: "L494"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/fenetresAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[FenetreAnimations]] - `method` [EXTRACTED]
+- [[glintMaterial()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

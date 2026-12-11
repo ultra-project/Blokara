@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L191"
+community: "beaconBeams.js"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/beaconBeamsjs
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementToast]] - `method` [EXTRACTED]
-- [[pick()_2]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[dot-powerUp()]] - `calls` [EXTRACTED]
+- [[dot-shard()_1]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[rnd()_17]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

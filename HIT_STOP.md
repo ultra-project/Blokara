@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "envASR"
-location: "L39"
+community: "noise"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/envASR
+  - community/noise
 ---
 
 # HIT_STOP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/envASR
+#graphify/code #graphify/EXTRACTED #community/noise

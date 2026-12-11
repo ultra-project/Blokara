@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "grain"
-location: "L59"
+community: "Weather"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/grain
+  - community/Weather
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/grain
+#graphify/code #graphify/EXTRACTED #community/Weather

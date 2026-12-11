@@ -1,23 +1,22 @@
 ---
-source_file: "src/gameplay/passage.js"
+source_file: "src/gameplay/rampesEscalier.js"
 type: "code"
-community: "passage.js"
-location: "L32"
+community: "railing.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/railingjs
 ---
 
 # def()
 
 ## Connections
-- [[ground()]] - `calls` [EXTRACTED]
-- [[growLyrette()]] - `calls` [EXTRACTED]
-- [[isLyrette()]] - `calls` [EXTRACTED]
-- [[isStem()]] - `calls` [EXTRACTED]
-- [[passage.js]] - `contains` [EXTRACTED]
-- [[solidAt()_2]] - `calls` [EXTRACTED]
-- [[tickCrystals()]] - `calls` [EXTRACTED]
+- [[free()]] - `calls` [EXTRACTED]
+- [[placeRailing()]] - `calls` [EXTRACTED]
+- [[rampesEscalier.js]] - `contains` [EXTRACTED]
+- [[sameRailing()]] - `calls` [EXTRACTED]
+- [[strips()]] - `calls` [EXTRACTED]
+- [[withEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/railingjs

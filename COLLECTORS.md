@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L137"
+community: "IoannaGenerator.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/IoannaGeneratorjs
 ---
 
 # COLLECTORS
 
 ## Connections
-- [[achievements.js]] - `contains` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
+- [[ioanna.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "IoannaGenerator"
+community: "IoannaGenerator.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaGenerator
+  - community/IoannaGeneratorjs
 ---
 
 # biomeAngle()
@@ -20,4 +20,4 @@ tags:
 - [[SHRINES]] - `calls` [EXTRACTED]
 - [[SOCLES]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaGenerator
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

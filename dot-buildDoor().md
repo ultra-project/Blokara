@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-door()]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]
-- [[geometryFrom()_1]] - `calls` [EXTRACTED]
+- [[geometryFrom()_2]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[glintMaterial()_1]] - `calls` [EXTRACTED]
 - [[meshBlockAlone()]] - `calls` [EXTRACTED]

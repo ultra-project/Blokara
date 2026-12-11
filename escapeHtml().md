@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Options.js"
-location: "L20"
+community: "InventoryScreen"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/InventoryScreen
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[dot-savesHtml()]] - `calls` [EXTRACTED]
-- [[Options.js]] - `contains` [EXTRACTED]
+- [[dot-bookCell()]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-renderBook()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
-location: "L194"
+community: "mul"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/mul
 ---
 
 # vache_champignon()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vacheTemperee()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/mul

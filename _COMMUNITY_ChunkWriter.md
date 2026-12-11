@@ -9,19 +9,19 @@ members: 17
 
 ## Members
 - [[dot-blocksTree()]] - code - src/world/structures/index.js
-- [[dot-chestsInChunk()_2]] - code - src/world/structures/index.js
-- [[dot-constructor()_31]] - code - src/world/structures/common.js
-- [[dot-constructor()_32]] - code - src/world/structures/index.js
+- [[dot-chestsInChunk()]] - code - src/world/structures/index.js
+- [[dot-constructor()_28]] - code - src/world/structures/common.js
+- [[dot-constructor()_29]] - code - src/world/structures/index.js
 - [[dot-each()]] - code - src/world/structures/common.js
 - [[dot-find()]] - code - src/world/structures/index.js
 - [[dot-foundation()]] - code - src/world/structures/common.js
-- [[dot-get()]] - code - src/world/structures/common.js
+- [[dot-get()_1]] - code - src/world/structures/common.js
 - [[dot-height()]] - code - src/world/structures/common.js
 - [[dot-inside()]] - code - src/world/structures/common.js
-- [[dot-place()]] - code - src/world/structures/index.js
+- [[dot-place()_2]] - code - src/world/structures/index.js
 - [[dot-plan()]] - code - src/world/structures/index.js
 - [[dot-plansIn()]] - code - src/world/structures/index.js
-- [[dot-set()_4]] - code - src/world/structures/common.js
+- [[dot-set()_1]] - code - src/world/structures/common.js
 - [[dot-touches()]] - code - src/world/structures/common.js
 - [[ChunkWriter]] - code - src/world/structures/common.js
 - [[Structures]] - code - src/world/structures/index.js
@@ -34,14 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_structuresindex.js]]
-- 3 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_NetherStructures]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_AbyssGenerator.js]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
+- [[ChunkWriter]] - degree 13, connects to 3 communities
 - [[Structures]] - degree 10, connects to 3 communities
-- [[ChunkWriter]] - degree 13, connects to 2 communities
-- [[dot-place()]] - degree 6, connects to 1 community
-- [[dot-get()]] - degree 4, connects to 1 community
-- [[dot-set()_4]] - degree 3, connects to 1 community
+- [[dot-place()_2]] - degree 6, connects to 1 community
+- [[dot-get()_1]] - degree 4, connects to 1 community
+- [[dot-set()_1]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "enchantGlint.js"
+community: "ItemEntity"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantGlintjs
+  - community/ItemEntity
 ---
 
 # .serialize()
@@ -15,4 +15,4 @@ tags:
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantGlintjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

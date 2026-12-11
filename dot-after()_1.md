@@ -1,8 +1,8 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/abyssPortalOpening.js"
 type: "code"
 community: "ioannaPortalOpening.js"
-location: "L316"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,8 @@ tags:
 # .after()
 
 ## Connections
-- [[dot-update()_55]] - `calls` [EXTRACTED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[AbyssOpening]] - `method` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

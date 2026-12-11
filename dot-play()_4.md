@@ -15,7 +15,7 @@ tags:
 - [[dot-assemble()]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
-- [[dot-next()]] - `calls` [EXTRACTED]
+- [[dot-next()_1]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

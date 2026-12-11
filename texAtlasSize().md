@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "TerrainMaterial.js"
-location: "L778"
+location: "L781"
 tags:
   - graphify/code
   - graphify/EXTRACTED

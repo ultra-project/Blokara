@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L494"
+community: "enchantTable.js"
+location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/enchantTablejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[FenetreAnimations]] - `method` [EXTRACTED]
-- [[glintMaterial()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

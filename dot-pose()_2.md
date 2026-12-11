@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/fenetresAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L299"
+community: "chestAnimations.js"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # .pose()
 
 ## Connections
-- [[dot-updateDoor()]] - `calls` [EXTRACTED]
-- [[FenetreAnimations]] - `method` [EXTRACTED]
-- [[setLight()]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

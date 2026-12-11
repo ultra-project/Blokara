@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/fenetresAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L69"
+community: "fenetresAnimations.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/fenetresAnimationsjs
 ---
 
 # geometryFrom()
 
 ## Connections
-- [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[dot-buildDoor()]] - `calls` [EXTRACTED]
+- [[dot-reshape()]] - `calls` [EXTRACTED]
+- [[fenetresAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

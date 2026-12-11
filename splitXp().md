@@ -12,7 +12,7 @@ tags:
 # splitXp()
 
 ## Connections
-- [[dot-spawn()_3]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 

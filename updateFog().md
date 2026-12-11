@@ -1,18 +1,20 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
-location: "L1195"
+community: "main.js"
+location: "L1220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/mainjs
 ---
 
 # updateFog()
 
 ## Connections
-- [[frame()]] - `calls` [EXTRACTED]
+- [[abyssFog()]] - `calls` [EXTRACTED]
+- [[blendFog()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/mainjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fenetresSounds.js"
 type: "code"
-community: "filter"
+community: "noise"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/noise
 ---
 
 # doorSlideSound()
@@ -18,7 +18,7 @@ tags:
 - [[fenetresSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/noise

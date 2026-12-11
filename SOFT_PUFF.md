@@ -2,7 +2,7 @@
 source_file: "src/entity/Fireball.js"
 type: "code"
 community: "Fireball.js"
-location: "L20"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED

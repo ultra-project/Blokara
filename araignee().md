@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mix"
-location: "L968"
+community: "retintAll"
+location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/retintAll
 ---
 
 # araignee()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[araignee_venimeuse()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/retintAll

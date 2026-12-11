@@ -12,19 +12,19 @@ tags:
 # .onCollector()
 
 ## Connections
-- [[dot-column()_1]] - `calls` [EXTRACTED]
-- [[dot-flash()]] - `calls` [EXTRACTED]
+- [[dot-column()_2]] - `calls` [EXTRACTED]
+- [[dot-flash()_2]] - `calls` [EXTRACTED]
 - [[dot-later()_1]] - `calls` [EXTRACTED]
-- [[dot-ring()_1]] - `calls` [EXTRACTED]
-- [[dot-shake()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-ring()_2]] - `calls` [EXTRACTED]
+- [[dot-shake()_1]] - `calls` [EXTRACTED]
+- [[dot-sound()_2]] - `calls` [EXTRACTED]
 - [[dot-sq()_2]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[bright()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[hexRgb()_4]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[hexRgb()_2]] - `calls` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
 - [[keyColors()]] - `calls` [EXTRACTED]
-- [[rnd()_15]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

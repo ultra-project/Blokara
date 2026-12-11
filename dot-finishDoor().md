@@ -12,7 +12,7 @@ tags:
 # .finishDoor()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [EXTRACTED]
 - [[dot-door()]] - `calls` [EXTRACTED]
 - [[dot-updateDoor()]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]

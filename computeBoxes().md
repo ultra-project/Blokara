@@ -12,7 +12,7 @@ tags:
 # computeBoxes()
 
 ## Connections
-- [[B()_4]] - `calls` [EXTRACTED]
+- [[B()_5]] - `calls` [EXTRACTED]
 - [[blindBoxes()]] - `calls` [EXTRACTED]
 - [[curtainBoxes()]] - `calls` [EXTRACTED]
 - [[lanternBoxes()]] - `calls` [EXTRACTED]

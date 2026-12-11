@@ -1,26 +1,25 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L20"
+community: "PassageFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/PassageFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onCatch()]] - `calls` [EXTRACTED]
-- [[dot-onHit()]] - `calls` [EXTRACTED]
-- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
-- [[dot-onReturn()]] - `calls` [EXTRACTED]
-- [[dot-onRiptide()]] - `calls` [EXTRACTED]
-- [[dot-onSmash()]] - `calls` [EXTRACTED]
-- [[dot-onStuck()]] - `calls` [EXTRACTED]
-- [[dot-onThrow()]] - `calls` [EXTRACTED]
+- [[dot-onExplode()]] - `calls` [EXTRACTED]
+- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
+- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
+- [[dot-onGrow()]] - `calls` [EXTRACTED]
+- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
+- [[dot-onTeleport()]] - `calls` [EXTRACTED]
+- [[dot-onWilt()]] - `calls` [EXTRACTED]
 - [[dot-update()_10]] - `calls` [EXTRACTED]
-- [[weaponFX.js]] - `contains` [EXTRACTED]
+- [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/PassageFX

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-onKey()]] - `calls` [EXTRACTED]
-- [[dot-scan()_6]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

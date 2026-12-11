@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/ruines.js"
 type: "code"
-community: "structures/index.js"
+community: "citadelle.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/citadellejs
 ---
 
 # RUINES_EXTENT
@@ -15,4 +15,4 @@ tags:
 - [[netherindex.js]] - `imports` [EXTRACTED]
 - [[ruines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

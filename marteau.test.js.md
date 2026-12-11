@@ -1,12 +1,12 @@
 ---
 source_file: "tests/marteau.test.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # marteau.test.js
@@ -21,7 +21,7 @@ tags:
 - [[RIPPLE]] - `imports` [EXTRACTED]
 - [[SWING_KIND]] - `imports` [EXTRACTED]
 - [[TIERS]] - `contains` [EXTRACTED]
-- [[addEventListener()_6]] - `contains` [EXTRACTED]
+- [[addEventListener()_5]] - `contains` [EXTRACTED]
 - [[applicableEnchants()]] - `imports` [EXTRACTED]
 - [[bindHammerSmashes()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[faceFrame()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hammerSmash.js]] - `imports_from` [EXTRACTED]
 - [[hammerSquare()]] - `imports` [EXTRACTED]
 - [[hammerTakes()]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[waveShape()]] - `imports` [EXTRACTED]
 - [[weaponAnim.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

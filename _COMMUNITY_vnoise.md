@@ -1,16 +1,20 @@
 ---
 type: community
-members: 27
+members: 31
 ---
 
 # vnoise
 
-**Members:** 27 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[arpenteur()]] - code - src/entity/models.js
 - [[baleine()]] - code - src/entity/models.js
+- [[baudroie()]] - code - src/entity/models.js
 - [[beluga()]] - code - src/entity/models.js
+- [[biped()]] - code - src/entity/models.js
+- [[bonhomme_givre()]] - code - src/entity/models.js
+- [[boule_feu()]] - code - src/entity/models.js
 - [[bourrasque()]] - code - src/entity/models.js
 - [[calmar()]] - code - src/entity/models.js
 - [[cochon()]] - code - src/entity/models.js
@@ -19,21 +23,21 @@ members: 27
 - [[cochonTempere()]] - code - src/entity/models.js
 - [[crabe()]] - code - src/entity/models.js
 - [[cube_magma()]] - code - src/entity/models.js
+- [[engoulevent()]] - code - src/entity/models.js
+- [[flambeur()]] - code - src/entity/models.js
+- [[glow()]] - code - src/entity/models.js
+- [[groinard_zombifie()]] - code - src/entity/models.js
+- [[meduse()]] - code - src/entity/models.js
 - [[moussard()]] - code - src/entity/models.js
-- [[nautile()]] - code - src/entity/models.js
-- [[nautileModel()]] - code - src/entity/models.js
-- [[nautile_zombie()]] - code - src/entity/models.js
 - [[phoque()]] - code - src/entity/models.js
 - [[pieuvre()]] - code - src/entity/models.js
 - [[poulet()]] - code - src/entity/models.js
 - [[rampeur()]] - code - src/entity/models.js
+- [[rodeur()]] - code - src/entity/models.js
+- [[sentinelle()]] - code - src/entity/models.js
 - [[souche_errante()]] - code - src/entity/models.js
 - [[spectre()]] - code - src/entity/models.js
-- [[vache()]] - code - src/entity/models.js
-- [[vacheChaude()]] - code - src/entity/models.js
-- [[vacheFroide()]] - code - src/entity/models.js
-- [[vacheTemperee()]] - code - src/entity/models.js
-- [[vache_champignon()]] - code - src/entity/models.js
+- [[squelette_fletri()]] - code - src/entity/models.js
 - [[vnoise()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
@@ -44,16 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_rgb]]
-- 33 edges to [[_COMMUNITY_models.js]]
-- 23 edges to [[_COMMUNITY_mix]]
-- 16 edges to [[_COMMUNITY_mul]]
-- 10 edges to [[_COMMUNITY_headPainter]]
-- 3 edges to [[_COMMUNITY_grain]]
+- 39 edges to [[_COMMUNITY_rgb]]
+- 37 edges to [[_COMMUNITY_models.js]]
+- 18 edges to [[_COMMUNITY_mul]]
+- 15 edges to [[_COMMUNITY_retintAll]]
+- 14 edges to [[_COMMUNITY_mix]]
+- 11 edges to [[_COMMUNITY_headPainter]]
 
 ## Top bridge nodes
 - [[vnoise()]] - degree 93, connects to 6 communities
-- [[vacheFroide()]] - degree 6, connects to 4 communities
-- [[nautileModel()]] - degree 6, connects to 3 communities
-- [[vacheTemperee()]] - degree 6, connects to 3 communities
-- [[cochonLaineux()]] - degree 5, connects to 3 communities
+- [[glow()]] - degree 14, connects to 4 communities
+- [[biped()]] - degree 9, connects to 3 communities
+- [[rodeur()]] - degree 6, connects to 3 communities
+- [[sentinelle()]] - degree 6, connects to 3 communities

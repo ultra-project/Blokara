@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
-- [[ping()_1]] - `calls` [EXTRACTED]
+- [[ping()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 

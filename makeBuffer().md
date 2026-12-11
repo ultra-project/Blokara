@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "fenetresAnimations.js"
-location: "L694"
+community: "mesher.js"
+location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fenetresAnimationsjs
+  - community/mesherjs
 ---
 
 # makeBuffer()
@@ -16,4 +16,4 @@ tags:
 - [[meshAlone()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocs.test.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # flatWorld()
@@ -20,4 +20,4 @@ tags:
 - [[blocs.test.js]] - `contains` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

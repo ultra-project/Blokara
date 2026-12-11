@@ -1,28 +1,28 @@
 ---
 type: community
-members: 55
+members: 46
 ---
 
 # PlayerView.js
 
-**Members:** 55 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[dot-constructor()_88]] - code - src/player/weaponAnim.js
+- [[dot-constructor()_112]] - code - src/player/weaponAnim.js
 - [[dot-kick()_1]] - code - src/player/weaponAnim.js
 - [[dot-sampleSwing()]] - code - src/player/PlayerView.js
-- [[dot-step()_4]] - code - src/player/weaponAnim.js
+- [[dot-step()_6]] - code - src/player/weaponAnim.js
 - [[BOW3_AIM_Q]] - code - src/player/PlayerView.js
 - [[BOW3_REST_Q]] - code - src/player/PlayerView.js
+- [[BOW_FULL]] - code - src/gameplay/tir.js
 - [[CAM]] - code - src/player/weaponAnim.js
-- [[COLORS_1]] - code - src/player/bowModel.js
 - [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
-- [[DRAW_LENGTH]] - code - src/player/bowModel.js
+- [[CROSSBOW_LOAD]] - code - src/gameplay/tir.js
 - [[FP]] - code - src/player/weaponAnim.js
 - [[GRIP_AT]] - code - src/player/PlayerView.js
 - [[GRIP_ROT]] - code - src/player/PlayerView.js
 - [[IMPACT_T]] - code - src/player/weaponAnim.js
-- [[KINDS]] - code - tests/weaponAnim.test.js
+- [[KINDS_1]] - code - tests/weaponAnim.test.js
 - [[NOT_WIELDED]] - code - src/player/PlayerView.js
 - [[PlayerView.js]] - code - src/player/PlayerView.js
 - [[SPEAR_POSE]] - code - src/player/PlayerView.js
@@ -42,17 +42,9 @@ members: 55
 - [[_v2]] - code - src/player/PlayerView.js
 - [[_v3]] - code - src/player/PlayerView.js
 - [[_v4]] - code - src/player/PlayerView.js
-- [[bowModel.js]] - code - src/player/bowModel.js
-- [[box()_2]] - code - src/player/bowModel.js
-- [[buildBow()]] - code - src/player/bowModel.js
 - [[e1]] - code - src/player/PlayerView.js
 - [[holdTremble()]] - code - src/player/weaponAnim.js
 - [[impactTime()]] - code - src/player/weaponAnim.js
-- [[limbBend()]] - code - src/player/weaponAnim.js
-- [[limbPoints()]] - code - src/player/bowModel.js
-- [[lookQuat()]] - code - src/player/bowModel.js
-- [[mat()]] - code - src/player/bowModel.js
-- [[placeStrand()]] - code - src/player/bowModel.js
 - [[q1]] - code - src/player/PlayerView.js
 - [[q2]] - code - src/player/PlayerView.js
 - [[sampleTrack()]] - code - src/player/weaponAnim.js
@@ -60,7 +52,6 @@ members: 55
 - [[swingCamera()]] - code - src/player/weaponAnim.js
 - [[swingHand()]] - code - src/player/weaponAnim.js
 - [[trackName()]] - code - src/player/weaponAnim.js
-- [[update()]] - code - src/player/bowModel.js
 - [[weaponAnim.js]] - code - src/player/weaponAnim.js
 - [[weaponAnim.test.js]] - code - tests/weaponAnim.test.js
 
@@ -73,24 +64,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 20 edges to [[_COMMUNITY_PlayerView]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_ref_node_assert]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 9 edges to [[_COMMUNITY_bowModel.js]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_buildHeldItem]]
+- 6 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_armorModel.js]]
-- 3 edges to [[_COMMUNITY_enchantGlint.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_chestAnimations.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_mannequins.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 71, connects to 14 communities
-- [[weaponAnim.js]] - degree 23, connects to 2 communities
-- [[weaponAnim.test.js]] - degree 19, connects to 2 communities
-- [[bowModel.js]] - degree 11, connects to 1 community
-- [[buildBow()]] - degree 10, connects to 1 community
+- [[PlayerView.js]] - degree 71, connects to 15 communities
+- [[weaponAnim.js]] - degree 23, connects to 3 communities
+- [[weaponAnim.test.js]] - degree 19, connects to 3 communities
+- [[Spring]] - degree 7, connects to 1 community
+- [[dot-sampleSwing()]] - degree 6, connects to 1 community

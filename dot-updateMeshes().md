@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/ioannaFX.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "IoannaFX"
-location: "L137"
+community: "AbyssFX"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/AbyssFX
 ---
 
 # .updateMeshes()
 
 ## Connections
-- [[dot-update()_48]] - `calls` [EXTRACTED]
-- [[IoannaFX]] - `method` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/AbyssFX

@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/abyssFX.js"
 type: "code"
-community: "mannequins.js"
-location: "L500"
+community: "AbyssFX"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/AbyssFX
 ---
 
 # .updateDebris()
 
 ## Connections
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[AbyssFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/AbyssFX

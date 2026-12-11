@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-finishDoor()]] - `calls` [EXTRACTED]
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
 - [[dot-stepDoor()]] - `calls` [EXTRACTED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[FenetreAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fenetresAnimationsjs

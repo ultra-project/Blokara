@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob"
-location: "L951"
+location: "L959"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .modelKey()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 

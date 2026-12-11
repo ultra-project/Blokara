@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L1648"
+community: "mesher.js"
+location: "L1680"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/mesherjs
 ---
 
 # transferList()
@@ -15,4 +15,4 @@ tags:
 - [[chunkWorker.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

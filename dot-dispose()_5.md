@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "BannerCloth"
-location: "L91"
+community: "portal.js"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/portaljs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [INFERRED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[setPortalOpener()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/portaljs

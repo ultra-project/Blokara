@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L109"
+community: "IoannaGenerator.js"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/IoannaGeneratorjs
 ---
 
 # .getBiome3D()
 
 ## Connections
 - [[dot-getBiome()_2]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

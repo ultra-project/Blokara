@@ -12,8 +12,8 @@ tags:
 # LoadingScreen
 
 ## Connections
-- [[dot-constructor()_64]] - `method` [EXTRACTED]
-- [[dot-frame()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_39]] - `method` [EXTRACTED]
+- [[dot-frame()_1]] - `method` [EXTRACTED]
 - [[dot-hide()_1]] - `method` [EXTRACTED]
 - [[dot-nextTip()]] - `method` [EXTRACTED]
 - [[dot-onResize()]] - `method` [EXTRACTED]

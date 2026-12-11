@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/world/fenetres.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L34"
+community: "world/fenetres.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/world/fenetresjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[vivid()]] - `calls` [EXTRACTED]
+- [[blindBoxes()]] - `calls` [EXTRACTED]
+- [[curtainBoxes()]] - `calls` [EXTRACTED]
+- [[rollThickness()]] - `calls` [EXTRACTED]
+- [[rollerBar()]] - `calls` [EXTRACTED]
+- [[venetianLayout()]] - `calls` [EXTRACTED]
+- [[worldfenetres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/world/fenetresjs

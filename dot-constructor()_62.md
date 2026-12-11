@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "introWater.js"
-location: "L20"
+community: "merveilles.js"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_18]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

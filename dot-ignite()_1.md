@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/abyssPortalOpening.js"
 type: "code"
-community: "ParticleSystem"
-location: "L519"
+community: "ioannaPortalOpening.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/ioannaPortalOpeningjs
 ---
 
 # .ignite()
 
 ## Connections
-- [[dot-smoke()]] - `calls` [EXTRACTED]
-- [[dot-spark()_2]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[AbyssOpening]] - `method` [EXTRACTED]
+- [[abyssRumbleSound()]] - `indirect_call` [INFERRED]
+- [[hornSound()]] - `indirect_call` [INFERRED]
+- [[igniteTime()]] - `calls` [EXTRACTED]
+- [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
+- [[phase()_2]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "envASR"
-location: "L169"
+community: "explosionFX.js"
+location: "L520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/envASR
+  - community/explosionFXjs
 ---
 
 # STYLES
 
 ## Connections
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/envASR
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

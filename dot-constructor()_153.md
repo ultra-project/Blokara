@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/render/hammerSmash.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L9"
+community: "hammerSmash.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/hammerSmashjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[HammerSmashes]] - `method` [EXTRACTED]
+- [[squareFrameGeometry()]] - `calls` [EXTRACTED]
+- [[tileTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/hammerSmashjs

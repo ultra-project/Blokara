@@ -9,9 +9,9 @@ members: 15
 
 ## Members
 - [[dot-codesFor()]] - code - src/input/keybinds.js
-- [[dot-constructor()_34]] - code - src/input/keybinds.js
+- [[dot-constructor()_33]] - code - src/input/keybinds.js
 - [[dot-emit()]] - code - src/input/keybinds.js
-- [[dot-get()_1]] - code - src/input/keybinds.js
+- [[dot-get()_2]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
 - [[dot-isDown()]] - code - src/input/keybinds.js
 - [[dot-label()]] - code - src/input/keybinds.js
@@ -21,7 +21,7 @@ members: 15
 - [[dot-rebuild()]] - code - src/input/keybinds.js
 - [[dot-reset()_2]] - code - src/input/keybinds.js
 - [[dot-save()_1]] - code - src/input/keybinds.js
-- [[dot-set()_5]] - code - src/input/keybinds.js
+- [[dot-set()_3]] - code - src/input/keybinds.js
 - [[Keybinds]] - code - src/input/keybinds.js
 
 ## Live Query (requires Dataview plugin)
@@ -41,5 +41,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Keybinds]] - degree 21, connects to 5 communities
 - [[dot-reset()_2]] - degree 5, connects to 1 community
-- [[dot-constructor()_34]] - degree 4, connects to 1 community
+- [[dot-constructor()_33]] - degree 4, connects to 1 community
 - [[dot-label()]] - degree 3, connects to 1 community

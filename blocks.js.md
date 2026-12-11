@@ -12,6 +12,7 @@ tags:
 # blocks.js
 
 ## Connections
+- [[AbyssGenerator.js]] - `imports_from` [EXTRACTED]
 - [[BASES]] - `contains` [EXTRACTED]
 - [[BASE_PATTERNS]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `contains` [EXTRACTED]
@@ -35,7 +36,7 @@ tags:
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports_from` [EXTRACTED]
 - [[PATTERN]] - `contains` [EXTRACTED]
-- [[PATTERNS]] - `contains` [EXTRACTED]
+- [[PATTERNS_1]] - `contains` [EXTRACTED]
 - [[PLACEABLE]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
@@ -49,6 +50,8 @@ tags:
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
 - [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[abattage.test.js]] - `imports_from` [EXTRACTED]
+- [[abysses.js]] - `imports_from` [EXTRACTED]
+- [[abysses.test.js]] - `imports_from` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]

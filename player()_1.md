@@ -1,17 +1,18 @@
 ---
-source_file: "tests/cartes-exploration.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "structures/index.js"
-location: "L64"
+community: "BLOCK_DEFS"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/BLOCK_DEFS
 ---
 
 # player()
 
 ## Connections
-- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

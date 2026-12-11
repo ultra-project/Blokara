@@ -1,20 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "texTile"
-location: "L107"
+community: "Keybinds"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/Keybinds
 ---
 
 # .get()
 
 ## Connections
-- [[dot-each()_1]] - `calls` [EXTRACTED]
-- [[dot-shade()]] - `calls` [EXTRACTED]
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -12,7 +12,7 @@ tags:
 # waveTexture()
 
 ## Connections
-- [[canvasTexture()_1]] - `calls` [EXTRACTED]
+- [[canvasTexture()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 - [[sharedResources()]] - `indirect_call` [INFERRED]
 

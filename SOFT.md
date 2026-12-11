@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/features/trees.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "asie.test.js"
-location: "L12"
+community: "hash2D"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/hash2D
 ---
 
 # SOFT
 
 ## Connections
-- [[saplings.js]] - `imports` [EXTRACTED]
-- [[trees.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -12,7 +12,7 @@ tags:
 # smooth()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-surface()]] - `calls` [EXTRACTED]
 - [[clamp01()_2]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]

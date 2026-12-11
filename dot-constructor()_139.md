@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "TerrainMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

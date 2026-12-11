@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/world/AbyssGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L320"
+community: "AbyssGenerator.js"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/AbyssGeneratorjs
 ---
 
 # .oreAt()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
+- [[AbyssGenerator]] - `method` [EXTRACTED]
 - [[hash3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/AbyssGeneratorjs

@@ -1,8 +1,8 @@
 ---
-source_file: "src/render/ioannaPortalOpening.js"
+source_file: "src/render/abyssPortalOpening.js"
 type: "code"
 community: "ioannaPortalOpening.js"
-location: "L226"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,12 +12,9 @@ tags:
 # .orbs()
 
 ## Connections
-- [[dot-update()_55]] - `calls` [EXTRACTED]
-- [[IoannaOpening]] - `method` [EXTRACTED]
-- [[igniteTime()]] - `calls` [EXTRACTED]
-- [[orbPosition()]] - `calls` [EXTRACTED]
+- [[AbyssOpening]] - `method` [EXTRACTED]
 - [[phase()_2]] - `calls` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
-- [[smooth()_8]] - `calls` [EXTRACTED]
+- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[vortexPosition()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

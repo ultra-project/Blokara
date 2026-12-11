@@ -12,7 +12,7 @@ tags:
 # .onSmash()
 
 ## Connections
-- [[dot-burst()_4]] - `calls` [EXTRACTED]
+- [[dot-burst()_5]] - `calls` [EXTRACTED]
 - [[dot-finish()_8]] - `calls` [EXTRACTED]
 - [[dot-near()_10]] - `calls` [EXTRACTED]
 - [[dot-plateMaterial()]] - `calls` [EXTRACTED]

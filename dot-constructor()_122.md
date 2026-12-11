@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "ioannaPortalOpening.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/ioannaPortalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[AbyssOpening]] - `calls` [EXTRACTED]
+- [[IoannaOpening]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

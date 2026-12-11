@@ -12,11 +12,11 @@ tags:
 # MiniWorld
 
 ## Connections
-- [[dot-add()_6]] - `method` [EXTRACTED]
+- [[dot-add()]] - `method` [EXTRACTED]
 - [[dot-block()]] - `method` [EXTRACTED]
-- [[dot-constructor()_142]] - `method` [EXTRACTED]
-- [[dot-getBlock()_1]] - `method` [EXTRACTED]
-- [[dot-setBlock()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-getBlock()]] - `method` [EXTRACTED]
+- [[dot-setBlock()]] - `method` [EXTRACTED]
 - [[dot-sky()]] - `method` [EXTRACTED]
 - [[light.test.js]] - `contains` [EXTRACTED]
 - [[tunnelWorld()]] - `calls` [EXTRACTED]

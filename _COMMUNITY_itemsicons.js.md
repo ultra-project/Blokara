@@ -41,7 +41,7 @@ members: 91
 - [[SEED_TAN]] - code - src/items/icons.js
 - [[SHAPE_BY_KEY]] - code - src/items/icons.js
 - [[SOIL_SPECK]] - code - src/items/icons.js
-- [[STEM_1]] - code - src/items/icons.js
+- [[STEM]] - code - src/items/icons.js
 - [[STRAW]] - code - src/items/icons.js
 - [[STRAW_D]] - code - src/items/icons.js
 - [[TORCH_FLAMES]] - code - src/items/icons.js
@@ -78,7 +78,6 @@ members: 91
 - [[dynamitePixel()]] - code - src/items/icons.js
 - [[encodeIcons()]] - code - src/items/icons.js
 - [[facePx()]] - code - src/items/icons.js
-- [[fenetrePixel()]] - code - src/items/icons.js
 - [[fillFace()]] - code - src/items/icons.js
 - [[fillParallelogram()]] - code - src/items/icons.js
 - [[hashPix()]] - code - src/items/icons.js
@@ -93,8 +92,9 @@ members: 91
 - [[rgbArr()]] - code - src/items/icons.js
 - [[shade()]] - code - src/items/icons.js
 - [[shapeIsCurve()]] - code - src/items/icons.js
+- [[shellPixel()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
-- [[texAlpha()]] - code - src/world/blockTextures.js
+- [[texPixel()]] - code - src/world/blockTextures.js
 - [[texPixelA()]] - code - src/world/blockTextures.js
 - [[unpackIcons()]] - code - src/items/icons.js
 - [[workbenchPixel()]] - code - src/items/icons.js
@@ -109,42 +109,40 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 35 edges to [[_COMMUNITY_spritePixels]]
-- 15 edges to [[_COMMUNITY_mesher.js]]
-- 8 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
+- 17 edges to [[_COMMUNITY_mesher.js]]
+- 10 edges to [[_COMMUNITY_BLOCK]]
+- 10 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 8 edges to [[_COMMUNITY_TerrainMaterial.js]]
 - 6 edges to [[_COMMUNITY_heldItem.js]]
 - 6 edges to [[_COMMUNITY_texTile]]
-- 5 edges to [[_COMMUNITY_buildChunkMesh]]
-- 5 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 5 edges to [[_COMMUNITY_iconURL]]
-- 4 edges to [[_COMMUNITY_flowerSprites.js]]
-- 4 edges to [[_COMMUNITY_shellBoxes.js]]
 - 4 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_fonctionnels.js]]
 - 4 edges to [[_COMMUNITY_introWater.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 4 edges to [[_COMMUNITY_flowerSprites.js]]
 - 3 edges to [[_COMMUNITY_explosiveTexture.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_shellBoxes.js]]
 - 3 edges to [[_COMMUNITY_blockTextures.js]]
-- 3 edges to [[_COMMUNITY_ref_node_assert]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 2 edges to [[_COMMUNITY_chestAnimations.js]]
-- 2 edges to [[_COMMUNITY_worldfenetres.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_ioannaVoxels.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_trialFX.js]]
 - 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_blockDecor.js]]
+- 1 edge to [[_COMMUNITY_worldfenetres.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_explosifs.test.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.js]]
 - 1 edge to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
 - 1 edge to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_constants.js]]
 
 ## Top bridge nodes
-- [[itemsicons.js]] - degree 193, connects to 33 communities
+- [[itemsicons.js]] - degree 193, connects to 31 communities
 - [[drawBlockIcon()]] - degree 19, connects to 4 communities
 - [[drawIcon()]] - degree 12, connects to 4 communities
-- [[hashPix()]] - degree 14, connects to 3 communities
 - [[drawWorkbenchIcon()]] - degree 8, connects to 3 communities
+- [[drawFenetreIcon()]] - degree 7, connects to 3 communities

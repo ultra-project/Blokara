@@ -1,22 +1,20 @@
 ---
-source_file: "src/gameplay/fenetres.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "gameplay/fenetres.js"
+community: "fonctionnels.test.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/fenetresjs
+  - community/fonctionnelstestjs
 ---
 
 # def()
 
 ## Connections
-- [[fenetreGroup()]] - `calls` [EXTRACTED]
-- [[gameplayfenetres.js]] - `contains` [EXTRACTED]
-- [[placeCurtain()]] - `calls` [EXTRACTED]
-- [[slideShape()]] - `calls` [EXTRACTED]
-- [[toggleFenetre()]] - `calls` [EXTRACTED]
-- [[wallFacing()]] - `calls` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/fenetresjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

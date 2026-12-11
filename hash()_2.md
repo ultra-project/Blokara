@@ -1,17 +1,17 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "world.test.js"
-location: "L20"
+community: "tridentModel.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/tridentModeljs
 ---
 
 # hash()
 
 ## Connections
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob.js"
-location: "L1208"
+location: "L1217"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "mannequins.js"
-location: "L39"
+community: "models.js"
+location: "L14"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/mannequinsjs
+  - graphify/INFERRED
+  - community/modelsjs
 ---
 
 # hash()
 
 ## Connections
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/INFERRED #community/modelsjs

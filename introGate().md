@@ -12,7 +12,7 @@ tags:
 # introGate()
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
 - [[Intro.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `imports` [EXTRACTED]
 - [[clamp01()_2]] - `calls` [EXTRACTED]

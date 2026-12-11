@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[P()]] - `calls` [EXTRACTED]
-- [[clamp01()_6]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
-- [[lerp()_3]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 - [[pleats()]] - `calls` [EXTRACTED]
 - [[pushFenetre()]] - `calls` [EXTRACTED]

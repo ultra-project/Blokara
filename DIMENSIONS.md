@@ -1,19 +1,20 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L8"
+community: "BLOCK"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/BLOCK
 ---
 
 # DIMENSIONS
 
 ## Connections
+- [[abysses.test.js]] - `imports` [EXTRACTED]
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[ioanna.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

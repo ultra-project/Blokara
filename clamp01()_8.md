@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "discFX.js"
-location: "L23"
+community: "IoannaGenerator.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/IoannaGeneratorjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-update()_39]] - `calls` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-getHeight()_2]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

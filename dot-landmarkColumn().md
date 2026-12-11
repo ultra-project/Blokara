@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archiveColumn()]] - `calls` [EXTRACTED]
-- [[dot-cityColumn()]] - `calls` [EXTRACTED]
+- [[dot-cityColumn()_1]] - `calls` [EXTRACTED]
 - [[dot-courtroom()]] - `calls` [EXTRACTED]
 - [[dot-inscription()]] - `calls` [EXTRACTED]
 - [[dot-institutionTower()]] - `calls` [EXTRACTED]

@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
-location: "L886"
+community: "FollowOwnerGoal"
+location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/FollowOwnerGoal
 ---
 
 # .far()
 
 ## Connections
-- [[dot-canContinue()_3]] - `calls` [EXTRACTED]
-- [[dot-canStart()_5]] - `calls` [EXTRACTED]
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[dot-canContinue()_8]] - `calls` [EXTRACTED]
+- [[dot-canStart()_9]] - `calls` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal
