@@ -55,6 +55,23 @@ Tests unitaires :
 npm test
 ```
 
+## Sauvegarder ses parties dans un fichier
+
+**Options › Sauvegarde › Créer un fichier…** : on choisit où l'enregistrer sur son disque (par exemple
+`Documents/blokara.blokara`, une clé USB ou un dossier synchronisé). Toutes les parties (mondes, dimensions,
+statistiques et succès) sont alors réécrites **automatiquement** dans ce seul fichier : tout de suite à la pause,
+en quittant ou en changeant de dimension, et au plus toutes les 20 s pendant qu'on joue. Au lancement suivant, le
+fichier est relu **avant** le chargement du monde : un monde plus récent dans le fichier (joué sur un autre PC)
+remplace celui du navigateur, et inversement le fichier reçoit les mondes plus récents du navigateur.
+
+- « Ouvrir un fichier… » reprend un fichier `.blokara` déjà existant et continue de l'écrire.
+- Chrome peut redemander l'autorisation au lancement : un bouton « Reprendre « blokara.blokara » » apparaît sur
+  l'écran titre, et en choisissant « Autoriser à chaque visite » il ne revient plus.
+- L'écriture directe dans un fichier marche avec Chrome, Edge et Opera ; ailleurs (Firefox, Safari), « Exporter » et
+  « Importer… » font la même chose à la main.
+- Format : en-tête `BLOKARA1`, puis JSON et chunks compressés en gzip. Code : `src/storage/SaveFile.js`,
+  `src/storage/saveFormat.js` ; tests : `tests/fichier-sauvegarde.test.js`.
+
 ## Premiers pas
 
 Au premier lancement, une petite carte à gauche de l'écran guide le joueur pas à pas : regarder autour de soi,

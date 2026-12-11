@@ -14,6 +14,7 @@ import { Weather } from './render/Weather.js';
 import { WeatherAudio } from './audio/weatherSounds.js';
 import { QualityGovernor, QUALITY_LEVELS, detectLevel, levelById, pixelRatioFor, renderDistanceFor } from './render/Quality.js';
 import { WorldStorage } from './storage/WorldStorage.js';
+import { saveFile, downloadSaves, mergeIntoBrowser } from './storage/SaveFile.js';
 import { Minimap } from './ui/Minimap.js';
 import { WorldMap } from './ui/WorldMap.js';
 import { Hud } from './ui/Hud.js';
@@ -124,6 +125,9 @@ if (playAsked) {
 const renderDistance = Math.max(2, Math.min(32, Number(params.get('rd')) || DEFAULT_RENDER_DISTANCE));
 
 // --- Sauvegarde : lecture du monde existant ---------------------------------
+// Fichier de sauvegarde choisi par le joueur (Options › Sauvegarde) : relu tout de suite, avant le
+// monde, pour reprendre les parties plus récentes qu'il contient.
+const fromFile = await saveFile.init();
 const storage = await WorldStorage.open(worldName);
 let meta = null;
 let savedChunks = new Set();
@@ -673,6 +677,7 @@ async function deleteWorld(name) {
   for (const d of Object.keys(DIMENSIONS)) if (d !== 'surface') await (await WorldStorage.open(`${name}::${d}`))?.deleteWorld();
   removeStats(name);
   removeAchievements(name);
+  await saveFile.write(); // sinon le monde reviendrait du fichier au prochain lancement
 }
 const title = new TitleScreen({
   worldName, sheet, dayLength: DAY_LENGTH,
@@ -681,6 +686,26 @@ const title = new TitleScreen({
   onPlay: () => (started ? player.lock() : startWorld()),
   onOptions: () => options.open(() => {}),
 });
+
+// Fichier de sauvegarde en attente d'autorisation (le navigateur la redemande parfois au lancement) :
+// un bouton sur l'écran titre la redonne d'un clic et relit le fichier.
+const saveFileBtn = document.getElementById('savefile-btn');
+function refreshSaveFileBtn() {
+  const waiting = saveFile.linked && saveFile.permission !== 'granted';
+  saveFileBtn.classList.toggle('hidden', !waiting);
+  if (waiting) saveFileBtn.lastChild.textContent = ` Reprendre « ${saveFile.name} »`;
+}
+saveFile.onChange(refreshSaveFileBtn);
+refreshSaveFileBtn();
+saveFileBtn.addEventListener('click', async () => {
+  try {
+    afterSavesImported(await saveFile.allow(() => save('fichier')));
+  } catch (err) {
+    hud.toast(`Fichier de sauvegarde : ${err?.message || err}`, 'warn');
+  }
+  refreshSaveFileBtn();
+});
+if (fromFile.size) hud.toast(`${fromFile.size} monde${fromFile.size > 1 ? 's' : ''} repris du fichier « ${saveFile.name} »`, 'ok', 'globe');
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
@@ -763,8 +788,20 @@ const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH,
 chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
 // Tutoriel du premier lancement : démarre à la première entrée en jeu.
 const tutorial = new Tutorial({ player, isScreenOpen: () => screen.isOpen });
+/** Après la reprise de mondes depuis un fichier : le monde ouvert est relu s'il en fait partie. */
+function afterSavesImported(roots) {
+  if (roots?.has(worldName)) { stopSaving = true; location.reload(); return; }
+  if (roots?.size) hud.toast(`${roots.size} monde${roots.size > 1 ? 's' : ''} repris du fichier de sauvegarde`, 'ok', 'globe');
+}
 const options = new Options({
   tutorial,
+  saves: {
+    file: saveFile,
+    before: () => save('fichier'),
+    after: afterSavesImported,
+    download: downloadSaves,
+    importBytes: mergeIntoBrowser,
+  },
   apply: (o) => {
     view.setBaseFov(o.fov);
     player.sensitivity = o.sensitivity;
@@ -930,6 +967,8 @@ async function save(reason) {
     if (reason === 'autosave') hud.toast(t('hud.saved'), 'ok', 'cube');
     if (reason !== 'travel') stats.save();
     achievements.save();
+    const fileWrite = saveFile.afterSave(reason);
+    if (reason === 'quit' || reason === 'travel') await fileWrite; // la page va changer
   } catch (err) {
     console.error('Échec de la sauvegarde', err);
     hud.toast('Échec de la sauvegarde', 'warn');

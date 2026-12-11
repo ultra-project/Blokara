@@ -44,11 +44,17 @@ const TABS = [
   ['controles', 'Contrôles', 'mouse'],
   ['sons', 'Sons', 'sound'],
   ['partie', 'Partie', 'sword'],
+  ['sauvegarde', 'Sauvegarde', 'chest'],
 ];
+
+const timeOf = (ms) => new Date(ms).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
 
 export class Options {
   /** apply(options) applique les réglages ; getAudio() rend le moteur audio ou null. */
-  constructor({ apply, getAudio, getDifficulty, setDifficulty, onClose, tutorial = null, getQuality = null }) {
+  constructor({ apply, getAudio, getDifficulty, setDifficulty, onClose, tutorial = null, getQuality = null, saves = null }) {
+    // saves : { file (storage/SaveFile.js), download(), importBytes(bytes), before(), after(mondes repris) }
+    this.saves = saves;
+    this.saveNote = '';
     this.getQuality = getQuality; // () => { levels: [{ id, label }], current: { id, label }, renderDistance }
     this.tutorial = tutorial; // { restart(), skip(), active } facultatif
     this.capturing = null; // action dont on attend la nouvelle touche
@@ -72,6 +78,8 @@ export class Options {
       const bind = e.target.closest('[data-bind]');
       if (bind) { this.capturing = this.capturing === bind.dataset.bind ? null : bind.dataset.bind; this.build(); return; }
       if (e.target.closest('[data-keys-reset]')) { keybinds.reset(); this.capturing = null; this.build(); return; }
+      const sf = e.target.closest('[data-savefile]');
+      if (sf) { this.onSaveFile(sf.dataset.savefile); return; }
       const tuto = e.target.closest('[data-tutorial]');
       if (tuto && this.tutorial) {
         if (tuto.dataset.tutorial === 'skip') this.tutorial.skip(); else this.tutorial.restart();
@@ -103,6 +111,10 @@ export class Options {
     });
     // Capture de la nouvelle touche : avant tous les autres gestionnaires (Échap ne ferme pas les options).
     window.addEventListener('keydown', (e) => this.onCaptureKey(e), true);
+    saves?.file.onChange(() => { if (this.isOpen && this.tab === 'sauvegarde') this.build(); });
+    this.root.addEventListener('change', (e) => {
+      if (e.target.matches('[data-savefile-input]') && e.target.files[0]) this.importFile(e.target.files[0]);
+    });
     keybinds.onChange(() => { if (this.isOpen && this.tab === 'controles' && !this.capturing) this.build(); });
     this.apply(this.options);
   }
@@ -119,6 +131,74 @@ export class Options {
     const label = (a) => ACTIONS.find((x) => x.id === a).label;
     this.flash = swapped ? `« ${label(swapped)} » passe sur ${keybinds.labelFor(swapped)}.` : '';
     this.build();
+  }
+
+  async onSaveFile(action) {
+    const s = this.saves;
+    if (!s) return;
+    const f = s.file;
+    try {
+      let roots = null;
+      if (action === 'create') roots = await f.choose(false, s.before);
+      else if (action === 'open') roots = await f.choose(true, s.before);
+      else if (action === 'allow') roots = await f.allow(s.before);
+      else if (action === 'write') { await s.before(); await f.write(); this.saveNote = f.error ? '' : 'Fichier écrit.'; }
+      else if (action === 'stop') { await f.forget(); this.saveNote = 'Le fichier n\'est plus mis à jour (il n\'est pas effacé).'; }
+      else if (action === 'export') { await s.before(); await s.download(); this.saveNote = 'Fichier téléchargé.'; }
+      else if (action === 'import') { this.root.querySelector('[data-savefile-input]')?.click(); return; }
+      if (roots) this.saveNote = roots.size ? `${roots.size} monde${roots.size > 1 ? 's' : ''} repris du fichier.` : 'Fichier prêt : tes parties y sont écrites.';
+      if (roots) s.after(roots);
+    } catch (err) {
+      console.warn(err);
+      this.saveNote = `Impossible : ${err?.message || err}`;
+    }
+    this.build();
+  }
+
+  async importFile(file) {
+    try {
+      await this.saves.before();
+      const roots = await this.saves.importBytes(new Uint8Array(await file.arrayBuffer()));
+      this.saveNote = roots.size ? `${roots.size} monde${roots.size > 1 ? 's' : ''} importé${roots.size > 1 ? 's' : ''}.` : 'Rien de nouveau : tes mondes sont déjà plus récents.';
+      await this.saves.file.write();
+      this.saves.after(roots);
+    } catch (err) {
+      this.saveNote = `Import impossible : ${err?.message || err}`;
+    }
+    this.build();
+  }
+
+  savesHtml() {
+    const f = this.saves?.file;
+    if (!f) return '<p class="empty-note">Sauvegarde indisponible.</p>';
+    const btn = (action, label, ghost = false) => `<button class="btn btn-small${ghost ? ' btn-ghost' : ''}" data-savefile="${action}">${label}</button>`;
+    let html = '<div class="opt-sep">Fichier de sauvegarde</div>';
+    if (!f.supported) {
+      html += `<p class="empty-note">Ce navigateur ne sait pas écrire dans un fichier choisi : la sauvegarde automatique dans un fichier
+        marche avec Chrome, Edge ou Opera. Ici, tu peux exporter et importer le même fichier à la main, ci-dessous.</p>`;
+    } else if (!f.linked) {
+      html += `<div class="opt"><span class="opt-label">Aucun fichier<small>Tes parties restent dans le navigateur. Choisis un fichier où tu veux
+        sur ton disque : toutes tes parties y seront écrites toutes seules, et relues dès le lancement du jeu.</small></span><span></span>
+        <div class="opt-choices">${btn('create', 'Créer un fichier…')}${btn('open', 'Ouvrir un fichier…', true)}</div></div>`;
+    } else {
+      let status;
+      if (f.error) status = `⚠ ${escapeHtml(f.error)}`;
+      else if (f.permission !== 'granted') status = 'En pause : le navigateur attend ton autorisation';
+      else if (f.writing) status = 'Écriture…';
+      else if (f.lastWrite) status = `Écrit automatiquement · dernière écriture à ${timeOf(f.lastWrite)}`;
+      else status = 'Écrit automatiquement à chaque sauvegarde';
+      html += `<div class="opt"><span class="opt-label">${escapeHtml(f.name)}<small>${status}</small></span><span></span>
+        <div class="opt-choices">${f.permission !== 'granted' ? btn('allow', 'Autoriser') : btn('write', 'Écrire maintenant')}${btn('create', 'Changer…', true)}${btn('stop', 'Arrêter', true)}</div></div>
+        <p class="empty-note">Le navigateur ne montre pas le chemin complet : le fichier est là où tu l'as choisi. Garde-le sur une clé USB ou
+        un dossier synchronisé pour retrouver tes parties sur un autre PC (le monde le plus récent gagne).</p>`;
+    }
+    html += `<div class="opt-sep">Copie à la main</div>
+      <div class="opt"><span class="opt-label">Toutes les parties<small>Un fichier .blokara à garder ou à ouvrir ailleurs</small></span><span></span>
+        <div class="opt-choices">${btn('export', 'Exporter')}${btn('import', 'Importer…', true)}</div></div>
+      <input type="file" accept=".blokara" data-savefile-input hidden>`;
+    if (this.saveNote) html += `<p class="keys-flash">${escapeHtml(this.saveNote)}</p>`;
+    this.saveNote = '';
+    return html;
   }
 
   keysHtml() {
@@ -220,6 +300,8 @@ export class Options {
         html += `<div class="opt-sep">Premiers pas</div><div class="opt"><span class="opt-label">Tutoriel<small>${this.tutorial.active ? 'En cours' : 'Les bases : regarder, bouger, casser, poser, inventaire'}</small></span><span></span>
           <button class="btn btn-small" data-tutorial="${this.tutorial.active ? 'skip' : 'restart'}">${this.tutorial.active ? 'Passer' : 'Revoir'}</button></div>`;
       }
+    } else if (this.tab === 'sauvegarde') {
+      html = this.savesHtml();
     }
     this.body.innerHTML = html;
   }
