@@ -146,15 +146,16 @@ MOB_INTERACTIONS.push(({ manager: m, mob, player }) => {
     m.particles('heart', p.x, top, p.z, 6);
     mob.leaving = 50;          // il salue, puis s'en va
     mob.panicTime = 50;
-    events.emit('ioanna:next', { mob, x: p.x, y: p.y, z: p.z });
+    events.emit('ioanna:next', { mob, lesson: k, x: p.x, y: p.y, z: p.z });
     return true;
   }
   if (s.memory) {
-    if (mob.gave) { say('« Je ne me souviens plus de rien… c’est bien comme ça. »'); return true; }
+    if (mob.gave) { say('« Je ne me souviens plus de rien… sauf de neuf écrins, tout au bout des biomes. »'); return true; }
     mob.gave = true;
     say('« Tiens. Garde-le, même si on finit par l’effacer. »');
     m.spawnItem(p.x, p.y + 1, p.z, { id: 'fragment_souvenir', count: 1 });
     m.particles('erase', p.x, top, p.z, 10, { speed: 1, size: 0.14 });
+    events.emit('ioanna:memory', { mob, x: p.x, y: p.y, z: p.z });
     return true;
   }
   if (s.nonna) {
@@ -165,6 +166,7 @@ MOB_INTERACTIONS.push(({ manager: m, mob, player }) => {
     m.spawnItem(p.x, p.y + 1, p.z, { id: 'cookie', count: 3 });
     if (mob.id % 3 === 0) m.spawnItem(p.x, p.y + 1, p.z, { id: 'gateau', count: 1 });
     m.particles('heart', p.x, top, p.z, 5);
+    events.emit('ioanna:nonna', { mob, x: p.x, y: p.y, z: p.z });
     return true;
   }
   if (s.bubble) {

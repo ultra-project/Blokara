@@ -83,3 +83,84 @@ test('tout obtenir débloque « Maître de Blokara »', () => {
   assert.ok(ach.has('maitre'));
   assert.equal(ach.count, ach.total);
 });
+
+test('les secrets bonus d’Ιωάννα ne sont pas demandés pour « Maître de Blokara »', () => {
+  store.clear();
+  const ach = new Achievements('t6', bus());
+  const bonus = ACHIEVEMENTS.filter((a) => a.bonus);
+  assert.ok(bonus.length >= 10);
+  for (const a of bonus) { assert.equal(a.cat, 'secrets'); assert.ok(a.secret, a.id); }
+  for (const a of ACHIEVEMENTS) if (!a.bonus && a.id !== 'maitre') ach.unlock(a.id);
+  assert.ok(ach.has('maitre'));
+  assert.equal(ach.coreCount, ach.coreTotal);
+  assert.ok(ach.count < ach.total);
+});
+
+test('beaucoup de nouveaux succès, branchés sur les événements du jeu', () => {
+  store.clear();
+  const ev = bus();
+  const ach = new Achievements('t7', ev);
+  assert.ok(ACHIEVEMENTS.length >= 80);
+  ev.emit('player:death', {});
+  ev.emit('bell:ring', {});
+  ev.emit('vehicle:mount', { type: 'bateau' });
+  ev.emit('elytres:open', {});
+  ev.emit('beacon:choose', {});
+  ev.emit('mob:cured', {});
+  ev.emit('mob:death', { type: 'guetteur', mob: { hitByPlayer: true } });
+  ev.emit('mob:death', { type: 'zombie', mob: { hitByPlayer: true } });
+  for (const id of ['mort', 'cloche', 'bateau', 'envol', 'balise', 'docteur', 'guetteur']) assert.ok(ach.has(id), id);
+  assert.equal(ach.value('centurion'), 1);
+  for (let i = 0; i < 10; i++) ev.emit('jukebox:play', { id: i % 2 ? 'disque_aube' : `disque_${i}` });
+  assert.equal(ach.value('discotheque'), 6, 'disques différents seulement');
+  assert.ok(ach.has('melomane'));
+});
+
+test('grande chute : réussie seulement si l’on est encore en vie une seconde après', () => {
+  store.clear();
+  const ev = bus();
+  const player = { creative: false, dead: false, position: { y: 70 }, inventory: { slots: [] }, armor: { slots: [] } };
+  const ach = new Achievements('t8', ev, { player });
+  ev.emit('player:land', { fall: 12 });
+  ach.tick(1.2);
+  assert.equal(ach.has('chute'), false);
+  ev.emit('player:land', { fall: 34 });
+  player.dead = true;
+  ach.tick(1.2);
+  assert.equal(ach.has('chute'), false, 'mort de la chute');
+  player.dead = false;
+  ev.emit('player:land', { fall: 34 });
+  ach.tick(0.5);
+  ach.tick(0.6);
+  assert.ok(ach.has('chute'));
+});
+
+test('Ιωάννα : entrée (titre en grec), clés, Diva, et collectors qui se comptent une seule fois', () => {
+  store.clear();
+  const ev = bus();
+  const found = [];
+  ev.on('collector:found', (e) => found.push(e));
+  const player = { creative: false, dead: false, position: { x: 1, y: 70, z: 2 }, inventory: { slots: [{ id: 'collector_petal', count: 1 }, { id: 'cle_glinda', count: 1 }] }, armor: { slots: [] } };
+  const ach = new Achievements('t9', ev, { player, dimension: 'ioanna' });
+  ach.tick(0.6);
+  assert.ok(ach.has('ioanna'));
+  assert.match(ACHIEVEMENTS.find((a) => a.id === 'ioanna').title, /Ιωάννα/);
+  assert.ok(ach.has('collector'));
+  assert.equal(ach.value('collection'), 1);
+  assert.equal(ach.value('trousseau'), 1);
+  ach.tick(0.6);
+  assert.equal(found.length, 1, 'une seule fois par collector');
+  assert.equal(found[0].n, 1);
+  ev.emit('ioanna:key', { n: 9 });
+  ev.emit('mob:death', { type: 'grande_diva', mob: { hitByPlayer: true } });
+  for (const lesson of [0, 1, 1, 2]) ev.emit('ioanna:next', { lesson });
+  for (const id of ['ioanna_cle', 'ioanna_neuf', 'diva', 'lecons']) assert.ok(ach.has(id), id);
+  for (const b of ['yours_truly', 'my_everything', 'dangerous_woman', 'sweetener', 'thank_u_next', 'positions', 'eternal_sunshine', 'glinda']) {
+    ev.emit('item:pickup', { id: `collector_${b}` });
+  }
+  assert.ok(ach.has('collection'));
+  assert.equal(found.at(-1).n, 9);
+  ach.save();
+  const again = new Achievements('t9', bus());
+  assert.equal(again.sets.collectors.length, 9);
+});

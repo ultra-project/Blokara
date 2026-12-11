@@ -7,8 +7,10 @@ import { BLOCK, BLOCK_DEFS } from '../src/world/blocks.js';
 import { getItem } from '../src/items/items.js';
 import { createGenerator, DIMENSIONS } from '../src/world/dimensions.js';
 import {
-  IOANNA_BIOMES, SOCLES, SHRINES, SCENE_Y, ARRIVAL_PORTAL, IOANNA_LOOT_TABLES,
+  IOANNA_BIOMES, SOCLES, SHRINES, SCENE_Y, ARRIVAL_PORTAL, IOANNA_LOOT_TABLES, COLLECTORS, ECRIN_R,
 } from '../src/world/IoannaGenerator.js';
+import { sameBase } from '../src/world/blocks.js';
+import { MASKS_OBJETS } from '../src/items/iconMasks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT, blockIndex } from '../src/world/constants.js';
 import { PORTAL_TYPES, buildFloorPortal, floorFrameAround, findFloorFrameFromBlock, lightByPlayer, FLOOR_RING } from '../src/gameplay/portal.js';
 import { SPECIES, IOANNA_TYPES, SURFACE_TYPES } from '../src/entity/species.js';
@@ -118,6 +120,51 @@ test('Scène : un socle par biome, portail d\'arrivée au sol ouvert ; sanctuair
     const table = IOANNA_LOOT_TABLES[chests[0].loot];
     assert.ok(table.always.some((e) => e.item === `cle_${s.biome}`), `clé du sanctuaire ${s.biome}`);
   }
+});
+
+test('écrins : un collector caché par biome, loin de la Scène, dans une vitrine posée sur une terrasse', () => {
+  for (const seed of [4242, 7]) {
+    const gen = createGenerator('ioanna', seed);
+    const read = new Map();
+    const get = (x, y, z) => {
+      const cx = Math.floor(x / S), cz = Math.floor(z / S), key = `${cx},${cz}`;
+      if (!read.has(key)) { const d = new Uint16Array(S * S * CHUNK_HEIGHT); gen.fillChunk(cx, cz, d); read.set(key, d); }
+      return read.get(key)[blockIndex(x - cx * S, y, z - cz * S)];
+    };
+    assert.equal(gen.ecrins.length, 9);
+    for (const e of gen.ecrins) {
+      const r = Math.hypot(e.x, e.z);
+      assert.ok(r >= ECRIN_R[0] - 1 && r <= ECRIN_R[1] + 1, `${e.biome} à ${r}`);
+      assert.equal(gen.biomeKey(e.x, e.z), e.biome, `écrin ${e.biome} dans son biome`);
+      const chests = gen.structures.chestsInChunk(Math.floor(e.x / S), Math.floor(e.z / S)).filter((c) => c.structure === 'ecrin_ioanna');
+      assert.equal(chests.length, 1, e.biome);
+      const c = chests[0];
+      assert.ok(sameBase(get(c.x, c.y, c.z), BLOCK.COFFRE), `coffre de l'écrin ${e.biome}`);
+      assert.equal(get(c.x, c.y - 1, c.z), BLOCK.MARBRE_SCENE);
+      assert.equal(get(c.x, c.y, c.z + 1), AIR, 'fenêtre au sud');
+      assert.equal(get(c.x + 1, c.y, c.z), BLOCK.VERRE_ROSE, 'vitrine');
+      assert.equal(get(c.x, c.y + 1, c.z), AIR, 'le couvercle peut s\'ouvrir');
+      assert.equal(gen.getHeight(c.x + 2, c.z + 3), c.y - 3, 'terrasse plane');
+      assert.equal(get(c.x + 1, c.y, c.z + 1), BLOCK.BLOC_OR, 'montant d\'or');
+      const table = IOANNA_LOOT_TABLES[c.loot];
+      assert.deepEqual(table.always.map((x) => x.item), [`collector_${e.biome}`]);
+    }
+  }
+});
+
+test('collectors : neuf objets sans pouvoir, numérotés, dessinés et nommés', () => {
+  assert.equal(COLLECTORS.length, 9);
+  COLLECTORS.forEach((key, i) => {
+    const it = getItem(key);
+    assert.ok(it, key);
+    assert.equal(it.kind, 'collector');
+    assert.equal(it.collector, i + 1);
+    assert.equal(it.stack, 1);
+    assert.ok(!it.tool && !it.food && !it.armor && !it.potion, `${key} ne donne aucun avantage`);
+    const mask = MASKS_OBJETS[it.icon.shape];
+    assert.ok(mask && mask.length === 16 && mask.every((row) => row.length === 16), `icône ${key}`);
+    assert.ok(fr[`item.${key}`] && en[`item.${key}`], `noms de ${key}`);
+  });
 });
 
 // --- Portail au sol ------------------------------------------------------------------------------
