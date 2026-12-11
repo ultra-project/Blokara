@@ -1,0 +1,244 @@
+{
+ "_comment": "Recettes de la dimension Άβυσσος (les Abysses) : cadre et conque du portail (scellée du sceau de la Justice d'Ελίζ : on ne plonge qu'après le Grand Contentieux), lumières de cristal, armes anciennes en métal englouti, armure en écailles de Léviathan, conque qui réveille le Léviathan.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "OLO",
+    "LEL",
+    "OLO"
+   ],
+   "key": {
+    "O": "obsidienne",
+    "L": "lapis",
+    "E": "eclat_equitine"
+   },
+   "result": {
+    "id": "cadre_abysses",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "NSN",
+    "NEN",
+    " N "
+   ],
+   "key": {
+    "N": "coquille_nautile",
+    "S": "sceau_justice",
+    "E": "eclat_equitine"
+   },
+   "result": {
+    "id": "conque_marees",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "CEC",
+    "MNM",
+    "CMC"
+   ],
+   "key": {
+    "C": "cristal_profondeurs",
+    "E": "ecaille_leviathan",
+    "M": "lingot_englouti",
+    "N": "coquille_nautile"
+   },
+   "result": {
+    "id": "conque_leviathan",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "MVM",
+    "VCV",
+    "MVM"
+   ],
+   "key": {
+    "M": "lingot_englouti",
+    "V": "verre",
+    "C": "cristal_profondeurs"
+   },
+   "result": {
+    "id": "lanterne_profondeurs",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "CCC",
+    "CLC",
+    "BBB"
+   ],
+   "key": {
+    "C": "cristal_profondeurs",
+    "L": "lanterne_profondeurs",
+    "B": "bloc_metal_englouti"
+   },
+   "result": {
+    "id": "phare_abyssal",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+   ],
+   "key": {
+    "C": "cristal_profondeurs"
+   },
+   "result": {
+    "id": "bloc_cristal_profondeurs",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+   ],
+   "key": {
+    "M": "lingot_englouti"
+   },
+   "result": {
+    "id": "bloc_metal_englouti",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "EEE",
+    "E E"
+   ],
+   "key": {
+    "E": "ecaille_leviathan"
+   },
+   "result": {
+    "id": "casque_ecailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "E E",
+    "EEE",
+    "EEE"
+   ],
+   "key": {
+    "E": "ecaille_leviathan"
+   },
+   "result": {
+    "id": "plastron_ecailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "EEE",
+    "E E",
+    "E E"
+   ],
+   "key": {
+    "E": "ecaille_leviathan"
+   },
+   "result": {
+    "id": "jambieres_ecailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "E E",
+    "E E"
+   ],
+   "key": {
+    "E": "ecaille_leviathan"
+   },
+   "result": {
+    "id": "bottes_ecailles",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "M",
+    "M",
+    "|"
+   ],
+   "key": {
+    "M": "lingot_englouti",
+    "|": "baton"
+   },
+   "result": {
+    "id": "glaive_englouti",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "MM",
+    "M|",
+    " |"
+   ],
+   "key": {
+    "M": "lingot_englouti",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_engloutie",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "  M",
+    " | ",
+    "|  "
+   ],
+   "key": {
+    "M": "lingot_englouti",
+    "|": "baton"
+   },
+   "result": {
+    "id": "lance_engloutie",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "bloc_cristal_profondeurs"
+   ],
+   "result": {
+    "id": "cristal_profondeurs",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_metal_englouti"
+   ],
+   "result": {
+    "id": "lingot_englouti",
+    "count": 9
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "metal_englouti_brut",
+   "result": "lingot_englouti"
+  },
+  {
+   "input": "minerai_metal_englouti",
+   "result": "lingot_englouti"
+  }
+ ]
+}

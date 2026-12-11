@@ -7672,6 +7672,210 @@
     "color": "#c8a8ff",
     "spots": "#ffffff"
    }
+  },
+  {
+   "key": "perle_abyssale",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "perle_abyssale",
+    "color": "#1e3a5a",
+    "spots": "#9ef0ff"
+   }
+  },
+  {
+   "key": "ecaille_leviathan",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ecaille_leviathan",
+    "color": "#1f8a86",
+    "spots": "#8ff2e2"
+   }
+  },
+  {
+   "key": "cristal_profondeurs",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "cristal_profondeurs",
+    "color": "#5ad8f6",
+    "spots": "#e8feff"
+   }
+  },
+  {
+   "key": "metal_englouti_brut",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "raw",
+    "color": "#5d8a74"
+   }
+  },
+  {
+   "key": "lingot_englouti",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#6fa088"
+   }
+  },
+  {
+   "key": "conque_marees",
+   "kind": "gadget",
+   "stack": 1,
+   "tool": {
+    "type": "conque",
+    "level": 0,
+    "durability": 16,
+    "speed": 1,
+    "damage": 1,
+    "attackSpeed": 2
+   },
+   "icon": {
+    "shape": "conque",
+    "color": "#f0d6b8",
+    "spots": "#e8c040"
+   }
+  },
+  {
+   "key": "conque_leviathan",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "conque",
+    "color": "#2a6e78",
+    "spots": "#7af0ff"
+   }
+  },
+  {
+   "key": "coeur_leviathan",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "coeur_leviathan",
+    "color": "#0e4a5a",
+    "spots": "#7af6ff"
+   }
+  },
+  {
+   "key": "casque_ecailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "head",
+    "defense": 4,
+    "toughness": 4,
+    "durability": 620
+   },
+   "icon": {
+    "shape": "casque",
+    "color": "#2fa79a"
+   }
+  },
+  {
+   "key": "plastron_ecailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "chest",
+    "defense": 9,
+    "toughness": 4,
+    "durability": 900
+   },
+   "icon": {
+    "shape": "plastron",
+    "color": "#2fa79a"
+   }
+  },
+  {
+   "key": "jambieres_ecailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "legs",
+    "defense": 7,
+    "toughness": 4,
+    "durability": 840
+   },
+   "icon": {
+    "shape": "jambieres",
+    "color": "#2fa79a"
+   }
+  },
+  {
+   "key": "bottes_ecailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "feet",
+    "defense": 4,
+    "toughness": 4,
+    "durability": 720
+   },
+   "icon": {
+    "shape": "bottes",
+    "color": "#2fa79a"
+   }
+  },
+  {
+   "key": "glaive_englouti",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "englouti",
+    "level": 3,
+    "durability": 2100,
+    "speed": 9,
+    "damage": 9,
+    "attackSpeed": 1.6
+   },
+   "repair": "lingot_englouti",
+   "icon": {
+    "shape": "sword",
+    "color": "#6fa088"
+   }
+  },
+  {
+   "key": "hache_engloutie",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "englouti",
+    "level": 3,
+    "durability": 2100,
+    "speed": 9,
+    "damage": 11,
+    "attackSpeed": 0.9
+   },
+   "repair": "lingot_englouti",
+   "icon": {
+    "shape": "axe",
+    "color": "#6fa088"
+   }
+  },
+  {
+   "key": "lance_engloutie",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "englouti",
+    "level": 3,
+    "durability": 1400,
+    "speed": 1,
+    "damage": 9.5,
+    "attackSpeed": 1.0,
+    "reach": 2
+   },
+   "repair": "lingot_englouti",
+   "icon": {
+    "shape": "spear",
+    "color": "#6fa088"
+   }
   }
  ]
 }

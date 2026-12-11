@@ -737,6 +737,16 @@ export function spritePixels(num) {
       }
       return p.d;
     }
+    case 'varech_lumineux': {
+      // Varech des abysses : ruban vert d'eau qui ondule, flotteurs qui luisent (cyan pâle, cœur blanc).
+      for (let y = 0; y < 16; y++) {
+        const x = 7 + Math.round(Math.sin(y * 0.6 + 1) * 1.6);
+        p.set(x, y, sh(c, 0.85)); p.set(x + 1, y, sh(c, 1.2)); p.set(x + 2, y, sh(c, 0.7));
+        if (y % 5 === 2) { p.set(x - 1, y, [170, 255, 236]); p.set(x - 2, y, [235, 255, 250]); p.set(x - 2, y - 1, [120, 240, 220]); }
+        if (y % 7 === 5) p.set(x + 3, y, [150, 250, 230]);
+      }
+      return p.d;
+    }
     case 'cristal_amethyste': {
       // Faisceau de prismes violets qui partent d'un socle, pointes claires.
       for (const [x0, x1, top, w] of [[8, 8, 1, 2], [5, 3, 5, 1], [11, 13, 4, 1], [6, 6, 8, 1], [10, 10, 7, 1]]) {

@@ -15,7 +15,7 @@ const GRIP = 5;
 const VENT = new Uint8Array(BLOCK_COUNT);
 const POOL = new Uint8Array(BLOCK_COUNT);
 for (const d of BLOCK_DEFS) {
-  VENT[d.num] = d.key === 'sable_ames' ? 1 : 0;
+  VENT[d.num] = d.key === 'sable_ames' || d.key === 'event_bulles' || d.key === 'event_hydrothermal' ? 1 : 0;
   POOL[d.num] = d.liquid && d.layer !== 'lava' ? 1 : 0;
 }
 

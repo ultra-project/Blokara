@@ -354,7 +354,8 @@ export class Player {
     this.inLiquid = isLiquid(feet);
     this.inWater = feet === BLOCK.EAU || eyes === BLOCK.EAU;
     this.inLava = feet === BLOCK.LAVE || eyes === BLOCK.LAVE;
-    this.headInWater = eyes === BLOCK.EAU;
+    // La tête est sous l'eau aussi au milieu des herbiers, du varech ou des coraux (blocs noyés).
+    this.headInWater = eyes === BLOCK.EAU || !!BLOCK_DEFS[eyes]?.waterlogged;
     // Colonne de bulles du sable des âmes (world/bubbleColumns.js) : hauteur au-dessus du sable, 0 = hors colonne.
     const get = (this.lookup ??= (gx, gy, gz) => this.world.getBlock(gx, gy, gz));
     this.bubbleColumn = this.inLiquid && !this.inLava
@@ -1198,6 +1199,8 @@ export class Player {
       inSolid: this.headInSolid,
       belowVoid: this.position.y < MIN_Y - 2,
       apnea: enchantLevel(this.armor.get(0), 'apnee'),
+      // Perle abyssale (Άβυσσος) : tant qu'on l'a sur soi, on respire sous l'eau indéfiniment.
+      pearl: this.inventory.count?.('perle_abyssale') > 0,
     });
     if (this.vitals.health < hpBefore) {
       this.onHurt(hpBefore - this.vitals.health, this.vitals.lastDamage?.source);

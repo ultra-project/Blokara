@@ -16,6 +16,7 @@
 import { BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
 import { buildingTextures } from './buildingTextures.js';
 import { ioannaTextures } from './ioannaTextures.js';
+import { abyssTextures } from './abyssTextures.js';
 import { railingTextures } from './railingTextures.js';
 
 export const TEX_VARIANT = 512;
@@ -642,6 +643,8 @@ Object.assign(DEFS, BUILDING.defs);
 const ALIAS = BUILDING.alias;
 // Dimension Ιωάννα (ioannaTextures.js) : blocs des neuf biomes, du portail et de la Scène.
 Object.assign(DEFS, ioannaTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest }).defs);
+// Dimension Άβυσσος (abyssTextures.js) : fonds, roches, cité engloutie, coraux lumineux, portail et autel.
+Object.assign(DEFS, abyssTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest }).defs);
 
 /** Escaliers, dalles, murets, tapis : la texture du bloc de base. */
 function baseKey(key) {

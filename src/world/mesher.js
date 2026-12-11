@@ -99,7 +99,7 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   LEAFY[i] = d.pattern === 'leaves' ? 1 : 0;
   AXIS[i] = d.state.axis === 'x' ? 1 : d.state.axis === 'z' ? 2 : 0;
   SOLIDISH[i] = d.solid ? 1 : 0;
-  SOUL_VENT[i] = d.key === 'sable_ames' ? 1 : 0;
+  SOUL_VENT[i] = d.key === 'sable_ames' || d.key === 'event_bulles' || d.key === 'event_hydrothermal' ? 1 : 0;
   if (d.liquid) {
     POOL[i] = d.layer === 'lava' ? 0 : 1;
     LIQ[i] = d.layer === 'lava' ? 2 : 1;
@@ -605,6 +605,38 @@ function computeBoxes(def, conn) {
         B(6, 13, 6, 10, 16, 10), B(7, 13, 2, 9, 15, 14), B(2, 13, 7, 14, 15, 9), B(7.5, 13, 0.5, 8.5, 14, 15.5), B(0.5, 13, 7.5, 15.5, 14, 8.5),
         B(4.5, 13, 4.5, 6, 14, 6), B(10, 13, 4.5, 11.5, 14, 6), B(4.5, 13, 10, 6, 14, 11.5), B(10, 13, 10, 11.5, 14, 11.5),
         B(0, 13, 0, 1.5, 14, 1.5), B(14.5, 13, 0, 16, 14, 1.5), B(0, 13, 14.5, 1.5, 14, 16), B(14.5, 13, 14.5, 16, 14, 16),
+      ];
+    case 'cadre_conque':
+      // Cadre d'Άβυσσος : dalle de pierre des marées, spirale de conque en relief (quatre marches qui
+      // tournent vers le centre), et une perle de nacre sertie au milieu.
+      return [
+        B(0, 0, 0, 16, 13, 16),
+        B(1, 13, 1, 15, 14, 4), B(12, 13, 4, 15, 14.8, 15), B(1, 13, 12, 12, 15.4, 15), B(1, 13, 4, 4, 16, 12),
+        B(6, 13, 6, 10, 15, 10), B(7, 15, 7, 9, 16, 9),
+      ];
+    case 'benitier':
+      // Bénitier géant : valve du bas en côtes, valve du haut entrouverte, manteau bleu et la perle au milieu.
+      return [
+        B(1, 0, 2, 15, 2, 14), B(0, 2, 1, 16, 5, 15),
+        B(1, 5, 1, 3, 7, 15), B(13, 5, 1, 15, 7, 15), B(3, 5, 1, 13, 6, 3), B(3, 5, 13, 13, 6, 15),
+        B(3, 5, 3, 13, 5.5, 13),
+        B(6.5, 5.5, 6.5, 9.5, 8.5, 9.5),
+        B(0, 8, 1, 16, 11, 7), B(1, 11, 2, 15, 12, 6),
+      ];
+    case 'oursin':
+      // Oursin : boule hérissée de piquants (cubes fins dans les huit directions).
+      return [
+        B(4, 0, 4, 12, 7, 12), B(5, 7, 5, 11, 8, 11),
+        B(7.5, 7, 7.5, 8.5, 12, 8.5), B(1, 3, 7.5, 4, 4, 8.5), B(12, 3, 7.5, 15, 4, 8.5), B(7.5, 3, 1, 8.5, 4, 4), B(7.5, 3, 12, 8.5, 4, 15),
+        B(3, 6, 3, 4, 9, 4), B(12, 6, 3, 13, 9, 4), B(3, 6, 12, 4, 9, 13), B(12, 6, 12, 13, 9, 13),
+        B(5, 7, 9.5, 6, 10.5, 10.5), B(10, 7, 5.5, 11, 10.5, 6.5),
+      ];
+    case 'autel':
+      // Autel abyssal : socle de métal englouti à gradins, cuve centrale où l'on souffle la conque.
+      return [
+        B(0, 0, 0, 16, 4, 16), B(1, 4, 1, 15, 8, 15), B(2, 8, 2, 14, 12, 14),
+        B(1, 12, 1, 15, 14, 4), B(1, 12, 12, 15, 14, 15), B(1, 12, 4, 4, 14, 12), B(12, 12, 4, 15, 14, 12),
+        B(0, 14, 0, 3, 16, 3), B(13, 14, 0, 16, 16, 3), B(0, 14, 13, 3, 16, 16), B(13, 14, 13, 16, 16, 16),
       ];
     default:
       return [B(0, 0, 0, 16, 16, 16)];

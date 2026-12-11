@@ -15,11 +15,16 @@ export const PORTAL_TYPES = {
   elise: { key: 'portail_elise', frame: BLOCK.BIBLIOTHEQUE, portal: BLOCK.PORTAIL_ELISE, dimension: 'elise' },
   // Ιωάννα : portail au sol (comme celui de la fin d'un monde), 12 blocs de cadre autour d'un trou de 3×3,
   // ouvert d'un coup de baguette à bulle.
-  ioanna: { key: 'portail_ioanna', frame: BLOCK.CADRE_IOANNA, portal: BLOCK.PORTAIL_IOANNA, dimension: 'ioanna', floor: true },
+  ioanna: { key: 'portail_ioanna', frame: BLOCK.CADRE_IOANNA, portal: BLOCK.PORTAIL_IOANNA, dimension: 'ioanna', floor: true, base: BLOCK.MARBRE_SCENE },
+  // Άβυσσος : un puits au sol (même forme que celui de Ιωάννα), cadre de pierre des marées, ouvert en
+  // soufflant dans la conque des marées. On y plonge.
+  abysses: { key: 'portail_abysses', frame: BLOCK.CADRE_ABYSSES, portal: BLOCK.PORTAIL_ABYSSES, dimension: 'abysses', floor: true, base: BLOCK.PIERRE_ENGLOUTIE },
 };
 const FOURNAISE = PORTAL_TYPES.fournaise;
 const isAnyPortal = (n) => BLOCK_DEFS[n]?.model === 'portal' || BLOCK_DEFS[n]?.model === 'portal_floor';
 const isFillable = (n) => n === BLOCK.AIR || BLOCK_DEFS[n]?.key === 'feu' || isAnyPortal(n);
+// Un puits au sol peut aussi s'ouvrir sous l'eau (Άβυσσος, ou un puits creusé au fond de la mer).
+const isFloorFillable = (n) => isFillable(n) || BLOCK_DEFS[n]?.key === 'eau';
 /** Type de portail d'un bloc (ou null). */
 export function portalTypeOf(num) {
   const key = BLOCK_DEFS[num]?.key;
@@ -214,7 +219,7 @@ export const FLOOR_RING = (() => {
 
 /** Cadre au sol valide dont l'intérieur est centré en (cx, y, cz), ou null. */
 export function floorFrameAt(world, cx, y, cz, T = PORTAL_TYPES.ioanna) {
-  for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) if (!isFillable(world.getBlock(cx + dx, y, cz + dz))) return null;
+  for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) if (!isFloorFillable(world.getBlock(cx + dx, y, cz + dz))) return null;
   for (const [dx, dz] of FLOOR_RING) if (world.getBlock(cx + dx, y, cz + dz) !== T.frame) return null;
   return { floor: true, x0: cx - 1, y0: y, z0: cz - 1, w: 3, h: 3 };
 }
@@ -260,7 +265,7 @@ function lightFloorByPlayer(world, x, y, z, T, player) {
  * Construit un portail au sol ouvert dont l'intérieur est centré en (cx, y, cz) : cadre, dalle de marbre
  * dessous (7×7), air au-dessus. Rend le repère du cadre.
  */
-export function buildFloorPortal(world, cx, y, cz, T = PORTAL_TYPES.ioanna, base = BLOCK.MARBRE_SCENE ?? BLOCK.PIERRE) {
+export function buildFloorPortal(world, cx, y, cz, T = PORTAL_TYPES.ioanna, base = T.base ?? BLOCK.MARBRE_SCENE ?? BLOCK.PIERRE) {
   filling = true;
   try {
     for (let dx = -3; dx <= 3; dx++) for (let dz = -3; dz <= 3; dz++) {
@@ -276,11 +281,13 @@ export function buildFloorPortal(world, cx, y, cz, T = PORTAL_TYPES.ioanna, base
   return f;
 }
 
-// Un voisin a changé : le portail au sol s'éteint si son cadre n'est plus entier.
-registerNeighborUpdate('portail_ioanna', ({ world, x, y, z }) => {
-  if (filling) return;
-  if (!floorFrameAround(world, x, y, z)) world.setBlock(x, y, z, BLOCK.AIR);
-});
+// Un voisin a changé : le portail au sol s'éteint si son cadre n'est plus entier (sous l'eau, il laisse de l'eau).
+for (const T of Object.values(PORTAL_TYPES).filter((t) => t.floor)) {
+  registerNeighborUpdate(T.key, ({ world, x, y, z }) => {
+    if (filling) return;
+    if (!floorFrameAround(world, x, y, z, T)) world.setBlock(x, y, z, world.dimension?.underwater ? BLOCK.EAU : BLOCK.AIR);
+  });
+}
 registerShape('portal_floor', {
   collision: () => [],
   selection: () => [[0, 0.7, 0, 1, 0.8, 1]],
@@ -292,6 +299,16 @@ registerUse('cadre_ioanna', ({ world, player }) => {
   if (item?.key !== 'baguette_bulle' || !player.target) return false;
   const p = player.target.pos;
   if (!lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.ioanna, player)) return false;
+  player.useDurability?.(player.selected, 1);
+  return true;
+});
+
+// Clic droit sur un bloc de cadre de pierre des marées avec la conque des marées : ouvre le puits d'Άβυσσος.
+registerUse('cadre_abysses', ({ world, player }) => {
+  const item = player?.heldItem;
+  if (item?.key !== 'conque_marees' || !player.target) return false;
+  const p = player.target.pos;
+  if (!lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.abysses, player)) return false;
   player.useDurability?.(player.selected, 1);
   return true;
 });
