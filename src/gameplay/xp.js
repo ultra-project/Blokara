@@ -53,6 +53,16 @@ export class Experience {
     return this.level - before;
   }
 
+  /** Retire `points` points d'expérience (effaceur de souvenirs d'Ιωάννα). Rend les points retirés. */
+  drain(points) {
+    const total = this.total, left = Math.max(0, total - Math.max(0, Math.round(points)));
+    const seed = this.seed;
+    this.reset();
+    this.seed = seed;
+    this.add(left);
+    return total - left;
+  }
+
   /** Dépense des niveaux entiers (enchantement). Rend false s'il n'y en a pas assez. */
   spend(levels) {
     if (levels > this.level) return false;

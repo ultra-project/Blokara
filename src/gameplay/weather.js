@@ -35,9 +35,14 @@ export function precipitationFor(biome, temperature = 0, y = 64) {
   return PRECIP.RAIN;
 }
 
-/** Durées (secondes réelles) : temps clair, puis pluie ; part des pluies qui tournent à l'orage. */
+/**
+ * Durées (secondes réelles) : temps clair, puis pluie ; part des pluies qui tournent à l'orage.
+ * Le beau temps dure longtemps (de 20 à 45 minutes) : il pleut environ deux fois moins souvent
+ * qu'avant. Les cultures, qui profitaient moins de la pluie, poussent plus vite en échange
+ * (voir CROPS dans gameplay/simulation-hooks.js).
+ */
 export const DURATIONS = {
-  clear: [9 * 60, 26 * 60],
+  clear: [20 * 60, 45 * 60],
   rain: [3.5 * 60, 9 * 60],
   thunderChance: 0.35,
   // Durée des transitions (le ciel se couvre / se dégage).
@@ -60,7 +65,7 @@ export class WeatherState {
   constructor({ rng = Math.random } = {}) {
     this.rng = rng;
     this.state = 'clair';
-    this.timer = range(rng, [3 * 60, 9 * 60]); // première pluie assez vite dans un monde neuf
+    this.timer = range(rng, [8 * 60, 16 * 60]); // première pluie au bout de 8 à 16 minutes dans un monde neuf
     this.clouds = 0; this.rain = 0; this.thunder = 0;
     this.wet = 0; this.snow = 0;
     this.windAngle = rng() * Math.PI * 2;

@@ -15,6 +15,7 @@
 // (bottes couchées : le brin suit l'axe).
 import { BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
 import { buildingTextures } from './buildingTextures.js';
+import { ioannaTextures } from './ioannaTextures.js';
 
 export const TEX_VARIANT = 512;
 export const TEX_ROLE = { top: 0, bottom: 1, side: 2, front: 3, sideRot: 4 };
@@ -638,6 +639,8 @@ for (const [kind, name] of Object.entries(CORAL_KEYS)) {
 const BUILDING = buildingTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest, Tile, DEFS, marble, fineRock });
 Object.assign(DEFS, BUILDING.defs);
 const ALIAS = BUILDING.alias;
+// Dimension Ιωάννα (ioannaTextures.js) : blocs des neuf biomes, du portail et de la Scène.
+Object.assign(DEFS, ioannaTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest }).defs);
 
 /** Escaliers, dalles, murets, tapis : la texture du bloc de base. */
 function baseKey(key) {

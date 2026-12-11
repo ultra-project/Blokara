@@ -2,6 +2,7 @@
 // - store "worlds" : métadonnées (seed, heure, joueur, DataVersion)
 // - store "chunks" : uniquement les chunks modifiés par le joueur, compressés en RLE
 // Chaque sauvegarde est une seule transaction : tout est écrit, ou rien (écriture atomique).
+import { dumpWorlds } from './idbDump.js';
 import { rleEncode, rleDecode, rleDecode8 } from './rle.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT } from '../world/constants.js';
 import { DATA_VERSION, BLOCK_DEFS, BLOCK_BY_KEY, V1_KEYS, blockFromStateKey } from '../world/blocks.js';
@@ -60,6 +61,52 @@ export class WorldStorage {
     return keys.map((name, i) => ({ name, meta: metas[i] }))
       .filter((w) => typeof w.name === 'string' && !w.name.includes('::'))
       .sort((a, b) => (b.meta?.played ?? b.meta?.created ?? 0) - (a.meta?.played ?? a.meta?.created ?? 0));
+  }
+
+  /**
+   * Toutes les sauvegardes du navigateur, telles quelles (fichier de sauvegarde unique) :
+   * [{ name, meta, chunks: [[« cx,cz », enregistrement]] }], dimensions comprises.
+   */
+  static async exportAll() {
+    try { return await dumpWorlds(); } catch { return []; }
+  }
+
+  /** Métadonnées de toutes les sauvegardes du navigateur : nom → meta. */
+  static async allMetas() {
+    const s = await WorldStorage.open('');
+    if (!s) return new Map();
+    const store = s.db.transaction('worlds', 'readonly').objectStore('worlds');
+    const [keys, metas] = await Promise.all([req(store.getAllKeys()), req(store.getAll())]);
+    return new Map(keys.map((k, i) => [k, metas[i]]));
+  }
+
+  /**
+   * Remplace, en une seule transaction, les mondes listés dans roots (et leurs dimensions)
+   * par leur copie venue du fichier. Les dimensions absentes du fichier sont effacées.
+   * @param {Array<{ name, meta, chunks }>} worlds
+   * @param {Set<string>} roots noms des mondes principaux à remplacer
+   */
+  static async importWorlds(worlds, roots) {
+    if (!roots.size) return;
+    const s = await WorldStorage.open('');
+    if (!s) throw new Error('Stockage du navigateur indisponible.');
+    const tx = s.db.transaction(['worlds', 'chunks'], 'readwrite');
+    const ws = tx.objectStore('worlds');
+    const cs = tx.objectStore('chunks');
+    const rootOf = (n) => (n.includes('::') ? n.slice(0, n.indexOf('::')) : n);
+    const wipe = (name) => {
+      ws.delete(name);
+      cs.delete(IDBKeyRange.bound(`${name}/`, `${name}/\uffff`));
+    };
+    const finished = done(tx);
+    const localNames = await req(ws.getAllKeys());
+    for (const name of localNames) if (typeof name === 'string' && roots.has(rootOf(name))) wipe(name);
+    for (const w of worlds) {
+      if (!roots.has(rootOf(w.name)) || !w.meta) continue;
+      ws.put(w.meta, w.name);
+      for (const [key, rec] of w.chunks) cs.put(rec, `${w.name}/${key}`);
+    }
+    await finished;
   }
 
   chunkKey(cx, cz) {

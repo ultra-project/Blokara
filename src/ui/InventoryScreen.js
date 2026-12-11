@@ -157,6 +157,9 @@ export class InventoryScreen {
     this.kind = kind;
     this.root.dataset.kind = kind; // couleur d'accent de l'écran (style.css, #screen[data-kind])
     this.be = be;
+    // La recherche prend le focus à l'ouverture : on peut taper tout de suite, « e » compris.
+    // Un clic ailleurs dans l'écran la quitte, et la touche d'inventaire referme alors l'écran.
+    this.searchActive = true;
     // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
     this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : kind === 'balise' ? 1 : STATIONS[kind]?.slots ?? 0).fill(null);
     if (kind === 'balise') this.beaconSel = { primary: be?.primary ?? null, secondary: be?.secondary ?? null };
@@ -423,9 +426,8 @@ export class InventoryScreen {
     const input = this.root.querySelector('.search');
     if (input) {
       input.addEventListener('input', () => { this.search = input.value; this.creativePage = 0; this.build(); });
-      input.addEventListener('mousedown', (e) => e.stopPropagation());
-      input.focus();
-      input.setSelectionRange(input.value.length, input.value.length);
+      input.addEventListener('mousedown', (e) => { e.stopPropagation(); this.searchActive = true; });
+      if (this.searchActive) { input.focus(); input.setSelectionRange(input.value.length, input.value.length); }
     }
   }
 
@@ -502,10 +504,19 @@ export class InventoryScreen {
     list$.addEventListener('scroll', () => { this.creativeScroll = list$.scrollTop; });
     const input = this.root.querySelector('.search');
     input.addEventListener('input', () => { this.search = input.value; this.creativeScroll = 0; this.build(); });
-    input.addEventListener('mousedown', (e) => e.stopPropagation());
+    input.addEventListener('mousedown', (e) => { e.stopPropagation(); this.searchActive = true; });
     input.addEventListener('keydown', (e) => this.onCreativeKey(e));
+    if (this.searchActive) { input.focus(); input.setSelectionRange(input.value.length, input.value.length); }
+  }
+
+  /** Remet le focus dans la recherche (une lettre tapée hors du champ y va). Faux s'il n'y a pas de recherche. */
+  focusSearch() {
+    const input = this.root.querySelector('.search');
+    if (!input) return false;
+    this.searchActive = true;
     input.focus();
     input.setSelectionRange(input.value.length, input.value.length);
+    return true;
   }
 
   /** 1–9 en survolant un objet de la palette : pile entière dans la case de la barre. */
@@ -875,6 +886,8 @@ export class InventoryScreen {
 
   onMouseDown(e) {
     e.preventDefault();
+    const search = this.root.querySelector('.search');
+    if (search && document.activeElement === search) { this.searchActive = false; search.blur(); }
     if (e.target.closest('[data-close]')) { this.close(); return; }
     if (e.target.closest('[data-rb-toggle]')) {
       this.bookOpen = !this.bookOpen;

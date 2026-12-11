@@ -30388,6 +30388,764 @@
     "bottom": "#17121f"
    },
    "model": "cristal"
+  },
+  {
+   "id": "blokara:cadre_ioanna",
+   "key": "cadre_ioanna",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 5,
+   "gravity": false,
+   "colors": {
+    "top": "#f6d6ec",
+    "side": "#e8c0dc",
+    "bottom": "#d8acc9"
+   },
+   "model": "cadre_etoile"
+  },
+  {
+   "id": "blokara:portail_ioanna",
+   "key": "portail_ioanna",
+   "pattern": "portal",
+   "layer": "translucent",
+   "hardness": -1,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#f08ad8",
+    "side": "#f08ad8",
+    "bottom": "#c060b0"
+   },
+   "model": "portal_floor",
+   "collision": false,
+   "noItem": true
+  },
+  {
+   "id": "blokara:marbre_scene",
+   "key": "marbre_scene",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f8eef4",
+    "side": "#f1e4ec",
+    "bottom": "#e6d6e0"
+   }
+  },
+  {
+   "id": "blokara:socle_cle",
+   "key": "socle_cle",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 3,
+   "gravity": false,
+   "colors": {
+    "top": "#e9dff0",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_sweetener",
+   "key": "socle_cle_sweetener",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#f6d24a",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_thank_u_next",
+   "key": "socle_cle_thank_u_next",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#f48ac2",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_dangerous_woman",
+   "key": "socle_cle_dangerous_woman",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#c8202c",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_positions",
+   "key": "socle_cle_positions",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#f2efe6",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_yours_truly",
+   "key": "socle_cle_yours_truly",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#e8607a",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_petal",
+   "key": "socle_cle_petal",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#ff7ab0",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_eternal_sunshine",
+   "key": "socle_cle_eternal_sunshine",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#5fb8f0",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_my_everything",
+   "key": "socle_cle_my_everything",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#b8c4d8",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:socle_cle_glinda",
+   "key": "socle_cle_glinda",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 1200,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#ff9ad8",
+    "side": "#d9cde4",
+    "bottom": "#c6b8d4"
+   },
+   "noItem": true,
+   "model": "socle"
+  },
+  {
+   "id": "blokara:herbe_sucree",
+   "key": "herbe_sucree",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8ec8a",
+    "side": "#b88a4a",
+    "bottom": "#a8763a"
+   }
+  },
+  {
+   "id": "blokara:terre_miel",
+   "key": "terre_miel",
+   "pattern": "dirt",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b8803e",
+    "side": "#b8803e",
+    "bottom": "#b8803e"
+   }
+  },
+  {
+   "id": "blokara:sucre_cristal",
+   "key": "sucre_cristal",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#fbf6ee",
+    "side": "#f6efe4",
+    "bottom": "#ece2d2"
+   }
+  },
+  {
+   "id": "blokara:feuilles_soleil",
+   "key": "feuilles_soleil",
+   "pattern": "leaves",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#fff0a0",
+    "side": "#f6e488",
+    "bottom": "#e8d070"
+   }
+  },
+  {
+   "id": "blokara:herbe_rose",
+   "key": "herbe_rose",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f6a8cc",
+    "side": "#9a6a4a",
+    "bottom": "#8a5a3e"
+   }
+  },
+  {
+   "id": "blokara:marbre_rose",
+   "key": "marbre_rose",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2c4d6",
+    "side": "#f0bfd2",
+    "bottom": "#e2aec2"
+   }
+  },
+  {
+   "id": "blokara:diamant_taille",
+   "key": "diamant_taille",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 7,
+   "gravity": false,
+   "colors": {
+    "top": "#d6f4ff",
+    "side": "#c8eefc",
+    "bottom": "#b4dcec"
+   }
+  },
+  {
+   "id": "blokara:herbe_nocturne",
+   "key": "herbe_nocturne",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2a1c2a",
+    "side": "#2e2226",
+    "bottom": "#251c20"
+   }
+  },
+  {
+   "id": "blokara:pierre_nocturne",
+   "key": "pierre_nocturne",
+   "pattern": "stone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2a2430",
+    "side": "#2a2430",
+    "bottom": "#221d28"
+   }
+  },
+  {
+   "id": "blokara:latex_noir",
+   "key": "latex_noir",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.2,
+   "resistance": 1.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#121014",
+    "side": "#121014",
+    "bottom": "#0c0a0e"
+   }
+  },
+  {
+   "id": "blokara:velours_rouge",
+   "key": "velours_rouge",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a1424",
+    "side": "#9a1424",
+    "bottom": "#7e101c"
+   }
+  },
+  {
+   "id": "blokara:pelouse_presidentielle",
+   "key": "pelouse_presidentielle",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5aa83a",
+    "side": "#86592f",
+    "bottom": "#86592f"
+   }
+  },
+  {
+   "id": "blokara:moquette_ovale",
+   "key": "moquette_ovale",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1e3a78",
+    "side": "#1e3a78",
+    "bottom": "#182e60"
+   }
+  },
+  {
+   "id": "blokara:herbe_lavande",
+   "key": "herbe_lavande",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8b4e8",
+    "side": "#8a6a5a",
+    "bottom": "#7a5a4a"
+   }
+  },
+  {
+   "id": "blokara:damier_retro",
+   "key": "damier_retro",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f6e6ec",
+    "side": "#f6e6ec",
+    "bottom": "#e8d4dc"
+   }
+  },
+  {
+   "id": "blokara:beton_fissure",
+   "key": "beton_fissure",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8a88",
+    "side": "#848482",
+    "bottom": "#7a7a78"
+   }
+  },
+  {
+   "id": "blokara:pierre_monochrome",
+   "key": "pierre_monochrome",
+   "pattern": "stone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a6a6a",
+    "side": "#6a6a6a",
+    "bottom": "#5a5a5a"
+   }
+  },
+  {
+   "id": "blokara:petale_geant",
+   "key": "petale_geant",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.4,
+   "resistance": 0.4,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ff6aa8",
+    "side": "#f45a9a",
+    "bottom": "#d84a86"
+   }
+  },
+  {
+   "id": "blokara:tige_geante",
+   "key": "tige_geante",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 1.0,
+   "resistance": 1.0,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6aa84a",
+    "side": "#4a8a32",
+    "bottom": "#6aa84a"
+   }
+  },
+  {
+   "id": "blokara:fleur_fissure",
+   "key": "fleur_fissure",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ff5a9a",
+    "side": "#ff5a9a",
+    "bottom": "#e04a88"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:glace_charles",
+   "key": "glace_charles",
+   "pattern": "ice",
+   "layer": "translucent",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bfe4f6",
+    "side": "#b2dcf0",
+    "bottom": "#9cc8e0"
+   },
+   "slipperiness": 0.98
+  },
+  {
+   "id": "blokara:neige_bleutee",
+   "key": "neige_bleutee",
+   "pattern": "snow",
+   "layer": "opaque",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e6f0ff",
+    "side": "#dce8fa",
+    "bottom": "#cddcf0"
+   }
+  },
+  {
+   "id": "blokara:fragment_souvenir",
+   "key": "fragment_souvenir",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": null,
+   "toolLevel": null,
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#f4ead8",
+    "side": "#f4ead8",
+    "bottom": "#e2d6c0"
+   }
+  },
+  {
+   "id": "blokara:regolithe",
+   "key": "regolithe",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8a8b4",
+    "side": "#9c9ca8",
+    "bottom": "#8e8e9a"
+   }
+  },
+  {
+   "id": "blokara:metal_galactique",
+   "key": "metal_galactique",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8ccd8",
+    "side": "#c0c4d0",
+    "bottom": "#a8acb8"
+   }
+  },
+  {
+   "id": "blokara:cristal_comete",
+   "key": "cristal_comete",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 12,
+   "gravity": false,
+   "colors": {
+    "top": "#7af0e8",
+    "side": "#6ae0e0",
+    "bottom": "#5ac8d0"
+   }
+  },
+  {
+   "id": "blokara:herbe_oz",
+   "key": "herbe_oz",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#38c060",
+    "side": "#86592f",
+    "bottom": "#86592f"
+   }
+  },
+  {
+   "id": "blokara:brique_jaune",
+   "key": "brique_jaune",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2c430",
+    "side": "#e8b828",
+    "bottom": "#d0a420"
+   }
+  },
+  {
+   "id": "blokara:emeraude_oz",
+   "key": "emeraude_oz",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 6,
+   "gravity": false,
+   "colors": {
+    "top": "#2ed07a",
+    "side": "#28c070",
+    "bottom": "#20a85e"
+   }
+  },
+  {
+   "id": "blokara:bulle_rose",
+   "key": "bulle_rose",
+   "pattern": "ice",
+   "layer": "translucent",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 4,
+   "gravity": false,
+   "colors": {
+    "top": "#ffb6e6",
+    "side": "#ffb6e6",
+    "bottom": "#f0a0d6"
+   }
   }
  ]
 }
