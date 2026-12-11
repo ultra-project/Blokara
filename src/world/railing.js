@@ -13,7 +13,8 @@
 //
 // Les rampes voisines sur le même bord se raccordent : rampante qui continue sur la marche suivante,
 // rampante qui arrive sur un palier ou part d'un sol droit (le poteau du palier reçoit la main
-// courante), bouts libres fermés par un poteau d'escalier (pilastre, chapeau, pommeau).
+// courante), bouts libres fermés par un poteau carré. Dessin contemporain : lignes droites, barreaux fins,
+// poteaux à coupe franche, aucune moulure.
 //
 // Repère canonique des pièces (en pixels, 16 par bloc) : x de 0 (bord extérieur, côté `facing`) vers
 // l'intérieur ; p le long du bord, de 0 (bas de la volée) à 16 (haut) ; y vers le haut, 0 = sol de la
@@ -51,7 +52,7 @@ export const RAILING_STYLES = {
   bambou: { family: 'bamboo', parts: { rail: 'rampe_bambou', bal: 'rampe_bambou', post: 'rampe_bambou', cap: 'rampe_bambou', lash: 'rampe_corde' } },
   pierre: { family: 'stone', parts: { rail: 'rampe_calcaire', bal: 'rampe_calcaire', post: 'rampe_calcaire', cap: 'rampe_calcaire', base: 'rampe_calcaire' } },
   quartz: { family: 'stone', parts: { rail: 'rampe_marbre', bal: 'rampe_marbre', post: 'rampe_marbre', cap: 'rampe_marbre', base: 'rampe_marbre' } },
-  fer_forge: { family: 'iron', parts: { rail: 'rampe_fer_forge', bal: 'rampe_fer_forge', post: 'rampe_fer_forge', cap: 'rampe_laiton', base: 'rampe_fer_forge', deco: 'rampe_fer_forge' } },
+  fer_forge: { family: 'iron', parts: { rail: 'rampe_acier_noir', bal: 'rampe_acier_noir', post: 'rampe_acier_noir', cap: 'rampe_acier_noir', base: 'rampe_acier_noir' } },
   cuivre: { family: 'copper', parts: { rail: 'rampe_cuivre', bal: 'rampe_cuivre', post: 'rampe_cuivre', cap: 'rampe_cuivre', base: 'rampe_cuivre' } },
   verre: { family: 'glass', parts: { rail: 'rampe_inox', glass: 'rampe_verre_clair', post: 'rampe_inox', cap: 'rampe_inox', clamp: 'rampe_inox' } },
   verre_fume: { family: 'glass', parts: { rail: 'rampe_acier_noir', glass: 'rampe_verre_fume', post: 'rampe_acier_noir', cap: 'rampe_acier_noir', clamp: 'rampe_acier_noir' } },
@@ -242,36 +243,20 @@ function canonicalParts(style, sl, o) {
     else top = q.kind === 'newel' ? 22 : 17;
     const x0 = 2 - wide, x1 = 2 + wide, p0 = q.p - wide, p1 = q.p + wide;
     if (fam === 'stone') {
-      // Pilastre de pierre : dé, fût, corniche, boule.
-      add(0, 4, p0, p1, q.floor, top, 'post');
-      add(0, 4.5, p0, p1, top, top + 1, 'cap');
-      add(0.75, 3.25, p0 + 0.75, p1 - 0.75, top + 1, top + 1.5, 'cap');
-      add(1, 3, q.p - 1, q.p + 1, top + 1.5, top + 2, 'cap');
-      add(0.5, 3.5, q.p - 1.5, q.p + 1.5, top + 2, top + 4, 'cap');
-      add(1, 3, q.p - 1, q.p + 1, top + 4, top + 4.75, 'cap');
+      // Pilier plein, arêtes vives, dessus à fleur de la couvertine.
+      add(0, 4, p0, p1, q.floor, !sl && q.kind === 'post' ? 16 : sl && q.p < 8 ? 9 : top + 1, 'post');
     } else if (fam === 'bamboo') {
       // Grosse tige coupée net, ligature sous la coupe.
       add(x0, x1, p0, p1, q.floor, top + 1, 'post');
       add(x0 - 0.25, x1 + 0.25, p0 - 0.25, p1 + 0.25, top - 2, top - 1, 'lash');
+    } else if (fam === 'wood' || fam === 'iron') {
+      // Poteau carré, coupe droite : aucune moulure.
+      add(x0, x1, p0, p1, q.floor, top + 0.5, 'post');
     } else {
+      // Cuivre, verre : poteau tubulaire, platine au sol, bouchon plat.
       add(x0, x1, p0, p1, q.floor, top, 'post');
-      if (fam === 'wood') {
-        // Pilastre tourné : plinthe, gorge, chapeau mouluré, pommeau.
-        add(x0 - 0.25, x1 + 0.25, p0 - 0.25, p1 + 0.25, q.floor, q.floor + 1.5, 'post');
-        add(x0 - 0.5 < 0 ? 0 : x0 - 0.5, x1 + 0.5, p0 - 0.5, p1 + 0.5, top, top + 1, 'cap');
-        add(x0 + 0.5, x1 - 0.5, p0 + 0.5, p1 - 0.5, top + 1, top + 1.5, 'cap');
-        add(x0 + 0.25, x1 - 0.25, p0 + 0.25, p1 - 0.25, top + 1.5, top + 3, 'cap');
-        add(1.5, 2.5, q.p - 0.5, q.p + 0.5, top + 3, top + 3.75, 'cap');
-      } else if (fam === 'iron') {
-        // Poteau de fer, pomme de laiton.
-        add(x0 - 0.25, x1 + 0.25, p0 - 0.25, p1 + 0.25, top, top + 0.75, 'post');
-        add(1, 3, q.p - 1, q.p + 1, top + 0.75, top + 2.75, 'cap');
-        add(1.5, 2.5, q.p - 0.5, q.p + 0.5, top + 2.75, top + 3.5, 'cap');
-      } else {
-        // Cuivre, verre : poteau tubulaire, platine au sol, bouchon.
-        add(x0 - 0.5, x1 + 0.5, p0 - 0.5, p1 + 0.5, q.floor, q.floor + 0.5, 'cap');
-        add(x0 - 0.25, x1 + 0.25, p0 - 0.25, p1 + 0.25, top, top + 0.75, 'cap');
-      }
+      add(x0 - 0.5, x1 + 0.5, p0 - 0.5, p1 + 0.5, q.floor, q.floor + 0.5, 'cap');
+      add(x0 - 0.25, x1 + 0.25, p0 - 0.25, p1 + 0.25, top, top + 0.5, 'cap');
     }
   }
 
@@ -281,11 +266,9 @@ function canonicalParts(style, sl, o) {
     const p0 = sl ? k : 0, p1 = sl ? k + 1 : 16;
     const y = railY(k), top = railTop(k);
     if (fam === 'stone') {
-      add(0, 4, p0, p1, y, top, 'rail');                // tablette d'appui
-      add(0.5, 3.5, p0, p1, y - 1, y, 'rail');          // doucine
+      add(0, 4, p0, p1, top - 1, top, 'rail');          // couvertine fine, à fleur
     } else if (fam === 'iron') {
-      add(0.75, 3.25, p0, p1, y + 0.5, top, 'rail');    // main courante moulurée
-      add(1.25, 2.75, p0, p1, y, y + 0.5, 'rail');
+      add(1, 3, p0, p1, y + 1, top, 'rail');            // fer plat
     } else if (fam === 'copper') {
       add(0.75, 3.25, p0, p1, y + 0.5, top, 'rail');    // tube
     } else if (fam === 'glass') {
@@ -295,8 +278,8 @@ function canonicalParts(style, sl, o) {
         add(1, 3, p0, p1, top - 0.5, top, 'rail');
       }
     } else {
-      add(0.5, 3.5, p0, p1, y, top, 'rail');            // bois, bambou
-      if (fam === 'wood') add(1, 3, p0, p1, y - 1, y, 'rail'); // moulure sous la main courante
+      if (fam === 'wood') add(0.75, 3.25, p0, p1, y + 0.5, top, 'rail'); // main courante rectangulaire
+      else add(0.5, 3.5, p0, p1, y, top, 'rail');       // bambou
     }
   }
 
@@ -304,7 +287,7 @@ function canonicalParts(style, sl, o) {
   const under = (pc) => {
     // Dessous de la main courante au droit de la pièce (le segment le plus bas qu'elle touche).
     const k = Math.max(0, Math.min(15, Math.floor(pc)));
-    return railY(k) - (fam === 'wood' || fam === 'stone' ? 1 : 0);
+    return railY(k) + (fam === 'wood' ? 0.5 : 0);
   };
   if (fam === 'glass') {
     // Panneau de verre trempé : colonnes d'un pixel (bas parallèle aux nez de marche), chants dessinés
@@ -345,55 +328,28 @@ function canonicalParts(style, sl, o) {
 
   if (!sl) {
     // Lisse basse (rampes droites).
-    if (fam === 'stone') add(0, 4, 0, 16, g, g + 2, 'base');
-    else if (fam === 'wood') add(1, 3, 0, 16, g, g + 1.5, 'base');
+    if (fam === 'wood') add(1.25, 2.75, 0, 16, g + 1, g + 2, 'base');
     else if (fam === 'iron') add(1.25, 2.75, 0, 16, g + 1.5, g + 2.5, 'base');
-  } else if (fam === 'stone') {
-    // Socle rampant : un bahut sur chaque giron.
-    add(0, 4, 0, 8, -8, -6, 'base');
-    add(0, 4, 8, 16, 0, 2, 'base');
-  } else if (fam === 'iron') {
+  } else if (fam === 'iron' || fam === 'wood') {
     // Lisse basse rampante, parallèle aux nez de marche.
     for (let k = 0; k < 16; k++) add(1.25, 2.75, k, k + 1, k - 6, k - 5, 'base');
   }
 
-  const baseTop = (pc) => floorAt(pc) + (fam === 'stone' ? 2 : !sl && fam === 'wood' ? 1.5 : 0);
-  if (fam === 'wood' || fam === 'stone') {
-    for (const pc of [2, 6, 10, 14]) {
-      if (nearPost(pc, fam === 'stone' ? 3.5 : 2.5)) continue;
-      const y0 = baseTop(pc), y1 = under(pc + (sl ? 0.75 : 0));
-      const h = y1 - y0;
-      if (fam === 'wood') {
-        // Balustre tourné : dé carré, gorge, vase, bague, fût, collet.
-        add(1, 3, pc - 1, pc + 1, y0, y0 + 1.5, 'bal');
-        add(1.5, 2.5, pc - 0.5, pc + 0.5, y0 + 1.5, y1, 'bal');
-        add(1.25, 2.75, pc - 0.75, pc + 0.75, y0 + h * 0.2, y0 + h * 0.45, 'bal');
-        add(1, 3, pc - 1, pc + 1, y0 + h * 0.45, y0 + h * 0.45 + 0.75, 'bal');
-        add(1.25, 2.75, pc - 0.75, pc + 0.75, y1 - 1.25, y1, 'bal');
-      } else {
-        // Balustre de pierre en vase : piédouche, panse, col, chapiteau.
-        const at = (a, b, w) => add(2 - w, 2 + w, pc - w, pc + w, y0 + h * a, y0 + h * b, 'bal');
-        at(0, 0.1, 1.5); at(0.1, 0.18, 0.75); at(0.18, 0.3, 1.1); at(0.3, 0.55, 1.5); at(0.55, 0.68, 1.1);
-        at(0.68, 0.84, 0.7); at(0.84, 0.9, 1.25); at(0.9, 1, 1.5);
-      }
+  if (fam === 'stone') {
+    // Garde-corps plein, lignes droites : un voile de pierre de 3 pixels, du sol à la couvertine.
+    for (let k = 0; k < (sl ? 16 : 1); k++) {
+      const p0 = sl ? k : 0, p1 = sl ? k + 1 : 16;
+      add(0.5, 3.5, p0, p1, floorAt(sl ? k + 0.5 : 0), railTop(k) - 1, 'bal');
     }
-  } else if (fam === 'iron') {
-    // Barreaudage : un barreau tous les deux pixels, nœud forgé à mi-hauteur un sur deux, anneaux entre.
-    for (let pc = 1; pc < 16; pc += 2) {
+  } else if (fam === 'wood' || fam === 'iron') {
+    // Barreaudage droit : barreaux carrés fins, régulièrement espacés, de la lisse basse à la main courante.
+    const step = fam === 'wood' ? 3 : 2;
+    for (let pc = 1.5; pc < 16; pc += step) {
       if (nearPost(pc, 2)) continue;
       const k = Math.floor(pc);
-      const y0 = sl ? k - 5 : g + 2.5, y1 = sl ? railY(k) : railY(0);
-      add(1.6, 2.4, pc - 0.4, pc + 0.4, y0, y1, 'bal');
-      const mid = (y0 + y1) / 2;
-      if ((pc - 1) % 4 === 0) add(1.3, 2.7, pc - 0.7, pc + 0.7, mid - 0.6, mid + 0.6, 'bal');
-      else if (!nearPost(pc + 1, 2.5) && pc < 15) {
-        // Anneau forgé dans l'intervalle (pc .. pc + 2).
-        const cy = mid + (sl ? 1 : 0), c0 = pc + 0.4, c1 = pc + 1.6;
-        add(1.75, 2.25, c0, c1, cy + 1.1, cy + 1.5, 'deco');
-        add(1.75, 2.25, c0, c1, cy - 1.5, cy - 1.1, 'deco');
-        add(1.75, 2.25, c0, c0 + 0.4, cy - 1.1, cy + 1.1, 'deco');
-        add(1.75, 2.25, c1 - 0.4, c1, cy - 1.1, cy + 1.1, 'deco');
-      }
+      const y0 = sl ? k - 5 : g + (fam === 'wood' ? 2 : 2.5), y1 = sl ? railY(k) + 1 : railY(0) + 1;
+      const w = fam === 'wood' ? 0.6 : 0.4;
+      add(2 - w, 2 + w, pc - w, pc + w, y0, y1, 'bal');
     }
   } else if (fam === 'copper') {
     // Lisses intermédiaires (tubes parallèles à la main courante), potelets à platine.
