@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "fishing.js"
-location: "L62"
+community: "EnchantTables"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

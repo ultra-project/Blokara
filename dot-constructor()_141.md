@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "mannequin.test.js"
-location: "L70"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

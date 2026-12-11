@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "StationAnimations"
-location: "L351"
+community: "audio.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

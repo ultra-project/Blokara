@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # ._raw()
@@ -17,4 +17,4 @@ tags:
 - [[dot-getSkyLight()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/LightEngine

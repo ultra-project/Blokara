@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "commerce.js"
+community: "PoleSlideFX"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/PoleSlideFX
 ---
 
 # .grab()
 
 ## Connections
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
+- [[dot-constructor()_153]] - `calls` [EXTRACTED]
 - [[dot-frame()_3]] - `calls` [EXTRACTED]
 - [[dot-groundBelow()]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_19]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

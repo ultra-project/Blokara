@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "Player.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/Playerjs
 ---
 
 # blockDrops()
@@ -36,4 +36,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/Playerjs

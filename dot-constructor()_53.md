@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "introWater.js"
-location: "L24"
+community: "ai.js"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[SlimeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/aijs

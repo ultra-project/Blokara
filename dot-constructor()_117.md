@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "airBox"
-location: "L24"
+community: "main.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/mainjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/mainjs

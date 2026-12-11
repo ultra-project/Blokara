@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "Mob.js"
+community: "entity.test.js"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/entitytestjs
 ---
 
 # BIOME_IDS
@@ -15,4 +15,4 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

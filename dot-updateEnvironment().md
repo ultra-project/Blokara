@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: "isLiquid"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/isLiquid
 ---
 
 # .updateEnvironment()
@@ -20,4 +20,4 @@ tags:
 - [[pointInBoxes()]] - `calls` [EXTRACTED]
 - [[soulColumnDepth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/isLiquid

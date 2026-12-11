@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commerce.js"
 type: "code"
-community: "commerce.js"
+community: "obtention.test.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/obtentiontestjs
 ---
 
 # JOB_TRADES
@@ -16,4 +16,4 @@ tags:
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

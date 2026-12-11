@@ -1,17 +1,19 @@
 ---
-source_file: "tests/bubble-columns.test.js"
+source_file: "src/world/structures/asie.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L17"
+community: "asie.js"
+location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/asiejs
 ---
 
 # pond()
 
 ## Connections
-- [[bubble-columns.test.js]] - `contains` [EXTRACTED]
+- [[asie.js]] - `contains` [EXTRACTED]
+- [[hash2D()]] - `calls` [EXTRACTED]
+- [[planTemple()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/asiejs

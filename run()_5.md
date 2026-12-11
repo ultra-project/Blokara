@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L56"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_11]] - `calls` [INFERRED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

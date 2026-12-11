@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-placeRing()]] - `calls` [EXTRACTED]
-- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[dot-update()_50]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[clamp01()_9]] - `calls` [EXTRACTED]
+- [[clamp01()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PortalOpening

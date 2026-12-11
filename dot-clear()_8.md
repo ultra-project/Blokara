@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L284"
+community: "Vehicle.js"
+location: "L2022"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/Vehiclejs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dropMesh()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [INFERRED]
+- [[dot-detach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_7]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

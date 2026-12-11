@@ -1,18 +1,23 @@
 ---
-source_file: "src/ui/enchantFX.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "enchantFX.js"
-location: "L10"
+community: "spritePixels"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXjs
+  - community/spritePixels
 ---
 
 # rng()
 
 ## Connections
-- [[build()]] - `calls` [EXTRACTED]
-- [[enchantFX.js]] - `contains` [EXTRACTED]
+- [[carrotSprite()]] - `calls` [EXTRACTED]
+- [[itemSprite()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[potatoSprite()]] - `calls` [EXTRACTED]
+- [[riceSprite()]] - `calls` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
+- [[wheatSprite()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

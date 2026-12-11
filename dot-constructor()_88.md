@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "passage.js"
-location: "L70"
+community: "ai-profondeurs.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

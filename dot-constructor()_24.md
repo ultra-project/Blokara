@@ -1,18 +1,17 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockIndex"
-location: "L16"
+community: "texTile"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/texTile
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/texTile

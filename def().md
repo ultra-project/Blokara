@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.js"
+community: "events.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/eventsjs
 ---
 
 # def()
@@ -17,4 +17,4 @@ tags:
 - [[isCampfire()]] - `calls` [EXTRACTED]
 - [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

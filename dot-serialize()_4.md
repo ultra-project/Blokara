@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L1954"
+community: "WeatherState"
+location: "L163"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/explosifstestjs
+  - graphify/EXTRACTED
+  - community/WeatherState
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_5]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

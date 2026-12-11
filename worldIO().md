@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "behaviors.js"
+community: "saplings.js"
 location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/saplingsjs
 ---
 
 # worldIO()
@@ -16,4 +16,4 @@ tags:
 - [[saplings.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/saplingsjs

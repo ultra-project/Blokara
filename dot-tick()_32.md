@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "WanderGoal"
-location: "L157"
+community: "ItemEntity.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WanderGoal
+  - community/ItemEntityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WanderGoal
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

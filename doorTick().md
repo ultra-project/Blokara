@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "withState"
+community: "voltite.js"
 location: "L464"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltitejs
 ---
 
 # doorTick()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[inputPower()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltitejs

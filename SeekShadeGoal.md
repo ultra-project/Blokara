@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
+community: "ai.js"
 location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/aijs
 ---
 
 # SeekShadeGoal
 
 ## Connections
-- [[dot-canContinue()_29]] - `method` [EXTRACTED]
-- [[dot-canStart()_35]] - `method` [EXTRACTED]
-- [[dot-constructor()_145]] - `method` [EXTRACTED]
-- [[dot-start()_35]] - `method` [EXTRACTED]
-- [[dot-stop()_34]] - `method` [EXTRACTED]
+- [[dot-canContinue()_7]] - `method` [EXTRACTED]
+- [[dot-canStart()_12]] - `method` [EXTRACTED]
+- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-start()_11]] - `method` [EXTRACTED]
+- [[dot-stop()_10]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/aijs

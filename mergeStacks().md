@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Mob.js"
+community: "entity.test.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/entitytestjs
 ---
 
 # mergeStacks()
@@ -19,4 +19,4 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

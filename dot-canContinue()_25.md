@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ChaseGoal"
-location: "L73"
+community: "LucineGoal"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/LucineGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

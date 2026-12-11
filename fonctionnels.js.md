@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/eventsjs
 ---
 
 # fonctionnels.js
@@ -16,8 +16,8 @@ tags:
 - [[BOOKSHELF_SLOTS]] - `contains` [EXTRACTED]
 - [[CAMPFIRE_COOK_TICKS]] - `contains` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `imports` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
-- [[SOFT]] - `contains` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[SOFT_1]] - `contains` [EXTRACTED]
 - [[addToCampfire()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

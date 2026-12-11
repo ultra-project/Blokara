@@ -1,18 +1,18 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "Weather"
-location: "L18"
+community: "entity.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/entitytestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_34]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_56]] - `calls` [INFERRED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

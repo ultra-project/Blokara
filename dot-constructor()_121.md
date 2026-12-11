@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "ChaseGoal"
-location: "L79"
+community: "water.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/waterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/waterjs

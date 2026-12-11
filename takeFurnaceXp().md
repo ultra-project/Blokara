@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "InventoryScreen"
+community: "Player.js"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Playerjs
 ---
 
 # takeFurnaceXp()
@@ -17,4 +17,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "items/icons.js"
-location: "L2570"
+community: "tridentModel.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/tridentModeljs
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

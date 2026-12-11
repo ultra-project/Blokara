@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
 community: "t"
-location: "L40"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_110]] - `calls` [EXTRACTED]
-- [[dot-onClose()_4]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
+- [[dot-onClose()_5]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

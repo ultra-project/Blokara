@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "WaterfallFX"
-location: "L23"
+community: "balise.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/balisejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/balisejs

@@ -12,8 +12,8 @@ tags:
 # .giveCreativeStarter()
 
 ## Connections
-- [[dot-get()_7]] - `calls` [INFERRED]
-- [[dot-set()_9]] - `calls` [INFERRED]
+- [[dot-get()_2]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/damage

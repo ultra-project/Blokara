@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "crafting.js"
+community: "profondeurs.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/profondeursjs
 ---
 
 # moveBlock()
@@ -16,4 +16,4 @@ tags:
 - [[specialTick()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

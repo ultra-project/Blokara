@@ -19,7 +19,7 @@ tags:
 - [[PASSAGE]] - `imports` [EXTRACTED]
 - [[PassageFX]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[TINTS_1]] - `contains` [EXTRACTED]
+- [[TINTS]] - `contains` [EXTRACTED]
 - [[bindPassageFX()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[iconMasks.js]] - `imports_from` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[passage.js]] - `imports_from` [EXTRACTED]
 - [[passage.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_9]] - `contains` [EXTRACTED]
+- [[rnd()_8]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/passagejs

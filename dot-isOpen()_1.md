@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Chat"
-location: "L26"
+community: "WorldMap"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/WorldMap
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/WorldMap

@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "ai-ioanna.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ai-ioannajs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[DivaGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ai-ioannajs

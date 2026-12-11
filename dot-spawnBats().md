@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
+community: ".spawnHostiles"
 location: "L1697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/spawnHostiles
 ---
 
 # .spawnBats()
@@ -18,4 +18,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canSpawnBatAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/spawnHostiles

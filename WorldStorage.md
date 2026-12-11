@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-allMetas()]] - `method` [EXTRACTED]
 - [[dot-chunkKey()]] - `method` [EXTRACTED]
-- [[dot-constructor()_71]] - `method` [EXTRACTED]
+- [[dot-constructor()_19]] - `method` [EXTRACTED]
 - [[dot-deleteWorld()]] - `method` [EXTRACTED]
 - [[dot-exportAll()]] - `method` [EXTRACTED]
 - [[dot-importWorlds()]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-listWorlds()]] - `method` [EXTRACTED]
 - [[dot-loadChunk()]] - `method` [EXTRACTED]
 - [[dot-loadMeta()]] - `method` [EXTRACTED]
-- [[dot-open()_3]] - `method` [EXTRACTED]
+- [[dot-open()_2]] - `method` [EXTRACTED]
 - [[dot-range()]] - `method` [EXTRACTED]
 - [[dot-save()_1]] - `method` [EXTRACTED]
 - [[SaveFile.js]] - `imports` [EXTRACTED]

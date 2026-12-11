@@ -1,27 +1,28 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L101"
+community: "ioannaPortalOpening.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/ioannaPortalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-baseDetail()]] - `calls` [EXTRACTED]
-- [[dot-bloop()]] - `calls` [EXTRACTED]
-- [[dot-carried()]] - `calls` [EXTRACTED]
-- [[dot-ceilingBubble()]] - `calls` [EXTRACTED]
-- [[dot-columnBubble()]] - `calls` [EXTRACTED]
-- [[dot-refresh()_1]] - `calls` [EXTRACTED]
-- [[dot-soulBubble()]] - `calls` [EXTRACTED]
-- [[dot-soulWisp()]] - `calls` [EXTRACTED]
-- [[dot-surfaceDetail()]] - `calls` [EXTRACTED]
-- [[BubbleColumnFX]] - `method` [EXTRACTED]
-- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[dot-actor()]] - `calls` [EXTRACTED]
+- [[dot-after()_1]] - `calls` [EXTRACTED]
+- [[dot-beam()_1]] - `calls` [EXTRACTED]
+- [[dot-camera()]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-ignite()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_3]] - `calls` [EXTRACTED]
+- [[dot-orbs()]] - `calls` [EXTRACTED]
+- [[dot-update()_50]] - `calls` [INFERRED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

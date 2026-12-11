@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Goal"
-location: "L322"
+community: "TrialFX"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/TrialFX
 ---
 
 # .start()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[dot-confetti()_1]] - `calls` [EXTRACTED]
+- [[dot-wave()_1]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/TrialFX

@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Mob.js"
-location: "L43"
+community: "Fireball"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Fireball
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[stackExtra()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

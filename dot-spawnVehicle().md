@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "explosifs.test.js"
+community: "Vehicle.js"
 location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/Vehiclejs
 ---
 
 # .spawnVehicle()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [INFERRED]
-- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[dot-attach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_7]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Vehicle]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

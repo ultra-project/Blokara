@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "frame"
+community: "obtention.test.js"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/obtentiontestjs
 ---
 
 # tickTrial()
@@ -19,4 +19,4 @@ tags:
 - [[tickTrials()]] - `calls` [EXTRACTED]
 - [[trialReward()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

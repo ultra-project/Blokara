@@ -1,17 +1,17 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "Mob.js"
-location: "L329"
+community: "getItem"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/getItem
 ---
 
 # seeded()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "mesher.js"
-location: "L134"
+community: "IoannaGenerator.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/IoannaGeneratorjs
 ---
 
 # B()
 
 ## Connections
-- [[computeBoxes()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_7]] - `calls` [EXTRACTED]
+- [[IoannaGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

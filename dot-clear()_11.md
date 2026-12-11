@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "ExplosionFX"
-location: "L120"
+community: "audio/index.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/audio/indexjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_12]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-free()]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

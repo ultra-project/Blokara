@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "keybinds.js"
-location: "L171"
+community: "Vehicle.js"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/Vehiclejs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_140]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-start()_33]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

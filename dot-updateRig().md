@@ -1,28 +1,24 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L339"
+community: "EnchantTables"
+location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/EnchantTables
 ---
 
 # .updateRig()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burst()_3]] - `calls` [EXTRACTED]
-- [[dot-launchRing()]] - `calls` [EXTRACTED]
-- [[dot-shard()]] - `calls` [EXTRACTED]
-- [[dot-suck()]] - `calls` [EXTRACTED]
-- [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
-- [[easeIn()_1]] - `calls` [EXTRACTED]
-- [[easeOut()_2]] - `calls` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
+- [[easeOut()]] - `calls` [EXTRACTED]
+- [[poseEnchantBook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

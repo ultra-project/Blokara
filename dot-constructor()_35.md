@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "WaterMaterial.js"
-location: "L6"
+community: "WeaponFX"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/WeaponFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

@@ -1,24 +1,24 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "isLiquid"
 location: "L850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/isLiquid
 ---
 
 # .updateActions()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [INFERRED]
+- [[dot-add()_1]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-eat()]] - `calls` [INFERRED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_9]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 - [[updateTrident()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/isLiquid

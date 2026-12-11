@@ -1,18 +1,24 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "transport.test.js"
-location: "L26"
+community: "blockIndex"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/blockIndex
 ---
 
 # makeWorld()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_13]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

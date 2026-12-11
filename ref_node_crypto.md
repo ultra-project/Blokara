@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "TerrainGenerator.js"
+community: "blocks.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/blocksjs
 ---
 
 # ref_node_crypto
@@ -17,4 +17,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/concept #graphify/EXTRACTED #community/blocksjs

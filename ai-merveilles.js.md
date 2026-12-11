@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/Mobjs
 ---
 
 # ai-merveilles.js
@@ -61,4 +61,4 @@ tags:
 - [[sulfurKind()]] - `contains` [EXTRACTED]
 - [[sulfurPhysics()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

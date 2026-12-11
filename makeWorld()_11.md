@@ -1,25 +1,18 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "blockIndex"
-location: "L26"
+community: "Vitals"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Vitals
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[BlockEntities]] - `calls` [EXTRACTED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
-- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[makeManager()_12]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Vitals

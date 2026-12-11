@@ -44,7 +44,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_retintAll]]
 - 2 edges to [[_COMMUNITY_sampleFace]]
 - 2 edges to [[_COMMUNITY_headPainter]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[mix()_1]] - degree 34, connects to 7 communities

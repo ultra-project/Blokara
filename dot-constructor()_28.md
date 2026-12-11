@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "BannerCloth"
-location: "L31"
+community: "Body"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/Body

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-addEffect()]] - `calls` [EXTRACTED]
 - [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
 - [[dot-effectLevel()]] - `calls` [EXTRACTED]
 - [[dot-tick()_3]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]

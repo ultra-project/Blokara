@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-ville.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "elise-ville.test.js"
-location: "L11"
+community: "blocks.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/blocksjs
 ---
 
 # cache
 
 ## Connections
-- [[elise-ville.test.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

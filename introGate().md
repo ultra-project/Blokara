@@ -15,7 +15,7 @@ tags:
 - [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[Intro.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `imports` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[clamp01()_11]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

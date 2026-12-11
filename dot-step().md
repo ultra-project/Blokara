@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "fishing.js"
-location: "L163"
+community: "Quality.js"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Qualityjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

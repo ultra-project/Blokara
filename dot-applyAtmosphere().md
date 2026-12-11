@@ -12,7 +12,7 @@ tags:
 # .applyAtmosphere()
 
 ## Connections
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weather

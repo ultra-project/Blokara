@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "balise.js"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/balisejs
 ---
 
 # litBeacons()
 
 ## Connections
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

@@ -1,28 +1,28 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "AchievementsView.js"
+community: "Achievements"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Achievements
 ---
 
 # Achievements
 
 ## Connections
-- [[dot-active()_2]] - `method` [EXTRACTED]
+- [[dot-active()]] - `method` [EXTRACTED]
 - [[dot-add()_2]] - `method` [EXTRACTED]
 - [[dot-checkItem()]] - `method` [EXTRACTED]
-- [[dot-constructor()_84]] - `method` [EXTRACTED]
-- [[dot-count()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_16]] - `method` [EXTRACTED]
+- [[dot-count()_4]] - `method` [EXTRACTED]
 - [[dot-has()]] - `method` [EXTRACTED]
 - [[dot-onUnlock()_1]] - `method` [EXTRACTED]
 - [[dot-ratio()]] - `method` [EXTRACTED]
-- [[dot-save()_3]] - `method` [EXTRACTED]
-- [[dot-set()_4]] - `method` [EXTRACTED]
-- [[dot-tick()_38]] - `method` [EXTRACTED]
+- [[dot-save()]] - `method` [EXTRACTED]
+- [[dot-set()_1]] - `method` [EXTRACTED]
+- [[dot-tick()_6]] - `method` [EXTRACTED]
 - [[dot-total()_1]] - `method` [EXTRACTED]
 - [[dot-unlock()]] - `method` [EXTRACTED]
 - [[dot-value()]] - `method` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[succes.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

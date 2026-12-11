@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "airBox"
+community: "LucineGoal"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/LucineGoal
 ---
 
 # .wander()
 
 ## Connections
-- [[dot-tick()_20]] - `calls` [EXTRACTED]
+- [[dot-tick()_44]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 - [[floorBelow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

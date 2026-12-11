@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "masse.js"
+community: ".attackEntity"
 location: "L1067"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/massejs
+  - community/attackEntity
 ---
 
 # .attackEntity()
@@ -21,4 +21,4 @@ tags:
 - [[smash()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/massejs
+#graphify/code #graphify/EXTRACTED #community/attackEntity

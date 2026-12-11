@@ -1,50 +1,48 @@
 ---
 type: community
-members: 69
+members: 73
 ---
 
 # crafting.js
 
-**Members:** 69 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[BREWING]] - code - src/gameplay/potions.js
-- [[CREATIVE_ONLY]] - code - tests/obtention.test.js
-- [[DIG_CHANCE]] - code - src/entity/specials.js
-- [[DUNGEON_MOBS]] - code - src/gameplay/epreuves.js
-- [[FULL()]] - code - src/gameplay/epreuves.js
-- [[HAVE]] - code - tests/obtention.test.js
-- [[LIVE]] - code - src/gameplay/epreuves.js
-- [[LOOT_TABLES]] - code - tests/obtention.test.js
-- [[MOVABLE]] - code - src/entity/specials.js
-- [[MOVABLE_KEYS]] - code - src/entity/specials.js
-- [[MOVE_CHANCE]] - code - src/entity/specials.js
-- [[SEEDS]] - code - src/entity/specials.js
-- [[SHEEP_COLORS]] - code - src/entity/species.js
-- [[SPAWNER]] - code - src/gameplay/epreuves.js
-- [[SPECIAL]] - code - tests/obtention.test.js
+- [[ANVIL_WEAR]] - code - src/gameplay/stations.js
+- [[ARMOR_SLOTS]] - code - src/player/armor.js
+- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
+- [[MATERIALS]] - code - src/gameplay/stations.js
+- [[MOTIFS]] - code - tests/motifs-ornements.test.js
+- [[STATIONS]] - code - src/gameplay/stations.js
 - [[TIER_LEVEL]] - code - src/gameplay/crafting.js
-- [[TIER_LEVEL_1]] - code - tests/obtention.test.js
-- [[TRIAL]] - code - src/gameplay/epreuves.js
-- [[TRIAL_MOBS]] - code - src/gameplay/epreuves.js
-- [[TRIAL_REWARDS]] - code - src/gameplay/epreuves.js
-- [[TRIAL_REWARDS_FUNESTE]] - code - src/gameplay/epreuves.js
-- [[VAULT_LOOT]] - code - src/gameplay/epreuves.js
-- [[VAULT_LOOT_FUNESTE]] - code - src/gameplay/epreuves.js
-- [[WORLD_2]] - code - tests/obtention.test.js
+- [[addEventListener()_3]] - code - tests/bardes.test.js
+- [[addEventListener()_4]] - code - tests/motifs-ornements.test.js
+- [[addEventListener()_5]] - code - tests/trident-masse.test.js
+- [[anvilResult()]] - code - src/gameplay/stations.js
+- [[bannerDye()]] - code - src/items/bannerPatterns.js
+- [[bardes.test.js]] - code - tests/bardes.test.js
+- [[bookCost()]] - code - src/gameplay/enchanting.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[gameplayepreuves.js]] - code - src/gameplay/epreuves.js
-- [[generatedBlocks()]] - code - tests/obtention.test.js
-- [[isCreativeOnly()]] - code - tests/obtention.test.js
-- [[isMovable()]] - code - src/entity/specials.js
-- [[isShearable()]] - code - src/gameplay/crafting.js
+- [[cutCache]] - code - src/gameplay/stations.js
+- [[directCuts()]] - code - src/gameplay/stations.js
+- [[durability()]] - code - src/gameplay/stations.js
+- [[dyeOf()]] - code - src/gameplay/stations.js
+- [[grindstoneResult()]] - code - src/gameplay/stations.js
+- [[isSmithingTemplate()]] - code - src/gameplay/stations.js
+- [[isStone()]] - code - src/gameplay/stations.js
+- [[loomOptions()]] - code - src/gameplay/stations.js
 - [[loot_1]] - code - src/gameplay/crafting.js
-- [[moveBlock()]] - code - src/entity/specials.js
-- [[obtainable()]] - code - tests/obtention.test.js
-- [[obtention.test.js]] - code - tests/obtention.test.js
-- [[specials.js]] - code - src/entity/specials.js
+- [[matches()]] - code - src/gameplay/crafting.js
+- [[mergeBooks()]] - code - src/gameplay/stations.js
+- [[mob()]] - code - tests/trident-masse.test.js
+- [[motifs-ornements.test.js]] - code - tests/motifs-ornements.test.js
+- [[repairMaterial()]] - code - src/gameplay/stations.js
+- [[setup()_2]] - code - tests/bardes.test.js
+- [[setup()_3]] - code - tests/trident-masse.test.js
+- [[shapedMatch()]] - code - src/gameplay/crafting.js
+- [[smithingResult()]] - code - src/gameplay/stations.js
+- [[solid()]] - code - tests/trident-masse.test.js
 - [[src_data_loot]] - concept
-- [[src_data_loot_agriculture]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
 - [[src_data_loot_elise]] - concept
@@ -76,7 +74,13 @@ members: 69
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
+- [[stations.js]] - code - src/gameplay/stations.js
+- [[stonecutterOutputs()]] - code - src/gameplay/stations.js
+- [[takeFrom()]] - code - src/gameplay/stations.js
+- [[tick()]] - code - tests/trident-masse.test.js
+- [[trident-masse.test.js]] - code - tests/trident-masse.test.js
 - [[trim()]] - code - src/gameplay/crafting.js
+- [[xpOf()]] - code - src/gameplay/stations.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,45 +90,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_items.js]]
-- 28 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 19 edges to [[_COMMUNITY_blocks.js]]
-- 15 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_frame]]
-- 8 edges to [[_COMMUNITY_EntityManager.js]]
-- 8 edges to [[_COMMUNITY_structuresindex.js]]
-- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 4 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_fishing.js]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 3 edges to [[_COMMUNITY_enchanting.js]]
+- 41 edges to [[_COMMUNITY_Player.js]]
+- 37 edges to [[_COMMUNITY_blocks.js]]
+- 23 edges to [[_COMMUNITY_getItem]]
+- 8 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 6 edges to [[_COMMUNITY_armorModel.js]]
+- 5 edges to [[_COMMUNITY_obtention.test.js]]
+- 5 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_itemUse.js]]
 - 3 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_itemName]]
-- 3 edges to [[_COMMUNITY_explosifs.test.js]]
-- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_mannequin.test.js]]
-- 2 edges to [[_COMMUNITY_transport.test.js]]
-- 2 edges to [[_COMMUNITY_discFX.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_IoannaGenerator.js]]
-- 2 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_commerce.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_enchantFX.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 1 edge to [[_COMMUNITY_explosifs.test.js]]
+- 1 edge to [[_COMMUNITY_weather.js]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_entity.test.js]]
+- 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 - 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_balise.test.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_blocs.js]]
+- 1 edge to [[_COMMUNITY_harness.js]]
+- 1 edge to [[_COMMUNITY_bardes.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[crafting.js]] - degree 104, connects to 22 communities
-- [[obtention.test.js]] - degree 67, connects to 15 communities
-- [[gameplayepreuves.js]] - degree 47, connects to 12 communities
-- [[specials.js]] - degree 24, connects to 6 communities
-- [[isShearable()]] - degree 4, connects to 1 community
+- [[crafting.js]] - degree 104, connects to 17 communities
+- [[trident-masse.test.js]] - degree 20, connects to 7 communities
+- [[bardes.test.js]] - degree 13, connects to 7 communities
+- [[motifs-ornements.test.js]] - degree 14, connects to 6 communities
+- [[stations.js]] - degree 52, connects to 5 communities

@@ -15,8 +15,8 @@ tags:
 - [[dot-finish()_4]] - `calls` [EXTRACTED]
 - [[dot-hit()_1]] - `calls` [EXTRACTED]
 - [[dot-pop()]] - `calls` [EXTRACTED]
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_42]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[hammerAngle()]] - `calls` [EXTRACTED]
 

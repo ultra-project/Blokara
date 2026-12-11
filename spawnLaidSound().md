@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[bubble()]] - `calls` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 

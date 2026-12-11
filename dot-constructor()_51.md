@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "introWater.js"
-location: "L108"
+community: "ai.js"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/aijs

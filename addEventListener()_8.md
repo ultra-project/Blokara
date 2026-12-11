@@ -1,17 +1,17 @@
 ---
-source_file: "tests/cartes-exploration.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "blocks.js"
-location: "L5"
+community: "behaviors.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

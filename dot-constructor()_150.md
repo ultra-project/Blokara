@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/bubbleColumns.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "bubble-columns.test.js"
-location: "L52"
+community: "introWater.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BubbleColumnFX]] - `method` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[buildIsland()]] - `calls` [EXTRACTED]
+- [[depthOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

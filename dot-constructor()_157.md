@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "frame"
-location: "L7"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/LightEngine

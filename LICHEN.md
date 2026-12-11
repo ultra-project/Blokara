@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "water.js"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/waterjs
 ---
 
 # LICHEN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/waterjs

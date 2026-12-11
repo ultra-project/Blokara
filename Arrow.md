@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-attach()]] - `method` [EXTRACTED]
-- [[dot-constructor()]] - `method` [EXTRACTED]
+- [[dot-constructor()_4]] - `method` [EXTRACTED]
 - [[dot-detach()]] - `method` [EXTRACTED]
 - [[dot-dispenseArrow()]] - `calls` [EXTRACTED]
-- [[dot-render()]] - `method` [EXTRACTED]
+- [[dot-render()_1]] - `method` [EXTRACTED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[dot-shootPlayerArrow()]] - `calls` [EXTRACTED]
 - [[dot-tick()]] - `method` [EXTRACTED]

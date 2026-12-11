@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L120"
+community: "AvoidPlayerGoal"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/AvoidPlayerGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[dot-pick()_1]] - `calls` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

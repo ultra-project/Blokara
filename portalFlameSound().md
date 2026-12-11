@@ -17,7 +17,7 @@ tags:
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

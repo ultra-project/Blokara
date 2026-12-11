@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-surface()]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L121"
+community: "ai.js"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_11]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/aijs

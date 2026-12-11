@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "IoannaFX"
+community: "ioannaVoxels.js"
 location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IoannaFX
+  - community/ioannaVoxelsjs
 ---
 
 # .warmObjects()
@@ -15,4 +15,4 @@ tags:
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[keyVoxelGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IoannaFX
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

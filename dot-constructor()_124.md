@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "ChaseGoal"
-location: "L71"
+community: "trident.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/tridentjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/tridentjs

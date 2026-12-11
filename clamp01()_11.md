@@ -1,19 +1,23 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "EnchantTables"
-location: "L36"
+community: "introWater.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/introWaterjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-enchant()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[easeInOut()_1]] - `calls` [EXTRACTED]
+- [[introGate()]] - `calls` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
+- [[phase()_2]] - `calls` [EXTRACTED]
+- [[smooth()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

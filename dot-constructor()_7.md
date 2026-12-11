@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/world/IoannaGenerator.js"
 type: "code"
-community: "attelage.js"
-location: "L28"
+community: "IoannaGenerator.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/IoannaGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[B()]] - `calls` [EXTRACTED]
+- [[IoannaGenerator]] - `method` [EXTRACTED]
+- [[SHRINE_MAT()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/IoannaGeneratorjs

@@ -1,24 +1,25 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "commerce.js"
-location: "L27"
+community: "passage.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/passagejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[dot-spark()_1]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[dot-onExplode()]] - `calls` [EXTRACTED]
+- [[dot-onEyeDrop()]] - `calls` [EXTRACTED]
+- [[dot-onEyeShatter()]] - `calls` [EXTRACTED]
+- [[dot-onGrow()]] - `calls` [EXTRACTED]
+- [[dot-onPearlLand()]] - `calls` [EXTRACTED]
+- [[dot-onTeleport()]] - `calls` [EXTRACTED]
+- [[dot-onWilt()]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/passagejs

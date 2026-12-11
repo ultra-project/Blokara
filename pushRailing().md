@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[at()_3]] - `calls` [EXTRACTED]
+- [[cellEdges()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushRailingBoxes()]] - `calls` [EXTRACTED]
-- [[railingEdges()]] - `calls` [EXTRACTED]
 - [[railingShape()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

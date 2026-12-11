@@ -1,19 +1,23 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()_1]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

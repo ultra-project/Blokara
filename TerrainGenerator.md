@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "TerrainGenerator"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/TerrainGenerator
 ---
 
 # TerrainGenerator
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_133]] - `method` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `method` [EXTRACTED]
-- [[dot-getBiome()_1]] - `method` [EXTRACTED]
-- [[dot-getBiome3D()_1]] - `method` [EXTRACTED]
-- [[dot-getHeight()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_127]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome3D()_2]] - `method` [EXTRACTED]
+- [[dot-getHeight()_2]] - `method` [EXTRACTED]
 - [[dot-inCaveBiomeRange()]] - `method` [EXTRACTED]
 - [[dot-isCave()]] - `method` [EXTRACTED]
 - [[dot-isCaveAt()]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
-- [[chunk()_4]] - `calls` [EXTRACTED]
+- [[chunk()]] - `calls` [EXTRACTED]
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[generator()]] - `calls` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[weather.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

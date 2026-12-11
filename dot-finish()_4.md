@@ -12,9 +12,9 @@ tags:
 # .finish()
 
 ## Connections
-- [[dot-clear()_9]] - `calls` [EXTRACTED]
-- [[dot-dispose()_13]] - `calls` [EXTRACTED]
-- [[dot-start()_31]] - `calls` [EXTRACTED]
+- [[dot-clear()_10]] - `calls` [EXTRACTED]
+- [[dot-dispose()_10]] - `calls` [EXTRACTED]
+- [[dot-start()_33]] - `calls` [EXTRACTED]
 - [[dot-step()_7]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 

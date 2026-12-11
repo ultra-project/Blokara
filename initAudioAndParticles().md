@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/index.js"
 type: "code"
-community: "audio.test.js"
+community: "audio/index.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/audio/indexjs
 ---
 
 # initAudioAndParticles()
@@ -19,8 +19,8 @@ tags:
 - [[dot-playTrack()]] - `calls` [INFERRED]
 - [[dot-resume()]] - `calls` [INFERRED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
-- [[dot-start()_32]] - `calls` [INFERRED]
-- [[dot-stop()_31]] - `calls` [INFERRED]
+- [[dot-start()_34]] - `calls` [INFERRED]
+- [[dot-stop()_33]] - `calls` [INFERRED]
 - [[dot-suspend()]] - `calls` [INFERRED]
 - [[Ambience]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[safeLocalStorage()]] - `calls` [EXTRACTED]
 - [[update()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

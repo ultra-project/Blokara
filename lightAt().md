@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nature.js"
 type: "code"
-community: "items.js"
+community: "events.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/eventsjs
 ---
 
 # lightAt()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nature.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "ItemEntity.js"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/ItemEntityjs
 ---
 
 # .rebuildHeld()
@@ -21,4 +21,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

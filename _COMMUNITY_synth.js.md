@@ -1,14 +1,14 @@
 ---
 type: community
-members: 133
+members: 125
 ---
 
 # synth.js
 
-**Members:** 133 nodes
+**Members:** 125 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/audio/synth.js
+- [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -23,7 +23,6 @@ members: 133
 - [[beaconDeactivateSound()]] - code - src/audio/synth.js
 - [[beaconPowerSound()]] - code - src/audio/synth.js
 - [[beaconPulseSound()]] - code - src/audio/synth.js
-- [[bigExplosionSound()]] - code - src/audio/synth.js
 - [[bindSoundEvents()]] - code - src/audio/sounds.js
 - [[brewDripSound()]] - code - src/audio/synth.js
 - [[brewPopSound()]] - code - src/audio/synth.js
@@ -35,7 +34,6 @@ members: 133
 - [[castSound()]] - code - src/audio/synth.js
 - [[chestOpenSound()]] - code - src/audio/synth.js
 - [[chestSlamSound()]] - code - src/audio/synth.js
-- [[clickSound()]] - code - src/audio/synth.js
 - [[cloudBirthSound()]] - code - src/audio/synth.js
 - [[cloudCooSound()]] - code - src/audio/synth.js
 - [[compostFillSound()]] - code - src/audio/synth.js
@@ -48,9 +46,7 @@ members: 133
 - [[curedSound()]] - code - src/audio/synth.js
 - [[curseSound()]] - code - src/audio/synth.js
 - [[dashSound()]] - code - src/audio/synth.js
-- [[deathSound()]] - code - src/audio/synth.js
 - [[disenchantSound()]] - code - src/audio/synth.js
-- [[eatSound()]] - code - src/audio/synth.js
 - [[elytraSound()]] - code - src/audio/synth.js
 - [[emergeSound()]] - code - src/audio/synth.js
 - [[enchantSound()]] - code - src/audio/synth.js
@@ -72,11 +68,9 @@ members: 133
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
-- [[ioannaChimeSound()]] - code - src/audio/synth.js
-- [[ioannaImpactSound()]] - code - src/audio/synth.js
 - [[jellySound()]] - code - src/audio/synth.js
+- [[jumpSound()]] - code - src/audio/synth.js
 - [[laserChargeSound()]] - code - src/audio/synth.js
 - [[laserFireSound()]] - code - src/audio/synth.js
 - [[lepismeSound()]] - code - src/audio/synth.js
@@ -121,10 +115,9 @@ members: 133
 - [[sounds.js]] - code - src/audio/sounds.js
 - [[sporeSound()]] - code - src/audio/synth.js
 - [[steelRing()]] - code - src/audio/synth.js
-- [[sweepOsc()]] - code - src/audio/synth.js
+- [[swingSound()]] - code - src/audio/synth.js
 - [[synth.js]] - code - src/audio/synth.js
 - [[talismanSound()]] - code - src/audio/synth.js
-- [[thwackSound()]] - code - src/audio/synth.js
 - [[tippedHitSound()]] - code - src/audio/synth.js
 - [[tradeSound()]] - code - src/audio/synth.js
 - [[traderBellSound()]] - code - src/audio/synth.js
@@ -135,7 +128,6 @@ members: 133
 - [[vanishSound()]] - code - src/audio/synth.js
 - [[vexSound()]] - code - src/audio/synth.js
 - [[vibrationSound()]] - code - src/audio/synth.js
-- [[whistleNoteSound()]] - code - src/audio/synth.js
 - [[windSound()]] - code - src/audio/synth.js
 - [[witherSound()]] - code - src/audio/synth.js
 - [[workbenchCraftSound()]] - code - src/audio/synth.js
@@ -150,19 +142,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 163 edges to [[_COMMUNITY_rand]]
-- 32 edges to [[_COMMUNITY_portalOpening.js]]
-- 26 edges to [[_COMMUNITY_frissons.js]]
-- 13 edges to [[_COMMUNITY_mobVoices.js]]
-- 13 edges to [[_COMMUNITY_IoannaFX]]
-- 11 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_weatherSounds.js]]
-- 7 edges to [[_COMMUNITY_ioannaPortalOpening.js]]
-- 1 edge to [[_COMMUNITY_PortalOpening]]
+- 165 edges to [[_COMMUNITY_sweepOsc]]
+- 127 edges to [[_COMMUNITY_rand]]
+- 15 edges to [[_COMMUNITY_audio.test.js]]
+- 7 edges to [[_COMMUNITY_audioindex.js]]
+- 1 edge to [[_COMMUNITY_IoannaGenerator.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_ioannaPortalOpening.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 165, connects to 8 communities
-- [[noise()]] - degree 133, connects to 5 communities
-- [[envAD()]] - degree 119, connects to 5 communities
-- [[sweepOsc()]] - degree 113, connects to 4 communities
-- [[envASR()]] - degree 74, connects to 4 communities
+- [[synth.js]] - degree 165, connects to 7 communities
+- [[sounds.js]] - degree 132, connects to 4 communities
+- [[bindSoundEvents()]] - degree 124, connects to 4 communities
+- [[noise()]] - degree 133, connects to 3 communities
+- [[envAD()]] - degree 119, connects to 3 communities

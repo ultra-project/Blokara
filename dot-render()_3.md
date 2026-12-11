@@ -1,20 +1,21 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L129"
+community: "Tutorial"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/Tutorial
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
-- [[ledOn()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_39]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()_4]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

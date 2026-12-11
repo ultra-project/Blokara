@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "airBox"
-location: "L725"
+community: "Blast.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/Blastjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [INFERRED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[rayGrid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/Blastjs

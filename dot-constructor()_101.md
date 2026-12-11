@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Weather"
-location: "L211"
+community: "explosionFX.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

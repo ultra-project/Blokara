@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "CounselGoal"
-location: "L871"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CounselGoal
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CounselGoal
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

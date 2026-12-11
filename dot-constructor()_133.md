@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "hash2D"
-location: "L102"
+community: "audio/index.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

@@ -1,20 +1,18 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L42"
+community: "crafting.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/craftingjs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_16]] - `calls` [EXTRACTED]
-- [[seeded()_6]] - `calls` [EXTRACTED]
+- [[solid()]] - `indirect_call` [INFERRED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

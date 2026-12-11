@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "airBox"
-location: "L918"
+community: "ai-profondeurs.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/ai-profondeursjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

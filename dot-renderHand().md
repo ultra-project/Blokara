@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "frame"
+community: "main.js"
 location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/mainjs
 ---
 
 # .renderHand()
 
 ## Connections
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/mainjs

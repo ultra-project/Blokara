@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L982"
+community: "ai-ioanna.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/ai-ioannajs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_1]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-whistle()]] - `calls` [EXTRACTED]
+- [[DivaGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/ai-ioannajs

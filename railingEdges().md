@@ -1,19 +1,22 @@
 ---
 source_file: "src/world/railing.js"
 type: "code"
-community: "mesher.js"
-location: "L83"
+community: "railing.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/railingjs
 ---
 
 # railingEdges()
 
 ## Connections
-- [[mesher.js]] - `imports` [EXTRACTED]
-- [[pushRailing()]] - `calls` [EXTRACTED]
+- [[cellEdges()]] - `calls` [EXTRACTED]
+- [[isRailing()]] - `calls` [EXTRACTED]
 - [[railing.js]] - `contains` [EXTRACTED]
+- [[rampesEscalier.js]] - `imports` [EXTRACTED]
+- [[strips()]] - `calls` [EXTRACTED]
+- [[withEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/railingjs

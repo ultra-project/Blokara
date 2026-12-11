@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PotionFX"
-location: "L423"
+community: "mannequins.js"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/mannequinsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

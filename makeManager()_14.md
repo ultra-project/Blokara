@@ -1,18 +1,20 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "transport.test.js"
-location: "L44"
+community: "ioanna.test.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/ioannatestjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
+- [[seeded()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/ioannatestjs

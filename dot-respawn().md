@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
+community: "Player"
 location: "L1243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Player
 ---
 
 # .respawn()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-reset()_1]] - `calls` [INFERRED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-restore()]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Player

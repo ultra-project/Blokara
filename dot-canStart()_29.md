@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "ChaseGoal"
-location: "L80"
+community: "ai-profondeurs.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/ai-profondeursjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

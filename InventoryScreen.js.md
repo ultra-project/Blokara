@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/Playerjs
 ---
 
 # InventoryScreen.js
@@ -32,7 +32,7 @@ tags:
 - [[ItemPreview]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[MAX_LEVEL]] - `imports` [EXTRACTED]
-- [[PATTERNS]] - `imports` [EXTRACTED]
+- [[PATTERNS_1]] - `imports` [EXTRACTED]
 - [[PAYMENTS]] - `imports` [EXTRACTED]
 - [[POWERS]] - `imports` [EXTRACTED]
 - [[POWER_PIX]] - `contains` [EXTRACTED]
@@ -122,4 +122,4 @@ tags:
 - [[trimLabel()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

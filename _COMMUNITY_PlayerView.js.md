@@ -8,15 +8,15 @@ members: 57
 **Members:** 57 nodes
 
 ## Members
-- [[dot-constructor()_81]] - code - src/player/weaponAnim.js
-- [[dot-kick()_1]] - code - src/player/weaponAnim.js
+- [[dot-constructor()_73]] - code - src/player/weaponAnim.js
+- [[dot-kick()]] - code - src/player/weaponAnim.js
 - [[dot-sampleSwing()]] - code - src/player/PlayerView.js
 - [[dot-step()_4]] - code - src/player/weaponAnim.js
 - [[BOW3_AIM_Q]] - code - src/player/PlayerView.js
 - [[BOW3_REST_Q]] - code - src/player/PlayerView.js
 - [[BOW_FULL]] - code - src/gameplay/tir.js
 - [[CAM]] - code - src/player/weaponAnim.js
-- [[COLORS_1]] - code - src/player/bowModel.js
+- [[COLORS_2]] - code - src/player/bowModel.js
 - [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
 - [[CROSSBOW_LOAD]] - code - src/gameplay/tir.js
 - [[DRAW_LENGTH]] - code - src/player/bowModel.js
@@ -45,7 +45,7 @@ members: 57
 - [[_v3]] - code - src/player/PlayerView.js
 - [[_v4]] - code - src/player/PlayerView.js
 - [[bowModel.js]] - code - src/player/bowModel.js
-- [[box()_1]] - code - src/player/bowModel.js
+- [[box()_2]] - code - src/player/bowModel.js
 - [[buildBow()]] - code - src/player/bowModel.js
 - [[e1]] - code - src/player/PlayerView.js
 - [[holdTremble()]] - code - src/player/weaponAnim.js
@@ -74,22 +74,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_PlayerView]]
-- 7 edges to [[_COMMUNITY_items.js]]
-- 7 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 21 edges to [[_COMMUNITY_PlayerView]]
+- 9 edges to [[_COMMUNITY_getItem]]
+- 9 edges to [[_COMMUNITY_ItemEntity.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_armorModel.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_transport.test.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 71, connects to 13 communities
+- [[PlayerView.js]] - degree 71, connects to 10 communities
 - [[weaponAnim.test.js]] - degree 19, connects to 2 communities
 - [[weaponAnim.js]] - degree 22, connects to 1 community
 - [[bowModel.js]] - degree 11, connects to 1 community

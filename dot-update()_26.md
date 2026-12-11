@@ -1,24 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "InventoryScreen"
-location: "L859"
+community: "rand"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/rand
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/rand

@@ -1,22 +1,22 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L182"
+community: "WorldMap"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/WorldMap
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [INFERRED]
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-tick()_11]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-drawTarget()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

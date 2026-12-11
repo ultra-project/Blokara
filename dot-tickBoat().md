@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "explosifs.test.js"
+community: "Vehicle.js"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/Vehiclejs
 ---
 
 # .tickBoat()
 
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
-- [[dot-tick()_13]] - `calls` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

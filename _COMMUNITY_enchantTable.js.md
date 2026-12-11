@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # enchantTable.js
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[BURST_TIME]] - code - src/render/enchantTable.js
@@ -14,6 +14,7 @@ members: 28
 - [[OPEN_DISTANCE]] - code - src/render/enchantTable.js
 - [[SCAN_H]] - code - src/render/enchantTable.js
 - [[SCAN_R]] - code - src/render/enchantTable.js
+- [[SHAPE]] - code - src/render/particles.js
 - [[TABLE_TOP]] - code - src/render/enchantTable.js
 - [[bindEnchantTables()]] - code - src/render/enchantTable.js
 - [[bookBox()]] - code - src/render/enchantTable.js
@@ -26,12 +27,13 @@ members: 28
 - [[enchantFX.test.js]] - code - tests/enchantFX.test.js
 - [[enchantTable.js]] - code - src/render/enchantTable.js
 - [[fakeWorld()_7]] - code - tests/enchantFX.test.js
-- [[haloTexture()_2]] - code - src/render/enchantTable.js
+- [[haloTexture()_1]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
+- [[poseEnchantBook()]] - code - src/render/enchantTable.js
 - [[px()_1]] - code - src/render/enchantTable.js
 - [[removeGlint()]] - code - src/render/enchantGlint.js
-- [[seeded()_10]] - code - src/render/enchantTable.js
-- [[setup()_6]] - code - tests/enchantFX.test.js
+- [[seeded()_9]] - code - src/render/enchantTable.js
+- [[setup()_5]] - code - tests/enchantFX.test.js
 - [[shade()_1]] - code - src/render/enchantTable.js
 - [[sharedResources()]] - code - src/render/enchantTable.js
 - [[sigilTexture()]] - code - src/render/enchantTable.js
@@ -45,18 +47,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_EnchantTables]]
-- 5 edges to [[_COMMUNITY_particles.js]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_EnchantTables]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_FLAG]]
 - 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_IoannaGenerator.js]]
+- 1 edge to [[_COMMUNITY_BubbleColumnFX]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_shellBoxes.js]]
+- 1 edge to [[_COMMUNITY_MobArmorFX]]
+- 1 edge to [[_COMMUNITY_bubble-columns.test.js]]
+- 1 edge to [[_COMMUNITY_weaponFX.js]]
+- 1 edge to [[_COMMUNITY_balise.js]]
+- 1 edge to [[_COMMUNITY_passage.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_bannerPatterns.js]]
+- 1 edge to [[_COMMUNITY_mannequins.js]]
+- 1 edge to [[_COMMUNITY_PotionFX]]
+- 1 edge to [[_COMMUNITY_water.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_ioannaPortalOpening.js]]
+- 1 edge to [[_COMMUNITY_TrialFX]]
 
 ## Top bridge nodes
+- [[SHAPE]] - degree 24, connects to 22 communities
 - [[enchantTable.js]] - degree 39, connects to 6 communities
 - [[enchantFX.test.js]] - degree 22, connects to 6 communities
-- [[setup()_6]] - degree 4, connects to 2 communities
+- [[setup()_5]] - degree 4, connects to 2 communities
 - [[sharedResources()]] - degree 9, connects to 1 community
-- [[buildEnchantBook()]] - degree 6, connects to 1 community

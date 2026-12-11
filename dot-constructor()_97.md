@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "discFX.js"
-location: "L128"
+community: "LucineGoal"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

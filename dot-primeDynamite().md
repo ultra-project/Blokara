@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "explosifs.test.js"
+community: "EntityManager"
 location: "L750"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/EntityManager
 ---
 
 # .primeDynamite()
@@ -19,4 +19,4 @@ tags:
 - [[PrimedDynamite]] - `calls` [EXTRACTED]
 - [[buildBlockMesh()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

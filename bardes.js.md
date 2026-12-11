@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "ioanna.test.js"
+community: "bardes.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/bardesjs
 ---
 
 # bardes.js
@@ -23,7 +23,7 @@ tags:
 - [[bardes.test.js]] - `dynamic_import` [EXTRACTED]
 - [[canArmorWolf()]] - `contains` [EXTRACTED]
 - [[canBard()]] - `contains` [EXTRACTED]
-- [[creative()_1]] - `contains` [EXTRACTED]
+- [[creative()]] - `contains` [EXTRACTED]
 - [[dropAt()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

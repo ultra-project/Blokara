@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "hexRgb"
+community: "particles.js"
 location: "L988"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hexRgb
+  - community/particlesjs
 ---
 
 # .arrowEffect()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[hexRgb()]] - `calls` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[hexRgb()_1]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hexRgb
+#graphify/code #graphify/EXTRACTED #community/particlesjs

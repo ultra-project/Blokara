@@ -12,9 +12,9 @@ tags:
 # .enchant()
 
 ## Connections
-- [[dot-note()_1]] - `calls` [EXTRACTED]
+- [[dot-note()]] - `calls` [EXTRACTED]
 - [[dot-syncRigs()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[clamp01()_11]] - `calls` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

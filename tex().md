@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "ShellBoxes"
+community: "shellBoxes.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ShellBoxes
+  - community/shellBoxesjs
 ---
 
 # tex()
@@ -15,4 +15,4 @@ tags:
 - [[dot-lidMaterials()]] - `calls` [EXTRACTED]
 - [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ShellBoxes
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

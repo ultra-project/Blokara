@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "simulation-hooks.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/simulation-hooksjs
 ---
 
 # addCompost()
@@ -18,4 +18,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

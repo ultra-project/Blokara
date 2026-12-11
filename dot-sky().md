@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # .sky()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getSkyLight()]] - `calls` [INFERRED]
 - [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/LightEngine

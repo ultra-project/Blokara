@@ -28,7 +28,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_EliseGenerator]]
 - 3 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
 - [[dot-institutionTower()]] - degree 5, connects to 2 communities

@@ -1,19 +1,26 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "keybinds.js"
-location: "L130"
+community: "PortalOpening"
+location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/PortalOpening
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
 - [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-once()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [INFERRED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

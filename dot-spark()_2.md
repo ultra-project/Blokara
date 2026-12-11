@@ -1,26 +1,23 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "StationAnimations"
-location: "L518"
+community: "PoleSlideFX"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/PoleSlideFX
 ---
 
 # .spark()
 
 ## Connections
-- [[dot-campfireFx()]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
-- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
-- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
-- [[dot-stepCartography()]] - `calls` [EXTRACTED]
-- [[dot-stepFletching()]] - `calls` [EXTRACTED]
-- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
-- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
-- [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_2]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_19]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

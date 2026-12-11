@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "texTile"
-location: "L31"
+community: "EnchantTables"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/EnchantTables
 ---
 
 # clamp01()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [EXTRACTED]
+- [[dot-enchant()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

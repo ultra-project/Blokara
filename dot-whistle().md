@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "DivaGoal"
+community: "ai-ioanna.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DivaGoal
+  - community/ai-ioannajs
 ---
 
 # .whistle()
 
 ## Connections
-- [[dot-tick()_36]] - `calls` [EXTRACTED]
+- [[dot-tick()_10]] - `calls` [EXTRACTED]
 - [[DivaGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DivaGoal
+#graphify/code #graphify/EXTRACTED #community/ai-ioannajs

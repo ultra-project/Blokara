@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "ShellBoxes"
+community: "shellBoxes.js"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ShellBoxes
+  - community/shellBoxesjs
 ---
 
 # .drop()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ShellBoxes
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

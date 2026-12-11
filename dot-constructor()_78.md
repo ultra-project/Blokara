@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "passage.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/passagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/passagejs

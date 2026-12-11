@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L4889"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # animateModel()
@@ -15,7 +15,7 @@ tags:
 - [[dot-actor()]] - `calls` [EXTRACTED]
 - [[dot-loop()]] - `calls` [EXTRACTED]
 - [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[dot-updateElise()_1]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

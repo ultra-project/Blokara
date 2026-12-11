@@ -1,19 +1,23 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "WaterfallFX"
-location: "L15"
+community: "MobArmorFX"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/MobArmorFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[waterfalls.js]] - `contains` [EXTRACTED]
+- [[dot-onBrush()]] - `calls` [EXTRACTED]
+- [[dot-onEquip()]] - `calls` [EXTRACTED]
+- [[dot-onRemove()]] - `calls` [EXTRACTED]
+- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
+- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
+- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
+- [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

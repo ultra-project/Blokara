@@ -1,22 +1,20 @@
 ---
-source_file: "src/storage/SaveFile.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L72"
+community: "ItemEntity.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/ItemEntityjs
 ---
 
 # .init()
 
 ## Connections
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
-- [[dot-fail()]] - `calls` [EXTRACTED]
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-queue()]] - `calls` [EXTRACTED]
-- [[SaveFile]] - `method` [EXTRACTED]
-- [[idb()]] - `calls` [EXTRACTED]
+- [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[guardShaders()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

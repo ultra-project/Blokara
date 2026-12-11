@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/ioannaPortalOpening.js"
 type: "code"
-community: "Goal"
-location: "L52"
+community: "ioannaPortalOpening.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/ioannaPortalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[IoannaOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

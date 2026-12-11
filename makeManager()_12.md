@@ -1,21 +1,20 @@
 ---
-source_file: "tests/creatures-lot6d.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "creatures-lot6d.test.js"
-location: "L24"
+community: "Vitals"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/Vitals
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[clearShots()]] - `calls` [EXTRACTED]
-- [[creatures-lot6d.test.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[makeWorld()_11]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

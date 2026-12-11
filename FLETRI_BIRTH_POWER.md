@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "Mob.js"
 location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/Mobjs
 ---
 
 # FLETRI_BIRTH_POWER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

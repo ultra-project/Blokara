@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "trialFX.js"
-location: "L89"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

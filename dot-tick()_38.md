@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L227"
+community: "ai-profondeurs.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

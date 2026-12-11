@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "explosifs.test.js"
+community: "Vehicle.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/Vehiclejs
 ---
 
 # railHeight()
@@ -16,4 +16,4 @@ tags:
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 - [[railUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

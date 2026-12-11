@@ -49,7 +49,7 @@ tags:
 - [[HURT_TINT]] - `contains` [EXTRACTED]
 - [[HoverGoal]] - `imports` [EXTRACTED]
 - [[IS_LAVA]] - `imports` [EXTRACTED]
-- [[IS_WATER]] - `imports` [EXTRACTED]
+- [[IS_WATER_1]] - `imports` [EXTRACTED]
 - [[IdleLookGoal]] - `imports` [EXTRACTED]
 - [[LaserGoal]] - `imports` [EXTRACTED]
 - [[LookAtPlayerGoal]] - `imports` [EXTRACTED]
@@ -65,7 +65,7 @@ tags:
 - [[ROT_TINT]] - `contains` [EXTRACTED]
 - [[RangedGoal]] - `imports` [EXTRACTED]
 - [[SEAT]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[SONIC_CHARGE]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[SULFUR_KINDS]] - `imports` [EXTRACTED]
@@ -122,7 +122,7 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

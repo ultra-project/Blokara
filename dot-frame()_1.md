@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-start()_7]] - `calls` [EXTRACTED]
+- [[dot-finish()_7]] - `calls` [EXTRACTED]
+- [[dot-start()_37]] - `calls` [EXTRACTED]
 - [[Intro]] - `method` [EXTRACTED]
 - [[easeInOut()]] - `calls` [EXTRACTED]
 - [[introGate()]] - `calls` [EXTRACTED]

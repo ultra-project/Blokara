@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "particles.js"
+community: "shellBoxes.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/shellBoxesjs
 ---
 
 # OPEN_TIME
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

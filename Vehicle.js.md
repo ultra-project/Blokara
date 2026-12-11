@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "explosifs.test.js"
+community: "Vehicle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/Vehiclejs
 ---
 
 # Vehicle.js
@@ -20,18 +20,18 @@ tags:
 - [[CART_MAX]] - `contains` [EXTRACTED]
 - [[CART_PUSH]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
-- [[IS_WATER]] - `imports` [EXTRACTED]
+- [[IS_WATER_1]] - `imports` [EXTRACTED]
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[RAIL_DIRS]] - `contains` [EXTRACTED]
 - [[SLOPE_ACCEL]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[SPECS]] - `contains` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[Vehicle]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildModel()]] - `imports` [EXTRACTED]
-- [[clamp()_2]] - `contains` [EXTRACTED]
+- [[clamp()_3]] - `contains` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

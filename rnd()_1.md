@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ShellBoxes"
-location: "L20"
+community: "EnchantTables"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ShellBoxes
+  - community/EnchantTables
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[dot-update()_9]] - `calls` [EXTRACTED]
-- [[shellBoxes.js]] - `contains` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ShellBoxes
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

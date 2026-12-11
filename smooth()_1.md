@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "introWater.js"
-location: "L41"
+community: "TerrainGenerator"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/TerrainGenerator
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

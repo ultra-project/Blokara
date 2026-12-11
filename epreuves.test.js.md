@@ -1,12 +1,12 @@
 ---
 source_file: "tests/epreuves.test.js"
 type: "code"
-community: "structures/index.js"
+community: "obtention.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/obtentiontestjs
 ---
 
 # epreuves.test.js
@@ -20,7 +20,7 @@ tags:
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
 - [[EXPLORE_NAMES]] - `imports` [EXTRACTED]
 - [[JOB_TRADES]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[SPAWNER]] - `imports` [EXTRACTED]
 - [[TRIAL]] - `imports` [EXTRACTED]
 - [[TRIAL_REGION]] - `imports` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakeEntities()]] - `contains` [EXTRACTED]
+- [[fakeEntities()_1]] - `contains` [EXTRACTED]
 - [[fakePlayer()_2]] - `contains` [EXTRACTED]
 - [[fakeWorld()_3]] - `contains` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[vaultLoot()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

@@ -1,25 +1,21 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L348"
+community: "BannerCloth"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/BannerCloth
 ---
 
 # .build()
 
 ## Connections
-- [[dot-open()_4]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[geometryFrom()]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[glowMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()]] - `calls` [EXTRACTED]
-- [[splitBarrel()]] - `calls` [EXTRACTED]
-- [[splitChest()]] - `calls` [EXTRACTED]
-- [[textures()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
+- [[clothRect()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

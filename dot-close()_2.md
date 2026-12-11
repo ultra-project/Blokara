@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Chat"
-location: "L38"
+community: "WorldMap"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/WorldMap
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_55]] - `calls` [EXTRACTED]
-- [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-constructor()_23]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/WorldMap

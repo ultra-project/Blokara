@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "ioanna.test.js"
+community: "faune.js"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/faunejs
 ---
 
 # tickFaune()
@@ -17,4 +17,4 @@ tags:
 - [[metamorphose()]] - `calls` [EXTRACTED]
 - [[tickPuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

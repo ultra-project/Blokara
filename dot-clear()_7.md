@@ -12,7 +12,7 @@ tags:
 # .clear()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

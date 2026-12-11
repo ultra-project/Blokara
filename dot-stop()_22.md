@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "creatures-lot6d.test.js"
-location: "L141"
+community: "Mob.js"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/Mobjs
 ---
 
 # .stop()
 
 ## Connections
-- [[StumpGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

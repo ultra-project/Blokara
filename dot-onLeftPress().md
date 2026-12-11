@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "masse.js"
+community: ".attackEntity"
 location: "L789"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/massejs
+  - community/attackEntity
 ---
 
 # .onLeftPress()
@@ -17,4 +17,4 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/massejs
+#graphify/code #graphify/EXTRACTED #community/attackEntity

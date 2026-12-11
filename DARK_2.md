@@ -1,12 +1,12 @@
 ---
 source_file: "tests/entity.test.js"
 type: "code"
-community: "Mob.js"
+community: "entity.test.js"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/entitytestjs
 ---
 
 # DARK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

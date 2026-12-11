@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "balise.test.js"
+community: "Player.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/Playerjs
 ---
 
 # num()
@@ -15,4 +15,4 @@ tags:
 - [[balise.test.js]] - `contains` [EXTRACTED]
 - [[buildPyramid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

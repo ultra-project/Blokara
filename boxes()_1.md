@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L37"
+community: "mobilier.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/mobilierjs
 ---
 
 # boxes()
 
 ## Connections
-- [[def()_10]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
+- [[def()_9]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

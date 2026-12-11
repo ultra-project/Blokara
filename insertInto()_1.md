@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "CopperGolemGoal"
+community: "Mob.js"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CopperGolemGoal
+  - community/Mobjs
 ---
 
 # insertInto()
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

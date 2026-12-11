@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Mob.js"
-location: "L83"
+community: "Tutorial"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Tutorial
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
-- [[columnLift()]] - `calls` [EXTRACTED]
-- [[soulColumnDepth()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

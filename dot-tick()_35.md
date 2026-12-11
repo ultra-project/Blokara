@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ConjureGoal"
-location: "L17"
+community: "Mob"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ConjureGoal
+  - community/Mob
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-begin()]] - `calls` [EXTRACTED]
-- [[dot-release()]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-think()]] - `calls` [INFERRED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ConjureGoal
+#graphify/code #graphify/EXTRACTED #community/Mob

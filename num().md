@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-lot6e.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "merveilles.js"
-location: "L27"
+community: "blocks.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/blocksjs
 ---
 
 # num()
 
 ## Connections
-- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

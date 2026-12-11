@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/ioannaFX.js"
 type: "code"
-community: "mannequins.js"
-location: "L220"
+community: "IoannaFX"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/IoannaFX
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-dispose()_9]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[isMannequin()]] - `calls` [EXTRACTED]
+- [[dot-buildKey()]] - `calls` [EXTRACTED]
+- [[dot-inIoanna()_1]] - `calls` [EXTRACTED]
+- [[dot-setFilled()]] - `calls` [EXTRACTED]
+- [[dot-update()_49]] - `calls` [EXTRACTED]
+- [[IoannaFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/IoannaFX

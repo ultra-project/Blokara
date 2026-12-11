@@ -1,17 +1,19 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "PlayerView"
-location: "L318"
+community: "introWater.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/introWaterjs
 ---
 
 # .resize()
 
 ## Connections
-- [[PlayerView]] - `method` [EXTRACTED]
+- [[dot-onResize()]] - `calls` [EXTRACTED]
+- [[dot-show()_5]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

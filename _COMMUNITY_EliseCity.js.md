@@ -40,12 +40,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_hash2D]]
+- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
 - [[EliseCity.js]] - degree 33, connects to 5 communities

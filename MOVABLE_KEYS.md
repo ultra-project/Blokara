@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "crafting.js"
+community: "profondeurs.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/profondeursjs
 ---
 
 # MOVABLE_KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

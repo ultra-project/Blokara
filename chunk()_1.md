@@ -12,7 +12,7 @@ tags:
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
 - [[asie.test.js]] - `contains` [EXTRACTED]
 - [[at()]] - `calls` [EXTRACTED]
 

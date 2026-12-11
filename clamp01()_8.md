@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "TrialFX"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/TrialFX
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[dot-set()_8]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[dot-update()_51]] - `calls` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

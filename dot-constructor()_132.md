@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "hash2D"
-location: "L25"
+community: "audio/index.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "commerce.js"
-location: "L145"
+community: "Preparation"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/Preparation
 ---
 
 # .add()
 
 ## Connections
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-spark()_1]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/Preparation

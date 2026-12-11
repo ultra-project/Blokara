@@ -1,31 +1,30 @@
 ---
 type: community
-members: 36
+members: 34
 ---
 
 # workbenchAnimations.js
 
-**Members:** 36 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[dot-build()_9]] - code - src/render/workbenchAnimations.js
-- [[dot-clear()_9]] - code - src/render/workbenchAnimations.js
-- [[dot-close()_10]] - code - src/render/workbenchAnimations.js
-- [[dot-constructor()_126]] - code - src/render/workbenchAnimations.js
+- [[dot-clear()_10]] - code - src/render/workbenchAnimations.js
+- [[dot-close()_9]] - code - src/render/workbenchAnimations.js
+- [[dot-constructor()_122]] - code - src/render/workbenchAnimations.js
 - [[dot-count()_9]] - code - src/render/workbenchAnimations.js
 - [[dot-craft()]] - code - src/render/workbenchAnimations.js
-- [[dot-dispose()_13]] - code - src/render/workbenchAnimations.js
+- [[dot-dispose()_10]] - code - src/render/workbenchAnimations.js
 - [[dot-finish()_4]] - code - src/render/workbenchAnimations.js
 - [[dot-hit()_1]] - code - src/render/workbenchAnimations.js
 - [[dot-light()_4]] - code - src/render/workbenchAnimations.js
 - [[dot-near()_8]] - code - src/render/workbenchAnimations.js
-- [[dot-open()_10]] - code - src/render/workbenchAnimations.js
+- [[dot-open()_9]] - code - src/render/workbenchAnimations.js
 - [[dot-pop()]] - code - src/render/workbenchAnimations.js
-- [[dot-pose()_2]] - code - src/render/workbenchAnimations.js
-- [[dot-start()_31]] - code - src/render/workbenchAnimations.js
+- [[dot-pose()_3]] - code - src/render/workbenchAnimations.js
+- [[dot-start()_33]] - code - src/render/workbenchAnimations.js
 - [[dot-step()_7]] - code - src/render/workbenchAnimations.js
-- [[dot-update()_42]] - code - src/render/workbenchAnimations.js
-- [[dot-warmObjects()_9]] - code - src/render/workbenchAnimations.js
+- [[dot-update()_41]] - code - src/render/workbenchAnimations.js
+- [[dot-warmObjects()_11]] - code - src/render/workbenchAnimations.js
 - [[HIT_AT]] - code - src/render/workbenchAnimations.js
 - [[MAX_SHOWN]] - code - src/render/workbenchAnimations.js
 - [[MAX_STRIKES]] - code - src/render/workbenchAnimations.js
@@ -40,7 +39,6 @@ members: 36
 - [[hammerBoxes()]] - code - src/render/workbenchAnimations.js
 - [[hammerFrame()]] - code - src/render/workbenchAnimations.js
 - [[isWorkbench()]] - code - src/render/workbenchAnimations.js
-- [[meshOne()_3]] - code - src/render/workbenchAnimations.js
 - [[splitWorkbench()]] - code - src/render/workbenchAnimations.js
 - [[timeline()]] - code - src/render/workbenchAnimations.js
 - [[workbenchAnimations.js]] - code - src/render/workbenchAnimations.js
@@ -53,24 +51,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_buildChunkMesh]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_heldItem.js]]
-- 3 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 3 edges to [[_COMMUNITY_particles.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_ItemEntity.js]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_StationAnimations]]
-- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_TreeFalls]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_enchantTable.js]]
 
 ## Top bridge nodes
-- [[workbenchAnimations.js]] - degree 39, connects to 13 communities
-- [[dot-build()_9]] - degree 9, connects to 3 communities
-- [[WorkbenchAnimations]] - degree 21, connects to 2 communities
+- [[workbenchAnimations.js]] - degree 39, connects to 12 communities
+- [[WorkbenchAnimations]] - degree 21, connects to 3 communities
+- [[splitWorkbench()]] - degree 5, connects to 2 communities
+- [[dot-start()_33]] - degree 7, connects to 1 community
 - [[dot-step()_7]] - degree 7, connects to 1 community
-- [[splitWorkbench()]] - degree 5, connects to 1 community

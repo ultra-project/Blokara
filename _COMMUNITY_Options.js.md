@@ -1,16 +1,16 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Options.js
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[dot-build()_10]] - code - src/ui/Options.js
 - [[dot-close()_11]] - code - src/ui/Options.js
-- [[dot-constructor()_156]] - code - src/ui/Options.js
+- [[dot-constructor()_154]] - code - src/ui/Options.js
 - [[dot-importFile()]] - code - src/ui/Options.js
 - [[dot-isOpen()_9]] - code - src/ui/Options.js
 - [[dot-keysHtml()]] - code - src/ui/Options.js
@@ -22,6 +22,7 @@ members: 24
 - [[dot-set()_10]] - code - src/ui/Options.js
 - [[dot-slider()]] - code - src/ui/Options.js
 - [[dot-toggle()]] - code - src/ui/Options.js
+- [[DEFAULT_OPTIONS]] - code - src/ui/Options.js
 - [[DIFFICULTIES_1]] - code - src/ui/Options.js
 - [[FORMATS]] - code - src/ui/Options.js
 - [[Options]] - code - src/ui/Options.js
@@ -45,12 +46,12 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_keybinds.js]]
 - 2 edges to [[_COMMUNITY_Keybinds]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_frissons.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_frissons.js]]
 
 ## Top bridge nodes
 - [[Options.js]] - degree 22, connects to 6 communities
 - [[Options]] - degree 16, connects to 1 community
 - [[dot-build()_10]] - degree 12, connects to 1 community
-- [[dot-constructor()_156]] - degree 10, connects to 1 community
+- [[dot-constructor()_154]] - degree 10, connects to 1 community
 - [[dot-onCaptureKey()]] - degree 4, connects to 1 community

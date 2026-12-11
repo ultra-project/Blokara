@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "Throwables"
-location: "L43"
+community: "FLAG"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/FLAG
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/FLAG

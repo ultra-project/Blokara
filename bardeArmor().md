@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "ioanna.test.js"
+community: "bardes.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/bardesjs
 ---
 
 # bardeArmor()
@@ -16,4 +16,4 @@ tags:
 - [[bardes.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

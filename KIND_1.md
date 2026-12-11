@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "commerce.js"
-location: "L68"
+community: "simulation-hooks.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/simulation-hooksjs
 ---
 
 # KIND
 
 ## Connections
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

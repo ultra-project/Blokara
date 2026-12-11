@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "withState"
+community: "voltite-machines.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltite-machinesjs
 ---
 
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[dot-name()]] - `indirect_call` [INFERRED]
 - [[B()_5]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `contains` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
-- [[DIRS6_1]] - `imports` [EXTRACTED]
+- [[DIRS6]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[DISPENSE_ACTIONS]] - `contains` [EXTRACTED]
 - [[GROWABLE]] - `contains` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[containerAt()]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()_6]] - `contains` [EXTRACTED]
+- [[def()_7]] - `contains` [EXTRACTED]
 - [[dispense()]] - `contains` [EXTRACTED]
 - [[emitPower()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
@@ -76,10 +76,10 @@ tags:
 - [[neighbor()]] - `imports` [EXTRACTED]
 - [[now()_1]] - `contains` [EXTRACTED]
 - [[onVoltiteFrame()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `imports` [EXTRACTED]
+- [[one()_3]] - `imports` [EXTRACTED]
 - [[openTrapped]] - `contains` [EXTRACTED]
 - [[placeLiquid()]] - `contains` [EXTRACTED]
-- [[posKey()]] - `contains` [EXTRACTED]
+- [[posKey()_1]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[powerFrom()]] - `imports` [EXTRACTED]
 - [[pressPlate()]] - `imports` [EXTRACTED]
@@ -106,4 +106,4 @@ tags:
 - [[wakeHooks()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

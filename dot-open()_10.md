@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L179"
+community: "attelage.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/attelagejs
 ---
 
 # .open()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[isWorkbench()]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

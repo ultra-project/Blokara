@@ -1,17 +1,24 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "DivaGoal"
-location: "L21"
+community: "Mob"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DivaGoal
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DivaGoal
+#graphify/code #graphify/EXTRACTED #community/Mob

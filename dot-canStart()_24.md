@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "airBox"
-location: "L726"
+community: "StriderGoal"
+location: "L830"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/StriderGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

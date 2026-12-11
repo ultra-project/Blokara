@@ -12,7 +12,7 @@ tags:
 # fuseLook()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [EXTRACTED]
+- [[dot-render()]] - `calls` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "crafting.js"
+community: "profondeurs.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/profondeursjs
 ---
 
 # specials.js
@@ -20,7 +20,7 @@ tags:
 - [[MOVABLE_KEYS]] - `contains` [EXTRACTED]
 - [[MOVE_CHANCE]] - `contains` [EXTRACTED]
 - [[SEEDS]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[specialTick()]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

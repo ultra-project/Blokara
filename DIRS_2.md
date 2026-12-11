@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "src/world/railing.js"
 type: "code"
-community: "citadelle.js"
-location: "L19"
+community: "railing.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/railingjs
 ---
 
 # DIRS
 
 ## Connections
-- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[railing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/railingjs

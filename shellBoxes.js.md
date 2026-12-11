@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "particles.js"
+community: "shellBoxes.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/shellBoxesjs
 ---
 
 # shellBoxes.js
@@ -21,15 +21,15 @@ tags:
 - [[bindShellBoxes()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[easeIn()]] - `contains` [EXTRACTED]
-- [[easeOutBack()]] - `contains` [EXTRACTED]
+- [[easeOutBack()_1]] - `contains` [EXTRACTED]
 - [[isBox()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[shellPixel()]] - `imports` [EXTRACTED]
 - [[tex()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

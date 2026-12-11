@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "ioanna.test.js"
+community: "bardes.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/bardesjs
 ---
 
 # give()
 
 ## Connections
 - [[bardes.js]] - `contains` [EXTRACTED]
-- [[creative()_1]] - `calls` [EXTRACTED]
+- [[creative()]] - `calls` [EXTRACTED]
 - [[dropAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

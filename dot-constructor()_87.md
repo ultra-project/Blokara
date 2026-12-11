@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "commerce.js"
-location: "L79"
+community: "ai-profondeurs.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[shadedCube()]] - `calls` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

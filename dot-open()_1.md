@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "ShellBoxes"
+community: "shellBoxes.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ShellBoxes
+  - community/shellBoxesjs
 ---
 
 # .open()
@@ -18,4 +18,4 @@ tags:
 - [[isBox()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ShellBoxes
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

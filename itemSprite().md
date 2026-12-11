@@ -21,10 +21,10 @@ tags:
 - [[blob()_1]] - `calls` [EXTRACTED]
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[hashPix()]] - `calls` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[leafBlade()_1]] - `calls` [EXTRACTED]
-- [[rng()_6]] - `calls` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]
 - [[strHash()]] - `calls` [EXTRACTED]
 

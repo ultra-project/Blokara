@@ -12,7 +12,7 @@ tags:
 # achievements.js
 
 ## Connections
-- [[ACHIEVEMENTS_1]] - `contains` [EXTRACTED]
+- [[ACHIEVEMENTS_2]] - `contains` [EXTRACTED]
 - [[ACH_BY_ID]] - `contains` [EXTRACTED]
 - [[ACH_CATEGORIES]] - `contains` [EXTRACTED]
 - [[Achievements]] - `contains` [EXTRACTED]

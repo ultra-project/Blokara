@@ -1,24 +1,21 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: ".damage"
-location: "L35"
+community: "explosionFX.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/explosionFXjs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-restore()]] - `calls` [INFERRED]
-- [[dot-spawnDrop()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[maxStack()]] - `calls` [EXTRACTED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

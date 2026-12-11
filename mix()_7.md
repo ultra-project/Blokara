@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()_2]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[hex()_3]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

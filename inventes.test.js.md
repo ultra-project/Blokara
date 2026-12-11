@@ -1,12 +1,12 @@
 ---
 source_file: "tests/inventes.test.js"
 type: "code"
-community: "items.js"
+community: "blocs.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/blocsjs
 ---
 
 # inventes.test.js
@@ -26,11 +26,11 @@ tags:
 - [[blocs.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g()]] - `contains` [EXTRACTED]
+- [[g()_3]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[memoryWorld()]] - `contains` [EXTRACTED]
+- [[memoryWorld()_2]] - `contains` [EXTRACTED]
 - [[phareActive()]] - `imports` [EXTRACTED]
 - [[phareTick()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/blocsjs

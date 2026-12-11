@@ -10,16 +10,16 @@ members: 21
 ## Members
 - [[dot-attach()]] - code - src/entity/Arrow.js
 - [[dot-attach()_1]] - code - src/entity/Fireball.js
-- [[dot-constructor()]] - code - src/entity/Arrow.js
-- [[dot-constructor()_1]] - code - src/entity/Fireball.js
+- [[dot-constructor()_4]] - code - src/entity/Arrow.js
+- [[dot-constructor()_5]] - code - src/entity/Fireball.js
 - [[dot-deflect()]] - code - src/entity/Fireball.js
 - [[dot-detach()]] - code - src/entity/Arrow.js
 - [[dot-detach()_1]] - code - src/entity/Fireball.js
 - [[dot-dispenseArrow()]] - code - src/entity/EntityManager.js
 - [[dot-impact()]] - code - src/entity/Fireball.js
 - [[dot-radius()]] - code - src/entity/Fireball.js
-- [[dot-render()]] - code - src/entity/Arrow.js
-- [[dot-render()_1]] - code - src/entity/Fireball.js
+- [[dot-render()_1]] - code - src/entity/Arrow.js
+- [[dot-render()_2]] - code - src/entity/Fireball.js
 - [[dot-shootArrow()]] - code - src/entity/EntityManager.js
 - [[dot-shootFireball()]] - code - src/entity/EntityManager.js
 - [[dot-shootPlayerArrow()]] - code - src/entity/EntityManager.js
@@ -38,12 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_EntityManager.js]]
-- 6 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
+- 10 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_EntityManager]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[Fireball]] - degree 13, connects to 3 communities
+- [[Fireball]] - degree 13, connects to 2 communities
 - [[Arrow]] - degree 10, connects to 2 communities
 - [[aimArrow()]] - degree 3, connects to 2 communities
 - [[aimFireball()]] - degree 3, connects to 2 communities

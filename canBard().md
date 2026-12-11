@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "ioanna.test.js"
+community: "bardes.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/bardesjs
 ---
 
 # canBard()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bardes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

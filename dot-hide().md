@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/LoadingScreen.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "introWater.js"
-location: "L70"
+community: "ItemEntity.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/ItemEntityjs
 ---
 
 # .hide()
 
 ## Connections
-- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

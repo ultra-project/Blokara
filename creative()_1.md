@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/bardes.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "ioanna.test.js"
-location: "L54"
+community: "merveilles.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ioannatestjs
+  - community/merveillesjs
 ---
 
 # creative()
 
 ## Connections
-- [[bardes.js]] - `contains` [EXTRACTED]
-- [[give()]] - `calls` [EXTRACTED]
+- [[consume()_1]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ioannatestjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

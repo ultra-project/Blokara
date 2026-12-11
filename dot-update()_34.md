@@ -1,20 +1,21 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "Weather"
-location: "L107"
+community: "mannequins.js"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/mannequinsjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
-- [[run()_14]] - `calls` [INFERRED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

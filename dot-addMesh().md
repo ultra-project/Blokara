@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-beam()]] - `calls` [EXTRACTED]
-- [[dot-column()]] - `calls` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
 - [[dot-flash()]] - `calls` [EXTRACTED]
-- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[dot-ring()_1]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IoannaFX

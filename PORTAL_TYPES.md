@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "nether-behaviors.js"
+community: "portal.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether-behaviorsjs
+  - community/portaljs
 ---
 
 # PORTAL_TYPES
@@ -18,4 +18,4 @@ tags:
 - [[portal.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

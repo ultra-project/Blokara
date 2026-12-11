@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "CopperGolemGoal"
+community: "Mob.js"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CopperGolemGoal
+  - community/Mobjs
 ---
 
 # chestsAround()
@@ -15,4 +15,4 @@ tags:
 - [[dot-plan()]] - `calls` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

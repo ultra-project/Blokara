@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "balise.js"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/balisejs
 ---
 
 # refreshBeacon()
@@ -20,4 +20,4 @@ tags:
 - [[pyramidLevel()]] - `calls` [EXTRACTED]
 - [[tickBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

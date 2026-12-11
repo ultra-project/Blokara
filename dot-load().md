@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-allow()]] - `calls` [EXTRACTED]
 - [[dot-choose()]] - `calls` [EXTRACTED]
-- [[dot-emit()_1]] - `calls` [EXTRACTED]
-- [[dot-init()_1]] - `calls` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-init()]] - `calls` [EXTRACTED]
 - [[SaveFile]] - `method` [EXTRACTED]
 - [[mergeIntoBrowser()]] - `calls` [EXTRACTED]
 

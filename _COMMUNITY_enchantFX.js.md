@@ -1,19 +1,20 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # enchantFX.js
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
+- [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
 - [[build()]] - code - src/ui/enchantFX.js
 - [[drawGlyph()]] - code - src/ui/enchantFX.js
 - [[enchantBurstUI()]] - code - src/ui/enchantFX.js
 - [[enchantFX.js]] - code - src/ui/enchantFX.js
 - [[offerRunes()]] - code - src/ui/enchantFX.js
-- [[rng()_5]] - code - src/ui/enchantFX.js
+- [[rng()_2]] - code - src/ui/enchantFX.js
 - [[runeSheetURL()]] - code - src/ui/enchantFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -24,10 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_enchanting.js]]
+- 5 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[enchantBurstUI()]] - degree 4, connects to 2 communities
+- [[dot-clickEnchant()]] - degree 6, connects to 3 communities
 - [[offerRunes()]] - degree 4, connects to 2 communities
 - [[enchantFX.js]] - degree 7, connects to 1 community
+- [[enchantBurstUI()]] - degree 4, connects to 1 community

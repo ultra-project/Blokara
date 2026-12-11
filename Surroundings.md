@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "mobVoices.js"
+community: "audio.test.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobVoicesjs
+  - community/audiotestjs
 ---
 
 # Surroundings
 
 ## Connections
-- [[dot-constructor()_147]] - `method` [EXTRACTED]
-- [[dot-scan()_6]] - `method` [EXTRACTED]
-- [[dot-update()_53]] - `method` [EXTRACTED]
+- [[dot-constructor()_94]] - `method` [EXTRACTED]
+- [[dot-scan()_3]] - `method` [EXTRACTED]
+- [[dot-update()_29]] - `method` [EXTRACTED]
 - [[dot-updateContext()]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobVoicesjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

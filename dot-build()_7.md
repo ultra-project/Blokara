@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Weather"
-location: "L241"
+community: "rand"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/rand
 ---
 
 # .build()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[patterBuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/rand

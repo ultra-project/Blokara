@@ -1,17 +1,17 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "items.js"
-location: "L14"
+community: "cartes-exploration.test.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/cartes-explorationtestjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/cartes-explorationtestjs

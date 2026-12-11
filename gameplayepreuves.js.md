@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "crafting.js"
+community: "obtention.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/obtentiontestjs
 ---
 
 # gameplay/epreuves.js
@@ -16,7 +16,7 @@ tags:
 - [[DUNGEON_MOBS]] - `contains` [EXTRACTED]
 - [[FULL()]] - `indirect_call` [INFERRED]
 - [[LIVE]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[SPAWNER]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[TRIAL]] - `contains` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[h()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_7]] - `contains` [EXTRACTED]
+- [[key()_5]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[vaultLoot()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

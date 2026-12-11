@@ -1,18 +1,17 @@
 ---
-source_file: "tests/portal.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "portalOpening.test.js"
-location: "L9"
+community: "blocks.js"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningtestjs
+  - community/blocksjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[neighborChanged()]] - `calls` [EXTRACTED]
-- [[portal.test.js]] - `contains` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

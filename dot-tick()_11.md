@@ -1,41 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L208"
+community: "FletriGoal"
+location: "L406"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/explosifstestjs
+  - graphify/EXTRACTED
+  - community/FletriGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-computePaths()]] - `calls` [EXTRACTED]
-- [[dot-onDeath()]] - `calls` [EXTRACTED]
-- [[dot-separate()]] - `calls` [EXTRACTED]
-- [[dot-sweep()]] - `calls` [EXTRACTED]
-- [[dot-tick()_13]] - `calls` [INFERRED]
-- [[dot-tick()_12]] - `calls` [INFERRED]
-- [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[dot-updateItems()]] - `calls` [EXTRACTED]
-- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
-- [[dot-updateWither()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[carryItems()]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [INFERRED]
-- [[run()]] - `calls` [INFERRED]
-- [[run()_5]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[run()_6]] - `calls` [INFERRED]
-- [[run()_7]] - `calls` [INFERRED]
-- [[run()_8]] - `calls` [INFERRED]
-- [[run()_9]] - `calls` [INFERRED]
-- [[run()_10]] - `calls` [INFERRED]
-- [[run()_15]] - `calls` [INFERRED]
-- [[specialTick()]] - `calls` [EXTRACTED]
-- [[ticks()]] - `calls` [INFERRED]
-- [[ticks()_1]] - `calls` [INFERRED]
+- [[dot-shoot()]] - `calls` [EXTRACTED]
+- [[dot-sideTarget()]] - `calls` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/FletriGoal

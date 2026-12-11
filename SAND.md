@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bubbleColumns.js"
 type: "code"
-community: "bubble-columns.test.js"
+community: "BubbleColumnFX"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bubble-columnstestjs
+  - community/BubbleColumnFX
 ---
 
 # SAND
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[renderbubbleColumns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bubble-columnstestjs
+#graphify/code #graphify/EXTRACTED #community/BubbleColumnFX

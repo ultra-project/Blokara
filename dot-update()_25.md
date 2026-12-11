@@ -1,20 +1,31 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "passage.js"
-location: "L227"
+community: "rand"
+location: "L255"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/passagejs
+  - graphify/INFERRED
+  - community/rand
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[dot-around3D()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[birdSong()]] - `indirect_call` [INFERRED]
+- [[bloopSound()]] - `indirect_call` [INFERRED]
+- [[bubblesSound()]] - `indirect_call` [INFERRED]
+- [[caveWhisper()]] - `indirect_call` [INFERRED]
+- [[columnSound()]] - `indirect_call` [INFERRED]
+- [[cricketSound()]] - `indirect_call` [INFERRED]
+- [[dripSound()]] - `indirect_call` [INFERRED]
+- [[fireSound()]] - `indirect_call` [INFERRED]
+- [[lavaSound()]] - `indirect_call` [INFERRED]
+- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `indirect_call` [INFERRED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/INFERRED #community/rand

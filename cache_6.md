@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/render/ioannaVoxels.js"
 type: "code"
-community: "models.js"
-location: "L4735"
+community: "ioannaVoxels.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/ioannaVoxelsjs
 ---
 
 # cache
 
 ## Connections
-- [[models.js]] - `contains` [EXTRACTED]
+- [[ioannaVoxels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/ioannaVoxelsjs

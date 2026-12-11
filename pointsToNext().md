@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add()]] - `calls` [EXTRACTED]
 - [[dot-progress()]] - `calls` [EXTRACTED]
-- [[dot-restore()_2]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
 - [[dot-spend()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[totalForLevel()]] - `calls` [EXTRACTED]

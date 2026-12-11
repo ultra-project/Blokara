@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "airBox"
-location: "L13"
+community: "Blast.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/Blastjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/Blastjs

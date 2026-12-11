@@ -12,7 +12,7 @@ tags:
 # .onSummon()
 
 ## Connections
-- [[dot-column()]] - `calls` [EXTRACTED]
+- [[dot-column()_1]] - `calls` [EXTRACTED]
 - [[dot-sound()]] - `calls` [EXTRACTED]
 - [[IoannaFX]] - `method` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]

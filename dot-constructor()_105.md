@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L62"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

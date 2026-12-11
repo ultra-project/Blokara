@@ -2,7 +2,7 @@
 source_file: "src/world/railing.js"
 type: "code"
 community: "railing.js"
-location: "L85"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # slopeStair()
 
 ## Connections
+- [[cellEdges()]] - `calls` [EXTRACTED]
 - [[perpendicular()]] - `calls` [EXTRACTED]
 - [[railing.js]] - `contains` [EXTRACTED]
 - [[railingShape()]] - `calls` [EXTRACTED]

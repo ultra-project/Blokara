@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/offline.js"
 type: "code"
-community: "rand"
+community: "sweepOsc"
 location: "L1"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/rand
+  - community/sweepOsc
 ---
 
 # offline.js
@@ -58,4 +58,4 @@ tags:
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[thwackSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/rand
+#graphify/code #graphify/INFERRED #community/sweepOsc

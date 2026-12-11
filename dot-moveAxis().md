@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Mob.js"
+community: "Body"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Body
 ---
 
 # .moveAxis()
 
 ## Connections
 - [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Body

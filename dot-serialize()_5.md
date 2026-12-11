@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "explosifs.test.js"
-location: "L364"
+community: "WeatherState"
+location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosifstestjs
+  - community/WeatherState
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosifstestjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

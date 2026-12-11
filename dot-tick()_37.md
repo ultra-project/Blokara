@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "ai-profondeurs.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

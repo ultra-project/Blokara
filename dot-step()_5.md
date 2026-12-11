@@ -12,8 +12,8 @@ tags:
 # .step()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
 - [[dot-stepAlembic()]] - `calls` [EXTRACTED]
 - [[dot-stepAnvil()]] - `calls` [EXTRACTED]
 - [[dot-stepBell()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[dot-stepSmithing()]] - `calls` [EXTRACTED]
 - [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
 - [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

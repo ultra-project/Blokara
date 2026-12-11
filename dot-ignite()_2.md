@@ -12,13 +12,13 @@ tags:
 # .ignite()
 
 ## Connections
-- [[dot-update()_54]] - `calls` [EXTRACTED]
+- [[dot-update()_55]] - `calls` [EXTRACTED]
 - [[IoannaOpening]] - `method` [EXTRACTED]
 - [[igniteTime()]] - `calls` [EXTRACTED]
 - [[ioannaChimeSound()]] - `indirect_call` [INFERRED]
-- [[phase()_2]] - `calls` [EXTRACTED]
-- [[rnd()_17]] - `calls` [EXTRACTED]
-- [[smooth()_9]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
+- [[rnd()_18]] - `calls` [EXTRACTED]
+- [[smooth()_8]] - `calls` [EXTRACTED]
 - [[whistleNoteSound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ioannaPortalOpeningjs

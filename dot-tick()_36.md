@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-ioanna.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "DivaGoal"
-location: "L31"
+community: "ai-profondeurs.js"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DivaGoal
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-whistle()]] - `calls` [EXTRACTED]
-- [[DivaGoal]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DivaGoal
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

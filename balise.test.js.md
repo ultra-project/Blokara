@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "balise.test.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/Playerjs
 ---
 
 # balise.test.js
@@ -36,8 +36,8 @@ tags:
 - [[hasteFactor()]] - `imports` [EXTRACTED]
 - [[jumpFactor()]] - `imports` [EXTRACTED]
 - [[litBeacons()]] - `imports` [EXTRACTED]
-- [[makePlayer()_2]] - `contains` [EXTRACTED]
-- [[makeWorld()_23]] - `contains` [EXTRACTED]
+- [[makePlayer()_1]] - `contains` [EXTRACTED]
+- [[makeWorld()_13]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[num()_4]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[validChoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

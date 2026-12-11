@@ -2,7 +2,7 @@
 source_file: "src/world/railing.js"
 type: "code"
 community: "mesher.js"
-location: "L61"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED

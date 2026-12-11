@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 35
 ---
 
 # drawBlockIcon
 
-**Members:** 33 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[CHEST_KINDS()]] - code - src/items/icons.js
@@ -30,6 +30,7 @@ members: 33
 - [[drawShellIcon()]] - code - src/items/icons.js
 - [[drawSprite()]] - code - src/items/icons.js
 - [[drawTorch()]] - code - src/items/icons.js
+- [[drawWorkbenchIcon()]] - code - src/items/icons.js
 - [[dynamitePixel()]] - code - src/items/icons.js
 - [[facePx()]] - code - src/items/icons.js
 - [[fillFace()]] - code - src/items/icons.js
@@ -41,6 +42,7 @@ members: 33
 - [[shellPixel()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
 - [[texPixelA()]] - code - src/world/blockTextures.js
+- [[workbenchPixel()]] - code - src/items/icons.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,27 +52,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_itemsicons.js]]
-- 4 edges to [[_COMMUNITY_drawStationIcon]]
+- 37 edges to [[_COMMUNITY_itemsicons.js]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_mesher.js]]
 - 4 edges to [[_COMMUNITY_spritePixels]]
-- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 3 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_shellBoxes.js]]
 - 2 edges to [[_COMMUNITY_texTile]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_ShellBoxes]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_explosiveTexture.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_mannequin.test.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes
-- [[drawBlockIcon()]] - degree 18, connects to 6 communities
-- [[hashPix()]] - degree 14, connects to 4 communities
-- [[drawIcon()]] - degree 12, connects to 4 communities
-- [[shellPixel()]] - degree 6, connects to 4 communities
+- [[drawBlockIcon()]] - degree 18, connects to 5 communities
+- [[drawIcon()]] - degree 12, connects to 5 communities
+- [[hashPix()]] - degree 14, connects to 3 communities
 - [[blockPixel()]] - degree 9, connects to 3 communities
+- [[drawWorkbenchIcon()]] - degree 8, connects to 3 communities

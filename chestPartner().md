@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: ".damage"
-location: "L1235"
+community: "isLiquid"
+location: "L1236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/isLiquid
 ---
 
 # chestPartner()
@@ -19,4 +19,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/isLiquid

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L15"
+community: "asie.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/asietestjs
 ---
 
 # cache
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/asietestjs

@@ -18,7 +18,7 @@ members: 18
 - [[border()]] - code - src/items/armorTrims.js
 - [[buildWings()]] - code - src/player/armorModel.js
 - [[grainTexture()]] - code - src/player/armorModel.js
-- [[hash()]] - code - src/items/armorTrims.js
+- [[hash()_5]] - code - src/items/armorTrims.js
 - [[setWings()]] - code - src/player/armorModel.js
 - [[trimLabel()]] - code - src/items/armorTrims.js
 - [[trimMaterial()]] - code - src/player/armorModel.js
@@ -35,21 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
 - 4 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_PlayerView]]
 - 3 edges to [[_COMMUNITY_mannequins.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 3 edges to [[_COMMUNITY_stations.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_mannequin.test.js]]
 
 ## Top bridge nodes
 - [[armorModel.js]] - degree 24, connects to 7 communities
-- [[applyArmor()]] - degree 13, connects to 6 communities
-- [[armorTrims.js]] - degree 13, connects to 4 communities
+- [[applyArmor()]] - degree 13, connects to 5 communities
+- [[armorTrims.js]] - degree 13, connects to 3 communities
 - [[setWings()]] - degree 4, connects to 2 communities
 - [[TRIM_MATERIALS]] - degree 4, connects to 2 communities

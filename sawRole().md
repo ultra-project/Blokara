@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L1307"
+community: "mesher.js"
+location: "L1308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/mesherjs
 ---
 
 # sawRole()
@@ -18,4 +18,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushWorkbench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/ioanna.test.js"
 type: "code"
-community: "passage.js"
-location: "L44"
+community: "entity.test.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/entitytestjs
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[dot-tick()_56]] - `calls` [INFERRED]
+- [[ioanna.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

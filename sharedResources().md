@@ -12,12 +12,12 @@ tags:
 # sharedResources()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[buildEnchantBook()]] - `calls` [EXTRACTED]
 - [[coverTexture()]] - `indirect_call` [INFERRED]
 - [[edgeTexture()]] - `indirect_call` [INFERRED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[haloTexture()_2]] - `indirect_call` [INFERRED]
+- [[haloTexture()_1]] - `indirect_call` [INFERRED]
 - [[pageTexture()]] - `indirect_call` [INFERRED]
 - [[sigilTexture()]] - `indirect_call` [INFERRED]
 - [[waveTexture()]] - `indirect_call` [INFERRED]

@@ -2,7 +2,7 @@
 source_file: "src/world/railing.js"
 type: "code"
 community: "railing.js"
-location: "L79"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # perpendicular()
 
 ## Connections
+- [[cellEdges()]] - `calls` [EXTRACTED]
 - [[railing.js]] - `contains` [EXTRACTED]
 - [[slopeStair()]] - `calls` [EXTRACTED]
 

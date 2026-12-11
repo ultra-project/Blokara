@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "airBox"
-location: "L19"
+community: "Mob.js"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/Mobjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/Mobjs

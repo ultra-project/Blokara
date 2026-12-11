@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "Fireball"
-location: "L28"
+community: "commands.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/commandsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/commandsjs

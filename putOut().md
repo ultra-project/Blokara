@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "fire.js"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/firejs
 ---
 
 # putOut()
@@ -17,4 +17,4 @@ tags:
 - [[fireTick()]] - `calls` [EXTRACTED]
 - [[posKey()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

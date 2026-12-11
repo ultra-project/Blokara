@@ -20,7 +20,7 @@ members: 13
 - [[explosiveTexture.js]] - code - src/items/explosiveTexture.js
 - [[fract()]] - code - src/items/explosiveTexture.js
 - [[hash2()]] - code - src/items/explosiveTexture.js
-- [[mul()_1]] - code - src/items/explosiveTexture.js
+- [[mul()_2]] - code - src/items/explosiveTexture.js
 
 ## Live Query (requires Dataview plugin)
 

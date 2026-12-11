@@ -12,7 +12,7 @@ tags:
 # isStem()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[growLyrette()]] - `calls` [EXTRACTED]
 - [[lyretteHolds()]] - `calls` [EXTRACTED]
 - [[passage.js]] - `contains` [EXTRACTED]

@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "withState"
-location: "L198"
+community: "merveilles.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/merveillesjs
 ---
 
 # DIRS6
 
 ## Connections
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
-- [[voltite.js]] - `imports` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "Hud.js"
-location: "L5"
+community: "PoleSlideFX"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/PoleSlideFX
 ---
 
 # lerp()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[mix()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_56]] - `calls` [EXTRACTED]
+- [[heatColor()_1]] - `calls` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

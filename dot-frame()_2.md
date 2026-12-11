@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-puff()_1]] - `calls` [EXTRACTED]
-- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-show()_5]] - `calls` [EXTRACTED]
 - [[dot-sprite()]] - `calls` [EXTRACTED]
 - [[LoadingScreen]] - `method` [EXTRACTED]
 - [[dropOffset()]] - `calls` [EXTRACTED]
 - [[project()]] - `calls` [EXTRACTED]
-- [[rng()_4]] - `calls` [EXTRACTED]
+- [[rng()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

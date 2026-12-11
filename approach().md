@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Weather"
+community: "weather.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/weatherjs
 ---
 
 # approach()
 
 ## Connections
-- [[dot-update()_34]] - `calls` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[weather.js_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/weatherjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # LightEngine
@@ -17,16 +17,16 @@ tags:
 - [[dot-_raw()]] - `method` [EXTRACTED]
 - [[dot-_touch()]] - `method` [EXTRACTED]
 - [[dot-_unflood()]] - `method` [EXTRACTED]
-- [[dot-constructor()_86]] - `calls` [EXTRACTED]
-- [[dot-constructor()_24]] - `calls` [EXTRACTED]
-- [[dot-constructor()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_156]] - `calls` [EXTRACTED]
+- [[dot-constructor()_157]] - `calls` [EXTRACTED]
+- [[dot-constructor()_155]] - `method` [EXTRACTED]
 - [[dot-getBlockLight()]] - `method` [EXTRACTED]
 - [[dot-getSkyLight()]] - `method` [EXTRACTED]
-- [[dot-invalidateCache()]] - `method` [EXTRACTED]
-- [[dot-onBlockChanged()]] - `method` [EXTRACTED]
+- [[dot-invalidateCache()_1]] - `method` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `method` [EXTRACTED]
 - [[dot-stitch()]] - `method` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/LightEngine

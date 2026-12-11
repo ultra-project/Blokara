@@ -1,20 +1,22 @@
 ---
 type: community
-members: 29
+members: 46
 ---
 
 # railing.js
 
-**Members:** 29 nodes
+**Members:** 46 nodes
 
 ## Members
+- [[B()_3]] - code - src/gameplay/rampesEscalier.js
 - [[CF]] - code - src/world/railing.js
 - [[CF_DIRS]] - code - src/world/railing.js
-- [[DIRS_3]] - code - src/world/railing.js
+- [[DIRS_2]] - code - src/world/railing.js
 - [[DIR_LIST]] - code - src/world/railing.js
 - [[END]] - code - src/world/railing.js
 - [[FLAT_ROT]] - code - src/world/railing.js
 - [[LED_COLOR]] - code - src/world/railing.js
+- [[NEXT_EDGE]] - code - src/world/railing.js
 - [[OPP]] - code - src/world/railing.js
 - [[RAIL]] - code - src/world/railing.js
 - [[RAILING_ICON_CODE]] - code - src/world/railing.js
@@ -22,18 +24,33 @@ members: 29
 - [[WOOD_PARTS()]] - code - src/world/railing.js
 - [[W_AFTER]] - code - src/world/railing.js
 - [[canonicalParts()]] - code - src/world/railing.js
+- [[cellEdges()]] - code - src/world/railing.js
 - [[decodeRailing()]] - code - src/world/railing.js
+- [[def()_5]] - code - src/gameplay/rampesEscalier.js
 - [[faceIndex()]] - code - src/world/railing.js
+- [[faceName()]] - code - src/gameplay/rampesEscalier.js
+- [[free()]] - code - src/gameplay/rampesEscalier.js
 - [[isRailing()]] - code - src/world/railing.js
+- [[isSlopeStair()]] - code - src/gameplay/rampesEscalier.js
+- [[lateral()]] - code - src/gameplay/rampesEscalier.js
+- [[lateralEdges()]] - code - src/gameplay/rampesEscalier.js
+- [[nearestEdge()]] - code - src/gameplay/rampesEscalier.js
 - [[perpendicular()]] - code - src/world/railing.js
+- [[placeRailing()]] - code - src/gameplay/rampesEscalier.js
 - [[rail()]] - code - tests/rampes-escalier.test.js
 - [[railing.js]] - code - src/world/railing.js
 - [[railingBoxes()]] - code - src/world/railing.js
+- [[railingEdges()]] - code - src/world/railing.js
 - [[railingShape()]] - code - src/world/railing.js
 - [[rampes-escalier.test.js]] - code - tests/rampes-escalier.test.js
+- [[rampesEscalier.js]] - code - src/gameplay/rampesEscalier.js
+- [[rot()_1]] - code - src/gameplay/rampesEscalier.js
 - [[rotDir()]] - code - src/world/railing.js
+- [[sameRailing()]] - code - src/gameplay/rampesEscalier.js
 - [[slopeStair()]] - code - src/world/railing.js
 - [[stair]] - code - tests/rampes-escalier.test.js
+- [[strips()]] - code - src/gameplay/rampesEscalier.js
+- [[withEdge()]] - code - src/gameplay/rampesEscalier.js
 - [[world()]] - code - tests/rampes-escalier.test.js
 - [[xformDir()]] - code - src/world/railing.js
 - [[xformPoint()]] - code - src/world/railing.js
@@ -46,16 +63,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
+- 11 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_computeBoxes]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[rampes-escalier.test.js]] - degree 16, connects to 5 communities
-- [[railing.js]] - degree 31, connects to 3 communities
-- [[railingBoxes()]] - degree 10, connects to 1 community
-- [[railingShape()]] - degree 7, connects to 1 community
-- [[rail()]] - degree 2, connects to 1 community
+- [[rampesEscalier.js]] - degree 29, connects to 7 communities
+- [[railing.js]] - degree 34, connects to 2 communities
+- [[railingBoxes()]] - degree 10, connects to 2 communities
+- [[rampes-escalier.test.js]] - degree 18, connects to 1 community
+- [[placeRailing()]] - degree 12, connects to 1 community

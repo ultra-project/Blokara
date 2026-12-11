@@ -1,17 +1,17 @@
 ---
-source_file: "tests/biomes.test.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L15"
+community: "models.js"
+location: "L13"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - graphify/INFERRED
+  - community/modelsjs
 ---
 
 # hash()
 
 ## Connections
-- [[biomes.test.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/INFERRED #community/modelsjs

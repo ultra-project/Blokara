@@ -1,34 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L36"
+community: "introWater.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/introWaterjs
 ---
 
 # PAD
 
 ## Connections
-- [[World.js]] - `imports` [EXTRACTED]
-- [[blocks.test.js]] - `imports` [EXTRACTED]
-- [[bubble-columns.test.js]] - `imports` [EXTRACTED]
-- [[chestAnimations.js]] - `imports` [EXTRACTED]
-- [[coffres.test.js]] - `imports` [EXTRACTED]
-- [[etabli.test.js]] - `imports` [EXTRACTED]
-- [[fire.test.js]] - `imports` [EXTRACTED]
-- [[heldItem.js]] - `imports` [EXTRACTED]
-- [[light.test.js]] - `imports` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[postes.test.js]] - `imports` [EXTRACTED]
-- [[stationAnimations.js]] - `imports` [EXTRACTED]
-- [[textures.test.js]] - `imports` [EXTRACTED]
-- [[treeFall.js]] - `imports` [EXTRACTED]
-- [[vitres-troncs.test.js]] - `imports` [EXTRACTED]
-- [[water.test.js]] - `imports` [EXTRACTED]
-- [[workbenchAnimations.js]] - `imports` [EXTRACTED]
-- [[world.test.js]] - `imports` [EXTRACTED]
+- [[Intro.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

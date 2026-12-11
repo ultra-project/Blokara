@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Weather"
-location: "L172"
+community: "Player.js"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Playerjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_6]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[clamp01()_5]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Playerjs

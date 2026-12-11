@@ -12,7 +12,7 @@ tags:
 # .startSwing()
 
 ## Connections
-- [[dot-constructor()_130]] - `calls` [EXTRACTED]
+- [[dot-constructor()_134]] - `calls` [EXTRACTED]
 - [[dot-update()_46]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 

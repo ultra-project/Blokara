@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potionEffects.js"
 type: "code"
-community: "getItem"
+community: "potionEffects.js"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/potionEffectsjs
 ---
 
 # tickPotionEffects()
@@ -15,4 +15,4 @@ tags:
 - [[deathEffect()]] - `calls` [EXTRACTED]
 - [[potionEffects.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/potionEffectsjs

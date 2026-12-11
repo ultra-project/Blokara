@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyBlastShake()]] - `method` [EXTRACTED]
 - [[dot-applyPoleShake()]] - `method` [EXTRACTED]
-- [[dot-constructor()_130]] - `method` [EXTRACTED]
+- [[dot-constructor()_134]] - `method` [EXTRACTED]
 - [[dot-copyWorldLights()]] - `method` [EXTRACTED]
 - [[dot-cyclePerspective()]] - `method` [EXTRACTED]
 - [[dot-ensureArrow()]] - `method` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-reachIntoChest()]] - `method` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `method` [EXTRACTED]
 - [[dot-renderHand()]] - `method` [EXTRACTED]
-- [[dot-resize()_3]] - `method` [EXTRACTED]
+- [[dot-resize()_2]] - `method` [EXTRACTED]
 - [[dot-sampleSwing()]] - `method` [EXTRACTED]
 - [[dot-setBaseFov()]] - `method` [EXTRACTED]
 - [[dot-startSwing()]] - `method` [EXTRACTED]

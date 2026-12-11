@@ -14,15 +14,15 @@ members: 73
 - [[dot-allow()]] - code - src/storage/SaveFile.js
 - [[dot-choose()]] - code - src/storage/SaveFile.js
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_70]] - code - src/storage/SaveFile.js
-- [[dot-constructor()_71]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_18]] - code - src/storage/SaveFile.js
+- [[dot-constructor()_19]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
-- [[dot-emit()_1]] - code - src/storage/SaveFile.js
+- [[dot-emit()]] - code - src/storage/SaveFile.js
 - [[dot-exportAll()]] - code - src/storage/WorldStorage.js
 - [[dot-fail()]] - code - src/storage/SaveFile.js
 - [[dot-forget()]] - code - src/storage/SaveFile.js
 - [[dot-importWorlds()]] - code - src/storage/WorldStorage.js
-- [[dot-init()_1]] - code - src/storage/SaveFile.js
+- [[dot-init()]] - code - src/storage/SaveFile.js
 - [[dot-linked()]] - code - src/storage/SaveFile.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js
@@ -30,8 +30,8 @@ members: 73
 - [[dot-loadChunk()]] - code - src/storage/WorldStorage.js
 - [[dot-loadMeta()]] - code - src/storage/WorldStorage.js
 - [[dot-name()]] - code - src/storage/SaveFile.js
-- [[dot-onChange()_2]] - code - src/storage/SaveFile.js
-- [[dot-open()_3]] - code - src/storage/WorldStorage.js
+- [[dot-onChange()]] - code - src/storage/SaveFile.js
+- [[dot-open()_2]] - code - src/storage/WorldStorage.js
 - [[dot-queue()]] - code - src/storage/SaveFile.js
 - [[dot-range()]] - code - src/storage/WorldStorage.js
 - [[dot-remember()]] - code - src/storage/SaveFile.js
@@ -90,15 +90,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 21 edges to [[_COMMUNITY_blocks.js]]
 - 9 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 
 ## Top bridge nodes
-- [[WorldStorage.js]] - degree 24, connects to 3 communities
-- [[fichier-sauvegarde.test.js]] - degree 16, connects to 2 communities
+- [[WorldStorage.js]] - degree 24, connects to 2 communities
 - [[SaveFile]] - degree 19, connects to 1 community
 - [[SaveFile.js]] - degree 19, connects to 1 community
 - [[WorldStorage]] - degree 16, connects to 1 community
+- [[fichier-sauvegarde.test.js]] - degree 16, connects to 1 community

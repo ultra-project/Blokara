@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/bowModel.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "PlayerView.js"
-location: "L15"
+community: "MobArmorFX"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/MobArmorFX
 ---
 
 # COLORS
 
 ## Connections
-- [[bowModel.js]] - `contains` [EXTRACTED]
+- [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

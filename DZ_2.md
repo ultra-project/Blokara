@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L90"
+community: "water.js"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/waterjs
 ---
 
 # DZ
 
 ## Connections
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/waterjs

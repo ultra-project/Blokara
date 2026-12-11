@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "weatherSounds.js"
+community: "rand"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/rand
 ---
 
 # patterBuffer()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
 - [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/rand

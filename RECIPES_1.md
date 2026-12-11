@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/offline.js"
 type: "code"
-community: "rand"
+community: "sweepOsc"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/sweepOsc
 ---
 
 # RECIPES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[offline.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/sweepOsc

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/passage.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L56"
+community: "behaviors.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `contains` [EXTRACTED]
+- [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,22 +1,19 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L36"
+community: "WorldMap"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/WorldMap
 ---
 
 # .open()
 
 ## Connections
-- [[dot-allMetas()]] - `calls` [EXTRACTED]
-- [[dot-importWorlds()]] - `calls` [EXTRACTED]
-- [[dot-listWorlds()]] - `calls` [EXTRACTED]
-- [[WorldStorage]] - `method` [EXTRACTED]
-- [[deleteWorld()]] - `calls` [EXTRACTED]
-- [[req()_1]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

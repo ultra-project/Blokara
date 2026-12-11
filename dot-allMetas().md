@@ -12,7 +12,7 @@ tags:
 # .allMetas()
 
 ## Connections
-- [[dot-open()_3]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
 - [[mergeIntoBrowser()]] - `calls` [EXTRACTED]
 - [[req()_1]] - `calls` [EXTRACTED]

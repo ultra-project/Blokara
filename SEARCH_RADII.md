@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "blocks.js"
+community: "obtention.test.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/obtentiontestjs
 ---
 
 # SEARCH_RADII
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cartes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

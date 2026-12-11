@@ -1,17 +1,17 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "Mob.js"
-location: "L534"
+community: "getItem"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/getItem
 ---
 
 # listen()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/getItem

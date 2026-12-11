@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/logWoods.js"
 type: "code"
-community: "buildChunkMesh"
+community: "logWoods.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/logWoodsjs
 ---
 
 # logWoods.js
 
 ## Connections
-- [[BARK_1]] - `contains` [EXTRACTED]
+- [[BARK]] - `contains` [EXTRACTED]
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[INDEX]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[vitres-troncs.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/logWoodsjs

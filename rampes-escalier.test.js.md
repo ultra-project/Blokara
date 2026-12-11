@@ -16,6 +16,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[END]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[cellEdges()]] - `calls` [EXTRACTED]
 - [[decodeRailing()]] - `imports` [EXTRACTED]
 - [[placeRailing()]] - `imports` [EXTRACTED]
 - [[rail()]] - `contains` [EXTRACTED]
@@ -26,6 +27,7 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[stair]] - `contains` [EXTRACTED]
+- [[withEdge()]] - `calls` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 - [[world()]] - `contains` [EXTRACTED]
 

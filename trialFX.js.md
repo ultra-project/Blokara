@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/trialFX.js"
 type: "code"
-community: "trialFX.js"
+community: "TrialFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/TrialFX
 ---
 
 # trialFX.js
@@ -17,7 +17,7 @@ tags:
 - [[FLAG]] - `imports` [EXTRACTED]
 - [[MASKS_OBJETS]] - `imports` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[TINTS]] - `contains` [EXTRACTED]
+- [[TINTS_1]] - `contains` [EXTRACTED]
 - [[TrialFX]] - `contains` [EXTRACTED]
 - [[UNLOCK]] - `contains` [EXTRACTED]
 - [[bindTrialFX()]] - `contains` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_16]] - `contains` [EXTRACTED]
+- [[rnd()_17]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

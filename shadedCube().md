@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "commerce.js"
-location: "L59"
+community: "explosionFX.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/explosionFXjs
 ---
 
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_102]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

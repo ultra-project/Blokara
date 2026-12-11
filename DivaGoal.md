@@ -1,24 +1,24 @@
 ---
 source_file: "src/entity/ai-ioanna.js"
 type: "code"
-community: "DivaGoal"
+community: "ai-ioanna.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DivaGoal
+  - community/ai-ioannajs
 ---
 
 # DivaGoal
 
 ## Connections
-- [[dot-canStart()_23]] - `method` [EXTRACTED]
-- [[dot-constructor()_77]] - `method` [EXTRACTED]
-- [[dot-tick()_36]] - `method` [EXTRACTED]
+- [[dot-canStart()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_41]] - `method` [EXTRACTED]
+- [[dot-tick()_10]] - `method` [EXTRACTED]
 - [[dot-whistle()]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-ioanna.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DivaGoal
+#graphify/code #graphify/EXTRACTED #community/ai-ioannajs
