@@ -4,6 +4,7 @@
 // qu'on peut teinter selon la lumière (main à la 1re personne, modèle du joueur à la 3e personne).
 import * as THREE from 'three';
 import { buildTrident, disposeTrident } from '../render/tridentModel.js';
+import { ioannaItemGeometry } from '../render/ioannaVoxels.js';
 import { getItem } from '../items/items.js';
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { iconCanvas, blockFacePixels, iconBoxes, isFlatBlockIcon } from '../items/icons.js';
@@ -218,7 +219,8 @@ export function buildHeldItem(key) {
   }
   const m = new THREE.MeshLambertMaterial({ vertexColors: true });
   materials.push(m);
-  const mesh = new THREE.Mesh(flatGeometry(key), m);
+  // Clés et baguette d'Ιωάννα : de vrais voxels en volume (render/ioannaVoxels.js), pas une icône extrudée.
+  const mesh = new THREE.Mesh(ioannaItemGeometry(key) ?? flatGeometry(key), m);
   mesh.castShadow = true;
   group.add(mesh);
   return { group, kind: 'flat', materials, tool: !!item.tool, toolType: item.tool?.type };

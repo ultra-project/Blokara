@@ -16,6 +16,7 @@ import { animateModel } from '../entity/models.js';
 import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { openFrame, setPortalOpener } from '../gameplay/portal.js';
+import { IoannaOpening } from './ioannaPortalOpening.js';
 import { portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound,
   heartbeatSound, portalDroneSound, demonGrowlSound, demonRoarSound } from '../audio/synth.js';
 
@@ -183,6 +184,8 @@ export class PortalOpening {
     this.light = new THREE.PointLight(0xffffff, 0, 14, 1.6);
     this.light.position.set(0, -10000, 0);
     scene?.add(this.light);
+    // Portail au sol de Ιωάννα : sa propre cinématique (ioannaPortalOpening.js), qui emprunte nos outils.
+    this.ioanna = new IoannaOpening(this);
   }
 
   /** Objets à préchauffer (shaders du voile et des anneaux), pour un premier portail sans gel. */
@@ -210,14 +213,17 @@ export class PortalOpening {
   dispose() {
     setPortalOpener(null);
     if (this.active) this.finish(true);
+    if (this.ioanna.active) this.ioanna.finish(true);
   }
 
-  get busy() { return !!this.active; }
+  get busy() { return !!this.active || this.ioanna.busy; }
 
   /** Démarre l'ouverture d'un cadre ; rend true (le cadre sera rempli à la fin de l'animation). */
-  start({ world, frame, type, player }) {
-    if (this.active) return true; // une ouverture à la fois : le second clic est sans effet
+  start(ctx) {
+    const { world, frame, type, player } = ctx;
+    if (this.active || this.ioanna.busy) return true; // une ouverture à la fois : le second clic est sans effet
     if (player && player !== this.player) return false;
+    if (type.floor) return this.ioanna.start(ctx);
     const kind = type.dimension === 'elise' ? 'elise' : 'fournaise';
     const basis = frameBasis(frame);
     const style = STYLES[kind];
@@ -372,6 +378,7 @@ export class PortalOpening {
 
   /** À appeler après view.update() : anime et, le cas échéant, prend la main sur la caméra. */
   update(dt) {
+    if (this.ioanna.active) { this.ioanna.update(dt); return; }
     const s = this.active;
     if (!s) return;
     dt = Math.min(dt, 0.1);

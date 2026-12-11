@@ -334,13 +334,16 @@ export class Player {
     // Portail : rester dedans 4 s (instantané en Créatif) déclenche le voyage. Après une arrivée,
     // il faut d'abord en sortir.
     const headNum = this.world.getBlock(bx, Math.floor(y + 1.2), bz);
-    const portalKey = BLOCK_DEFS[feet]?.model === 'portal' ? BLOCK_DEFS[feet].key
-      : BLOCK_DEFS[headNum]?.model === 'portal' ? BLOCK_DEFS[headNum].key : null;
+    const isPortalNum = (n) => BLOCK_DEFS[n]?.model === 'portal' || BLOCK_DEFS[n]?.model === 'portal_floor';
+    const portalKey = isPortalNum(feet) ? BLOCK_DEFS[feet].key
+      : isPortalNum(headNum) ? BLOCK_DEFS[headNum].key : null;
+    // Portail au sol (Ιωάννα) : on y tombe, le voyage part presque aussitôt.
+    const floorPortal = !!portalKey && BLOCK_DEFS[isPortalNum(feet) ? feet : headNum].model === 'portal_floor';
     const inPortal = !!portalKey;
     if (!inPortal) { this.portalTime = 0; this.portalCooldown = false; }
     else if (!this.portalCooldown) {
       this.portalTime = (this.portalTime ?? 0) + (this.stepDt ?? 0.05);
-      if (this.portalTime >= (this.creative ? 0.5 : 4)) {
+      if (this.portalTime >= (this.creative || floorPortal ? 0.5 : 4)) {
         this.portalTime = 0;
         this.portalCooldown = true;
         this.onPortal?.(portalKey);

@@ -2731,6 +2731,28 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               detail = mix(0.7, 1.15, grain);
               if (p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0) detail *= 0.85;
             }
+          } else if (bPat == P_PORTAL && bFace == 0.0) {
+            // Portail au sol de Ιωάννα : un ciel de nuit vu d'en haut, comme un puits ouvert sur les étoiles.
+            // Nébuleuse rose et lilas qui tourne lentement, trois couches d'étoiles carrées qui dérivent à des
+            // vitesses différentes (parallaxe), certaines scintillent ; tout reste en pixels de 1/16.
+            vec2 q = texel * 0.9;
+            float t = uTime;
+            vec3 pc = diffuseColor.rgb;
+            float ang = t * 0.08;
+            mat2 rot = mat2(cos(ang), -sin(ang), sin(ang), cos(ang));
+            float neb = fbm(rot * q * 0.6 + vec2(t * 0.05, -t * 0.03));
+            float neb2 = fbm(q * 1.3 - vec2(t * 0.07, t * 0.04) + 3.1);
+            col = mix(vec3(0.02, 0.01, 0.06), vec3(0.16, 0.05, 0.26), smoothstep(0.25, 0.75, neb));
+            col = mix(col, pc * 0.9, smoothstep(0.55, 0.9, neb2) * 0.75);
+            for (int L = 0; L < 3; L++) {
+              float fl = float(L);
+              vec2 sp = floor(texel * 16.0 + vec2(t * (1.2 + fl * 1.8), t * (0.5 + fl * 0.8)) + fl * 37.0);
+              float h = hash21(sp * (1.0 + fl * 0.13));
+              float tw = 0.6 + 0.4 * sin(t * (3.0 + fl * 2.0) + h * 40.0);
+              if (h > 0.985 - fl * 0.004) col = mix(col, mix(vec3(1.0), pc, 0.25 * fl), tw);
+            }
+            bEmit = 1.0;
+            detail = 1.0;
           } else if (bPat == P_PORTAL) {
             // Portail : nappe violette continue d'un bloc à l'autre, tourbillons qui dérivent
             // lentement (déformation du domaine qui tourne avec le temps), pixelisée, émissive.

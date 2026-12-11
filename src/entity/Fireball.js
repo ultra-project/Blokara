@@ -12,6 +12,12 @@ import { MIN_Y } from '../world/constants.js';
 export const SMALL_FIREBALL = { speed: 14, damage: 5, fire: 5, radius: 0.3 };
 export const LARGE_FIREBALL = { speed: 11, damage: 6, power: 1, radius: 0.6 };
 export const PAPER_BALL = { speed: 12, damage: 2, radius: 0.2 };
+/** Ιωάννα : larme du nuage en pleurs, croche de la Grande Diva (sans feu, comme la boulette). */
+export const TEAR = { speed: 13, damage: 3, radius: 0.2 };
+export const MUSIC_NOTE = { speed: 15, damage: 4, radius: 0.28 };
+const SOFT = { boulette: PAPER_BALL, larme: TEAR, note: MUSIC_NOTE };
+const SOFT_MODEL = { boulette: 'boulette_papier', larme: 'larme', note: 'note_musique' };
+const SOFT_PUFF = { boulette: 'paper', larme: 'larme', note: 'croche' };
 const LIFETIME = 6; // s
 
 export class Fireball {
@@ -22,8 +28,8 @@ export class Fireball {
   constructor(kind, position, velocity, { shooter = null } = {}) {
     this.kind = kind;
     this.big = kind === 'grosse';
-    this.paper = kind === 'boulette';
-    this.cfg = this.big ? LARGE_FIREBALL : this.paper ? PAPER_BALL : SMALL_FIREBALL;
+    this.paper = !!SOFT[kind]; // boulette, larme, croche : pas de feu, un petit nuage à l'impact
+    this.cfg = this.big ? LARGE_FIREBALL : SOFT[kind] ?? SMALL_FIREBALL;
     this.position = position.clone();
     this.previous = position.clone();
     this.velocity = velocity.clone();
@@ -92,7 +98,7 @@ export class Fireball {
       ctx.explode(p.x, p.y, p.z, this.cfg.power, { source: this.shooter, fire: true });
       return;
     }
-    if (this.paper) { ctx.particles('paper', p.x, p.y, p.z, 4, { size: 0.16, speed: 0.8 }); return; }
+    if (this.paper) { ctx.particles(SOFT_PUFF[this.kind] ?? 'paper', p.x, p.y, p.z, 4, { size: 0.16, speed: 0.8 }); return; }
     ctx.particles('smoke', p.x, p.y, p.z, 3, { size: 0.2 });
     if (!hitBlock) return;
     if (!ctx.ignite(ax, ay, az)) ctx.ignite(hx, hy + 1, hz);
@@ -109,7 +115,7 @@ export class Fireball {
   }
 
   attach(parent) {
-    this.model = this.paper ? buildModel('boulette_papier') : buildModel('boule_feu', this.big ? 'grosse' : 'petite');
+    this.model = this.paper ? buildModel(SOFT_MODEL[this.kind] ?? 'boulette_papier') : buildModel('boule_feu', this.big ? 'grosse' : 'petite');
     parent.add(this.model.group);
   }
 

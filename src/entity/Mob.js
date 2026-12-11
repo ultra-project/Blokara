@@ -15,6 +15,7 @@ import {
   CounselGoal, FollowPartnerGoal, PaperGoal, FugitiveGoal, BossGoal,
 } from './ai.js';
 import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
+import { DivaGoal } from './ai-ioanna.js';
 import { ConjureGoal, VexGoal, LaserGoal } from './ai-illageois.js';
 import { GuetteurGoal, SniffGoal, GustGoal, StumpGoal, ShellGoal, SONIC_CHARGE } from './ai-profondeurs.js';
 import {
@@ -62,6 +63,8 @@ function buildGoals(m) {
   if (s.piglin) return [new BarterGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   // Ελίζ.
   if (s.paper) return [new PaperGoal(m)];
+  // Ιωάννα : la Grande Diva.
+  if (s.diva) return [new DivaGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   if (s.boss) return [new BossGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   if (s.fugitive) return [new FugitiveGoal(m), new WanderGoal(m), ...look()];
   if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
@@ -171,6 +174,7 @@ export class Mob {
     this.shudder = 0;             // tremblement (guérison, zombification) : 0 à 1
     this.cureTicks = 0;           // villageois zombie : temps restant avant la guérison
     this.zombTicks = 0;           // groinard, sanglier ardent hors de la Fournaise : temps avant la zombification
+    this.whistleTicks = 0;        // Grande Diva : élan de la note sifflée
     this.castTicks = 0;           // conjureur : incantation en cours ; saccageur : rugissement
     this.castSpell = null;        // sort en préparation ('line', 'circle', 'summon')
     this.owner = null;            // tourmentin : son invocateur
@@ -1015,7 +1019,7 @@ export class Mob {
       aiming: this.aim, graze: this.graze, sit: this.shownSit, flying: this.flying && !this.hanging,
       hanging: this.hanging, inWater: b.inWater, vy: b.velocity.y, speed,
       fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
-      cast: this.castTicks > 0 ? 1 : 0, roar: this.roarTicks > 0 ? Math.min(1, this.roarTicks / 6) : 0,
+      cast: this.castTicks > 0 || this.whistleTicks > 0 ? 1 : 0, roar: this.roarTicks > 0 ? Math.min(1, this.roarTicks / 6) : 0,
       charge: this.chargeTicks / (s.laser ? 60 : s.sonic ? SONIC_CHARGE : 20), barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
       counsel: this.counselTicks > 0 ? 1 : 0,
       open: this.open, sniff: this.sniffTicks > 0 ? 1 : 0, frozen: this.frozen ? 1 : 0, anger: this.anger / 100,

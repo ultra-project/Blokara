@@ -2110,3 +2110,69 @@ export function bardeSound(ctx, out, t, p = {}) {
   if (k === 'diamant') for (let i = 0; i < 3; i++) ping(ctx, out, t + 0.2 + i * 0.07, rand(3500, 5200), 0.2, 0.025, 'sine');
   return 0.8;
 }
+
+// --- Ιωάννα ------------------------------------------------------------------------------------------
+
+/**
+ * Carillon d'un bloc du cadre de Ιωάννα qui s'allume : cloche de verre (partiels presque harmoniques),
+ * `step` 0..11 monte la gamme (pentatonique majeure) jusqu'à la note sifflée.
+ */
+export function ioannaChimeSound(ctx, out, t, p = {}) {
+  const scale = [0, 2, 4, 7, 9];
+  const step = p.step ?? 0;
+  const semi = scale[step % 5] + 12 * Math.floor(step / 5);
+  const f = 523.25 * 2 ** (semi / 12);
+  const tail = echo(ctx, out, t, 0.18, 0.35, 1.4);
+  for (const [k, a] of [[1, 0.16], [2.01, 0.07], [3.02, 0.035], [4.2, 0.02]]) {
+    const g = envAD(ctx, t, 0.003, 1.2 / Math.sqrt(k), a);
+    sweepOsc(ctx, t, 'sine', f * k, f * k, 1.3).connect(g);
+    g.connect(out); g.connect(tail);
+  }
+  noise(ctx, t, 0.05).connect(filter(ctx, 'highpass', 6000, 0.8)).connect(envAD(ctx, t, 0.001, 0.05, 0.08)).connect(out);
+  return 1.5;
+}
+
+/**
+ * Note sifflée : une voix montée tout en haut du registre, en glissando jusqu'au sol aigu, avec un vibrato
+ * qui s'élargit, doublée à l'octave par un souffle cristallin. `duration` en secondes.
+ */
+export function whistleNoteSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 1.8;
+  const f0 = p.from ?? 1568, f1 = p.to ?? 3136;
+  const tail = echo(ctx, out, t, 0.24, 0.42, dur + 1.2);
+  const o = ctx.createOscillator();
+  o.type = 'sine';
+  o.frequency.setValueAtTime(f0, t);
+  o.frequency.exponentialRampToValueAtTime(f1, t + dur * 0.45);
+  const lfo = ctx.createOscillator();
+  lfo.frequency.setValueAtTime(4.5, t);
+  lfo.frequency.linearRampToValueAtTime(6.5, t + dur);
+  const depth = ctx.createGain();
+  depth.gain.setValueAtTime(0, t);
+  depth.gain.linearRampToValueAtTime(f1 * 0.018, t + dur);
+  lfo.connect(depth).connect(o.frequency);
+  const g = envASR(ctx, t, 0.12, dur * 0.7, dur * 0.3, 0.12);
+  o.connect(g); g.connect(out); g.connect(tail);
+  o.start(t); o.stop(t + dur + 0.05); lfo.start(t); lfo.stop(t + dur + 0.05);
+  // Souffle de la voix et harmonique.
+  noise(ctx, t, dur).connect(filter(ctx, 'bandpass', f1, 6)).connect(envASR(ctx, t, 0.2, dur * 0.6, dur * 0.2, 0.05)).connect(out);
+  sweepOsc(ctx, t, 'triangle', f0 * 2, f1 * 2, dur).connect(envASR(ctx, t + 0.1, 0.2, dur * 0.5, dur * 0.3, 0.02)).connect(tail);
+  return dur + 1.3;
+}
+
+/** Plongée des neuf orbes dans le portail : coup sourd, éclat de verre, nappe d'accord majeur qui s'ouvre. */
+export function ioannaImpactSound(ctx, out, t) {
+  const tail = echo(ctx, out, t, 0.27, 0.5, 3);
+  sweepOsc(ctx, t, 'sine', 90, 28, 1.6).connect(envAD(ctx, t, 0.003, 1.5, 1.2)).connect(out);
+  const lp = filter(ctx, 'lowpass', 2000, 0.7);
+  lp.frequency.setValueAtTime(2000, t);
+  lp.frequency.exponentialRampToValueAtTime(80, t + 1.4);
+  noise(ctx, t, 1.5, 'brown').connect(lp).connect(envAD(ctx, t, 0.004, 1.4, 1.1)).connect(out);
+  for (const f of [3100, 4700, 6200]) noise(ctx, t, 0.4).connect(filter(ctx, 'bandpass', f, 8)).connect(envAD(ctx, t, 0.001, 0.4, 0.25)).connect(tail);
+  for (const [k, a] of [[1, 0.1], [1.25, 0.08], [1.5, 0.08], [2, 0.06], [2.5, 0.04]]) {
+    const g = envASR(ctx, t + 0.05, 0.5, 1.4, 1.6, a);
+    sweepOsc(ctx, t, 'sawtooth', 261.6 * k, 261.6 * k, 3.6).connect(filter(ctx, 'lowpass', 2400, 0.7)).connect(g);
+    g.connect(out); g.connect(tail);
+  }
+  return 4;
+}

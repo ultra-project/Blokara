@@ -63,6 +63,7 @@ import { MobArmorFX, bindMobArmorFX } from './render/mobArmorFX.js';
 import { BannerCloth, bindBannerCloth } from './render/bannerCloth.js';
 import { TrialFX, bindTrialFX } from './render/trialFX.js';
 import { PassageFX, bindPassageFX } from './render/passageFX.js';
+import { IoannaFX, bindIoannaFX } from './render/ioannaFX.js';
 import { PotionFX, bindPotionFX } from './render/potionFX.js';
 import { tickPassage } from './gameplay/passage.js';
 import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
@@ -82,15 +83,16 @@ import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js';
 import { NETHER_BIOME_NAMES_FR } from './world/NetherGenerator.js';
 import { ELISE_BIOME_NAMES_FR, ELISE_LOOT_TABLES } from './world/EliseGenerator.js';
+import { IOANNA_BIOME_NAMES_FR, IOANNA_LOOT_TABLES } from './world/IoannaGenerator.js';
 import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 // Noms des biomes (F3) et butin des coffres de structure, toutes dimensions confondues.
-const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR };
-const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES };
+const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR, ...IOANNA_BIOME_NAMES_FR };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...IOANNA_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
 import { Intro } from './ui/Intro.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
-import { findNearbyPortal, findPortalSite, buildPortal, portalTypeOf, PORTAL_TYPES } from './gameplay/portal.js';
+import { findNearbyPortal, findPortalSite, buildPortal, buildFloorPortal, floorFrameAround, portalTypeOf, PORTAL_TYPES } from './gameplay/portal.js';
 import { LoadingScreen } from './ui/LoadingScreen.js';
 // Chargement en deux temps :
 //  1. l'ouverture (le logo se remplit d'eau) couvre les 30 premiers % : la page, l'interface, les
@@ -247,10 +249,26 @@ function completeArrival() {
   if (a.exact) { player.spawnAt(a.x, a.z, a.y); return; }
   if (a.spawn) { player.spawnAt(a.x, a.z); return; }
   // Portail : un portail existant à proximité, sinon on en construit un (du type emprunté).
-  const T = portalTypeOf(BLOCK[(a.portalKey ?? 'portail_fournaise').toUpperCase()]) ?? PORTAL_TYPES.fournaise;
+  // Sans portail emprunté (commande, retour forcé) : le portail propre à Ιωάννα, sinon celui de la Fournaise.
+  const key = a.portalKey ?? (dimensionId === 'ioanna' ? 'portail_ioanna' : 'portail_fournaise');
+  const T = portalTypeOf(BLOCK[key.toUpperCase()]) ?? PORTAL_TYPES.fournaise;
   const radius = dimensionId === 'fournaise' ? 16 : 32;
   const found = findNearbyPortal(world, a.x, a.z, radius, minY, maxY, T);
   let spot;
+  if (T.floor) {
+    // Portail au sol (Ιωάννα) : on arrive debout sur le cadre, au sud du trou, face au portail.
+    let f = found ? floorFrameAround(world, found.x, found.y, found.z, T) : null;
+    if (!f) {
+      const site = dimension.fixedArrival ? null : findPortalSite(world, Math.floor(a.x), Math.floor(a.z), minY, maxY, 16);
+      const x = site ? site.x + 1 : Math.floor(a.x), z = site ? site.z : Math.floor(a.z);
+      const y = site ? site.y : (dimension.fixedArrival ? world.generator.getHeight(x, z) + 1 : world.getSurfaceHeight(x, z) + 1);
+      f = buildFloorPortal(world, x, y, z, T);
+    }
+    player.spawnAt(f.x0 + 1.5, f.z0 + 4.5, f.y0 + 1);
+    player.yaw = 0;
+    player.portalCooldown = true;
+    return;
+  }
   if (found) spot = found;
   else if (dimension.fixedArrival) {
     // Arrivée fixe (Ελίζ) : portail posé au sol, sur l'allée du parc.
@@ -283,6 +301,10 @@ blockEntities.onCreate = (be, x, y, z) => {
   const rng = mulberry32((seed ^ Math.imul(x, 73856093) ^ Math.imul(y, 19349663) ^ Math.imul(z, 83492791)) >>> 0);
   const total = table.entries.reduce((n, e) => n + e.weight, 0);
   const rolls = table.rolls[0] + Math.floor(rng() * (table.rolls[1] - table.rolls[0] + 1));
+  // Objets toujours présents (clé d'un sanctuaire de Ιωάννα…), au milieu du coffre.
+  for (const [i, e] of (table.always ?? []).entries()) {
+    be.slots[13 + i] = { id: e.item, count: e.count[0] + Math.floor(rng() * (e.count[1] - e.count[0] + 1)) };
+  }
   for (let r = 0; r < rolls; r++) {
     let pick = rng() * total;
     const e = table.entries.find((en) => (pick -= en.weight) < 0) ?? table.entries[0];
@@ -299,6 +321,8 @@ if (!dimension.hasSky) {
 }
 // Ελίζ : plein jour permanent, soleil fixe (ombres des tours), pour les shaders et les créatures.
 const FIXED_SUN = new THREE.Vector3(0.45, 0.82, 0.35).normalize();
+const IOANNA_SUN = new THREE.Vector3(-0.62, 0.48, 0.62).normalize();
+const IOANNA_SUN_COLOR = new THREE.Color(0xffd2b4);
 const fixedDayCycle = {
   daylight: 1, sunDir: FIXED_SUN, sunColor: new THREE.Color(0xfffbe8),
   horizon: new THREE.Color(dimension.fogColor ?? 0xffffff),
@@ -312,6 +336,7 @@ const hud = new Hud(player);
 const stats = new Stats(worldName, events);
 events.on('item:pickup', (e) => hud.pickup(e.id, e.count ?? 1));
 events.on('elise:message', (e) => hud.toast(e.text, e.kind ?? 'info', e.kind === 'warn' ? 'sword' : undefined));
+events.on('ioanna:message', (e) => hud.toast(e.text, e.kind ?? 'info', e.kind === 'warn' ? 'sword' : undefined));
 events.on('elise:boss', (e) => { if (e.phase === 2) hud.toast('Le Grand Contentieux fait appel !', 'warn', 'sword'); });
 hud.setContext({
   cycle, dayLength: DAY_LENGTH,
@@ -396,6 +421,9 @@ bindTrialFX(events, trialFX);
 // Perle d'évasion, œil de Thémis, lyrette, cristal d'Ελίζ (render/passageFX.js).
 const passageFX = new PassageFX({ scene, world: () => player.world ?? world, blockEntities: () => player.blockEntities ?? blockEntities, entities: () => entities, particles: fx.particles });
 bindPassageFX(events, passageFX);
+// Ιωάννα : clés en voxels au-dessus des socles, cérémonie des neuf clés, Grande Diva (render/ioannaFX.js).
+const ioannaFX = new IoannaFX({ scene, world: () => player.world ?? world, entities: () => entities, particles: fx.particles, audio: fx.audio.engine, view });
+bindIoannaFX(events, ioannaFX);
 // Potions du lot 10 : alambic renforcé, présage funeste, effets à la mort (render/potionFX.js).
 const potionFX = new PotionFX({ scene, particles: fx.particles, player: () => player });
 bindPotionFX(events, potionFX);
@@ -506,7 +534,7 @@ boot.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), potionFX.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects(), ioannaFX.warmObjects(), potionFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -870,7 +898,7 @@ async function travel(target, opts = {}) {
 }
 // Portail : de la surface vers la dimension du portail, et de toute autre dimension vers la surface.
 player.onPortal = (key) => {
-  const target = dimensionId !== 'surface' ? 'surface' : key === 'portail_elise' ? 'elise' : 'fournaise';
+  const target = dimensionId !== 'surface' ? 'surface' : key === 'portail_elise' ? 'elise' : key === 'portail_ioanna' ? 'ioanna' : 'fournaise';
   travel(target, { portal: true, portalKey: key });
 };
 let stopSaving = false;
@@ -966,7 +994,18 @@ function frame() {
     world.update(player.position);
   }
   cycle.update(dt, player.position);
-  if (dimension.fixedDay) {
+  if (dimension.id === 'ioanna') {
+    // Ιωάννα : éternel soir rose, soleil bas et doré (ombres longues), ambiance lilas moins forte que le
+    // soleil pour garder du relief sur le marbre clair.
+    cycle.sun.intensity = 2.6;
+    cycle.sun.color.copy(IOANNA_SUN_COLOR);
+    cycle.sun.position.copy(player.position).addScaledVector(IOANNA_SUN, 160);
+    cycle.sun.target.position.copy(player.position);
+    cycle.ambient.intensity = 0.72;
+    cycle.ambient.color.setRGB(1.0, 0.8, 0.92);
+    cycle.ambient.groundColor.setRGB(0.46, 0.32, 0.44);
+    cycle.daylight = 1;
+  } else if (dimension.fixedDay) {
     // Ελίζ : soleil fixe, ciel vert clair, lumière douce.
     cycle.sun.intensity = 2.2;
     cycle.sun.color.copy(fixedDayCycle.sunColor);
@@ -1003,6 +1042,7 @@ function frame() {
   bannerCloth.update(dt, player.position);
   trialFX.update(dt, player.position);
   passageFX.update(dt, player.position);
+  ioannaFX.update(dt, player.position);
   potionFX.update(dt);
   elytraFX.update(dt);
   weaponFX.update(dt);
@@ -1083,7 +1123,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, passageFX, potionFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, passageFX, ioannaFX, potionFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {

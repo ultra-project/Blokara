@@ -7544,6 +7544,134 @@
     "color": "#b98ac6",
     "spots": "#f2e2f6"
    }
+  },
+  {
+   "key": "cle_sweetener",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#f6d24a",
+    "spots": "#fff7d0"
+   }
+  },
+  {
+   "key": "cle_thank_u_next",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#f48ac2",
+    "spots": "#ffffff"
+   }
+  },
+  {
+   "key": "cle_dangerous_woman",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#2a2028",
+    "spots": "#d8202c"
+   }
+  },
+  {
+   "key": "cle_positions",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#f2efe6",
+    "spots": "#2a4a9a"
+   }
+  },
+  {
+   "key": "cle_yours_truly",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#e8607a",
+    "spots": "#ffe0e8"
+   }
+  },
+  {
+   "key": "cle_petal",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#8a8a88",
+    "spots": "#ff7ab0"
+   }
+  },
+  {
+   "key": "cle_eternal_sunshine",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#5fb8f0",
+    "spots": "#f08a3a"
+   }
+  },
+  {
+   "key": "cle_my_everything",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#c8d4e8",
+    "spots": "#6af0f0"
+   }
+  },
+  {
+   "key": "cle_glinda",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "cle_ioanna",
+    "color": "#ff9ad8",
+    "spots": "#2ed07a"
+   }
+  },
+  {
+   "key": "baguette_bulle",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "baguette_bulle",
+    "color": "#ff9ad8",
+    "spots": "#ffe27a"
+   },
+   "tool": {
+    "type": "baguette",
+    "level": 0,
+    "durability": 24,
+    "speed": 1,
+    "damage": 1,
+    "attackSpeed": 2
+   }
+  },
+  {
+   "key": "ruban_diva",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "ruban_diva",
+    "color": "#f2e8f0",
+    "spots": "#f48ac2"
+   }
+  },
+  {
+   "key": "note_sifflee",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "note_sifflee",
+    "color": "#c8a8ff",
+    "spots": "#ffffff"
+   }
   }
  ]
 }
